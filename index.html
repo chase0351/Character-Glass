@@ -1918,11 +1918,18 @@ body.register58 #modal-root .modal.creator-dialog97{width:620px!important;max-wi
 .creator-dialog97>.folio48-tools{justify-content:flex-end;min-height:26px;}
 .creator-dialog97>.section-head{margin-bottom:10px;}
 .creator-dialog97 .creator97{min-width:0;}
-.creator-navigation97{position:sticky;top:27px;z-index:2;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:12px;background:var(--panel);border-block:1px solid var(--line);padding:8px 0;margin:0 0 16px;}
-.creator-navigation97>div{text-align:center;min-width:0;}
-.creator-navigation97 strong{font-size:1em;display:block;font-weight:700;line-height:1.35;}
-.creator-navigation97 .btn{white-space:nowrap;min-width:0;padding:6px 9px;}
-.creator-progress97{display:block;font-size:.75em;color:var(--muted);}
+.creator-navigation97{position:sticky;top:27px;z-index:2;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:12px;background:var(--panel);border-bottom:1px solid var(--line);padding:8px 0;margin:0 0 16px;}
+.creator-navigation97>div{min-width:0;}
+.creator-navigation97 strong{font-size:1.05em;display:block;font-weight:700;line-height:1.35;}
+.creator-navigation97 .btn{min-width:0;padding:6px 9px;}
+.creator-step-actions97{display:flex;align-items:center;gap:6px;flex-wrap:wrap;}
+.creator-progress97{display:block;font-size:.8em;color:var(--muted);}
+.creator-start97{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:14px;}
+.creator-start97>div{min-width:0;}
+.creator-start97 h3,.creator-saved97 h3{margin:0 0 4px;font-size:1.06em;}
+.creator-start97 p,.creator-saved97 p{margin:0;color:var(--muted);}
+.creator-saved97,.creator97 .creator-finished106{margin-top:16px;}
+ .creator97 .creator-finished106>summary{cursor:pointer;}
 .creator-fields97{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;}
 .creator-fields97 label{max-width:100%;width:max-content;}
 .creator-fields97 input{width:28ch;max-width:100%;}
@@ -1939,21 +1946,17 @@ body.register58 #modal-root .modal.creator-dialog97{width:620px!important;max-wi
 .creator-actions97{display:flex;gap:12px;flex-wrap:wrap;margin-top:16px;}
 .creator-save97{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:14px;font-size:.8em;color:var(--muted);}
 .creator-error97{padding:10px;border:1px solid currentColor;margin-top:12px;font-size:.9em;}
-.creator-account97{color:var(--muted);font-size:.9em;margin-bottom:8px;}
 .creator-draft-row97{display:flex;justify-content:space-between;gap:16px;align-items:center;border-bottom:1px solid var(--line);padding:10px 0;}
 .creator-draft-row97>div{min-width:0;}
 .creator-draft-row97 strong,.creator-draft-row97 span{display:block;}
 .creator-draft-row97 span{font-size:.8em;color:var(--muted);}
-.creator-dialog97 .creator97 :is(label,strong,span,dd,dt,p){word-break:normal;overflow-wrap:normal;hyphens:none;}
-.creator97 .creator-draft-row97>div,.creator97 dd{overflow-x:auto;}
+.creator-dialog97 .creator97 :is(label,strong,span,dd,dt,p){word-break:normal;overflow-wrap:anywhere;hyphens:none;}
+.creator-dialog97 .creator97 :is(.creator-draft-row97 strong,.creator-draft-row97 span,dd){overflow-wrap:anywhere;}
 @media(max-width:520px){.creator-navigation97{gap:6px;}.creator-navigation97 .btn{padding:6px 5px;font-size:.8em;}.creator-navigation97 strong{font-size:.85em;}.creator-attributes97{grid-template-columns:repeat(2,minmax(0,1fr));}}
 body.register58 #modal-root .creator-fields97>label{width:100%!important;max-width:100%!important;min-width:0!important;}
 body.register58 #modal-root .creator-fields97 :is(input,textarea){max-width:100%!important;min-width:0!important;}
 @media(max-width:520px){
- .creator-navigation97{grid-template-columns:minmax(0,1fr) minmax(0,1fr);}
- .creator-navigation97>div{grid-column:1 / -1;grid-row:2;}
- .creator-navigation97>[data-creator-action97="back"]{grid-column:1;grid-row:1;justify-self:start;}
- .creator-navigation97>[data-creator-action97="forward"]{grid-column:2;grid-row:1;justify-self:end;}
+ .creator-navigation97{grid-template-columns:minmax(0,1fr);}
 }
 </style>
 <style id="creator-race-origins98">
@@ -2707,6 +2710,16 @@ dialog{background:var(--panel);border:1px solid var(--rule);box-shadow:0 20px 80
 .training-limit,.style-preview>p,.combat-advanced>summary,.combat-checks .check-field{font-size:.88em}
 .discord-preview{font-family:'Courier New',monospace;font-size:14px;line-height:1.55;letter-spacing:0}
 .discord-preview,.discord-preview:focus,.discord-preview:focus-visible{text-decoration:none}
+#dialog .discord-preview{min-width:0;max-width:100%;white-space:pre-wrap;overflow-wrap:anywhere;overflow-x:hidden}
+.discord-options .form-field{grid-template-columns:minmax(0,1fr)}
+#discord-message-buttons{display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
+.discord-message{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:start;gap:8px;min-width:0;border:1px solid var(--line);padding:8px 10px}
+.discord-message details{min-width:0;margin:0;padding:0;border:0}
+.discord-message summary{min-height:42px;line-height:1.45;overflow-wrap:anywhere}
+.discord-message summary span{display:block;padding-inline-start:16px;font-size:.88em}
+.discord-message>button{justify-self:end}
+.discord-message:has(details[open]){grid-template-columns:minmax(0,1fr)}
+#dialog .discord-message .discord-preview{min-height:150px;height:24dvh;margin-top:6px}
 .discord-options,.discord-preview-head,.discord-copy-status,.discord-message-buttons button,.discord-messages p{font-size:.85em}
 .notice.warning{margin:8px 24px;border-color:var(--muted);font-size:.9em}
 .form-error,.danger{border-color:var(--muted)}
@@ -3675,7 +3688,7 @@ html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia
  html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 :is(.creator-style-offer101,.creator-purchase104,.creator-ready106,.creator-finish-confirm106,.creator-background98,.creator-rule98) { border-color:var(--moon-silver,var(--line))!important; }
  html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 :is(.is-selected310,.selected,.check-option.selected,.creator-style-offer101:focus-within,.creator97 [aria-selected="true"]) { background:var(--theme-highlight312)!important; }
  html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 select option { background:var(--bg);color:var(--ink); }
- html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311 .creator97 :is(.creator-language-row103 strong,.creator-style-weapon101,.creator-draft-row97 strong) { white-space:nowrap!important;overflow:hidden;text-overflow:ellipsis;display:block; }
+ html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311 .creator97 :is(.creator-language-row103 strong,.creator-style-weapon101) { white-space:nowrap!important;overflow:hidden;text-overflow:ellipsis;display:block; }
  html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311 .creator97 :is(.creator-possession105,.creator-books105,.creator-prepared105) .btn { white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;min-width:0!important;max-width:100%!important;display:block!important; }
  html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311 :is(#merged-workspace,.creator97) li { white-space:nowrap;overflow:hidden;text-overflow:ellipsis; }
  html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311 .disabled-help313 { display:inline-flex;max-width:100%;min-width:0;position:relative;vertical-align:middle; }
@@ -3693,23 +3706,17 @@ html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia
 @media screen and (max-width:560px) {
  html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311 #modal-root .modal.creator-dialog97 { padding:10px!important;width:calc(100vw - 12px)!important;max-width:calc(100vw - 12px)!important;top:2vh!important;max-height:96vh!important;max-height:96dvh!important; }
  html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311 #modal-root .modal.creator-dialog97[data-creator-step313="draft"] { top:50%!important;width:calc(100vw - 24px)!important;max-height:84dvh!important; }
- html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311 .creator-navigation97 { grid-template-columns:auto minmax(0,1fr) auto!important;gap:5px; }
- html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311 .creator-navigation97>div { grid-column:2!important;grid-row:1!important; }
- html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311 .creator-navigation97>[data-creator-action97="forward"],html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311 .creator-navigation97>.disabled-help313:has([data-creator-action97="forward"]) { grid-column:3!important;grid-row:1!important; }
+ html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311 .creator-navigation97 { grid-template-columns:minmax(0,1fr)!important;gap:6px; }
 }
 @media print { .sepia-help-tooltip313 { display:none!important; } }
 
 </style>
 <style id="sepia-textfit-style314">
-/* Sepia 3.1.4 — complete, single-line text fitted by sepia-textfit-runtime314.
-   Widths below belong to the layout; the runtime changes font-size only.
-   Text-only clipping is cleared explicitly. Hidden UI, screen-reader text,
-   scroll containers, image masks, progress bars and icon internals are untouched. */
-
+/* Allow text to wrap within its layout slot. */
 html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 .sepia-fit314,
 html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 :is(#main,#merged-workspace,#modal-root,#dialog,#theme-dialog312,#icons-dialog313,#context-menu313) .sepia-fit314 {
-  white-space:nowrap!important;
-  overflow-wrap:normal!important;
+  white-space:normal!important;
+  overflow-wrap:anywhere!important;
   word-break:normal!important;
   hyphens:none!important;
   text-overflow:clip!important;
@@ -3728,28 +3735,27 @@ html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia
   pointer-events:none;
 }
 
-/* Authored line breaks remain intact in editable notes; no new wrapping. */
+/* Keep authored line breaks and wrap long lines in editable notes. */
 html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 textarea.sepia-fit314,
 html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 :is(#main,#merged-workspace,#modal-root,#dialog,#theme-dialog312,#icons-dialog313,#context-menu313) textarea.sepia-fit314 {
-  white-space:pre!important;
-  overflow-wrap:normal!important;
+  white-space:pre-wrap!important;
+  overflow-wrap:anywhere!important;
   word-break:normal!important;
 }
 
-/* A flow can contain several controls or blocks. Only its text stays on one
-   line; the existing layout may still move complete controls to another row. */
+/* Mixed text and controls share the width of their container. */
 html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 .sepia-flow314,
 html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 :is(#main,#merged-workspace,#modal-root,#dialog,#theme-dialog312,#icons-dialog313,#context-menu313) .sepia-flow314 {
-  white-space:nowrap!important;
-  overflow-wrap:normal!important;
+  white-space:normal!important;
+  overflow-wrap:anywhere!important;
   word-break:normal!important;
   hyphens:none!important;
 }
 
 /* These are the original text truncators, not generic layout containers. */
 html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 :is(.sheet13 .head-actions .sheet-person13,.creator-language-row103 strong,.creator-style-weapon101,.creator-draft-row97 strong,.creator-possession105 .btn,.creator-books105 .btn,.creator-prepared105 .btn,.creator97 li,#merged-workspace li,.group-label b,.inventory-table .name-button,.name-text313,.sheet-list13>*) {
-  white-space:nowrap!important;
-  overflow-wrap:normal!important;
+  white-space:normal!important;
+  overflow-wrap:anywhere!important;
   word-break:normal!important;
   text-overflow:clip!important;
   overflow:visible!important;
@@ -3759,8 +3765,8 @@ html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia
 html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #theme-dialog312 .theme-background312>span:last-child,
 html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #context-menu313 .context-title313,
 html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 .spell-help310 p {
-  white-space:nowrap!important;
-  overflow-wrap:normal!important;
+  white-space:normal!important;
+  overflow-wrap:anywhere!important;
   word-break:normal!important;
   text-overflow:clip!important;
   overflow:visible!important;
@@ -3784,8 +3790,8 @@ html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia
   min-width:0!important;
   max-width:none!important;
   padding:4px 3px!important;
-  white-space:nowrap!important;
-  overflow-wrap:normal!important;
+  white-space:normal!important;
+  overflow-wrap:anywhere!important;
   word-break:normal!important;
   text-overflow:clip!important;
 }
@@ -3839,7 +3845,7 @@ html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia
   max-width:100%!important;
   box-sizing:border-box!important;
   gap:8px!important;
-  white-space:nowrap!important;
+  white-space:normal!important;
 }
 html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 .creator97 .creator-shop-item104>span {min-width:0!important;max-width:100%!important;}
 html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 .creator97 .creator-shop-item104>span:last-child {text-align:right;}
@@ -3857,13 +3863,13 @@ html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia
 html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #merged-workspace .ledger-row310 {grid-template-columns:minmax(0,1fr) minmax(0,1.25fr)!important;}
 html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #merged-workspace .ledger-row310>* {min-width:0!important;max-width:100%!important;}
 html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 .creator97 .creator-review97>div:not(.creator-review-notes97) {display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:10px;}
-html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 .creator97 .creator-review97 :is(dt,dd) {min-width:0!important;max-width:100%!important;white-space:nowrap!important;overflow-wrap:normal!important;word-break:normal!important;}
+html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 .creator97 .creator-review97 :is(dt,dd) {min-width:0!important;max-width:100%!important;white-space:normal!important;overflow-wrap:anywhere!important;word-break:normal!important;}
 html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 :is(.compact-table310,.retainer-inventory-table36,.encumbrance-bands27) {width:100%!important;min-width:0!important;max-width:100%!important;table-layout:fixed!important;}
-html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 :is(.compact-table310,.retainer-inventory-table36,.encumbrance-bands27) :is(td,th) {min-width:0!important;white-space:nowrap!important;overflow-wrap:normal!important;word-break:normal!important;}
+html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 :is(.compact-table310,.retainer-inventory-table36,.encumbrance-bands27) :is(td,th) {min-width:0!important;white-space:normal!important;overflow-wrap:anywhere!important;word-break:normal!important;}
 
 /* Keep existing header/label blocks and their intentional line structure.
    Decorative heading rules are not allowed to consume a text-fitting slot. */
-html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #merged-workspace :is(.mw-group-toggle,.mw-section-title) {min-width:0!important;max-width:100%!important;white-space:nowrap!important;overflow-wrap:normal!important;word-break:normal!important;}
+html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #merged-workspace :is(.mw-group-toggle,.mw-section-title) {min-width:0!important;max-width:100%!important;white-space:normal!important;overflow-wrap:anywhere!important;word-break:normal!important;}
 html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #merged-workspace :is(.mw-group-toggle,.mw-section-title)::after {display:none!important;content:none!important;}
 html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 :is(.inventory-folder313,.group-label)::after {display:none!important;content:none!important;}
 html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #merged-character-header :is(.header-major310,.header-attributes310,.header-field310,.header-culture310) {min-width:0!important;max-width:100%!important;box-sizing:border-box!important;}
@@ -4179,6 +4185,13 @@ html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia
   <details class="header-menu" id="header-menu">
    <summary aria-label="More options" title="More options">⋯</summary>
    <div class="header-menu-panel">
+    <div class="more-creation-commands" role="group" aria-labelledby="more-creation-label">
+     <span id="more-creation-label">Create a sheet</span>
+     <button type="button" data-act="create-kind43" data-kind43="npc" data-more-command322 aria-haspopup="dialog">NPC</button>
+     <button type="button" data-act="create-kind43" data-kind43="monster" data-more-command322 aria-haspopup="dialog">Monster</button>
+     <button type="button" data-act="create-kind43" data-kind43="classed-npc" data-more-command322 aria-haspopup="dialog">NPC with classes</button>
+     <button type="button" data-act="create-kind43" data-kind43="classed-monster" data-more-command322 aria-haspopup="dialog">Monster with classes</button>
+    </div>
     <button type="button" data-action="backup">Import / Export ledger</button><button type="button" data-action="merge-history">Ledger history</button>
     <button type="button" data-action="display">Display</button>
     <button type="button" data-action="theme" id="theme-toggle">Light mode</button>
@@ -6597,8 +6610,11 @@ const CreatorFinish106=(()=>{
   v.applied={method,at:new Date().toISOString(),calendarStamp:calendarStamp(c)};v.form.confirmConversion=false;
   c.creator97.campaign106=normalize(v);
  }
- function role(s){return PlayerVaults49.profile(s)?.name===PlayerVaults49.DEFAULT?'npc':'pc';}
- function registrationStamp(s){return JSON.stringify([s.playerVaults49?.active,s.players,s.pack.settings,s.pack.classes,s.pack.races,s.characters.map(c=>[c.id,c.player,c.race,c.class,c.status,c.registered,c.retainer29,c.sepia?.kind])]);}
+ function role(s,c){
+  return ['classed-npc','classed-monster'].includes(c?.sepia?.creationRole)||
+   PlayerVaults49.profile(s)?.name===PlayerVaults49.DEFAULT?'npc':'pc';
+ }
+ function registrationStamp(s){return JSON.stringify([s.playerVaults49?.active,s.players,s.pack.settings,s.pack.classes,s.pack.races,s.characters.map(c=>[c.id,c.player,c.race,c.class,c.status,c.registered,c.retainer29,c.sepia?.kind,c.sepia?.creationRole])]);}
  function required(c,s){
   const rows=[];const add=(step,label,ok)=>rows.push({step,label,ok:!!ok});
   add('race','Supported race',CreatorChoices98.RACES.includes(c.race)&&!!s.pack.races[c.race]);
@@ -6618,7 +6634,7 @@ const CreatorFinish106=(()=>{
   return rows;
  }
  function preview(c,s,clearance=false){
-  const r=role(s);if(r==='npc')return {role:r,slot:'',before:null,after:null,error:''};
+  const r=role(s,c);if(r==='npc')return {role:r,slot:'',before:null,after:null,error:''};
   const t=copy(s),d=t.characters.find(x=>x.id===c.id);if(!d)return {role:r,error:'Character is not in this account.'};
   const slot=Rules.slot(c),p=Rules.player(t,c.player),before=p.points;
   try{Rules.register(d,t,clearance);return {role:r,slot,before,after:p.points,error:''};}
@@ -6630,10 +6646,10 @@ const CreatorFinish106=(()=>{
   check(c.player===PlayerVaults49.profile(s)?.name,'The draft belongs to another account.');
   check(!CompanySheets29.is(c)&&!SepiaRules.isMonster(c),'Use this flow for a classed character, not a linked retainer or monster.');
   const missing=required(c,s).filter(r=>!r.ok);check(!missing.length,'Complete: '+missing.map(x=>x.label).join(', ')+'.');
-  const r=role(s),at=new Date().toISOString();let before=null,after=null,slot='';
+  const r=role(s,c),at=new Date().toISOString();let before=null,after=null,slot='';
   if(r==='pc'){
    slot=Rules.slot(c);before=Rules.player(s,c.player).points;Rules.register(c,s,o.deathClearance===true);after=Rules.player(s,c.player).points;
-  }else{c.status='active';c.registered=false;Rules.log(c,'Finished classed NPC in the DM account. No Character Slot charged.');}
+  }else{c.status='active';c.registered=false;Rules.log(c,'Finished '+(c.sepia.creationRole==='classed-monster'?'a monster with classes':'an NPC with classes')+'. No Character Slot charged.');}
   c.creator97.completion106=completion({version:1,at,role:r,account:PlayerVaults49.profile(s).name,slot,pointsBefore:before,pointsAfter:after,deathClearance:r==='pc'&&o.deathClearance===true});
   return c;
  }
@@ -6882,6 +6898,8 @@ const SepiaRules=(()=>{
  function ensure(c){if(!c.sepia)c.sepia=defaults();return c.sepia;}
  function isMonster(c){return c.sepia?.kind==='monster';}
  function normalize(c,raw){const out=defaults();raw=raw&&typeof raw==='object'?raw:{};out.kind=raw.kind==='monster'?'monster':'character';
+  const roles=out.kind==='monster'?['npc','monster']:['classed-npc','classed-monster'];
+  if(roles.includes(raw.creationRole))out.creationRole=raw.creationRole;
   for(const [k,v]of Object.entries(out.monster)){if(typeof v==='string')out.monster[k]=String(raw.monster?.[k]??v).slice(0,20000);else if(Array.isArray(v))out.monster[k]=Array.isArray(raw.monster?.[k])?clone(raw.monster[k]).slice(-100):[];else out.monster[k]=isNum(raw.monster?.[k])?Number(raw.monster[k]):v;}
   out.monster.hdDice=raw.monster?.hdDice===null?null:Math.floor(limit(out.monster.hdDice,0,200));if(raw.monster?.ac===null)out.monster.ac=null;out.monster.hdBonus=Math.floor(limit(out.monster.hdBonus,-10000,10000));
   const a=raw.alignment||{};out.alignment={evolved:a.evolved===true,initial:Array.isArray(a.initial)?a.initial.filter(x=>ALIGNS.includes(x)):[],current:Array.isArray(a.current)?[...new Set(a.current.filter(x=>ALIGNS.includes(x)))].slice(0,2):[],history:Array.isArray(a.history)?clone(a.history).slice(-200):[],attempts:Array.isArray(a.attempts)?a.attempts.filter(x=>typeof x==='string').slice(-500):[]};
@@ -11299,7 +11317,7 @@ case 'pack-export':download('Sepia-Campaign-Rules.json',JSON.stringify(state.pac
 case 'pack-editor':modal('Edit / import rule-pack JSON',`<p class="small muted">Replace this data with a saved rule pack or edit its definitions. This changes profiles for all characters. Export a backup first.</p><label>Rule-pack JSON<textarea id="pack-json" maxlength="15000000">${esc(JSON.stringify(state.pack,null,2))}</textarea></label>`,btn('Validate and apply','pack-apply','primary'));return;
 case 'pack-apply':{const obj=R.safeParse(val('pack-json'));state.pack=R.normalizePack(obj.pack||obj);state=R.importState(state);close();toast('Rule pack validated and applied.');break;}
 case 'settings':{for(const [key,id]of [['cacheDelay','setting-cache'],['coinWeight','setting-coin'],['sundriesWeight','setting-sundries']]){const v=numval(id);R.assert(v!==null&&v>=0,'Settings must be nonnegative numbers.');state.pack.settings[key]=v;}break;}
-case 'new':newCharacterChoice43();return;
+case 'new':showCreatorOutline95();return;
 case 'open':state.active=id;view='build';power='auto';window.scrollTo(0,0);break;
 case 'duplicate':{CompanySheets29.duplicate(state,id);break;}
 case 'delete':{const x=state.characters.find(x=>x.id===id);confirmAction('Delete '+(x?.name||'this character')+'?', 'This removes the character and its death/retirement records from the Vault. Character Slots are not refunded. Export a backup first.',()=>{CompanySheets29.deleteSheet(state,id);});return;}
@@ -11318,7 +11336,7 @@ if(dirty){cargoAfterAdd27(c,inventoryBefore27);persist();render();showAcquisitio
 }
 document.addEventListener('click',async e=>{const b=e.target.closest('button[data-act]');if(!b||b.disabled)return;try{const shopping=view==='pack',y=window.scrollY;await action(b);if(shopping&&view==='pack'&&b.dataset.act!=='cargo-jump'){const html=document.documentElement,old=html.style.scrollBehavior;html.style.scrollBehavior='auto';window.scrollTo(0,y);html.style.scrollBehavior=old;}}catch(err){if(err.code==='CHANGE_REQUIRED')paymentError82(err);else sheetError13(err.message||String(err));console.warn('Sepia action:',err.message||err);}});
 function acceptField(el){const c=current(),path=el.dataset.field;let v=el.type==='checkbox'?el.checked:el.type==='number'?R.nullable(el.value):el.value;
- if(path==='sepia.kind'){R.assert(['character','monster'].includes(v),'Unknown sheet type.');R.assert(!c.registered,'Duplicate an active registered character before converting it to a DM monster.');}
+ if(path==='sepia.kind'){R.assert(['character','monster'].includes(v),'Unknown sheet type.');R.assert(!c.registered,'Duplicate an active registered character before converting it to a DM monster.');if(c.sepia.kind!==v)delete c.sepia.creationRole;}
  if(path==='sepia.monster.hdDice')R.assert(Number.isInteger(v)&&v>=0&&v<=200,'Monster hit dice must be 0–200 d6.');
  if(path==='sepia.monster.hdBonus')R.assert(Number.isInteger(v)&&Math.abs(v)<=10000,'Enter a whole HP bonus.');
  if(path==='mechanics.saveLevel')R.assert(v===null||Number.isInteger(v)&&v>=1&&v<=100,'Save level must be 1–100 or blank.');
@@ -11386,9 +11404,12 @@ document.addEventListener('change',e=>{const el=e.target;try{
 window.addEventListener('error',e=>{console.error(e.error);});
 /* Sepia 2.8 interface extensions — inserted inside the app closure. */
 const S28=R.SEP;
+const sheetCreationLabels43=Object.freeze({
+ npc:'NPC',monster:'Monster','classed-npc':'NPC with classes','classed-monster':'Monster with classes'
+});
 const bullets28=items=>`<ul class="ruling-list">${items.filter(Boolean).map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`;
-function sheetChoice28(c){return `<div class="sheet-choice28">${select('Sheet type','sepia.kind',opt('character','Adventurer',c.sepia.kind)+opt('monster','Monster · DM stat block',c.sepia.kind))}<span class="small muted">${S28.isMonster(c)?'Independent monster statistics; no player class slot or Character Slot cost.':'Character creation and campaign advancement.'}</span></div>`;}
-function className(c){return S28.isMonster(c)?'Monster':classNameLegacy28(c);}
+function sheetChoice28(c){return `<div class="sheet-choice28">${select('Sheet type','sepia.kind',opt('character',S28.isMonster(c)?'Adventurer':sheetCreationLabels43[c.sepia.creationRole]||'Adventurer',c.sepia.kind)+opt('monster',c.sepia.creationRole==='npc'?'NPC · DM stat block':'Monster · DM stat block',c.sepia.kind))}<span class="small muted">${S28.isMonster(c)?'Independent statistics with no player class or Character Slot cost.':'Character creation and campaign advancement.'}</span></div>`;}
+function className(c){return S28.isMonster(c)?(c.sepia.creationRole==='npc'?'NPC':'Monster'):classNameLegacy28(c);}
 function raceName(c){return S28.isMonster(c)?c.sepia.monster.species||'Unspecified creature':raceNameLegacy28(c);}
 function summary(c,showWarnings=true){if(!S28.isMonster(c))return summaryLegacy28(c,showWarnings);const m=c.sepia.monster;return card(c.name||m.species||'Unnamed monster',`<div class="stat-row"><div class="stat"><b>${num(c.hpCurrent)} / ${num(c.hpMax)}</b><span>Hit points</span></div><div class="stat"><b>${m.ac===null?esc(m.acText):num(m.ac)}</b><span>Descending AC</span></div><div class="stat monster-movement28"><b>${esc(m.move)}</b><span>Movement</span></div></div>${kv('Hit dice',m.hdDice===null?m.hdText:m.hdDice+'d6'+(m.hdBonus?sign(m.hdBonus):''))}${kv('Attacks',m.attack||'—')}${kv('Damage',m.damage||'—')}${kv('Alignment',m.alignment||B83.alignment(B83.find(m.catalogueEntry),B83.find(m.catalogueEntry)?.records.find(r=>r.id===m.catalogueRecord)).value)}`);}
 function rulePanel28(c){const r=S28.ruleItems(c,R,state);return card('Class and racial rulings',`<h4>${esc(raceName(c))}</h4>${bullets28(r.race)}<h4>${esc(className(c))}</h4>${bullets28(r.class)}${numericProfile(c)}${formButtons(btn('Manage definitions','go-definitions','ghost'))}`);}
@@ -12165,7 +12186,7 @@ function hpEditor77(c){
  return `<div class="hp-editor77" data-hp-owner77="${esc(c.id)}">`+
   `<div class="hp-values77" role="group" aria-label="Current and maximum hit points">${fieldGroup('Current','hpCurrent','hp-current77')}<span class="hp-slash77" aria-hidden="true">/</span>${fieldGroup('Maximum','hpMax','hp-maximum77')}</div>`+
   `<div class="hp-amount-row77">${inp('Amount','sheet-hp-amount13',amount,'number','min="1" max="100000" step="1"')}<div class="hp-amount-actions77">${btn('Damage','s13-damage','primary')}${btn('Heal','s13-heal','ghost')}</div></div>`+
-  `<div class="actions hp-footer77">${btn('Restore HP','hp-heal','ghost')}${btn('Roll Starting Hit Points',S28.isMonster(c)?'s28-monster-hp':'hp-roll','ghost',startingAllowed?'':'disabled title="Starting hit points cannot replace higher-level HP."')}</div></div>`;
+  `<div class="actions hp-footer77">${btn('Roll Starting Hit Points',S28.isMonster(c)?'s28-monster-hp':'hp-roll','ghost',startingAllowed?'':'disabled title="Starting hit points cannot replace higher-level HP."')}</div></div>`;
 }
 function refreshHPControls77(){
  const wrap=$('.hp-editor77');if(!wrap||wrap.dataset.hpOwner77!==current().id)return;
@@ -13241,13 +13262,22 @@ function attributeBasis83(r){
  if(r.refs?.length)return r.refs.map(ref=>(ref.code==='MM'?'Men & Magic':CharacterDetails30.BOOKS[ref.code]||ref.code)+', '+(ref.pages.length===1?'p. ':'pp. ')+ref.pages.join(', ')).join(' · ');
  return 'Campaign rule.';
 }
+const attributeEffects83={
+  str:['Fighting-Man experience adjustment, including the Elf Fighting-Man track.','Maximum grappling-hook throw height.'],
+  int:['Magic-User experience adjustment, including the Elf Magic-User track.','Additional languages and, where limited, additional weapon proficiencies.','Starting spell learning for Magic-Users and Elves.','Illusion Disbelief when used as the witness’s Intelligence.'],
+  wis:['Cleric experience adjustment.','Alignment and Worship checks, including Piety gained after a successful Worship check.','Charm Person resistance.','Illusion Pattern Creation and the number of patterns that can be retained.'],
+  con:['Hit points from new hit-die rolls, including starting hit points and level gains. Pixies use fixed hit points.'],
+  dex:['Missile attack rolls, including thrown weapons.','Generated thief skills that use Dexterity.','Illusion Control.'],
+  cha:['Lifetime allowance for unusual hirelings.','Retainer Loyalty and Obedience modifiers.','Starting reaction modifier for new recruitment and encounter records.','Eligibility for the Captivating Terror factor at Charisma 14 or higher.']
+};
 function abilityPanel30(c,id){
  const label=R.ABILITIES.find(([k])=>k===id)?.[1];R.assert(label,'Unknown attribute.');
  const rows=CharacterDetails30.attributeBenefits(c,state).filter(r=>r.ability===id),refs=[];
  for(const r of rows)for(const ref of r.refs||[])if(!refs.some(x=>x.code===ref.code&&String(x.pages)===String(ref.pages)))refs.push(ref);
- const results=rows.length?'<div class="attribute-results83">'+rows.map(r=>'<p class="attribute-rule83" data-attribute-rule83="'+esc(r.id)+'">'+esc(r.text)+(!r.refs?.length||r.id==='retainers'?'<small class="attribute-house83">Campaign</small>':'')+'</p>').join('')+'</div>':'<p class="attribute-empty83">'+(c.abilities[id]===null||c.abilities[id]===undefined?'Score not recorded.':'No listed bonus or penalty.')+'</p>';
+ const results=rows.length?'<div class="attribute-results83">'+rows.map(r=>'<p class="attribute-rule83" data-attribute-rule83="'+esc(r.id)+'">'+esc(r.text)+(!r.refs?.length||r.id==='retainers'?'<small class="attribute-house83">Campaign</small>':'')+'</p>').join('')+'</div>':c.abilities[id]==null?'':'<p class="attribute-empty83">No listed bonus or penalty.</p>';
  const notes=rows.length?'<details class="attribute-notes83"><summary>Details &amp; sources</summary>'+rows.map(r=>'<section class="attribute-detail30"><h4>'+esc(r.text)+'</h4>'+(r.details?'<p>'+esc(r.details).replace(/\n/g,'<br>')+'</p>':'')+'<small class="attribute-basis83">'+esc(attributeBasis83(r))+'</small></section>').join('')+(refs.length?referencePages30(refs):'')+'</details>':'';
- return '<div class="attribute-editor83" data-attribute-editor83="'+esc(id)+'">'+field(label,'abilities.'+id,c.abilities[id],'number','min="1" max="30"')+results+notes+'</div>';
+ const effects='<div class="attribute-effects83"><strong>Affects</strong><ul>'+attributeEffects83[id].map(effect=>'<li>'+esc(effect)+'</li>').join('')+'</ul></div>';
+ return '<div class="attribute-editor83" data-attribute-editor83="'+esc(id)+'">'+field(label,'abilities.'+id,c.abilities[id],'number','min="1" max="30"')+results+effects+notes+'</div>';
 }
 function refreshAttributeWording83(){
  const c=current(),rows=CharacterDetails30.attributeBenefits(c,state);
@@ -13265,7 +13295,9 @@ function refreshAttributeWording83(){
  const id=host.dataset.attributeEditor83;if(!R.ABILITIES.some(([k])=>k===id))return;
  const next=template40(abilityPanel30(c,id)).content.querySelector('.attribute-editor83');
  const oldResults=host.querySelector('.attribute-results83,.attribute-empty83'),newResults=next.querySelector('.attribute-results83,.attribute-empty83');
- if(oldResults?.outerHTML!==newResults?.outerHTML){if(oldResults)oldResults.replaceWith(newResults);else host.append(newResults);}
+ if(oldResults&&newResults){if(oldResults.outerHTML!==newResults.outerHTML)oldResults.replaceWith(newResults);}
+ else if(oldResults)oldResults.remove();
+ else if(newResults)host.querySelector('.attribute-effects83').before(newResults);
  const oldNotes=host.querySelector('.attribute-notes83'),newNotes=next.querySelector('.attribute-notes83');
  if(oldNotes&&newNotes){if(oldNotes.innerHTML!==newNotes.innerHTML)oldNotes.innerHTML=newNotes.innerHTML;}
  else if(oldNotes)oldNotes.remove();else if(newNotes)host.append(newNotes);
@@ -13845,48 +13877,30 @@ async function instantAction41(b){const a=b.dataset.act;
 document.addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(!b)return;const a=b.dataset.act;if(a.startsWith('i41-')||a==='n16-fill'||a==='n16-fill-all'){e.preventDefault();e.stopImmediatePropagation();instantAction41(b).catch(e=>{if($('.modal'))sheetError13(e.message||String(e));else toast(e.message||String(e));});}},true);
 document.addEventListener('change',e=>{if(e.target.id==='instant-leader41')refreshInstant41();});
 
-/* New sheet creation: a type choice precedes every generic New character action.
- * Existing records, company links and the Character Slot ledger are not edited.
- */
-let creationRequest43=null;
-function newCharacterChoice43(){
- const source=current();
- creationRequest43={sourceId:source.id,player:source.player||''};
- const full=state.characters.length>=200;
- modal('New character',
-  `<h3 class="creation-question43">Which type of character?</h3><div class="creation-options43">`+
-  btn('Monster or Non-Player Character (NPC)','create-kind43','primary',`data-kind43="monster" ${full?'disabled':''}`)+
-  btn('Player-Character or NPC with Classes','create-kind43','primary',`data-kind43="character" ${full?'disabled':''}`)+
-  btn('Character Creator','creator-outline95','ghost','aria-haspopup="dialog"')+
-  `</div>`+(full?notice('Vault limit: 200 sheets. Export and archive a sheet before creating another.','warn'):''),
-  btn('Cancel','close','ghost'));
- $('.modal').dataset.creation43='true';
-}
+/* More menu sheet shortcuts reuse the existing character and stat-block models. */
 function createCharacter43(button){
- // The chooser is consumed on commit. Replayed/double clicks create no extra sheet.
- if(!creationRequest43||!$('.modal[data-creation43]'))return;
- const kind=button.dataset.kind43,request=creationRequest43;
- R.assert(kind==='monster'||kind==='character','Choose Monster or Non-Player Character (NPC), or Player-Character or NPC with Classes.');
+ const kind=button.dataset.kind43;
+ R.assert(Object.hasOwn(sheetCreationLabels43,kind),'Choose a sheet type.');
+ if(kind==='classed-npc'||kind==='classed-monster')return showCreatorOutline95(kind);
  R.assert(state.characters.length<200,'Vault limit: 200 sheets. Export and archive a sheet first.');
- R.assert(!state.characters.length||state.characters.some(c=>c.id===request.sourceId),'The original sheet is no longer in the Vault. Reopen New character.');
- const next=R.fresh();
- next.sepia.kind=kind;
- next.player=kind==='monster'?'DM':request.player;
- if(kind==='monster')next.name='Unnamed monster / NPC';
- // Keep the existing new-draft defaults; there is no registration, equipment,
- // spell, ability, HP, personality or Loyalty generation in this workflow.
- creationRequest43=null;
+ const next=R.fresh(),before=R.copy(state);
+ next.sepia.kind='monster';
+ next.sepia.creationRole=kind;
+ next.player=P49.profile(state).name;
+ next.name=kind==='npc'?'Unnamed NPC':'Unnamed monster';
+ try{
+  state.characters.push(next);
+  state.active=next.id;
+  if(!persist())throw Error(storageError||'The new sheet could not be saved.');
+ }catch(error){state=before;throw error;}
  close();
- state.characters.push(next);
- state.active=next.id;
  sheetActive13=next.id;
- sheetTab13=kind==='monster'?'play':'character';
+ sheetTab13='play';
  view=sheetTab13;
  power='auto';
- persist();
  sheetRender13();
  window.scrollTo(0,0);
- sheetPanel13(kind==='monster'?'monster':'identity',kind==='monster'?'identity':'');
+ sheetPanel13('monster','identity');
 }
 const characterTitleBefore43=shCharacterTitle13;
 shCharacterTitle13=function(c){
@@ -14091,7 +14105,7 @@ function decorateDialog48(){const el=$('.modal');if(!el)return;
  normalizeModalClose79(el);
  // Keep the action host: existing source viewers append Back actions after opening.
  for(const actions of el.querySelectorAll(':scope > .actions'))actions.setAttribute('data-modal-footer78','');
- if(el.querySelector('[data-field]')){const note=document.createElement('small');note.className='folio48-save-mode';note.textContent='Character fields autosave · Save / Confirm actions are separate';if(!el.querySelector('.hp-editor77,.ac-editor79,.attack-form42,.item-rename89')&&!identityOpen46())tools.after(note);}
+ if(el.querySelector('[data-field]')){const note=document.createElement('small');note.className='folio48-save-mode';note.textContent='Character fields autosave · Save / Confirm actions are separate';if(!el.querySelector('.attribute-editor83,.hp-editor77,.ac-editor79,.attack-form42,.item-rename89')&&!identityOpen46())tools.after(note);}
  if(refocusExit78)exit78.focus({preventScroll:true});
  refreshArmor79(el);formatPressure48(el);
  if((sheetPanelState13?.kind==='monster'&&sheetPanelState13?.id==='identity')||sheetPanelState13?.kind==='appearance23')el.querySelectorAll('.clear-field32,[data-act="w32-field-clear"]').forEach(x=>x.remove());
@@ -14368,10 +14382,6 @@ const renderBefore49=sheetRender13;
 sheetRender13=function(update=true){if(!state.playerVaults49)state=P49.initialize(state);renderBefore49(update);playerBar49();cleanControls49(document);};
 const currentBefore49=current;
 current=function(){const c=currentBefore49();if(!state.characters.length&&state.playerVaults49)c.player=P49.profile(state).name;return c;};
-const newChoiceBefore49=newCharacterChoice43;
-newCharacterChoice43=function(){newChoiceBefore49();if(creationRequest43)creationRequest43.player=P49.profile(state).name;};
-const creationBefore49=createCharacter43;
-createCharacter43=function(button){const before=new Set(state.characters.map(c=>c.id));creationBefore49(button);for(const c of state.characters)if(!before.has(c.id))c.player=P49.profile(state).name;persist();sheetRender13(false);};
 const slotsBefore49=shSlots32;
 shSlots32=function(c){const p=P49.profile(state);return slotsBefore49({...c,player:p.name});};
 const persistBefore49=persist;
@@ -14379,7 +14389,7 @@ persist=function(){if(!state.playerVaults49)state=P49.initialize(state);return p
 function changeVault49(next){
  // A player change drops all detail history and uncommitted requests. No record
  // from the previous working state is available to ordinary search/hiring/linking.
- if($('.modal'))close();ThiefSession45.reset();moraleDraft18=null;for(const key of Object.keys(purchaseTargets32))delete purchaseTargets32[key];state=next;backFrames48=[];topFrame48=null;instantPending41=null;weaponDraft39=null;companyPending40=null;creationRequest43=null;importPayload=null;manualStyleDraft23=null;renameRequest44=null;lastAttack18=null;last='';attackDraft49=new Map();sheetPanelState13=null;sheetActive13=null;emptySheet46=null;sheetTab13='vault';view='vault';power='auto';search='';searchResults48=[];persist();sheetRender13(false);window.scrollTo(0,0);
+ if($('.modal'))close();ThiefSession45.reset();moraleDraft18=null;for(const key of Object.keys(purchaseTargets32))delete purchaseTargets32[key];state=next;backFrames48=[];topFrame48=null;instantPending41=null;weaponDraft39=null;companyPending40=null;importPayload=null;manualStyleDraft23=null;renameRequest44=null;lastAttack18=null;last='';attackDraft49=new Map();sheetPanelState13=null;sheetActive13=null;emptySheet46=null;sheetTab13='vault';view='vault';power='auto';search='';searchResults48=[];persist();sheetRender13(false);window.scrollTo(0,0);
 }
 function addPlayer49(){modal('Add player',inp('Player name','new-player-name49','','text','maxlength="200" autocomplete="off"')+'<p>The new player starts with an empty Vault. Existing players and their characters are unchanged.</p><p id="player-error49" role="alert"></p>',btn('Add player and open Vault','p49-save','primary')+btn('Cancel','close','ghost'));$('#new-player-name49').focus({preventScroll:true});}
 function playerBackups49(){return '<section class="player-backups49"><h3>Player Vault backups</h3><p>Company files include one company. A player Vault includes that player’s sheets and Character Slots. All-player backups include every player stored in this browser.</p>'+formButtons(btn('Export this player’s Vault','export','primary')+btn('Import into this player’s Vault','import','ghost')+btn('Export all player Vaults','p49-export-all','ghost')+btn('Import all player Vaults','p49-import-all','ghost'))+'</section>';}
@@ -14846,16 +14856,18 @@ const LoginFilesUI1 = (() => {
   const active = P49.profile(state);
   const choices = state.playerVaults49.profiles.map(p => opt(p.id, p.name, active.id)).join('') + opt(NEW_PLAYER, 'New local player…', active.id);
   modal('Login', '<form id="login-files-ui1-form">' +
-   choose('Player', 'login-files-ui1-player', choices) +
-   '<div id="login-files-ui1-new" hidden>' + inp('New player name', 'login-files-ui1-name', '', 'text', 'maxlength="200" autocomplete="off"') +
-   '<p class="small">A new player starts with an empty Vault. Existing players and their characters stay unchanged.</p></div>' +
-   '<p class="small">Player Vaults are saved in this browser. This is local player selection, not a password-protected or online account.</p>' +
+   '<div class="login-fields-ui1">' + choose('Player', 'login-files-ui1-player', choices) +
+   '<div id="login-files-ui1-new" hidden>' + inp('New player name', 'login-files-ui1-name', '', 'text', 'maxlength="200" autocomplete="off"') + '</div></div>' +
+   '<aside class="login-note-ui1" aria-label="About local Vaults"><strong>Stored in this browser</strong>' +
+   '<p class="small">Each player has a separate Vault.</p>' +
+   '<p id="login-files-ui1-new-note" class="small" hidden>New players start with an empty Vault.</p></aside>' +
    '<p id="login-files-ui1-error" class="danger" role="alert" hidden></p></form>',
    btn('Login', 'ui1-login-submit', 'primary', 'id="login-files-ui1-submit"') + btn('Cancel', 'close', 'ghost'));
   const selector = $('#login-files-ui1-player');
   function update() {
    const create = selector.value === NEW_PLAYER;
    $('#login-files-ui1-new').hidden = !create;
+   $('#login-files-ui1-new-note').hidden = !create;
    $('#login-files-ui1-name').disabled = !create;
    $('#login-files-ui1-name').required = create;
    $('#login-files-ui1-submit').textContent = create ? 'Create and login' : 'Login';
@@ -14940,7 +14952,11 @@ const LoginFilesUI1 = (() => {
    .files-ui1-sections p,#login-files-ui1-form p{font:13px/1.6 var(--ui);margin:12px 0}
    .files-ui1-sections .actions{align-items:stretch}
    .files-ui1-sections .actions>button{flex:1 1 210px;max-width:100%}
-   #login-files-ui1-error{margin-top:14px}
+   #login-files-ui1-form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:14px;align-items:start}
+   .login-fields-ui1,.login-note-ui1{min-width:0}
+   .login-note-ui1{padding:10px 12px;border:1px solid var(--line);background:var(--theme-soft312,var(--panel2));overflow-wrap:anywhere}
+   #login-files-ui1-form .login-note-ui1 p{margin:5px 0 0}
+   #login-files-ui1-error{grid-column:1/-1;margin:0}
    @media(max-width:600px){
     .sheet-title13.play-title43{flex-wrap:wrap}
     .sheet-title13.play-title43>div:first-child{flex-basis:100%}
@@ -17114,16 +17130,23 @@ shCharacterCore23=function(c){const t=template40(originCharacterCoreBefore96(c))
  * Race/class, identity/deity, attribute rolls and approved origins are connected.
  * Drafts and rolled transactions use the existing guarded writer. No registration.
  */
-let creatorSession97=null,creatorPending97=null,creatorTimer97=0,creatorSaving97=false;
+let creatorSession97=null,creatorPending97=null,creatorTimer97=0,creatorSaving97=false,creatorMode97='';
 const creatorHost97=()=>document.querySelector('[data-creator-host97]');
 const creatorProfile97=()=>P49.profile(state)?.id||'';
 // Creator mutations replace a whole character: protect all saved fields, not a selected list.
 // The general save timestamp may change during an otherwise identical save.
 const creatorStamp97=c=>JSON.stringify({...c,updated:undefined});
-const creatorButton97=(text,act,extra='')=>'<button type="button" class="btn ghost" data-creator-action97="'+act+'" '+extra+'>'+esc(text)+'</button>';
-function creatorNav97(title,index){return '<nav class="creator-navigation97" aria-label="Character Creator steps">'+
- creatorButton97('← Back','back',index>0?'':'disabled')+'<div><strong tabindex="-1" data-creator-title97>'+esc(title)+'</strong>'+
- (index>=0?'<span class="creator-progress97">'+(index+1)+' / '+CreatorDraft97.STEPS.length+'</span>':'')+'</div>'+creatorButton97('Forward →','forward',index>=0&&index<CreatorDraft97.STEPS.length-1?'':'disabled')+'</nav>';}
+const creatorButton97=(text,act,extra='')=>'<button type="button" class="btn '+(['new','forward'].includes(act)?'primary':'ghost')+'" data-creator-action97="'+act+'" '+extra+'>'+esc(text)+'</button>';
+const creatorClassedLabel97=c=>sheetCreationLabels43[c.sepia.creationRole]||'NPC with classes';
+function creatorNav97(title,index){
+ if(index<0)return '<h3 tabindex="-1" data-creator-title97>'+esc(title)+'</h3>';
+ const controls=creatorButton97('All drafts','drafts')+(index>0?creatorButton97('Back','back'):'')+
+  (index<CreatorDraft97.STEPS.length-1?creatorButton97('Continue','forward'):'');
+ return '<nav class="creator-navigation97" aria-label="Character Creator steps"><div>'+
+  '<span class="creator-progress97">Step '+(index+1)+' of '+CreatorDraft97.STEPS.length+'</span>'+
+  '<strong tabindex="-1" data-creator-title97>'+esc(title)+'</strong></div>'+
+  '<div class="creator-step-actions97">'+controls+'</div></nav>';
+}
 function creatorStatus97(message='Saved',error=''){
  const host=creatorHost97();if(!host)return;
  const out=host.querySelector('[data-creator-status97]');if(out)out.textContent=message;
@@ -17163,13 +17186,23 @@ function creatorShell97(body){return '<section class="creator97" data-creator-ho
  '<div class="creator-save97"><span role="status" aria-live="polite" data-creator-status97></span>'+creatorButton97('Retry saving','retry','hidden')+creatorButton97('Discard unsaved edits','discard-ask','hidden')+'</div>'+
  '<div data-creator-discard97 hidden><strong>Discard unsaved edits?</strong><div class="creator-actions97">'+creatorButton97('Discard','discard-confirm')+creatorButton97('Keep editing','discard-cancel')+'</div></div>'+
  '<p class="creator-error97" role="alert" data-creator-error97 hidden></p></section>';}
-function creatorManager97(){
- clearTimeout(creatorTimer97);creatorTimer97=0;creatorSession97=null;
- const drafts=state.characters.filter(CreatorDraft97.eligible);
- const rows=drafts.map(c=>'<div class="creator-draft-row97"><div><strong>'+esc(c.name||'Unnamed draft')+'</strong><span>'+esc(CreatorDraft97.TITLES[c.creator97.step])+'</span></div>'+
- creatorButton97('Resume','resume','data-creator-id97="'+esc(c.id)+'" aria-label="Resume '+esc(c.name||'unnamed draft')+'"')+'</div>').join('');
- creatorModal97(creatorShell97(creatorNav97('Saved drafts',-1)+'<div class="creator-account97">'+esc(P49.profile(state).name)+'</div><div class="creator-drafts97">'+rows+'</div>'+
- '<div class="creator-actions97">'+creatorButton97('New draft','new',state.characters.length>=200?'disabled':'')+'</div>'+creatorFinishedList106()+(state.characters.length>=200?'<p role="alert">Vault limit: 200 sheets.</p>':'')));
+function creatorManager97(mode=creatorMode97){
+ clearTimeout(creatorTimer97);creatorTimer97=0;creatorSession97=null;creatorMode97=mode;
+ const drafts=state.characters.filter(c=>CreatorDraft97.eligible(c)&&(!mode||c.sepia.creationRole===mode));
+ const rows=drafts.map(c=>{
+  const type=sheetCreationLabels43[c.sepia.creationRole];
+  const step=CreatorDraft97.TITLES[c.creator97.step];
+  return '<div class="creator-draft-row97"><div><strong>'+esc(c.name||'Unnamed draft')+'</strong><span>'+
+   esc(type?type+' · '+step:step)+'</span></div>'+
+   creatorButton97('Resume','resume','data-creator-id97="'+esc(c.id)+'" aria-label="Resume '+esc(c.name||'unnamed draft')+'"')+'</div>';
+ }).join('');
+ const full=state.characters.length>=200;
+ const title=mode?sheetCreationLabels43[mode]:'Start a character';
+ const start='<div class="creator-start97"><div><h3 tabindex="-1" data-creator-title97>'+esc(title)+'</h3>'+
+  '<p>Choose a race and class to begin.</p></div>'+creatorButton97('New draft','new',full?'disabled':'')+'</div>';
+ const saved='<section class="creator-saved97"><h3>Saved drafts</h3>'+
+  (rows?'<div class="creator-drafts97">'+rows+'</div>':'<p>No saved drafts.</p>')+'</section>';
+ creatorModal97(creatorShell97(start+saved+(!mode?creatorFinishedList106():'')+(full?'<p role="alert">Vault limit: 200 sheets.</p>':'')));
  creatorStatus97('');
 }
 function creatorOpen97(id){
@@ -17187,6 +17220,7 @@ function creatorNew97(){
  R.assert(state.characters.length<200,'Vault limit: 200 sheets.');
  if(!creatorPending97||creatorPending97.profile!==creatorProfile97()){
   const c=R.fresh();c.player=P49.profile(state).name;c.creator97=CreatorDraft97.fresh();
+  if(creatorMode97)c.sepia.creationRole=creatorMode97;
   creatorPending97={profile:creatorProfile97(),character:c};
  }
  const pending=creatorPending97,before=R.copy(state);
@@ -17195,7 +17229,7 @@ function creatorNew97(){
   state.characters.push(R.copy(pending.character));state.active=pending.character.id;
   if(!persist())throw Error(storageError||'The new draft could not be saved.');
  }catch(e){state=before;throw e;}
- const id=pending.character.id;creatorPending97=null;creationRequest43=null;creatorOpen97(id);
+ const id=pending.character.id;creatorPending97=null;creatorOpen97(id);
 }
 function creatorRender97(display=null){
  const saved=creatorOwnerForRender97(),c=display||saved,step=c.creator97.step,index=CreatorDraft97.STEPS.indexOf(step);
@@ -17242,8 +17276,11 @@ function creatorDirty97(){
  try{const c=creatorOwner97(),values=creatorValues97(creatorHost97(),c);return Object.keys(values).some(key=>JSON.stringify(values[key])!==JSON.stringify(c[key]));}
  catch{return true;}
 }
-// Keep the entry point used by the three-choice New Character menu.
-showCreatorOutline95=function(){if(creatorSession97&&!creatorSave97())return;creatorPending97=null;creatorManager97();};
+showCreatorOutline95=function(mode=''){
+ if(creatorSession97&&!creatorSave97())return;
+ creatorPending97=null;
+ creatorManager97(mode);
+};
 const creatorDecorateBefore97=decorateDialog48;
 decorateDialog48=function(){
  creatorDecorateBefore97();const host=creatorHost97();if(!host)return;
@@ -17290,6 +17327,7 @@ window.addEventListener('click',e=>{
   else if(a==='discard-cancel')host.querySelector('[data-creator-discard97]').hidden=true;
   else if(a==='discard-confirm'){creatorSession97=null;creatorPending97=null;creatorMutation98=null;creatorManager97();}
   else if(a==='new')creatorNew97();
+  else if(a==='drafts'){if(creatorSave97())creatorManager97();}
   else if(a==='resume')creatorOpen97(button.dataset.creatorId97);
   else if(a==='retry'){if(creatorMutation98)creatorCommitMutation98();else if(creatorSession97)creatorSave97();else if(creatorPending97)creatorNew97();else creatorStatus97('');}
   else if(a==='skills-select109'||a==='skills-clear109')creatorSelectSkills109(a==='skills-select109');
@@ -17407,7 +17445,9 @@ function creatorIdentityBody98(c){
  const customDeity=CreatorDetails102.normalize(c.creator97.details102).customFields.deity||!!c.deity&&!Origins96.DEITIES.includes(c.deity),alignments=R.alignmentOptions(c).map(a=>[a,a]);
  const deities=c.class==='cleric'?[['Aldrua','Aldrua']]:[['','—'],...Origins96.DEITIES.map(a=>[a,a])];
  return '<div class="creator-actions97 creator-screen-roll313">'+creatorButton97('Reroll this screen','identity-all313','title="Generate new names, culture, eligible alignment and deity. Custom choices, gender and notes are kept."')+'</div><p class="creator-rule98">Reroll generates names and listed identity choices. Custom choices, gender and your notes stay as entered.</p>'+
- '<div class="creator-fields97">'+creatorNameFields102(c)+creatorCustomField313('Culture','culture','culture',[['','Choose culture'],...D.cultures.filter(Boolean).map(v=>[v,v])],c.culture,c)+
+ '<div class="creator-fields97">'+creatorNameFields102(c)+
+  (c.sepia.creationRole==='classed-monster'?creatorInput98('Creature species (optional)','creature-species',c.sepia.monster.species,200):'')+
+  creatorCustomField313('Culture','culture','culture',[['','Choose culture'],...D.cultures.filter(Boolean).map(v=>[v,v])],c.culture,c)+
  (c.race==='elf'?creatorInput98('Elven house','house98',c.x.house):'')+
  creatorSelect98('Starting alignment','alignment98',alignments,R.alignmentText(c),alignments.length===1?'disabled title="The character’s race or class fixes the starting alignment."':'')+
  '<p class="creator-rule98">Choose one starting allegiance, not a paired alignment: Law, Neutrality, Chaos, Good, Evil or Unaligned. Race may restrict the choice. Clerics of Aldrua alone begin Law AND Good. Later deeds and level advancement may change alignment.</p>'+
@@ -17467,6 +17507,7 @@ function creatorValues98(host,c){
  }else if(step==='class')CreatorChoices98.changeProfile(t,state,t.race,text('class',80));
  else if(step==='identity'){
   creatorNameValues102(host,t,text);t.notes=text('notes');t.culture=text('culture',200);if(t.race==='elf')t.x.house=text('house98',200);
+  if(t.sepia.creationRole==='classed-monster')t.sepia.monster.species=text('creature-species',200);
   const alignment=text('alignment98',100);R.assert(R.alignmentOptions(t).includes(alignment),'Choose an eligible starting alignment.');t.x.alignment=alignment;
   const choice=text('deityChoice98',200),custom=!!host.querySelector('[data-custom-choice313="deity"]')?.checked;
   R.assert(custom||!choice||Origins96.DEITIES.includes(choice),'Choose a listed deity or enable Custom.');
@@ -18229,12 +18270,12 @@ function creatorFinishRows106(c){
 }
 function creatorFinishBody106(c){
  const completed=c.creator97.completion106;
- if(completed)return '<dl class="creator-review97"><div><dt>Completion</dt><dd>Pending save</dd></div><div><dt>Role</dt><dd>'+esc(completed.role==='pc'?'Player character':'Classed NPC')+'</dd></div></dl>';
+ if(completed)return '<dl class="creator-review97"><div><dt>Completion</dt><dd>Pending save</dd></div><div><dt>Role</dt><dd>'+esc(completed.role==='pc'?'Player character':creatorClassedLabel97(c))+'</dd></div></dl>';
  const pre=CreatorFinish106.preview(c,state),hasDeath=pre.role==='pc'&&state.characters.some(x=>!CompanySheets29.is(x)&&x.player===c.player&&x.status==='dead'&&(x.race===c.race||R.slot(x)===R.slot(c)));
  const row=(k,v)=>'<div><dt>'+esc(k)+'</dt><dd>'+esc(v??'—')+'</dd></div>';
- return creatorFinishRows106(c)+'<dl class="creator-review97">'+row('Character role',pre.role==='pc'?'Player character':'Classed NPC · DM account')+row('Campaign date',c.sepia.calendar.active?S28.dateLabel(c.sepia.calendar):'—')+row('Time',c.sepia.calendar.active?S28.clockLabel(c.sepia.calendar):'—')+row('Starting location',c.location||'—')+(pre.role==='pc'?row('Class slot',state.pack.classes[pre.slot]?.name||pre.slot)+row('Slot balance',pre.before):row('Character Slot charge','None'))+row('Age adjustments',creatorAgeSummary108(c))+'</dl>'+
+ return creatorFinishRows106(c)+'<dl class="creator-review97">'+row('Character role',pre.role==='pc'?'Player character':creatorClassedLabel97(c))+row('Campaign date',c.sepia.calendar.active?S28.dateLabel(c.sepia.calendar):'—')+row('Time',c.sepia.calendar.active?S28.clockLabel(c.sepia.calendar):'—')+row('Starting location',c.location||'—')+(pre.role==='pc'?row('Class slot',state.pack.classes[pre.slot]?.name||pre.slot)+row('Slot balance',pre.before):row('Character Slot charge','None'))+row('Age adjustments',creatorAgeSummary108(c))+'</dl>'+
  '<div class="creator-actions97">'+creatorButton97(pre.role==='pc'?'Register character':'Finish NPC','finish-ask106')+'</div>'+
- '<section data-finish-confirm106 hidden class="creator-finish-confirm106"><h4>'+esc(pre.role==='pc'?'Confirm registration':'Confirm classed NPC')+'</h4>'+
+ '<section data-finish-confirm106 hidden class="creator-finish-confirm106"><h4>'+esc(pre.role==='pc'?'Confirm registration':'Confirm '+creatorClassedLabel97(c).toLowerCase())+'</h4>'+
  '<label class="check"><input type="checkbox" data-finish-reviewed106>Creation and party requirements reviewed</label>'+
  (hasDeath?'<label class="check"><input type="checkbox" data-finish-clearance106>DM confirms the 20-hex / two-month death restriction is cleared</label>':'')+
  (pre.role==='pc'?'<dl class="creator-review97">'+row('Slot balance after registration',CreatorFinish106.preview(c,state,true).after)+row('Minimum balance',state.pack.settings.lifeFloor??1)+'</dl>':'')+
@@ -18252,12 +18293,12 @@ function creatorCompletionView106(id){
  clearTimeout(creatorTimer97);creatorTimer97=0;creatorSession97=null;creatorPending97=null;
  const c=state.characters.find(x=>x.id===id);R.assert(c?.creator97?.completion106,'Completed character not found.');const f=c.creator97.completion106;
  const row=(k,v)=>'<div><dt>'+esc(k)+'</dt><dd>'+esc(v??'—')+'</dd></div>';
- creatorModal97(creatorShell97(creatorNav97('Character saved',-1)+'<dl class="creator-review97">'+row('Name',c.name)+row('Account',P49.profile(state).name)+row('Completion role',f.role==='pc'?'Player character':'Classed NPC')+row('Recorded account',f.account)+row('Status',c.status)+row('Registration',c.registered?'Registered':'No player registration')+row('Recorded slot balance',f.pointsAfter)+row('Date',c.gameDate)+row('Location',c.location)+'</dl><div class="creator-actions97">'+creatorButton97('Open character sheet','finish-open106','data-creator-id97="'+esc(c.id)+'"')+creatorButton97('Export character','finish-export106','data-creator-id97="'+esc(c.id)+'"')+'</div>'));
+ creatorModal97(creatorShell97(creatorNav97('Character saved',-1)+'<dl class="creator-review97">'+row('Name',c.name)+row('Account',P49.profile(state).name)+row('Completion role',f.role==='pc'?'Player character':creatorClassedLabel97(c))+row('Recorded account',f.account)+row('Status',c.status)+row('Registration',c.registered?'Registered':'No player registration')+row('Recorded slot balance',f.pointsAfter)+row('Date',c.gameDate)+row('Location',c.location)+'</dl><div class="creator-actions97">'+creatorButton97('Open character sheet','finish-open106','data-creator-id97="'+esc(c.id)+'"')+creatorButton97('Export character','finish-export106','data-creator-id97="'+esc(c.id)+'"')+'</div>'));
  creatorStatus97('Saved');
 }
 function creatorFinishedList106(){
  const list=state.characters.filter(c=>c.creator97?.completion106);if(!list.length)return '';
- return '<section class="creator-finished106"><h4>Completion records</h4>'+list.map(c=>'<div class="creator-draft-row97"><strong>'+esc(c.name||'Unnamed character')+'</strong>'+creatorButton97('Open','finish-view106','data-creator-id97="'+esc(c.id)+'"')+'</div>').join('')+'</section>';
+ return '<details class="creator-finished106"><summary>Completed characters</summary>'+list.map(c=>'<div class="creator-draft-row97"><strong>'+esc(c.name||'Unnamed character')+'</strong>'+creatorButton97('Open','finish-view106','data-creator-id97="'+esc(c.id)+'"')+'</div>').join('')+'</details>';
 }
 /* SEPIA_CREATOR_FINISH106_UI_END */
 
@@ -20056,7 +20097,8 @@ persist();render();
 })(typeof globalThis !== 'undefined' ? globalThis : window, function (root) {
   'use strict';
 
-  const MAX_CHUNK_LENGTH = 1900;
+  const MAX_CHUNK_LENGTH = 2000;
+  const NITRO_CHUNK_LENGTH = 4000;
   const LINE_WIDTH = 64;
   const DENOMS = ['pp', 'gp', 'ep', 'sp', 'cp'];
   const RATES = { cp: 1, sp: 5, ep: 25, gp: 50, pp: 250 };
@@ -20231,17 +20273,17 @@ persist();render();
     return bodies;
   }
 
-  function numberedChunks(blocks) {
-    let limit = MAX_CHUNK_LENGTH - 50;
+  function numberedChunks(blocks, messageLimit) {
+    const heading = (part, count) => '# Inventory · ' + part + '/' + count + ' #\n';
+    let limit = messageLimit - fenced(heading(1, 1)).length;
     let bodies = chunkBodies(blocks, limit);
     for (;;) {
-      const overhead = fenced('# Inventory · ' + bodies.length + '/' + bodies.length + ' #\n').length;
-      const allowed = MAX_CHUNK_LENGTH - overhead;
+      const allowed = messageLimit - fenced(heading(bodies.length, bodies.length)).length;
       if (limit <= allowed) break;
       limit = allowed;
       bodies = chunkBodies(blocks, limit);
     }
-    return bodies.map((body, index) => fenced('# Inventory · ' + (index + 1) + '/' + bodies.length + ' #\n' + body));
+    return bodies.map((body, index) => fenced(heading(index + 1, bodies.length) + body));
   }
 
   function combatEngines() {
@@ -20535,10 +20577,12 @@ persist();render();
     // Put reference prose after the usable inventory and load summary.
     if (includeFeatures) featureBlocks(model, sheet);
     const text = fenced(sheet.blocks.map(block => block.lines.join('\n')).join('\n\n'));
-    return { text, chunks: numberedChunks(sheet.blocks) };
+    const messageLimit = options.messageLimit === NITRO_CHUNK_LENGTH ? NITRO_CHUNK_LENGTH : MAX_CHUNK_LENGTH;
+    const chunks = text.length <= messageLimit ? [text] : numberedChunks(sheet.blocks, messageLimit);
+    return { text, chunks, messageLimit };
   }
 
-  return Object.freeze({ build, MAX_CHUNK_LENGTH });
+  return Object.freeze({ build, MAX_CHUNK_LENGTH, NITRO_CHUNK_LENGTH });
 });
 </script>
 <script>(function (root) {
@@ -20826,7 +20870,21 @@ function mergeHeader(){
  header.innerHTML='<button type="button" data-act="s13-entry" data-sheet-kind13="identity">'+esc(SM.className())+' · '+esc(c.culture||'Culture / Group')+'</button><div class="merged-vitals">'+['str','int','wis','dex','con','cha'].map(k=>'<button type="button" data-act="s13-entry" data-sheet-kind13="ability" data-sheet-id13="'+k+'">'+k.toUpperCase()+' <b>'+esc(c.abilities[k]??'—')+'</b></button>').join('')+'<button type="button" data-act="s13-entry" data-sheet-kind13="hp">HP <b>'+esc(c.hpCurrent??'—')+' / '+esc(c.hpMax??'—')+'</b></button><button type="button" data-merged-focus="armor-card">AC <b>'+esc(document.getElementById('armor-class-value').textContent)+'</b></button></div>';
  const enc=document.getElementById('encumbrance-body'),encButton=document.querySelector('[data-target="encumbrance-body"]');enc.hidden=!!model.state.settings.encumbranceCollapsed;if(encButton){encButton.setAttribute('aria-expanded',String(!enc.hidden));encButton.textContent=enc.hidden?'▸':'▾';}
  const purse=document.getElementById('purse-body');purse.insertAdjacentHTML('afterbegin','<p class="small muted">Personal spendable funds below. Totals include entrusted coins; entrusted stacks retain their owner in Equipment.</p>');
- const hasCharacter=SM.state().characters.some(x=>x.id===c.id);document.getElementById('character-name').disabled=!hasCharacter;document.getElementById('main').inert=!hasCharacter;let empty=document.getElementById('merged-empty-vault');if(!empty){empty=document.createElement('div');empty.id='merged-empty-vault';empty.className='notice';document.getElementById('main').before(empty);}empty.hidden=hasCharacter;empty.textContent='This player Vault has no saved character. Use Character Creator or Vault / Accounts to import one.';
+ const hasCharacter=SM.state().characters.some(x=>x.id===c.id);
+ const main=document.getElementById('main');
+ document.getElementById('character-name').disabled=!hasCharacter;
+ main.inert=!hasCharacter;
+ let empty=document.getElementById('merged-empty-vault');
+ if(!empty){
+  empty=document.createElement('div');
+  empty.id='merged-empty-vault';
+  empty.className='notice';
+  empty.innerHTML='<strong>No saved characters</strong><div class="empty-vault-actions">'+
+   '<button type="button" class="btn primary" data-act="new" aria-haspopup="dialog">Create character</button>'+
+   '<button type="button" class="btn ghost" data-act="f40-import-company">Import character</button></div>';
+  main.before(empty);
+ }
+ empty.hidden=hasCharacter;
  if(!window.SepiaLedgerUI)return;
  const records=window.SepiaLedgerUI.records();
  if(!window.SepiaLedgerUI)records.splice(2,0,{id:'armor',title:'AC',group:'Stats',node:document.getElementById('armor-card')},{id:'attack-matrix',title:'Attack Matrix',group:'Stats',node:document.getElementById('combat-card')});
@@ -21404,47 +21462,78 @@ function safeName(){return (model.state.name.trim()||'Character').replace(/[^a-z
 function exportBackup(){downloadFile('Sepia-Inventory-'+safeName()+'.json',JSON.stringify(model.snapshot(),null,2));toast('Inventory backup downloaded.');}
 function openDiscord(){
  let exported=null,copyRequest=0;
- function showPreview(text,label){
-  const preview=$('discord-preview');
-  preview.value=text;
-  try{preview.setSelectionRange(0,0);}catch(e){/* Keep the document readable if selection APIs are unavailable. */}
-  preview.scrollTop=0;preview.scrollLeft=0;
-  $('discord-preview-label').textContent=label;
-  $('discord-show-full').hidden=label==='Complete document';
- }
+ const {MAX_CHUNK_LENGTH,NITRO_CHUNK_LENGTH}=SepiaDiscord;
+ const limitOptions='<option value="'+MAX_CHUNK_LENGTH+'">Free · '+fmt(MAX_CHUNK_LENGTH,0)+' characters</option>'+
+  '<option value="'+NITRO_CHUNK_LENGTH+'">Nitro · '+fmt(NITRO_CHUNK_LENGTH,0)+' characters</option>';
  function refreshExport(){
   copyRequest+=1;
-  exported=SepiaDiscord.build(model,{unit:model.state.settings.weightUnit,scope:$('discord-scope').value,includeNotes:$('discord-notes').checked,includeBands:true});
-  showPreview(exported.text,'Complete document');
-  $('discord-info').textContent=fmt(exported.text.length,0)+' characters · '+exported.chunks.length+' Discord message'+(exported.chunks.length===1?'':'s');
+  exported=SepiaDiscord.build(model,{
+   unit:model.state.settings.weightUnit,
+   scope:$('discord-scope').value,
+   includeNotes:$('discord-notes').checked,
+   includeBands:true,
+   messageLimit:Number($('discord-limit').value)
+  });
+  const preview=$('discord-preview');
+  preview.value=exported.text;
+  preview.scrollTop=0;
+  $('discord-info').textContent=fmt(exported.text.length,0)+' characters · '+exported.chunks.length+
+   ' Discord message'+(exported.chunks.length===1?'':'s')+' · '+fmt(exported.messageLimit,0)+' per message';
   $('discord-copy-status').textContent='';
-  $('discord-messages').hidden=exported.chunks.length<=1;
-  $('discord-message-buttons').innerHTML=exported.chunks.map((chunk,index)=>'<button type="button" data-action="discord-copy-part" data-part="'+index+'" aria-label="Copy message '+(index+1)+' of '+exported.chunks.length+' ('+chunk.length+' characters)">Copy message '+(index+1)+' / '+exported.chunks.length+'</button>').join('');
+  const split=exported.chunks.length>1;
+  $('discord-messages').hidden=!split;
+  const messages=$('discord-message-buttons');
+  messages.innerHTML=split?exported.chunks.map((chunk,index)=>{
+   const label='Message '+(index+1)+' of '+exported.chunks.length;
+   return '<div class="discord-message"><details><summary>'+label+
+    ' <span class="muted">'+fmt(chunk.length,0)+' characters</span></summary>'+
+    '<textarea id="discord-message-'+index+'" class="discord-preview" readonly spellcheck="false" wrap="soft" aria-label="'+label+'"></textarea></details>'+
+    '<button type="button" data-action="discord-copy-part" data-part="'+index+'" aria-label="Copy '+label.toLowerCase()+'">Copy</button></div>';
+  }).join(''):'';
+  if(split)exported.chunks.forEach((chunk,index)=>{$('discord-message-'+index).value=chunk;});
  }
- async function copyText(text,label,button){
-  const request=++copyRequest;
-  showPreview(text,label);
-  const preview=$('discord-preview'),status=$('discord-copy-status');
+ async function copyText(text,label,preview,button){
+  const request=++copyRequest,status=$('discord-copy-status');
   let copied=false,selected=false;
-  try{if(window.navigator?.clipboard?.writeText){await window.navigator.clipboard.writeText(text);copied=true;}}catch(e){/* Local files and restricted browsers use the selectable preview below. */}
-  if(request!==copyRequest||!preview.isConnected)return;
-  if(!copied&&preview.isConnected){
+  try{if(window.navigator?.clipboard?.writeText){await window.navigator.clipboard.writeText(text);copied=true;}}catch(e){/* Local files may need a selectable copy target. */}
+  if(request!==copyRequest||!preview.isConnected||!status.isConnected)return;
+  if(!copied){
+   const details=preview.closest('details'),wasOpen=details?.open;
+   if(details)details.open=true;
    preview.focus({preventScroll:true});
-   try{preview.select();preview.setSelectionRange(0,text.length);selected=true;}catch(e){/* Keep the text visible if this browser does not expose selection APIs. */}
+   try{preview.select();preview.setSelectionRange(0,text.length);selected=true;}catch(e){/* Leave the text visible for manual selection. */}
    try{copied=selected&&typeof document.execCommand==='function'&&document.execCommand('copy')===true;}catch(e){copied=false;}
+   if(copied&&details&&!wasOpen){
+    details.open=false;
+    button.focus({preventScroll:true});
+   }
   }
-  if(!status.isConnected)return;
-  status.textContent=copied?label+' copied. Paste it into Discord.':selected?'Text selected. Press Ctrl+C or ⌘C, or use your device’s Copy command.':'Select the preview text and use your device’s Copy command.';
-  if(copied&&button?.dataset.part!=null&&button.isConnected)button.textContent='✓ Copied '+(Number(button.dataset.part)+1)+' / '+exported.chunks.length;
+  status.textContent=copied?label+' copied. Paste it into Discord.':selected?'Text selected. Press Ctrl+C or ⌘C, or use your device’s Copy command.':'Select the text and use your device’s Copy command.';
+  if(copied&&button?.dataset.part!=null&&button.isConnected)button.textContent='Copied';
  }
- openModal('Discord export','<p class="dialog-intro">Copy your character sheet, gear and features to Discord.</p><div class="discord-options">'+field('Include','discord-scope',select('discord-scope','<option value="all">All possessions</option><option value="carried">Carried by character only</option>'))+'<label class="check-field"><input id="discord-notes" type="checkbox" checked> Include item notes</label></div><div class="discord-preview-head"><label id="discord-preview-label" for="discord-preview">Complete document</label><span id="discord-info"></span></div><textarea id="discord-preview" class="discord-preview" readonly spellcheck="false" aria-describedby="discord-info" data-focus></textarea><p id="discord-copy-status" class="discord-copy-status" role="status" aria-live="polite"></p><div class="toolbar discord-export-actions"><button type="button" class="primary" data-action="discord-copy-full">Copy complete document</button><button type="button" data-action="discord-download">Download .txt</button><button type="button" id="discord-show-full" data-action="discord-show-full" hidden>Show complete document</button></div><section id="discord-messages" class="discord-messages" hidden><h3>Copy as separate Discord messages</h3><p class="small muted">For a long inventory, copy the numbered messages in order. Each part includes its own code block and stays within 1,900 characters, including its heading and formatting. Paste the whole part as copied.</p><div id="discord-message-buttons" class="discord-message-buttons"></div></section>'+errorBox()+'<div class="dialog-actions"><button type="button" data-action="close">Close</button></div>',{
-  wide:true,change(e){if(['discord-scope','discord-notes'].includes(e.target.id))refreshExport();},actions:{
-   'discord-copy-full':b=>copyText(exported.text,'Complete document',b),
-   'discord-copy-part':b=>{const index=Number(b.dataset.part);return copyText(exported.chunks[index],'Message '+(index+1)+' / '+exported.chunks.length,b);},
-   'discord-download':()=>{downloadFile('Sepia-Inventory-'+safeName()+'-Discord.txt',exported.text,'text/plain;charset=utf-8');$('discord-copy-status').textContent='Discord document downloaded.';},
-   'discord-show-full':()=>{showPreview(exported.text,'Complete document');$('discord-copy-status').textContent='';}
-  }
- });
+ openModal('Discord export',
+  '<p class="dialog-intro">Copy your character sheet, gear and features to Discord. Free and Nitro Basic allow 2,000 characters per message. Nitro allows 4,000.</p>'+
+  '<div class="discord-options">'+field('Include','discord-scope',select('discord-scope','<option value="all">All possessions</option><option value="carried">Carried by character only</option>'))+
+  field('Discord plan','discord-limit',select('discord-limit',limitOptions))+
+  '<label class="check-field"><input id="discord-notes" type="checkbox" checked> Include item notes</label></div>'+
+  '<div class="discord-preview-head"><label for="discord-preview">Complete document</label><span id="discord-info" aria-live="polite"></span></div>'+
+  '<textarea id="discord-preview" class="discord-preview" readonly spellcheck="false" wrap="soft" aria-describedby="discord-info" data-focus></textarea>'+
+  '<p id="discord-copy-status" class="discord-copy-status" role="status" aria-live="polite"></p>'+
+  '<div class="toolbar discord-export-actions"><button type="button" class="primary" data-action="discord-copy-full">Copy complete document</button>'+
+  '<button type="button" data-action="discord-download">Download .txt</button></div>'+
+  '<section id="discord-messages" class="discord-messages" hidden><h3>Copy as separate Discord messages</h3>'+
+  '<p class="small muted">Copy these messages in order. Each one includes its own code block.</p>'+
+  '<div id="discord-message-buttons" class="discord-message-buttons"></div></section>'+
+  errorBox()+'<div class="dialog-actions"><button type="button" data-action="close">Close</button></div>',{
+   wide:true,change(e){if(['discord-scope','discord-notes','discord-limit'].includes(e.target.id))refreshExport();},actions:{
+    'discord-copy-full':b=>copyText(exported.text,'Complete document',$('discord-preview'),b),
+    'discord-copy-part':b=>{
+     const index=Number(b.dataset.part);
+     return copyText(exported.chunks[index],'Message '+(index+1)+' of '+exported.chunks.length,$('discord-message-'+index),b);
+    },
+    'discord-download':()=>{downloadFile('Sepia-Inventory-'+safeName()+'-Discord.txt',exported.text,'text/plain;charset=utf-8');$('discord-copy-status').textContent='Discord document downloaded.';}
+   }
+  });
  refreshExport();
 }
 function openBackup(){
@@ -22120,6 +22209,7 @@ const paths={
  food:'M4 10h16v11H4V10Zm1 0C0 1 9-1 12 5c4-6 12-2 7 5M8 13v5m8-5v5',
  potion:'M9 2h6v3h-1v4l6 9c1 2-1 4-3 4H7c-2 0-4-2-3-4l6-9V5H9V2Zm-2 13h10',
  scroll:'M5 3h13c5 0 5 6 0 6H7v10c0 4-5 4-5 0V7c0-2 1-4 3-4Zm2 0c3 0 3 6 0 6M7 21h12c4 0 4-6 0-6H7m3-4h6',
+ discord:'M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z',
  book:'M4 2h15v20H4c-3 0-3-5 0-5h15M5 2v15m3-11h8m-8 4h8',
  horse:'M4 20V9l4-3 1-4 6 3 5 5-2 3-5-2v9M6 20h12M10 6h1',
  cart:'M2 5h3l3 12h11l3-10H6M10 21h1m6 0h1M8 17l-1 2h13',
@@ -22193,6 +22283,7 @@ function semantic(key,label=''){
 function markup(key,label=''){
  const spec=semantic(key,label),custom=pref.custom[key]||pref.custom[spec.fallback];
  if(custom)return '<img alt="" src="'+custom+'" decoding="async">';
+ if(spec.shape==='discord')return '<svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="'+paths.discord+'"/></svg>';
  if(pref.style==='pixel'){const cells=pixels[spec.shape]||pixels.bag;return '<svg viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true">'+cells.map((r,y)=>[...r].map((c,x)=>c==='0'?'':'<rect x="'+x+'" y="'+y+'" width="1" height="1" fill="currentColor"'+(c==='2'?' opacity=".32"':'')+'/>').join('')).join('')+'</svg>';}
  return '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="'+(paths[spec.shape]||paths.bag)+'"/></svg>';
 }
@@ -22230,7 +22321,7 @@ function decorate(){
  for(const el of document.querySelectorAll('[data-icon-key313]'))setIcon(el,el.dataset.iconKey313,el.dataset.iconLabel313||'');
  for(const el of document.querySelectorAll('.mw-group-toggle,.mw-section-title')){const id=el.closest('[data-section-id]')?.dataset.sectionId||el.closest('[data-group-id]')?.dataset.groupId;setIcon(el,'header:'+id,el.textContent);}
  for(const el of document.querySelectorAll('.coin-input-grid .coin,.coin-input-grid label[data-coin],.purse-coins .coin-label,.coin-grid>.coin,.mini-coins>.coin-text')){const d=Object.keys(coinNames).find(d=>el.classList.contains(d)||new RegExp('\\b'+d+'\\b','i').test(el.textContent));if(d)setIcon(el,'coin:'+d);}
- const actionIcon={new:'person','purchase-catalog':'purchase',catalog:'add',loadouts:'bag',display:'display',backup:'book',discord:'scroll','merge-history':'history',theme:'theme'};
+ const actionIcon={new:'person','purchase-catalog':'purchase',catalog:'add',loadouts:'bag',display:'display',backup:'book',discord:'discord','merge-history':'history',theme:'theme'};
  for(const el of document.querySelectorAll('.header-tools button,.header-menu-panel>button,.equipment-actions button,.creator-actions97>button,.creator-navigation97 button')){
   if(el.closest('#icons-dialog313,#context-menu313')||el.id==='theme-button312'||el.querySelector('svg:not(.sepia-icon313 svg)'))continue;
   const act=el.dataset.action||el.dataset.act||el.dataset.creatorAction97||el.id||'',label=el.textContent;let name=actionIcon[act];if(!name){if(/roll|generate|random/.test(act))name='roll';else if(/save|finish|complete|forward/.test(act))name='check';else if(/delete|remove|discard/.test(act))name='remove';else if(/add|new|create/.test(act))name='add';else if(/icon/.test(act))name='icons';else continue;}setIcon(el,'option:'+name,label);
@@ -22434,7 +22525,7 @@ window.SepiaIcons313={open:openIcons,decorate,icon:markup,settings:()=>copy(pref
 
 </script>
 <script id="sepia-textfit-runtime316">
-/* Sepia 3.1.6: readable complete text; scroll content panes, not labels. */
+/* Keep the readable font floor and fit single-line native controls. */
 (function(){
  'use strict';
  const nativeTags=new Set(['INPUT','SELECT','TEXTAREA']);
@@ -22442,7 +22533,7 @@ window.SepiaIcons313={open:openIcons,decorate,icon:markup,settings:()=>copy(pref
  const excluded='script,style,noscript,template,svg,canvas,iframe,object,video,audio,.sepia-icon313,[data-icon-key313][aria-hidden="true"],.sr-only,.mw-sr-only,.dnd-live57,#sepia-runtime,[hidden],[aria-hidden="true"],[data-no-fit315],.modal:is([data-sheet-panel13="xp"],[data-sheet-panel13="worship107"]) :is(p,.notice,.rule-ref,label,.check,.btn,.folio48-save-mode)';
  const slotSelector='main,#main,#merged-workspace,.mw-section-body,.inventory-table-wrap,.table-scroll310,.creator97,.creator-shopping313,.creator-shop-pane313,.creator-cart-pane313,.modal,dialog,[data-scroll-key313]';
  const regionSelector='.inventory-table-wrap,.table-scroll310,.creator-shop-list104,.creator-cart-list313,.creator-language-catalog103,.creator-spell-results103,.creator-spell-known103,.creator-possession-list105,.mw-section-body,.card-body,.sheet-section13,.creator-shop-pane313,.creator-cart-pane313,.header-top315,.header-main315,.modal-body13,.modal-body,#sheet-panel-body13,#dialog-content,[data-scroll-key313],.modal,dialog,#main,main';
- const overflowTolerance=2,scrollRegions=new Set(),pendingRegions=new Set();
+ const overflowTolerance=2,scrollRegions=new Set();
  const fontProperties=['font-size','letter-spacing','word-spacing','line-height','min-width','max-width'];
  const preferred=new WeakMap(),owned=new Map(),observed=new Map();
  const canvas=document.createElement('canvas'),context=canvas.getContext('2d');
@@ -22535,7 +22626,7 @@ window.SepiaIcons313={open:openIcons,decorate,icon:markup,settings:()=>copy(pref
   if(!shown(root))return;
   if(nativeControl(root)||root.isContentEditable||textGroup(root)){
    root.classList.add('sepia-fit314');
-   if(root.tagName==='TEXTAREA'&&root.getAttribute('wrap')!=='off')root.setAttribute('wrap','off');
+   if(root.tagName==='TEXTAREA'&&root.getAttribute('wrap')!=='soft')root.setAttribute('wrap','soft');
    groups.push(root);return;
   }
   if(nativeTags.has(root.tagName)||root.matches('option,optgroup'))return;
@@ -22692,11 +22783,11 @@ window.SepiaIcons313={open:openIcons,decorate,icon:markup,settings:()=>copy(pref
  }
  function clearScrollRegions(){
   for(const region of scrollRegions){region.classList.remove('sepia-scroll-region316');if(region.hasAttribute('data-fit-tab316')){region.removeAttribute('tabindex');region.removeAttribute('data-fit-tab316');}}
-  scrollRegions.clear();pendingRegions.clear();
+  scrollRegions.clear();
  }
  function updateScrollRegions(){
-  const candidates=new Set([...pendingRegions,...scrollRegions]);
-  for(const region of document.querySelectorAll(regionSelector))candidates.add(region);
+  const candidates=new Set(scrollRegions);
+  for(const region of document.querySelectorAll('.inventory-table-wrap,.table-scroll310,.matrix-wrap,.rules-table318'))candidates.add(region);
   const needed=[];
   for(const region of candidates){
    const real=region.isConnected!==false&&shown(region)&&Number(region.clientWidth)>0&&Number(region.scrollWidth)>Number(region.clientWidth)+overflowTolerance;
@@ -22711,17 +22802,6 @@ window.SepiaIcons313={open:openIcons,decorate,icon:markup,settings:()=>copy(pref
    region.classList.add('sepia-scroll-region316');scrollRegions.add(region);
    if(!region.matches('button,a,summary,[tabindex]')&&!region.isContentEditable){region.tabIndex=0;region.setAttribute('data-fit-tab316','');}
   }
-  pendingRegions.clear();
- }
- function markOverflow(el,overflow,measured){
-  el.classList.remove('sepia-overflow315');
-  if(el.hasAttribute('data-fit-tab315')){el.removeAttribute('tabindex');el.removeAttribute('data-fit-tab315');}
-  if(!overflow||nativeControl(el)&&el.tagName!=='SELECT')return;
-  const cs=style(el),extra=number(cs.paddingLeft)+number(cs.paddingRight)+number(cs.borderLeftWidth)+number(cs.borderRightWidth)+(el.tagName==='SELECT'?Math.max(24,number(cs.fontSize)*1.5):0);
-  // Keep the complete label in normal flow. Controls may reflow as whole
-  // elements; tables may grow columns. No label, cell or select gets a scroller.
-  set(el,'min-width',Math.ceil(measured+extra)+'px');set(el,'max-width','none');
-  const region=chooseScrollRegion(el);if(region)pendingRegions.add(region);
  }
  function renderedWidth(el){
   if(nativeControl(el))return measureText(controlText(el),style(el));
@@ -22730,6 +22810,9 @@ window.SepiaIcons313={open:openIcons,decorate,icon:markup,settings:()=>copy(pref
   const width=range.getBoundingClientRect().width/scaleFor(el);range.detach?.();return width;
  }
  function fitOne(el){
+  if(!nativeControl(el)||el.tagName==='TEXTAREA'){
+   return {element:el,available:el.clientWidth,ratio:1,preferred:number(style(el).fontSize),minimum:minimumFont(el),overflow:false};
+  }
   const description=describeText(el),available=availableWidth(el);
   let ratio=1;
   for(const line of description.lines)if(line.text>0)ratio=Math.min(ratio,Math.max(0,available-line.fixed)/line.text);
@@ -22748,7 +22831,6 @@ window.SepiaIcons313={open:openIcons,decorate,icon:markup,settings:()=>copy(pref
   }
   const measured=renderedWidth(el)||Math.max(...description.lines.map(line=>line.fixed+line.text*ratio));
   const overflow=measured>available+overflowTolerance;
-  markOverflow(el,overflow,measured);
   return {element:el,available,ratio,preferred:base,minimum:minimumFont(el),overflow};
  }
  function watchSlots(){
@@ -22791,7 +22873,7 @@ window.SepiaIcons313={open:openIcons,decorate,icon:markup,settings:()=>copy(pref
   try{
    for(const node of owned.keys())if(node===el||el.contains(node))resetElement(node);
    el.classList.add('sepia-fit314');
-   if(el.tagName==='TEXTAREA')el.setAttribute('wrap','off');
+   if(el.tagName==='TEXTAREA')el.setAttribute('wrap','soft');
    el.classList.remove('sepia-overflow315');promoteMinimum(el);
    const result=fitOne(el);updateScrollRegions();return result;
   }finally{observeMutations();}
@@ -22899,9 +22981,7 @@ window.SepiaIcons313={open:openIcons,decorate,icon:markup,settings:()=>copy(pref
 
 </script>
 <style id="sepia-readability316">
-/* Sepia 3.1.6 — scroll whole content regions, never individual labels.
-   The fitter retains a readable type floor and complete, single-line text.
-   Genuine tables, catalogues, editors, and modal bodies still scroll when needed. */
+/* Keep prose and labels readable within their available width. */
 
 /* Clear both the 3.1.5 leaf-scroller class and earlier sheet-label overrides.
    Bounded source excerpts remain real scroll regions; native editing controls
@@ -22916,9 +22996,9 @@ html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia
 html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 .creator97 :is(dd,.creator-draft-row97>div) {
   overflow:visible!important;
   scrollbar-gutter:auto!important;
-  white-space:nowrap!important;
+  white-space:normal!important;
   word-break:normal!important;
-  overflow-wrap:normal!important;
+  overflow-wrap:anywhere!important;
   text-overflow:clip!important;
 }
 
@@ -22929,7 +23009,7 @@ html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia
   overflow:visible!important;
   min-width:0;
   max-width:none!important;
-  white-space:nowrap;
+  white-space:normal;overflow-wrap:anywhere;
 }
 html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 .sepia-select-scroll315 {
   display:contents;
@@ -22950,58 +23030,24 @@ html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia
   overflow-y:auto!important;
 }
 
-/* Intrinsic column widths preserve labels without forcing a 720px minimum
-   or adding a separate scroll box to each cell. The outer table pane owns
-   any genuinely wide content. */
-html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 :is(.inventory-table,.compact-table310,.retainer-inventory-table36,.encumbrance-bands27) {
-  width:100%!important;
-  min-width:0!important;
-  max-width:none!important;
-  table-layout:auto!important;
+/* Let longer headings and names wrap without widening their table. */
+html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 :is(.compact-table310,.retainer-inventory-table36,.encumbrance-bands27) {
+  width:100%;max-width:100%;min-width:0;
 }
-html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 :is(.inventory-table,.compact-table310,.retainer-inventory-table36,.encumbrance-bands27) :is(thead,tbody)>tr>:is(th,td):nth-child(n) {
-  width:auto!important;
-  min-width:0!important;
-  max-width:none!important;
-  white-space:nowrap!important;
+html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 :is(.inventory-table,.compact-table310,.retainer-inventory-table36,.encumbrance-bands27) :is(th,td) {
+  white-space:normal!important;overflow-wrap:anywhere!important;
 }
-html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 .compact-table310 :is(td,th) {
-  padding-inline:8px!important;
+html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 :is(#main,#merged-workspace,#modal-root,#dialog,#theme-dialog312,#icons-dialog313,#header-menu) :is(p,li,dd,dt,summary,.notice) {
+  white-space:normal!important;overflow-wrap:anywhere!important;
 }
-html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 .inventory-table .name-line310 {
-  width:max-content!important;
-  min-width:100%!important;
-  max-width:none!important;
-  gap:6px!important;
-  padding-left:calc(var(--depth,0)*8px)!important;
+html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 :is(#main,#merged-workspace,#modal-root,#dialog) pre {
+  white-space:pre-wrap!important;overflow-wrap:anywhere!important;
 }
-html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 .inventory-table .name-line310 .name-button {
-  flex:0 0 auto!important;
-  width:auto!important;
-  max-width:none!important;
-  overflow:visible!important;
+#merged-empty-vault:not([hidden]) {
+  display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;overflow-wrap:anywhere;
 }
-html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 .inventory-table .name-text313 {
-  flex:0 0 auto!important;
-  max-width:none!important;
-  overflow:visible!important;
-}
-html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 .inventory-table .name-line310 :is(.grip,.item-armor-class,.item-menu) {
-  flex:0 0 auto!important;
-  width:auto!important;
-  max-width:none!important;
-}
-html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 .inventory-table .name-line310 .item-menu>summary {
-  width:auto!important;
-  min-width:1.5em!important;
-  max-width:none!important;
-}
-html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 .inventory-table .name-button>.sepia-icon313 {
-  flex:0 0 1.15em!important;
-  width:1.15em!important;
-  min-width:1.15em!important;
-  max-width:none!important;
-  margin-right:.25em!important;
+#merged-empty-vault .empty-vault-actions {
+  display:flex;flex-wrap:wrap;gap:8px;min-width:0;
 }
 
 /* Keep the useful 3.1.5 layout improvements without its per-label scrolling. */
@@ -25086,7 +25132,9 @@ html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia
 </script>
 
 <style id="sepia-more-commands322">
-html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #header-menu .header-menu-panel>button[data-more-command322] {
+ #header-menu .more-creation-commands{border-block:1px solid var(--line);padding-block:5px}
+ #header-menu .more-creation-commands>span{display:block;padding:5px 9px;color:var(--muted);font-size:.84em}
+html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #header-menu .header-menu-panel button[data-more-command322] {
  display:flex!important;align-items:center!important;justify-content:flex-start!important;gap:.4em!important;
  width:100%!important;min-height:34px!important;margin:0!important;padding:7px 9px!important;
  border:0!important;border-radius:0!important;background:transparent!important;color:var(--ink)!important;
