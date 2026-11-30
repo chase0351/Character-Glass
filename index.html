@@ -1355,8 +1355,24 @@ html .live-display64 .color-footer67{padding:0 8px 5px}.live-display64 .color-wh
 .color-pop67{position:fixed;z-index:220;right:12px;bottom:12px;box-sizing:border-box;width:285px;max-width:calc(100vw - 24px);padding:12px;background:var(--panel);color:var(--ink);border:1px solid var(--ink);box-shadow:0 8px 25px #0005;font:14px/1.5 var(--ui)}
 .color-pop67 h3{font:bold 17px Georgia!important;margin-bottom:8px}.color-pop67 input[type=color]{width:100%;height:40px;min-height:40px!important}.color-pop67 button{font:12px var(--ui);border:1px solid var(--line);padding:5px 7px;min-height:30px;background:var(--panel2);color:var(--ink)}
 .nested-collapse67{float:right;min-height:22px!important;font:14px var(--ui);border:0;background:none;color:var(--ink);cursor:pointer}.nested-collapsed67>:not(h3){display:none!important}
-.account-options67{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:15px 0}.account-options67 button{display:flex;flex-direction:column;gap:8px;text-align:left;padding:12px;border:1px solid var(--line);background:var(--panel2);color:var(--ink);font:14px/1.4 var(--ui);cursor:pointer}.account-options67 b{font:bold 18px Georgia}.account-options67 small{font-size:12px}
-@media(max-width:500px){.account-options67{grid-template-columns:1fr}.tag-create67{flex-wrap:wrap}.tag-create67 label{flex-basis:100%}}
+.account-options67{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;margin:12px 0}
+.account-options67 button{
+ display:flex;
+ flex-direction:column;
+ align-items:flex-start;
+ gap:4px;
+ min-width:0;
+ text-align:left;
+ padding:10px 12px;
+ border:1px solid var(--line);
+ background:var(--panel2);
+ color:var(--ink);
+ font:14px/1.4 var(--ui);
+ cursor:pointer;
+}
+.account-options67 b{font:bold 18px Georgia}
+.account-options67 small{font-size:12px}
+@media(max-width:500px){.tag-create67{flex-wrap:wrap}.tag-create67 label{flex-basis:100%}}
 @media print{.color-wheel67,.color-footer67,.color-pop67,.campaign-toolbar67,.journal-add67,.nested-collapse67{display:none!important}}
 </style>
 <style id="sepia-polish68">
