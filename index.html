@@ -6453,6 +6453,7 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
       id: 'triton', name: 'Triton', category: 'Psionic creatures',
       source: 'Eldritch Wizardry, p. 27',
       description: 'One in ten has psionic abilities from the magic-user list.',
+      canRollQualification: true,
       build: triton,
     },
     {
@@ -6465,6 +6466,7 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
       id: 'lich', name: 'Lich', category: 'Psionic creatures',
       source: 'Eldritch Wizardry, p. 28',
       description: 'Roll d100 to qualify on 91–100, then generate magic-user abilities and standard combat modes.',
+      canRollQualification: true,
       build: lich,
     },
     {
@@ -6511,7 +6513,7 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
           'Bright light drives it away. Protection from Evil holds it back.',
           'A weapon of +3 or better deals 1 point per hit. Lightning deals 1 point per damage die.',
         ],
-        notes: ['Assign Psychic Potential and any defense modes by referee ruling. The entry specifies only its attack modes.'],
+        notes: ['The entry specifies only its attack modes. The referee can assign defense modes.'],
       }),
     },
     {
@@ -6530,6 +6532,7 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
       id: 'yellow-mold', name: 'Yellow Mold Colony', category: 'Special attacks',
       source: 'Eldritch Wizardry, p. 29',
       description: 'Great colonies have a one-in-six chance of developing a psionic collective intelligence.',
+      canRollQualification: true,
       build: yellowMold,
     },
     {
@@ -6550,7 +6553,7 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
           'Against a non-psionic user of comparable magic, each turn of burrowing has a 20% chance of causing insanity.',
           'Kill the mole or move beyond its range to stop the attack.',
         ],
-        notes: ['The attack rating is for burrowing. Set a combat pool and Psychic Potential by referee ruling if needed.'],
+        notes: ['The attack rating is for burrowing. The referee can set a combat pool if needed.'],
       }),
     },
     {
@@ -6577,7 +6580,29 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
     ...demonProfiles,
   ];
   const catalogById = new Map(catalog.map(profile => [profile.id, profile]));
-  const profiles = catalog.map(({ id, name, category, source, description }) => ({ id, name, category, source, description }));
+  const profiles = catalog.map(({ id, name, category, source, description, canRollQualification }) => ({
+    id, name, category, source, description, canRollQualification,
+  }));
+
+  const ordinaryStrengthNote = 'Attack strength and total strength use the ordinary formula for Potential, known abilities, and modes.';
+  const legacyPotentialNotes = new Map([
+    ['The book leaves Psychic Potential to the referee, so a total pool has not been computed.', ordinaryStrengthNote],
+    ['Assign Psychic Potential and any defense modes by referee ruling. The entry specifies only its attack modes.',
+      'The entry specifies only its attack modes. The referee can assign defense modes.'],
+    ['The book gives the number of abilities. These mental and planar powers are suggested choices for referee approval. Assign Psychic Potential if needed.',
+      'The book gives the number of abilities. These mental and planar powers are suggested choices for referee approval.'],
+    ['The generated strength rates this one attack. The book gives no ordinary pool or Psychic Potential.',
+      'The generated strength rates this one attack.'],
+    ['Sensing ranges use 10- or 20-foot increments. The book does not assign a numeric attack rating, total pool, or Psychic Potential.',
+      'Sensing ranges use 10- or 20-foot increments. The book does not assign a numeric attack rating or total pool.'],
+    ['The source gives no ordinary pool or Psychic Potential.', 'The source gives no ordinary pool.'],
+    ['The attack rating is for burrowing. Set a combat pool and Psychic Potential by referee ruling if needed.',
+      'The attack rating is for burrowing. The referee can set a combat pool if needed.'],
+    ['The book rates each head independently and does not give a combined pool. Set Psychic Potential and any encounter pool by referee ruling.',
+      'The book rates each head independently. The referee can set a combined encounter pool.'],
+    ['Total strength is twice the printed attack strength. The book leaves Psychic Potential to the referee.',
+      'Total strength is twice the printed attack strength.'],
+  ]);
 
   function dice(sides) {
     return model.dice(sides);
@@ -6619,6 +6644,11 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
     };
   }
 
+  function ordinaryAttackStrength(potential, abilityCount, modeCount) {
+    const { perAbility, perMode } = rules.strength;
+    return potential + perAbility * abilityCount + perMode * modeCount;
+  }
+
   function standardCreature(classId, count, potential, setup = {}) {
     const picked = classPowers(classId, count);
     const classRule = rules.classes.find(entry => entry.id === classId);
@@ -6629,35 +6659,31 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
       ...takeModes(attacks.filter(mode => mode !== rules.firstAttackMode), attackCount),
       ...takeModes(defenses, defenseCount),
     ];
-    const { perAbility, perMode, totalMultiplier } = rules.strength;
-    const attackStrength = potential === null ? null : potential + perAbility * picked.length + perMode * modeIds.length;
+    const attackStrength = ordinaryAttackStrength(potential, picked.length, modeIds.length);
     return {
       ...(setup.immune ? { immune: true } : {}),
-      strength: attackStrength === null ? null : attackStrength * totalMultiplier,
+      strength: attackStrength * rules.strength.totalMultiplier,
       potential,
       abilities: picked.map(powerSummary),
       modes: modeIds,
-      stats: [...(setup.stats ?? []), ...(attackStrength === null ? [] : [
-        { label: 'Psionic attack strength', value: String(attackStrength) },
-      ])],
+      stats: [...(setup.stats ?? []), { label: 'Psionic attack strength', value: String(attackStrength) }],
       special: setup.special ?? [],
       notes: [
         ...(setup.notes ?? []),
-        ...(potential === null ? ['The book leaves Psychic Potential to the referee, so a total pool has not been computed.']
-          : ['Attack strength and total strength use the ordinary formula for Potential, known abilities, and modes.']),
+        ordinaryStrengthNote,
         ...(setup.omitBlast ? ['The entry’s Mind Blast restriction is applied to the ordinary Psionic Blast mode.'] : []),
       ],
     };
   }
 
-  function triton(rollQualification) {
-    const check = rollQualification ? dice(10) : null;
-    const stats = [{ label: 'Psionic qualification', value: check === null ? 'Psionic specimen · one in ten qualify' : 'd10 ' + check + ' · qualifies on 1' }];
+  function triton(forceQualification) {
+    const check = forceQualification ? null : dice(10);
+    const stats = [{ label: 'Psionic qualification', value: check === null ? 'Forced' : 'd10 ' + check + ' · qualifies on 1' }];
     const notes = ['A group of 100 tritons is guaranteed to include at least one psychic.'];
     if (check !== null && check !== 1) return { strength: 0, stats, notes };
     const count = dice(12);
     stats.push({ label: 'Number of abilities', value: 'd12 → ' + count });
-    return standardCreature('magic-user', count, null, { omitBlast: true, stats, notes });
+    return standardCreature('magic-user', count, dice(100), { omitBlast: true, stats, notes });
   }
 
   function titan() {
@@ -6676,9 +6702,9 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
     });
   }
 
-  function lich(rollQualification) {
-    const check = rollQualification ? dice(100) : null;
-    const stats = [{ label: 'Psionic qualification', value: check === null ? 'Psionic specimen · qualifies on 91–100' : 'd100 ' + check + ' · qualifies on 91–100' }];
+  function lich(forceQualification) {
+    const check = forceQualification ? null : dice(100);
+    const stats = [{ label: 'Psionic qualification', value: check === null ? 'Forced' : 'd100 ' + check + ' · qualifies on 91–100' }];
     if (check !== null && check <= 90) return { strength: 0, stats };
     const potential = dice(100);
     const count = 6 + dice(6) + dice(6);
@@ -6713,7 +6739,7 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
       ],
       notes: [
         'This Mind Blast has no printed attack roll, damage procedure, or standard mode code.',
-        'The book gives the number of abilities. These mental and planar powers are suggested choices for referee approval. Assign Psychic Potential if needed.',
+        'The book gives the number of abilities. These mental and planar powers are suggested choices for referee approval.',
       ],
     };
   }
@@ -6728,15 +6754,15 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
       ],
       notes: [
         'The roll assumes a rare exceptional ooze with the latent ability. The referee sets the rarity between one in ten and one in twenty.',
-        'The generated strength rates this one attack. The book gives no ordinary pool or Psychic Potential.',
+        'The generated strength rates this one attack.',
       ],
     };
   }
 
-  function yellowMold() {
-    const check = dice(6);
-    const stats = [{ label: 'Collective intelligence', value: 'd6 ' + check + ' · develops on 1' }];
-    if (check !== 1) return { strength: 0, stats };
+  function yellowMold(forceQualification) {
+    const check = forceQualification ? null : dice(6);
+    const stats = [{ label: 'Collective intelligence', value: check === null ? 'Forced' : 'd6 ' + check + ' · develops on 1' }];
+    if (check !== null && check !== 1) return { strength: 0, stats };
     const livingRange = dice(6) * 10;
     const psionicRange = dice(6) * 20;
     const charges = dice(10);
@@ -6754,7 +6780,7 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
         'When a psionic user comes near, the colony attacks with the strongest form of Id Insinuation.',
         'A cleric who can communicate with plants by telepathy can channel a psionic counterattack. Otherwise attack the colony physically.',
       ],
-      notes: ['Sensing ranges use 10- or 20-foot increments. The book does not assign a numeric attack rating, total pool, or Psychic Potential.'],
+      notes: ['Sensing ranges use 10- or 20-foot increments. The book does not assign a numeric attack rating or total pool.'],
     };
   }
 
@@ -6766,7 +6792,7 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
       stats: [...physical(['6', '4 + 2', '9″', '1–12', '40%', 'C']),
         { label: 'Attack form roll', value: 'd6 ' + roll }],
       special: ['Psionic activity within 12″ can trigger one attack per day. Psionic attacks cannot harm it.'],
-      notes: ['The source gives no ordinary pool or Psychic Potential.'],
+      notes: ['The source gives no ordinary pool.'],
     };
   }
 
@@ -6789,12 +6815,12 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
     const special = ['Demons teleport without error and can create darkness.', ...demonTraits[id]];
     if (id === 'demogorgon') {
       stats.push({ label: 'Psionic attack strength', value: '150 per head' });
-      notes.push('The book rates each head independently and does not give a combined pool. Set Psychic Potential and any encounter pool by referee ruling.');
+      notes.push('The book rates each head independently. The referee can set a combined encounter pool.');
       return { modes: [...modes], stats, special, notes };
     }
     stats.push({ label: 'Psionic attack strength', value: String(attack) });
     if (attack) {
-      notes.push('Total strength is twice the printed attack strength. The book leaves Psychic Potential to the referee.');
+      notes.push('Total strength is twice the printed attack strength.');
     }
     return { strength: attack * rules.strength.totalMultiplier, modes: [...modes], stats, special, notes };
   }
@@ -6811,11 +6837,23 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
     return window.crypto?.randomUUID?.() ?? 'm-' + Date.now().toString(36) + '-' + Math.random().toString(36).slice(2);
   }
 
-  function generate({ profileId, name, rollQualification } = {}) {
+  function assignMissingPotential(monster) {
+    if (monster.potential !== null || monster.strength === 0) return false;
+    monster.potential = dice(100);
+    if (monster.profileId === 'triton' && monster.strength === null) {
+      const attackStrength = ordinaryAttackStrength(monster.potential, monster.abilities.length, monster.modes.length);
+      monster.strength = attackStrength * rules.strength.totalMultiplier;
+      monster.stats.push({ label: 'Psionic attack strength', value: String(attackStrength) });
+    }
+    monster.notes = monster.notes.map(note => legacyPotentialNotes.get(note) ?? note);
+    return true;
+  }
+
+  function generate({ profileId, name, forceQualification } = {}) {
     const profile = catalogById.get(profileId);
     assert(profile, 'Choose a monster profile.');
     if (name !== undefined) assert(typeof name === 'string' && name.trim().length <= 100, 'Enter a monster name of up to 100 characters.');
-    return normalize([{
+    const [monster] = normalize([{
       id: id(),
       profileId,
       name: name?.trim() || profile.name,
@@ -6826,8 +6864,10 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
       special: [],
       stats: [],
       notes: [],
-      ...profile.build(rollQualification === true || rollQualification === 'yes'),
-    }])[0];
+      ...profile.build(forceQualification === true || forceQualification === 'yes'),
+    }]);
+    assignMissingPotential(monster);
+    return monster;
   }
 
   function normalize(raw) {
@@ -6837,7 +6877,7 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
     return raw.map(entry => {
       assert(entry && text(entry.id, 120) && !ids.has(entry.id), 'The monster backup has an invalid or repeated ID.');
       ids.add(entry.id);
-      const { id, profileId, name, strength, potential, abilities, modes, special, stats, notes, immune } = entry;
+      const { id, profileId, name, strength, potential = null, abilities, modes, special, stats, notes, immune } = entry;
       assert(catalogById.has(profileId) && text(name, 100), 'The monster backup has an invalid profile or name.');
       assert(strength === null || (Number.isFinite(strength) && strength >= 0),
         'The monster backup has an invalid total psionic strength.');
@@ -6862,7 +6902,7 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
     });
   }
 
-  window.SepiaPsionicsMonsters = { profiles, generate, normalize };
+  window.SepiaPsionicsMonsters = { profiles, generate, normalize, assignMissingPotential };
 })();
 </script>
 <script>
@@ -6901,7 +6941,7 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
       groups.get(category).push(profile);
     }
     return [...groups].map(([category, entries]) => `<optgroup label="${escape(category)}">${
-      entries.map(profile => `<option value="${escape(profile.id)}">${escape(profile.name)}</option>`).join('')
+      entries.map(profile => `<option value="${escape(profile.id)}"${profile.canRollQualification ? ' data-qualification' : ''}>${escape(profile.name)}</option>`).join('')
     }</optgroup>`).join('');
   }
 
@@ -6911,7 +6951,7 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
         <option value="" selected disabled>Choose a profile</option>${profileOptions()}
       </select>`)}
       ${field('Creature name (optional)', '<input name="name" maxlength="100" autocomplete="off" placeholder="Use the profile name">')}
-      <label class="check-field full"><input type="checkbox" name="rollQualification" value="yes"><span>Roll psionic qualification for tritons and liches</span></label>
+      <label class="check-field full" data-monster-qualification hidden><input type="checkbox" name="forceQualification" value="yes" disabled><span>Force qualification</span></label>
       <p class="notice full" data-monster-error role="alert" hidden></p>
       <div class="actions full"><button type="submit" class="button primary">Generate creature</button></div>
     </form>`;
@@ -6938,7 +6978,7 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
   function ratings(monster) {
     const values = [
       { label: 'Psionic strength', value: monster.strength ?? 'Referee sets' },
-      { label: 'Psychic Potential', value: monster.potential ?? 'Referee sets' },
+      { label: 'Psychic Potential', value: monster.potential ?? '—' },
       ...monster.stats,
     ];
     return `<section class="monster-ratings" aria-labelledby="monster-ratings-title">
@@ -10017,8 +10057,17 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
     return model.initialState();
   }
 
+  function fillMissingMonsterPotentials() {
+    let changed = false;
+    for (const monster of state.monsters ?? []) {
+      if (monsters.assignMissingPotential(monster)) changed = true;
+    }
+    return changed;
+  }
+
   function saveLedger() {
     if (saveBlocked) return;
+    fillMissingMonsterPotentials();
     try {
       localStorage.setItem(model.storageKey, JSON.stringify(state));
       storageAvailable = true;
@@ -10950,6 +10999,12 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
     if (form) combat.update(form);
     const advancementAlert = event.target.closest('[data-advancement-form]')?.querySelector('[data-advancement-error]');
     if (advancementAlert) advancementAlert.hidden = true;
+    if (event.target.matches('[data-monster-form] select[name="profileId"]')) {
+      const qualification = event.target.form.querySelector('[data-monster-qualification]');
+      const force = qualification.querySelector('input');
+      qualification.hidden = force.disabled = !event.target.selectedOptions[0]?.hasAttribute('data-qualification');
+      force.checked = false;
+    }
     const awakeningAlert = event.target.closest('[data-awakening-form]')?.querySelector('[data-awakening-error]');
     if (awakeningAlert) awakeningAlert.hidden = true;
     const encounterForm = event.target.closest('[data-encounter-form]');
@@ -11004,6 +11059,7 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
     try {
       state = model.normalizeState(JSON.parse(event.newValue));
       saveBlocked = false;
+      if (fillMissingMonsterPotentials() && localStorage.getItem(model.storageKey) === event.newValue) saveLedger();
       if (dialog.open) dialog.close();
       render();
       if (awakeningGuide.open) openAwakening(false, true);
