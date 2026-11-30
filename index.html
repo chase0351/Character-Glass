@@ -5121,7 +5121,7 @@ tbody tr:hover { background: var(--wash); }
 .awakening-scores { display: grid; gap: 8px; }
 .awakening-scores .field { grid-template-columns: minmax(0, 1fr) minmax(4.5rem, .65fr); align-items: center; gap: 12px; }
 .awakening-eligibility-guidance { display: grid; gap: 8px; padding: 10px; border-block-start: 1px solid var(--rule); background: var(--wash); }
-.awakening-check-action { grid-area: check; padding-block-start: 8px; border-block-start: 0; }
+.awakening-check-action { grid-area: check; padding-block-start: 8px; border-block-start: 0; display: grid; gap: 8px; }
 .awakening-eligibility-footer { padding-block-start: 12px; border-block-start: 1px solid var(--rule); }
 .awakening-check-action .button, .awakening-eligibility-footer .button { width: 100%; }
 @media (max-width: 600px) {
@@ -7107,19 +7107,29 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
   function normalize(raw) {
     if (raw === undefined || raw === null) return null;
     requireValue(typeof raw === 'object' && !Array.isArray(raw), 'The backup has an invalid psionic awakening draft.');
-    const { name, ancestry, classId, intelligence, wisdom, charisma, roll, potential } = raw;
+    const { name, ancestry, classId, intelligence, wisdom, charisma, roll, potential, forced = false, psionicClassId } = raw;
+    requireValue(typeof forced === 'boolean', 'The awakening draft has an invalid qualification override.');
     requireValue(typeof name === 'string' && name.trim() && name.trim().length <= 100,
       'Enter a character name of up to 100 characters.');
-    requireValue(ancestry === 'human' || ancestry === 'non-human', 'Choose human or non-human ancestry.');
+    requireValue(ancestry === 'human' || ancestry === 'non-human' || (forced && ancestry === null),
+      'Choose human or non-human ancestry.');
     requireValue(roster.has(classId), 'Choose a character class.');
     const draft = { name: name.trim(), ancestry, classId, intelligence, wisdom, charisma, roll, potential };
     for (const { key, label } of scores) {
-      requireValue(integer(draft[key], 3, 18), 'Enter unmodified ' + label + ' as a whole number from 3 to 18.');
+      requireValue(integer(draft[key], 3, 18) || (forced && draft[key] === null),
+        'Enter unmodified ' + label + ' as a whole number from 3 to 18.');
     }
     requireValue(roll === null || integer(roll, 1, 100), 'The awakening draft has an invalid eligibility test roll.');
     requireValue(roll === null || eligibility(draft).length === 0, 'The awakening draft records a roll for an ineligible character.');
-    requireValue(potential === null || (roll >= qualifyingRoll && integer(potential, 1, 100)),
-      'The awakening draft needs a successful test before rolling Psychic Potential.');
+    requireValue(potential === null || ((forced || roll >= qualifyingRoll) && integer(potential, 1, 100)),
+      'The awakening draft needs qualification before determining Psychic Potential.');
+    if (forced) draft.forced = true;
+    if (psionicClassId !== undefined) {
+      requireValue(forced && !roster.get(classId).classId && rules.classes.some(entry => entry.id === psionicClassId),
+        'Choose the tracker class for this character’s psionic abilities.');
+      draft.psionicClassId = psionicClassId;
+    }
+    requireValue(potential === null || classFor(draft), 'Choose the tracker class for this character’s psionic abilities.');
     return draft;
   }
 
@@ -7129,26 +7139,35 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
     return Number(value);
   }
 
-  function check({ name, ancestry, classId, intelligence, wisdom, charisma } = {}) {
+  function classFor(draft) {
+    return roster.get(draft.classId).classId ?? draft.psionicClassId;
+  }
+
+  function check({ name, ancestry, classId, intelligence, wisdom, charisma, forceQualification } = {}) {
+    const forced = forceQualification === 'yes';
+    const score = value => forced && (value === '' || value == null) ? null : baseScore(value);
     return normalize({
       name,
-      ancestry,
-      classId,
-      intelligence: baseScore(intelligence),
-      wisdom: baseScore(wisdom),
-      charisma: baseScore(charisma),
+      ancestry: forced ? ancestry || null : ancestry,
+      classId: forced ? classId || 'other' : classId,
+      intelligence: score(intelligence),
+      wisdom: score(wisdom),
+      charisma: score(charisma),
       roll: null,
       potential: null,
+      forced,
     });
   }
 
   function inspect(raw) {
     const draft = normalize(raw);
     if (!draft) return { step: 'eligibility', reasons: [], rate: null };
-    const reasons = eligibility(draft);
-    if (reasons.length) return { step: 'ineligible', reasons, rate: null };
-    if (draft.roll === null) return { step: 'test', reasons, rate: null };
-    if (draft.roll < qualifyingRoll) return { step: 'failed', reasons, rate: null };
+    const reasons = draft.forced ? [] : eligibility(draft);
+    if (!draft.forced) {
+      if (reasons.length) return { step: 'ineligible', reasons, rate: null };
+      if (draft.roll === null) return { step: 'test', reasons, rate: null };
+      if (draft.roll < qualifyingRoll) return { step: 'failed', reasons, rate: null };
+    }
     if (draft.potential === null) return { step: 'potential', reasons, rate: null };
     const rate = rules.gainRates.find(band => draft.potential <= band.max).rate;
     return { step: 'ready', reasons, rate };
@@ -7171,18 +7190,23 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
     return normalize({ ...draft, roll: percentile(roll) });
   }
 
-  function potential(draft, { roll } = {}) {
-    requireValue(inspect(draft).step === 'potential', 'Psychic Potential can be rolled after a successful eligibility test.');
-    return normalize({ ...draft, potential: percentile(roll) });
+  function force(draft) {
+    requireValue(['ineligible', 'test', 'failed'].includes(inspect(draft).step), 'Qualification is unavailable at this step.');
+    return normalize({ ...draft, forced: true });
+  }
+
+  function potential(draft, { roll, psionicClassId } = {}) {
+    requireValue(inspect(draft).step === 'potential', 'Qualify before determining Psychic Potential.');
+    return normalize({ ...draft, psionicClassId: psionicClassId ?? draft.psionicClassId, potential: percentile(roll) });
   }
 
   function fields(raw) {
     const draft = normalize(raw);
     requireValue(inspect(draft).step === 'ready', 'Finish the awakening procedure before recording this character.');
-    return { name: draft.name, classId: roster.get(draft.classId).classId, level: 1, potential: draft.potential };
+    return { name: draft.name, classId: classFor(draft), level: 1, potential: draft.potential };
   }
 
-  window.SepiaPsionicsAwakening = { classes, normalize, inspect, check, roll, potential, fields };
+  window.SepiaPsionicsAwakening = { classes, normalize, inspect, check, roll, force, potential, fields };
 })();
 </script>
 <script>
@@ -7261,6 +7285,7 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
         </div>
         <div class="awakening-check-action awakening-setup-panel">
           <button type="submit" class="button primary">Check eligibility</button>
+          <button type="submit" class="button quiet" name="forceQualification" value="yes" formnovalidate>Force Qualification</button>
         </div>
       </div>
       <p class="notice full" data-awakening-error role="alert" hidden></p>
@@ -7275,7 +7300,7 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
       ${stepTitle('Ineligible to test')}
       <p>${escape(draft.name)} does not qualify to roll for psionics.</p>
       <ul class="awakening-reasons">${status.reasons.map(reason => `<li>${escape(reason)}</li>`).join('')}</ul>
-      <div class="actions">${button('Revise character details', 'revise-awakening')}${button('Done', 'clear-awakening', 'primary')}</div>
+      <div class="actions">${button('Revise character details', 'revise-awakening')}${button('Force Qualification', 'force-awakening')}${button('Done', 'clear-awakening', 'primary')}</div>
     </div>`;
   }
 
@@ -7314,7 +7339,7 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
       thresholdTable() +
       note('The chance to awaken is 10%. Roll d100 in the app or enter your table roll. Read 00 as 100.') +
       percentileField('Awakening roll (optional)'),
-      'Check awakening', button('Revise character details', 'revise-awakening'));
+      'Check awakening', button('Revise character details', 'revise-awakening') + button('Force Qualification', 'force-awakening'));
   }
 
   function failed(draft) {
@@ -7322,30 +7347,38 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
       ${stepTitle('The character did not awaken')}
       <p>${escape(draft.name)} rolled ${draft.roll}. Keep using the ordinary character sheet.</p>
       ${thresholdTable(draft.roll)}
-      <div class="actions">${button('Done', 'clear-awakening', 'primary')}</div>
+      <div class="actions">${button('Force Qualification', 'force-awakening')}${button('Done', 'clear-awakening', 'primary')}</div>
     </div>`;
   }
 
   function potential(draft) {
+    const chosenClass = engine.classes.find(entry => entry.id === draft.classId);
+    const trackerClasses = engine.classes.filter(entry => entry.id === entry.classId);
+    const trackerClassField = !chosenClass.classId ? field('Tracker class', `<select name="psionicClassId" required>
+      ${option('', 'Choose the tracker class', true)}
+      ${trackerClasses.map(entry => option(entry.id, entry.name, false)).join('')}
+    </select>`, true) : '';
     return form('potential',
       stepTitle('Roll Psychic Potential') +
-      `<p class="notice full">${escape(draft.name)} awakened with a roll of ${draft.roll}.</p>` +
-      thresholdTable(draft.roll) +
-      note('Roll a second d100 and record the exact result as Psychic Potential. Read 00 as 100.') +
+      (draft.forced ? `<p class="notice full">Qualification forced for ${escape(draft.name)}.</p>` :
+        `<p class="notice full">${escape(draft.name)} awakened with a roll of ${draft.roll}.</p>` + thresholdTable(draft.roll)) +
+      trackerClassField +
+      note('Roll d100 and record the exact result as Psychic Potential. Read 00 as 100.') +
       percentileField('Psychic Potential roll (optional)'),
       'Determine Psychic Potential');
   }
 
   function ready(draft, status) {
     const chosenClass = engine.classes.find(entry => entry.id === draft.classId);
-    const psionicsClass = engine.classes.find(entry => entry.id === chosenClass.classId);
+    const psionicsClass = engine.classes.find(entry => entry.id === (chosenClass.classId ?? draft.psionicClassId));
     return form('finish',
       stepTitle('Review awakened character') +
       `<dl class="summary-lines full">
         <div><dt>Character</dt><dd>${escape(draft.name)}</dd></div>
         <div><dt>Class</dt><dd>${escape(chosenClass.name)}</dd></div>
         ${chosenClass !== psionicsClass ? `<div><dt>Psionic class rules</dt><dd>${escape(psionicsClass.name)}</dd></div>` : ''}
-        <div><dt>Awakening roll</dt><dd>${draft.roll}</dd></div>
+        ${draft.forced ? '<div><dt>Qualification</dt><dd>Forced</dd></div>' : ''}
+        ${draft.roll === null ? '' : `<div><dt>Awakening roll</dt><dd>${draft.roll}</dd></div>`}
         <div><dt>Psychic Potential</dt><dd>${draft.potential}</dd></div>
         <div><dt>Ability gain chance per level</dt><dd>${status.rate}%</dd></div>
         <div><dt>Bonus chance after an ability gain</dt><dd>${draft.potential}%</dd></div>
@@ -10399,9 +10432,15 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
     const character = model.createCharacter(awakening.fields(draft));
     const chosenClass = awakening.classes.find(entry => entry.id === draft.classId);
     levelUp.start(character, { target: 'current' });
-    model.record(character, 'Awakened psionics', 0,
-      chosenClass.name + ' · Awakening roll ' + draft.roll + ' · Psychic Potential ' + draft.potential +
-      ' · Unmodified INT ' + draft.intelligence + ', WIS ' + draft.wisdom + ', CHA ' + draft.charisma);
+    const recordedScores = sepiaScores(draft);
+    const details = [
+      chosenClass.name,
+      draft.forced ? 'Qualification forced' : '',
+      draft.roll === null ? '' : 'Awakening roll ' + draft.roll,
+      'Psychic Potential ' + draft.potential,
+      recordedScores ? 'Unmodified ' + recordedScores : '',
+    ];
+    model.record(character, 'Awakened psionics', 0, details.filter(Boolean).join(' · '));
     state.characters.push(character);
     state.activeId = character.id;
     delete state.awakening;
@@ -10412,22 +10451,28 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
     workspace.querySelector('#advancement-next-step')?.focus({ preventScroll: true });
   }
 
-  function submitAwakening(form) {
+  function continueAwakening(draft) {
+    state.awakening = draft;
+    sync();
+    openAwakening(false, true);
+  }
+
+  function submitAwakening(form, submitter) {
     const stage = form.dataset.awakeningForm;
     try {
       if (stage === 'finish') {
         finishAwakening();
         return;
       }
-      const data = Object.fromEntries(new FormData(form));
+      const data = Object.fromEntries(new FormData(form, submitter));
       if (stage === 'check') {
-        if (state.awakening?.roll != null) throw new Error('This character’s awakening roll is already recorded.');
-        state.awakening = awakening.check(data);
+        if (state.awakening?.roll != null || state.awakening?.forced) {
+          throw new Error('This character’s qualification is already recorded.');
+        }
+        continueAwakening(awakening.check(data));
       } else {
-        state.awakening = awakening[stage](state.awakening, data);
+        continueAwakening(awakening[stage](state.awakening, data));
       }
-      sync();
-      openAwakening(false, true);
     } catch (error) {
       const alert = form.querySelector('[data-awakening-error]');
       if (!alert) {
@@ -10457,7 +10502,9 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
       field('Psychic Potential', '<input type="number" name="potential" min="1" max="100" value="' +
         (character?.potential ?? '') + '" placeholder="1–100" required>') +
       (editing ? '<p class="form-note muted full">Use Level up to advance. Edit the recorded level to correct your ledger.</p>' : '') +
-      '<p class="form-note muted full">Enter the recorded percentile result. Use 100 for 00.</p>' +
+      (editing ? '<p class="form-note muted full">Enter the recorded percentile result. Use 100 for 00.</p>' :
+        '<label class="check-field full"><input type="checkbox" name="forceQualification"><span>Force Qualification</span></label>' +
+        '<p class="form-note muted full">Use 100 for 00. To roll a missing Psychic Potential, choose Force Qualification and leave the field blank.</p>') +
       '<label class="check-field full"><input type="checkbox" name="helm"' + (character?.helm ? ' checked' : '') +
         '><span>Helm of Telepathy (+40 total strength)</span></label>' +
       (editing ? '<div class="full">' + button('Remove character', 'delete-character', 'quiet') + '</div>' : ''),
@@ -10495,7 +10542,10 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
           }
           fields.sepiaLink = source.sepiaLink;
         }
+        const forced = data.has('forceQualification');
+        if (forced && data.get('potential') === '') fields.potential = model.dice(100);
         const created = model.createCharacter(fields);
+        if (forced) model.record(created, 'Forced psionic qualification', 0, 'Psychic Potential ' + created.potential);
         state.characters.push(created);
         state.activeId = created.id;
         return source ? 'Sepia character linked.' : 'Character added.';
@@ -10775,6 +10825,7 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
       case 'revise-awakening':
         if (state.awakening?.roll === null) openAwakening(true, true);
         break;
+      case 'force-awakening': continueAwakening(awakening.force(state.awakening)); break;
       case 'clear-awakening': clearAwakening(); break;
       case 'new-recorded':
         awakeningGuide.close();
@@ -10919,7 +10970,7 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
     }
     if (form.dataset.awakeningForm) {
       event.preventDefault();
-      submitAwakening(form);
+      submitAwakening(form, event.submitter);
       return;
     }
     const advancementForm = form.dataset.advancementForm;
@@ -11004,6 +11055,9 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
       const force = qualification.querySelector('input');
       qualification.hidden = force.disabled = !event.target.selectedOptions[0]?.hasAttribute('data-qualification');
       force.checked = false;
+    }
+    if (event.target.matches('#editor-form input[name="forceQualification"]')) {
+      event.target.form.elements.namedItem('potential').required = !event.target.checked;
     }
     const awakeningAlert = event.target.closest('[data-awakening-form]')?.querySelector('[data-awakening-error]');
     if (awakeningAlert) awakeningAlert.hidden = true;
