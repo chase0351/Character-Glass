@@ -1994,6 +1994,7 @@ body.register58 #modal-root .modal.creator-dialog97{width:620px!important;max-wi
 .creator-review-notes97 dd{text-align:left;font-weight:normal;max-width:100%;margin-top:8px;}
 .creator-actions97{display:flex;gap:12px;flex-wrap:wrap;margin-top:16px;}
 .creator-save97{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:14px;font-size:.8em;color:var(--muted);}
+.creator-save97[hidden]{display:none!important;}
 .creator-error97{padding:10px;border:1px solid currentColor;margin-top:12px;font-size:.9em;}
 .creator-draft-row97{display:flex;justify-content:space-between;gap:16px;align-items:center;border-bottom:1px solid var(--line);padding:10px 0;}
 .creator-draft-row97>div{min-width:0;}
@@ -2012,9 +2013,12 @@ body.register58 #modal-root .creator-fields97 :is(input,textarea){max-width:100%
 .creator97 .creator-rule98{font-size:.83em;color:var(--muted);line-height:1.45;white-space:normal;overflow-wrap:normal;word-break:normal;margin:8px 0 12px;}
 .creator97 .creator-coming98{display:block;color:var(--muted);font-size:.82em;margin:10px 0;line-height:1.6;}
 .creator97 .creator-race98{margin-top:16px;line-height:1.5;}
-.creator97 .creator-race98 h4{margin:10px 0 5px;}
-.creator97 .creator-race98 ul{padding-left:1.2em;margin:8px 0;}
-.creator97 .creator-race98 li{margin:0 0 6px;font-size:.9em;}
+.creator97 .creator-race98 h4{margin:14px 0 8px;}
+.creator97 .creator-race98 ul{list-style:none;padding:0;margin:0;}
+#modal-root .creator97 .creator-race98 li{padding:8px 0;border-bottom:1px solid var(--line);white-space:normal!important;overflow:visible!important;}
+#modal-root .creator97 .creator-race98 :is(h5,strong){display:block;margin:0;font-size:.92em!important;font-weight:600;line-height:1.35;white-space:normal!important;overflow-wrap:anywhere;}
+html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311 #modal-root .creator-race98 p{margin:3px 0 0;font-size:.82em!important;color:var(--muted)!important;line-height:1.5;white-space:normal!important;overflow-wrap:anywhere;}
+.creator97 .creator-race98 li.creator-coming98{margin:0;font-size:inherit;}
 .creator97 .creator-summary98{display:flex;justify-content:space-between;align-items:start;gap:12px;margin:12px 0;font-size:.9em;}
 .creator97 .creator-summary98>span{min-width:0;max-width:65%;text-align:right;}
 .creator97 .creator-background98{margin:14px 0;padding:12px;border:1px solid var(--line);min-width:0;}
@@ -3612,9 +3616,8 @@ html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia
 html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 .inventory-table :is(th,.group-row td),html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 .compact-table310 th{background:var(--theme-modal312)!important}
 html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 .inventory-table tbody tr:hover td,html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 .encumbrance-table tr.is-current td{background:var(--theme-highlight312)!important}
 html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 .load-track{background:var(--bg)!important;border-color:var(--line)!important}html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 .load-track>span{background:var(--moon-accent)!important}
-html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #empty-inventory>.empty-state.inventory-empty312{display:grid!important;grid-template-columns:minmax(0,1.2fr) minmax(230px,.9fr) minmax(0,.15fr)!important;grid-template-areas:'title help .' 'actions help .'!important;gap:6px 26px!important;align-content:center!important;align-items:center!important;min-height:120px!important;padding:18px 8px!important}
+html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #empty-inventory>.empty-state.inventory-empty312{display:grid!important;grid-template-columns:minmax(0,1fr)!important;grid-template-areas:'title' 'actions'!important;gap:9px!important;min-height:0!important;padding:14px 8px!important}
 html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 .inventory-empty312>h3{grid-area:title;margin:0!important;align-self:end!important}
-html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 .inventory-empty312>.empty-guidance312{grid-area:help;margin:0!important;max-width:470px!important;line-height:1.5!important;color:var(--muted)!important;align-self:center!important}
 html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 .inventory-empty312>.empty-actions312{grid-area:actions;display:flex;gap:18px;flex-wrap:wrap;align-self:start}html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 .inventory-empty312>.empty-actions312>button{margin:0!important}
 html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #band-details>summary{display:flex!important;align-items:center;gap:8px;list-style:none!important;cursor:pointer!important}
 html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #band-details>summary::before{content:'▸';font-size:12px!important;color:var(--moon-accent)}html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #band-details[open]>summary::before{content:'▾'}
@@ -3651,7 +3654,6 @@ html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia
 html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #theme-dialog312 .theme-footer312{flex:none;border-top:1px solid var(--line);display:flex;align-items:center;gap:8px;padding:12px 18px;background:var(--theme-header312)}html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #theme-dialog312 .theme-footer312>span{flex:1}
 html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #theme-dialog312 .theme-footer312 .theme-apply312{border-color:var(--moon-accent)!important;color:var(--moon-accent)!important;background:var(--theme-highlight312)!important}
 }
-@media screen and (max-width:850px){html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #empty-inventory>.empty-state.inventory-empty312{grid-template-columns:1fr!important;grid-template-areas:'title' 'help' 'actions'!important;gap:9px!important;min-height:0!important;padding:13px 6px!important}html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 .inventory-empty312>.empty-guidance312{max-width:100%!important}}
 @media screen and (max-width:700px){html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312>.app-header>.header-tools #theme-button312{display:inline-flex!important;font-size:11px!important;gap:4px!important;padding:4px 6px!important;min-height:29px!important}html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #theme-button312>svg{width:14px!important;height:14px!important}html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312>.app-header>.name-field{min-width:50px!important}}
 @media screen and (max-width:420px){html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 dialog#theme-dialog312{inset:6px!important;width:calc(100vw - 12px)!important;max-width:calc(100vw - 12px)!important;height:calc(100dvh - 12px)!important;max-height:calc(100dvh - 12px)!important}html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #theme-dialog312 .theme-head312,html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #theme-dialog312 .theme-scroll312{padding:12px}html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #theme-dialog312 .theme-footer312{padding:10px 12px}html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #theme-dialog312 .theme-choice312{gap:7px!important;padding:7px!important}html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #theme-dialog312 .theme-choice312 b{font-size:13px!important}html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #theme-dialog312 .theme-swatch312{width:24px;flex-basis:24px;height:29px}}
 @media print{#theme-dialog312,#theme-button312{display:none!important}}
@@ -4189,40 +4191,6 @@ html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia
 }
 
 </style>
-<style id="sepia-units315">
-/* Let the unit choices wrap below their label in a narrow More menu. */
-html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #header-menu .weight-control315 {
- display:flex!important;align-items:center!important;justify-content:space-between;flex-wrap:wrap;gap:6px 8px!important;
- width:100%!important;min-width:0!important;margin:0!important;padding:5px 9px!important;
- color:var(--ink)!important;font:inherit!important;line-height:1.3!important;
-}
-html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #header-menu .weight-caption315 {
- display:inline-flex;align-items:center;gap:.65em;font:inherit!important;letter-spacing:normal!important;text-transform:none!important;
-}
-html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #header-menu .weight-caption315>svg {
- width:1.1em;height:1.1em;flex:none;fill:none;stroke:var(--control-accent313,var(--moon-accent,var(--ink)));
- stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;
-}
-html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #header-menu .weight-choices315 {
- display:inline-flex!important;align-items:stretch;gap:0!important;flex:none;border:1px solid var(--moon-silver,var(--line));border-radius:4px;overflow:visible;
-}
-html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #header-menu .weight-choices315>button {
- font:inherit!important;font-size:max(14px,calc(14px * var(--text-scale58,1)))!important;font-weight:400!important;
- display:inline-flex!important;align-items:center!important;justify-content:center!important;flex:0 0 auto!important;
- width:auto!important;min-width:38px!important;max-width:none!important;min-height:34px!important;height:auto!important;padding:6px 9px!important;
- margin:0!important;border:0!important;border-left:1px solid var(--moon-silver,var(--line))!important;border-radius:0!important;
- white-space:nowrap!important;letter-spacing:normal!important;text-transform:none!important;line-height:1.2!important;
- color:var(--ink)!important;background:transparent!important;opacity:1!important;overflow:visible!important;text-overflow:clip!important;
-}
-html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #header-menu .weight-choices315>button:first-child {border-left:0!important;}
-html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #header-menu .weight-choices315>button[aria-pressed="true"] {background:var(--theme-highlight312,var(--panel))!important;color:var(--moon-accent,var(--gold))!important;font-weight:600!important;}
-html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #header-menu .weight-choices315>button:focus-visible {outline:2px solid var(--moon-accent,var(--gold))!important;outline-offset:3px!important;z-index:1;}
-html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #header-menu .weight-control315>#weight-unit[hidden] {display:none!important;}
-@media (pointer:coarse) {
- html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #header-menu .weight-choices315>button {min-width:44px!important;min-height:44px!important;}
-}
-
-</style>
 </head>
 <body data-theme="dark" class="sepia-ornate302 sepia-ledger310 sepia-moonlit311">
 <header class="app-header">
@@ -4236,7 +4204,6 @@ html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia
   <details class="header-menu" id="header-menu">
    <summary aria-label="More options" title="More options">⋯</summary>
    <div class="header-menu-panel">
-   <div class="unit-control weight-control315" role="group" aria-label="Weight display units" data-no-fit315><span class="weight-caption315"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v17M8 20h8M4 7h16M6 7l-3 7h6L6 7Zm12 0-3 7h6l-3-7ZM3 14a3 3 0 0 0 6 0m6 0a3 3 0 0 0 6 0"/></svg>Weight</span><div class="weight-choices315"><button type="button" id="weight-cn315" data-weight-unit315="cn" aria-pressed="true" aria-label="Display weights in weight units">Wt.</button><button type="button" id="weight-lb315" data-weight-unit315="lb" aria-pressed="false" aria-label="Display weights in pounds">lb</button><button type="button" id="weight-kg315" data-weight-unit315="kg" aria-pressed="false" aria-label="Display weights in kilograms">kg</button></div><select id="weight-unit" aria-label="Weight display" hidden aria-hidden="true" tabindex="-1"><option value="cn">Wt.</option><option value="lb">lb</option><option value="kg">kg</option></select></div>
     <div class="more-creation-commands" role="group" aria-labelledby="more-creation-label">
      <span id="more-creation-label">Create a sheet</span>
      <button type="button" data-act="create-kind43" data-kind43="npc" data-more-command322 aria-haspopup="dialog">NPC</button>
@@ -5292,6 +5259,12 @@ tbody tr:hover { background: var(--wash); }
   .roster { grid-template-columns: minmax(0, 1fr); }
   .roster .wide { width: auto; justify-self: start; }
 }
+
+/* Symbol replacements use Sepia's shared icon picker. */
+.native-symbol-hidden313 { display: none !important; }
+.native-symbol-replacement313 { display: inline-flex; flex: none; width: 1.15em; height: 1.15em; vertical-align: -.18em; }
+.native-symbol-replacement313 :is(svg,img) { display: block; width: 100%; height: 100%; object-fit: contain; }
+body[data-icons313=off] .native-symbol-replacement313 { display: none; }
 
 /* Fit the tracker when it is nested inside the Sepia sheet. */
 @media (max-width: 620px) {
@@ -10164,6 +10137,8 @@ tbody tr:hover { background: var(--wash); }
   }
 
   function render() {
+    const position = [window.scrollX, window.scrollY];
+    const route = location.hash;
     const focus = document.activeElement;
     const action = focus?.dataset.action;
     const key = focus?.dataset.key;
@@ -10242,6 +10217,7 @@ tbody tr:hover { background: var(--wash); }
       matchingButton?.focus({ preventScroll: true });
     }
     updateNavigation();
+    if (location.hash === route) window.scrollTo(...position);
   }
 
   function button(label, action, style = 'quiet', key = '', disabled = false) {
@@ -10384,7 +10360,7 @@ tbody tr:hover { background: var(--wash); }
   function openAwakening(revising = false, focusStep = false) {
     awakeningGuide.innerHTML = awakeningUI.render(state.awakening, { revising });
     if (!awakeningGuide.open) awakeningGuide.showModal();
-    if (focusStep) awakeningGuide.querySelector('#awakening-next-step')?.focus();
+    if (focusStep) awakeningGuide.querySelector('#awakening-next-step')?.focus({ preventScroll: true });
   }
 
   function clearAwakening() {
@@ -11016,6 +10992,19 @@ tbody tr:hover { background: var(--wash); }
       encounterUI.update(encounterForm, activeCharacter());
     }
   });
+  const dialogPositions = new WeakMap();
+  document.addEventListener('beforetoggle', event => {
+    if (event.target instanceof HTMLDialogElement && event.newState === 'open') {
+      dialogPositions.set(event.target, [location.hash, window.scrollX, window.scrollY]);
+    }
+  }, true);
+  document.addEventListener('close', event => {
+    const position = dialogPositions.get(event.target);
+    dialogPositions.delete(event.target);
+    if (position && location.hash === position[0] && !document.querySelector('dialog[open]')) {
+      window.scrollTo(position[1], position[2]);
+    }
+  }, true);
   window.addEventListener('hashchange', updateNavigation);
   window.addEventListener('storage', event => {
     if (event.key === themeKey) setTheme(event.newValue === 'light' ? 'light' : 'dark', false);
@@ -11051,8 +11040,9 @@ tbody tr:hover { background: var(--wash); }
  <section class="card equipment-card" id="equipment-card" aria-labelledby="equipment-heading">
   <div class="card-header"><h2 id="equipment-heading">Equipment</h2><span class="heading-count" id="equipment-count"></span><div class="equipment-actions toolbar"><button type="button" class="primary" data-action="catalog">＋ Add Item</button><button type="button" data-action="purchase-catalog">Purchase</button><button type="button" data-action="loadouts">Class loadouts</button></div><button type="button" data-action="collapse" data-target="equipment-body" aria-controls="equipment-body" class="icon-button" aria-expanded="true" aria-label="Collapse Equipment">▾</button></div>
   <div class="card-body" id="equipment-body">
-   <div class="inventory-filters inventory-filters316"><label class="search-input inventory-search316"><span>Find equipment</span><input id="inventory-search" type="search" placeholder="Find equipment…" autocomplete="off"></label><label class="inventory-filter316"><span>Show</span><select id="inventory-scope" aria-label="Filter inventory"><option value="all">All possessions</option><option value="equipped">Equipped only</option><option value="carried">Carried by character</option><option value="stored">Stored / transported</option><option value="containers">Containers</option></select></label><label class="inventory-filter316"><span>Order</span><select id="inventory-sort" aria-label="Sort equipment" title="Order items within each section"><option value="recorded">Recorded order</option><option value="alpha">Alphabetize · A–Z</option></select></label><label class="inventory-filter316"><span>Group</span><select id="inventory-view" aria-label="Organize equipment" title="Organize equipment"><option value="location">By location</option><option value="type">By type</option><option value="flat">Item list</option></select></label><button type="button" data-action="locations">Locations &amp; containers</button></div>
-   <div class="inventory-table-wrap"><table class="inventory-table"><thead><tr><th scope="col" class="selection-col"><input type="checkbox" id="inventory-select-all310" aria-label="Select or deselect all visible items"></th><th scope="col">Name</th><th scope="col">Container</th><th scope="col"><button type="button" data-action="locations">Location</button></th><th scope="col" class="numeric">Worth (gp)</th><th scope="col" class="numeric">Qty.</th><th scope="col" class="numeric" id="weight-heading">Weight (Wt.)</th></tr></thead><tbody id="inventory-rows"></tbody></table><div id="empty-inventory" hidden></div></div>
+   <select id="weight-unit" aria-label="Weight display" hidden aria-hidden="true" tabindex="-1"><option value="cn">Wt.</option><option value="lb">lb</option><option value="kg">kg</option></select>
+   <div class="inventory-filters inventory-filters316"><label class="search-input inventory-search316"><span class="inventory-search-icon" data-icon-key313="option:equipment-search" data-icon-label313="Find equipment" aria-hidden="true"></span><input id="inventory-search" type="search" aria-label="Find equipment" placeholder="Find equipment…" autocomplete="off"></label><label class="inventory-filter316"><span>Show</span><select id="inventory-scope" aria-label="Filter inventory"><option value="all">All possessions</option><option value="equipped">Equipped only</option><option value="carried">Carried by character</option><option value="stored">Stored / transported</option><option value="containers">Containers</option></select></label><label class="inventory-filter316"><span>Order</span><select id="inventory-sort" aria-label="Sort equipment" title="Order items within each section"><option value="recorded">As listed</option><option value="alpha">Alphabetize · A–Z</option></select></label><label class="inventory-filter316"><span>Group</span><select id="inventory-view" aria-label="Organize equipment" title="Organize equipment"><option value="location">By location</option><option value="type">By type</option><option value="flat">Item list</option></select></label><button type="button" data-action="locations">Locations &amp; containers</button></div>
+   <div class="inventory-table-wrap"><table class="inventory-table"><thead data-no-fit315><tr><th scope="col" class="selection-col"><input type="checkbox" id="inventory-select-all310" aria-label="Select or deselect all visible items"></th><th scope="col">Name</th><th scope="col">Container</th><th scope="col"><button type="button" data-action="locations">Location</button></th><th scope="col" class="numeric">Worth (gp)</th><th scope="col" class="numeric">Qty.</th><th scope="col" class="numeric" id="weight-heading">Weight (Wt.)</th></tr></thead><tbody id="inventory-rows"></tbody></table><div id="empty-inventory" hidden></div></div>
    <div class="equipment-footer"><div class="equipment-utilities"><button type="button" class="text-button" data-action="rules">Weights &amp; prices</button><button type="button" class="text-button" id="undo" data-action="undo" disabled>Undo</button></div><div class="equipment-weight-total"><span>Total weight</span><strong id="equipment-total-weight" aria-label="Total carried weight"></strong></div></div>
   </div>
  </section><div id="merged-workspace"></div>
@@ -11388,6 +11378,7 @@ const api={catalogItem,recognizedContainer,mountedOptions,fromSepia,toSepia,repl
       else parent.insertBefore(node,before);
     }
     function render() {
+      const position=window.SepiaUsability313?.capture({page:true});
       const before = capturePositions();
       for (const animation of motionAnimations.values()) animation.cancel();
       motionAnimations.clear();
@@ -11427,6 +11418,7 @@ const api={catalogItem,recognizedContainer,mountedOptions,fromSepia,toSepia,repl
       });
       if(typeof config.onRender==='function')config.onRender(root,copy(state));
       animatePositions(before);
+      window.SepiaUsability313?.restore(position);
     }
     function pointerMove(event) {
       if (!drag || drag.pointerId !== event.pointerId) return;
@@ -13697,7 +13689,28 @@ const Origins96=(()=>{
  const ELF=Object.freeze([{bracket:1,from:1,to:50,low:100,high:175},{bracket:2,from:51,to:75,low:176,high:550},{bracket:3,from:76,to:90,low:551,high:875},{bracket:4,from:91,to:98,low:876,high:1200},{bracket:5,from:99,to:100,low:1201,high:1600}].map(Object.freeze));
  const ORC=Object.freeze({startBase:10,startDie:4,middle:17,old:23,venerable:35,maximumBase:35,maximumDie:10});
  const MYTHREME='During trance, Elves enter the Mythreme, a collective plane of elven dreams where all elven memories are stored. They may travel freely in search of elven information and speak with ancestors as they knew them in life. Their own memories and experiences are transferred into the Mythreme while they do this.';
- const ELF_TRAITS=Object.freeze(['Cannot begin Law aligned.','Functions as Magic-User and Fighting-Man; choose the XP destination for each adventure.','Automatic proficiency with Long Sword and Long Bow.','Trance for four hours instead of sleeping.',MYTHREME,'Spells are memorized in the mind and may be memorized during trance; no spellbooks are needed.','Access to most Fighting Styles; may gain proficiency with an unlimited number of weapons.','May run while shooting a bow.','May cast while wearing magical armor.','Magical weapons gain +1 to attack and +1 to damage.','Move Silently and Hide in Shadows: 100% without error in forests.','Improved secret-door detection and infravision.','Fighting-Man level limit: 4. Magic-User level limit: 8. XP may continue beyond the caps.','May learn Elf Magic at Magic-User level 8; the existing post-cap learning procedure is retained.','Must always attack Orcs.','Starting languages: Elvish and Anuran. Other listed languages: Orc, Hobgoblin, Gnoll.','HP is the average of both class HP totals, rounded down.','Sense magic, evil, good, neutrality (nature), and undead (\u201cblight\u201d) through synesthesia-like impressions. Focus may double one sense to the exclusion of the others while doing nothing else.','Age gives no ability-score bonuses or penalties. Roll the starting age bracket once; brackets 1–5 allow up to 1–5 optional starting backgrounds.']);
+ const ELF_TRAIT_DETAILS=Object.freeze([
+  ['Starting alignment','Cannot begin Law aligned.'],
+  ['Dual class tracks','Functions as Magic-User and Fighting-Man; choose the XP destination for each adventure.'],
+  ['Starting weapon proficiency','Automatic proficiency with Long Sword and Long Bow.'],
+  ['Trance','Trance for four hours instead of sleeping.'],
+  ['The Mythreme',MYTHREME],
+  ['Spell memorization','Spells are memorized in the mind and may be memorized during trance; no spellbooks are needed.'],
+  ['Fighting Styles and weapon training','Access to most Fighting Styles; may gain proficiency with an unlimited number of weapons.'],
+  ['Running archery','May run while shooting a bow.'],
+  ['Casting in armor','May cast while wearing magical armor.'],
+  ['Magical weapons','Magical weapons gain +1 to attack and +1 to damage.'],
+  ['Forest stealth','Move Silently and Hide in Shadows: 100% without error in forests.'],
+  ['Secret doors and infravision','Improved secret-door detection and infravision.'],
+  ['Level limits','Fighting-Man level limit: 4. Magic-User level limit: 8. XP may continue beyond the caps.'],
+  ['Elf Magic','May learn Elf Magic at Magic-User level 8; the existing post-cap learning procedure is retained.'],
+  ['Orcs','Must always attack Orcs.'],
+  ['Languages','Starting languages: Elvish and Anuran. Other listed languages: Orc, Hobgoblin, Gnoll.'],
+  ['Hit points','HP is the average of both class HP totals, rounded down.'],
+  ['Supernatural senses','Sense magic, evil, good, neutrality (nature), and undead (\u201cblight\u201d) through synesthesia-like impressions. Focus may double one sense to the exclusion of the others while doing nothing else.'],
+  ['Age and starting backgrounds','Age gives no ability-score bonuses or penalties. Roll the starting age bracket once; brackets 1–5 allow up to 1–5 optional starting backgrounds.']
+ ]);
+ const ELF_TRAITS=Object.freeze(ELF_TRAIT_DETAILS.map(([,description])=>description));
  const WORSHIP='Deities are fickle and unreliable, and rarely intervene unless a character specifically attracts their attention. After advancing in level, a character the DM agrees was roleplayed with piety may make a Worship Wisdom check. Clerics always make this check. Success adds Wisdom + 1d20 percentage points to Piety. Its uses are left to the DM’s discretion.';
  const blank=()=>({version:1,elfAge:null,orcAge:null,extraBackgrounds:[],deityNotes:[]});
  function background(v){check(v&&typeof v==='object'&&!Array.isArray(v),'Invalid background.');return Object.fromEntries(Object.entries({name:1000,competence:10000,benefit:200,scope:10000,notes:10000}).map(([k,n])=>[k,text(v[k],n)]));}
@@ -13716,7 +13729,7 @@ const Origins96=(()=>{
  function saveBackgrounds(c,items){check(c.race==='elf'&&c.sepia?.kind!=='monster','Extra starting backgrounds belong to Elves.');const o=view(c);check(o.elfAge,'Roll the Elf starting age first.');const a=items.map(background).filter(b=>Object.values(b).some(v=>v.trim()));check(a.length<=limit(c)-1,'Too many backgrounds for the age bracket.');a.forEach(b=>check(b.name.trim(),'Name each background being kept.'));o.extraBackgrounds=a;c.origins96=normalize(o);return a;}
  const description=(c,name=c.deity)=>view(c).deityNotes.find(r=>r.name===name)?.description||'';
  function saveDeity(c,name,desc){name=text(name,200).trim();desc=text(desc);if(c.class==='cleric'&&c.sepia?.kind!=='monster')check(name==='Aldrua','Clerics worship Aldrua.');check(name||!desc.trim(),'Name the deity or clear its description.');const o=view(c);o.deityNotes=o.deityNotes.filter(r=>r.name!==name);if(name&&desc)o.deityNotes.push({name,description:desc});c.origins96=normalize(o);c.deity=name;return name;}
- return {DEITIES,ELF,ORC,MYTHREME,ELF_TRAITS,WORSHIP,blank,normalize,view,supported,background,elfSample,orcSample,limit,ageLabel,applyAge,saveBackgrounds,description,saveDeity};
+ return {DEITIES,ELF,ORC,MYTHREME,ELF_TRAITS,ELF_TRAIT_DETAILS,WORSHIP,blank,normalize,view,supported,background,elfSample,orcSample,limit,ageLabel,applyAge,saveBackgrounds,description,saveDeity};
 })();
 
 const SepiaRules=(()=>{
@@ -13732,14 +13745,73 @@ const SepiaRules=(()=>{
  // Legacy custom-table schema retained for imports. Active generated bases use SkillCore's supplied campaign tables.
  const skillDefaults=()=>SKILLS.map(name=>({name,dice:'',base:null,dexRows:[],races:{},alignments:{},other:0,source:'',confirmed:false}));
  const RACIAL={};
- const traitItems={
- human:['Choose a culture; it grants only its starting language.','Social divisions are descriptive, without mechanical bonuses.','No automatic racial ability-score adjustment.'],
- elf:Origins96.ELF_TRAITS,
- dwarf:['Begins Law aligned.','Fighting-Man maximum 6; continues to earn XP.','Proficient with all axes and hammers.','Takes half damage from giant-sized foes.','Saves as four levels higher against magic only.','May use the +3 Magic Warhammer.','Always detects sloping passages, traps, shifting walls and new underground construction.','Infravision.','Must attack Goblins and Kobolds.','Cannot use Long Bow; style results substitute Short Bow.','Dwarven weapons use their normal sizes and statistics.'],
- hobbit:['Begins Neutrality aligned.','Fighting-Man maximum 4; continues to earn XP.','Saves as four levels higher against magic only.','Move Silently and Hide in Shadows are 100% in urban settings.','Proficient with Sling: +3 attack, Long Bow-equivalent range and −2 instead of −4 for called shots. These racial Sling bonuses do not stack with Fighting Styles.','Low-light vision, not infravision.','Cannot learn or use Long Bow; style results substitute Short Bow.','Weapons are proportioned to the Hobbit.'],
- orc:['Orc Fighting-Man or Orc Magic-User; begins Chaos aligned and without a tribe.','Separate tribes are at war.','Immune to fear and morale failure while defending its own lair.','Daylight: −1 to attacks and morale.','Infravision.','Always well rested.','May eat raw flesh; smells meat within 10 feet and recognizes creatures previously eaten.','Must attack Elves.','Does not begin with Mannish (Anuran).'],
- pixie:['Magic-User only; uses Magic-User saving throws.','Cannot be Law aligned.','Starts with 1 HP and gains 1 HP per level; does not roll hit dice or apply Constitution HP modifiers.','Cannot cast spells of level 5 or higher.','Starting learned spells follow Magic-User rules; gains one learned spell per advancement.','Learned spells are spell-like, expended for the day and replenished at midnight.','At will: Phantasmal Forces; self-targeted Light, dimmed or brightened at will.','AC improves by four steps against Medium foes, plus two per larger size category.','Radiates a magical aura.','Move Silently and Hide in Shadows are 100% except in evil places.','Flight 6″ for up to 30 minutes; buzzing, tinkling wings can reveal position.','Harsh criticism may cause DM-adjudicated damage.','Melee: sleep on failed save vs spells; sneezing on failed save vs paralysis delays an action.','Diminutive; can pass through most keyholes.','Must attack Trolls, Goblins and Hobgoblins.','Starting fashion is free and grants no bonuses. Powerful equipment must be found or earned.'],
- amazon:['Guaranteed telepathy and mind-control concepts; record specific possessed disciplines and costs.','The racial/class rules remain an unfinished draft.','No unapproved numerical sex-based penalties.']};
+ const traitDetails={
+  human:[
+   ['Culture and starting language','Choose a culture; it grants only its starting language.'],
+   ['Social divisions','Social divisions are descriptive, without mechanical bonuses.'],
+   ['Ability scores','No automatic racial ability-score adjustment.']
+  ],
+  dwarf:[
+   ['Starting alignment','Begins Law aligned.'],
+   ['Level limit','Fighting-Man maximum 6; continues to earn XP.'],
+   ['Weapon proficiencies','Proficient with all axes and hammers.'],
+   ['Giant-sized foes','Takes half damage from giant-sized foes.'],
+   ['Saving throws against magic','Saves as four levels higher against magic only.'],
+   ['Magic Warhammer','May use the +3 Magic Warhammer.'],
+   ['Underground detection','Always detects sloping passages, traps, shifting walls and new underground construction.'],
+   ['Infravision','Infravision.'],
+   ['Goblins and Kobolds','Must attack Goblins and Kobolds.'],
+   ['Bow restrictions','Cannot use Long Bow; style results substitute Short Bow.'],
+   ['Weapon sizes','Dwarven weapons use their normal sizes and statistics.']
+  ],
+  hobbit:[
+   ['Starting alignment','Begins Neutrality aligned.'],
+   ['Level limit','Fighting-Man maximum 4; continues to earn XP.'],
+   ['Saving throws against magic','Saves as four levels higher against magic only.'],
+   ['Urban stealth','Move Silently and Hide in Shadows are 100% in urban settings.'],
+   ['Sling proficiency','Proficient with Sling: +3 attack, Long Bow-equivalent range and −2 instead of −4 for called shots. These racial Sling bonuses do not stack with Fighting Styles.'],
+   ['Low-light vision','Low-light vision, not infravision.'],
+   ['Bow restrictions','Cannot learn or use Long Bow; style results substitute Short Bow.'],
+   ['Weapon sizes','Weapons are proportioned to the Hobbit.']
+  ],
+  orc:[
+   ['Class, alignment and tribe','Orc Fighting-Man or Orc Magic-User; begins Chaos aligned and without a tribe.'],
+   ['Tribal rivalries','Separate tribes are at war.'],
+   ['Defending the lair','Immune to fear and morale failure while defending its own lair.'],
+   ['Daylight penalties','Daylight: −1 to attacks and morale.'],
+   ['Infravision','Infravision.'],
+   ['Rest','Always well rested.'],
+   ['Diet and scent','May eat raw flesh; smells meat within 10 feet and recognizes creatures previously eaten.'],
+   ['Elves','Must attack Elves.'],
+   ['Languages','Does not begin with Mannish (Anuran).']
+  ],
+  pixie:[
+   ['Class and saving throws','Magic-User only; uses Magic-User saving throws.'],
+   ['Starting alignment','Cannot be Law aligned.'],
+   ['Hit points','Starts with 1 HP and gains 1 HP per level; does not roll hit dice or apply Constitution HP modifiers.'],
+   ['Spell-level limit','Cannot cast spells of level 5 or higher.'],
+   ['Learning spells','Starting learned spells follow Magic-User rules; gains one learned spell per advancement.'],
+   ['Daily spell use','Learned spells are spell-like, expended for the day and replenished at midnight.'],
+   ['At-will magic','At will: Phantasmal Forces; self-targeted Light, dimmed or brightened at will.'],
+   ['Armor Class','AC improves by four steps against Medium foes, plus two per larger size category.'],
+   ['Magical aura','Radiates a magical aura.'],
+   ['Stealth','Move Silently and Hide in Shadows are 100% except in evil places.'],
+   ['Flight','Flight 6″ for up to 30 minutes; buzzing, tinkling wings can reveal position.'],
+   ['Harsh criticism','Harsh criticism may cause DM-adjudicated damage.'],
+   ['Melee effects','Melee: sleep on failed save vs spells; sneezing on failed save vs paralysis delays an action.'],
+   ['Diminutive size','Diminutive; can pass through most keyholes.'],
+   ['Trolls, Goblins and Hobgoblins','Must attack Trolls, Goblins and Hobgoblins.'],
+   ['Starting fashion','Starting fashion is free and grants no bonuses. Powerful equipment must be found or earned.']
+  ],
+  amazon:[
+   ['Telepathy and mind control','Guaranteed telepathy and mind-control concepts; record specific possessed disciplines and costs.'],
+   ['Rules status','The racial/class rules remain an unfinished draft.'],
+   ['Sex-based adjustments','No unapproved numerical sex-based penalties.']
+  ],
+  elf:Origins96.ELF_TRAIT_DETAILS
+ };
+ const traitItems=Object.fromEntries(Object.entries(traitDetails).map(([race,rows])=>[race,rows.map(([,description])=>description)]));
+ traitItems.elf=Origins96.ELF_TRAITS;
  const classItems={fighter:['May use all armor.','Receives one eligible Fighting Style; roll twice and choose one.','Proficient with starting Style weapons and weapons bought using starting wealth.','Untrained-weapon penalties are reduced by 1, minimum 0.'],mage:['May use daggers, plus weapons authorized by its Fighting Style.','No Fighting Style for Human or Pixie Magic-Users; eligible Elf and Orc Magic-Users may select Mage.','Starting spell Intelligence checks ignore failures before the first success, then stop at the next failure. Higher-level spells may be learned before they can be cast.','Each individual spell level occupies one 4-lb spellbook.','Cast spells are expended until replenished.','Ordinary preparation requires eight hours of good sleep, light and ten minutes per spell level.','Cannot wear armor while casting or memorizing; Elven magical-armor exception applies.'],cleric:['Human only; begins Law AND Good, the sole starting two-alignment exception.','All armor; blunt weapons only.','No Fighting Style.','No spells at character level 1; knows the full Cleric list from level 2, with level-based casting allowance.','Expended miracles replenish after a day of meditation on the deity; prayer requires a holy place.','Against intelligent non-evil opponents, may inflict only subdual damage at −2 to attack.','Turns undead with a holy symbol.'],expert:['Unfinished class; supplied learned feats and mechanics remain available.','Expert feats require no armor or shield.'],summoner:['Unfinished class; Rune Crest, Soul Gems and captured creatures retain their existing records.'],amazon:['Unfinished class; possessed psionic powers and resource records remain available.']};
  function defaults(){return {speedProfiles84:[],skillRepair:SkillCore.blank(),kind:'character',monster:{catalogueHistory21:[],catalogueEntry:'',catalogueRecord:'',acText:'',hdText:'',species:'',size:'Medium',hdDice:1,hdBonus:0,ac:9,move:'9″',attack:'',damage:'1d6',specialAttacks:'',specialDefenses:'',senses:'',intelligence:'',number:'1',lair:'',treasure:'',alignment:'Unaligned',saveProfile:'',saveLevel:1,saves:'',thac0:null,description:'',behavior:'',ecology:'',source:'',xp:null,hpRolls:[]},alignment:{evolved:false,initial:[],current:[],history:[],attempts:[]},skills:{enabled:false,approval:false,rules:skillDefaults(),generated:[],history:[]},calendar:{system:'harptos',festival:'',active:false,year:1,month:1,day:1,hour:8,minute:0,months:Harptos85.months(),eaters:1,includeAnimals:false,sourcePlaces:[],processed:[],journal:[]},personageTables:[],speedRules:[]};}
  function ensure(c){if(!c.sepia)c.sepia=defaults();return c.sepia;}
@@ -13780,6 +13852,14 @@ const SepiaRules=(()=>{
  function speed(c,i,R){return WeaponSpeeds84.resolve(c,i,R,SPEEDS);}
  function setSpeed(c,name,value,source){assert(String(name||'').trim()&&WeaponSpeeds84.finite(value,100),'Name the weapon and enter speed 0–100.');const t=ensure(c).speedRules,old=t.find(x=>key(x.name)===key(name));if(old){old.speed=Number(value);if(source!==undefined)old.source=String(source).trim().slice(0,2000);}else t.push({name:String(name).trim().slice(0,100),speed:Number(value),...(source!==undefined?{source:String(source).trim().slice(0,2000)}:{})});}
  function ruleItems(c,R,state){const original=state.pack.races[c.race]?.traits||'';const canonical=R.D.races[c.race]?.traits;const race=original===canonical&&traitItems[c.race]?traitItems[c.race]:String(original).split(/\r?\n|\s*•\s*/).map(s=>s.replace(/^\s*[-*]\s*/,'').trim()).filter(Boolean);const basis=R.baseClass(c);return {race,class:classItems[basis]||['Custom class; use its recorded mechanics and features.']};}
+ function raceTraitDetails(c,R,state){
+  const {race}=ruleItems(c,R,state);
+  if(race===traitItems[c.race])return traitDetails[c.race];
+  return race.map((description,index)=>{
+   const labeled=/^([^:]{1,48}):\s+(.+)$/.exec(description);
+   return labeled?labeled.slice(1):['Trait '+(index+1),description];
+  });
+ }
  function monsterHP(c,die){assert(isMonster(c),'Select Monster first.');const m=ensure(c).monster;assert(Number.isInteger(m.hdDice)&&m.hdDice>=0&&m.hdDice<=200,'Use 0–200 d6 (0 allows fixed HP).');const rolls=Array.from({length:m.hdDice},()=>die(6));const hp=Math.max(1,rolls.reduce((a,b)=>a+b,0)+n(m.hdBonus));c.hpMax=hp;c.hpCurrent=hp;m.hpRolls=rolls;return {rolls,hp};}
  function monsterText(c,R,state){const m=ensure(c).monster,line=(k,v)=>v!==''&&v!==null&&v!==undefined?k+': '+v:null;return ['# '+(c.name||m.species||'Unnamed monster'),[m.species,m.size].filter(Boolean).join(' · '),line('No. appearing',m.number),line('Armor Class',m.ac??m.acText),line('Move',m.move),line('Hit Dice',m.hdDice===null?m.hdText:m.hdDice+'d6'+(m.hdBonus>0?'+':'')+(m.hdBonus||'')),line('Hit Points',c.hpCurrent===null?'not rolled':c.hpCurrent+'/'+c.hpMax),line('Attacks',m.attack),line('Damage',m.damage),line('Special attacks',m.specialAttacks),line('Special defenses',m.specialDefenses),line('Senses',m.senses),line('Intelligence',m.intelligence),line('Alignment',m.alignment||Bestiary.alignment(Bestiary.find(m.catalogueEntry),Bestiary.find(m.catalogueEntry)?.records.find(r=>r.id===m.catalogueRecord)).value),line('Saves',m.saves|| (R.saves(c,state)?.join(' / ')||'')),line('THAC0',m.thac0),line('% in lair',m.lair),line('Treasure',m.treasure),line('XP',m.xp),line('Location',c.location),line('Date',c.gameDate),c.inventory.length?'\nEquipment: '+c.inventory.map(i=>i.qty+' × '+i.name+(i.category==='weapon'?' (SF '+(speed(c,i,R).value??'—')+'; '+n(i.weight)+' cn each)':'')+(i.stowNote?' — '+i.stowNote:'')).join('; '):null,...[['Description',m.description],['Behavior / tactics',m.behavior],['Ecology',m.ecology],['Spells / other notes',c.notes],['Source',m.source]].filter(([,v])=>v).map(([k,v])=>'\n'+k+': '+v)].filter(x=>x!==null&&x!=='').join('\n');}
  // A campaign calendar, deliberately independent of real-world calendars and time zones.
@@ -13806,7 +13886,7 @@ const SepiaRules=(()=>{
   const npc=R.fresh();npc.race=r.race;npc.class=r.class;npc.level=r.level;npc.abilities=clone(r.abilities);npc.x.alignment=r.alignment;R.enforceCampaign(npc);const saves=R.saves(npc,state);p.stats={className:state.pack.classes[npc.class]?.name||npc.class,classTitle:R.classTitle(npc,state)||'',saves:saves||[],thac0:R.thac0(npc,state),hp:r.hpMax};P83.fill(r,die);p.tableStatus='Supplied Personages tables integrated; setting bindings remain DM entries.';return p;
  }
  function applicantText(r){const p=r.personage28||{};return ['# '+r.name,`${r.race} · ${p.stats?.className||r.class} ${r.level} · ${r.alignment}`,`HP ${r.hpCurrent}/${r.hpMax}`,Object.entries(r.abilities||{}).map(([k,v])=>k.toUpperCase()+' '+v).join(' | '),p.stats?.classTitle?'Title: '+p.stats.classTitle:'',p.stats?.saves?.length?'Saves: '+p.stats.saves.join(' / '):'',...FIELDS.filter(([id])=>p.fields?.[id]).map(([id,label])=>label+': '+p.fields[id]),...['occupation','age','appearance','wealthLocation','retainers','assets','equipment','consistency','notes'].filter(k=>p[k]).map(k=>k+': '+p[k]),p.personalWealth!==null&&p.personalWealth!==undefined?'Personal wealth: '+p.personalWealth+' gp (not the hiring bonus)':'',r.interview?'Interview: '+r.interview:'',r.terms?'Proposed terms: '+r.terms:''].filter(Boolean).join('\n');}
- return {Harptos:Harptos85,Recruitment:Recruitment85,SpeedReference:WeaponSpeeds84,SkillCore,FIELDS,ALIGNS,SKILLS,RACIAL,validateSkillRules,skillDefaults,SPEEDS,traitItems,classItems,defaults,ensure,normalize,isMonster,startAlignments,alignmentList,alignmentText,applyAlignment,wisdomChange,skillRows,generateSkills,syncSkills,disableSkills,attributeEffects,speed,setSpeed,ruleItems,monsterHP,monsterText,validateMonths,dateLabel,clockLabel,dateKey,ordinal,fromOrdinal,configureCalendar,isRation,foodDays,food,consume,markDay,advance,journalText,validateTables,applicantDetails,applicantText};
+ return {Harptos:Harptos85,Recruitment:Recruitment85,SpeedReference:WeaponSpeeds84,SkillCore,FIELDS,ALIGNS,SKILLS,RACIAL,validateSkillRules,skillDefaults,SPEEDS,traitItems,classItems,defaults,ensure,normalize,isMonster,startAlignments,alignmentList,alignmentText,applyAlignment,wisdomChange,skillRows,generateSkills,syncSkills,disableSkills,attributeEffects,speed,setSpeed,ruleItems,raceTraitDetails,monsterHP,monsterText,validateMonths,dateLabel,clockLabel,dateKey,ordinal,fromOrdinal,configureCalendar,isRation,foodDays,food,consume,markDay,advance,journalText,validateTables,applicantDetails,applicantText};
 })();
 if(typeof module!=='undefined'&&module.exports)module.exports=SepiaRules;
 
@@ -20936,7 +21016,7 @@ let backFrames48=[],topFrame48=null,replacing48=false,backInProgress48=false;
 const titleTab48=()=>({build:'Character',play:'Play',character:'Character',pack:'Pack',campaign:'Campaign',retainers:'Retainers',vault:'Vault'}[sheetTab13]||'Sepia');
 function pendingSnapshot48(){return {instant:instantPending41?R.copy(instantPending41):null,weapon:weaponDraft39?R.copy(weaponDraft39):null,company:companyPending40?R.copy(companyPending40):null,style:manualStyleDraft23?R.copy(manualStyleDraft23):null};}
 function setPending48(p){instantPending41=p.instant;weaponDraft39=p.weapon;companyPending40=p.company;manualStyleDraft23=p.style;}
-function captureFrame48(){const node=$('#modal-root')?.firstElementChild;if(!node)return null;return {node,title:$('#modal-title')?.textContent||'Details',panel:sheetPanelState13?{...sheetPanelState13}:null,active:topFrame48?.active||state.active,tab:sheetTab13,view,sub,power,fn:modalFn,focus:focusBefore,scroll:$('.modal')?.scrollTop||0,pending:pendingSnapshot48()};}
+function captureFrame48(){const node=$('#modal-root')?.firstElementChild;if(!node)return null;return {node,title:$('#modal-title')?.textContent||'Details',panel:sheetPanelState13?{...sheetPanelState13}:null,active:topFrame48?.active||state.active,tab:sheetTab13,view,sub,power,fn:modalFn,focus:focusBefore,position:window.SepiaUsability313?.capture({within:$('.modal')}),pending:pendingSnapshot48()};}
 function decorateDialog48(){const el=$('.modal');if(!el)return;
  expandSubscreens95();
  // Reuse the standard close action; this never invokes Save or Confirm.
@@ -20973,7 +21053,10 @@ function back48(depth){if(!backFrames48.length)return;const at=depth===undefined
  // Autosaved fields are refreshed from current data; explicit-save input drafts
  // remain the actual detached DOM nodes, with listeners and entered values intact.
  for(const el of $$('#modal-root [data-field]')){const value=W32.get(current(),el.dataset.field);if(value!==undefined){if(el.type==='checkbox')el.checked=!!value;else el.value=value??'';}}
- sheetRender13(false);decorateDialog48();refreshAttack18();refreshMorale18();const m=$('.modal');m.scrollTop=f.scroll;const button=m.querySelector('#folio48-back,button,input,select');button?.focus({preventScroll:true});
+ sheetRender13(false);decorateDialog48();refreshAttack18();refreshMorale18();
+ const m=$('.modal');
+ m.querySelector('#folio48-back,button,input,select')?.focus({preventScroll:true});
+ window.SepiaUsability313?.restore(f.position,{focus:true,repeat:true});
 }
 const panelBefore48=sheetPanel13;
 sheetPanel13=function(kind,id=''){panelBefore48(kind,id);decorateDialog48();};
@@ -23744,7 +23827,7 @@ const CompactEditors72=(()=>{
   const candidates=[...document.querySelectorAll('button,input,select,textarea,[role="button"],a,summary')].filter(e=>e.tagName===k.tag&&k.attrs.every(([a,v])=>e.getAttribute(a)===v));return candidates.find(e=>k.label===''||(e.getAttribute('aria-label')||e.textContent?.trim().slice(0,180)||'')===k.label)||candidates[origin.ordinal||0]||null;
  }
  function originFor(el){const b=el?.getBoundingClientRect();if(!b||!b.width||!b.height)return null;const key=keyOf(el),siblings=[...document.querySelectorAll('button,input,select,textarea,[role="button"],a,summary')].filter(e=>e.tagName===key.tag&&key.attrs.every(([a,v])=>e.getAttribute(a)===v));return {node:el,key,ordinal:Math.max(0,siblings.indexOf(el)),y:b.top+b.height/2};}
- function remember(e){const el=e.target instanceof Element?e.target.closest('button,[role="button"],summary,a,input,select'):null;if(!el||el.disabled)return;pending={origin:originFor(el),at:performance.now(),x:scrollX,y:scrollY,char:state.active,tab:sheetTab13};}
+ function remember(e){const el=e.target instanceof Element?e.target.closest('button,[role="button"],summary,a,input,select'):null;if(!el||el.disabled)return;pending={origin:originFor(el),at:performance.now()};}
  // Window capture sees controls even when their own handlers stop propagation.
  window.addEventListener('click',remember,true);
  function view(){const v=window.visualViewport;return {left:v?.offsetLeft||0,top:v?.offsetTop||0,width:v?.width||innerWidth,height:v?.height||innerHeight};}
@@ -23773,21 +23856,22 @@ const CompactEditors72=(()=>{
   }
   sizeAll(m);place(m);
  }
- function preservePage(s){if(s&&s.char===state.active&&s.tab===sheetTab13){window.scrollTo({left:s.x,top:s.y,behavior:'instant'});}}
+ function preservePage(s){if(s&&s.tab===sheetTab13)window.SepiaUsability313?.restore(s.position);}
  function schedule(){if(frame)return;frame=requestAnimationFrame(()=>{frame=0;sizeAll();const m=$('.modal');if(m)setup(m);});}
  const beforeModal=modal;
  modal=function(...args){
   const old=$('.modal'),recent=pending&&performance.now()-pending.at<3000?pending:null;
   const origin=recent?.origin||originFor(document.activeElement);
-  if(!old){session={x:recent?.x??scrollX,y:recent?.y??scrollY,char:state.active,tab:sheetTab13,origin};}
+  if(!old){session={position:window.SepiaUsability313?.capture({page:true}),char:state.active,tab:sheetTab13,origin};}
   else{const previous=modalMeta.get(old);if(previous)previous.resumeOrigin=origin;}
+  pending=null;
   const out=beforeModal(...args),m=$('.modal');setup(m,{origin,session});
   const s=session;preservePage(s);requestAnimationFrame(()=>{if(m===$('.modal')){sizeAll(m);place(m);preservePage(s);}});
   return out;
  };
  const beforeClose=close;
  close=function(...args){const had=!!$('.modal'),s=session;const out=beforeClose(...args);if(had){session=null;pending=null;requestAnimationFrame(()=>requestAnimationFrame(()=>{
-  if($('.modal')||!s||s.char!==state.active||s.tab!==sheetTab13)return;preservePage(s);findOrigin(s.origin)?.focus?.({preventScroll:true});
+  if($('.modal')||!s||s.tab!==sheetTab13)return;preservePage(s);if(s.char===state.active)findOrigin(s.origin)?.focus?.({preventScroll:true});
  }));}return out;};
  const beforeBack=back48;
  back48=function(...args){const out=beforeBack(...args),m=$('.modal');if(m){setup(m);const meta=modalMeta.get(m);findOrigin(meta?.resumeOrigin)?.focus?.({preventScroll:true});preservePage(meta?.session);schedule();}return out;};
@@ -24063,17 +24147,15 @@ function creatorNav97(title,index){
   '<strong tabindex="-1" data-creator-title97>'+esc(title)+'</strong></div>'+
   '<div class="creator-step-actions97">'+controls+'</div></nav>';
 }
-function creatorStatus97(message='Saved',error=''){
+function creatorStatus97(error=''){
  const host=creatorHost97();if(!host)return;
- const out=host.querySelector('[data-creator-status97]');if(out)out.textContent=message;
  const alert=host.querySelector('[data-creator-error97]');if(alert){alert.textContent=error;alert.hidden=!error;}
- const retry=host.querySelector('[data-creator-action97="retry"]');if(retry)retry.hidden=!error;
- const discard=host.querySelector('[data-creator-action97="discard-ask"]');if(discard)discard.hidden=!error;
+ const actions=host.querySelector('.creator-save97');if(actions)actions.hidden=!error;
  if(!error){const confirm=host.querySelector('[data-creator-discard97]');if(confirm)confirm.hidden=true;}
 }
 function creatorFail97(error){
  const detail=String(error?.message||error);
- creatorStatus97('Not saved',detail+(storageOK?'':' Your open edits are not in Vault exports until this draft saves.'));
+ creatorStatus97(detail+(storageOK?'':' Your open edits are not in Vault exports until this draft saves.'));
  return false;
 }
 function creatorOwner97(){
@@ -24084,22 +24166,25 @@ function creatorOwner97(){
  R.assert(creatorStamp97(c)===session.stamp,'This draft changed elsewhere. Reopen Character Creator before saving.');
  return c;
 }
+const creatorPositions97=new Map();
+const creatorViewKey97=host=>[host.dataset.creatorProfile97,host.dataset.creatorId313,host.dataset.creatorStep313].join('|');
 function creatorModal97(body,context313={}){
- const old=creatorHost97(),same=!!old&&old.dataset.creatorStep313===context313.step&&old.dataset.creatorId313===context313.id;
- const stable313=same?window.SepiaUsability313?.capture():null;
+ const old=creatorHost97();
+ if(old)creatorPositions97.set(creatorViewKey97(old),window.SepiaUsability313?.capture({within:old.closest('.modal')}));
  // Creator owns its navigation. Replacing the same step retains its viewport and focus.
  const prior=replacing48;replacing48=true;backFrames48=[];topFrame48=null;
  try{modal('Character Creator',body);}finally{replacing48=prior;}
  decorateDialog48();
  const host=creatorHost97(),m=host?.closest('.modal');
  if(host){host.dataset.creatorStep313=context313.step||'manager';host.dataset.creatorId313=context313.id||'';}
- if(m){m.classList.add('creator-dialog97');m.dataset.creatorStep313=context313.step||'manager';if(!same)m.scrollTop=0;}
- if(stable313)window.SepiaUsability313.restore(stable313,{focus:true,repeat:true});
+ if(m){m.classList.add('creator-dialog97');m.dataset.creatorStep313=context313.step||'manager';}
+ const position=host&&creatorPositions97.get(creatorViewKey97(host));
+ if(position)window.SepiaUsability313.restore(position,{focus:true,repeat:true});
  else requestAnimationFrame(()=>{if(host===creatorHost97())host?.querySelector('[data-creator-title97]')?.focus({preventScroll:true});});
 }
 
 function creatorShell97(body){return '<section class="creator97" data-creator-host97 data-creator-profile97="'+esc(creatorProfile97())+'">'+body+
- '<div class="creator-save97"><span role="status" aria-live="polite" data-creator-status97></span>'+creatorButton97('Retry saving','retry','hidden')+creatorButton97('Discard unsaved edits','discard-ask','hidden')+'</div>'+
+ '<div class="creator-save97" hidden>'+creatorButton97('Retry saving','retry')+creatorButton97('Discard unsaved edits','discard-ask')+'</div>'+
  '<div data-creator-discard97 hidden><strong>Discard unsaved edits?</strong><div class="creator-actions97">'+creatorButton97('Discard','discard-confirm')+creatorButton97('Keep editing','discard-cancel')+'</div></div>'+
  '<p class="creator-error97" role="alert" data-creator-error97 hidden></p></section>';}
 function creatorManager97(mode=creatorMode97){
@@ -24119,7 +24204,7 @@ function creatorManager97(mode=creatorMode97){
  const saved='<section class="creator-saved97"><h3>Saved drafts</h3>'+
   (rows?'<div class="creator-drafts97">'+rows+'</div>':'<p>No saved drafts.</p>')+'</section>';
  creatorModal97(creatorShell97(start+saved+(!mode?creatorFinishedList106():'')+(full?'<p role="alert">Vault limit: 200 sheets.</p>':'')));
- creatorStatus97('');
+ creatorStatus97();
 }
 function creatorOpen97(id){
  const c=state.characters.find(x=>x.id===id);
@@ -24158,7 +24243,7 @@ function creatorRender97(display=null){
  if(step==='languages'&&CreatorLearning103.needsLanguages(c))creatorHost97().querySelector('[data-creator-action97="forward"]').disabled=true;
  creatorRefreshSpells103(c);creatorRefreshCommerce104(c);creatorRefreshLoadout105(c);creatorRefreshCampaign106(c);
  if(step==='wealth'&&!CreatorCommerce104.ready(c))creatorHost97().querySelector('[data-creator-action97="forward"]').disabled=true;
- creatorStatus97('Saved');creatorRefreshAge108(c);creatorRefreshSkills109(c);
+ creatorStatus97();creatorRefreshAge108(c);creatorRefreshSkills109(c);
 }
 function creatorOwnerForRender97(){
  const session=creatorSession97,c=state.characters.find(x=>x.id===session?.id);
@@ -24175,7 +24260,7 @@ function creatorSave97(nextStep=null){
   const c=creatorOwner97(),host=creatorHost97(),values=creatorValues97(host,c);
   R.assert(nextStep===null||CreatorDraft97.STEPS.includes(nextStep),'Unknown Creator step.');
   const changed=Object.keys(values).some(key=>JSON.stringify(c[key])!==JSON.stringify(values[key]))||(nextStep!==null&&nextStep!==c.creator97.step);
-  if(!changed){creatorStatus97('Saved');creatorRefreshStyle101(c);creatorRefreshSpells103(c);creatorRefreshCommerce104(c);creatorRefreshLoadout105(c);creatorRefreshCampaign106(c);creatorRefreshAge108(c);creatorRefreshSkills109(c);return true;}
+  if(!changed){creatorStatus97();creatorRefreshStyle101(c);creatorRefreshSpells103(c);creatorRefreshCommerce104(c);creatorRefreshLoadout105(c);creatorRefreshCampaign106(c);creatorRefreshAge108(c);creatorRefreshSkills109(c);return true;}
   const before=R.copy(state);
   try{
    for(const [key,value]of Object.entries(values))c[key]=value;
@@ -24183,7 +24268,7 @@ function creatorSave97(nextStep=null){
    CreatorDraft97.normalize(c.creator97);
    if(!persist())throw Error(storageError||'Browser storage could not save this draft.');
   }catch(e){state=before;throw e;}
-  creatorSession97.stamp=creatorStamp97(current());creatorStatus97('Saved');creatorRefreshStyle101(current());creatorRefreshSpells103(current());creatorRefreshCommerce104(current());creatorRefreshLoadout105(current());creatorRefreshCampaign106(current());creatorRefreshAge108(current());creatorRefreshSkills109(current());return true;
+  creatorSession97.stamp=creatorStamp97(current());creatorStatus97();creatorRefreshStyle101(current());creatorRefreshSpells103(current());creatorRefreshCommerce104(current());creatorRefreshLoadout105(current());creatorRefreshCampaign106(current());creatorRefreshAge108(current());creatorRefreshSkills109(current());return true;
  }catch(e){return creatorFail97(e);}finally{creatorSaving97=false;}
 }
 function creatorDirty97(){
@@ -24207,13 +24292,14 @@ const creatorCloseBefore97=close;
 close=function(...args){
  if(creatorHost97()&&creatorSession97&&!creatorSave97())return false;
  clearTimeout(creatorTimer97);creatorTimer97=0;creatorSession97=null;creatorPending97=null;creatorMutation98=null;
+ creatorPositions97.clear();
  return creatorCloseBefore97(...args);
 };
 const creatorChangeVaultBefore97=changeVault49;
 changeVault49=function(next){if(creatorHost97()&&creatorSession97&&!creatorSave97())return false;return creatorChangeVaultBefore97(next);};
 window.addEventListener('input',e=>{
  const el=e.target;if(el.matches?.('[data-creator-language-search103]')&&el.closest('[data-creator-host97]')){try{creatorLanguageSearch103(el);}catch(error){creatorFail97(error);}return;}if(!el.matches?.('[data-creator-field97],[data-creator-ability97]')||!el.closest('[data-creator-host97]'))return;
- clearTimeout(creatorTimer97);creatorStatus97('Editing');
+ clearTimeout(creatorTimer97);creatorStatus97();
  const host=creatorHost97();creatorTimer97=setTimeout(()=>{creatorTimer97=0;if(host===creatorHost97())creatorSave97();},350);
 },true);
 window.addEventListener('change',e=>{
@@ -24245,7 +24331,7 @@ window.addEventListener('click',e=>{
   else if(a==='new')creatorNew97();
   else if(a==='drafts'){if(creatorSave97())creatorManager97();}
   else if(a==='resume')creatorOpen97(button.dataset.creatorId97);
-  else if(a==='retry'){if(creatorMutation98)creatorCommitMutation98();else if(creatorSession97)creatorSave97();else if(creatorPending97)creatorNew97();else creatorStatus97('');}
+  else if(a==='retry'){if(creatorMutation98)creatorCommitMutation98();else if(creatorSession97){if(creatorSave97())creatorRender97();}else if(creatorPending97)creatorNew97();else creatorStatus97();}
   else if(a==='skills-select109'||a==='skills-clear109')creatorSelectSkills109(a==='skills-select109');
   else if(a==='skills-roll109')creatorRun98('skills-roll109');
   else if(a==='roll-style101')creatorRun98('style-roll101');
@@ -24334,22 +24420,35 @@ function creatorToggleCustom313(el,host){
 function creatorRememberCustom313(host,c,keys){
  const details=CreatorDetails102.ensure(c);for(const key of keys){const el=host.querySelector('[data-custom-choice313="'+key+'"]');details.customFields[key]=!!el?.checked;}
 }
+const CREATOR_CLASS_DESCRIPTIONS98={
+ fighter:'Uses any armor and specializes in a Fighting Style.',
+ mage:'Learns and casts spells, then replenishes them for later use.',
+ cleric:'Turns undead and gains Aldrua’s miracles at level 2.',
+ elf:'Advances along Fighting-Man and Magic-User tracks, choosing one for each adventure’s experience.',
+ dwarf:'A Fighting-Man skilled with axes and hammers, with stronger saving throws against magic.',
+ hobbit:'A Fighting-Man skilled with the sling and stealth in towns.',
+ orc:'A Fighting-Man immune to fear and morale failure while defending their own lair.'
+};
 function creatorRaceBody98(c){
  const items=CreatorChoices98.RACES.filter(k=>state.pack.races[k]).map(k=>[k,state.pack.races[k].name]);
  if(!items.some(([k])=>k===c.race))items.unshift([c.race,(state.pack.races[c.race]?.name||c.race)+' — Unavailable in Creator']);
- let text=creatorSelect98('Race','race',items,c.race,CreatorChoices98.canChangeProfile(c)?'':'disabled');
- text+='<span class="creator-coming98">Psionic Amazon — Coming soon</span>';
- const cls=Object.values(CreatorChoices98.classes(c,state)).map(q=>q.name);
- const traits=SepiaRules.ruleItems(R.copy(c),R,state).race;
- text+='<section class="creator-race98" aria-live="polite"><h4>'+esc(raceName(c))+'</h4><div class="creator-summary98"><b>Classes</b><span>'+esc(cls.join(' · ')||'—')+'</span></div><h4>Benefits & drawbacks</h4><ul>'+traits.map(t=>'<li>'+esc(t)+'</li>').join('')+'</ul></section>';
- return text;
+ const classes=Object.entries(CreatorChoices98.classes(c,state)).map(([id,entry])=>
+  '<li><strong>'+esc(entry.name)+'</strong><p>'+esc(CREATOR_CLASS_DESCRIPTIONS98[id])+'</p></li>'
+ ).join('');
+ const traits=SepiaRules.raceTraitDetails(R.copy(c),R,state).map(([title,description])=>
+  '<li><h5>'+esc(title)+'</h5><p>'+esc(description)+'</p></li>'
+ ).join('');
+ return creatorSelect98('Race','race',items,c.race,CreatorChoices98.canChangeProfile(c)?'':'disabled')+
+  '<section class="creator-race98" aria-live="polite" data-no-fit315><h4>Available Classes</h4><ul role="list">'+classes+
+  '<li class="creator-coming98"><strong>Psionic Amazon</strong><p>Coming soon</p></li></ul>'+
+  (traits?'<h4>Benefits &amp; Drawbacks</h4><ul role="list">'+traits+'</ul>':'')+'</section>';
 }
 function creatorClassBody98(c){
  const list=Object.entries(CreatorChoices98.classes(c,state)).map(([k,q])=>[k,q.name]);
  if(!list.some(([k])=>k===c.class))list.unshift([c.class,(state.pack.classes[c.class]?.name||c.class)+' — Unavailable in Creator']);
  const q=R.profile(R.copy(c),state),saves=R.saves(R.copy(c),state);
  return creatorSelect98('Class','class',list,c.class,CreatorChoices98.canChangeProfile(c)?'':'disabled')+
- '<div class="creator-coming98">Psionic Amazon — Coming soon<br>Summoner — Coming soon<br>The Expert — Coming soon</div>'+
+ '<div class="creator-coming98">Summoner — Coming soon<br>The Expert — Coming soon</div>'+
  '<dl class="creator-review97"><div><dt>Level</dt><dd>'+esc(c.level)+'</dd></div><div><dt>Prime requisite</dt><dd>'+esc(R.ABILITIES.find(([k])=>k===q.prime)?.[1]||'—')+'</dd></div><div><dt>Base THAC0</dt><dd>'+esc(R.thac0(c,state)??'—')+'</dd></div>'+ (c.race==='elf'?'<div><dt>Fighting-Man / Magic-User levels</dt><dd>'+esc(c.x.elf.fighterLevel)+' / '+esc(c.x.elf.mageLevel)+'</dd></div>':'')+
  (saves?R.SAVE_NAMES.map((n,i)=>'<div><dt>'+esc(n)+'</dt><dd>'+esc(saves[i])+'</dd></div>').join(''):'')+'</dl>';
 }
@@ -25210,7 +25309,7 @@ function creatorCompletionView106(id){
  const c=state.characters.find(x=>x.id===id);R.assert(c?.creator97?.completion106,'Completed character not found.');const f=c.creator97.completion106;
  const row=(k,v)=>'<div><dt>'+esc(k)+'</dt><dd>'+esc(v??'—')+'</dd></div>';
  creatorModal97(creatorShell97(creatorNav97('Character saved',-1)+'<dl class="creator-review97">'+row('Name',c.name)+row('Account',P49.profile(state).name)+row('Completion role',f.role==='pc'?'Player character':creatorClassedLabel97(c))+row('Recorded account',f.account)+row('Status',c.status)+row('Registration',c.registered?'Registered':'No player registration')+row('Recorded slot balance',f.pointsAfter)+row('Date',c.gameDate)+row('Location',c.location)+'</dl><div class="creator-actions97">'+creatorButton97('Open character sheet','finish-open106','data-creator-id97="'+esc(c.id)+'"')+creatorButton97('Export character','finish-export106','data-creator-id97="'+esc(c.id)+'"')+'</div>'));
- creatorStatus97('Saved');
+ creatorStatus97();
 }
 function creatorFinishedList106(){
  const list=state.characters.filter(c=>c.creator97?.completion106);if(!list.length)return '';
@@ -25295,12 +25394,20 @@ const mergeOriginalPersist=persist;
 let mergeSyncing=false;
 persist=function(){const result=mergeOriginalPersist();if(!mergeSyncing)window.dispatchEvent(new CustomEvent('sepia-character-saved'));return result;};
 function mergeRender(update=true){
+ const panel=$('#sheet-panel-body13');
+ const position=update&&panel&&window.SepiaUsability313?.capture({within:panel.closest('.modal')});
  if(!state.playerVaults49)state=P49.initialize(state);
  const c=current(); R.enforceCampaign(c); C27.sync(c);playerBar49(); sheetActive13=c.id; sheetTab13='play';
- if(update&&sheetPanelState13&&$('#sheet-panel-body13')&&sheetPanelState13.kind!=='checks'){
-  const p=sheetPanelState13;if(contextTargetExists14(p.kind,p.id))$('#sheet-panel-body13').innerHTML=sheetPanelBody13(p.kind,p.id);
+ if(update&&sheetPanelState13&&panel&&sheetPanelState13.kind!=='checks'){
+  const p=sheetPanelState13;
+  if(contextTargetExists14(p.kind,p.id)){
+   const disclosures=[...panel.querySelectorAll('details')].map(detail=>detail.open);
+   panel.innerHTML=sheetPanelBody13(p.kind,p.id);
+   panel.querySelectorAll('details').forEach((detail,index)=>{if(index<disclosures.length)detail.open=disclosures[index];});
+  }
  }
  updateSaveStatus65();window.dispatchEvent(new CustomEvent('sepia-character-render'));
+ window.SepiaUsability313?.restore(position,{focus:true,repeat:true});
 }
 sheetRender13=mergeRender;render=mergeRender;
 sheetBeforeModal13=function(){sheetPanelState13=null;document.querySelector('#main')?.setAttribute('inert','');document.querySelector('.app-header')?.setAttribute('inert','');};
@@ -28076,7 +28183,7 @@ function renderInventory(){
  $('inventory-rows').classList.toggle('by-type',byType);
  for(const detail of document.querySelectorAll('.item-menu'))if(openMenus.has(detail.dataset.menuKey))detail.open=true;
  $('empty-inventory').hidden=matched.length>0;
- $('empty-inventory').innerHTML=entries.length?'<div class="empty-state"><h3>'+(scope==='equipped'&&!search?'No equipped items':'No matching items')+'</h3><p>'+(scope==='equipped'&&!search?'Mark an item as equipped in its editor.':'Try another search or choose All possessions.')+'</p><button type="button" data-action="clear-filters">Clear filters</button></div>':'<div class="empty-state inventory-empty312">'+icon('bag')+'<h3>Your pack is empty.</h3><p class="empty-guidance312">Add equipment you already own, or purchase items from Sepia’s catalog. Give each item a carrying location.</p><div class="empty-actions312"><button type="button" class="primary" data-action="catalog">＋ Add Item</button><button type="button" data-action="purchase-catalog">Purchase</button></div></div>';
+ $('empty-inventory').innerHTML=entries.length?'<div class="empty-state"><h3>'+(scope==='equipped'&&!search?'No equipped items':'No matching items')+'</h3><p>'+(scope==='equipped'&&!search?'Mark an item as equipped in its editor.':'Try another search or choose All possessions.')+'</p><button type="button" data-action="clear-filters">Clear filters</button></div>':'<div class="empty-state inventory-empty312">'+icon('bag')+'<h3>Your pack is empty.</h3><div class="empty-actions312"><button type="button" class="primary" data-action="catalog">＋ Add Item</button><button type="button" data-action="purchase-catalog">Purchase</button></div></div>';
  $('inventory-scope').value=scope;
  $('inventory-view').value=view;window.SepiaLedgerUI?.inventorySelection();window.SepiaCoreLayout316?.refresh();
 }
@@ -28910,7 +29017,8 @@ window.SepiaInventory={getState:()=>model.snapshot(),catalog:()=>catalog.map(x=>
  character:'M12 3a4 4 0 1 0 0 8 4 4 0 0 0 0-8ZM4 21v-2a8 8 0 0 1 16 0v2',
  skills:'M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20ZM15.5 8.5l-2 5-5 2 2-5ZM12 2v2M12 20v2M2 12h2M20 12h2',
  magic:'M12 1l2 8 8 3-8 2-2 9-2-9-9-2 9-3Z M4 4l3 3m10 10 3 3M20 4l-3 3M7 17l-3 3',
- 'treasure-deeds':'M3 9h18v12H3ZM3 9V5h18v4M10 9h4v6h-4Z',
+ psionics:'M12 5.5a3 3 0 0 0-5.8-1A3.5 3.5 0 0 0 3.7 10a3.7 3.7 0 0 0 .9 6.2A3.8 3.8 0 0 0 12 18a3.8 3.8 0 0 0 7.4-1.8 3.7 3.7 0 0 0 .9-6.2 3.5 3.5 0 0 0-2.5-5.5A3 3 0 0 0 12 5.5Zm0 0V18M6.2 4.5v2.3L8 8.5m-4.3 1.5 3.2 1.2 1.4-1m-3.7 6 2.9-.1 1.8-2m8.5-9.6v2.3L16 8.5m4.3 1.5-3.2 1.2-1.4-1m3.7 6-2.9-.1-1.8-2',
+ 'treasure-deeds':'M6 3h12l5 7-11 13L1 10l5-7Zm-5 7h22M6 3l6 20 6-20',
  log:'M12 6Q8 2 2 4v16q6-2 10 2 4-4 10-2V4q-6-2-10 2Zm0 0v16M5 8h4m-4 4h4m6-4h4m-4 4h4',
  retainers:'M8 3a3 3 0 1 0 0 6 3 3 0 0 0 0-6ZM2 21v-5a6 6 0 0 1 12 0v5M17 4a3 3 0 1 1 0 6m0 3a5 5 0 0 1 5 5v3'
  };
@@ -29122,7 +29230,8 @@ window.SepiaInventory={getState:()=>model.snapshot(),catalog:()=>catalog.map(x=>
 <style id="sepia-icons-style313">
 /* Sepia 3.1.3: icons, item menus and inventory folders. */
 .sepia-icon313{display:inline-flex!important;vertical-align:-.18em;align-items:center;justify-content:center;flex:0 0 1.15em;width:1.15em;height:1.15em;margin-right:.35em;color:var(--gold,currentColor);pointer-events:none;line-height:1}
-.native-icon-covered313{display:none!important}
+.native-icon-covered313,.native-symbol-hidden313{display:none!important}
+.native-symbol-replacement313{margin:0}
 .sepia-icon313 svg,.sepia-icon313 img{display:block;width:100%;height:100%;object-fit:contain}.sepia-icon313.is-pixel313 svg,.sepia-icon313.is-pixel313 img{image-rendering:pixelated}
 .sepia-icon313[data-coin313=gp]{color:#ddb950}.sepia-icon313[data-coin313=pp]{color:#d3dbef}.sepia-icon313[data-coin313=ep]{color:#cfc18d}.sepia-icon313[data-coin313=sp]{color:#bfc9d7}.sepia-icon313[data-coin313=cp]{color:#c88554}
 body[data-icons313=off] .sepia-icon313{display:none!important}
@@ -29207,6 +29316,8 @@ const paths={
  'vault-slots':'M3 3h7v7H3ZM14 3h7v7h-7ZM3 14h7v7H3ZM14 14h7v7h-7Z',
  'vault-restore-character':'M10 3a3 3 0 1 0 0 6 3 3 0 1 0 0-6ZM4 20v-3a6 6 0 0 1 9-5m1 5a4 4 0 1 1 1 4m-2-6v4h4',
  'vault-restore-entry':'M4 3h12v7M4 3v18h8M7 7h5m-5 4h5m-5 4h4m3 2a4 4 0 1 1 1 4m-2-6v4h4',
+ brain:'M12 5.5a3 3 0 0 0-5.8-1A3.5 3.5 0 0 0 3.7 10a3.7 3.7 0 0 0 .9 6.2A3.8 3.8 0 0 0 12 18a3.8 3.8 0 0 0 7.4-1.8 3.7 3.7 0 0 0 .9-6.2 3.5 3.5 0 0 0-2.5-5.5A3 3 0 0 0 12 5.5Zm0 0V18M6.2 4.5v2.3L8 8.5m-4.3 1.5 3.2 1.2 1.4-1m-3.7 6 2.9-.1 1.8-2m8.5-9.6v2.3L16 8.5m4.3 1.5-3.2 1.2-1.4-1m3.7 6-2.9-.1-1.8-2',
+ search:'M10.5 4a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13Zm4.6 11.1L21 21',
  gem:'M6 3h12l5 7-11 13L1 10l5-7Zm-5 7h22M6 3l6 20 6-20'
 };
 // Hand-drawn 8 × 8 sprites. Every lit cell is a crisp square, independent of fonts.
@@ -29243,40 +29354,47 @@ const pixels={
  history:['00111100','01222210','12012001','11112001','00011101','10000101','01222210','00111100'],
  rollHistory:['01101110','12212221','12112221','12211111','12111221','12212121','01112211','00011111'],
  chest:['11111111','12222221','12222221','11111111','12211221','12211221','12222221','11111111'],
+ brain:['01100110','12211221','12111121','22111122','12111121','12211221','02211220','00100100'],
+ search:['01110000','10001000','10001000','10001000','01110000','00001100','00000110','00000011'],
  gem:['00111100','01211210','12111121','11111111','01211210','00111100','00011000','00000000']
 };
-let pref={style:'standard',enabled:true,custom:{}},revision=0,scheduled=false,uploading=false,uploadToken=0;
-try{const saved=JSON.parse(localStorage.getItem(KEY)||'null');if(saved&&typeof saved==='object'){pref.style=saved.style==='pixel'?'pixel':'standard';pref.enabled=saved.enabled!==false;if(saved.custom&&typeof saved.custom==='object'&&!Array.isArray(saved.custom))for(const [k,v]of Object.entries(saved.custom).slice(0,200))if(k.length<220&&typeof v==='string'&&v.length<120000&&/^data:image\/(?:png|jpeg|webp);base64,[A-Za-z0-9+/=]+$/.test(v))pref.custom[k]=v;}}catch(_){}
+let pref={style:'standard',enabled:true,custom:{},shapes:{}},revision=0,scheduled=false,uploading=false,uploadToken=0;
+try{const saved=JSON.parse(localStorage.getItem(KEY)||'null');if(saved&&typeof saved==='object'){pref.style=saved.style==='pixel'?'pixel':'standard';pref.enabled=saved.enabled!==false;if(saved.custom&&typeof saved.custom==='object'&&!Array.isArray(saved.custom))for(const [k,v]of Object.entries(saved.custom).slice(0,200))if(k.length<220&&typeof v==='string'&&v.length<120000&&/^data:image\/(?:png|jpeg|webp);base64,[A-Za-z0-9+/=]+$/.test(v))pref.custom[k]=v;if(saved.shapes&&typeof saved.shapes==='object'&&!Array.isArray(saved.shapes))for(const [k,v]of Object.entries(saved.shapes).slice(0,200))if(k.length<220&&Object.hasOwn(paths,v))pref.shapes[k]=v;}}catch(_){}
 let folders={};try{const raw=JSON.parse(localStorage.getItem(FOLDERS)||'{}');if(raw&&typeof raw==='object'&&!Array.isArray(raw))folders=raw;}catch(_){}
 const catalog=()=>S.catalog?.()||[],model=()=>I.getModel(),character=()=>S.current()?.id||'default';
+const nativeSymbols=new Map();
 function semantic(key,label=''){
+ if(key.startsWith('control:'))return {shape:'gem',fallback:key};
  const parts=String(key).split(':'),kind=parts.shift(),id=parts.join(':'),lookup=kind==='item'?(catalog().find(x=>x.id===id)||model().state.items.find(x=>x.id===id||x.catalogId===id)):null;
  const name=String(lookup?.name||label||id).toLowerCase(),category=lookup?.category||((kind==='category')?id:'');
  if(kind==='coin')return {shape:'coin',fallback:'coin:'+id,coin:id};
  if(kind==='header'||kind==='option'){
-  const map={inventory:'bag',equipment:'bag',cart:'cart',shop:'chest',stats:'chart',statistics:'chart',attributes:'chart',character:'person',identity:'person',appearance:'person',skills:'map',magic:'magic',psionics:'gem',languages:'scroll',log:'book',history:'history','roll-history':'rollHistory',retainers:'person',wealth:'coin',purse:'coin','treasure-deeds':'chest',treasure:'chest','hit-points':'heart',hp:'heart',encumbrance:'bag',settings:'settings',theme:'magic',icons:'gem',display:'settings',roll:'dice',reroll:'dice',add:'plus',purchase:'cart',edit:'edit',remove:'trash',check:'check',folder:'folder'};
+  const map={inventory:'bag',equipment:'bag',cart:'cart',shop:'chest',stats:'chart',statistics:'chart',attributes:'chart',character:'person',identity:'person',appearance:'person',skills:'map',magic:'magic',psionics:'brain','equipment-search':'search',languages:'scroll',log:'book',history:'history','roll-history':'rollHistory',retainers:'person',wealth:'coin',purse:'coin','treasure-deeds':'gem',treasure:'chest','hit-points':'heart',hp:'heart',encumbrance:'bag',settings:'settings',theme:'magic',icons:'gem',display:'settings',roll:'dice',reroll:'dice',add:'plus',purchase:'cart',edit:'edit',remove:'trash',check:'check',folder:'folder'};
   return {shape:map[id]||(paths[id]?id:null)||(/spell|illusion/.test(id)?'magic':/style|weapon|combat|attack/.test(id)?'sword':/save|finish|confirm|apply/.test(id)?'check':/roll|random/.test(id)?'dice':/journal|note|book|background/.test(id)?'book':/date|calendar|quest|place/.test(id)?'map':'gem'),fallback:key};
  }
  let shape='bag';if(/arrow|quarrel|bolt|spear|javelin|pike|lance|pole/.test(name))shape='spear';else if(/bow|sling/.test(name))shape='bow';else if(/axe/.test(name))shape='axe';else if(/hammer|mace|club|morning|flail/.test(name))shape='hammer';else if(category==='weapon'||/sword|dagger|knife/.test(name))shape='sword';else if(category==='armor'||/mail|armor|armour|helmet/.test(name))shape='armor';else if(category==='shield')shape='shield';else if(category==='spellbook'||/spellbook|book/.test(name))shape='book';else if(/scroll|paper|parchment/.test(name))shape='scroll';else if(/potion|oil|water|flask|wine|bottle/.test(name))shape='potion';else if(/rations|food|bread/.test(name))shape='food';else if(/torch|candle|lantern/.test(name))shape='torch';else if(/rope|chain|cord/.test(name))shape='rope';else if(/cart|wagon|vehicle|boat|raft|ship/.test(name))shape='cart';else if(category==='transport'||/horse|mule|donkey|pony/.test(name))shape='horse';else if(/gem|jewel|ring/.test(name))shape='gem';else if(/chest|coffer/.test(name))shape='chest';
  return {shape,fallback:'category:'+(category||'custom')};
 }
 function markup(key,label=''){
- const spec=semantic(key,label),custom=pref.custom[key]||pref.custom[spec.fallback];
+ const spec=semantic(key,label),selected=pref.shapes[key],custom=pref.custom[key]||(!selected&&pref.custom[spec.fallback]);
  if(custom)return '<img alt="" src="'+custom+'" decoding="async">';
- if(spec.shape==='discord')return '<svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="'+paths.discord+'"/></svg>';
- if(pref.style==='pixel'&&!spec.shape.startsWith('vault-')){const cells=pixels[spec.shape]||pixels.bag;return '<svg viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true">'+cells.map((r,y)=>[...r].map((c,x)=>c==='0'?'':'<rect x="'+x+'" y="'+y+'" width="1" height="1" fill="currentColor"'+(c==='2'?' opacity=".32"':'')+'/>').join('')).join('')+'</svg>';}
- return '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="'+(paths[spec.shape]||paths.bag)+'"/></svg>';
+ if(!selected&&nativeSymbols.has(key))return nativeSymbols.get(key).markup;
+ const shape=selected||pref.shapes[spec.fallback]||spec.shape;
+ if(shape==='discord')return '<svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="'+paths.discord+'"/></svg>';
+ const cells=pixels[shape];
+ if(pref.style==='pixel'&&cells)return '<svg viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true">'+cells.map((r,y)=>[...r].map((c,x)=>c==='0'?'':'<rect x="'+x+'" y="'+y+'" width="1" height="1" fill="currentColor"'+(c==='2'?' opacity=".32"':'')+'/>').join('')).join('')+'</svg>';
+ return '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="'+(paths[shape]||paths.bag)+'"/></svg>';
 }
 function setIcon(host,key,label=''){
  if(!host)return;let icon=host.matches('.sepia-icon313,[data-icon-key313]')&&host.tagName==='SPAN'?host:host.querySelector(':scope>.sepia-icon313');
- if(!icon){icon=document.createElement('span');host.prepend(icon);}icon.classList.add('sepia-icon313');icon.setAttribute('aria-hidden','true');icon.dataset.iconKey313=key;icon.dataset.iconLabel313=label;
+ if(!icon){icon=host.ownerDocument.createElement('span');host.prepend(icon);}icon.classList.add('sepia-icon313');icon.setAttribute('aria-hidden','true');icon.dataset.iconKey313=key;icon.dataset.iconLabel313=label;
  const token=revision+'|'+pref.style+'|'+key+'|'+label;if(icon.dataset.iconToken313===token&&icon.firstChild)return;
  icon.dataset.iconToken313=token;icon.classList.toggle('is-pixel313',pref.style==='pixel');const coin=key.startsWith('coin:')?key.slice(5):'';if(coin)icon.dataset.coin313=coin;else delete icon.dataset.coin313;icon.innerHTML=markup(key,label);
 }
 function persist(next){
- if(Object.keys(next.custom).length>200)throw Error('Keep up to 200 custom icons. Remove an existing replacement before adding another.');
+ if(new Set([...Object.keys(next.custom),...Object.keys(next.shapes)]).size>200)throw Error('Keep up to 200 custom icons. Remove an existing replacement before adding another.');
  const encoded=JSON.stringify(next);if(encoded.length>2800000)throw Error('Custom icons have reached their storage limit. Remove an unused icon and try again.');
- localStorage.setItem(KEY,encoded);pref=next;revision++;document.body.dataset.icons313=pref.enabled?'on':'off';decorate();
+ localStorage.setItem(KEY,encoded);pref=next;revision++;decorate();decorateTracker();
 }
 function saveFolder(){try{localStorage.setItem(FOLDERS,JSON.stringify(folders));}catch(_){I.toast('The folder view could not be saved. It remains available for this visit.');}}
 function folderKey(row){return character()+'|'+($('inventory-view')?.value||'location')+'|'+(row.dataset.section||row.dataset.dropLocation||row.querySelector('b')?.textContent||'');}
@@ -29289,6 +29407,59 @@ function decorateFolders(){
    b.dataset.folderKey313=key;b.setAttribute('aria-expanded',String(!folders[key]));b.title=(folders[key]?'Expand ':'Collapse ')+(b.querySelector('b')?.textContent||'folder');{const arrow=b.querySelector('.folder-arrow313'),glyph=folders[key]?'▸':'▾';if(arrow.textContent!==glyph)arrow.textContent=glyph;}setIcon(b,'header:folder');
    row.hidden=false;hidden=!!folders[key];
   }else row.hidden=hidden;
+ }
+}
+const symbolControls='button,a,summary,label,[role="button"],[role="tab"]';
+function symbolLabel(owner){
+ const label=owner.querySelector(':scope > .sr-only')?.textContent||owner.getAttribute('aria-label')||owner.getAttribute('title')||owner.textContent;
+ return label.trim().replace(/^[×✕☼☾⚙⋯…▴▾▸▿←→−+↑↓⠿]\s*/u,'')||label.trim()||'Control';
+}
+function nativeSymbol(owner){
+ if(!owner||owner.closest('#icons-dialog313,#context-menu313'))return null;
+ const mark=owner.querySelector(':scope > svg:not(.native-icon-covered313),:scope > .native-symbol-original313,:scope > [aria-hidden="true"]:not(.sepia-icon313) > svg');
+ const symbol=mark&&mark.parentElement!==owner?mark.parentElement:mark;
+ const glyph=symbol?null:[...owner.childNodes].find(node=>node.nodeType===3&&/^\s*[×✕☼☾⚙⋯…▴▾▸▿←→−+↑↓⠿](?:\s|$)/u.test(node.data));
+ if(!symbol&&!glyph)return null;
+ const label=symbolLabel(owner),scope=owner.ownerDocument===document?'sepia:':'psionics:';
+ const action=owner.dataset.action||owner.dataset.act||owner.dataset.creatorAction97;
+ const detail=[owner.getAttribute('href'),owner.dataset.target,owner.dataset.key,owner.dataset.id,owner.dataset.sheetKind13,owner.dataset.sheetId13].filter(Boolean);
+ const identity=owner.id||[action,...(detail.length?detail:[label])].filter(Boolean).join(':');
+ const key='control:'+scope+identity.toLowerCase().replace(/[^a-z0-9_-]+/g,'-').slice(0,150);
+ const defaultMarkup=mark?.localName==='svg'?mark.outerHTML:esc(symbol?.textContent||glyph.data.trim()[0]);
+ return {owner,key,label,symbol,glyph,defaultMarkup};
+}
+function rememberNative(info){
+ if(!nativeSymbols.has(info.key)||!info.symbol?.classList.contains('native-symbol-hidden313')){
+  nativeSymbols.set(info.key,{label:info.label,markup:info.defaultMarkup});
+ }
+}
+function decorateNative(doc){
+ if(!doc?.body)return;
+ doc.body.dataset.icons313=pref.enabled?'on':'off';
+ if(![...Object.keys(pref.shapes),...Object.keys(pref.custom)].some(key=>key.startsWith('control:'))&&!doc.querySelector('.native-symbol-replacement313'))return;
+ for(const owner of doc.querySelectorAll(symbolControls)){
+  const current=owner.querySelector(':scope > .native-symbol-replacement313');
+  if(owner.querySelector(':scope > .sepia-icon313:not(.native-symbol-replacement313)'))continue;
+  const info=nativeSymbol(owner);
+  if(!info)continue;
+  let symbol=info.symbol;
+  if(!pref.shapes[info.key]&&!pref.custom[info.key]){
+   symbol?.classList.remove('native-symbol-hidden313');current?.remove();continue;
+  }
+  rememberNative(info);
+  if(!symbol){
+   const glyph=info.glyph,at=glyph.data.search(/\S/u),tail=glyph.splitText(at);
+   tail.splitText(1);
+   symbol=doc.createElement('span');symbol.className='native-symbol-original313';
+   tail.before(symbol);symbol.append(tail);
+  }
+  symbol.classList.add('native-symbol-hidden313');
+  const replacement=current||doc.createElement('span');
+  if(!current){
+   replacement.className='sepia-icon313 native-symbol-replacement313';
+   symbol.before(replacement);
+  }
+  setIcon(replacement,info.key,info.label);
  }
 }
 function wrapName(button){if(button&&!button.querySelector('.name-text313')){const label=document.createElement('span');label.className='name-text313';while(button.firstChild)label.append(button.firstChild);button.append(label);}}
@@ -29309,33 +29480,47 @@ function decorate(){
  for(const el of document.querySelectorAll('#moon-navigation311 [data-moon-target],#theme-button312')){for(const svg of el.querySelectorAll(':scope>svg'))svg.classList.add('native-icon-covered313');const key=el.id==='theme-button312'?'option:theme':'header:'+el.dataset.moonTarget;setIcon(el,key,el.textContent);}
  for(const el of document.querySelectorAll('[data-creator-action97="loadout-pick105"]')){const type=el.dataset.loadoutType105,key=el.dataset.loadoutKey105,label=el.textContent.trim();if(type==='books')setIcon(el,'category:spellbook',label);else if(type==='coins'){const denom=Object.keys(coinNames).find(d=>new RegExp('\\b'+d+'\\b','i').test(label));setIcon(el,denom?'coin:'+denom:'header:purse',label);}else setIcon(el,'item:'+key,label);}
  for(const el of document.querySelectorAll('.sheet-list13>*'))if(!el.title)el.title=el.textContent.trim();
- decorateFolders();
+ decorateFolders();decorateNative(document);
 }
 function schedule(){if(!scheduled){scheduled=true;requestAnimationFrame(decorate);}}
-const dlg=document.createElement('dialog');dlg.id='icons-dialog313';dlg.setAttribute('aria-labelledby','icons-title313');dlg.innerHTML='<header><h2 id="icons-title313">Icons</h2><button type="button" id="icons-close313" aria-label="Close icons">×</button></header><label for="icons-style313">Built-in icon style</label><select id="icons-style313"><option value="standard">Standard line icons</option><option value="pixel">Pixel sprites</option></select><label class="icon-check313"><input id="icons-enabled313" type="checkbox"> Show icons throughout the app</label><label for="icons-search313">Custom icon for</label><input id="icons-search313" type="search" placeholder="Find an item, coin, category or heading…"><select id="icons-target313" aria-label="Item, coin, category or heading"></select><p class="icon-target-help313">An item replacement applies to that item. A category replacement covers items without their own custom icon.</p><div id="icons-preview313"></div><div class="icons-actions313"><button type="button" id="icons-upload313">Upload custom icon</button><button type="button" id="icons-remove313">Use built-in icon</button></div><input type="file" id="icons-file313" accept="image/png,image/jpeg,image/webp" hidden><p>PNG, JPEG or WebP · maximum 2 MB. Icons stay in this browser. Choose Pixel sprites for crisp, square artwork.</p><p id="icons-status313" role="status"></p><p id="icons-error313" role="alert" hidden></p><footer class="icons-footer313"><button type="button" id="icons-done313">Done</button></footer>';document.body.append(dlg);
+const dlg=document.createElement('dialog');dlg.id='icons-dialog313';dlg.setAttribute('aria-labelledby','icons-title313');dlg.innerHTML='<header><h2 id="icons-title313">Icons</h2><button type="button" id="icons-close313" aria-label="Close icons">×</button></header><label for="icons-style313">Built-in icon style</label><select id="icons-style313"><option value="standard">Standard line icons</option><option value="pixel">Pixel sprites</option></select><label class="icon-check313"><input id="icons-enabled313" type="checkbox"> Show icons throughout the app</label><label for="icons-search313">Custom icon for</label><input id="icons-search313" type="search" placeholder="Find an item, coin, category or control…"><select id="icons-target313" aria-label="Symbol target"></select><label for="icons-shape313">Symbol</label><select id="icons-shape313"></select><p class="icon-target-help313">An item replacement applies to that item. A category replacement covers items without their own custom icon.</p><div id="icons-preview313"></div><div class="icons-actions313"><button type="button" id="icons-upload313">Upload custom icon</button><button type="button" id="icons-remove313">Use built-in icon</button></div><input type="file" id="icons-file313" accept="image/png,image/jpeg,image/webp" hidden><p>PNG, JPEG or WebP · maximum 2 MB. Icons stay in this browser. Choose Pixel sprites for crisp, square artwork.</p><p id="icons-status313" role="status"></p><p id="icons-error313" role="alert" hidden></p><footer class="icons-footer313"><button type="button" id="icons-done313">Done</button></footer>';document.body.append(dlg);
+const shapeChooser=$('icons-shape313');
+const names={rollHistory:'Die and open book',gem:'Gem',brain:'Brain',search:'Magnifying glass',magic:'Spark',dice:'Die',bag:'Bag'};
+shapeChooser.innerHTML='<option value="">Default symbol</option>'+Object.keys(paths).map(shape=>'<option value="'+shape+'">'+esc(names[shape]||shape[0].toUpperCase()+shape.slice(1).replaceAll('-',' '))+'</option>').join('');
 let iconOpener=null,targetKey='category:weapon';
+shapeChooser.addEventListener('change',()=>{
+ try{
+  const next=copy(pref);delete next.custom[targetKey];
+  if(shapeChooser.value)next.shapes[targetKey]=shapeChooser.value;else delete next.shapes[targetKey];
+  persist(next);previewIcon();iconStatus('Symbol saved.');
+ }catch(e){previewIcon();iconError(e);}
+});
 function targets(){
  const out=Object.entries(cats).map(([k,v])=>['category:'+k,v+' · category']);out.push(...Object.entries(coinNames).map(([k,v])=>['coin:'+k,v+' pieces ('+k.toUpperCase()+')']));
- const headers={inventory:'Inventory',stats:'Statistics',character:'Character',skills:'Skills',magic:'Magic','treasure-deeds':'Treasure & deeds',log:'Log',retainers:'Retainers',equipment:'Equipment',encumbrance:'Encumbrance',shop:'Shop',cart:'Cart',history:'Roll history'};out.push(...Object.entries(headers).map(([k,v])=>['header:'+k,v+' · heading']),['option:roll-history','Roll history · menu']);
- const seen=new Set(out.map(x=>x[0]));for(const item of [...catalog(),...model().state.items]){const key='item:'+(item.catalogId||item.id);if(!seen.has(key)){seen.add(key);out.push([key,item.name+' · item']);}}return out;
+ const headers={inventory:'Inventory',stats:'Statistics',character:'Character',skills:'Skills',magic:'Magic',psionics:'Psionics','treasure-deeds':'Treasure & deeds',log:'Log',retainers:'Retainers',equipment:'Equipment',encumbrance:'Encumbrance',shop:'Shop',cart:'Cart',history:'Roll history'};out.push(...Object.entries(headers).map(([k,v])=>['header:'+k,v+' · heading']),['option:roll-history','Roll history · menu']);
+ const seen=new Set(out.map(x=>x[0])),add=(key,label)=>{if(key&&!seen.has(key)){seen.add(key);out.push([key,label||key]);}};
+  for(const item of [...catalog(),...model().state.items])add('item:'+(item.catalogId||item.id),item.name+' · item');
+  for(const el of document.querySelectorAll('[data-icon-key313]'))add(el.dataset.iconKey313,el.dataset.iconLabel313);
+  for(const [key,info] of nativeSymbols)add(key,info.label);
+  return out;
 }
 function renderTargets(){const all=targets(),q=$('icons-search313').value.trim().toLowerCase(),current=all.find(x=>x[0]===targetKey),shown=all.filter(x=>!q||x[1].toLowerCase().includes(q));if(current&&!shown.some(x=>x[0]===targetKey))shown.unshift(current);$('icons-target313').innerHTML=shown.map(([k,v])=>'<option value="'+esc(k)+'"'+(k===targetKey?' selected':'')+'>'+esc(v)+'</option>').join('');if(!shown.some(x=>x[0]===targetKey))targetKey=shown[0]?.[0]||'category:weapon';$('icons-target313').value=targetKey;previewIcon();}
 function iconError(e){$('icons-error313').textContent=e?.message||String(e);$('icons-error313').hidden=false;$('icons-status313').textContent='';}
 function iconStatus(message){$('icons-error313').hidden=true;$('icons-status313').textContent=message;}
-function previewIcon(){const label=targets().find(x=>x[0]===targetKey)?.[1]||targetKey,spec=semantic(targetKey,label),own=!!pref.custom[targetKey],inherited=!own&&!!pref.custom[spec.fallback];$('icons-preview313').innerHTML='<span class="sepia-icon313'+(pref.style==='pixel'?' is-pixel313':'')+'" aria-hidden="true">'+markup(targetKey,label)+'</span><span>'+esc(label)+'<small>'+(own?'Custom icon':inherited?'Custom category icon':pref.style==='pixel'?'Built-in pixel sprite':'Built-in line icon')+'</small></span>';$('icons-remove313').disabled=!own;$('icons-remove313').title=own?'Remove this custom replacement.':'This target already uses the built-in or category icon.';}
-function openIcons(key){closeMenu();if(key)targetKey=key;iconOpener=document.activeElement;$('icons-style313').value=pref.style;$('icons-enabled313').checked=pref.enabled;$('icons-search313').value='';renderTargets();iconStatus('Changes save as you make them.');if(!dlg.open)dlg.showModal();$('icons-style313').focus({preventScroll:true});}
+function previewIcon(){const label=targets().find(x=>x[0]===targetKey)?.[1]||targetKey,spec=semantic(targetKey,label),own=!!(pref.custom[targetKey]||pref.shapes[targetKey]),inherited=!own&&!!(pref.custom[spec.fallback]||pref.shapes[spec.fallback]);shapeChooser.value=pref.shapes[targetKey]||'';$('icons-preview313').innerHTML='<span class="sepia-icon313'+(pref.style==='pixel'?' is-pixel313':'')+'" aria-hidden="true">'+markup(targetKey,label)+'</span><span>'+esc(label)+'<small>'+(pref.custom[targetKey]?'Custom image':pref.shapes[targetKey]?'Selected symbol':inherited?'Custom category icon':pref.style==='pixel'?'Built-in pixel sprite':'Built-in line icon')+'</small></span>';$('icons-remove313').disabled=!own;$('icons-remove313').title=own?'Remove this custom replacement.':'This target already uses the built-in or category icon.';}
+function openIcons(key,origin=document.activeElement){closeMenu();if(key)targetKey=key;iconOpener=origin;$('icons-style313').value=pref.style;$('icons-enabled313').checked=pref.enabled;$('icons-search313').value='';renderTargets();iconStatus('Changes save as you make them.');if(!dlg.open)dlg.showModal();$('icons-style313').focus({preventScroll:true});}
 function closeIcons(){uploadToken++;uploading=false;$('icons-upload313').disabled=false;dlg.close();if(iconOpener?.isConnected)iconOpener.focus({preventScroll:true});}
 $('icons-close313').onclick=closeIcons;$('icons-done313').onclick=closeIcons;dlg.addEventListener('cancel',e=>{e.preventDefault();closeIcons();});
 $('icons-style313').addEventListener('change',()=>{try{persist({...pref,style:$('icons-style313').value});previewIcon();iconStatus('Icon style saved.');}catch(e){$('icons-style313').value=pref.style;iconError(e);}});
 $('icons-enabled313').addEventListener('change',()=>{try{persist({...pref,enabled:$('icons-enabled313').checked});iconStatus('Icon visibility saved.');}catch(e){$('icons-enabled313').checked=pref.enabled;iconError(e);}});
 $('icons-search313').addEventListener('input',renderTargets);$('icons-target313').addEventListener('change',()=>{targetKey=$('icons-target313').value;previewIcon();});
 $('icons-upload313').addEventListener('click',()=>{$('icons-file313').value='';$('icons-file313').click();});
-$('icons-remove313').addEventListener('click',()=>{try{const next=copy(pref);delete next.custom[targetKey];persist(next);previewIcon();iconStatus('Custom replacement removed.');}catch(e){iconError(e);}});
+$('icons-remove313').addEventListener('click',()=>{try{const next=copy(pref);delete next.custom[targetKey];delete next.shapes[targetKey];persist(next);previewIcon();iconStatus('Default symbol restored.');}catch(e){iconError(e);}});
 $('icons-file313').addEventListener('change',async()=>{const file=$('icons-file313').files?.[0];if(!file)return;const key=targetKey,token=++uploadToken;let url;uploading=true;$('icons-upload313').disabled=true;try{
  if(!['image/png','image/jpeg','image/webp'].includes(file.type))throw Error('Choose a PNG, JPEG or WebP image.');if(file.size>2*1024*1024)throw Error('Choose an image under 2 MB.');
  url=URL.createObjectURL(file);const img=await new Promise((resolve,reject)=>{const image=new Image();image.onload=()=>resolve(image);image.onerror=()=>reject(Error('This image could not be opened. Choose another image.'));image.src=url;});if(token!==uploadToken)return;
  if(!img.naturalWidth||!img.naturalHeight||img.naturalWidth*img.naturalHeight>40000000)throw Error('This image is too large to use as an icon. Choose an image under 40 megapixels.');
- const canvas=document.createElement('canvas');canvas.width=canvas.height=64;const ctx=canvas.getContext('2d');const scale=Math.min(64/img.naturalWidth,64/img.naturalHeight),w=img.naturalWidth*scale,h=img.naturalHeight*scale;ctx.imageSmoothingEnabled=pref.style!=='pixel';ctx.drawImage(img,(64-w)/2,(64-h)/2,w,h);const next=copy(pref);next.custom[key]=canvas.toDataURL('image/png');persist(next);previewIcon();iconStatus('Custom icon saved for '+(targets().find(x=>x[0]===key)?.[1]||'this item')+'.');
+ const canvas=document.createElement('canvas');canvas.width=canvas.height=64;const ctx=canvas.getContext('2d');const scale=Math.min(64/img.naturalWidth,64/img.naturalHeight),w=img.naturalWidth*scale,h=img.naturalHeight*scale;ctx.imageSmoothingEnabled=pref.style!=='pixel';ctx.drawImage(img,(64-w)/2,(64-h)/2,w,h);const next=copy(pref);next.custom[key]=canvas.toDataURL('image/png');delete next.shapes[key];persist(next);previewIcon();iconStatus('Custom icon saved for '+(targets().find(x=>x[0]===key)?.[1]||'this item')+'.');
  }catch(e){if(token===uploadToken)iconError(e);}finally{if(url)URL.revokeObjectURL(url);if(token===uploadToken){uploading=false;$('icons-upload313').disabled=false;}}});
 const iconButton=document.createElement('button');iconButton.type='button';iconButton.id='icons-button313';iconButton.textContent='Icons';iconButton.setAttribute('aria-haspopup','dialog');iconButton.setAttribute('aria-controls','icons-dialog313');iconButton.addEventListener('click',()=>openIcons());$('theme-button312')?.after(iconButton);
 const menu=document.createElement('div');menu.id='context-menu313';menu.setAttribute('role','menu');menu.setAttribute('aria-label','Context actions');menu.setAttribute('popover','manual');menu.hidden=true;document.body.append(menu);let menuOrigin=null,menuItems=[],menuPoint=null;
@@ -29343,32 +29528,85 @@ function closeMenu(restore=false){if(menu.hidden)return;if(menu.matches(':popove
 function dispatch(action,values={}){I.context313.dispatch({dataset:{action,...values}});}
 function actualButton(el,label){return {label:label||el.getAttribute('aria-label')||el.textContent.trim(),disabled:!!el.disabled||el.getAttribute('aria-disabled')==='true',reason:el.title||'This action is unavailable for the current selection.',run:()=>{if(el.isConnected)el.click();else I.toast('This view changed. Open the context menu again.');}};}
 function itemActions(row){const id=row.dataset.id,kind=row.dataset.kind,cid=character();const same=fn=>()=>{if(character()!==cid)throw Error('The selected character changed. Open this menu again.');fn();};
- if(kind==='coin'){const c=model().state.coins.find(x=>x.id===id);if(!c)return [];return [{label:'Edit coins',run:same(()=>dispatch('edit-coins',{location:c.location}))},{label:'Transfer coins…',run:same(()=>dispatch('transfer'))},{label:'Make change…',run:same(()=>dispatch('exchange'))},{label:'Customize coin icon…',run:()=>openIcons('coin:'+c.denom)}];}
- const item=model().state.items.find(x=>x.id===id);if(!item)return [];const key='item:'+(item.catalogId||id),move=row.querySelector('[data-move-kind]');
+ if(kind==='coin'){const c=model().state.coins.find(x=>x.id===id);if(!c)return [];return [{label:'Edit coins',run:same(()=>dispatch('edit-coins',{location:c.location}))},{label:'Transfer coins…',run:same(()=>dispatch('transfer'))},{label:'Make change…',run:same(()=>dispatch('exchange'))}];}
+ const item=model().state.items.find(x=>x.id===id);if(!item)return [];const move=row.querySelector('[data-move-kind]');
  const list=[{label:'Properties…',run:same(()=>I.openItem(id))},{label:'Rename…',run:same(()=>window.SepiaLedgerUI.renameItem313(id))},{label:'Equip / pack…',run:same(()=>dispatch('edit-equipped-position',{id}))}];
  if(move){const locations=[...move.options].map(o=>({label:o.textContent+(o.value===item.location?' · current':''),disabled:o.disabled||o.value===item.location,reason:o.value===item.location?'This item is already here.':'This destination is unavailable.',run:same(()=>{I.commit('Move '+item.name,()=>model().move('item',id,o.value));})}));list.push({label:'Move to…',children:locations});}
- list.push({label:item.container?'Add an empty copy':'Add one',run:same(()=>dispatch('quantity',{id,delta:'1'}))},{label:'Use / remove one',run:same(()=>dispatch('quantity',{id,delta:'-1'}))},{label:'Customize icon…',run:()=>openIcons(key)},{label:'Delete item',danger:true,run:same(()=>I.context313.deleteItem(id))});return list;
+ list.push({label:item.container?'Add an empty copy':'Add one',run:same(()=>dispatch('quantity',{id,delta:'1'}))},{label:'Use / remove one',run:same(()=>dispatch('quantity',{id,delta:'-1'}))},{label:'Delete item',danger:true,run:same(()=>I.context313.deleteItem(id))});return list;
 }
-function contextFor(target){
+function baseContext(target){
  if(target.closest('input,textarea,select,[contenteditable=true]'))return null;
  const inv=target.closest('#inventory-rows tr[data-kind]');if(inv)return {label:inv.querySelector('.name-button')?.textContent||'Inventory',actions:itemActions(inv)};
  const folder=target.closest('.group-row')?.querySelector('.inventory-folder313');if(folder)return {label:folder.textContent,actions:[actualButton(folder,(folder.getAttribute('aria-expanded')==='true'?'Collapse':'Expand')+' folder'),{label:'Manage locations…',run:()=>dispatch('locations')}]};
- const cart=target.closest('[data-context313="cart"]');if(cart){const buttons=[...cart.querySelectorAll('button[data-creator-action97]')],key=cart.querySelector('[data-icon-key313]')?.dataset.iconKey313;return {label:cart.querySelector('[data-icon-label313]')?.dataset.iconLabel313||'Cart item',actions:[...buttons.map(b=>actualButton(b)),...(key?[{label:'Customize icon…',run:()=>openIcons(key)}]:[])]};}
- const catalogue=target.closest('[data-context313="catalogue"],[data-catalog-id]');if(catalogue){const b=catalogue.matches('button')?catalogue:catalogue.querySelector('button'),key=catalogue.querySelector('[data-icon-key313]')?.dataset.iconKey313||'item:'+catalogue.dataset.catalogId;if(b)return {label:'Equipment catalogue',actions:[actualButton(b,'Purchase details…'),{label:'Customize icon…',run:()=>openIcons(key)}]};}
+ const cart=target.closest('[data-context313="cart"]');if(cart){const buttons=[...cart.querySelectorAll('button[data-creator-action97]')];return {label:cart.querySelector('[data-icon-label313]')?.dataset.iconLabel313||'Cart item',actions:buttons.map(b=>actualButton(b))};}
+ const catalogue=target.closest('[data-context313="catalogue"],[data-catalog-id]');if(catalogue){const b=catalogue.matches('button')?catalogue:catalogue.querySelector('button');if(b)return {label:'Equipment catalogue',actions:[actualButton(b,'Purchase details…')]};}
  const head=target.closest('.mw-group-header,.mw-section-header');if(head){const controls=[...head.querySelectorAll('button')].filter(x=>!x.classList.contains('mw-drag-handle')&&!x.classList.contains('mw-collapse'));return {label:head.querySelector('.mw-group-toggle,.mw-section-title')?.textContent||'Section',actions:controls.map(x=>actualButton(x))};}
  const row=target.closest('.ledger-row310,.sheet-kv13,.compact-table310 tbody tr,.creator-language-row103');if(row){const buttons=[...row.querySelectorAll('button')];if(buttons.length)return {label:row.textContent.trim(),actions:buttons.map(x=>actualButton(x))};}
  const button=target.closest('button:not(#context-menu313 button)');if(button&&!button.closest('#icons-dialog313'))return {label:button.getAttribute('aria-label')||button.textContent.trim(),actions:[actualButton(button,'Activate '+(button.textContent.trim()||button.getAttribute('aria-label')||'control'))]};
  return null;
 }
-function positionMenu(point){const pad=8,r=menu.getBoundingClientRect();menu.style.left=Math.max(pad,Math.min(point.x,innerWidth-r.width-pad))+'px';menu.style.top=Math.max(pad,Math.min(point.y,innerHeight-r.height-pad))+'px';}
+function symbolFor(target){
+ const owner=target.closest(symbolControls);
+ const label=target.closest('input,textarea,select')?.labels?.[0];
+ const direct=target.closest('[data-icon-key313]')||owner?.querySelector(':scope > [data-icon-key313]')||label?.querySelector(':scope > [data-icon-key313]');
+ if(direct)return {key:direct.dataset.iconKey313,label:direct.dataset.iconLabel313||symbolLabel(owner||direct)};
+ const native=nativeSymbol(owner);
+ if(native){rememberNative(native);return native;}
+ const container=target.closest('.mw-group-header,.mw-section-header,#inventory-rows tr,.group-row,[data-context313="cart"],[data-context313="catalogue"],[data-catalog-id]');
+ const icon=container?.querySelector('[data-icon-key313]');
+ return icon?{key:icon.dataset.iconKey313,label:icon.dataset.iconLabel313||'Symbol'}:null;
+}
+function contextFor(target){
+ const info=baseContext(target),symbol=symbolFor(target);
+ if(!symbol)return info;
+ const action={label:'Change symbol…',run:()=>openIcons(symbol.key,menuOrigin)};
+ return {label:info?.label||symbol.label,actions:[...(info?.actions||[]),action]};
+}
+function positionMenu(point){
+ const pad=8;
+ menu.style.left='0px';menu.style.top='0px';
+ const bounds=menu.getBoundingClientRect(),scale=menu.currentCSSZoom||bounds.width/menu.offsetWidth||1;
+ menu.style.maxWidth=Math.max(0,Math.min(350,(innerWidth-pad*2)/scale))+'px';
+ menu.style.maxHeight=Math.max(0,Math.min(520,(innerHeight-pad*2)/scale))+'px';
+ const rect=menu.getBoundingClientRect();
+ const x=Math.max(pad,Math.min(point.x,innerWidth-rect.width-pad));
+ const y=Math.max(pad,Math.min(point.y,innerHeight-rect.height-pad));
+ menu.style.left=(x-rect.left)/scale+'px';menu.style.top=(y-rect.top)/scale+'px';
+}
 function showMenu(info,point,origin,back=null){
- window.SepiaLedgerUI.cancelDrag313?.();menuOrigin=origin||menuOrigin;const owner=menuOrigin?.closest?.('dialog[open]')||document.body;if(menu.parentNode!==owner){if(menu.matches(':popover-open'))menu.hidePopover();owner.append(menu);}menuPoint=point;menuItems=info.actions;menu.replaceChildren();const title=document.createElement('div');title.className='context-title313';title.textContent=info.label;menu.append(title);
+ window.SepiaLedgerUI.cancelDrag313?.();menuOrigin=origin||menuOrigin;const owner=(menuOrigin?.ownerDocument===document&&menuOrigin.closest('dialog[open]'))||document.body;if(menu.parentNode!==owner){if(menu.matches(':popover-open'))menu.hidePopover();owner.append(menu);}menuPoint=point;menuItems=info.actions;menu.replaceChildren();const title=document.createElement('div');title.className='context-title313';title.textContent=info.label;menu.append(title);
  if(back){const b=document.createElement('button');b.type='button';b.textContent='← Back';b.setAttribute('role','menuitem');b.addEventListener('click',back);menu.append(b);}
  for(const entry of info.actions){const b=document.createElement('button');b.type='button';b.setAttribute('role','menuitem');b.textContent=entry.label+(entry.children?' ›':'');if(entry.danger)b.className='danger313';if(entry.disabled){b.setAttribute('aria-disabled','true');b.title=entry.reason||'This action is unavailable.';}b.addEventListener('click',()=>{if(entry.disabled)return;if(entry.children){showMenu({label:entry.label.replace('…',''),actions:entry.children},point,menuOrigin,()=>showMenu(info,point,menuOrigin,back));return;}closeMenu();try{entry.run();}catch(e){I.toast(e.message||String(e));}});menu.append(b);}
  menu.hidden=false;menu.style.left=point.x+'px';menu.style.top=point.y+'px';if(typeof menu.showPopover==='function'&&!menu.matches(':popover-open'))menu.showPopover();positionMenu(point);menu.querySelector('button:not([aria-disabled=true])')?.focus({preventScroll:true});
 }
-function launchContext(event,point){const target=event.target instanceof Element?event.target:null;if(!target||target.closest('#context-menu313'))return;const info=contextFor(target);if(!info||!info.actions.length)return;event.preventDefault();event.stopImmediatePropagation();showMenu(info,point,target.closest('button,[tabindex]')||target);}
+function launchContext(event,point){const target=event.target?.nodeType===1?event.target:null;if(!target||target.closest('#context-menu313'))return;const info=contextFor(target);if(!info||!info.actions.length)return;event.preventDefault();event.stopImmediatePropagation();showMenu(info,point,target.closest('button,[tabindex]')||target);}
 document.addEventListener('contextmenu',e=>launchContext(e,{x:e.clientX,y:e.clientY}),true);
+let trackerDocument,trackerObserver;
+function decorateTracker(){decorateNative(trackerDocument);}
+function trackerPoint(frame,x,y){
+ const rect=frame.getBoundingClientRect(),view=frame.contentWindow;
+ return {x:rect.left+x*rect.width/view.innerWidth,y:rect.top+y*rect.height/view.innerHeight};
+}
+function attachTracker(frame){
+ const doc=frame.contentDocument;
+ if(!doc?.body||doc===trackerDocument)return;
+ trackerObserver?.disconnect();trackerDocument=doc;
+ doc.addEventListener('contextmenu',e=>launchContext(e,trackerPoint(frame,e.clientX,e.clientY)),true);
+ doc.addEventListener('keydown',e=>{
+  if(e.key!=='ContextMenu'&&!(e.shiftKey&&e.key==='F10'))return;
+  const rect=e.target.getBoundingClientRect();
+  launchContext(e,trackerPoint(frame,rect.left+Math.min(30,rect.width),rect.bottom));
+ },true);
+ doc.addEventListener('pointerdown',()=>closeMenu(),true);
+ trackerObserver=new MutationObserver(records=>{
+  if(records.some(r=>!r.target.closest?.('.native-symbol-replacement313')))decorateTracker();
+ });
+ trackerObserver.observe(doc.body,{childList:true,subtree:true,characterData:true});
+ decorateTracker();
+}
+document.addEventListener('load',e=>{if(e.target.matches?.('.sepia-psionics-frame'))attachTracker(e.target);},true);
+const tracker=document.querySelector('.sepia-psionics-frame');
+if(tracker)attachTracker(tracker);
 document.addEventListener('keydown',e=>{if(e.key==='ContextMenu'||(e.shiftKey&&e.key==='F10')){const r=e.target.getBoundingClientRect();launchContext(e,{x:r.left+Math.min(30,r.width),y:r.bottom});return;}if(menu.hidden)return;if(e.key==='Escape'){e.preventDefault();e.stopImmediatePropagation();closeMenu(true);}else if(e.key==='Tab'){closeMenu();}else if(['ArrowDown','ArrowUp','Home','End'].includes(e.key)){e.preventDefault();const buttons=[...menu.querySelectorAll('button:not([aria-disabled=true])')],at=buttons.indexOf(document.activeElement);let i=e.key==='Home'?0:e.key==='End'?buttons.length-1:(at+(e.key==='ArrowDown'?1:-1)+buttons.length)%buttons.length;buttons[i]?.focus({preventScroll:true});}},true);
 document.addEventListener('pointerdown',e=>{if(!menu.hidden&&!menu.contains(e.target))closeMenu();},true);window.addEventListener('blur',()=>closeMenu());window.addEventListener('resize',()=>closeMenu());
 document.addEventListener('click',e=>{const button=e.target.closest('.inventory-folder313');if(!button)return;folders[button.dataset.folderKey313]=button.getAttribute('aria-expanded')==='true';saveFolder();decorateFolders();});
@@ -29384,6 +29622,10 @@ window.SepiaIcons313={open:openIcons,decorate,icon:markup,settings:()=>copy(pref
  const S=window.SepiaMerged, I=window.InventoryMerged;
  const escCSS=value=>CSS.escape(String(value));
  const scrollSelectors='.sepia-scroll-region316,.modal,dialog,#dialog-content,.inventory-table-wrap,.table-scroll310,.mw-section-body,.creator-language-catalog103,.creator-spell-results103,.creator-spell-known103,.creator-shop-list104,.creator-possession-list105,[data-scroll-key313]';
+ const trackedScrolls=new Set();
+ document.addEventListener('scroll',event=>{
+  if(event.target instanceof HTMLElement&&event.target!==document.scrollingElement)trackedScrolls.add(event.target);
+ },{capture:true,passive:true});
  const focusAttributes=['data-creator-field97','data-creator-ability97','data-custom-choice313','data-creator-manual-style313','data-creator-action97','data-language-id103','data-detail-field102','data-shop-id104','data-creator-cart-id313','data-style-index101','data-action','data-id','data-location','data-delta','data-ledger310','data-sheet-kind13','data-sheet-id13','data-inventory-name310','data-select-row310','data-move-kind','data-icon-custom313'];
  let tooltip=null,tooltipTarget=null,tooltipOwner=null,enhanceFrame=0,chart=null,chartTarget=null,chartHome=null;
  function selector(el){
@@ -29402,20 +29644,49 @@ window.SepiaIcons313={open:openIcons,decorate,icon:markup,settings:()=>copy(pref
   return parts.join(' > ');
  }
  function route(){const h=document.querySelector('[data-creator-host97]');return h?[h.dataset.creatorProfile97,h.dataset.creatorId313,h.dataset.creatorStep313].join('|'):'';}
- function capture(){
+ function capture({within=null,page=false}={}){
   const active=document.activeElement;
-  const snap={character:S?.current()?.id,route:route(),x:window.scrollX,y:window.scrollY,scrolls:[...document.querySelectorAll(scrollSelectors)].map(el=>({el,key:selector(el),top:el.scrollTop,left:el.scrollLeft})),focus:active&&active!==document.body?{el:active,key:selector(active)}:null};
+  const anchors=new Set((within||document).querySelectorAll(scrollSelectors));
+  if(within)anchors.add(within);
+  for(const el of trackedScrolls){
+   if(!el.isConnected){trackedScrolls.delete(el);continue;}
+   if(!within||within.contains(el))anchors.add(el);
+  }
+  const belongs=el=>!!el&&(!within||within.contains(el))&&(!page||!el.closest('#modal-root,dialog,[popover]'));
+  const scrolls=[...anchors].filter(belongs).map(el=>({el,key:selector(el),top:el.scrollTop,left:el.scrollLeft}));
+  const snap={character:S?.current()?.id,route:route(),page,within:!!within,x:window.scrollX,y:window.scrollY,scrolls,
+   focus:belongs(active)&&active!==document.body?{el:active,key:selector(active)}:null};
   try{if(snap.focus&&typeof active.selectionStart==='number'){snap.focus.start=active.selectionStart;snap.focus.end=active.selectionEnd;snap.focus.direction=active.selectionDirection;}}catch(_){}
   return snap;
  }
  function find(entry){try{return entry.el?.isConnected?entry.el:document.querySelector(entry.key);}catch(_){return null;}}
  function restore(snap,options={}){
-  if(!snap||snap.character!==S?.current()?.id||snap.route!==route())return;
+  if(!snap||(!snap.page&&(snap.character!==S?.current()?.id||snap.route!==route())))return;
   if(options.focus&&snap.focus){const el=find(snap.focus);if(el&&!el.disabled&&el.getClientRects().length){if(document.activeElement!==el)el.focus({preventScroll:true});try{if(snap.focus.start!==undefined)el.setSelectionRange(snap.focus.start,snap.focus.end,snap.focus.direction);}catch(_){}}}
   for(const entry of snap.scrolls){const el=find(entry);if(el){if(el.scrollTop!==entry.top)el.scrollTop=entry.top;if(el.scrollLeft!==entry.left)el.scrollLeft=entry.left;}}
-  if(window.scrollX!==snap.x||window.scrollY!==snap.y)window.scrollTo({left:snap.x,top:snap.y,behavior:'instant'});
+  if(!snap.within&&(window.scrollX!==snap.x||window.scrollY!==snap.y))window.scrollTo({left:snap.x,top:snap.y,behavior:'instant'});
   if(options.repeat)requestAnimationFrame(()=>restore(snap,{focus:options.focus}));
  }
+ const dialogPositions=new WeakMap();
+ let dialogRevision=0;
+ document.addEventListener('beforetoggle',event=>{
+  const dialog=event.target;
+  if(!(dialog instanceof HTMLDialogElement)||event.newState!=='open'||window.SepiaDisplay317?.isOpen())return;
+  const background=capture(),revision=++dialogRevision;
+  dialogPositions.set(dialog,background);
+  requestAnimationFrame(()=>{
+   if(dialog.open&&revision===dialogRevision)restore(background);
+  });
+ },true);
+ document.addEventListener('close',event=>{
+  const background=dialogPositions.get(event.target);
+  if(!background||window.SepiaDisplay317?.isOpen())return;
+  dialogPositions.delete(event.target);
+  const revision=++dialogRevision;
+  requestAnimationFrame(()=>{
+   if(!event.target.open&&revision===dialogRevision)restore(background);
+  });
+ },true);
  function reason(el){
   const supplied=el.getAttribute('data-disabled-reason313')||el.getAttribute('title');if(supplied&&!el.hasAttribute('data-auto-help313'))return supplied;
   const c=S?.current(),action=el.dataset.creatorAction97||el.dataset.action||el.dataset.act||'',step=c?.creator97?.step;
@@ -30401,8 +30672,7 @@ html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia
 html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 .core-load-tooltip316 .encumbrance-bands27 {min-width:0!important;width:100%!important;table-layout:auto!important;font-size:inherit!important}
 html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 .core-load-tooltip316 :is(th,td) {white-space:nowrap!important;padding:7px 6px!important;font-size:inherit!important}
 
-/* Quiet folder ledger: readable labelled filters and the same weight control as
-   the main header. Inventory315 retains the quiet folders/full-color item rows. */
+/* Equipment filters, table labels, and weight display. */
 html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #equipment-card .equipment-actions {display:flex!important;flex-wrap:wrap!important;align-items:center!important;gap:8px 16px!important;margin:0 0 12px auto!important}
 html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #equipment-card .inventory-filters316 {
   display:flex!important;
@@ -30423,7 +30693,19 @@ html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia
   color:var(--muted)!important;
   font-size:max(14px,calc(14px * var(--text-scale58,1)))!important;
 }
-html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #equipment-card .inventory-filters316 .inventory-search316 {flex:1 1 240px!important;padding-left:0!important}
+html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #equipment-card .inventory-filters316 .inventory-search316 {position:relative;flex:1 1 240px!important;padding-left:0!important}
+html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #equipment-card .inventory-search-icon {
+ position:absolute;inset-inline-start:9px;top:50%;transform:translateY(-50%);z-index:1;
+ display:block!important;width:1.2em;height:1.2em;margin:0!important;pointer-events:none;
+}
+html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #equipment-card .inventory-search-icon>svg {display:block;width:100%;height:100%;margin:0}
+html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #equipment-card .inventory-filters316 #inventory-search {padding-inline-start:calc(16px + 1.2em)!important}
+html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #equipment-card #weight-unit[hidden] {display:none!important}
+html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #equipment-card .inventory-table thead th {
+ font-size:calc(clamp(11px,1.7vw,15px) * var(--text-scale58,1))!important;
+ white-space:normal!important;overflow-wrap:anywhere!important;
+}
+html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #equipment-card .inventory-table thead th>button {font-size:inherit!important;line-height:inherit!important;white-space:inherit!important;overflow-wrap:inherit!important}
 html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #equipment-card .inventory-search316::before,
 html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #equipment-card .inventory-search316::after {display:none!important}
 html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #equipment-card .inventory-filter316 {flex:0 1 auto!important}
