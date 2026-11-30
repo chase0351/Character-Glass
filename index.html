@@ -543,15 +543,38 @@ body.sheet13 #nav{grid-template-columns:repeat(6,minmax(0,1fr))!important}
 .player-vault-bar49{display:flex;align-items:flex-end;gap:10px;flex-wrap:wrap;max-width:1260px;margin:8px auto 0;padding-top:8px;border-top:1px solid #777;font-family:var(--ui)}
 .player-vault-bar49 label{min-width:190px;flex:0 1 300px;color:#eee;font-size:11px}.player-vault-bar49 select{min-height:38px;margin-top:3px;padding:6px 9px;background:#171717;color:#fff;border-color:#999}
 .player-vault-bar49 .btn{min-height:38px;padding:7px 10px;color:#eee;border-color:#999;background:transparent}.player-vault-caption49{font:12px/1.4 var(--ui);color:#ddd;align-self:center;overflow-wrap:anywhere;min-width:0;flex:1 1 140px}
-.player-backups49{border-bottom:2px solid var(--line);padding-bottom:18px;margin-bottom:18px}.player-assignment49{margin:12px 0}
+.player-assignment49{margin:12px 0}
 #modal-root .modal[data-sheet-panel13="vault-menu"] > .section-head{display:none}
-.vault-command-group49{margin:0 0 12px;min-width:0}
-.vault-command-row49{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 0;min-width:0}
-html:root body.register58 #modal-root .modal[data-sheet-panel13="vault-menu"] .vault-command49{
- display:inline-grid!important;place-items:center;flex:0 0 auto;width:44px!important;min-width:44px!important;
- height:44px!important;min-height:44px!important;padding:0!important;
+.vault-panel49{min-width:0}
+.vault-command-row49,.vault-shortcuts49{display:flex;flex-wrap:wrap;gap:8px;min-width:0}
+.vault-shortcuts49{border-top:1px solid var(--line);margin-top:22px;padding-top:12px}
+#modal-root .vault-backup-matrix49{
+ width:100%;max-width:600px;table-layout:fixed;border-collapse:collapse;margin:12px auto 0;
 }
-html:root body.register58 #modal-root .modal[data-sheet-panel13="vault-menu"] .vault-command49 > .sepia-icon313{
+.vault-backup-scope49{width:42%}
+html:root #modal-root #sheet-panel-body13 .vault-backup-matrix49,
+html:root #modal-root #sheet-panel-body13 .vault-backup-matrix49 :is(thead,tbody,tr,th,td){
+ background:transparent!important;
+}
+html:root #modal-root #sheet-panel-body13 .vault-backup-matrix49 :is(th,td){
+ padding:10px 4px;text-align:center;font-weight:400;white-space:normal;overflow-wrap:anywhere;
+ color:var(--ink)!important;border:0!important;
+}
+html:root #modal-root #sheet-panel-body13 .vault-backup-matrix49 th[scope="row"]{text-align:left}
+html:root #modal-root #sheet-panel-body13 .vault-backup-matrix49 tbody tr>*{border-top:1px solid var(--line)!important}
+@media(max-width:500px){
+ .vault-backup-scope49{width:34%}
+ html:root #modal-root #sheet-panel-body13 .vault-backup-matrix49 thead th{padding-inline:0}
+}
+html:root body.register58 #modal-root .vault-panel49 .vault-command49{
+ --vault-button-size49:44px;
+ display:inline-grid!important;place-items:center;flex:0 0 auto;width:var(--vault-button-size49)!important;min-width:44px!important;
+ height:var(--vault-button-size49)!important;min-height:44px!important;padding:0!important;
+}
+html:root body.register58 #modal-root .vault-backup-matrix49 .vault-command49{
+ --vault-button-size49:clamp(44px,7vw,60px);
+}
+html:root body.register58 #modal-root .vault-panel49 .vault-command49 > .sepia-icon313{
  display:inline-flex!important;width:23px!important;height:23px!important;min-width:0!important;margin:0!important;
 }
 .attack-roll-entry49{border-top:1px solid var(--line);padding-top:16px;margin-top:18px}.attack-roll-entry49 label{margin-bottom:12px}
@@ -14145,7 +14168,9 @@ modal=function(title,body,buttons=''){
 confirmAction=function(title,text,fn){const before=modalFn;modalFn=before;modal(title,notice(esc(text)),btn('Confirm','confirm','primary')+btn('Cancel','close','ghost'));modalFn=fn;};
 const closeBefore48=close;
 close=function(){backFrames48=[];topFrame48=null;closeBefore48();};
-function back48(depth){if(!backFrames48.length)return;const at=depth===undefined?backFrames48.length-1:Math.max(0,Math.min(depth,backFrames48.length-1)),f=backFrames48[at];backFrames48=backFrames48.slice(0,at);R.assert(state.characters.some(c=>c.id===f.active),'The previous character has been deleted. Close this panel.');
+function back48(depth){if(!backFrames48.length)return;const at=depth===undefined?backFrames48.length-1:Math.max(0,Math.min(depth,backFrames48.length-1)),f=backFrames48[at];const emptyVaultFrame=!state.characters.length&&!f.active&&Object.hasOwn(vaultPanelTitles49,f.panel?.kind);
+ R.assert(emptyVaultFrame||state.characters.some(c=>c.id===f.active),'The previous character has been deleted. Close this panel.');
+ backFrames48=backFrames48.slice(0,at);
  state.active=f.active;sheetTab13=f.tab;view=f.view;sub=f.sub;power=f.power;modalFn=f.fn;focusBefore=f.focus;setPending48(f.pending);sheetPanelState13=f.panel;backInProgress48=true;$('#modal-root').replaceChildren(f.node);backInProgress48=false;topFrame48={title:f.title,active:f.active};
  // Autosaved fields are refreshed from current data; explicit-save input drafts
  // remain the actual detached DOM nodes, with listeners and entered values intact.
@@ -14419,9 +14444,12 @@ function changeVault49(next){
 }
 function addPlayer49(){modal('Add player',inp('Player name','new-player-name49','','text','maxlength="200" autocomplete="off"')+'<p>The new player starts with an empty Vault. Existing players and their characters are unchanged.</p><p id="player-error49" role="alert"></p>',btn('Add player and open Vault','p49-save','primary')+btn('Cancel','close','ghost'));$('#new-player-name49').focus({preventScroll:true});}
 function playerBackups49(){
- return '<section class="player-backups49 vault-command-group49"><h3>Player Vault backups</h3><div class="vault-command-row49">'+
-  btn('Import','import','ghost')+btn('Export','export','ghost')+
-  btn('Import All','p49-import-all','ghost')+btn('Export All','p49-export-all','ghost')+'</div></section>';
+ return '<section class="player-backups49"><h3 id="vault-backups-title49">Player Vault backups</h3>'+
+  '<table class="vault-backup-matrix49" aria-labelledby="vault-backups-title49"><colgroup><col class="vault-backup-scope49"><col><col></colgroup>'+
+  '<thead><tr><td></td><th scope="col">Import</th><th scope="col">Export</th></tr></thead><tbody>'+
+  '<tr><th scope="row">This player</th><td>'+btn('Import','import','ghost')+'</td><td>'+btn('Export','export','ghost')+'</td></tr>'+
+  '<tr><th scope="row">All players</th><td>'+btn('Import All','p49-import-all','ghost')+'</td><td>'+btn('Export All','p49-export-all','ghost')+'</td></tr>'+
+  '</tbody></table></section>';
 }
 const vaultCommands49={
  import:['Import','vault-import','Import a JSON backup into this player’s Vault.'],
@@ -14437,40 +14465,53 @@ const vaultCommands49={
  share:['Export current character','vault-share','Open export options for the current character.'],
  life:['Character Slots','vault-slots','View Character Slots and the current character’s status.'],
  'deleted-characters46':['Deleted character sheets','vault-restore-character','Restore a whole deleted sheet to this player’s Vault.'],
- restore32:['Deleted entries on this sheet','vault-restore-entry','Restore deleted records or cleared values on the active sheet.']
+ restore32:['Deleted entries on this sheet','vault-restore-entry','Restore deleted records or cleared values on the active sheet.'],
+ 'vault-tools49':['Character tools','person','Open the character and company tools.'],
+ 'vault-recovery49':['Recovery','history','Open recovery tools for deleted sheets and entries.']
 };
-function vaultMenu49(out){
- const menu=template40(out);
- menu.content.querySelectorAll('[data-act="export"],[data-act="import"]').forEach(button=>button.remove());
- menu.content.prepend(template40(playerBackups49()).content);
- const groups=template40('<section class="vault-command-group49"><h3>Character tools</h3><div class="vault-command-row49"></div></section>'+
-  '<section class="vault-command-group49"><h3>Recovery</h3><div class="vault-command-row49"></div></section>');
- const [tools,recovery]=groups.content.querySelectorAll('.vault-command-row49');
- for(const button of menu.content.querySelectorAll('button[data-act]')){
+const vaultPanelTitles49={'vault-menu':'Vault','vault-tools49':'Character tools','vault-recovery49':'Recovery'};
+const vaultBackupCommands49=new Set(['import','export','p49-import-all','p49-export-all']);
+const vaultRecoveryCommands49=new Set(['deleted-characters46','restore32']);
+function iconVaultCommand49(button,key){
+ const [label,shape,help]=vaultCommands49[key];
+ button.classList.add('vault-command49');
+ button.setAttribute('aria-label',label);
+ button.removeAttribute('title');
+ button.dataset.help313=label+' — '+help;
+ if(vaultBackupCommands49.has(key))button.dataset.helpDelay313='7000';
+ const icon=document.createElement('span');
+ icon.dataset.iconKey313='option:'+shape;
+ icon.setAttribute('aria-hidden','true');
+ button.replaceChildren(icon);
+}
+function vaultMenu49(){
+ const menu=template40('<div class="vault-panel49">'+playerBackups49()+
+  '<nav class="vault-shortcuts49" aria-label="Vault shortcuts">'+shChoose13('Character tools','vault-tools49')+
+  shChoose13('Recovery','vault-recovery49')+'</nav></div>');
+ for(const button of menu.content.querySelectorAll('button'))iconVaultCommand49(button,button.dataset.sheetKind13||button.dataset.act);
+ return menu.innerHTML;
+}
+function vaultToolPanel49(kind,source){
+ const menu=template40('<div class="vault-panel49"><div class="vault-command-row49"></div></div>');
+ const commands=menu.content.querySelector('.vault-command-row49');
+ const recovery=kind==='vault-recovery49';
+ for(const button of template40(source).content.querySelectorAll('button[data-act]')){
   const key=button.dataset.sheetKind13||button.dataset.act;
-  if(!Object.hasOwn(vaultCommands49,key))continue;
-  const [label,shape,help]=vaultCommands49[key];
-  button.classList.add('vault-command49');
-  button.setAttribute('aria-label',label);
-  button.removeAttribute('title');
-  button.dataset.help313=label+' — '+help;
-  const icon=document.createElement('span');
-  icon.dataset.iconKey313='option:'+shape;
-  icon.setAttribute('aria-hidden','true');
-  button.replaceChildren(icon);
-  if(button.closest('.player-backups49'))button.dataset.helpDelay313='7000';
-  else (key==='deleted-characters46'||key==='restore32'?recovery:tools).append(button);
+  if(!Object.hasOwn(vaultCommands49,key)||vaultBackupCommands49.has(key)||recovery!==vaultRecoveryCommands49.has(key))continue;
+  iconVaultCommand49(button,key);
+  commands.append(button);
  }
- for(const row of [...menu.content.children]){
-  if(row.classList.contains('actions')&&!row.childElementCount)row.remove();
- }
- menu.content.append(groups.content);
  return menu.innerHTML;
 }
 const contextBefore49=contextPanel14;
 contextPanel14=function(kind,id=''){
- const out=contextBefore49(kind,id);
- return kind==='vault-menu'?vaultMenu49(out):out;
+ if(kind==='vault-menu')return vaultMenu49();
+ if(kind==='vault-tools49'||kind==='vault-recovery49')return vaultToolPanel49(kind,contextBefore49('vault-menu',id));
+ return contextBefore49(kind,id);
+};
+const contextTitleBefore49=contextTitle14;
+contextTitle14=function(kind,id){
+ return Object.hasOwn(vaultPanelTitles49,kind)?vaultPanelTitles49[kind]:contextTitleBefore49(kind,id);
 };
 function requestMove49(c,target){const root=CF40.root(state,c.id),p=state.playerVaults49.profiles.find(x=>x.id===target);R.assert(p,'Select a player.');confirmAction('Move company to '+p.name+'’s Vault?',(root.name||'This character')+' and all linked followers will move together. Possessions and leader links stay intact. Existing Character Slot balances are not transferred or refunded.',()=>{try{changeVault49(P49.moveCompany(state,c.id,target));}catch(e){sheetError13(e.message);}});}
 const actionBefore49=action;
