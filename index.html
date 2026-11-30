@@ -1377,16 +1377,6 @@ body.register58 .journal-add67{margin-left:auto;min-height:23px!important;font:v
 .tag-error67:empty{display:none}.tag-error67{font:13px/1.4 var(--ui);padding:5px;border-left:2px solid var(--ink)}
 body.register58 .equipment-kind67{display:inline-flex;gap:1px;align-items:center;vertical-align:middle;margin-right:5px;color:var(--muted);white-space:nowrap}
 body.register58 .equipment-kind67 svg{width:15px;height:15px;stroke-width:1.5;flex:none}
-body.register58 .wheel-card67{position:relative;padding-bottom:23px!important}
-body.register58 .color-wheel67{display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;min-width:18px!important;min-height:18px!important;padding:2px!important;background:transparent!important;border:1px solid var(--line)!important;border-radius:50%;cursor:pointer;color:var(--ink);flex:none}
-.color-wheel67>span{display:block;width:12px;height:12px;border-radius:50%;background:conic-gradient(#cd6976,#ce9c5f,#c1bd6b,#65a681,#6f9dbc,#9b76bb,#cd6976);box-shadow:inset 0 0 0 1px #0003}
-body.register58 .wheel-card67>.color-wheel67{position:absolute;right:5px;bottom:4px;z-index:2}
-body.register58 .wheel-card67.collapsed65{padding-bottom:6px!important}
-body.register58 .collapsed65>.color-wheel67{display:none!important}
-.color-footer67{display:flex;justify-content:flex-end;clear:both;margin:8px 0 0;min-height:20px;position:sticky;bottom:0;z-index:2;pointer-events:none}.color-footer67>.color-wheel67{pointer-events:auto}
-html .live-display64 .color-footer67{padding:0 8px 5px}.live-display64 .color-wheel67{width:20px;height:20px;min-height:20px!important;padding:2px!important}
-.color-pop67{position:fixed;z-index:220;right:12px;bottom:12px;box-sizing:border-box;width:285px;max-width:calc(100vw - 24px);padding:12px;background:var(--panel);color:var(--ink);border:1px solid var(--ink);box-shadow:0 8px 25px #0005;font:14px/1.5 var(--ui)}
-.color-pop67 h3{font:bold 17px Georgia!important;margin-bottom:8px}.color-pop67 input[type=color]{width:100%;height:40px;min-height:40px!important}.color-pop67 button{font:12px var(--ui);border:1px solid var(--line);padding:5px 7px;min-height:30px;background:var(--panel2);color:var(--ink)}
 .nested-collapse67{float:right;min-height:22px!important;font:14px var(--ui);border:0;background:none;color:var(--ink);cursor:pointer}.nested-collapsed67>:not(h3){display:none!important}
 .account-options67{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;margin:12px 0}
 .account-options67 button{
@@ -1406,7 +1396,7 @@ html .live-display64 .color-footer67{padding:0 8px 5px}.live-display64 .color-wh
 .account-options67 b{font:bold 18px Georgia}
 .account-options67 small{font-size:12px}
 @media(max-width:500px){.tag-create67{flex-wrap:wrap}.tag-create67 label{flex-basis:100%}}
-@media print{.color-wheel67,.color-footer67,.color-pop67,.campaign-toolbar67,.journal-add67,.nested-collapse67{display:none!important}}
+@media print{.campaign-toolbar67,.journal-add67,.nested-collapse67{display:none!important}}
 </style>
 <style id="sepia-polish68">
 /* Slot squares use the card foreground, including dark mode and custom colors. */
@@ -1417,20 +1407,7 @@ body.register58 .spell-slot68{display:inline-block;flex:0 0 11px;width:11px;heig
 body.register58 .spell-slot68.slot-filled68{background:currentColor}body.register58 .spell-slot68.slot-spent68{background:transparent}
 .slot-count68{grid-column:2;font-size:var(--tiny58,11px);color:var(--muted);font-variant-numeric:tabular-nums}.slot-legend68{display:flex;align-items:center;flex-wrap:wrap;gap:4px 6px;font-size:var(--tiny58,11px);margin:6px 0 0!important;color:var(--muted)}
 .slot-note68,.slot-warning68,.slot-empty68{font-size:var(--tiny58,11px);margin:5px 0!important;overflow-wrap:anywhere}.slot-row68 .slot-warning68{grid-column:1/-1}.slot-warning68{border-left:2px solid var(--ink);padding-left:6px}.slot-overflow68{font-size:var(--tiny58,11px)}
-/* Twelve visible pixels of palette artwork in a 20 px transparent hit area.
-   Divide by whole-UI zoom to keep it small even when the rest of the UI grows. */
-body.register58 .wheel-card67{padding-bottom:calc(23px / var(--ui-scale58,1))!important}
-html body.register58 .color-wheel67{width:calc(20px / var(--ui-scale58,1))!important;height:calc(20px / var(--ui-scale58,1))!important;min-width:calc(20px / var(--ui-scale58,1))!important;min-height:calc(20px / var(--ui-scale58,1))!important;max-width:calc(20px / var(--ui-scale58,1))!important;padding:0!important;margin:0!important;display:inline-flex!important;align-items:center;justify-content:center;border:0!important;border-radius:2px!important;background:transparent!important;box-shadow:none!important;line-height:1;cursor:pointer;opacity:.8}
-html body.register58 .color-wheel67 svg{width:calc(12px / var(--ui-scale58,1))!important;height:calc(12px / var(--ui-scale58,1))!important;display:block;flex:none;pointer-events:none;fill:none;stroke:currentColor;stroke-width:1.55}
-html body.register58 .color-wheel67:hover,html body.register58 .color-wheel67:focus-visible{opacity:1;outline:1px solid var(--muted);outline-offset:1px;background:var(--panel2)!important}
-html body.register58 .wheel-card67>.color-wheel67{position:absolute!important;inset:auto calc(3px / var(--ui-scale58,1)) calc(3px / var(--ui-scale58,1)) auto!important;z-index:3}
-html body.register58 .register-card58.collapsed65>.color-wheel67,html body.register58 .nested-collapsed67>.color-wheel67{display:inline-flex!important;visibility:visible!important}
-html body.register58 .wheel-card67.collapsed65,html body.register58 .wheel-card67.nested-collapsed67{padding-bottom:0!important}
-body.register58 .wheel-card67.collapsed65>h2,body.register58 .wheel-card67.collapsed65>.card-heading-container65,body.register58 .wheel-card67.nested-collapsed67>h3{padding-right:calc(26px / var(--ui-scale58,1))!important}
-body.register58 .color-footer67{min-height:calc(20px / var(--ui-scale58,1));margin:3px 0 0;padding:0;bottom:0}html .live-display64 .color-footer67{min-height:20px;padding:0 4px 3px}
-html body.register58 .live-display64 .color-wheel67{width:20px!important;height:20px!important;min-width:20px!important;min-height:20px!important;max-width:20px!important}
-html body.register58 .live-display64 .color-wheel67 svg{width:12px!important;height:12px!important}
-@media print{html body.register58 .color-wheel67{display:none!important}.spell-slot68{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+@media print{.spell-slot68{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
 
 </style>
 <style id="sepia-checkpoint69">
@@ -1648,19 +1625,9 @@ body.register58 .ac-line79 span,body.register58 .ac-line79 small{color:var(--mut
 body.register58 .ac-line79 b{font-weight:600;color:var(--ink)}
 body.register58 .ac-line79>strong{flex:none;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--ink);font-size:var(--font58)}
 body.register58 .ac-line79[data-ac-line79=current]>strong{font:700 24px/1.15 var(--serif)}
-body.register58 .color-pop67>h3{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
-body.register58 .color-pop67 .color-exit79{display:inline-flex;align-items:center;justify-content:center;flex:0 0 26px;width:26px;height:26px;min-width:26px;min-height:26px;max-width:26px;padding:0!important;margin:0 0 0 auto;border:1px solid transparent!important;background:var(--panel)!important;color:var(--ink)!important;line-height:1}
-body.register58 .color-pop67 .color-exit79 svg{width:14px;height:14px;stroke-width:2;pointer-events:none}
-body.register58 .color-pop67 .color-exit79:hover{background:var(--panel2)!important;border-color:var(--line)!important}
 @media(max-width:500px){body.register58 .ac-fields79{flex-direction:row;flex-wrap:wrap;gap:8px 12px}body.register58 .ac-contributions79{flex-basis:100%}}
 </style>
 <style id="sepia-sheet-colors-vault80">
-/* Only the sheet tracker receives the preview. The editor and dimming layer clear temporarily. */
-html body .modal-backdrop.color-preview-clear80{background:transparent!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;pointer-events:none!important}
-html body .modal-backdrop.color-preview-clear80>.modal,html body .live-display64.color-preview-clear80{opacity:0!important;pointer-events:none!important}
-html body .color-pop67{z-index:260}
-html body .color-pop67 #color-target80{width:100%!important;max-width:100%!important}
-html body .color-pop67 #color-title80{display:block;padding-right:32px;overflow-wrap:break-word}
 /* Main-sheet numeric tiles use the same contrast-aware custom color variables as full cards. */
 html body #main .colored-tracker40{background:var(--panel)!important;color:var(--ink)!important}
 html body #main .colored-tracker40>.sheet-hit13,html body #main .colored-tracker40>h2,html body #main .colored-tracker40>h2 .sheet-hit13{color:var(--ink)!important}
@@ -1891,7 +1858,7 @@ html[data-register58] body.register58 :is(.sheet-section13>h2,.card>h3,.purse-he
  background:var(--panel)!important;
 }
 /* Remove soft beveled treatments, keeping every existing hit area intact. */
-html[data-register58] body.register58 :is(input:not([type=range]):not([type=radio]):not([type=checkbox]):not([type=color]),select,textarea,.btn,.icon-button,.chip,.equip-badge54,.register-container-tag58,.color-pop67,.spell-hover71,.live-display64,.modal-exit78){
+html[data-register58] body.register58 :is(input:not([type=range]):not([type=radio]):not([type=checkbox]):not([type=color]),select,textarea,.btn,.icon-button,.chip,.equip-badge54,.register-container-tag58,.spell-hover71,.live-display64,.modal-exit78){
  border-radius:0!important;
  text-shadow:none!important;
 }
@@ -1929,7 +1896,6 @@ html[data-register58] body.register58 .equipment-table12 tr.equipped-row54{
    untouched; only its grayscale tint changes. */
 html[data-register58][data-theme=dark] .live-display64{background:rgb(8 8 8 / var(--opacity64))!important}
 html[data-register58][data-theme=light] .live-display64{background:rgb(255 255 255 / var(--opacity64))!important}
-html[data-register58] body.register58 .color-pop67{box-shadow:0 0 0 1px var(--panel),0 0 0 2px var(--line)!important}
 /* Keep user-selected tracker colors and denomination accents authoritative.
    No grayscale filter is applied to source images, the snake, or palette icons. */
 @media print{
@@ -17657,7 +17623,7 @@ function mount(root,c,save,R){const w=ensure(c);let privateVisible=false,filter=
   const text=o=>o.label+' · '+(o.effect?({blocked:'Impossible',ended:'Spell ends',auto:'Automatic',forbidden:'No check',visual:'Visual automatic',pending:'DM ruling'}[o.effect]||o.effect):sign(o.value)+(s.kind==='belief'?'':' pp'));
   return `<label class="inline-check-row76" data-check-row76="selection.${esc(g.id)}" data-group="${esc(g.id)}" data-filter-text76="${esc(all.toLowerCase())}" ${filter&&!all.toLowerCase().includes(filter)?'hidden':''}><span class="inline-label76">${esc(g.label)}</span><select data-cgroup="${esc(g.id)}" aria-label="${esc(g.label)}">${g.options.map(o=>option(o.id,text(o),s.selection[g.id])).join('')}</select></label>`;
  }).join('');}
- function inlineBase76(s){const d=A.DEFINITIONS[s.kind];let out=inlineField76(temporary()?'Situation':'Record name','name',s.name);
+ function inlineBase76(s){const d=A.DEFINITIONS[s.kind];let out=inlineField76(temporary()?'Check':'Record name','name',s.name);
   if(['ms','dn'].includes(s.kind)){
    const listener=s.listener||{race:s.kind==='dn'?'character':'other',level:null,base:null};
    const items=s.kind==='dn'?[['character','This character'],['elf','Another Elf'],['other','Another non-Elf']]:[['other','Non-Elf'],['elf','Elf']];
@@ -17695,10 +17661,22 @@ function mount(root,c,save,R){const w=ensure(c);let privateVisible=false,filter=
 
  if(s.kind==='climb')out+=`<p class="small">Climbing uses the listed / generated skill. STR, DEX, CON and size are not added again. CON ${esc(c.abilities?.con??'—')} still sets the continuing check interval. Local base override replaces the skill, not situational modifiers.</p>`;
  return extra38+out;}
- function rolls(s){const q=A.calculate(s,c),last=s.last;return card('Resolve · DM tools',`<div class="grid two">${input(s.kind==='belief'?'First d6':'d100','roll1','','number',s.kind==='belief'?'min="1" max="6"':'min="0" max="100"')}${s.kind==='belief'?input('Second d6','roll2','','number','min="1" max="6"'):input('Event / round','trigger',s.trigger)}</div><div class="actions space-top">${button(q.mode==='roll'?(temporary()?'Roll secretly':'Roll & record secretly'):(temporary()?'Resolve ruling / automatic result':'Record ruling / automatic result'),'roll',q.mode==='pending'?'disabled':'')}${button(privateVisible?'Hide private results':'Reveal private results','reveal')}${button('Copy current calculation (DM)','copy')}</div>${last?`<div class="space-top ${privateVisible?'':'secret-mask'}">${privateVisible?warn(esc(last.text)):note('Private result')}</div>`:''}${last&&privateVisible&&s.kind==='ms'&&last.hearingRequired?'<div class="actions space-top">'+button('Open Elf Detect Noise check','elf-hearing')+'</div>':''}${last&&privateVisible&&s.kind==='pattern'?'<div class="actions space-top">'+button('Save usable result to Pattern record','save-pattern-result')+'</div>':''}${last&&privateVisible&&['pattern','control','belief'].includes(s.kind)?`<div class="space-top"><label>Apply this result to a Disbelief witness record<select id="check-transfer">${w.sheets.filter(x=>x.kind==='disbelief').map(x=>option(x.id,x.name,'')).join('')}</select></label>${button('Apply quality / observed effect / reaction','transfer')}</div>`:''}${privateVisible&&!ThiefSession45.is(s.kind)?`<details><summary>Private history (${s.history.length})</summary>${s.history.slice().reverse().map(h=>`<div class="history-row"><b>${esc(h.trigger||'Check')}</b><small> · rules ${esc(h.revision||'2.3 / earlier')}</small><p>${esc(h.text)}</p><time>${esc(h.at)}</time><details><summary>Recorded modifier ledger</summary><p class="small">Base ${pct(h.base)}; uncapped ${pct(h.raw)}; final ${pct(h.target)}</p>${(h.rows||[]).map(r=>`<p class="small">${esc(r.label)} ${sign(r.value)}</p>`).join('')}</details></div>`).join('')}</details>`:''}`);}
+ function checkResolveLabel325(mode){
+   if(mode==='pending')return 'Resolve check';
+   if(mode==='roll')return temporary()?'Roll secretly':'Roll & record secretly';
+   return temporary()?'Resolve ruling':'Record ruling';
+  }
+  function checkResolution325(s){
+   const q=A.calculate(s,c),last=s.last;
+   const roll=button(checkResolveLabel325(q.mode),'roll','id="check-roll325" aria-describedby="check-live" '+(q.mode==='pending'?'disabled':''));
+   const reveal=last?button(privateVisible?'Hide private result':'Reveal private result','reveal','id="check-reveal325"'):'';
+   return '<div class="check-resolution325"><div class="actions">'+roll+reveal+'</div>'+
+    (last?'<p class="check-result325" role="status">'+(privateVisible?esc(last.text):'Private result ready.')+'</p>':'')+'</div>';
+  }
+  function rolls(s){const last=s.last;return card('DM tools',`<div class="grid two">${input(s.kind==='belief'?'First d6':'d100','roll1','','number',s.kind==='belief'?'min="1" max="6"':'min="0" max="100"')}${s.kind==='belief'?input('Second d6','roll2','','number','min="1" max="6"'):input('Event / round','trigger',s.trigger)}</div><div class="actions space-top">${button('Copy current calculation (DM)','copy')}</div>${last&&privateVisible&&s.kind==='ms'&&last.hearingRequired?'<div class="actions space-top">'+button('Open Elf Detect Noise check','elf-hearing')+'</div>':''}${last&&privateVisible&&s.kind==='pattern'?'<div class="actions space-top">'+button('Save usable result to Pattern record','save-pattern-result')+'</div>':''}${last&&privateVisible&&['pattern','control','belief'].includes(s.kind)?`<div class="space-top"><label>Apply this result to a Disbelief witness record<select id="check-transfer">${w.sheets.filter(x=>x.kind==='disbelief').map(x=>option(x.id,x.name,'')).join('')}</select></label>${button('Apply quality / observed effect / reaction','transfer')}</div>`:''}${privateVisible&&!ThiefSession45.is(s.kind)?`<details><summary>Private history (${s.history.length})</summary>${s.history.slice().reverse().map(h=>`<div class="history-row"><b>${esc(h.trigger||'Check')}</b><small> · rules ${esc(h.revision||'2.3 / earlier')}</small><p>${esc(h.text)}</p><time>${esc(h.at)}</time><details><summary>Recorded modifier ledger</summary><p class="small">Base ${pct(h.base)}; uncapped ${pct(h.raw)}; final ${pct(h.target)}</p>${(h.rows||[]).map(r=>`<p class="small">${esc(r.label)} ${sign(r.value)}</p>`).join('')}</details></div>`).join('')}</details>`:''}`);}
 
- function checksPanel(){const s=sheet();if(!s)return card('Checks','<p>No check selected.</p>');
-  return `<div class="inline-check76"><section class="card"><h3>${esc(A.DEFINITIONS[s.kind].name)}</h3><div id="check-live">${summary(s)}</div><div class="inline-check-toolbar76"><label>Find a modifier<input id="check-filter" type="search" placeholder="Search modifiers" value="${esc(filter)}"></label><div class="actions">${temporary()?button('Reset selections','reset')+button('New check','new-temp45'):button('Duplicate record','duplicate')+button('Reset selections','reset')+button('Delete record','delete')}</div></div><div class="inline-check-list76">${inlineBase76(s)}${linkedFields76(s)}${groupRows76(s)}${inlineCounters76(s)}</div><div data-check-derived76>${derived76(s)}</div>${policies(s)}</section>${rolls(s)}${s.kind==='climb'?compactAids76():''}</div>`;
+ function checksPanel(){const s=sheet();if(!s)return note('No check selected.');
+  return `<div class="inline-check76"><section class="card"><h3>${esc(A.DEFINITIONS[s.kind].name)}</h3><div id="check-live">${summary(s)}</div><div class="inline-check-toolbar76"><label>Find a modifier<input id="check-filter" type="search" placeholder="Search modifiers" value="${esc(filter)}"></label><div class="actions">${temporary()?button('Reset selections','reset')+button('New check','new-temp45'):button('Duplicate record','duplicate')+button('Reset selections','reset')+button('Delete record','delete')}</div></div><div class="inline-check-list76">${inlineBase76(s)}${linkedFields76(s)}${groupRows76(s)}${inlineCounters76(s)}</div><div data-check-derived76>${derived76(s)}</div>${policies(s)}</section>${rolls(s)}${s.kind==='climb'?compactAids76():''}${checkResolution325(s)}</div>`;
  }
 
  function patternsPanel(){const cap=A.nil(c.abilities?.wis),retained=w.patterns.filter(p=>p.retained!==false).length;return card('Pattern records',note(`Retained ${retained} / ${cap??'enter Wisdom'} slots. Written forgotten records do not occupy a retained slot. Pattern checklists calculate quality; preserving a result in a Pattern is an explicit action, not an automatic grant of the spell.`)+`<div class="actions space-top">${button('Add Pattern record','pattern-add')}</div>`)+w.patterns.map((p,i)=>card(p.name||'Unnamed Pattern',`<div class="form-stack">${PATTERN_FIELDS.map(k=>k==='name'?`<label>${FIELD_NAMES[k]}<input data-cpattern="${i}" data-pkey="${k}" value="${esc(p[k])}" maxlength="20000"></label>`:`<label>${FIELD_NAMES[k]}<textarea data-cpattern="${i}" data-pkey="${k}" maxlength="20000">${esc(p[k])}</textarea></label>`).join('')}<div class="grid two"><label>Recorded complexity<select data-cpattern="${i}" data-pkey="complexity">${['Simple','Standard','Complex','Elaborate'].map(x=>option(x,x,p.complexity)).join('')}</select></label><label>Recorded quality<select data-cpattern="${i}" data-pkey="quality">${['exceptional','sound','flawed','serious'].map(x=>option(x,x,p.quality)).join('')}</select></label></div><label class="check"><input type="checkbox" data-cpattern="${i}" data-pkey="retained" ${p.retained!==false?'checked':''}>Retained (counts against Wisdom)</label><div class="grid two"><label>Completed work sittings<input type="number" min="0" max="100000" data-cpattern="${i}" data-pkey="sittings" value="${esc(p.sittings||0)}"></label><label>Last completed sitting: campaign date<input data-cpattern="${i}" data-pkey="lastDay" value="${esc(p.lastDay||'')}"></label></div><p class="small">Each complete sitting requires four uninterrupted hours and a Phantasmal Forces casting at the start. Date / expenditure are DM-confirmed records, not an enforced campaign calendar. Reconstruction retains the old quality unless deliberately redesigned.</p><div class="actions">${button('Creation checklist','from-pattern',`data-pindex="${i}"`)}${button('Witness Disbelief checklist','pattern-witness',`data-pindex="${i}"`)}${button('Delete Pattern record','pattern-delete',`data-pindex="${i}"`)}</div></div>`)).join('');}
@@ -17722,8 +17700,8 @@ function mount(root,c,save,R){const w=ensure(c);let privateVisible=false,filter=
   for(const [node,top,left]of view.scroll)if(node.isConnected){node.scrollTop=top;node.scrollLeft=left;}window.scrollTo({top:view.y,left:view.x,behavior:'instant'});
  }
  function draw(){const active=document.activeElement,view={ci:root.contains(active)?active?.dataset.ci:null,group:root.contains(active)?active?.dataset.cgroup:null,id:root.contains(active)?active?.id:null,start:active?.selectionStart,end:active?.selectionEnd,x:window.scrollX,y:window.scrollY,rolls:['roll1','roll2'].map(k=>[k,root.querySelector('[data-ci="'+k+'"]')?.value||'']),scroll:[]};for(let n=root.parentElement;n;n=n.parentElement)if(n.scrollHeight>n.clientHeight)view.scroll.push([n,n.scrollTop,n.scrollLeft]);
- if(temporary()){root.classList.add('thief-live45');root.innerHTML=checksPanel();ThiefSession45.flatten(root);const hook=root.querySelector('#hook-target');if(hook)hook.value=temp45.hookTarget45||'9';restoreCheckView76(view);return;}root.classList.remove('thief-live45');const oldY=window.scrollY,opened=new Map([...root.querySelectorAll('[data-group]')].map(el=>[el.dataset.group,el.open]));root.innerHTML=`<div class="hero"><div><div class="eyebrow">Campaign checklists · 2.5</div><h1>Checks & illusions.</h1></div></div><div class="subnav space-top">${[['checks','Checklists'],['patterns','Pattern records'],['aids','Spirit aids']].map(([id,label])=>button(label,'tab',`data-tab="${id}" aria-pressed="${w.tab===id}"`)).join('')}</div>${w.tab==='checks'?`<section class="card"><div class="grid two"><label>Procedure<select id="new-check-kind">${Object.entries(A.DEFINITIONS).map(([id,d])=>option(id,d.name,sheet()?.kind||'ms')).join('')}</select></label><div class="actions">${button('New check record','new')}</div></div>${w.sheets.some(x=>!ThiefSession45.is(x.kind))?`<label class="space-top">Saved listeners / observers / checks<select id="active-check">${w.sheets.filter(x=>!ThiefSession45.is(x.kind)).map(x=>option(x.id,x.name+' · '+A.DEFINITIONS[x.kind].name,sheet()?.id)).join('')}</select></label>`:''}</section>${checksPanel()}`:w.tab==='patterns'?patternsPanel():aidsPanel()}`;for(const el of root.querySelectorAll('[data-group]'))if(opened.has(el.dataset.group))el.open=opened.get(el.dataset.group);const priorScroll=document.documentElement.style.scrollBehavior;document.documentElement.style.scrollBehavior='auto';window.scrollTo(0,oldY);document.documentElement.style.scrollBehavior=priorScroll;restoreCheckView76(view);}
- function live(){const s=sheet(),el=root.querySelector('#check-live');if(s&&el){el.innerHTML=summary(s);const q=A.calculate(s,c),rollButton=root.querySelector('[data-cact="roll"]'),bar=root.querySelector('#check-mobile-live');if(rollButton){rollButton.disabled=q.mode==='pending';rollButton.textContent=q.mode==='roll'?(temporary()?'Roll secretly':'Roll & record secretly'):(temporary()?'Resolve ruling / automatic result':'Record ruling / automatic result');}if(bar)bar.innerHTML=mini(q);const derived=root.querySelector('[data-check-derived76]');if(derived)derived.innerHTML=derived76(s);}}
+ if(temporary()){root.classList.add('thief-live45');root.innerHTML=checksPanel();ThiefSession45.flatten(root);const hook=root.querySelector('#hook-target');if(hook)hook.value=temp45.hookTarget45||'9';restoreCheckView76(view);return;}root.classList.remove('thief-live45');const oldY=window.scrollY,opened=new Map([...root.querySelectorAll('[data-group]')].map(el=>[el.dataset.group,el.open]));root.innerHTML=`<div class="subnav space-top">${[['checks','Checklists'],['patterns','Pattern records'],['aids','Spirit aids']].map(([id,label])=>button(label,'tab',`data-tab="${id}" aria-pressed="${w.tab===id}"`)).join('')}</div>${w.tab==='checks'?`<section class="card"><div class="grid two"><label>Check<select id="new-check-kind">${Object.entries(A.DEFINITIONS).map(([id,d])=>option(id,d.name,sheet()?.kind||'ms')).join('')}</select></label><div class="actions">${button('New check record','new')}</div></div>${w.sheets.some(x=>!ThiefSession45.is(x.kind))?`<label class="space-top">Saved listeners / observers / checks<select id="active-check">${w.sheets.filter(x=>!ThiefSession45.is(x.kind)).map(x=>option(x.id,x.name+' · '+A.DEFINITIONS[x.kind].name,sheet()?.id)).join('')}</select></label>`:''}</section>${checksPanel()}`:w.tab==='patterns'?patternsPanel():aidsPanel()}`;for(const el of root.querySelectorAll('[data-group]'))if(opened.has(el.dataset.group))el.open=opened.get(el.dataset.group);const priorScroll=document.documentElement.style.scrollBehavior;document.documentElement.style.scrollBehavior='auto';window.scrollTo(0,oldY);document.documentElement.style.scrollBehavior=priorScroll;restoreCheckView76(view);}
+ function live(){const s=sheet(),el=root.querySelector('#check-live');if(s&&el){el.innerHTML=summary(s);const q=A.calculate(s,c),rollButton=root.querySelector('[data-cact="roll"]'),bar=root.querySelector('#check-mobile-live');if(rollButton){rollButton.disabled=q.mode==='pending';rollButton.textContent=checkResolveLabel325(q.mode);}if(bar)bar.innerHTML=mini(q);const derived=root.querySelector('[data-check-derived76]');if(derived)derived.innerHTML=derived76(s);}}
  function mini(q){return '<span><b>'+esc(q.name)+'</b><small>'+esc(q.mode)+' · raw '+(q.kind==='belief'?sign(q.raw):pct(q.raw))+'</small></span><strong>'+(q.kind==='belief'?sign(q.target):pct(q.target))+'</strong>'+button('Details','summary');}
  function add(kind){if(ThiefSession45.is(kind)){temp45=ThiefSession45.open(c,kind);privateVisible=false;return temp45;}ThiefSession45.leave(c);temp45=null;if(w.sheets.length>=100)throw Error('Maximum 100 check records per character.');const s=A.fresh(kind);if(kind==='climb'){s.selection.size=c.race==='pixie'?'tiny':c.race==='hobbit'?'small':'medium';const ar=R.equipped(c,'armor');s.selection.armor=!ar?'unarmored':/plate/i.test(ar.name)?'plate':/chain|mail/i.test(ar.name)?'chain':'leather';s.numbers.currentMove=A.num(R.movement(c,{pack:R.pack()}));}w.sheets.push(s);w.active=s.id;w.tab='checks';privateVisible=false;return s;}
  function setInput(el){const s=sheet();if(!s)return;const path=el.dataset.ci;if(['roll1','roll2'].includes(path))return;if(el.validity&&!el.validity.valid)return;if(!safeKeys(path))return;const parts=path.split('.');let value=el.type==='checkbox'?el.checked:el.type==='number'?A.nil(el.value):el.value;
@@ -20598,8 +20576,7 @@ document.addEventListener('pointerdown',e=>{backdropStart38=e.target.classList?.
 document.addEventListener('click',e=>{if(e.target.classList?.contains('modal-backdrop')&&(backdropStart38===e.target||e.detail===0)){document.activeElement?.blur();close();backdropStart38=null;}});
 /* 2.9.27 additions within the existing Sepia UI closure. */
 const V40=Workspace40,CF40=CompanyFile40,CC40=CoinCustody40,A40=Appearance40;
-let companyPending40=null,companyFileName40='',lastTracker40='',legacyFilePass40=false;
-const trackerRegistry40=new Map();
+let companyPending40=null,companyFileName40='',legacyFilePass40=false;
 function toastError40(e){sheetError13(e.message||String(e));}
 function saveAndClose40(message){persist();close();sheetRender13(false);if(message)toast(message);}
 function openSheet40(id){R.assert(state.characters.some(c=>c.id===id),'Sheet no longer exists.');close();state.active=id;sheetActive13=id;sheetTab13='play';view='play';persist();sheetRender13(false);}
@@ -20652,9 +20629,7 @@ function languageProgress40(c,id=''){const row=V40.languageRows(c).find(x=>x.id=
 
 function appearanceGeneration40(c){const a=V40.ensure(c).appearance,app=A40.applicable(c);return `<p>Generate only selected missing details. Recorded values are kept unless you deliberately choose to replace them. Body description does not change combat statistics or carried equipment weight.</p>`+choose('Body form / applicability','appearance-form40',A40.forms.map(f=>opt(f,f==='auto'?'Automatic from race / creature':f,a.form)).join(''))+choose('Reference build table','appearance-table40',opt('auto','Use recorded sex, otherwise choose a reference table',a.table)+opt('male','Male reference table',a.table)+opt('female','Female reference table',a.table))+`<div class="appearance-fields40">${A40.fields.map(k=>`<label class="check"><input type="checkbox" data-appearance-field40="${k}" ${app.includes(k)?'checked':''}>${esc(PersonalDetails23.LABELS[k])}${c.personal23[k]?' · '+esc(c.personal23[k]):' · missing'}</label>`).join('')}</div><label class="check"><input type="checkbox" id="appearance-replace40">Replace existing values in the selected fields</label>`+formButtons(btn('Generate selected appearance details','f40-appearance-generate','primary')+btn('Original age / height / weight pages','f40-appearance-sources','ghost'))+`<details><summary>Generation history (${a.history.length})</summary>${a.history.slice().reverse().map(rec=>`<div class="history-row"><b>${esc(rec.race)} · ${esc(rec.culture||'No culture recorded')}</b>${Object.entries(rec.results||{}).map(([k,v])=>'<p>'+esc(PersonalDetails23.LABELS[k]+': '+v.value)+'<br><small>'+esc(v.source+' — '+v.basis)+'<br>'+esc((v.dice||[]).join('; '))+'</small></p>').join('')}${!rec.undone?btn('Undo this generation','f40-appearance-undo','ghost',attrs(rec.id)):'<small>Undone</small>'}</div>`).join('')}</details>`;}
 
-// All tracker colors remain behind headings/settings, not always-visible buttons.
 function trackerKey40(el){const hit=el.querySelector(':scope > h2 [data-sheet-kind13],:scope > h3 [data-sheet-kind13]')||el.matches('[data-sheet-kind13]')&&el;const kind=hit?.dataset?.sheetKind13||(el.closest('#modal-root')?sheetPanelState13?.kind||'dialog':''),id=hit?.dataset?.sheetId13||'';return el.dataset.retainerCard32?'retainer:'+el.dataset.retainerCard32:el.dataset.vaultSheet40?'vault:'+el.dataset.vaultSheet40:el.id||((kind||'box')+':'+id+':'+(el.querySelector('h2,h3')?.textContent||'').trim()).slice(0,250);}
-function trackerSettings40(c,key=''){const w=V40.ensure(c),keys=[...trackerRegistry40].map(([key,label])=>({key,label}));if(key&&!keys.some(x=>x.key===key))keys.push({key,label:key});return choose('Tracker / box','tracker-key40',keys.map(k=>opt(k.key,k.label,key||keys[0]?.key)).join(''))+inp('Background color','tracker-color40',w.colors[key]||'#e8e1cb','color')+formButtons(btn('Apply to this tracker','f40-color-save','primary')+btn('Restore theme default','f40-color-clear','ghost'))+'<p class="small">The text and borders adapt to remain readable. Colors are saved per character and travel with company JSON and Vault backups.</p>';}
 function unitsPanel40(c){return choose('Weight display','weight-unit40',opt('cn','Weight units (Wt.)',V40.unit(c))+opt('lb','Imperial (lb)',V40.unit(c))+opt('kg','International System of Units (kg)',V40.unit(c)))+formButtons(btn('Apply weight units','f40-units-save','primary'))+'<p class="small">Display conversion only: 10 cn = 1 lb, and 1 lb = 0.45359237 kg. Actual coin counts, stored weights, carrying-band thresholds and calculations are unchanged. Weight-entry fields remain explicitly labelled in cn.</p>';}
 function coinOwnershipControls40(c,id){const p=CoinStacks19.view(c).find(x=>x.id===id);if(!p)return '';return kv('Coin ownership',CC40.label(state,c,p))+`<div id="coin-purpose-controls40">${choose('When transferring to a linked character','coin-purpose40',opt('entrusted','Entrusted · keep the original owner','entrusted')+opt('payment','Payment / gift · recipient becomes owner',''))}<label class="check"><input type="checkbox" id="coin-owner-approved40">Owner permits payment from funds held for someone else</label></div>`;}
 const coinPanelBefore40=coinPanel19;
@@ -20663,17 +20638,17 @@ const purseBefore40=purseCoins23;
 purseCoins23=function(c){const b=CC40.balance(state,c);return purseBefore40(c)+`<div class="purse-ownership40">${kv('Owned value · including entrusted elsewhere',num(b.owned/50)+' gp')}${b.foreign?kv('Held for other owners',num(b.foreign/50)+' gp'):''}${b.away?kv('Your money carried by others',num(b.away/50)+' gp'):''}</div>`;};
 
 const contextBefore40=contextPanel14;
-contextPanel14=function(kind,id=''){const c=current();if(kind==='company-file40')return companyPanel40(id);if(kind==='vault-inventory40')return inventoryTransferPanel40(id||c.id);if(kind==='appearance-generate40')return appearanceGeneration40(c);if(kind==='language-progress40')return languageProgress40(c,id);if(kind==='tracker-colors40')return trackerSettings40(c,id);if(kind==='display-units40')return unitsPanel40(c);if(kind==='factions26'||kind==='faction26')return factionForm40(c,id);if(kind==='entrusted-coins40'){const [sid,cid]=id.split('|'),holder=state.characters.find(x=>x.id===sid),p=holder&&CoinStacks19.view(holder).find(x=>x.id===cid);R.assert(p&&p.ownerId40===c.id,'Entrusted stack no longer exists.');return kv('Carrier',holder.name)+kv('Coins',p.qty+' '+p.denomination)+kv('Location',C27.placeName(holder,p.placeId))+formButtons(btn('Open carrier’s coin stack','f40-open-coins','primary',attrs(id))+btn('Return all these coins to owner','f40-return-coins','ghost',attrs(id)));}
+contextPanel14=function(kind,id=''){const c=current();if(kind==='company-file40')return companyPanel40(id);if(kind==='vault-inventory40')return inventoryTransferPanel40(id||c.id);if(kind==='appearance-generate40')return appearanceGeneration40(c);if(kind==='language-progress40')return languageProgress40(c,id);if(kind==='display-units40')return unitsPanel40(c);if(kind==='factions26'||kind==='faction26')return factionForm40(c,id);if(kind==='entrusted-coins40'){const [sid,cid]=id.split('|'),holder=state.characters.find(x=>x.id===sid),p=holder&&CoinStacks19.view(holder).find(x=>x.id===cid);R.assert(p&&p.ownerId40===c.id,'Entrusted stack no longer exists.');return kv('Carrier',holder.name)+kv('Coins',p.qty+' '+p.denomination)+kv('Location',C27.placeName(holder,p.placeId))+formButtons(btn('Open carrier’s coin stack','f40-open-coins','primary',attrs(id))+btn('Return all these coins to owner','f40-return-coins','ghost',attrs(id)));}
  let out=contextBefore40(kind,id);if(kind==='appearance23')out+=formButtons(shChoose13('Generate appearance details','appearance-generate40'));
  if(kind==='languages')out=formButtons(shChoose13('Record language learning','language-progress40'))+out;
  if(['app','pack','encumbrance','locations'].includes(kind))out+=formButtons(shChoose13('Weight display units','display-units40'));
  if(['share','vault-menu','character-menu'].includes(kind))out=formButtons(shChoose13('Save character + linked retainers · JSON','company-file40',c.id)+btn('Load character + linked retainers · JSON','f40-import-company','ghost'))+out;
  if(kind==='vault-person')out=formButtons(shChoose13('Save this company · JSON','company-file40',id)+shChoose13('Move items to a linked character','vault-inventory40',id))+out;
  if(kind==='campaign-menu')out=out.replace(/Faction reputation/g,'Factions');
- if(!['checks','restore32','delete32'].includes(kind))out+=formButtons(shChoose13('Tracker color','tracker-colors40',lastTracker40));return out;
+ return out;
 };
 const titleBefore40=contextTitle14;
-contextTitle14=function(kind,id){return ({'company-file40':'Save / load company','vault-inventory40':'Transfer company equipment','appearance-generate40':'Generate appearance','language-progress40':'Language learning','tracker-colors40':'Tracker appearance','display-units40':'Weight units',factions26:'Factions',faction26:'Faction'})[kind]||titleBefore40(kind,id);};
+contextTitle14=function(kind,id){return ({'company-file40':'Save / load company','vault-inventory40':'Transfer company equipment','appearance-generate40':'Generate appearance','language-progress40':'Language learning','display-units40':'Weight units',factions26:'Factions',faction26:'Faction'})[kind]||titleBefore40(kind,id);};
 const sheetPanelBefore40=sheetPanel13;
 sheetPanel13=function(kind,id=''){sheetPanelBefore40(kind,id);decorate40();};
 
@@ -20710,7 +20685,15 @@ function transformUnits40(root){if(!root)return;const u=V40.unit(current()),labe
   displayedTexts315.set(node,changed);
  }
 }
-function decorate40(){const c=current(),w=V40.ensure(c);for(const el of $$('#sepia-main .sheet-section13,#sepia-main .vault-node40,#sepia-main .sheet-vitals13 > [data-sheet-kind13],#sepia-main .sheet-attribute13,#modal-root .card')){const key=trackerKey40(el);el.dataset.trackerKey40=key;const label=el.querySelector('h2,h3,strong')?.textContent?.trim()||(el.matches('.sheet-attribute13')?'Attribute '+el.dataset.sheetId13:el.closest('.sheet-vitals13')?el.textContent.trim():key);trackerRegistry40.set(key,label);const col=w.colors[key];if(col){el.classList.add('colored-tracker40');for(const [k,v]of Object.entries(colorVars40(col)))el.style.setProperty(k,v);}else{if(el.classList.contains('colored-tracker40'))for(const k of Object.keys(colorVars40('#ffffff')))el.style.removeProperty(k);el.classList.remove('colored-tracker40');}}
+function applySavedTrackerColor40(el,color){
+ if(color){el.classList.add('colored-tracker40');for(const [key,value] of Object.entries(colorVars40(color)))el.style.setProperty(key,value,'important');}
+ else if(el.classList.contains('colored-tracker40')){for(const key of Object.keys(colorVars40('#ffffff')))el.style.removeProperty(key);el.classList.remove('colored-tracker40');}
+}
+function decorate40(){
+ const c=current(),colors=V40.ensure(c).colors;
+ for(const el of $$('#sepia-main .sheet-section13,#sepia-main .vault-node40,#sepia-main .sheet-vitals13 > [data-sheet-kind13],#sepia-main .sheet-attribute13,#modal-root .card')){
+  applySavedTrackerColor40(el,colors[trackerKey40(el)]);
+ }
  // A compound purse remains physically held coins plus a separately labeled
  // ownership total. The large figure is what this character owns in all places.
  const coinCount92=$('[data-purse-owned-count92]');if(coinCount92)coinCount92.textContent=purseOwnedLabel92(c);
@@ -20729,7 +20712,6 @@ async function featureAction40(b){const a=b.dataset.act,id=b.dataset.id,c=curren
  if(a==='f40-save-faction'){const old=val('faction-id40'),raw={name:val('faction-name40'),reputation:val('faction-standing40'),score:val('faction-score40'),contact:val('faction-contact40'),location:val('faction-location40'),notes:$('#faction-notes40').value};const f=ST26.save(c,'factions',raw,old,R.uid);V40.setFaction(c,f.id,{kind:val('faction-type40'),placeId:val('faction-place40'),people:$$('[data-faction-person40]:checked').map(x=>({scope:x.dataset.personScope40,id:x.dataset.factionPerson40,name:x.dataset.personName40||''}))});saveAndClose40('Faction and people links saved.');return;}
  if(a==='f40-language-save'){let id=val('language-current40')||val('language-choice40');const customName=val('language-custom-name40');if(id==='__custom__'){R.assert(customName.trim(),'Name the custom language.');id='language-'+R.uid();}V40.saveLanguage(c,id,val('language-percent40'),$('#language-notes40').value,customName||V40.ensure(c).languages[id]?.name||'');saveAndClose40('Language progress saved.');return;}
  if(a==='f40-language-delete'){confirmAction('Delete this learning record?','Remove this percentage and learning note. A separately known language remains known at its default 100%.',()=>{const after=R.copy(V40.ensure(c).languages);delete after[id];W32.archive(c,'Language progress removed',[{path:'workspace40.languages',after}]);persist();close();});return;}
- if(a==='f40-color-save'||a==='f40-color-clear'){const key=val('tracker-key40');R.assert(key,'Select a tracker.');if(a==='f40-color-save'){const color=val('tracker-color40');R.assert(/^#[\da-f]{6}$/i.test(color),'Choose a valid color.');V40.ensure(c).colors[key]=color;}else delete V40.ensure(c).colors[key];saveAndClose40('Tracker appearance saved.');return;}
  if(a==='f40-units-save'){const u=val('weight-unit40');R.assert(['cn','lb','kg'].includes(u),'Choose a unit.');V40.ensure(c).unit=u;if(c.sepiaMergedLedger){c.sepiaMergedLedger.settings=c.sepiaMergedLedger.settings||{};c.sepiaMergedLedger.settings.weightUnit=u;}saveAndClose40('Weight display updated.');return;}
  if(a==='f40-appearance-generate'){const options={fields:$$('[data-appearance-field40]:checked').map(x=>x.dataset.appearanceField40),form:val('appearance-form40'),table:val('appearance-table40'),replace:$('#appearance-replace40').checked};const run=()=>{const out=A40.generate(current(),options,R.die);persist();sheetPanel13('appearance-generate40');sheetRender13(false);toast(Object.keys(out.results).length+' applicable details generated.');};if(options.replace)confirmAction('Replace selected appearance details?','Selected existing values will be archived, then replaced. Other character values remain unchanged.',run);else run();return;}
  if(a==='f40-appearance-undo'){A40.undo(c,id);persist();sheetPanel13('appearance-generate40');sheetRender13(false);return;}
@@ -20737,13 +20719,13 @@ async function featureAction40(b){const a=b.dataset.act,id=b.dataset.id,c=curren
  if(a==='f40-review-transfer'){const from=state.characters.find(x=>x.id===val('transfer-from40'));R.assert(from,'Source character missing.');const [type,...keys]=val('transfer-item40').split('|'),rawId=keys.join('|'),to=CC40.target(state,from,val('transfer-to40')),qty=numval('transfer-qty40'),purpose=val('transfer-purpose40'),approved=$('#transfer-owner-approved40').checked;R.assert(rawId&&Number.isSafeInteger(qty)&&qty>0,'Select an item and whole quantity.');const row=U12.equipment(from,state).find(r=>r.id===rawId&&r.source===type);R.assert(row&&qty<=row.qty,'That many units are not in this stack.');R.assert(type!=='books'||qty===1,'Transfer a book individually.');const text=`${qty} × ${row.name}: ${from.name} → ${to.name}. ${type==='coins'?(purpose==='payment'?'Recipient owns this payment.':'Original ownership is retained; recipient carries the weight.'):'The same item moves; no duplicate is created.'}`;confirmAction('Transfer company inventory?',text,()=>{const f=state.characters.find(x=>x.id===from.id);if(type==='coins')CC40.transfer(state,f,rawId.replace(/^pool-/,''),to.id,qty,purpose,approved);else if(type==='books')W32.transferBook(state,f,rawId.replace(/^pool-/,''),'retainer32:'+to.id);else CC40.transferItem(state,f,rawId,to.id,qty);persist();close();toast('Inventory transferred.');});return;}
 }
 // Capture avoids invoking the legacy save/coin action a second time.
-document.addEventListener('click',e=>{const el=e.target.closest('[data-tracker-key40]');if(el)lastTracker40=el.dataset.trackerKey40;const b=e.target.closest('[data-act]');if(!b)return;const a=b.dataset.act;
+document.addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(!b)return;const a=b.dataset.act;
  if(a.startsWith('f40-')){e.preventDefault();e.stopImmediatePropagation();featureAction40(b).catch(toastError40);return;}
  if(a==='p23-acquaintance-save'&&$('#acquaintance-type40')){e.preventDefault();e.stopImmediatePropagation();try{const c=current(),id=val('p23-acquaintance-id'),raw=Object.fromEntries(['name','relationship','occupation','location','notes'].map(k=>[k,$('#p23-acquaintance-'+k).value]));raw.placeRef28=val('p23-acquaintance-place28');const person=CampaignPlaces28.saveContact(c,raw,id,R.uid);V40.ensure(c).types.acquaintances[person.id]=val('acquaintance-type40');if(id){for(const input of $$('[data-contact-faction40]')){const key=input.dataset.contactFaction40,l=V40.ensure(c).factionLinks[key]||{kind:'',placeId:'',people:[]};l.people=l.people.filter(p=>p.scope!=='acquaintance'||p.id!==id);if(input.checked)l.people.push({scope:'acquaintance',id});V40.setFaction(c,key,l);}}saveAndClose40('Person saved.');}catch(err){toastError40(err);}return;}
  if(a==='w32-quest-save'&&$('#quest-type40')){e.preventDefault();e.stopImmediatePropagation();try{const c=current(),data=Object.fromEntries(['title','status','objectives','description','reward','deadline','notes'].map(k=>[k,val('quest-'+k+'32')]));data.giverId=val('quest-giver32');data.placeId=val('quest-place32');const q=W32.saveQuest(c,data,val('quest-id32'));V40.ensure(c).types.quests[q.id]=val('quest-type40');saveAndClose40('Quest saved.');}catch(err){toastError40(err);}return;}
  if(a==='coin19-move'&&val('coin-to19').startsWith('retainer32:')){e.preventDefault();e.stopImmediatePropagation();try{const c=current(),id=val('coin-id19'),to=val('coin-to19'),q=numval('coin-qty19'),mode=val('coin-purpose40')||'entrusted',approved=!!$('#coin-owner-approved40')?.checked,target=CC40.target(state,c,to);confirmAction(mode==='payment'?'Pay / give coins?':'Entrust coins?',q+' coins from '+c.name+' to '+target.name+'. '+(mode==='payment'?'The recipient becomes the owner.':'The original owner keeps ownership; the recipient carries their weight.'),()=>{CC40.transfer(state,c,id,to,q,mode,approved);persist();close();});}catch(err){toastError40(err);}return;}
 },true);
-document.addEventListener('change',e=>{const t=e.target;if(t.dataset.filterKind40){const c=current(),kind=t.dataset.filterKind40,field=t.dataset.filterField40,f=V40.ensure(c).filters[kind]||{location:'',type:'',entry:''};f[field]=t.value;if(field!=='entry')f.entry='';V40.ensure(c).filters[kind]=f;persist();sheetRender13(false);}if(t.id==='tracker-key40'){const color=V40.ensure(current()).colors[t.value];if($('#tracker-color40'))$('#tracker-color40').value=color||'#e8e1cb';}});
+document.addEventListener('change',e=>{const t=e.target;if(t.dataset.filterKind40){const c=current(),kind=t.dataset.filterKind40,field=t.dataset.filterField40,f=V40.ensure(c).filters[kind]||{location:'',type:'',entry:''};f[field]=t.value;if(field!=='entry')f.entry='';V40.ensure(c).filters[kind]=f;persist();sheetRender13(false);}});
 // The normal JSON importer recognizes company files, too, and never feeds them
 // into the whole-Vault replace route accidentally.
 async function readCompanyFile40(input,companyOnly=false){const file=input.files?.[0];if(!file)return;R.assert(file.size<=CF40.MAX,'Company file exceeds 25 MB.');const source=await file.text();let raw;try{raw=JSON.parse(source.replace(/^\uFEFF/,''));}catch(e){if(companyOnly)throw Error('The file is not valid JSON.');}
@@ -21055,7 +21037,25 @@ function decorateDialog48(){const el=$('.modal');if(!el)return;
  const priorExit78=el.querySelector(':scope > .folio48-tools > .modal-exit78,:scope > .section-head > [data-act="close"]');
  const refocusExit78=!!priorExit78&&document.activeElement===priorExit78;
  el.querySelector(':scope > .folio48-tools')?.remove();el.querySelector(':scope > .folio48-save-mode')?.remove();
- const tools=document.createElement('div');tools.className='folio48-tools';const crumbs=[titleTab48(),...backFrames48.map(x=>x.title),$('#modal-title')?.textContent||'Details'];tools.innerHTML=(backFrames48.length?btn('← Back','r48-back','ghost','id="folio48-back"'):'')+`<div class="folio48-crumbs" aria-label="Detail path">${crumbs.map((x,i)=>i>0&&i<crumbs.length-1?`<button data-act="r48-history" data-depth48="${i-1}">${esc(x)}</button>`:'<span>'+esc(x)+'</span>').join('<span aria-hidden="true">›</span>')}</div>`;
+ const tools=document.createElement('div');tools.className='folio48-tools';
+ const path=document.createElement('nav');path.className='folio48-crumbs';path.setAttribute('aria-label','Detail path');
+ const crumbs=[titleTab48(),...backFrames48.map(frame=>frame.title),$('#modal-title')?.textContent||topFrame48?.title||'Details'];
+ for(const [index,title] of crumbs.entries()){
+  if(index>0){
+   const separator=document.createElement('span');separator.textContent='›';separator.setAttribute('aria-hidden','true');path.append(separator);
+  }
+  const current=index===crumbs.length-1;
+  const crumb=document.createElement(current?'span':'button');crumb.textContent=title;
+  if(current)crumb.setAttribute('aria-current','page');
+  else{
+   crumb.type='button';
+   crumb.dataset.act=index===0?'r48-sheet':'r48-history';
+   if(index>0)crumb.dataset.depth48=String(index-1);
+  }
+  path.append(crumb);
+ }
+ if(backFrames48.length)tools.insertAdjacentHTML('beforeend',btn('← Back','r48-back','ghost','id="folio48-back"'));
+ tools.append(path);
  const exit78=priorExit78||document.createElement('button');
  exit78.type='button';exit78.className='btn ghost modal-exit78';if(!priorExit78)exit78.dataset.act='close';
  exit78.setAttribute('aria-label','Close dialog');exit78.title='Close';exit78.innerHTML=icon('x');
@@ -21283,7 +21283,8 @@ document.addEventListener('change',e=>{if(e.target.id==='monster-spell-ref48'){c
 document.addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(!b)return;const a=b.dataset.act,id=b.dataset.id;
  if(!a.startsWith('r48-'))return;e.preventDefault();e.stopImmediatePropagation();try{
  const c=current();
- if(a==='r48-back'){back48();return;}if(a==='r48-history'){back48(+b.dataset.depth48);return;}
+ if(a==='r48-sheet'){close();return;}
+  if(a==='r48-back'){back48();return;}if(a==='r48-history'){back48(+b.dataset.depth48);return;}
  if(a==='r48-search'){openSearch48();return;}
  if(a==='r48-search-open'){const x=searchResults48[+b.dataset.index48];R.assert(x,'Search again; this result has changed.');if(x.type==='Spell source'){spellSources(x.id);return;}R.assert(state.characters.some(c=>c.id===x.owner),'The owner sheet has been deleted.');if(x.type==='Character'){close();state.active=x.owner;sheetTab13='play';view='play';persist();sheetRender13(false);queueTreasurePrompt48();return;}state.active=x.owner;sheetPanel13(x.type==='Place'?'place28':x.type==='Person'?'acquaintance23':'item',x.id);return;}
  if(a==='r48-jump'){const label=b.dataset.label48;const target=document.getElementById(b.dataset.anchor48)||[...document.querySelectorAll('#sepia-main .sheet-section13')].find(x=>x.querySelector('h2,h3')?.textContent.trim()===label);target?.scrollIntoView({behavior:'smooth',block:'start'});return;}
@@ -23089,7 +23090,7 @@ const LiveControls64=(()=>{
   if(e.target.dataset.liveKey64){e.stopImmediatePropagation();preview();}
  },true);
  window.addEventListener('change',e=>{if(panel?.contains(e.target)&&e.target.dataset.liveKey64){e.stopImmediatePropagation();preview();}else currencySoon();},true);
- window.addEventListener('keydown',e=>{if(e.key==='Escape'&&panel&&!document.querySelector('.modal,.color-pop67,#spell-popover71')&&!ContainerDrag57.isDragging()&&!ViewPrefs65.busy){e.preventDefault();e.stopImmediatePropagation();closeDisplay(false);}},true);
+ window.addEventListener('keydown',e=>{if(e.key==='Escape'&&panel&&!document.querySelector('.modal,#spell-popover71')&&!ContainerDrag57.isDragging()&&!ViewPrefs65.busy){e.preventDefault();e.stopImmediatePropagation();closeDisplay(false);}},true);
  window.addEventListener('pointerdown',e=>{const h=e.target.closest('[data-live-grip64]');if(!h||!panel||e.button!==0||e.target.closest('button,input,select'))return;
   const r=panel.getBoundingClientRect();panelDrag={id:e.pointerId,x:e.clientX-r.left,y:e.clientY-r.top,h};h.setPointerCapture(e.pointerId);e.preventDefault();e.stopImmediatePropagation();
  },true);
@@ -23123,7 +23124,7 @@ const CardMotion81=(()=>{
  function surface(e){
   const el=e.target instanceof Element?e.target:null,card=el?.closest('#register-board58 > .register-card58');
   if(!card||card.id==='sheet-slots32'||card.closest('[inert]')||card.hidden)return null;
-  if(el.closest('.column-resize65,.card-collapse65,.color-wheel67,.equipment-trash64,.equipment-table12,.dnd-tools57,.register-table-scroll58'))return null;
+  if(el.closest('.column-resize65,.card-collapse65,.equipment-trash64,.equipment-table12,.dnd-tools57,.register-table-scroll58'))return null;
   const grip=el.closest('.card-grip65');if(grip)return {card,handle:grip,grip:true};
   const head=el.closest('h2,.purse-heading31');
   const interactive=el.closest('button,a,input,select,textarea,summary,[role=button],[contenteditable=true]');
@@ -23151,12 +23152,12 @@ const CardMotion81=(()=>{
  function update(){if(!valid())return cancel(false);if(!g.active)return;moveGhost();
   const point={x:g.x+scrollX,y:g.y+scrollY},r=g.original,board=g.board.getBoundingClientRect();
   const inside=(p,r)=>p.x>=r.left&&p.x<=r.right&&p.y>=r.top&&p.y<=r.bottom;
-  if(g.panels93){const blocked=document.elementFromPoint(g.x,g.y)?.closest('header,#nav,.equipment-trash64,.column-resize65,.live-display64,.color-pop67');
+  if(g.panels93){const blocked=document.elementFromPoint(g.x,g.y)?.closest('header,#nav,.equipment-trash64,.column-resize65,.live-display64');
    const destination=!blocked&&!inside(point,r)&&g.x>=board.left&&g.x<=board.right&&g.y>=board.top-8&&g.y<=board.bottom+32?{left:g.x-g.offsetX,top:g.y-g.offsetY}:null;
    g.hasDestination=RegisterUI58.previewPanel93(g.panels93,destination);return;
   }
   let list=g.base.slice(),target=null,after=false;
-  const blocked=document.elementFromPoint(g.x,g.y)?.closest('header,#nav,.equipment-trash64,.column-resize65,.live-display64,.color-pop67');
+  const blocked=document.elementFromPoint(g.x,g.y)?.closest('header,#nav,.equipment-trash64,.column-resize65,.live-display64');
   if(!blocked&&!inside(point,r)&&g.x>=board.left&&g.x<=board.right&&g.y>=board.top-8&&g.y<=board.bottom+32){
    let best=Infinity;
    for(const [k,node] of g.nodes){if(!compatible(g.card,node))continue;const t=g.rects.get(k);if(!t)continue;
@@ -23194,7 +23195,7 @@ const CardMotion81=(()=>{
  window.addEventListener('pointerdown',e=>{
   if(g){if(e.pointerId!==g.id)cancel(false);return;}
   suppressUntil=0; // A new deliberate press is not the synthetic click following a drop.
-  if(e.button!==0||e.isPrimary===false||ViewPrefs65.busy||ContainerDrag57.isDragging()||document.querySelector('.modal,.color-pop67'))return;
+  if(e.button!==0||e.isPrimary===false||ViewPrefs65.busy||ContainerDrag57.isDragging()||document.querySelector('.modal'))return;
   const pick=surface(e);if(!pick)return;
   const touch=e.pointerType==='touch'||e.pointerType==='pen';
   g={...pick,id:e.pointerId,touch,active:false,x:e.clientX,y:e.clientY,startX:e.clientX,startY:e.clientY,board:pick.card.parentElement,owner:state.active,profile:state.playerVaults49?.active||'',tab:sheetTab13};
@@ -23345,44 +23346,12 @@ const RepairUI65=(()=>{
 const retainerBefore67=shRetainersPage32;
 shRetainersPage32=function(c){const t=template40(retainerBefore67(c));for(const el of t.content.querySelectorAll('section.sheet-section13')){const title=el.querySelector('h2 [data-sheet-kind13]')?.textContent.trim();if(el.dataset.retainerCard32){el.dataset.cardId67='retainer:'+el.dataset.retainerCard32;el.dataset.legacyKey67='retainer29';}else if(['Applicants','Recruitment','Retainers'].includes(title)){el.dataset.legacyKey67='henchmen';el.id='sheet-'+title.toLowerCase()+'67';if(title!=='Retainers')el.dataset.exclusive67='true';}}return t.innerHTML;};
 
-/* Live color routing is presentation-only until Apply. The editor's draft DOM stays intact. */
-const SheetColors80=(()=>{
- const validContext=ctx=>ctx&&ctx.owner===state.active&&ctx.profile===(state.playerVaults49?.active||'')&&ctx.tab===sheetTab13;
- let origin=null,lastExternal=0;
- const targets='#sepia-main [data-tracker-key40],#sepia-main .register-card58,#merged-workspace .mw-section[data-color-key67]';
- function key(el){return el?.dataset.trackerKey40||el?.dataset.registerKey58||el?.dataset.colorKey67||'';}
- function candidates(){const seen=new Set();return [...document.querySelectorAll(targets)].filter(el=>{const k=key(el);if(!k||k.startsWith('window:')||seen.has(k)||!el.getClientRects().length)return false;seen.add(k);return true;});}
- function find(k){return candidates().find(el=>key(el)===k)||null;}
- function context(el){return el?{key:key(el),owner:state.active,profile:state.playerVaults49?.active||'',tab:sheetTab13}:null;}
- function label(el){const names={hp:'Hit points',defense:'Armor Class',movement:'Movement',attack:'Attack',xp:'Experience'};if(el?.matches('.sheet-stat13')&&names[el.dataset.sheetKind13])return names[el.dataset.sheetKind13];return (trackerRegistry40.get(key(el))||el?.querySelector('.mw-section-header .mw-section-title,#modal-title,#dialog-title,h2 [data-sheet-kind13],h2,h3')?.textContent||el?.getAttribute('aria-label')||el?.textContent||'Tracker').replace(/\s+/g,' ').trim().slice(0,160);}
- window.addEventListener('click',e=>{const el=e.target instanceof Element?e.target.closest(targets):null;if(el){origin=context(el);lastExternal=performance.now();}else if(e.target.closest?.('button,[role=button],a,summary')&&!e.target.closest('#modal-root,.color-pop67,.live-display64')){origin=null;lastExternal=performance.now();}},true);
- const before=modal;
- modal=function(...args){const old=document.querySelector('.modal'),stored=old?{key:old.dataset.mainColorKey80,owner:old.dataset.mainColorOwner80,profile:old.dataset.mainColorProfile80,tab:old.dataset.mainColorTab80}:null;
-  const external=performance.now()-lastExternal<1200;const ctx=!external&&validContext(stored)&&find(stored.key)?stored:validContext(origin)&&find(origin.key)?origin:null;
-  const out=before(...args),el=document.querySelector('.modal');if(ctx&&el){el.dataset.mainColorKey80=ctx.key;el.dataset.mainColorOwner80=ctx.owner;el.dataset.mainColorProfile80=ctx.profile;el.dataset.mainColorTab80=ctx.tab;}return out;
- };
- function resolve(button){
-   const windowTarget=button.closest('.modal[data-color-key67],dialog[data-color-key67],.live-display64[data-color-key67]');
-   if(windowTarget)return windowTarget;
-   const direct=button.closest(targets);if(direct)return direct;
-  const m=button.closest('.modal');if(m){const c={key:m.dataset.mainColorKey80,owner:m.dataset.mainColorOwner80,profile:m.dataset.mainColorProfile80,tab:m.dataset.mainColorTab80};if(validContext(c)&&find(c.key))return find(c.key);}
-  return null;
- }
- function clearEditor(button,target){const modal=button.closest('.modal'),live=button.closest('.live-display64'),host=modal?.parentElement||live;
-  if(!host||(target&&(target===modal||target===live)))return ()=>{};const sx=scrollX,sy=scrollY,owner=state.active,tab=sheetTab13,oldAria=modal?.getAttribute('aria-hidden');host.classList.add('color-preview-clear80');if(modal)modal.setAttribute('aria-hidden','true');
-  if(target){const rect=target.getBoundingClientRect();if(rect.top<100||rect.bottom>innerHeight-120)target.scrollIntoView({block:'center',behavior:'instant'});}
-  return ()=>{host.classList.remove('color-preview-clear80');if(modal){if(oldAria===null)modal.removeAttribute('aria-hidden');else modal.setAttribute('aria-hidden',oldAria);}if(owner===state.active&&tab===sheetTab13)window.scrollTo({left:sx,top:sy,behavior:'instant'});};
- }
- return {key,find,candidates,label,resolve,clearEditor};
-})();
-
 const CampaignUI67=(()=>{
  'use strict';
  const q=(s,r=document)=>r.querySelector(s),qa=(s,r=document)=>[...r.querySelectorAll(s)];
  const filterSVG='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18l-7 8v7l-4 2v-9Z"/></svg>';
  const searchState=new Map(),openFilters=new Set(),journalViews=new Map();
- let colorPanel=null,colorTarget=null,colorReturn=null,colorKey='',colorOwner='',colorProfile73='',decorating=false;
- let colorPreview80=null,colorBaseline80=null,restoreEditor80=null,colorSource80=null;
+ let decorating=false;
  const searchKey=(c,k)=>c.id+'|'+k;
  const getQuery=(c,k)=>searchState.get(searchKey(c,k))||'';
  const fold=s=>String(s??'').toLocaleLowerCase();
@@ -23473,7 +23442,7 @@ const CampaignUI67=(()=>{
   catch(e){const error=q('#journal-tag-error67');if(error)error.textContent=e.message;else throw e;}
  };
  // Use labels, not rule changes, for the requested Equipment menu wording.
- function renameControls(html){const t=template40(html),names={'Organize equipment':'Sort','Buy equipment':'Purchase','Add existing or found equipment':'Acquire','Delete tracker entries':'Discard','Delete / clear tracker entries':'Discard'};for(const b of qa('button',t.content)){const v=names[b.textContent.trim()];if(v)b.textContent=v;}for(const b of qa('[data-sheet-kind13="tracker-colors40"]',t.content)){const parent=b.parentElement;b.remove();if(parent?.classList.contains('actions')&&!parent.children.length)parent.remove();}return t.innerHTML;}
+ function renameControls(html){const t=template40(html),names={'Organize equipment':'Sort','Buy equipment':'Purchase','Add existing or found equipment':'Acquire','Delete tracker entries':'Discard','Delete / clear tracker entries':'Discard'};for(const b of qa('button',t.content)){const v=names[b.textContent.trim()];if(v)b.textContent=v;}return t.innerHTML;}
  const beforeContext=contextPanel14;contextPanel14=function(...args){return renameControls(beforeContext(...args));};
  const beforePack=contextPack14;contextPack14=function(...args){return renameControls(beforePack(...args));};
  const itemPaths={armor:'M8 3 5 6l-2 5 4 2v8h10v-8l4-2-2-5-3-3-2 3h-4Z',shield:PATHS.shield,weapon:'m5 20 4-4m-6 0 5 5m1-5 11-11V2h-3L6 13Z',bag:PATHS.pack,food:'M7 8C1 8 2 19 7 21c2 1 3-1 5-1s3 2 5 1c5-2 6-13 0-13-2 0-3 1-5 1S9 8 7 8ZM12 8V4m0 2c0-4 4-4 5-4-1 3-2 4-5 4',meat:'M7 13C1 9 9 1 16 4s6 11 0 13l-5 1-3 3-2-1-2-2 3-5Z'};
@@ -23485,85 +23454,34 @@ const CampaignUI67=(()=>{
    const name=tr.querySelector('.sheet-equipment-name13');if(kind&&name){const el=document.createElement('span');el.className='equipment-kind67';el.title=kind==='food'?'Food / rations':kind==='bag'?'Container':kind;el.setAttribute('aria-hidden','true');el.innerHTML='<svg viewBox="0 0 24 24"><path d="'+itemPaths[kind]+'"/></svg>'+(kind==='food'?'<svg viewBox="0 0 24 24"><path d="'+itemPaths.meat+'"/></svg>':'');name.prepend(el);}
   }return t.innerHTML;
  };
- // Keep editor fields intact while the small color control opens a separate popover.
- function wheel(key,label){const b=document.createElement('button');b.type='button';b.className='color-wheel67';b.dataset.campaign67='color';b.dataset.colorKey67=key;b.setAttribute('aria-label','Color for '+label);b.title='Change tracker color';b.setAttribute('aria-label','Change color for '+label);b.innerHTML='<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18h1.2c1.4 0 2.1-1.6 1.2-2.6-.8-.9-.2-2.4 1-2.4H18a4 4 0 0 0 4-4c0-5-4.5-9-10-9Z"/><circle cx="7.1" cy="8.8" r="1.2" fill="#cf7869" stroke="none"/><circle cx="11.5" cy="6.6" r="1.2" fill="#c5a044" stroke="none"/><circle cx="16.4" cy="8.2" r="1.2" fill="#70a697" stroke="none"/><circle cx="6.1" cy="13.6" r="1.2" fill="#818bce" stroke="none"/></svg>';return b;}
- function paintColor80(el,color){if(!el)return;if(color){el.classList.add('colored-tracker40');for(const [k,v] of Object.entries(colorVars40(color)))el.style.setProperty(k,v,'important');}
-  else{for(const k of Object.keys(colorVars40('#ffffff')))el.style.removeProperty(k);el.classList.remove('colored-tracker40');}
-  if(el.dataset.windowColored67){el.style.removeProperty('background');delete el.dataset.windowColored67;}
- }
- function applyColor(el,key){
-   if((el.closest('#modal-root')&&!el.matches('.modal'))||!key){paintColor80(el,null);return;}
-  const preview=colorPanel&&el===colorTarget&&colorPreview80!==null;
-  paintColor80(el,preview?colorPreview80:V40.ensure(current()).colors[key]);
- }
- function closeColor(restoreFocus=true){
-  const origin=colorReturn,target=colorTarget,owner=colorOwner,profile=colorProfile73,key=colorKey,restore=restoreEditor80;
-  colorPanel?.remove();colorPanel=null;colorTarget=null;colorReturn=null;colorOwner='';colorProfile73='';colorPreview80=null;colorBaseline80=null;restoreEditor80=null;colorSource80=null;
-  if(target?.isConnected&&owner===current().id&&profile===(state.playerVaults49?.active||''))applyColor(target,key);
-  restore?.();
-  if(restoreFocus&&origin?.isConnected&&!origin.closest('[inert]'))origin.focus?.({preventScroll:true});
- }
- function previewColor80(value){if(!colorPanel||!colorTarget)return;if(value!==''&&!/^#[0-9a-f]{6}$/i.test(value))return;colorPreview80=value;applyColor(colorTarget,colorKey);}
- function openColor(b){
-  if(colorPanel)closeColor();colorOwner=current().id;colorProfile73=state.playerVaults49?.active||'';colorTarget=SheetColors80.resolve(b);colorSource80=b.closest('.modal,.live-display64,dialog[open]')||b.closest('#merged-workspace .mw-section,#sepia-main .register-card58,#sepia-main [data-tracker-key40]');colorReturn=b.hasAttribute('data-command-source324')?document.activeElement:b;
-  colorKey=colorTarget?SheetColors80.key(colorTarget):'';colorBaseline80=colorKey?(V40.ensure(current()).colors[colorKey]||''):null;colorPreview80=null;
-  const label=colorTarget?SheetColors80.label(colorTarget):'Main-sheet tracker';colorPanel=document.createElement('section');colorPanel.className='color-pop67';colorPanel.setAttribute('role','dialog');colorPanel.setAttribute('aria-label','Main-sheet tracker color');colorPanel.setAttribute('aria-modal','true');
-  const choices=SheetColors80.candidates();const choice=!colorTarget?'<label>Main-sheet tracker<select id="color-target80"><option value="">Choose a tracker</option>'+choices.map(el=>'<option value="'+esc(SheetColors80.key(el))+'">'+esc(SheetColors80.label(el))+'</option>').join('')+'</select></label>':'';
-  colorPanel.innerHTML='<h3><span id="color-title80">'+esc(label)+'</span><button type="button" class="color-exit79" data-campaign67="color-cancel" aria-label="Cancel color change and close" title="Close">'+icon('x')+'</button></h3>'+choice+'<label>Background color<input type="color" id="color-input67" value="'+esc(colorBaseline80||(state.theme==='dark'?'#202020':'#fafafa'))+'"></label><div class="actions"><button type="button" data-campaign67="color-apply" '+(!colorTarget?'disabled':'')+'>Apply</button><button type="button" data-campaign67="color-reset" '+(!colorTarget?'disabled':'')+'>Theme default</button></div><p id="color-error67" role="alert"></p>';
-  (b.closest('dialog[open]')||document.body).append(colorPanel);
-   colorPanel.style.zoom=String(1/(Number(getComputedStyle(document.body).zoom)||1));
-   restoreEditor80=SheetColors80.clearEditor(b,colorTarget);
-   if(typeof colorPanel.showPopover==='function'){
-    colorPanel.setAttribute('popover','manual');
-    colorPanel.showPopover();
-   }
-  const update=()=>previewColor80(q('#color-input67').value);q('#color-input67').addEventListener('input',update);q('#color-input67').addEventListener('change',update);
-  q('#color-target80')?.addEventListener('change',e=>{if(colorTarget)paintColor80(colorTarget,V40.ensure(current()).colors[colorKey]);colorTarget=SheetColors80.find(e.target.value);colorKey=colorTarget?SheetColors80.key(colorTarget):'';colorBaseline80=colorKey?(V40.ensure(current()).colors[colorKey]||''):null;colorPreview80=null;
-   q('#color-title80').textContent=colorTarget?SheetColors80.label(colorTarget):'Main-sheet tracker';for(const el of qa('[data-campaign67="color-apply"],[data-campaign67="color-reset"]',colorPanel))el.disabled=!colorTarget;
-   q('#color-input67').value=colorBaseline80||(state.theme==='dark'?'#202020':'#fafafa');if(colorTarget)colorTarget.scrollIntoView({block:'center',behavior:'instant'});
-  });
-  (q('#color-target80')||q('#color-input67')).focus({preventScroll:true});
- }
- function colorSave(reset){
-  R.assert(colorOwner===current().id&&colorProfile73===(state.playerVaults49?.active||'')&&colorTarget?.isConnected&&colorSource80?.isConnected,'The source tracker or character changed. Reopen its color chooser.');
-  R.assert((V40.ensure(current()).colors[colorKey]||'')===colorBaseline80,'This tracker color changed elsewhere. Close and reopen its color chooser.');
-  const before=R.copy(state),color=q('#color-input67').value;R.assert(/^#[0-9a-f]{6}$/i.test(color),'Choose a valid color.');
-  if(reset)delete V40.ensure(current()).colors[colorKey];else V40.ensure(current()).colors[colorKey]=color;
-  if(!persist()){state=before;q('#color-error67').textContent='Not saved. This is a preview only. Retry Apply or close to restore the saved color.';return;}
-  closeColor();decorate();toast('Tracker color saved.');
- }
  function decorate(){if(decorating)return;decorating=true;try{
   expandSubscreens95();
-  // A chooser never survives the removal of its owning card/editor or Vault.
-  if(colorPanel&&(!colorSource80?.isConnected||(colorTarget&&!colorTarget.isConnected)||colorOwner!==current().id||colorProfile73!==(state.playerVaults49?.active||'')))closeColor(false);
-  for(const el of qa('#sepia-main .register-card58,#modal-root .modal,#modal-root .card,.live-display64')){
-   const window=el.matches('.modal,.live-display64'),label=el.querySelector('h2 > [data-sheet-kind13],h3,h2')?.textContent.trim()||'Window';
-   const key=window?(el.matches('.live-display64')?'window:display67':'window:'+String(sheetPanelState13?.kind||label).slice(0,190)):el.dataset.trackerKey40||el.dataset.registerKey58||trackerKey40(el);
-   el.dataset.colorKey67=key;if(!window)trackerRegistry40.set(key,label);const own=qa(':scope > .color-wheel67,:scope > .color-footer67 > .color-wheel67',el);
-   if(!own.length){if(window){const footer=document.createElement('div');footer.className='color-footer67';footer.append(wheel(key,label));el.append(footer);}else{el.classList.add('wheel-card67');el.append(wheel(key,label));}}
-   applyColor(el,key);
-   // Subscreen sections remain expanded; only main-board cards collapse.
+  const colors=V40.ensure(current()).colors;
+  for(const el of qa('#sepia-main .register-card58,#modal-root .modal,.live-display64,#merged-workspace .mw-section,#dialog')){
+   const title=el.querySelector('h2 > [data-sheet-kind13],h3,h2')?.textContent.trim()||'Window';
+   let key=el.dataset.registerKey58||trackerKey40(el);
+   if(el.matches('.modal'))key='window:'+String(sheetPanelState13?.kind||title).slice(0,190);
+   else if(el.matches('.live-display64'))key='window:display67';
+   else if(el.matches('.mw-section'))key='workspace:'+el.dataset.sectionId;
+   else if(el.id==='dialog')key='window:inventory:'+(q('#dialog-title',el)?.textContent.trim()||'Inventory').toLowerCase().replace(/[^a-z0-9]+/g,'-').slice(0,120);
+   applySavedTrackerColor40(el,colors[key]);
   }
-  for(const el of qa('#merged-workspace .mw-section[data-color-key67],#dialog[data-color-key67]'))applyColor(el,el.dataset.colorKey67);
   RegisterUI58.schedule();
  }finally{decorating=false;}}
  const beforeRender=sheetRender13;sheetRender13=function(...args){for(const el of qa('#sepia-main .campaign-filters67'))el.open?openFilters.add(el.dataset.filterKey67):openFilters.delete(el.dataset.filterKey67);const out=beforeRender(...args);if(!state.characters.length&&sheetTab13==='vault'&&!q('#sheet-slots32')){q('#sepia-main').insertAdjacentHTML('beforeend',shSlots32(current()));RegisterUI58.refresh();RepairUI65.decorate();}decorate();return out;};
- let colorRAF=0;const mo=new MutationObserver(()=>{if(!colorRAF)colorRAF=requestAnimationFrame(()=>{colorRAF=0;decorate();});});mo.observe(q('#modal-root'),{childList:true,subtree:true});mo.observe(q('#merged-workspace'),{childList:true,subtree:true});mo.observe(q('#dialog'),{childList:true,subtree:true});
- const bodyObserver=new MutationObserver(()=>{if(!colorRAF)colorRAF=requestAnimationFrame(()=>{colorRAF=0;decorate();});});bodyObserver.observe(document.body,{childList:true});
+ let decorationFrame=0;
+ function scheduleDecoration(){
+  if(!decorationFrame)decorationFrame=requestAnimationFrame(()=>{decorationFrame=0;decorate();});
+ }
+ const mo=new MutationObserver(scheduleDecoration);
+ for(const root of ['#modal-root','#merged-workspace','#dialog'])mo.observe(q(root),{childList:true,subtree:true});
+ new MutationObserver(scheduleDecoration).observe(document.body,{childList:true});
  function renderQuery(kind,value){searchState.set(searchKey(current(),kind),value.trim().slice(0,300));sheetRender13(false);}
  document.addEventListener('submit',e=>{if(!e.target.matches('.campaign-search67'))return;e.preventDefault();e.stopImmediatePropagation();renderQuery(e.target.dataset.searchKind67,e.target.querySelector('input').value);},true);
  document.addEventListener('search',e=>{if(e.target.matches('.campaign-search67 input')&&!e.target.value)renderQuery(e.target.closest('form').dataset.searchKind67,'');},true);
  document.addEventListener('toggle',e=>{const el=e.target;if(!el.matches('.campaign-filters67'))return;el.open?openFilters.add(el.dataset.filterKey67):openFilters.delete(el.dataset.filterKey67);RegisterUI58.schedule();},true);
  document.addEventListener('change',e=>{const field=e.target.dataset.journalFilter67;if(!field)return;e.stopImmediatePropagation();journalView(current())[field]=e.target.value;journalView(current()).limit=30;sheetRender13(false);},true);
  window.addEventListener('keydown',e=>{
-  if(e.key==='Escape'&&colorPanel&&!document.querySelector('#spell-popover71')){e.preventDefault();e.stopImmediatePropagation();closeColor();return;}
-  if(e.key==='Tab'&&colorPanel){
-   const controls=[...colorPanel.querySelectorAll('input,button,select,textarea,a[href],[tabindex]')].filter(x=>!x.disabled&&x.tabIndex>=0&&x.getClientRects().length&&getComputedStyle(x).visibility!=='hidden');
-   const first=controls[0],last=controls.at(-1),active=document.activeElement;
-   if(!colorPanel.contains(active)||(!e.shiftKey&&active===last)||(e.shiftKey&&active===first)){e.preventDefault();(e.shiftKey?last:first)?.focus({preventScroll:true});}
-   // The parent editor has its own Tab loop; only the active chooser handles it.
-   e.stopImmediatePropagation();return;
-  }
   if(e.key==='Enter'&&e.target.id==='journal-new-tag67'){e.preventDefault();e.stopImmediatePropagation();q('[data-campaign67="tag-create"]').click();}},true);
  // Explicit first-run profile choices preserve the existing auto-created DM Vault.
  const originalLogin=LoginFilesUI1.login;const PROFILEKEY='sepia.account-choice67';
@@ -23576,10 +23494,9 @@ const CampaignUI67=(()=>{
   if(a==='journal-more'){journalView(c).limit+=30;sheetRender13(false);}
   if(a==='tag-filter'){journalView(c).tag=b.dataset.tag67;sheetRender13(false);}
   if(a==='tag-reuse'||a==='tag-create'){const input=q('#journal-tags67'),tag=a==='tag-create'?q('#journal-new-tag67').value:b.dataset.tag67;R.assert(input,'Open a journal entry.');const parsed=JournalTags67.normalize([tag]);R.assert(parsed.length===1,'Name the tag first.');input.value=JournalTags67.normalize([...JournalTags67.fromText(input.value),...parsed]).join(', ');input.dispatchEvent(new Event('input',{bubbles:true}));if(a==='tag-create')q('#journal-new-tag67').value='';q('#journal-tag-error67').textContent='';}
-  if(a==='color')openColor(b);if(a==='color-cancel')closeColor();if(a==='color-apply')colorSave(false);if(a==='color-reset')colorSave(true);
   if(a==='account-dm'){let map={};try{map=JSON.parse(localStorage.getItem(PROFILEKEY)||'{}')||{};}catch{}map[P49.profile(state).id]=true;try{localStorage.setItem(PROFILEKEY,JSON.stringify(map));}catch{}close();toast('Opened the local DM account.');}
   if(a==='account-new'){originalLogin();const sel=q('#login-files-ui1-player');sel.value='@ui1-new-player';sel.dispatchEvent(new Event('change',{bubbles:true}));}
- }catch(err){const p=q('#journal-tag-error67')||q('#color-error67');if(p)p.textContent=err.message;else toast(err.message);}},true);
+ }catch(err){const p=q('#journal-tag-error67');if(p)p.textContent=err.message;else toast(err.message);}},true);
  if(!loaded&&saveTracker65.safe)setTimeout(()=>{if(!q('.modal')&&!configured())chooseAccount();},0);
  window.Sepia.version='2.9.45-campaign-controls';
  return {decorate};
@@ -24088,7 +24005,7 @@ window.addEventListener('keydown',e=>{if(e.key==='Escape'&&e.target?.matches?.('
  * Preserve <details> nodes/IDs for existing readers, source viewers and Back drafts.
  * Only presentation and disclosure behavior change; no fields or records are edited.
  */
-function subScreen95(el){return el instanceof Element&&!el.closest('.xp-grouped321')&&!!el.closest('#modal-root,.live-display64,#spell-popover71,.spell-full71,.color-pop67');}
+function subScreen95(el){return el instanceof Element&&!el.closest('.xp-grouped321')&&!!el.closest('#modal-root,.live-display64,#spell-popover71,.spell-full71');}
 function expandSubscreens95(scope=document){
  for(const card of scope.querySelectorAll('#modal-root .nested-collapsed67,#modal-root .collapsed65'))card.classList.remove('nested-collapsed67','collapsed65');
  for(const button of scope.querySelectorAll('#modal-root .nested-collapse67,#modal-root .card-collapse65'))button.remove();
@@ -31805,7 +31722,7 @@ html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia
   {key:'bar',label:'Header spacing',min:22,max:36,unit:' px',help:'Adjust the space used by section and group headings.'},
   {key:'gap',label:'Space between cards',min:16,max:40,unit:' px',help:'Set the minimum visible space between cards and groups.'}
  ];
- const windowSelector='#modal-root,.modal-backdrop,.live-display64,.color-pop67,#spell-popover71,.spell-full71,#context-menu313,[role="dialog"],.header-menu[open],.item-menu[open],.mw-menu';
+ const windowSelector='#modal-root,.modal-backdrop,.live-display64,#spell-popover71,.spell-full71,#context-menu313,[role="dialog"],.header-menu[open],.item-menu[open],.mw-menu';
  const editControlSelector='button,input,select,textarea,a,[contenteditable],[role="button"],summary';
  let session=null,observer=null,resizeObserver=null,frame=0,revision=0;
  const bridge=()=>window.SepiaLayout58;
@@ -32712,7 +32629,7 @@ html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia
 </style>
 
 <style id="sepia-window-actions324">
-[data-command-source324],.color-footer67:has(>[data-command-source324]),
+[data-command-source324],
 :is(.section-actions310,.merged-section-actions,.training-heading):has(>[data-command-source324]):not(:has(>:not([data-command-source324]))) {display:none!important}
 .more310>summary,.window-commands324>summary{cursor:pointer;list-style:none;text-align:center}
 .window-commands324>summary::-webkit-details-marker{display:none}
@@ -32751,16 +32668,14 @@ html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia
  function collect(owner){
   return [...owner.querySelectorAll('button:not([type="submit"]),a[href],details>summary')].filter(node=>{
    if(node.closest(owners)!==owner||node.closest('.more310,.window-commands324,.item-menu')||node.closest('[hidden]:not(.mw-section-body):not(.mw-group-body)'))return false;
-   if(node.matches('.color-wheel67,[data-campaign67="color"]'))return true;
    const text=node.textContent.trim(),name=node.getAttribute('aria-label')||'';
    return /^Manage\b/i.test(text)||/^Manage\b/i.test(name)||/\bDetails(?:\s*(?:&|and)\s+sources)?$/i.test(text)||
      /\bdetails$/i.test(name)||node.matches('.section-actions310 [data-sheet-kind13="saves"],.section-actions310 [data-action="combat-adjustments"]');
   }).map(node=>{
-   const color=node.matches('.color-wheel67,[data-campaign67="color"]');
    const text=node.getAttribute('aria-label')||node.textContent.trim();
-   const label=color?'Change color':node.matches('.section-actions310 [data-sheet-kind13="saves"]')?'Saving throw details':
+   const label=node.matches('.section-actions310 [data-sheet-kind13="saves"]')?'Saving throw details':
     node.matches('.section-actions310 [data-action="combat-adjustments"]')?'Attack details':text;
-   return {node,color,label,disabled:node.matches(':disabled,[aria-disabled="true"]')};
+   return {node,label,disabled:node.matches(':disabled,[aria-disabled="true"]')};
   });
  }
  function same(a,b){
@@ -32782,10 +32697,8 @@ html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia
   const menu=section?header.querySelector(':scope>.more310'):document.createElement('details');
   if(!menu)return;
   const summary=section?menu.querySelector('summary'):document.createElement('summary');
-  if(!sources.length){
-   if(owner===nativeDialog){
-    owner.dataset.colorKey67='';
-   }
+  if(!sources.some(source=>!source.disabled)){
+   for(const source of sources)source.node.removeAttribute('data-command-source324');
    if(section){summary.textContent='⇅';summary.setAttribute('aria-label','Reorganize');}
    records.set(owner,{header,sources});
    return;
@@ -32808,27 +32721,10 @@ html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia
    });
    list.append(control);
   }
-  let hasColor=false;
-  if(owner===nativeDialog){
-   const title=header.querySelector('#dialog-title')?.textContent.trim()||'Inventory';
-   owner.dataset.colorKey67='window:inventory:'+title.toLowerCase().replace(/[^a-z0-9]+/g,'-').slice(0,120);
-  }
   for(const source of sources){
    source.node.setAttribute('data-command-source324','');
-   if(source.color&&hasColor)continue;
-   hasColor||=source.color;
    const control=button(source.label);control.disabled=source.disabled;
    select(control,()=>source.node.click());
-  }
-  if(!hasColor){
-   if(section)owner.dataset.colorKey67='workspace:'+owner.dataset.sectionId;
-   const color=button('Change color');
-   select(color,()=>{
-    // Keep the menu focus while sending the existing color command from this window.
-    const source=button('Change color');
-    source.dataset.campaign67='color';source.hidden=true;source.setAttribute('data-command-source324','');
-    owner.append(source);source.click();source.remove();
-   });
   }
   records.set(owner,{header,menu,list,sources});
  }
@@ -32854,5 +32750,34 @@ html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia
  schedule();
 })();
 </script>
+<style id="sepia-check-visibility325">
+html:root body.sepia-ornate302.sepia-ledger310.register58 #modal-root .modal:is([data-sheet-panel13="hp"],[data-sheet-panel13="checks"],:has(.hp-editor77,#checks-root))>.section-head {
+ position:absolute!important;inline-size:1px!important;block-size:1px!important;min-height:0!important;
+ padding:0!important;margin:-1px!important;border:0!important;overflow:hidden!important;
+ clip-path:inset(50%);white-space:nowrap!important;
+}
+html:root body.sepia-ornate302.sepia-ledger310.register58 #modal-root .modal:has(#checks-root) {
+ box-sizing:border-box!important;width:min(760px,calc((100vw - 24px) / var(--ui-scale58,1)))!important;
+}
+html:root body.sepia-ornate302.sepia-ledger310.register58 #modal-root .modal:has(#checks-root)>.folio48-tools {
+ position:sticky!important;top:0!important;z-index:8;padding:3px 0!important;
+ background:var(--theme-modal312,var(--panel))!important;
+}
+html:root body.sepia-ornate302.sepia-ledger310.register58 #modal-root .modal:has(#checks-root)>.folio48-tools>.modal-exit78 {
+ flex:0 0 32px!important;inline-size:32px!important;min-inline-size:32px!important;min-height:32px!important;
+}
+#checks-root .check-resolution325 {
+ position:sticky;bottom:0;z-index:5;margin-top:12px;padding:8px 5px;
+ background:var(--theme-modal312,var(--panel));border-block-start:1px solid var(--line);
+}
+#checks-root .check-resolution325 .actions {
+ display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:5px;
+}
+html:root body.sepia-ornate302.sepia-ledger310.register58 #modal-root #check-roll325:not(:disabled) {
+ color:var(--ink)!important;border-color:var(--control-accent313,var(--gold))!important;
+ background:var(--panel2)!important;font-weight:700!important;
+}
+#checks-root .check-result325 {margin:5px 0 0;text-align:end;color:var(--muted);line-height:1.35}
+</style>
 </body>
 </html>
