@@ -17601,7 +17601,7 @@ const safeKeys=p=>p.split('.').every(x=>!['__proto__','prototype','constructor']
 const PATTERN_FIELDS=['name','knowledge','anchor','dimensions','orientation','variations','appearance','sounds','sensations','behavior','movement','approach','attacked','effect','flaws','spirit'];
 const FIELD_NAMES={name:'Pattern name',knowledge:'Subject knowledge',anchor:'Position / anchor',dimensions:'Dimensions',orientation:'Orientation',variations:'Allowed cosmetic variations',appearance:'Appearance',sounds:'Sounds',sensations:'Sensations',behavior:'Initial appearance / rehearsed behavior',movement:'Programmed movement',approach:'Response when approached (trigger → response)',attacked:'Response when attacked (trigger → response)',effect:'Represented attack, spell or effect',flaws:'Known or hidden flaws — PRIVATE',spirit:'Spirit name, tasks, trigger / responses and Ego notes'};
 function ensure(c){if(!c.checks23)c.checks23=A.normalize();if(!c.checks23.aids)c.checks23.aids={height:0,weight:0,above:0,str:A.num(c.abilities?.str),ego:0,newEgo:1,weak:false,hasty:false,side:false,many:false,door:{},last:''};return c.checks23;}
-function mount(root,c,save,R){const w=ensure(c);let privateVisible=false,filter='',temp45=ThiefSession45.current(c);
+function mount(root,c,save,R){const w=ensure(c);let privateVisible=false,filter='',temp45=ThiefSession45.current(c),renderedCheck=null;
  const temporary=()=>!!temp45;
  const aidResult45=()=>temporary()?temp45.aidLast45||'':w.aids.last;
  const setAidResult45=text=>{if(temporary())temp45.aidLast45=text;else w.aids.last=text;};
@@ -17609,9 +17609,17 @@ function mount(root,c,save,R){const w=ensure(c);let privateVisible=false,filter=
  const saveAll=()=>{save();};
  function noteResult(q){return `${q.mode.toUpperCase().replace('-',' ')}${q.reason?': '+q.reason:''}`;}
 
- function summary(s){const q=A.calculate(s,c),reaction=s.kind==='belief';
-  const pending=q.mode==='pending'?[q.reason,...q.pending]:q.mode!=='roll'?[q.reason]:[];
-  return `<div class="check-summary inline-summary76" aria-live="polite"><div class="check-headline76"><strong>${reaction?sign(q.target):pct(q.target)}</strong><span>${reaction?'2d6 modifier':'Final chance'}</span><span class="check-state76">${esc(q.mode)}</span></div><div class="check-totals76"><span>Base <b>${reaction?'2d6':pct(q.base)}</b></span><span>${reaction?'Uncapped modifier':'Uncapped total'} <b>${reaction?sign(q.raw):pct(q.raw)}</b></span></div>${[...new Set(pending.filter(Boolean))].map(t=>`<div class="check-required76" role="status">${esc(t)}</div>`).join('')}</div>`;
+ function checkTotals326(s,q){
+  const reaction=s.kind==='belief';
+  const base=reaction?'2d6':pct(q.base),result=reaction?sign(q.target):pct(q.target);
+  const label=reaction?'2d6 modifier':'Final chance',raw=reaction?sign(q.raw):pct(q.raw);
+  return '<dl class="check-totals326"><div><dt>Base</dt><dd>'+base+'</dd></div>'+
+   '<div class="check-final326"><dt>'+label+'</dt><dd>'+result+'</dd></div>'+
+   (raw!==result?'<div class="check-uncapped326"><dt>Uncapped '+(reaction?'modifier':'total')+'</dt><dd>'+raw+'</dd></div>':'')+'</dl>';
+ }
+ function checkRequirements326(q){
+  const pending=q.mode==='pending'?[q.reason,...q.pending]:q.mode==='roll'?[]:[q.reason];
+  return [...new Set(pending.filter(Boolean))].map(text=>'<p class="check-required76">'+esc(text)+'</p>').join('');
  }
  function inlineField76(label,path,value,type='text',attrs=''){
   return `<label class="inline-check-row76" data-check-row76="${esc(path)}"><span class="inline-label76">${esc(label)}</span><input data-ci="${esc(path)}" aria-label="${esc(label)}" type="${type}" value="${esc(value??'')}" ${type==='number'?'step="any" inputmode="decimal"':'maxlength="20000"'} ${attrs}></label>`;
@@ -17623,14 +17631,13 @@ function mount(root,c,save,R){const w=ensure(c);let privateVisible=false,filter=
   const text=o=>o.label+' · '+(o.effect?({blocked:'Impossible',ended:'Spell ends',auto:'Automatic',forbidden:'No check',visual:'Visual automatic',pending:'DM ruling'}[o.effect]||o.effect):sign(o.value)+(s.kind==='belief'?'':' pp'));
   return `<label class="inline-check-row76" data-check-row76="selection.${esc(g.id)}" data-group="${esc(g.id)}" data-filter-text76="${esc(all.toLowerCase())}" ${filter&&!all.toLowerCase().includes(filter)?'hidden':''}><span class="inline-label76">${esc(g.label)}</span><select data-cgroup="${esc(g.id)}" aria-label="${esc(g.label)}">${g.options.map(o=>option(o.id,text(o),s.selection[g.id])).join('')}</select></label>`;
  }).join('');}
- function inlineBase76(s){const d=A.DEFINITIONS[s.kind];let out=inlineField76(temporary()?'Check':'Record name','name',s.name);
+ function inlineBase76(s){const d=A.DEFINITIONS[s.kind];let out=inlineField76(temporary()?'Check name':'Record name','name',s.name);
   if(['ms','dn'].includes(s.kind)){
    const listener=s.listener||{race:s.kind==='dn'?'character':'other',level:null,base:null};
    const items=s.kind==='dn'?[['character','This character'],['elf','Another Elf'],['other','Another non-Elf']]:[['other','Non-Elf'],['elf','Elf']];
    out+=inlineChoice76('Listener','listener.race',items,listener.race);
    if(listener.race==='elf')out+=inlineField76('Listener level','listener.level',listener.level,'number','min="1" max="100"')+inlineField76('Listener hearing %','listener.base',listener.base,'number');
   }
-  if(s.kind!=='belief')out+=inlineField76('Base override %','base',s.base,'number','placeholder="Auto"');
   if(d.attribute)out+=inlineField76(d.attribute==='witness'?'Witness Intelligence':d.attribute==='wis'?'Wisdom override':'Dexterity override','attribute',s.attribute,'number',`min="1" max="30" placeholder="${d.attribute==='witness'?'—':'Auto'}"`);
   return out;
  }
@@ -17666,18 +17673,51 @@ function mount(root,c,save,R){const w=ensure(c);let privateVisible=false,filter=
    if(mode==='roll')return temporary()?'Roll secretly':'Roll & record secretly';
    return temporary()?'Resolve ruling':'Record ruling';
   }
-  function checkResolution325(s){
-   const q=A.calculate(s,c),last=s.last;
-   const roll=button(checkResolveLabel325(q.mode),'roll','id="check-roll325" aria-describedby="check-live" '+(q.mode==='pending'?'disabled':''));
+  function checkResolution325(s,q){
+   const last=s.last;
+   const roll=button(checkResolveLabel325(q.mode),'roll','id="check-roll325" aria-describedby="check-live check-requirements326" '+(q.mode==='pending'?'disabled':''));
    const reveal=last?button(privateVisible?'Hide private result':'Reveal private result','reveal','id="check-reveal325"'):'';
    return '<div class="check-resolution325"><div class="actions">'+roll+reveal+'</div>'+
     (last?'<p class="check-result325" role="status">'+(privateVisible?esc(last.text):'Private result ready.')+'</p>':'')+'</div>';
   }
-  function rolls(s){const last=s.last;return card('DM tools',`<div class="grid two">${input(s.kind==='belief'?'First d6':'d100','roll1','','number',s.kind==='belief'?'min="1" max="6"':'min="0" max="100"')}${s.kind==='belief'?input('Second d6','roll2','','number','min="1" max="6"'):input('Event / round','trigger',s.trigger)}</div><div class="actions space-top">${button('Copy current calculation (DM)','copy')}</div>${last&&privateVisible&&s.kind==='ms'&&last.hearingRequired?'<div class="actions space-top">'+button('Open Elf Detect Noise check','elf-hearing')+'</div>':''}${last&&privateVisible&&s.kind==='pattern'?'<div class="actions space-top">'+button('Save usable result to Pattern record','save-pattern-result')+'</div>':''}${last&&privateVisible&&['pattern','control','belief'].includes(s.kind)?`<div class="space-top"><label>Apply this result to a Disbelief witness record<select id="check-transfer">${w.sheets.filter(x=>x.kind==='disbelief').map(x=>option(x.id,x.name,'')).join('')}</select></label>${button('Apply quality / observed effect / reaction','transfer')}</div>`:''}${privateVisible&&!ThiefSession45.is(s.kind)?`<details><summary>Private history (${s.history.length})</summary>${s.history.slice().reverse().map(h=>`<div class="history-row"><b>${esc(h.trigger||'Check')}</b><small> · rules ${esc(h.revision||'2.3 / earlier')}</small><p>${esc(h.text)}</p><time>${esc(h.at)}</time><details><summary>Recorded modifier ledger</summary><p class="small">Base ${pct(h.base)}; uncapped ${pct(h.raw)}; final ${pct(h.target)}</p>${(h.rows||[]).map(r=>`<p class="small">${esc(r.label)} ${sign(r.value)}</p>`).join('')}</details></div>`).join('')}</details>`:''}`);}
+   function manualDice326(s){
+    const dice=s.kind==='belief'?
+     input('First d6','roll1','','number','min="1" max="6" placeholder="d6"')+input('Second d6','roll2','','number','min="1" max="6" placeholder="d6"'):
+     input('Manual d100 (optional)','roll1','','number','min="0" max="100" placeholder="d100"');
+    return '<div class="check-manual326">'+dice+'</div>';
+   }
+   function rolls(s){
+    const last=s.last;
+    return card('DM tools',`${s.kind==='belief'?'':input('Event / round','trigger',s.trigger)}<div class="actions space-top">${button('Copy current calculation (DM)','copy')}</div>${last&&privateVisible&&s.kind==='ms'&&last.hearingRequired?'<div class="actions space-top">'+button('Open Elf Detect Noise check','elf-hearing')+'</div>':''}${last&&privateVisible&&s.kind==='pattern'?'<div class="actions space-top">'+button('Save usable result to Pattern record','save-pattern-result')+'</div>':''}${last&&privateVisible&&['pattern','control','belief'].includes(s.kind)?`<div class="space-top"><label>Apply this result to a Disbelief witness record<select id="check-transfer">${w.sheets.filter(x=>x.kind==='disbelief').map(x=>option(x.id,x.name,'')).join('')}</select></label>${button('Apply quality / observed effect / reaction','transfer')}</div>`:''}${privateVisible&&!ThiefSession45.is(s.kind)?`<details><summary>Private history (${s.history.length})</summary>${s.history.slice().reverse().map(h=>`<div class="history-row"><b>${esc(h.trigger||'Check')}</b><small> · rules ${esc(h.revision||'2.3 / earlier')}</small><p>${esc(h.text)}</p><time>${esc(h.at)}</time><details><summary>Recorded modifier ledger</summary><p class="small">Base ${pct(h.base)}; uncapped ${pct(h.raw)}; final ${pct(h.target)}</p>${(h.rows||[]).map(r=>`<p class="small">${esc(r.label)} ${sign(r.value)}</p>`).join('')}</details></div>`).join('')}</details>`:''}`);}
 
- function checksPanel(){const s=sheet();if(!s)return note('No check selected.');
-  return `<div class="inline-check76"><section class="card"><h3>${esc(A.DEFINITIONS[s.kind].name)}</h3><div id="check-live">${summary(s)}</div><div class="inline-check-toolbar76"><label>Find a modifier<input id="check-filter" type="search" placeholder="Search modifiers" value="${esc(filter)}"></label><div class="actions">${temporary()?button('Reset selections','reset')+button('New check','new-temp45'):button('Duplicate record','duplicate')+button('Reset selections','reset')+button('Delete record','delete')}</div></div><div class="inline-check-list76">${inlineBase76(s)}${linkedFields76(s)}${groupRows76(s)}${inlineCounters76(s)}</div><div data-check-derived76>${derived76(s)}</div>${policies(s)}</section>${rolls(s)}${s.kind==='climb'?compactAids76():''}${checkResolution325(s)}</div>`;
- }
+  function checksPanel(){const s=sheet();if(!s)return note('No check selected.');
+   const q=A.calculate(s,c);
+   const name=esc(A.DEFINITIONS[s.kind].name);
+   const type=temporary()?
+    '<div class="check-kind326"><label for="temporary-check-kind326">Check</label><select id="temporary-check-kind326">'+Object.entries(A.DEFINITIONS).filter(([id])=>ThiefSession45.is(id)).map(([id,d])=>option(id,d.name,s.kind)).join('')+'</select></div>':
+    '<div class="check-kind326"><span>Check</span><strong>'+name+'</strong></div>';
+   const base=s.kind==='belief'?'':inlineField76('Base chance','base',s.base,'number','placeholder="Auto" aria-describedby="check-base-hint326"');
+   const recordActions=temporary()?button('New check','new-temp45'):button('Duplicate record','duplicate')+button('Delete record','delete');
+   return `<div class="inline-check76 check-workbench326">
+    <section class="check-setup326" aria-label="Check setup">
+     <div class="check-settings326">${type}<div class="check-base326">${base}${base?'<p id="check-base-hint326">Leave blank to use the character’s listed chance.</p>':''}<div id="check-requirements326" aria-live="polite">${checkRequirements326(q)}</div></div></div>
+     <div class="check-modifiers326">
+      <div class="check-search-row326"><div class="check-search-group326"><label for="check-filter">Search modifiers</label><div class="check-search326"><input id="check-filter" type="search" placeholder="Search modifiers" value="${esc(filter)}"><span class="sepia-icon313" data-icon-key313="option:check-search" aria-hidden="true"></span></div></div>${button('Reset selected','reset')}</div>
+      <div class="inline-check-list76">${groupRows76(s)}${inlineBase76(s)}${linkedFields76(s)}${inlineCounters76(s)}</div>
+     </div>
+     <div data-check-derived76>${derived76(s)}</div>${policies(s)}
+     <div class="actions check-record-actions326">${recordActions}</div>
+     ${rolls(s)}${s.kind==='climb'?compactAids76():''}
+    </section>
+    <aside class="check-roll-panel326" aria-label="Resolve check">
+     <div class="check-roll-tools326">
+      <div id="check-live" aria-live="polite">${checkTotals326(s,q)}</div>
+      ${checkResolution325(s,q)}
+      ${manualDice326(s)}
+     </div>
+    </aside>
+   </div>`;
+  }
 
  function patternsPanel(){const cap=A.nil(c.abilities?.wis),retained=w.patterns.filter(p=>p.retained!==false).length;return card('Pattern records',note(`Retained ${retained} / ${cap??'enter Wisdom'} slots. Written forgotten records do not occupy a retained slot. Pattern checklists calculate quality; preserving a result in a Pattern is an explicit action, not an automatic grant of the spell.`)+`<div class="actions space-top">${button('Add Pattern record','pattern-add')}</div>`)+w.patterns.map((p,i)=>card(p.name||'Unnamed Pattern',`<div class="form-stack">${PATTERN_FIELDS.map(k=>k==='name'?`<label>${FIELD_NAMES[k]}<input data-cpattern="${i}" data-pkey="${k}" value="${esc(p[k])}" maxlength="20000"></label>`:`<label>${FIELD_NAMES[k]}<textarea data-cpattern="${i}" data-pkey="${k}" maxlength="20000">${esc(p[k])}</textarea></label>`).join('')}<div class="grid two"><label>Recorded complexity<select data-cpattern="${i}" data-pkey="complexity">${['Simple','Standard','Complex','Elaborate'].map(x=>option(x,x,p.complexity)).join('')}</select></label><label>Recorded quality<select data-cpattern="${i}" data-pkey="quality">${['exceptional','sound','flawed','serious'].map(x=>option(x,x,p.quality)).join('')}</select></label></div><label class="check"><input type="checkbox" data-cpattern="${i}" data-pkey="retained" ${p.retained!==false?'checked':''}>Retained (counts against Wisdom)</label><div class="grid two"><label>Completed work sittings<input type="number" min="0" max="100000" data-cpattern="${i}" data-pkey="sittings" value="${esc(p.sittings||0)}"></label><label>Last completed sitting: campaign date<input data-cpattern="${i}" data-pkey="lastDay" value="${esc(p.lastDay||'')}"></label></div><p class="small">Each complete sitting requires four uninterrupted hours and a Phantasmal Forces casting at the start. Date / expenditure are DM-confirmed records, not an enforced campaign calendar. Reconstruction retains the old quality unless deliberately redesigned.</p><div class="actions">${button('Creation checklist','from-pattern',`data-pindex="${i}"`)}${button('Witness Disbelief checklist','pattern-witness',`data-pindex="${i}"`)}${button('Delete Pattern record','pattern-delete',`data-pindex="${i}"`)}</div></div>`)).join('');}
  function aidField(label,k,type='number'){return `<label>${esc(label)}<input data-caid="${k}" type="${type}" value="${esc(w.aids[k]??'')}" ${type==='number'?'min="0" max="1000000" step="any"':''}></label>`;}
@@ -17699,9 +17739,9 @@ function mount(root,c,save,R){const w=ensure(c);let privateVisible=false,filter=
   if(el){el.focus({preventScroll:true});if(view.start!=null&&el.setSelectionRange)try{el.setSelectionRange(view.start,view.end);}catch{}}
   for(const [node,top,left]of view.scroll)if(node.isConnected){node.scrollTop=top;node.scrollLeft=left;}window.scrollTo({top:view.y,left:view.x,behavior:'instant'});
  }
- function draw(){const active=document.activeElement,view={ci:root.contains(active)?active?.dataset.ci:null,group:root.contains(active)?active?.dataset.cgroup:null,id:root.contains(active)?active?.id:null,start:active?.selectionStart,end:active?.selectionEnd,x:window.scrollX,y:window.scrollY,rolls:['roll1','roll2'].map(k=>[k,root.querySelector('[data-ci="'+k+'"]')?.value||'']),scroll:[]};for(let n=root.parentElement;n;n=n.parentElement)if(n.scrollHeight>n.clientHeight)view.scroll.push([n,n.scrollTop,n.scrollLeft]);
+ function draw(){const active=document.activeElement,currentCheck=sheet(),sameCheck=renderedCheck===currentCheck,view={ci:root.contains(active)?active?.dataset.ci:null,group:root.contains(active)?active?.dataset.cgroup:null,id:root.contains(active)?active?.id:null,start:active?.selectionStart,end:active?.selectionEnd,x:window.scrollX,y:window.scrollY,rolls:sameCheck?['roll1','roll2'].map(k=>[k,root.querySelector('[data-ci="'+k+'"]')?.value||'']):[],scroll:[]};renderedCheck=currentCheck;for(let n=root.parentElement;n;n=n.parentElement)if(n.scrollHeight>n.clientHeight)view.scroll.push([n,n.scrollTop,n.scrollLeft]);
  if(temporary()){root.classList.add('thief-live45');root.innerHTML=checksPanel();ThiefSession45.flatten(root);const hook=root.querySelector('#hook-target');if(hook)hook.value=temp45.hookTarget45||'9';restoreCheckView76(view);return;}root.classList.remove('thief-live45');const oldY=window.scrollY,opened=new Map([...root.querySelectorAll('[data-group]')].map(el=>[el.dataset.group,el.open]));root.innerHTML=`<div class="subnav space-top">${[['checks','Checklists'],['patterns','Pattern records'],['aids','Spirit aids']].map(([id,label])=>button(label,'tab',`data-tab="${id}" aria-pressed="${w.tab===id}"`)).join('')}</div>${w.tab==='checks'?`<section class="card"><div class="grid two"><label>Check<select id="new-check-kind">${Object.entries(A.DEFINITIONS).map(([id,d])=>option(id,d.name,sheet()?.kind||'ms')).join('')}</select></label><div class="actions">${button('New check record','new')}</div></div>${w.sheets.some(x=>!ThiefSession45.is(x.kind))?`<label class="space-top">Saved listeners / observers / checks<select id="active-check">${w.sheets.filter(x=>!ThiefSession45.is(x.kind)).map(x=>option(x.id,x.name+' · '+A.DEFINITIONS[x.kind].name,sheet()?.id)).join('')}</select></label>`:''}</section>${checksPanel()}`:w.tab==='patterns'?patternsPanel():aidsPanel()}`;for(const el of root.querySelectorAll('[data-group]'))if(opened.has(el.dataset.group))el.open=opened.get(el.dataset.group);const priorScroll=document.documentElement.style.scrollBehavior;document.documentElement.style.scrollBehavior='auto';window.scrollTo(0,oldY);document.documentElement.style.scrollBehavior=priorScroll;restoreCheckView76(view);}
- function live(){const s=sheet(),el=root.querySelector('#check-live');if(s&&el){el.innerHTML=summary(s);const q=A.calculate(s,c),rollButton=root.querySelector('[data-cact="roll"]'),bar=root.querySelector('#check-mobile-live');if(rollButton){rollButton.disabled=q.mode==='pending';rollButton.textContent=checkResolveLabel325(q.mode);}if(bar)bar.innerHTML=mini(q);const derived=root.querySelector('[data-check-derived76]');if(derived)derived.innerHTML=derived76(s);}}
+ function live(){const s=sheet(),el=root.querySelector('#check-live');if(s&&el){const q=A.calculate(s,c);el.innerHTML=checkTotals326(s,q);const requirements=root.querySelector('#check-requirements326');if(requirements)requirements.innerHTML=checkRequirements326(q);const rollButton=root.querySelector('[data-cact="roll"]'),bar=root.querySelector('#check-mobile-live');if(rollButton){rollButton.disabled=q.mode==='pending';rollButton.textContent=checkResolveLabel325(q.mode);}if(bar)bar.innerHTML=mini(q);const derived=root.querySelector('[data-check-derived76]');if(derived)derived.innerHTML=derived76(s);}}
  function mini(q){return '<span><b>'+esc(q.name)+'</b><small>'+esc(q.mode)+' · raw '+(q.kind==='belief'?sign(q.raw):pct(q.raw))+'</small></span><strong>'+(q.kind==='belief'?sign(q.target):pct(q.target))+'</strong>'+button('Details','summary');}
  function add(kind){if(ThiefSession45.is(kind)){temp45=ThiefSession45.open(c,kind);privateVisible=false;return temp45;}ThiefSession45.leave(c);temp45=null;if(w.sheets.length>=100)throw Error('Maximum 100 check records per character.');const s=A.fresh(kind);if(kind==='climb'){s.selection.size=c.race==='pixie'?'tiny':c.race==='hobbit'?'small':'medium';const ar=R.equipped(c,'armor');s.selection.armor=!ar?'unarmored':/plate/i.test(ar.name)?'plate':/chain|mail/i.test(ar.name)?'chain':'leather';s.numbers.currentMove=A.num(R.movement(c,{pack:R.pack()}));}w.sheets.push(s);w.active=s.id;w.tab='checks';privateVisible=false;return s;}
  function setInput(el){const s=sheet();if(!s)return;const path=el.dataset.ci;if(['roll1','roll2'].includes(path))return;if(el.validity&&!el.validity.valid)return;if(!safeKeys(path))return;const parts=path.split('.');let value=el.type==='checkbox'?el.checked:el.type==='number'?A.nil(el.value):el.value;
@@ -17710,7 +17750,8 @@ function mount(root,c,save,R){const w=ensure(c);let privateVisible=false,filter=
  root.oninput=e=>{const el=e.target;if(el.dataset.ci)setInput(el);if(el.id==='check-filter'){filter=el.value.toLowerCase();for(const g of root.querySelectorAll('[data-group]'))g.hidden=!!filter&&!(g.dataset.filterText76||g.textContent.toLowerCase()).includes(filter);}};
  root.onchange=e=>{try{const el=e.target,s=sheet();const oldObject45=s?.object38;if(FieldworkUI38.change(el,c,s)){if(temporary()&&s.object38!==oldObject45){s.last=null;s.lastRoll45=null;privateVisible=false;}saveAll();draw();return;}if(el.dataset.cgroup){A.select(s,el.dataset.cgroup,el.tagName==='SELECT'?el.value:el.dataset.coption);saveAll();live();}
  else if(el.dataset.ci){setInput(el);if(el.tagName==='SELECT'||el.type==='checkbox')draw();}
- else if(el.id==='active-check'){w.active=el.value;privateVisible=false;filter='';saveAll();draw();}
+ else if(el.id==='temporary-check-kind326'){temp45=ThiefSession45.open(c,el.value);privateVisible=false;filter='';draw();}
+  else if(el.id==='active-check'){w.active=el.value;privateVisible=false;filter='';saveAll();draw();}
  else if(el.dataset.cpattern!==undefined){const p=w.patterns[Number(el.dataset.cpattern)],k=el.dataset.pkey;if(p&&safeKeys(k)){const value=el.type==='checkbox'?el.checked:el.type==='number'?A.num(el.value):el.value;if(k==='retained'&&value&&w.patterns.filter(x=>x.retained!==false&&x!==p).length>=A.num(c.abilities?.wis))throw Error('Wisdom Pattern capacity is full; forget one first.');p[k]=value;saveAll();}}
  else if(el.id==='hook-target'&&temporary()){temp45.hookTarget45=el.value;}
  else if(el.dataset.caid){w.aids[el.dataset.caid]=el.type==='checkbox'?el.checked:A.num(el.value);saveAll();draw();}
@@ -17727,7 +17768,7 @@ function mount(root,c,save,R){const w=ensure(c);let privateVisible=false,filter=
  if(act==='reset'&&s){const def=A.fresh(s.kind);s.selection=def.selection;s.flags={};s.numbers=def.numbers;s.manual=0;s.manualReason='';}
  if(act==='reveal')privateVisible=!privateVisible;
  if(act==='roll'&&s){const q=A.calculate(s,c);if(q.mode==='pending')throw Error(q.reason);const failed=(s.lastRoll45||s.history.filter(h=>h.roll!==null).at(-1))?.success===false;if(['pp','rt'].includes(s.kind)&&failed&&!s.flags.changed)throw Error('This record already has a failed attempt. Confirm the specific rule’s material change / new-level condition before retrying.');if(s.kind==='his'&&failed&&!s.flags.leftView)throw Error('Leave this observer’s forward field before hiding again.');if(s.kind==='dn'&&(s.lastRoll45||s.history.some(h=>h.roll!==null))&&!s.flags.changed)throw Error('Continuing sound already checked. Confirm a valid change or longer listening before another roll.');
- Fieldwork38.preflight(s,c);const r1=root.querySelector('[data-ci="roll1"]')?.value,r2=root.querySelector('[data-ci="roll2"]')?.value;let dice=null;if(q.mode==='roll'){dice=s.kind==='belief'?[r1===''?R.die(6):Number(r1),r2===''?R.die(6):Number(r2)]:r1===''?R.die(100):Number(r1);if(s.kind==='belief'&&s.history.some(h=>h.reaction))throw Error('Initial Belief is already rolled for this record. Create a new record for another manifestation.');}
+ Fieldwork38.preflight(s,c);const r1=root.querySelector('[data-ci="roll1"]')?.value??'',r2=root.querySelector('[data-ci="roll2"]')?.value??'';let dice=null;if(q.mode==='roll'){dice=s.kind==='belief'?[r1===''?R.die(6):Number(r1),r2===''?R.die(6):Number(r2)]:r1===''?R.die(100):Number(r1);if(s.kind==='belief'&&s.history.some(h=>h.reaction))throw Error('Initial Belief is already rolled for this record. Create a new record for another manifestation.');}
  Fieldwork38.preflight(s,c);const o=A.outcome(s,c,dice);o.level38=c.level;Fieldwork38.after(s,c,o,R.die);o.trigger=s.trigger;if(temporary()){if(o.roll!==null)s.lastRoll45=o;}else{s.history.push(o);s.history=s.history.slice(-100);}s.last=o;privateVisible=false;if(['pp','rt','dn'].includes(s.kind))s.flags.changed=false;if(s.kind==='his')s.flags.leftView=false;if(s.kind==='disbelief'){s.flags.validTrigger=false;s.flags.newInterval=false;s.flags.contactObserved=false;if(o.success)s.flags.alreadyDisbelieved=true;}
  }
  
@@ -23799,9 +23840,12 @@ const CompactEditors72=(()=>{
   try{
    const back=m.parentElement,v=view(),margin=12,br=back.getBoundingClientRect();
    const z=br.width/(back.clientWidth||br.width)||Number(getComputedStyle(document.body).zoom)||1;
-   m.style.setProperty('max-width',Math.max(120,(v.width-2*margin)/z)+'px','important');
+   const checks=m.querySelector('.check-workbench326');
+   const inset=checks?clamp(v.width*.08,24,84):2*margin;
+   m.style.setProperty('max-width',Math.max(120,(v.width-inset)/z)+'px','important');
    m.style.setProperty('max-height',Math.max(90,(v.height-2*margin)/z)+'px','important');
-   const r=m.getBoundingClientRect(),cy=meta.origin?.y??v.top+v.height/2;
+   const r=m.getBoundingClientRect(),center=v.top+v.height/2;
+   const cy=checks?center:meta.origin?.y??center;
    const targetY=clamp(cy-r.height/2,v.top+margin,v.top+v.height-margin-r.height);
    const targetX=clamp(v.left+(v.width-r.width)/2,v.left+margin,v.left+v.width-margin-r.width);
    setStyle(m,'top',((targetY-br.top)/z).toFixed(3)+'px');
@@ -29402,7 +29446,7 @@ function semantic(key,label=''){
  const name=String(lookup?.name||label||id).toLowerCase(),category=lookup?.category||((kind==='category')?id:'');
  if(kind==='coin')return {shape:'coin',fallback:'coin:'+id,coin:id};
  if(kind==='header'||kind==='option'){
-  const map={inventory:'bag',equipment:'bag',cart:'cart',shop:'chest',stats:'chart',statistics:'chart',attributes:'chart',character:'person',identity:'person',appearance:'person',skills:'map',magic:'magic',psionics:'brain','equipment-search':'search',languages:'scroll',log:'book',history:'history','roll-history':'rollHistory',retainers:'group',wealth:'coin',purse:'coin','treasure-deeds':'gem',treasure:'chest','hit-points':'heart',hp:'heart',conditions:'pulse',encumbrance:'bag',settings:'settings',theme:'magic',icons:'gem',display:'settings',roll:'dice',reroll:'dice',add:'plus',purchase:'cart',edit:'edit',remove:'trash',check:'check',folder:'folder'};
+  const map={inventory:'bag',equipment:'bag',cart:'cart',shop:'chest',stats:'chart',statistics:'chart',attributes:'chart',character:'person',identity:'person',appearance:'person',skills:'map',magic:'magic',psionics:'brain','equipment-search':'search','check-search':'search',languages:'scroll',log:'book',history:'history','roll-history':'rollHistory',retainers:'group',wealth:'coin',purse:'coin','treasure-deeds':'gem',treasure:'chest','hit-points':'heart',hp:'heart',conditions:'pulse',encumbrance:'bag',settings:'settings',theme:'magic',icons:'gem',display:'settings',roll:'dice',reroll:'dice',add:'plus',purchase:'cart',edit:'edit',remove:'trash',check:'check',folder:'folder'};
   return {shape:map[id]||(paths[id]?id:null)||(/spell|illusion/.test(id)?'magic':/style|weapon|combat|attack/.test(id)?'sword':/save|finish|confirm|apply/.test(id)?'check':/roll|random/.test(id)?'dice':/journal|note|book|background/.test(id)?'book':/date|calendar|quest|place/.test(id)?'map':'gem'),fallback:key};
  }
  let shape='bag';if(category==='ammunition'||['ammo','ammo-bow','ammo-crossbow'].includes(lookup?.type)||(!lookup?.container&&/\b(?:arrows?|quarrels?|bolts?)\b/.test(name)))shape='ammo';
@@ -32778,6 +32822,106 @@ html:root body.sepia-ornate302.sepia-ledger310.register58 #modal-root #check-rol
  background:var(--panel2)!important;font-weight:700!important;
 }
 #checks-root .check-result325 {margin:5px 0 0;text-align:end;color:var(--muted);line-height:1.35}
+</style>
+<style id="sepia-checks-workbench326">
+html:has(#modal-root .check-workbench326) {overflow:hidden}
+html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #modal-root .modal:has(.check-workbench326) {
+ width:min(880px,calc((100vw - clamp(24px,8vw,84px)) / var(--ui-scale58,1)))!important;
+}
+@media(min-width:721px){
+ html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #modal-root .modal:has(.check-workbench326) {
+  height:calc(min(578px,100dvh - 40px) / var(--ui-scale58,1));
+ }
+}
+html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #modal-root .modal:has(.check-workbench326)>.folio48-tools {
+ border-block-end:1px solid var(--line);padding-block:5px 9px!important;margin-block-end:0!important;
+}
+#checks-root .check-workbench326 {
+ display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);align-items:start;
+}
+#checks-root .check-workbench326>section {
+ min-width:0;padding:12px 20px 12px 4px;
+}
+#checks-root .check-workbench326>.check-roll-panel326 {
+ align-self:stretch;min-width:0;border-inline-start:1px solid var(--line);
+}
+#checks-root .check-roll-tools326 {
+ position:sticky;top:46px;padding:15px 5px 18px 18px;
+}
+#checks-root .check-kind326 {
+ display:grid;gap:5px;margin:0;padding-block-end:11px;
+}
+#checks-root .check-kind326 label {margin:0}
+html:root body.sepia-ornate302.register58 #modal-root #checks-root .check-kind326 select {
+ width:100%!important;min-width:0;max-width:100%;min-height:35px!important;margin:0!important;
+ appearance:auto!important;
+}
+#checks-root .check-kind326 strong {
+ display:block;padding:6px 8px;border:1px solid var(--line);background:var(--panel2);font-weight:400;
+}
+#checks-root .check-base326 {
+ border-block:1px solid var(--line);padding-block:6px 9px;
+}
+html:root body.register58 #checks-root .check-base326>.inline-check-row76 {
+ grid-template-columns:max-content minmax(0,8.5ch)!important;border:0!important;padding-block:4px!important;
+}
+#checks-root .check-base326:not(:has(>.inline-check-row76,>#check-requirements326:not(:empty))) {display:none}
+#checks-root .check-base326 p {margin:4px 0 0;line-height:1.35}
+#checks-root #check-base-hint326 {padding:4px 0 4px 8px;border-inline-start:1px solid var(--line);color:var(--muted)}
+#checks-root .check-base326 .check-required76 {padding:4px 0 4px 8px;border-inline-start:1px solid var(--control-accent313,var(--line))}
+#checks-root .check-modifiers326 {margin-block:10px 8px}
+#checks-root .check-search-row326 {
+ display:flex;align-items:flex-end;flex-wrap:wrap;gap:8px;margin-block-end:6px;
+}
+#checks-root .check-search-group326 {flex:1 1 12em;min-width:0;color:var(--muted)}
+#checks-root .check-search-group326 label {margin:0}
+#checks-root .check-search-row326>button {max-width:100%;min-height:32px}
+#checks-root .check-search326 {display:block;position:relative;margin-block-start:4px}
+#checks-root .check-search326 input {width:100%!important;min-width:0;max-width:100%;padding-inline-end:2.3em!important;margin:0!important}
+#checks-root .check-search326>.sepia-icon313 {position:absolute;inset-inline-end:5px;top:50%;transform:translateY(-50%);margin:0}
+#checks-root .check-record-actions326 {margin-block:10px}
+#checks-root .check-totals326 {margin:0}
+#checks-root .check-totals326>div {
+ display:flex;justify-content:space-between;align-items:baseline;gap:9px;
+ padding:8px 0;border-block-end:1px solid var(--line);
+}
+#checks-root .check-totals326 :is(dt,dd) {margin:0}
+#checks-root .check-final326 {font-weight:700}
+#checks-root .check-uncapped326 {color:var(--muted);font-size:.85em}
+#checks-root .check-roll-panel326 .check-resolution325 {
+ position:static;margin:12px 0;padding:0;border:0;background:transparent;
+}
+#checks-root .check-roll-panel326 .check-resolution325 .actions {
+ justify-content:stretch;gap:5px;
+}
+#checks-root .check-roll-panel326 .check-resolution325 .actions>* {width:100%}
+html:root body.sepia-ornate302.sepia-ledger310.register58 #modal-root .check-roll-panel326 #check-roll325 {
+ width:100%!important;min-height:40px!important;margin:0!important;
+}
+html:root body.sepia-ornate302.sepia-ledger310.register58 #modal-root .check-roll-panel326 #check-roll325:not(:disabled) {
+ background:color-mix(in srgb,var(--control-accent313,var(--gold)) 43%,var(--panel2))!important;
+}
+#checks-root .check-roll-panel326 .check-result325 {margin-top:6px;text-align:start}
+#checks-root .check-manual326 {
+ display:grid;gap:6px;padding-block-start:10px;border-block-start:1px solid var(--line);
+}
+#checks-root .check-manual326 label {display:grid;justify-items:start;gap:3px;margin:0}
+#checks-root .check-manual326 input {width:8ch!important;min-width:0!important;max-width:100%!important;margin:0!important}
+@media(max-width:720px){
+ #checks-root .check-workbench326 {display:flex;flex-direction:column;align-items:stretch}
+ #checks-root .check-workbench326>section {padding:11px 0 8px}
+ #checks-root .check-workbench326>.check-roll-panel326 {
+  position:sticky;inset: auto 0 0;z-index:6;min-height:0;border-inline-start:0;
+  border-block-start:1px solid var(--line);padding:5px 0 0;
+  background:var(--theme-modal312,var(--panel));
+ }
+ #checks-root .check-roll-panel326 .check-roll-tools326 {position:static;padding:0}
+ #checks-root .check-roll-panel326 .check-totals326 {display:flex;flex-wrap:wrap;gap:4px 13px}
+ #checks-root .check-roll-panel326 .check-totals326>div {gap:5px;border:0;padding:3px 0}
+ #checks-root .check-roll-panel326 .check-resolution325 {margin:4px 0}
+ #checks-root .check-roll-panel326 .check-manual326 {display:flex;flex-wrap:wrap;padding-top:4px}
+ #checks-root .check-roll-panel326 .check-manual326 label {display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+}
 </style>
 </body>
 </html>
