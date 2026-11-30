@@ -3767,7 +3767,7 @@ html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia
 html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 .sepia-fit314,
 html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 :is(#main,#merged-workspace,#modal-root,#dialog,#theme-dialog312,#icons-dialog313,#context-menu313) .sepia-fit314 {
   white-space:normal!important;
-  overflow-wrap:anywhere!important;
+  overflow-wrap:normal!important;
   word-break:normal!important;
   hyphens:none!important;
   text-overflow:clip!important;
@@ -4507,7 +4507,7 @@ svg { flex: none; }
 }
 
 .hero > * { min-width: 0; }
-.hero h1 { overflow-wrap: anywhere; }
+.hero h1 { overflow-wrap: normal; word-break: normal; hyphens: none; }
 .hero-actions { flex: 0 0 auto; justify-content: flex-end; }
 .hero-meta { margin-top: 6px; color: var(--muted); font-size: 16px; }
 
@@ -4571,7 +4571,7 @@ svg { flex: none; }
   font-size: 12px;
 }
 
-.roster-name { display: block; overflow-wrap: anywhere; font-size: 17px; line-height: 1.2; }
+.roster-name { display: block; overflow-wrap: normal; word-break: normal; hyphens: none; font-size: 17px; line-height: 1.2; }
 .roster-meta { display: block; margin-top: 4px; color: var(--muted); font-size: 13px; line-height: 1.2; }
 .section-nav { display: grid; gap: 1px; padding: 8px; }
 .section-nav a { display: flex; align-items: center; gap: 8px; }
@@ -4729,7 +4729,7 @@ svg { flex: none; }
   color: var(--muted);
   font-size: 12px;
   line-height: 1.2;
-  overflow-wrap: anywhere;
+  overflow-wrap: normal; word-break: normal; hyphens: none;
 }
 .combat-initiative-first { color: var(--accent); font-weight: 700; }
 .combat-initiative-form, .combat-initiative-scores {
@@ -4785,7 +4785,7 @@ svg { flex: none; }
 .combat-history-pager { display: flex; align-items: center; gap: 8px; font-size: 14px; }
 .combat-history-pager span { color: var(--accent); font-variant-numeric: tabular-nums; }
 .combat-history-pager .button { flex: none; }
-.combat-history-receipt { display: grid; gap: 3px; padding: 7px 10px 9px; overflow-wrap: anywhere; font-size: 15px; line-height: 1.32; }
+.combat-history-receipt { display: grid; gap: 3px; padding: 7px 10px 9px; overflow-wrap: normal; word-break: normal; hyphens: none; font-size: 15px; line-height: 1.32; }
 .combat-history-panel .combat-history-receipt {
   grid-template-columns: minmax(0, 1.08fr) minmax(0, 1.26fr) minmax(0, 1fr);
   gap: 6px 13px;
@@ -4794,7 +4794,7 @@ svg { flex: none; }
 .combat-receipt-group { display: grid; align-content: start; gap: 2px; }
 .combat-receipt-outcome { color: var(--accent); font-variant-numeric: tabular-nums; }
 .combat-receipt-context { grid-column: 1 / -1; display: grid; gap: 2px; }
-.combat-exchange-detail { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); gap: 7px; margin-top: 8px; overflow-wrap: anywhere; }
+.combat-exchange-detail { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); gap: 7px; margin-top: 8px; overflow-wrap: normal; word-break: normal; hyphens: none; }
 .combat-exchange-box { min-width: 0; padding: 5px 8px 7px; border: 1px solid var(--rule); }
 .combat-exchange-box h4 { margin: 0 0 4px; border-bottom: 1px solid var(--rule); font-size: 17px; }
 .combat-detail-lines { display: grid; gap: 2px; margin: 0; font-size: 14px; line-height: 1.3; }
@@ -4802,7 +4802,7 @@ svg { flex: none; }
 .combat-detail-lines dt { color: var(--muted); }
 .combat-detail-lines dd { margin: 0; }
 .combat-receipt-math { margin-top: 7px; padding: 5px 8px; border: 1px solid var(--line); background: var(--wash); font-size: 18px; font-variant-numeric: tabular-nums; }
-.combat-strength-row { display: grid; grid-template-columns: minmax(min(16vw, 13.5rem), .47fr) repeat(3, minmax(0, 1fr)); align-items: center; gap: 8px 14px; padding-block: 7px; overflow-wrap: anywhere; }
+.combat-strength-row { display: grid; grid-template-columns: minmax(min(16vw, 13.5rem), .47fr) repeat(3, minmax(0, 1fr)); align-items: center; gap: 8px 14px; padding-block: 7px; overflow-wrap: normal; word-break: normal; hyphens: none; }
 .combat-strength-row + .combat-strength-row { border-top: 1px solid var(--rule); }
 .combat-strength-row h4 { margin: 0; font-size: 18px; }
 .combat-strength-opponent > .form-note { grid-column: 2 / -1; }
@@ -4873,7 +4873,7 @@ svg { flex: none; }
   scrollbar-width: none;
 }
 .combat-session .combat-matrix-grid { width: 100%; table-layout: fixed; }
-.combat-session .combat-matrix-grid :is(th, td) { white-space: normal; overflow-wrap: anywhere; }
+.combat-session .combat-matrix-grid :is(th, td) { white-space: normal; overflow-wrap: normal; word-break: normal; hyphens: none; }
 .combat-session :is(.combat-table-guidance, #encounter-options) { position: relative; width: fit-content; }
 .combat-session .combat-popover {
   position: absolute;
@@ -5037,7 +5037,7 @@ textarea::placeholder, input::placeholder { color: var(--muted); opacity: 1; }
   padding-block: 10px;
 }
 
-.ledger-row > :first-child { min-width: 0; overflow-wrap: anywhere; }
+.ledger-row > :first-child { min-width: 0; overflow-wrap: normal; word-break: normal; hyphens: none; }
 .ledger-row .actions { justify-content: flex-end; }
 .ledger-row p { margin-top: 3px; font-size: 15px; }
 .ledger-row .row-meta { color: var(--muted); font-size: 14px; }
@@ -5268,7 +5268,7 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
 
 /* Fit the tracker when it is nested inside the Sepia sheet. */
 @media (max-width: 620px) {
-  body { min-width: 0; overflow-wrap: anywhere; }
+  body { min-width: 0; overflow-wrap: normal; word-break: normal; hyphens: none; }
   .header-inner { flex-wrap: wrap; }
   .section-nav { flex-wrap: wrap; }
   .section-nav a { white-space: normal; }
@@ -10992,6 +10992,31 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
       encounterUI.update(encounterForm, activeCharacter());
     }
   });
+  const fittedWords = new Map();
+  let wordFitFrame = 0;
+  function fitTrackerWords() {
+    wordFitFrame = 0;
+    for (const [element, fontSize] of fittedWords) {
+      if (element.isConnected) element.style.fontSize = fontSize;
+    }
+    fittedWords.clear();
+    const labels = document.querySelectorAll('h1,h2,h3,h4,p,li,button,th,td,.roster-name,.ledger-row > :first-child');
+    for (const label of labels) {
+      if (!label.clientWidth || label.scrollWidth <= label.clientWidth + 1) continue;
+      const available = label.clientWidth;
+      const needed = label.scrollWidth;
+      fittedWords.set(label, label.style.fontSize);
+      label.style.fontSize = Math.max(1, parseFloat(getComputedStyle(label).fontSize) * available / needed) + 'px';
+    }
+  }
+  function scheduleWordFit() {
+    if (!wordFitFrame) wordFitFrame = requestAnimationFrame(fitTrackerWords);
+  }
+  new MutationObserver(scheduleWordFit).observe(document.body, { childList: true, subtree: true, characterData: true });
+  window.addEventListener('resize', scheduleWordFit);
+  document.addEventListener('toggle', scheduleWordFit, true);
+  scheduleWordFit();
+
   const dialogPositions = new WeakMap();
   document.addEventListener('beforetoggle', event => {
     if (event.target instanceof HTMLDialogElement && event.newState === 'open') {
@@ -11038,7 +11063,7 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
 <main id="main" class="workspace">
  <div class="ledger-main">
  <section class="card equipment-card" id="equipment-card" aria-labelledby="equipment-heading">
-  <div class="card-header"><h2 id="equipment-heading">Equipment</h2><span class="heading-count" id="equipment-count"></span><div class="equipment-actions toolbar"><button type="button" class="primary" data-action="catalog">＋ Add Item</button><button type="button" data-action="purchase-catalog">Purchase</button><button type="button" data-action="loadouts">Class loadouts</button></div><button type="button" data-action="collapse" data-target="equipment-body" aria-controls="equipment-body" class="icon-button" aria-expanded="true" aria-label="Collapse Equipment">▾</button></div>
+  <div class="card-header"><h2 id="equipment-heading">Equipment</h2><span class="heading-count" id="equipment-count"></span><div class="equipment-actions toolbar"><button type="button" class="primary" data-action="catalog">Add Item</button><button type="button" data-action="purchase-catalog">Purchase</button><button type="button" data-action="loadouts">Class loadouts</button></div><button type="button" data-action="collapse" data-target="equipment-body" aria-controls="equipment-body" class="icon-button" aria-expanded="true" aria-label="Collapse Equipment">▾</button></div>
   <div class="card-body" id="equipment-body">
    <select id="weight-unit" aria-label="Weight display" hidden aria-hidden="true" tabindex="-1"><option value="cn">Wt.</option><option value="lb">lb</option><option value="kg">kg</option></select>
    <div class="inventory-filters inventory-filters316"><label class="search-input inventory-search316"><span class="inventory-search-icon" data-icon-key313="option:equipment-search" data-icon-label313="Find equipment" aria-hidden="true"></span><input id="inventory-search" type="search" aria-label="Find equipment" placeholder="Find equipment…" autocomplete="off"></label><label class="inventory-filter316"><span>Show</span><select id="inventory-scope" aria-label="Filter inventory"><option value="all">All possessions</option><option value="equipped">Equipped only</option><option value="carried">Carried by character</option><option value="stored">Stored / transported</option><option value="containers">Containers</option></select></label><label class="inventory-filter316"><span>Order</span><select id="inventory-sort" aria-label="Sort equipment" title="Order items within each section"><option value="recorded">As listed</option><option value="alpha">Alphabetize · A–Z</option></select></label><label class="inventory-filter316"><span>Group</span><select id="inventory-view" aria-label="Organize equipment" title="Organize equipment"><option value="location">By location</option><option value="type">By type</option><option value="flat">Item list</option></select></label><button type="button" data-action="locations">Locations &amp; containers</button></div>
@@ -11099,6 +11124,12 @@ function recognizedContainer(i){
 function containerKey(id){let a=2166136261,b=5381;for(const c of String(id)){a=Math.imul(a^c.charCodeAt(0),16777619);b=Math.imul(b,33)^c.charCodeAt(0);}return 'inside51-'+(a>>>0).toString(36)+'-'+(b>>>0).toString(36);}
 const transportPresets={mule:{preset:'mule',capacity:3500,move:12},'horse-light':{preset:'light',capacity:3000,move:24},'horse-medium':{preset:'medium',capacity:3750,move:18},'horse-heavy':{preset:'heavy',capacity:4500,move:12},'horse-draft':{preset:'draft',capacity:4500,move:12}};
 function transportPreset(i){return transportPresets[i.catalogId||i.id]||null;}
+// Catalog tabs describe where to find an item. Its stored category still drives equipment rules.
+function catalogCategory(item){
+ if(item.type==='helmet')return 'armor';
+ if(item.category==='ammunition'||/^ammo(?:-|$)/.test(item.type||''))return 'weapon';
+ return item.category||'custom';
+}
 function catalogItem(i){const transport=i.category==='transport',preset=transport?transportPreset(i):null;return {...copy(i),id:i.id,catalogId:i.catalogId||i.id,name:i.name,weightCn:nullable(i.weight),priceGp:nullable(i.cost),ac:nullable(i.ac??(i.category==='armor'?i.type:null)),category:i.category||'custom',weaponType:i.weaponType||'',container:transport||recognizedContainer(i),capacityCn:nullable(i.capacityCn??i.capacity??preset?.capacity),notes:i.notes||i.description||''};}
 function mountedOptions(ledger,id){const a=ledger.settings?.sepiaBridge?.maps?.animals?.[id]?.original;return a?{riderWeightCn:a.rider==='none'?0:nullable(a.riderWeight),includeCarriedGear:a.rider==='character',rider:a.rider||'none',extraWeightCn:Number(a.extraWeight||0),source:a.riderWeightSource50||'',bands:copy(a.bands||[]),move:a.move??null}:null;}
 
@@ -11219,7 +11250,7 @@ function replaceLedger(character,incoming,Core,options={}){
  return replacement;
 }
 function restoreBackup(character,index){const c=copy(character),backup=c.sepiaLedgerBackups?.[index];assert(backup&&backup.characterId===c.id,'Backup not found for this character.');for(const k of ['inventory','coins','cargo','equipped','workspace32'])c[k]=copy(backup[k]);if(backup.ledger)c.sepiaMergedLedger=copy(backup.ledger);else delete c.sepiaMergedLedger;return c;}
-const api={catalogItem,recognizedContainer,mountedOptions,fromSepia,toSepia,replaceLedger,restoreBackup,patchCoreSource,personal:own};root.SepiaMergeMigration=api;if(typeof module!=='undefined'&&module.exports)module.exports=api;
+const api={catalogItem,catalogCategory,recognizedContainer,mountedOptions,fromSepia,toSepia,replaceLedger,restoreBackup,patchCoreSource,personal:own};root.SepiaMergeMigration=api;if(typeof module!=='undefined'&&module.exports)module.exports=api;
 })(typeof globalThis!=='undefined'?globalThis:window);
 </script><script>/* Sepia × Inventory: persistent, node-preserving grouped workspace. No dependencies. */
 (function (global) {
@@ -17958,7 +17989,7 @@ function inventory27(c,l){const map=new Map(l.rows.map(r=>[r.id,r]));const conte
 function animalManifest27(a){const c=current();return `<div class="animal-sheet" data-animal-sheet="${esc(a.id)}"><div class="section-head"><div><h4>${esc(a.name)}</h4><p class="small muted">${esc(C27.presets[a.preset]?.name||'Custom animal')}</p></div><span class="chip ${a.over?'load-alert':''}">${esc(a.status)}</span></div><div class="animal-stats">${stat27(weight27(a.weight),'Total on animal')}${stat27(a.currentMove===null?'—':num(a.currentMove)+'″','Current movement')}${stat27(a.capacity===null?'—':weight27(a.remaining),'Capacity remaining')}</div><div class="load-meter" role="meter" aria-label="${esc(a.name)} load" aria-valuemin="0" aria-valuemax="${a.capacity||1}" aria-valuenow="${Math.min(a.weight,a.capacity||0)}" aria-valuetext="${esc(weight27(a.weight)+' of '+weight27(a.capacity))}"><span style="width:${Math.min(100,Math.max(0,a.percent||0))}%"></span></div><p class="load-caption">${a.capacity===null?'Capacity not set':weight27(a.weight)+' / '+weight27(a.capacity)+' · '+num(a.percent)+'%'} · ${esc(a.band)}</p>${a.over?notice('Over maximum load. No valid loaded speed is shown; unload cargo or enter a DM-approved capacity.','warn'):''}${a.rider!== 'none'&&a.riderLoad===null?notice('Rider body weight is missing. Shown load is a known subtotal, not a complete total.','warn'):''}<table class="manifest-table"><caption>What ${esc(a.name)} is carrying</caption><thead><tr><th>Item / load</th><th>Location</th><th>cn</th></tr></thead><tbody>${a.items.map(r=>{const i=c.inventory.find(i=>i.id===r.id);return `<tr><td>${num(i.qty)} × ${esc(i.name)}</td><td>${esc(C27.where(c,r.placeId)?.name||'')}${i.stowNote?'<small>'+esc(i.stowNote)+'</small>':''}</td><td>${num(r.cargoWeight)}</td></tr>`;}).join('')}${a.pools.filter(p=>p.weight>0).map(p=>`<tr><td>${esc(p.name)}<small>${esc(p.detail)}</small></td><td>${esc(C27.where(c,p.placeId)?.name||'')}</td><td>${num(p.weight)}</td></tr>`).join('')}${a.rider!=='none'?`<tr><td>${a.rider==='character'?'Your rider body + carried equipment':'Other rider (complete weight)'}<small>${a.rider==='character'?'Body '+num(a.riderWeight)+' cn; your load added automatically':'Include that rider’s clothing and gear in their recorded weight.'}</small></td><td>Mounted</td><td>${num(a.riderLoad)}</td></tr>`:''}${a.extraWeight?`<tr><td>Additional load<small>${esc(a.extraNote)}</small></td><td>Unitemized</td><td>${num(a.extraWeight)}</td></tr>`:''}${!a.items.length&&!a.pools.some(p=>p.weight)&&a.rider==='none'&&!a.extraWeight?'<tr><td colspan="3">Empty. Assign inventory items to this animal’s location.</td></tr>':''}</tbody></table>${a.estimated?'<p class="small muted">Includes estimated weights or this carrier’s shared sundries allowance. Enter exact item weights for an exact manifest.</p>':''}${a.notes?'<p class="small">'+esc(a.notes)+'</p>':''}${formButtons(btn('Edit animal & load bands','cargo-animal-edit','ghost compact',attrs(a.id))+btn('Add a bag / position','cargo-place-new','ghost compact',attrs(a.id))+btn('Remove empty record','cargo-animal-remove','ghost compact',attrs(a.id)))}</div>`;}
 function animals27(c,l){const unregistered=c.inventory.filter(i=>C27.presetFor(i)&&!c.cargo.animals.some(a=>a.sourceItem===i.id));return section27('cargo-animals','II · Pack animals',formButtons(btn('Record an existing animal','cargo-animal-new','primary'))+l.animals.map(animalManifest27).join('')+(!l.animals.length?'<div class="folio-empty"><b>Keep the burden off your back.</b><p>Name your mule or horse, then assign equipment to its pack. Cargo, rider, tack, remaining capacity and current movement appear together.</p></div>':'')+unregistered.map(i=>notice(esc(i.name)+' is already in your inventory. '+btn('Create animal record','cargo-animal-link','ghost compact',attrs(i.id)))).join('')+`<details data-keep27="animal-sources"><summary>Load & movement rules</summary><p class="small">${esc(C27.source)} Presets: Mule 3,500 cn / 12″; Light horse 3,000 / 24″; Medium horse 3,750 / 18″; Heavy or Draft horse 4,500 / 12″. The preset retains the listed rate within capacity. These passages do not give intermediate slowdown bands; add your DM’s load bands to calculate a reduced rate. No AD&D 1e loads are imported.</p><p class="small">Enter tack, water, feed and barding as inventory on the animal, or as additional load—not both. A mounted character adds their body weight and all of their carried load once. Bag locations do not grant free containers or change an item’s weight. Load totals use coin-weight, not the gp value of the goods.</p></details>`);}
 function places27(c,l){return section27('cargo-stores','III · Storage & automatic loads',`<div class="grid two">${poolSelect27('New purchases go to','purchasePlace',c.cargo.purchasePlace)}${poolSelect27('Spellbooks · '+R.bookWeight(c)+' lb, counted once','bookPlace',c.cargo.bookPlace)}</div><p class="small muted">The calculated spellbook collection is a separate load. Do not also enter the same books as ordinary inventory. Creature/vehicle purchases are recorded off-character.</p>${formButtons(btn('Add a named location','cargo-place-new','primary'))}<div class="storage-list">${l.locations.map(p=>`<div class="storage-line" data-location-summary="${esc(p.id)}"><div><b>${esc(C27.placeName(c,p.id))}</b><small>${p.carrier==='character'?'On your character':p.carrier==='animal'?'Carried by animal':'Off-character / stored'} · ${weight27(p.weight)}${p.capacity!==null?' / '+weight27(p.capacity)+' limit':''}${p.over?' · OVER LIMIT':''}${p.notes?' — '+esc(p.notes):''}</small></div>${btn('Edit','cargo-place-edit','ghost compact',attrs(p.id))}</div>`).join('')}</div><p class="small muted">A custom location can be reassigned to another carrier to move all its contents together. Empty labels add no weight. Container limits are optional DM entries; enter the physical container as an item.</p>`);}
-function shop27(c){const shop=D.items.filter(x=>(category==='all'||x.category===category)&&x.name.toLowerCase().includes(search.toLowerCase()));return section27('cargo-shop','IV · Outfit & provision',`${c.race==='pixie'?`<div class="space-top"><h4>Pixie wardrobe · free fashion</h4><p class="small">No armor, combat or other bonuses.</p>${D.pixieFashion.map(n=>btn(esc(n),'x22-fashion','ghost compact',attrs(n))).join('')}</div>`:''}<p class="small">Destination: <b>${esc(C27.placeName(c,c.cargo.purchasePlace))}</b>. Purchases spend money; moving owned gear does not.</p>${formButtons(btn('Weapon Speed Factors','s28-speed-editor','ghost compact'))}<div class="shop-tools"><input type="search" id="shop-search" value="${esc(search)}" placeholder="Find equipment…" aria-label="Find equipment"><select id="shop-category" aria-label="Equipment category">${['all','weapon','armor','shield','gear','transport'].map(x=>opt(x,x==='all'?'Everything':x,category)).join('')}</select></div><p class="small">Quantity counts individual items or day rations. The complete purchase total is rounded once to the nearest copper; listed unit prices retain their exact proportions.</p><div class="shop-list">${shop.map(i=>`<div class="shop-item"><div><h4>${esc(i.name)}</h4>${weaponMeta28(c,i)}<div class="small muted">${esc(SupplyUnits15.priceText(i))} each · ${i.category==='transport'?weight27(i.transportMass19??i.weight)+' body mass':weight27(i.weight)+' each'}${i.estimate?' · estimated':''}</div>${i.priceBasis15?'<p class="small">'+esc(i.priceBasis15)+'</p>':''}</div><div class="unit-purchase15"><label>Quantity<input type="number" min="1" max="1000000" step="1" value="1" data-shop-qty15="${esc(i.id)}"></label>${i.cost===null?'<label>Agreed unit price · gp<input type="number" min="0" step="any" data-shop-price15="'+esc(i.id)+'"></label>':''}<p class="small" data-shop-total15="${esc(i.id)}">${i.cost===null?'Enter agreed price':MoneyDisplay19.cp(SupplyUnits15.quote(i).copper)+' total'}</p>${btn('Buy','buy','compact',attrs(i.id))}${['stakes','mallet'].includes(i.id)?btn('Buy original kit · 3 stakes + mallet · 3 gp','units15-kit','ghost compact'):''}</div></div>`).join('')}</div><p class="rule-ref">Existing campaign prices are preserved. Weight references, derivations and estimates are available inside each owned item’s details.</p><details data-keep27="custom-weapon"><summary>Buy a named weapon at a DM price</summary>${choose('Weapon','custom-weapon22',D.weaponLearning.map(w=>opt(w.name,w.name,'')).join(''))}${row(inp('DM price, gp','custom-cost22','','number','min="0"')+inp('DM coin-weight','custom-weight22','','number','min="0"'))}${formButtons(btn('Purchase with recorded price','x22-custom-buy','primary'))}</details><details data-keep27="custom-item"><summary>Add existing, found or magical equipment</summary>${stack(row(inp('Item name','item-name')+choose('Category','item-category',['gear','weapon','armor','shield','transport'].map(x=>opt(x,x,'gear')).join('')))+row(inp('Quantity','item-qty',1,'number','min="1"')+inp('Weight each · cn · blank uses a sourced default or estimate','item-weight','','number','min="0"'))+row(inp('Armor AC, if armor','item-ac',10,'number')+choose('Weapon type, if weapon','item-type',['blade','blunt','piercing','bow','sling','two-hand','other'].map(x=>opt(x,x,'other')).join('')))+inp('Notes / enchantment','item-notes')+formButtons(btn('Add as gift / existing gear','item-add','primary')))}<p class="small muted">No charge, XP or refund is generated for existing gear. It appears at your selected purchase destination.</p></details>`);}
+function shop27(c){const shop=D.items.filter(x=>(category==='all'||SepiaMergeMigration.catalogCategory(x)===category)&&x.name.toLowerCase().includes(search.toLowerCase()));return section27('cargo-shop','IV · Outfit & provision',`${c.race==='pixie'?`<div class="space-top"><h4>Pixie wardrobe · free fashion</h4><p class="small">No armor, combat or other bonuses.</p>${D.pixieFashion.map(n=>btn(esc(n),'x22-fashion','ghost compact',attrs(n))).join('')}</div>`:''}<p class="small">Destination: <b>${esc(C27.placeName(c,c.cargo.purchasePlace))}</b>. Purchases spend money; moving owned gear does not.</p>${formButtons(btn('Weapon Speed Factors','s28-speed-editor','ghost compact'))}<div class="shop-tools"><input type="search" id="shop-search" value="${esc(search)}" placeholder="Find equipment…" aria-label="Find equipment"><select id="shop-category" aria-label="Equipment category">${['all','weapon','armor','shield','gear','transport'].map(x=>opt(x,x==='all'?'Everything':x,category)).join('')}</select></div><p class="small">Quantity counts individual items or day rations. The complete purchase total is rounded once to the nearest copper; listed unit prices retain their exact proportions.</p><div class="shop-list">${shop.map(i=>`<div class="shop-item"><div><h4>${esc(i.name)}</h4>${weaponMeta28(c,i)}<div class="small muted">${esc(SupplyUnits15.priceText(i))} each · ${i.category==='transport'?weight27(i.transportMass19??i.weight)+' body mass':weight27(i.weight)+' each'}${i.estimate?' · estimated':''}</div>${i.priceBasis15?'<p class="small">'+esc(i.priceBasis15)+'</p>':''}</div><div class="unit-purchase15"><label>Quantity<input type="number" min="1" max="1000000" step="1" value="1" data-shop-qty15="${esc(i.id)}"></label>${i.cost===null?'<label>Agreed unit price · gp<input type="number" min="0" step="any" data-shop-price15="'+esc(i.id)+'"></label>':''}<p class="small" data-shop-total15="${esc(i.id)}">${i.cost===null?'Enter agreed price':MoneyDisplay19.cp(SupplyUnits15.quote(i).copper)+' total'}</p>${btn('Buy','buy','compact',attrs(i.id))}${['stakes','mallet'].includes(i.id)?btn('Buy original kit · 3 stakes + mallet · 3 gp','units15-kit','ghost compact'):''}</div></div>`).join('')}</div><p class="rule-ref">Existing campaign prices are preserved. Weight references, derivations and estimates are available inside each owned item’s details.</p><details data-keep27="custom-weapon"><summary>Buy a named weapon at a DM price</summary>${choose('Weapon','custom-weapon22',D.weaponLearning.map(w=>opt(w.name,w.name,'')).join(''))}${row(inp('DM price, gp','custom-cost22','','number','min="0"')+inp('DM coin-weight','custom-weight22','','number','min="0"'))}${formButtons(btn('Purchase with recorded price','x22-custom-buy','primary'))}</details><details data-keep27="custom-item"><summary>Add existing, found or magical equipment</summary>${stack(row(inp('Item name','item-name')+choose('Category','item-category',['gear','weapon','armor','shield','transport'].map(x=>opt(x,x,'gear')).join('')))+row(inp('Quantity','item-qty',1,'number','min="1"')+inp('Weight each · cn · blank uses a sourced default or estimate','item-weight','','number','min="0"'))+row(inp('Armor AC, if armor','item-ac',10,'number')+choose('Weapon type, if weapon','item-type',['blade','blunt','piercing','bow','sling','two-hand','other'].map(x=>opt(x,x,'other')).join('')))+inp('Notes / enchantment','item-notes')+formButtons(btn('Add as gift / existing gear','item-add','primary')))}<p class="small muted">No charge, XP or refund is generated for existing gear. It appears at your selected purchase destination.</p></details>`);}
 function flags27(c,l){if(!c.inventory.length)return '';return section27('equipment-flags','V · Equipment flags · DM verification',`<details data-keep27="equipment-flags"><summary>Classification, magic & individual load contributions</summary>${c.inventory.map((i,j)=>{const a=l.rows[j];return `<div class="inventory-row"><h4>${esc(i.name)}</h4>${kv('Location',C27.placeName(c,a.placeId))}${kv('Added to carried load',weight27(a.weight))}${a.holder.startsWith('animal:')?kv('Added to animal load',weight27(a.cargoWeight)):''}<p class="small muted item-load-explanation">${esc(a.reason)}</p>${i.category==='weapon'?select('DM weapon classification for style/proficiency',`inventory.${j}.weaponType`,opt('','Use item name',i.weaponType||'')+D.weaponLearning.map(w=>opt(w.name,w.name,i.weaponType||'')).join('')):''}${check('Actually magical (for Elf armor / gifts)',`inventory.${j}.magical`,i.magical||false)}${c.race==='pixie'?check('Earned special Pixie equipment',`inventory.${j}.pixieSpecial`,i.pixieSpecial||false):''}</div>`;}).join('')}</details>`);}
 function packPage27(){const c=current();C27.sync(c);const l=ledger27();return hero('Book II · Equipment & transport','The expedition pack.','Every item has a place. Every carrier has a limit.','pack')+cargoPurse27(c,l)+cargoOverview27(c,l)+`<div class="pack-index no-print">${[['cargo-inventory','Inventory'],['cargo-treasure','Treasure'],['cargo-animals','Animals'],['cargo-stores','Storage'],['cargo-shop','Shop']].map(([id,name])=>btn(name,'cargo-jump','ghost compact',attrs(id))).join('')}</div><div class="cargo-layout"><div>${inventory27(c,l)}${treasureSection82(c)}${transactionSection82(c)}${shop27(c)}</div><aside>${animals27(c,l)}${places27(c,l)}</aside></div>${flags27(c,l)}`;}
 function editPlace27(id='',animalId=''){const c=current(),g=C27.ensure(c),p=C27.where(c,id)||{name:'',carrier:animalId?'animal':'stored',animalId,capacity:null,notes:''};modal(id?'Edit storage location':'Name a storage location',stack(inp('Name','place-name27',p.name)+row(choose('Who carries it?','place-carrier27',['character','animal','stored'].map(x=>opt(x,{character:'Your character',animal:'Pack animal',stored:'Elsewhere / another keeper'}[x],p.carrier)).join(''))+choose('Animal (when applicable)','place-animal27',opt('','Choose animal',p.animalId)+g.animals.map(a=>opt(a.id,a.name,p.animalId)).join('')))+inp('Optional capacity · cn; blank = not limited','place-cap27',p.capacity,'number','min="0"')+inp('Location / keeper / container notes','place-notes27',p.notes))+notice('A location is a label, not a free bag. Changing a custom location’s carrier moves its entire contents. Fixed built-in locations keep their carrier.'),btn('Save location','cargo-place-save','primary',attrs(id))+(id?btn('Remove empty location','cargo-place-remove','ghost',attrs(id)):'')+btn('Cancel','close','ghost'));}
@@ -23317,23 +23348,27 @@ shRetainersPage32=function(c){const t=template40(retainerBefore67(c));for(const 
 const SheetColors80=(()=>{
  const validContext=ctx=>ctx&&ctx.owner===state.active&&ctx.profile===(state.playerVaults49?.active||'')&&ctx.tab===sheetTab13;
  let origin=null,lastExternal=0;
+ const targets='#sepia-main [data-tracker-key40],#sepia-main .register-card58,#merged-workspace .mw-section[data-color-key67]';
  function key(el){return el?.dataset.trackerKey40||el?.dataset.registerKey58||el?.dataset.colorKey67||'';}
- function candidates(){const seen=new Set();return [...document.querySelectorAll('#sepia-main [data-tracker-key40],#sepia-main .register-card58')].filter(el=>{const k=key(el);if(!k||k.startsWith('window:')||seen.has(k)||!el.getClientRects().length)return false;seen.add(k);return true;});}
+ function candidates(){const seen=new Set();return [...document.querySelectorAll(targets)].filter(el=>{const k=key(el);if(!k||k.startsWith('window:')||seen.has(k)||!el.getClientRects().length)return false;seen.add(k);return true;});}
  function find(k){return candidates().find(el=>key(el)===k)||null;}
  function context(el){return el?{key:key(el),owner:state.active,profile:state.playerVaults49?.active||'',tab:sheetTab13}:null;}
- function label(el){const names={hp:'Hit points',defense:'Armor Class',movement:'Movement',attack:'Attack',xp:'Experience'};if(el?.matches('.sheet-stat13')&&names[el.dataset.sheetKind13])return names[el.dataset.sheetKind13];return (trackerRegistry40.get(key(el))||el?.querySelector('h2 [data-sheet-kind13],h2,h3')?.textContent||el?.getAttribute('aria-label')||el?.textContent||'Tracker').replace(/\s+/g,' ').trim().slice(0,160);}
- window.addEventListener('click',e=>{const el=e.target instanceof Element?e.target.closest('#sepia-main [data-tracker-key40],#sepia-main .register-card58'):null;if(el){origin=context(el);lastExternal=performance.now();}else if(e.target.closest?.('button,[role=button],a,summary')&&!e.target.closest('#modal-root,.color-pop67,.live-display64')){origin=null;lastExternal=performance.now();}},true);
+ function label(el){const names={hp:'Hit points',defense:'Armor Class',movement:'Movement',attack:'Attack',xp:'Experience'};if(el?.matches('.sheet-stat13')&&names[el.dataset.sheetKind13])return names[el.dataset.sheetKind13];return (trackerRegistry40.get(key(el))||el?.querySelector('.mw-section-header .mw-section-title,#modal-title,#dialog-title,h2 [data-sheet-kind13],h2,h3')?.textContent||el?.getAttribute('aria-label')||el?.textContent||'Tracker').replace(/\s+/g,' ').trim().slice(0,160);}
+ window.addEventListener('click',e=>{const el=e.target instanceof Element?e.target.closest(targets):null;if(el){origin=context(el);lastExternal=performance.now();}else if(e.target.closest?.('button,[role=button],a,summary')&&!e.target.closest('#modal-root,.color-pop67,.live-display64')){origin=null;lastExternal=performance.now();}},true);
  const before=modal;
  modal=function(...args){const old=document.querySelector('.modal'),stored=old?{key:old.dataset.mainColorKey80,owner:old.dataset.mainColorOwner80,profile:old.dataset.mainColorProfile80,tab:old.dataset.mainColorTab80}:null;
   const external=performance.now()-lastExternal<1200;const ctx=!external&&validContext(stored)&&find(stored.key)?stored:validContext(origin)&&find(origin.key)?origin:null;
   const out=before(...args),el=document.querySelector('.modal');if(ctx&&el){el.dataset.mainColorKey80=ctx.key;el.dataset.mainColorOwner80=ctx.owner;el.dataset.mainColorProfile80=ctx.profile;el.dataset.mainColorTab80=ctx.tab;}return out;
  };
- function resolve(button){const direct=button.closest('#sepia-main [data-tracker-key40],#sepia-main .register-card58');if(direct)return direct;
+ function resolve(button){
+   const windowTarget=button.closest('.modal[data-color-key67],dialog[data-color-key67],.live-display64[data-color-key67]');
+   if(windowTarget)return windowTarget;
+   const direct=button.closest(targets);if(direct)return direct;
   const m=button.closest('.modal');if(m){const c={key:m.dataset.mainColorKey80,owner:m.dataset.mainColorOwner80,profile:m.dataset.mainColorProfile80,tab:m.dataset.mainColorTab80};if(validContext(c)&&find(c.key))return find(c.key);}
   return null;
  }
  function clearEditor(button,target){const modal=button.closest('.modal'),live=button.closest('.live-display64'),host=modal?.parentElement||live;
-  if(!host)return ()=>{};const sx=scrollX,sy=scrollY,owner=state.active,tab=sheetTab13,oldAria=modal?.getAttribute('aria-hidden');host.classList.add('color-preview-clear80');if(modal)modal.setAttribute('aria-hidden','true');
+  if(!host||(target&&(target===modal||target===live)))return ()=>{};const sx=scrollX,sy=scrollY,owner=state.active,tab=sheetTab13,oldAria=modal?.getAttribute('aria-hidden');host.classList.add('color-preview-clear80');if(modal)modal.setAttribute('aria-hidden','true');
   if(target){const rect=target.getBoundingClientRect();if(rect.top<100||rect.bottom>innerHeight-120)target.scrollIntoView({block:'center',behavior:'instant'});}
   return ()=>{host.classList.remove('color-preview-clear80');if(modal){if(oldAria===null)modal.removeAttribute('aria-hidden');else modal.setAttribute('aria-hidden',oldAria);}if(owner===state.active&&tab===sheetTab13)window.scrollTo({left:sx,top:sy,behavior:'instant'});};
  }
@@ -23455,7 +23490,8 @@ const CampaignUI67=(()=>{
   else{for(const k of Object.keys(colorVars40('#ffffff')))el.style.removeProperty(k);el.classList.remove('colored-tracker40');}
   if(el.dataset.windowColored67){el.style.removeProperty('background');delete el.dataset.windowColored67;}
  }
- function applyColor(el,key){if(el.closest('#modal-root')||el.matches('.live-display64')){paintColor80(el,null);return;}
+ function applyColor(el,key){
+   if((el.closest('#modal-root')&&!el.matches('.modal'))||!key){paintColor80(el,null);return;}
   const preview=colorPanel&&el===colorTarget&&colorPreview80!==null;
   paintColor80(el,preview?colorPreview80:V40.ensure(current()).colors[key]);
  }
@@ -23468,12 +23504,18 @@ const CampaignUI67=(()=>{
  }
  function previewColor80(value){if(!colorPanel||!colorTarget)return;if(value!==''&&!/^#[0-9a-f]{6}$/i.test(value))return;colorPreview80=value;applyColor(colorTarget,colorKey);}
  function openColor(b){
-  if(colorPanel)closeColor();colorOwner=current().id;colorProfile73=state.playerVaults49?.active||'';colorTarget=SheetColors80.resolve(b);colorSource80=b.closest('.modal,.live-display64')||b.closest('#sepia-main .register-card58,#sepia-main [data-tracker-key40]');colorReturn=b;
+  if(colorPanel)closeColor();colorOwner=current().id;colorProfile73=state.playerVaults49?.active||'';colorTarget=SheetColors80.resolve(b);colorSource80=b.closest('.modal,.live-display64,dialog[open]')||b.closest('#merged-workspace .mw-section,#sepia-main .register-card58,#sepia-main [data-tracker-key40]');colorReturn=b.hasAttribute('data-command-source324')?document.activeElement:b;
   colorKey=colorTarget?SheetColors80.key(colorTarget):'';colorBaseline80=colorKey?(V40.ensure(current()).colors[colorKey]||''):null;colorPreview80=null;
   const label=colorTarget?SheetColors80.label(colorTarget):'Main-sheet tracker';colorPanel=document.createElement('section');colorPanel.className='color-pop67';colorPanel.setAttribute('role','dialog');colorPanel.setAttribute('aria-label','Main-sheet tracker color');colorPanel.setAttribute('aria-modal','true');
   const choices=SheetColors80.candidates();const choice=!colorTarget?'<label>Main-sheet tracker<select id="color-target80"><option value="">Choose a tracker</option>'+choices.map(el=>'<option value="'+esc(SheetColors80.key(el))+'">'+esc(SheetColors80.label(el))+'</option>').join('')+'</select></label>':'';
   colorPanel.innerHTML='<h3><span id="color-title80">'+esc(label)+'</span><button type="button" class="color-exit79" data-campaign67="color-cancel" aria-label="Cancel color change and close" title="Close">'+icon('x')+'</button></h3>'+choice+'<label>Background color<input type="color" id="color-input67" value="'+esc(colorBaseline80||(state.theme==='dark'?'#202020':'#fafafa'))+'"></label><div class="actions"><button type="button" data-campaign67="color-apply" '+(!colorTarget?'disabled':'')+'>Apply</button><button type="button" data-campaign67="color-reset" '+(!colorTarget?'disabled':'')+'>Theme default</button></div><p id="color-error67" role="alert"></p>';
-  document.body.append(colorPanel);colorPanel.style.zoom=String(1/(Number(getComputedStyle(document.body).zoom)||1));restoreEditor80=SheetColors80.clearEditor(b,colorTarget);
+  (b.closest('dialog[open]')||document.body).append(colorPanel);
+   colorPanel.style.zoom=String(1/(Number(getComputedStyle(document.body).zoom)||1));
+   restoreEditor80=SheetColors80.clearEditor(b,colorTarget);
+   if(typeof colorPanel.showPopover==='function'){
+    colorPanel.setAttribute('popover','manual');
+    colorPanel.showPopover();
+   }
   const update=()=>previewColor80(q('#color-input67').value);q('#color-input67').addEventListener('input',update);q('#color-input67').addEventListener('change',update);
   q('#color-target80')?.addEventListener('change',e=>{if(colorTarget)paintColor80(colorTarget,V40.ensure(current()).colors[colorKey]);colorTarget=SheetColors80.find(e.target.value);colorKey=colorTarget?SheetColors80.key(colorTarget):'';colorBaseline80=colorKey?(V40.ensure(current()).colors[colorKey]||''):null;colorPreview80=null;
    q('#color-title80').textContent=colorTarget?SheetColors80.label(colorTarget):'Main-sheet tracker';for(const el of qa('[data-campaign67="color-apply"],[data-campaign67="color-reset"]',colorPanel))el.disabled=!colorTarget;
@@ -23500,10 +23542,12 @@ const CampaignUI67=(()=>{
    if(!own.length){if(window){const footer=document.createElement('div');footer.className='color-footer67';footer.append(wheel(key,label));el.append(footer);}else{el.classList.add('wheel-card67');el.append(wheel(key,label));}}
    applyColor(el,key);
    // Subscreen sections remain expanded; only main-board cards collapse.
-  }RegisterUI58.schedule();
+  }
+  for(const el of qa('#merged-workspace .mw-section[data-color-key67],#dialog[data-color-key67]'))applyColor(el,el.dataset.colorKey67);
+  RegisterUI58.schedule();
  }finally{decorating=false;}}
  const beforeRender=sheetRender13;sheetRender13=function(...args){for(const el of qa('#sepia-main .campaign-filters67'))el.open?openFilters.add(el.dataset.filterKey67):openFilters.delete(el.dataset.filterKey67);const out=beforeRender(...args);if(!state.characters.length&&sheetTab13==='vault'&&!q('#sheet-slots32')){q('#sepia-main').insertAdjacentHTML('beforeend',shSlots32(current()));RegisterUI58.refresh();RepairUI65.decorate();}decorate();return out;};
- let colorRAF=0;const mo=new MutationObserver(()=>{if(!colorRAF)colorRAF=requestAnimationFrame(()=>{colorRAF=0;decorate();});});mo.observe(q('#modal-root'),{childList:true,subtree:true});
+ let colorRAF=0;const mo=new MutationObserver(()=>{if(!colorRAF)colorRAF=requestAnimationFrame(()=>{colorRAF=0;decorate();});});mo.observe(q('#modal-root'),{childList:true,subtree:true});mo.observe(q('#merged-workspace'),{childList:true,subtree:true});mo.observe(q('#dialog'),{childList:true,subtree:true});
  const bodyObserver=new MutationObserver(()=>{if(!colorRAF)colorRAF=requestAnimationFrame(()=>{colorRAF=0;decorate();});});bodyObserver.observe(document.body,{childList:true});
  function renderQuery(kind,value){searchState.set(searchKey(current(),kind),value.trim().slice(0,300));sheetRender13(false);}
  document.addEventListener('submit',e=>{if(!e.target.matches('.campaign-search67'))return;e.preventDefault();e.stopImmediatePropagation();renderQuery(e.target.dataset.searchKind67,e.target.querySelector('input').value);},true);
@@ -25053,7 +25097,7 @@ function creatorWealthBody104(c){
 }
 
 function creatorShopResults104(c,search,category){
- const rows=D.items.filter(i=>(category==='all'||i.category===category)&&i.name.toLowerCase().includes(search.toLowerCase().trim())),selected=CreatorCommerce104.view(c).shop.item;
+ const rows=D.items.filter(i=>(category==='all'||SepiaMergeMigration.catalogCategory(i)===category)&&i.name.toLowerCase().includes(search.toLowerCase().trim())),selected=CreatorCommerce104.view(c).shop.item;
  return '<span class="creator-shop-count104">'+rows.length+' items</span><div class="creator-shop-list104" data-scroll-key313="shop-catalogue" tabindex="0" role="region" aria-label="Equipment catalogue">'+(rows.length?rows.map(i=>'<button type="button" class="creator-shop-item104'+(i.id===selected?' is-selected313':'')+'" data-context313="catalogue" data-creator-action97="shop-pick104" data-shop-id104="'+esc(i.id)+'" aria-pressed="'+(i.id===selected)+'" title="'+esc(i.name+' · '+SupplyUnits15.priceText(i))+'"><span class="creator-item-name313"><span data-icon-key313="item:'+esc(i.id)+'" data-icon-label313="'+esc(i.name)+'" aria-hidden="true"></span>'+esc(i.name)+'</span><span>'+esc(SupplyUnits15.priceText(i))+'</span></button>').join(''):'<p class="creator-empty313">No equipment matches this search.</p>')+'</div>';
 }
 
@@ -25089,7 +25133,7 @@ function creatorCart313(c){
  }).join(''):'<p class="creator-empty313">Your purchases will appear here.</p>')+'</div>'+creatorCoinSummary104(c)+creatorShopReceipt104(c)+'</section>';
 }
 function creatorShoppingBody104(c){
- const o=CreatorCommerce104.view(c),cats=[['all','All equipment'],...Array.from(new Set(D.items.map(i=>i.category))).map(k=>[k,k[0].toUpperCase()+k.slice(1)])];
+ const o=CreatorCommerce104.view(c),cats=[['all','All equipment'],...Array.from(new Set(D.items.map(SepiaMergeMigration.catalogCategory))).map(k=>[k,k==='weapon'?'Weapons':k[0].toUpperCase()+k.slice(1)])];
  if(!CreatorCommerce104.ready(c))return creatorCoinSummary104(c)+'<p class="creator-error97" role="alert">Record starting wealth before buying equipment.</p>';
  let html=creatorEncumbrance313(c)+'<div class="creator-shopping313"><section class="creator-shop-pane313" aria-labelledby="creator-shop-heading313"><h3 id="creator-shop-heading313"><span data-icon-key313="header:shop" aria-hidden="true"></span>Equipment for sale</h3><div class="creator-shop-filters104">'+creatorInput98('Find equipment','shop-search104',o.shop.search,160)+creatorSelect98('Category','shop-category104',cats,o.shop.category)+'</div><div data-shop-results104>'+creatorShopResults104(c,o.shop.search,o.shop.category)+'</div>'+creatorShopDetails104(c);
  if(c.race==='pixie')html+='<section class="creator-fashion104"><h4>Pixie wardrobe · free</h4><div class="creator-actions97">'+D.pixieFashion.map(name=>creatorButton97(name,'fashion104','data-fashion104="'+esc(name)+'" title="'+esc(c.inventory.some(i=>i.cosmetic&&i.name===name)?'This item is already in your wardrobe.':'Add free cosmetic clothing.')+'" '+(c.inventory.some(i=>i.cosmetic&&i.name===name)?'disabled':''))).join('')+'</div></section>';
@@ -25102,7 +25146,7 @@ function creatorCommerceValues104(host,t,text){
   if(host.querySelector('[data-creator-field97="wealth-amount104"]'))o.amount=text('wealth-amount104',12);
  }else if(t.creator97.step==='shopping'&&CreatorCommerce104.ready(t)){
   o.shop.search=text('shop-search104',160);o.shop.category=text('shop-category104',40);
-  R.assert(o.shop.category==='all'||D.items.some(i=>i.category===o.shop.category),'Choose an equipment category.');
+  R.assert(o.shop.category==='all'||D.items.some(i=>SepiaMergeMigration.catalogCategory(i)===o.shop.category),'Choose an equipment category.');
   if(host.querySelector('[data-creator-field97="shop-quantity104"]'))o.shop.quantity=text('shop-quantity104',16);
   if(host.querySelector('[data-creator-field97="shop-price104"]'))o.shop.price=text('shop-price104',40);
   for(const side of ['give','receive'])for(const k of COM.ORDER)o.exchange[side][k]=text('exchange-'+side+'-'+k+'104',12);
@@ -28258,7 +28302,7 @@ function openLoadoutPreview(id){
 function openCatalog(mode='add'){
  catMode=mode;
  openModal(mode==='purchase'?'Purchase equipment':'Add Item',
- (mode==='purchase'?'<p class="dialog-intro">Choose equipment, set a quantity and pay from carried coins.</p>':'')+'<div class="catalog-tools">'+input('catalog-search',catSearch,'type="search" placeholder="Search all equipment…" data-focus')+'<button type="button" data-action="custom-item">＋ Custom item</button></div><div class="catalog-tabs">'+[['all','All'],['weapon','Weapons'],['armor-shield','Armor & shields'],['gear','Gear'],['containers','Containers'],['transport','Transport'],['spellbook','Spellbooks']].map(([v,l])=>'<button type="button" data-action="catalog-category" data-category="'+v+'" aria-pressed="'+(catCategory===v)+'">'+l+'</button>').join('')+'</div><div class="catalog-results"><table class="catalog-table"><thead><tr><th>Equipment</th><th class="numeric">Price</th><th class="numeric">Weight</th><th><span class="sr-only">Choose</span></th></tr></thead><tbody id="catalog-rows"></tbody></table></div>'+errorBox(),{
+ (mode==='purchase'?'<p class="dialog-intro">Choose equipment, set a quantity and pay from carried coins.</p>':'')+'<div class="catalog-tools">'+input('catalog-search',catSearch,'type="search" placeholder="Search all equipment…" data-focus')+'<button type="button" data-action="custom-item">＋ Custom item</button></div><div class="catalog-tabs">'+[['all','All'],['weapon','Weapons'],['armor-shield','Armor & shields'],['gear','Gear'],['containers','Containers'],['transport','Transport'],['spellbook','Spellbooks']].map(([v,l])=>'<button type="button" data-action="catalog-category" data-category="'+v+'" aria-pressed="'+(catCategory===v)+'">'+l+'</button>').join('')+'</div><div class="catalog-results"><table class="catalog-table" data-no-fit315><thead><tr><th scope="col">Equipment</th><th scope="col" class="numeric">Price</th><th scope="col" class="numeric" aria-label="Quantity already owned">Owned</th><th scope="col" class="numeric">Weight</th><th scope="col"><span class="sr-only">Choose</span></th></tr></thead><tbody id="catalog-rows"></tbody></table></div>'+errorBox(),{
  wide:true,input(e){if(e.target.id==='catalog-search'){catSearch=e.target.value;renderCatalog();}},actions:{'catalog-category':b=>{catCategory=b.dataset.category;renderCatalog();document.querySelectorAll('[data-action="catalog-category"]').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.category===catCategory)));},'custom-item':()=>openItemEditor(null,mode),'choose-catalog':b=>openItemEditor(catalog.find(x=>x.id===b.dataset.id),mode),'choose-package':b=>openPackage(b.dataset.id,mode),'buy-kit':()=>openKit(mode)}
  });renderCatalog();
 }
@@ -28267,15 +28311,43 @@ function catalogPrice(x){
  const ratios={arrows:'¼',quarrels:'⅙','heavy-quarrels':'⅙',torches:'⅙',spikes:'1/12',rations:'5/7','iron-rations':'15/7'};
  return (ratios[x.id]||fmt(x.priceGp,2))+' gp';
 }
+function catalogMatches(item,query){
+ const category=MIG.catalogCategory(item);
+ if(catCategory==='armor-shield'&&!['armor','shield'].includes(category))return false;
+ if(catCategory==='containers'&&(!item.container||category==='weapon'))return false;
+ if(!['all','armor-shield','containers'].includes(catCategory)&&catCategory!==category)return false;
+ const terms=[item.name,item.packageName,CATEGORIES[category],item.container?'container':''];
+ return !query||terms.join(' ').toLowerCase().includes(query);
+}
+const ammoPackages={quiver:{ammoId:'arrows',ammoQty:20},'bolt-case':{ammoId:'quarrels',ammoQty:30}};
+const catalogQuantityFormat=new Intl.NumberFormat(undefined,{maximumFractionDigits:8});
+const catalogSmallQuantityFormat=new Intl.NumberFormat(undefined,{notation:'scientific',maximumFractionDigits:7});
+function catalogOwnedCell(quantity){
+ const formatter=quantity>0&&quantity<0.00000001?catalogSmallQuantityFormat:catalogQuantityFormat;
+ const text=formatter.formatToParts(quantity)
+  .map(({type,value})=>esc(value)+(['group','decimal','exponentSeparator'].includes(type)?'<wbr>':'')).join('');
+ return '<td class="numeric">'+text+'</td>';
+}
+function ownedCatalogPackages(id){
+ const {ammoId,ammoQty}=ammoPackages[id],ammunition=new Map();
+ for(const item of model.state.items){
+  if(item.catalogId===ammoId)ammunition.set(item.location,(ammunition.get(item.location)||0)+item.qty);
+ }
+ return model.state.items.filter(item=>item.catalogId===id&&item.container&&ammunition.get(item.id)>=ammoQty).length;
+}
 function renderCatalog(){
  const q=catSearch.toLowerCase().trim();
- const rows=catalog.filter(x=>!x.legacyOnly&&(!q||(x.name+' '+(x.packageName||'')+' '+(CATEGORIES[x.category]||'')+' '+(x.container?'container':'')).toLowerCase().includes(q))&&(catCategory==='all'||(catCategory==='armor-shield'?['armor','shield'].includes(x.category):catCategory==='containers'?x.container:catCategory===x.category)));
- let h=rows.map(x=>{const qty=x.purchaseQty||1,label=x.packageName||x.name;return '<tr data-catalog-id="'+esc(x.id)+'"><td>'+esc(label)+armorMarkup(x)+(x.container?'<small>Container</small>':x.category==='spellbook'?'<small>Inventory template</small>':x.category==='transport'?'<small>Cargo carrier</small>':'')+'</td><td class="numeric">'+(qty===1?catalogPrice(x):gp(x.priceGp*qty))+'</td><td class="numeric">'+(x.category==='transport'?'—':weight(x.weightCn==null?null:x.weightCn*qty))+'</td><td><button type="button" data-action="choose-catalog" data-id="'+esc(x.id)+'" aria-label="Select '+esc(label)+'">Select</button></td></tr>';}).join('');
+ const owned=new Map();
+ for(const item of model.state.items){
+  if(item.catalogId)owned.set(item.catalogId,(owned.get(item.catalogId)||0)+item.qty);
+ }
+ const rows=catalog.filter(x=>!x.legacyOnly&&catalogMatches(x,q));
+ let h=rows.map(x=>{const qty=x.purchaseQty||1,label=x.packageName||x.name;return '<tr data-catalog-id="'+esc(x.id)+'"><td>'+esc(label)+armorMarkup(x)+(x.container?'<small>Container</small>':x.category==='spellbook'?'<small>Inventory template</small>':x.category==='transport'?'<small>Cargo carrier</small>':'')+'</td><td class="numeric">'+(qty===1?catalogPrice(x):gp(x.priceGp*qty))+'</td>'+catalogOwnedCell(owned.get(x.id)||0)+'<td class="numeric">'+(x.category==='transport'?'—':weight(x.weightCn==null?null:x.weightCn*qty))+'</td><td><button type="button" data-action="choose-catalog" data-id="'+esc(x.id)+'" aria-label="Select '+esc(label)+'"><span class="catalog-select-text">Select</span><svg class="catalog-select-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button></td></tr>';}).join('');
  for(const id of ['quiver','bolt-case']){
   const pack=DB.originalPackages[id];
-  if(['all','gear','containers'].includes(catCategory)&&(!q||pack.name.toLowerCase().includes(q)))h+='<tr data-package-id="'+id+'"><td>'+esc(pack.name)+'</td><td class="numeric">'+gp(pack.cost)+'</td><td class="numeric">'+weight(pack.weight)+'</td><td><button type="button" data-action="choose-package" data-id="'+id+'" aria-label="Select '+esc(pack.name)+'">Select</button></td></tr>';
+  if(catalogMatches(pack,q))h+='<tr data-package-id="'+id+'"><td>'+esc(pack.name)+'</td><td class="numeric">'+gp(pack.cost)+'</td>'+catalogOwnedCell(ownedCatalogPackages(id))+'<td class="numeric">'+weight(pack.weight)+'</td><td><button type="button" data-action="choose-package" data-id="'+id+'" aria-label="Select '+esc(pack.name)+'"><span class="catalog-select-text">Select</span><svg class="catalog-select-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button></td></tr>';
  }
- $('catalog-rows').innerHTML=h||'<tr><td colspan="4">No matching equipment. Use Custom item to record something else.</td></tr>';
+ $('catalog-rows').innerHTML=h||'<tr><td colspan="5">No matching equipment. Use Custom item to record something else.</td></tr>';
 }
 function validateContainerCount(raw,retained=0){
  if(!raw.container)return;
@@ -28321,13 +28393,13 @@ function openItemEditor(source,mode='add',focusEquipped=false){
  field('Weight per item (Wt.)','item-weight',numberInput('item-weight',raw.weightCn==null?'':fmtRaw(raw.weightCn),transport?'readonly':''),transport?'Animal or vehicle body mass is excluded from personal cargo.':'')+
  field('Price / value per item (gp)','item-price',numberInput('item-price',raw.priceGp==null?'':fmtRaw(raw.priceGp)),mode==='purchase'?'Enter the agreed price to purchase.':'')+
  '<div id="item-weapon-field" class="span-two"'+(raw.category==='weapon'?'':' hidden')+'>'+field('Weapon proficiency type','item-weapon-type',select('item-weapon-type','<option value="">Automatic from catalog / name</option>'+SepiaTrainingData.weapons.map(w=>'<option value="'+esc(w.id)+'"'+(raw.weaponType&&SepiaTraining.canonicalId(raw.weaponType)===w.id?' selected':'')+'>'+esc(w.name)+'</option>').join('')))+'</div>'+
- '<div id="item-armor-field" class="span-two"'+(raw.category==='armor'?'':' hidden')+'>'+field('Armor’s own AC','item-armor-ac',input('item-armor-ac',itemArmorAC(raw)==null?'':itemArmorAC(raw),'type="number" min="-100" max="100" step="1"'),'Leave blank to use the catalog value. Enter an agreed AC for custom or magical armor.')+'</div>'+
+ '<div id="item-armor-field" class="span-two"'+(raw.category==='armor'?'':' hidden')+'>'+field('Armor’s own AC','item-armor-ac',input('item-armor-ac',itemArmorAC(raw)==null?'':itemArmorAC(raw),'type="number" min="-100" max="100" step="1"'))+'</div>'+
  (raw.category==='shield'?'<div class="span-two armor-item-ac">Shield · AC −1</div>':'')+
  '<div class="span-two"><label class="check-field"><input id="item-container" type="checkbox"'+(isContainer?' checked':'')+(transport?' disabled':'')+'> '+(transport?'Carries cargo':'This item is a container')+'</label><label class="check-field"><input id="item-equipped" type="checkbox"'+(raw.equipped?' checked':'')+(transport?' disabled':'')+'> Equipped / worn / ready</label></div>'+
  '<div id="item-equipped-position-field" class="span-two"'+(raw.equipped?'':' hidden')+'>'+field('Equipped position','item-equipped-as',input('item-equipped-as',raw.equippedAs||'','maxlength="120" list="equipment-position-options" autocomplete="off"'+(focusEquipped?' data-focus':'')))+'<datalist id="equipment-position-options">'+['Worn','Worn on torso','Worn on head','Worn on back','On belt','Right hand','Left hand','Both hands','Shield arm','Slung over shoulder','Sheathed at belt','Readied'].map(position=>'<option value="'+esc(position)+'"></option>').join('')+'</datalist></div>'+
  '<div id="capacity-field" class="span-two"'+(!isContainer?' hidden':'')+'>'+field('Contents capacity (Wt.)','item-capacity',numberInput('item-capacity',raw.capacityCn==null?'':raw.capacityCn),'Leave blank when capacity is unspecified.')+'</div>'+
  '<div class="span-two">'+field('Notes','item-notes','<textarea id="item-notes" maxlength="8000">'+esc(raw.notes||'')+'</textarea>')+'</div></div>'+
- '<div class="price-total"><span>'+(mode==='purchase'?'Purchase total':'Recorded value')+'</span><strong id="item-total"></strong></div>'+
+ '<div class="price-total"><span>'+(mode==='purchase'?'Purchase total':'Standard Value')+'</span><strong id="item-total"></strong></div>'+
  (raw.weightBasis19?'<p class="catalog-count">Weight reference: '+esc(formatBasis(raw.weightBasis19))+'</p>':'')+errorBox()+'<div class="dialog-actions">'+(editing?'<button type="button" class="danger" data-action="delete-item" data-id="'+esc(raw.id)+'">Delete Item</button>':'<button type="button" data-action="back-catalog">← Catalog</button>')+'<button type="button" data-action="close">Cancel</button><button type="submit" class="primary">'+(editing?'Save changes':mode==='purchase'?'Continue to payment':'Add Item')+'</button></div></form>',{
  submit(e){
   if(e.target.id!=='item-form')return;
@@ -28405,10 +28477,10 @@ function validatePackageCount(qty){
 }
 function addPackageItems(raw){
  validatePackageCount(raw.qty);
- const holder=catalog.find(x=>x.id===raw.packageId),ammoId=raw.packageId==='quiver'?'arrows':'quarrels';
- const ammo=catalog.find(x=>x.id===ammoId),count=ammoId==='arrows'?20:30;
+ const {ammoId,ammoQty}=ammoPackages[raw.packageId];
+ const holder=catalog.find(x=>x.id===raw.packageId),ammo=catalog.find(x=>x.id===ammoId);
  const ids=addInventoryItems({...holder,name:holder.name.replace(/\s*\(empty\)/i,''),qty:raw.qty,location:raw.location});
- for(const id of ids)model.addItem({...ammo,id:undefined,qty:count,location:id});
+ for(const id of ids)model.addItem({...ammo,id:undefined,qty:ammoQty,location:id});
 }
 function openPackage(id,mode='add',previous={}){
  const pack=DB.originalPackages[id];
@@ -28925,7 +28997,12 @@ window.SepiaInventory={getState:()=>model.snapshot(),catalog:()=>catalog.map(x=>
  function layout(root,state){
   for(const header of root.querySelectorAll('.mw-section-header,.mw-group-header')){
    const tools=header.querySelector(':scope>.mw-section-tools,:scope>.mw-group-tools');
-   if(tools){const more=document.createElement('details');more.className='more310';const summary=document.createElement('summary');summary.textContent='⋯';summary.setAttribute('aria-label','Layout and rename controls');tools.before(more);more.append(summary,tools);}
+   if(tools){
+     const more=document.createElement('details');more.className='more310';
+     const summary=document.createElement('summary');
+     summary.textContent='⇅';summary.setAttribute('aria-label','Reorganize');
+     tools.before(more);more.append(summary,tools);
+    }
   }
   root.querySelectorAll('.mw-collapse').forEach(b=>b.textContent=b.getAttribute('aria-expanded')==='true'?'▾':'▸');root.querySelectorAll('.tab-content310').forEach(el=>{const group=el.closest('[data-group-id]')?.dataset.groupId;if(group!=='log'&&group!=='treasure-deeds')el.classList.remove('tab-content310','tab-hidden310');});
   root.querySelector('[data-group-id="stats"]')?.classList.toggle('statistics-default310',sameGroup(state.groups.find(g=>g.id==='stats'),statsIds));
@@ -29235,7 +29312,7 @@ window.SepiaInventory={getState:()=>model.snapshot(),catalog:()=>catalog.map(x=>
 .sepia-icon313 svg,.sepia-icon313 img{display:block;width:100%;height:100%;object-fit:contain}.sepia-icon313.is-pixel313 svg,.sepia-icon313.is-pixel313 img{image-rendering:pixelated}
 .sepia-icon313[data-coin313=gp]{color:#ddb950}.sepia-icon313[data-coin313=pp]{color:#d3dbef}.sepia-icon313[data-coin313=ep]{color:#cfc18d}.sepia-icon313[data-coin313=sp]{color:#bfc9d7}.sepia-icon313[data-coin313=cp]{color:#c88554}
 body[data-icons313=off] .sepia-icon313{display:none!important}
-#icons-dialog313{box-sizing:border-box;width:min(600px,calc(100vw - 24px));max-height:88dvh;overflow:auto;padding:22px;border:1px solid var(--line);border-radius:14px;background:var(--panel);color:var(--ink);font:16px/1.45 var(--ui,system-ui);box-shadow:0 20px 80px #0009}
+#icons-dialog313{zoom:calc(1 / var(--ui-scale58,1));box-sizing:border-box;width:min(600px,calc(100vw - 24px));max-height:88dvh;overflow:auto;padding:22px;border:1px solid var(--line);border-radius:14px;background:var(--panel);color:var(--ink);font:16px/1.45 var(--ui,system-ui);box-shadow:0 20px 80px #0009}
 #icons-dialog313::backdrop{background:#0009}#icons-dialog313 *{box-sizing:border-box}#icons-dialog313 h2{font:700 1.35em/1.2 var(--ui,system-ui);color:var(--gold);margin:0 0 16px;text-transform:none}
 #icons-dialog313 header{display:flex;align-items:center;justify-content:space-between;gap:10px}#icons-dialog313 label{display:block;margin:12px 0 6px;font-weight:600}#icons-dialog313 select,#icons-dialog313 input[type=search]{width:100%;padding:8px;border:1px solid var(--line);background:var(--panel2,var(--bg));color:var(--ink);font:inherit;min-width:0}#icons-dialog313 button{font:inherit;color:var(--ink);border:1px solid var(--line);border-radius:5px;background:var(--panel2,var(--bg));padding:7px 12px;cursor:pointer}#icons-dialog313 button:disabled{opacity:.5;cursor:not-allowed}
 #icons-dialog313 input[type=checkbox]{width:16px;height:16px;accent-color:var(--gold)}#icons-dialog313 p{margin:8px 0;color:var(--muted);font-size:.9em}#icons-dialog313 .icon-check313{display:flex;gap:8px;align-items:center;font-weight:400}#icons-preview313{display:flex;gap:14px;align-items:center;min-height:65px;background:var(--panel2,var(--bg));border:1px solid var(--line);border-radius:8px;padding:12px;margin:14px 0}#icons-preview313 .sepia-icon313{width:36px;height:36px;margin:0;flex-basis:36px}#icons-preview313 small{display:block;color:var(--muted)}.icons-actions313{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.icons-footer313{display:flex;justify-content:flex-end;gap:8px;margin-top:22px;border-top:1px solid var(--line);padding-top:14px}#icons-status313{min-height:1.5em;color:var(--gold)!important}#icons-error313{color:var(--danger)!important}.icon-target-help313{font-size:.82em!important}
@@ -29295,6 +29372,7 @@ const paths={
  folder:'M2 5h8l2 3h10v13H2V5Zm0 5h20',
  map:'M2 4l7-2 6 2 7-2v18l-7 2-6-2-7 2V4Zm7-2v18m6-16v18',
  heart:'M12 21 3 12C-3 3 7-2 12 5c5-7 15-2 9 7l-9 9Z',
+ pulse:'M2 12h5l2-5 3 11 3-14 2 8h5',
  chart:'M3 2v20h19M7 18v-5m5 5V5m5 13V9',
  check:'M3 12l6 7L22 4',
  plus:'M12 3v18M3 12h18',
@@ -29346,6 +29424,7 @@ const pixels={
  folder:['11110000','12211111','12222221','12222221','12222221','12222221','11111111','00000000'],
  map:['11100110','12211221','12211221','12211221','12211221','12211221','12211221','01100110'],
  heart:['01100110','12211221','12222221','12222221','01222210','00122100','00011000','00000000'],
+ pulse:['00000000','00000000','00000100','00100110','11110111','00011000','00001000','00000000'],
  chart:['10000000','10011000','10011000','10011011','11111011','11111011','11111011','11111111'],
  check:['00000001','00000011','00000110','10001100','11011000','01110000','00100000','00000000'],
  plus:['00011000','00011000','00011000','11111111','11111111','00011000','00011000','00011000'],
@@ -29369,7 +29448,7 @@ function semantic(key,label=''){
  const name=String(lookup?.name||label||id).toLowerCase(),category=lookup?.category||((kind==='category')?id:'');
  if(kind==='coin')return {shape:'coin',fallback:'coin:'+id,coin:id};
  if(kind==='header'||kind==='option'){
-  const map={inventory:'bag',equipment:'bag',cart:'cart',shop:'chest',stats:'chart',statistics:'chart',attributes:'chart',character:'person',identity:'person',appearance:'person',skills:'map',magic:'magic',psionics:'brain','equipment-search':'search',languages:'scroll',log:'book',history:'history','roll-history':'rollHistory',retainers:'person',wealth:'coin',purse:'coin','treasure-deeds':'gem',treasure:'chest','hit-points':'heart',hp:'heart',encumbrance:'bag',settings:'settings',theme:'magic',icons:'gem',display:'settings',roll:'dice',reroll:'dice',add:'plus',purchase:'cart',edit:'edit',remove:'trash',check:'check',folder:'folder'};
+  const map={inventory:'bag',equipment:'bag',cart:'cart',shop:'chest',stats:'chart',statistics:'chart',attributes:'chart',character:'person',identity:'person',appearance:'person',skills:'map',magic:'magic',psionics:'brain','equipment-search':'search',languages:'scroll',log:'book',history:'history','roll-history':'rollHistory',retainers:'person',wealth:'coin',purse:'coin','treasure-deeds':'gem',treasure:'chest','hit-points':'heart',hp:'heart',conditions:'pulse',encumbrance:'bag',settings:'settings',theme:'magic',icons:'gem',display:'settings',roll:'dice',reroll:'dice',add:'plus',purchase:'cart',edit:'edit',remove:'trash',check:'check',folder:'folder'};
   return {shape:map[id]||(paths[id]?id:null)||(/spell|illusion/.test(id)?'magic':/style|weapon|combat|attack/.test(id)?'sword':/save|finish|confirm|apply/.test(id)?'check':/roll|random/.test(id)?'dice':/journal|note|book|background/.test(id)?'book':/date|calendar|quest|place/.test(id)?'map':'gem'),fallback:key};
  }
  let shape='bag';if(/arrow|quarrel|bolt|spear|javelin|pike|lance|pole/.test(name))shape='spear';else if(/bow|sling/.test(name))shape='bow';else if(/axe/.test(name))shape='axe';else if(/hammer|mace|club|morning|flail/.test(name))shape='hammer';else if(category==='weapon'||/sword|dagger|knife/.test(name))shape='sword';else if(category==='armor'||/mail|armor|armour|helmet/.test(name))shape='armor';else if(category==='shield')shape='shield';else if(category==='spellbook'||/spellbook|book/.test(name))shape='book';else if(/scroll|paper|parchment/.test(name))shape='scroll';else if(/potion|oil|water|flask|wine|bottle/.test(name))shape='potion';else if(/rations|food|bread/.test(name))shape='food';else if(/torch|candle|lantern/.test(name))shape='torch';else if(/rope|chain|cord/.test(name))shape='rope';else if(/cart|wagon|vehicle|boat|raft|ship/.test(name))shape='cart';else if(category==='transport'||/horse|mule|donkey|pony/.test(name))shape='horse';else if(/gem|jewel|ring/.test(name))shape='gem';else if(/chest|coffer/.test(name))shape='chest';
@@ -29412,13 +29491,13 @@ function decorateFolders(){
 const symbolControls='button,a,summary,label,[role="button"],[role="tab"]';
 function symbolLabel(owner){
  const label=owner.querySelector(':scope > .sr-only')?.textContent||owner.getAttribute('aria-label')||owner.getAttribute('title')||owner.textContent;
- return label.trim().replace(/^[×✕☼☾⚙⋯…▴▾▸▿←→−+↑↓⠿]\s*/u,'')||label.trim()||'Control';
+ return label.trim().replace(/^[×✕☼☾⚙⋯…▴▾▸▿←→−+↑↓⇅⠿]\s*/u,'')||label.trim()||'Control';
 }
 function nativeSymbol(owner){
  if(!owner||owner.closest('#icons-dialog313,#context-menu313'))return null;
  const mark=owner.querySelector(':scope > svg:not(.native-icon-covered313),:scope > .native-symbol-original313,:scope > [aria-hidden="true"]:not(.sepia-icon313) > svg');
  const symbol=mark&&mark.parentElement!==owner?mark.parentElement:mark;
- const glyph=symbol?null:[...owner.childNodes].find(node=>node.nodeType===3&&/^\s*[×✕☼☾⚙⋯…▴▾▸▿←→−+↑↓⠿](?:\s|$)/u.test(node.data));
+ const glyph=symbol?null:[...owner.childNodes].find(node=>node.nodeType===3&&/^\s*[×✕☼☾⚙⋯…▴▾▸▿←→−+↑↓⇅⠿](?:\s|$)/u.test(node.data));
  if(!symbol&&!glyph)return null;
  const label=symbolLabel(owner),scope=owner.ownerDocument===document?'sepia:':'psionics:';
  const action=owner.dataset.action||owner.dataset.act||owner.dataset.creatorAction97;
@@ -29485,7 +29564,7 @@ function decorate(){
 function schedule(){if(!scheduled){scheduled=true;requestAnimationFrame(decorate);}}
 const dlg=document.createElement('dialog');dlg.id='icons-dialog313';dlg.setAttribute('aria-labelledby','icons-title313');dlg.innerHTML='<header><h2 id="icons-title313">Icons</h2><button type="button" id="icons-close313" aria-label="Close icons">×</button></header><label for="icons-style313">Built-in icon style</label><select id="icons-style313"><option value="standard">Standard line icons</option><option value="pixel">Pixel sprites</option></select><label class="icon-check313"><input id="icons-enabled313" type="checkbox"> Show icons throughout the app</label><label for="icons-search313">Custom icon for</label><input id="icons-search313" type="search" placeholder="Find an item, coin, category or control…"><select id="icons-target313" aria-label="Symbol target"></select><label for="icons-shape313">Symbol</label><select id="icons-shape313"></select><p class="icon-target-help313">An item replacement applies to that item. A category replacement covers items without their own custom icon.</p><div id="icons-preview313"></div><div class="icons-actions313"><button type="button" id="icons-upload313">Upload custom icon</button><button type="button" id="icons-remove313">Use built-in icon</button></div><input type="file" id="icons-file313" accept="image/png,image/jpeg,image/webp" hidden><p>PNG, JPEG or WebP · maximum 2 MB. Icons stay in this browser. Choose Pixel sprites for crisp, square artwork.</p><p id="icons-status313" role="status"></p><p id="icons-error313" role="alert" hidden></p><footer class="icons-footer313"><button type="button" id="icons-done313">Done</button></footer>';document.body.append(dlg);
 const shapeChooser=$('icons-shape313');
-const names={rollHistory:'Die and open book',gem:'Gem',brain:'Brain',search:'Magnifying glass',magic:'Spark',dice:'Die',bag:'Bag'};
+const names={rollHistory:'Die and open book',gem:'Gem',brain:'Brain',pulse:'Pulse monitor',search:'Magnifying glass',magic:'Spark',dice:'Die',bag:'Bag'};
 shapeChooser.innerHTML='<option value="">Default symbol</option>'+Object.keys(paths).map(shape=>'<option value="'+shape+'">'+esc(names[shape]||shape[0].toUpperCase()+shape.slice(1).replaceAll('-',' '))+'</option>').join('');
 let iconOpener=null,targetKey='category:weapon';
 shapeChooser.addEventListener('change',()=>{
@@ -29801,7 +29880,7 @@ window.SepiaIcons313={open:openIcons,decorate,icon:markup,settings:()=>copy(pref
 
 </script>
 <script id="sepia-textfit-runtime316">
-/* Keep the readable font floor and fit single-line native controls. */
+/* Fit complete words in layout slots and fit single-line native controls. */
 (function(){
  'use strict';
  const nativeTags=new Set(['INPUT','SELECT','TEXTAREA']);
@@ -29983,7 +30062,7 @@ window.SepiaIcons313={open:openIcons,decorate,icon:markup,settings:()=>copy(pref
   // Doing so made fully fitting text overflow at the readable font floor.
   return Math.max(0,width);
  }
- function describeText(el){
+ function describeText(el,wordsOnly=false){
   const members=new Map(),lines=[{text:0,fixed:0}],scale=scaleFor(el);
   const addMember=node=>{if(!members.has(node)){const cs=copyStyle(style(node));members.set(node,cs);preferred.set(node,cs);}return members.get(node);};
   addMember(el);
@@ -29994,7 +30073,11 @@ window.SepiaIcons313={open:openIcons,decorate,icon:markup,settings:()=>copy(pref
     let value=node.data.replace(/[\t\r\n\f ]+/g,' ');
     if(previousSpace)value=value.replace(/^ /,'');
     previousSpace=value.endsWith(' ');
-    if(value)lines[lines.length-1].text+=measureText(value,addMember(node.parentElement))*scaleFor(node.parentElement)/scale;
+    if(value){
+     const line=lines[lines.length-1],cs=addMember(node.parentElement),factor=scaleFor(node.parentElement)/scale;
+     if(wordsOnly)for(const word of value.match(/\S+/g)||[])line.text=Math.max(line.text,measureText(word,cs)*factor);
+     else line.text+=measureText(value,cs)*factor;
+    }
     return;
    }
    if(node.nodeType!==1)return;
@@ -30029,10 +30112,10 @@ window.SepiaIcons313={open:openIcons,decorate,icon:markup,settings:()=>copy(pref
   }
   return {members,lines};
  }
- function applySize(el,description,ratio){
+ function applySize(el,description,ratio,minimum=minimumFont){
   for(const [member,cs] of description.members){
    const base=number(cs.fontSize)||16;
-   const target=Math.max(minimumFont(member),base*ratio),memberRatio=target/base;
+   const target=Math.max(minimum(member),base*ratio),memberRatio=target/base;
    set(member,'font-size',target+'px');
    // Fixed tracking would otherwise consume the entire slot for a long label.
    if(number(cs.letterSpacing))set(member,'letter-spacing',(number(cs.letterSpacing)*memberRatio)+'px');
@@ -30086,8 +30169,25 @@ window.SepiaIcons313={open:openIcons,decorate,icon:markup,settings:()=>copy(pref
   const width=range.getBoundingClientRect().width/scaleFor(el);range.detach?.();return width;
  }
  function fitOne(el){
-  if(!nativeControl(el)||el.tagName==='TEXTAREA'){
-   return {element:el,available:el.clientWidth,ratio:1,preferred:number(style(el).fontSize),minimum:minimumFont(el),overflow:false};
+  const native=nativeControl(el),baseSize=number(style(el).fontSize)||16,minimum=minimumFont(el);
+  if(el.tagName==='TEXTAREA'){
+   return {element:el,available:el.clientWidth,ratio:1,preferred:baseSize,minimum,overflow:false};
+  }
+  if(!native){
+   const slot=el.clientWidth;
+   // Most words already fit. Measure individual words only when text exceeds its slot.
+   if(slot&&el.scrollWidth<=slot+overflowTolerance){
+    return {element:el,available:slot,ratio:1,preferred:baseSize,minimum,overflow:false};
+   }
+   const available=availableWidth(el);
+   if(!available||renderedWidth(el)<=available+overflowTolerance){
+    return {element:el,available,ratio:1,preferred:baseSize,minimum,overflow:false};
+   }
+   const description=describeText(el,true);
+   let ratio=1;
+   for(const line of description.lines)if(line.text>0)ratio=Math.min(ratio,Math.max(1,available-line.fixed)/line.text);
+   if(ratio<1)applySize(el,description,ratio,()=>1);
+   return {element:el,available,ratio,preferred:baseSize,minimum:1,overflow:false};
   }
   const description=describeText(el),available=availableWidth(el);
   let ratio=1;
@@ -30274,7 +30374,8 @@ html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia
   scrollbar-gutter:auto!important;
   white-space:normal!important;
   word-break:normal!important;
-  overflow-wrap:anywhere!important;
+  overflow-wrap:normal!important;
+  hyphens:none!important;
   text-overflow:clip!important;
 }
 
@@ -30311,10 +30412,10 @@ html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia
   width:100%;max-width:100%;min-width:0;
 }
 html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 :is(.inventory-table,.compact-table310,.retainer-inventory-table36,.encumbrance-bands27) :is(th,td) {
-  white-space:normal!important;overflow-wrap:anywhere!important;
+  white-space:normal!important;overflow-wrap:normal!important;hyphens:none!important;
 }
 html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 :is(#main,#merged-workspace,#modal-root,#dialog,#theme-dialog312,#icons-dialog313,#header-menu) :is(p,li,dd,dt,summary,.notice) {
-  white-space:normal!important;overflow-wrap:anywhere!important;
+  white-space:normal!important;overflow-wrap:normal!important;hyphens:none!important;
 }
 html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 :is(#main,#merged-workspace,#modal-root,#dialog) pre {
   white-space:pre-wrap!important;overflow-wrap:anywhere!important;
@@ -30443,7 +30544,7 @@ html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia
   max-width:100%!important;
   box-sizing:border-box;
 }
-html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #merged-workspace :is(.core-session316,.core-advancement316,.core-dossier316,.core-health316) {
+html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #merged-workspace :is(.core-session316,.core-advancement316,.core-dossier316,.core-vitals316) {
   display:grid;
   grid-template-columns:repeat(2,minmax(0,1fr));
   gap:var(--core-gap316);
@@ -30533,9 +30634,18 @@ html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia
   white-space:nowrap;
 }
 html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #merged-workspace .core-stats316 .attack-table310 :is(th,td) {
-  font-size:max(16px,calc(16px * var(--text-scale58,1)))!important;
-  padding:8px 7px!important;
+  font-size:calc(14px * var(--text-scale58,1))!important;
+  padding:7px 2px!important;
   text-align:center!important;
+}
+html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #merged-workspace .attack-table310 {
+  table-layout:fixed!important;width:100%!important;min-width:0!important;
+}
+html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #merged-workspace .attack-table310 :is(th,td):first-child {
+  width:3.4em;text-align:left!important;
+}
+html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #merged-workspace .attack-table310 .attack-column320 {
+  min-width:0!important;width:100%!important;padding-inline:0!important;font-size:inherit!important;
 }
 html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #merged-workspace .core-stats316 .attack-table310 :is(th,td):first-child {text-align:left!important}
 html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #merged-workspace .core-stats316 .modifier-list310 {font-size:inherit!important}
@@ -30546,7 +30656,8 @@ html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia
   flex-wrap:wrap;
   justify-content:flex-end;
   align-items:center;
-  align-self:end!important;
+  align-self:center!important;
+  justify-self:end;
   gap:8px;
   width:auto!important;
   max-width:100%!important;
@@ -30752,7 +30863,7 @@ html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia
   html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 .core-load-values316 strong {text-align:left;font-size:max(22px,calc(22px * var(--text-scale58,1)))!important}
 }
 @container(max-width:400px) {
-  html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #merged-workspace .core-health316 {grid-template-columns:minmax(0,1fr)}
+  html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #merged-workspace .core-vitals316 {grid-template-columns:minmax(0,1fr)}
   html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #merged-workspace .core-stats316 .scores310 {grid-template-columns:repeat(3,minmax(0,1fr));row-gap:12px!important}
   html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #merged-workspace .core-character316 .ledger-row310 {grid-template-columns:minmax(0,1fr)!important;gap:4px!important}
   html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #merged-workspace .core-character316 .ledger-row310>span:last-child {text-align:left!important}
@@ -31068,21 +31179,22 @@ html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia
  function stats(group,active){
   if(!group)return;
   const body=group.querySelector(':scope>.mw-group-body');if(!body)return;
-  const already=group.classList.contains('core-stats316')&&body.querySelector(':scope>.core-session316')&&!body.querySelector(':scope>.mw-section:not(.core-history316)');
+  const already=group.classList.contains('core-stats316')&&body.querySelector(':scope>.core-vitals316')&&!body.querySelector(':scope>.mw-section');
   if(active&&already)return;
   flatten(group);group.classList.toggle('core-stats316',active);
   if(!active)return;
   const map=sections(group);if(STATS.some(id=>!map.has(id))){group.classList.remove('core-stats316');return;}
-  const session=element('core-session316'),checks=element('core-checks316'),combat=element('core-combat316'),health=element('core-health316');
+  const vitals=element('core-vitals316'),history=map.get('history');
+  history.classList.add('core-history316');
+  append(vitals,map.get('hp'),history);
+  const session=element('core-session316'),checks=element('core-checks316'),combat=element('core-combat316');
   append(checks,map.get('attributes'),map.get('saves'));
-  append(health,map.get('hp'),map.get('conditions'));
-  append(combat,health,map.get('attack-matrix'));
+  append(combat,map.get('conditions'),map.get('attack-matrix'));
   append(session,checks,combat);
   const advancement=element('core-advancement316'),support=element('core-support316');
   append(support,map.get('worship'),map.get('armor'));
   append(advancement,map.get('xp'),support);
-  const history=map.get('history');history.classList.add('core-history316');
-  append(body,history,session,advancement);
+  append(body,vitals,session,advancement);
  }
  function character(group,active){
   if(!group)return;
@@ -32111,6 +32223,46 @@ html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia
 </script>
 
 <style id="sepia-scroll320">
+html:root body.sepia-ornate302.sepia-ledger310.register58 #dialog #dialog-content .catalog-table {
+ table-layout:auto;
+}
+html:root body.sepia-ornate302.sepia-ledger310.register58 #dialog #dialog-content .catalog-table th:nth-child(n) {
+ width:auto;
+}
+html:root body.sepia-ornate302.sepia-ledger310.register58 #dialog #dialog-content .catalog-table :is(th,td) {
+ padding:5px 4px;
+ font-size:clamp(10px,2.6vw,.88em)!important;
+ line-height:1.25;
+ overflow-wrap:normal;
+ word-break:normal;
+}
+html:root body.sepia-ornate302.sepia-ledger310.register58 #dialog #dialog-content .catalog-table td:first-child {
+ width:100%;
+}
+html:root body.sepia-ornate302.sepia-ledger310.register58 #dialog #dialog-content .catalog-table button {
+ width:auto;
+ min-width:0;
+ padding-inline:4px;
+ font-size:inherit!important;
+ white-space:nowrap;
+}
+html:root body.sepia-ornate302.sepia-ledger310.register58 #dialog #dialog-content .catalog-select-arrow {
+ display:none;
+}
+@media(max-width:450px){
+ html:root body.sepia-ornate302.sepia-ledger310.register58 #dialog #dialog-content .catalog-table :is(th,td) {
+  padding-inline:1px;
+ }
+ html:root body.sepia-ornate302.sepia-ledger310.register58 #dialog #dialog-content .catalog-table button {
+  padding-inline:2px;
+ }
+ html:root body.sepia-ornate302.sepia-ledger310.register58 #dialog #dialog-content .catalog-select-text {
+  display:none;
+ }
+ html:root body.sepia-ornate302.sepia-ledger310.register58 #dialog #dialog-content .catalog-select-arrow {
+  display:block;width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;
+ }
+}
 /* The catalogue uses the available dialog height, rather than another viewport height inside it. */
 html:root body.sepia-ornate302.sepia-ledger310.register58 dialog#dialog[open]:has(#dialog-content > .catalog-results) {
   display:flex!important;
@@ -32510,5 +32662,148 @@ html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia
 }
 </style>
 
+<style id="sepia-window-actions324">
+[data-command-source324],.color-footer67:has(>[data-command-source324]),
+:is(.section-actions310,.merged-section-actions,.training-heading):has(>[data-command-source324]):not(:has(>:not([data-command-source324]))) {display:none!important}
+.more310>summary,.window-commands324>summary{cursor:pointer;list-style:none;text-align:center}
+.window-commands324>summary::-webkit-details-marker{display:none}
+.window-commands324{position:relative;flex:none;margin:0 0 0 auto}
+.window-commands324>summary{min-width:30px;font-size:1.25em;line-height:1.3}
+.window-commands324>.command-panel324{position:absolute;z-index:75;inset-inline-end:0;top:100%;background:var(--panel);border:1px solid var(--line);padding:5px;box-shadow:0 8px 18px #0008}
+:is(.command-panel324,.mw-section-tools,.mw-group-tools)>.window-options324{display:grid;gap:3px;grid-column:1/-1;width:100%;min-width:0}
+html:root body.register58 .command-panel324,
+html:root body.register58 #merged-workspace .more310[open]:has(.window-options324)>:is(.mw-section-tools,.mw-group-tools){
+ width:max-content!important;min-width:min(11em,calc(100vw / var(--ui-scale58,1) - 28px))!important;
+ max-width:min(18em,calc(100vw / var(--ui-scale58,1) - 28px))!important;
+}
+html:root body.sepia-ornate302.sepia-ledger310.register58 #merged-workspace .more310[open]:has(.window-options324)>:is(.mw-section-tools,.mw-group-tools){
+ display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px!important;
+}
+html:root body.sepia-ornate302.sepia-ledger310.register58 #merged-workspace .more310[open]:has(.window-options324) select{grid-column:1/-1;min-width:0!important;width:100%;max-width:100%!important}
+html:root body.sepia-ornate302.sepia-ledger310.register58 #merged-workspace .more310[open] .window-options324 button,
+html:root body.register58 .command-panel324>.window-options324 button{
+ font-size:.9em!important;min-width:0!important;min-height:32px!important;line-height:1.3!important;
+ width:100%;padding:5px 8px!important;text-align:start!important;white-space:normal!important;overflow-wrap:normal!important;
+}
+html:root body.register58 .window-options324 button:hover{background:var(--panel2)!important}
+html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #merged-workspace .mw-section.colored-tracker40,
+html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #merged-workspace .mw-section.colored-tracker40>:is(.mw-section-header,.mw-section-body),
+html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #modal-root .modal.colored-tracker40,
+html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #dialog.colored-tracker40{background:var(--panel)!important}
+</style>
+<script id="sepia-window-actions324-runtime">
+(function(){
+ 'use strict';
+ const workspace=document.getElementById('merged-workspace'),modalRoot=document.getElementById('modal-root');
+ const nativeDialog=document.getElementById('dialog');
+ const owners='.mw-section,#modal-root .modal,#dialog,.live-display64';
+ const records=new WeakMap();
+ let frame=0;
+ function collect(owner){
+  return [...owner.querySelectorAll('button:not([type="submit"]),a[href],details>summary')].filter(node=>{
+   if(node.closest(owners)!==owner||node.closest('.more310,.window-commands324,.item-menu')||node.closest('[hidden]:not(.mw-section-body):not(.mw-group-body)'))return false;
+   if(node.matches('.color-wheel67,[data-campaign67="color"]'))return true;
+   const text=node.textContent.trim(),name=node.getAttribute('aria-label')||'';
+   return /^Manage\b/i.test(text)||/^Manage\b/i.test(name)||/\bDetails(?:\s*(?:&|and)\s+sources)?$/i.test(text)||
+     /\bdetails$/i.test(name)||node.matches('.section-actions310 [data-sheet-kind13="saves"],.section-actions310 [data-action="combat-adjustments"]');
+  }).map(node=>{
+   const color=node.matches('.color-wheel67,[data-campaign67="color"]');
+   const text=node.getAttribute('aria-label')||node.textContent.trim();
+   const label=color?'Change color':node.matches('.section-actions310 [data-sheet-kind13="saves"]')?'Saving throw details':
+    node.matches('.section-actions310 [data-action="combat-adjustments"]')?'Attack details':text;
+   return {node,color,label,disabled:node.matches(':disabled,[aria-disabled="true"]')};
+  });
+ }
+ function same(a,b){
+  return a.length===b.length&&a.every((entry,i)=>entry.node===b[i].node&&entry.label===b[i].label&&entry.disabled===b[i].disabled);
+ }
+ function button(label){
+  const control=document.createElement('button');control.type='button';control.textContent=label;return control;
+ }
+ function mount(owner){
+  const section=owner.matches('.mw-section');
+  const header=owner.querySelector(section?':scope>.mw-section-header':':scope>.folio48-tools,:scope>.dialog-heading,:scope>.live-display-head64');
+  if(!header)return;
+  const sources=collect(owner);
+  const existing=records.get(owner);
+  if(existing?.header===header&&same(existing.sources,sources))return;
+  for(const entry of existing?.sources||[])if(!sources.some(source=>source.node===entry.node))entry.node.removeAttribute('data-command-source324');
+  existing?.list?.remove();
+  if(!section)existing?.menu?.remove();
+  const menu=section?header.querySelector(':scope>.more310'):document.createElement('details');
+  if(!menu)return;
+  const summary=section?menu.querySelector('summary'):document.createElement('summary');
+  if(!sources.length){
+   if(owner===nativeDialog){
+    owner.dataset.colorKey67='';
+   }
+   if(section){summary.textContent='⇅';summary.setAttribute('aria-label','Reorganize');}
+   records.set(owner,{header,sources});
+   return;
+  }
+  if(!section){
+   menu.className='window-commands324';
+   menu.append(summary);
+   const close=header.querySelector('.modal-exit78,[data-action="close"]');
+   header.insertBefore(menu,close?.parentElement===header?close:null);
+  }
+  if(summary.textContent!=='⋯')summary.textContent='⋯';
+  summary.setAttribute('aria-label','Window options');
+  const panel=section?menu.querySelector(':scope>.mw-section-tools'):document.createElement('div');
+  if(!section){panel.className='command-panel324';menu.append(panel);}
+  const list=document.createElement('div');list.className='window-options324';
+  panel.prepend(list);
+  function select(control,run){
+   control.addEventListener('click',()=>{
+    menu.open=false;summary.focus({preventScroll:true});run();
+   });
+   list.append(control);
+  }
+  let hasColor=false;
+  if(owner===nativeDialog){
+   const title=header.querySelector('#dialog-title')?.textContent.trim()||'Inventory';
+   owner.dataset.colorKey67='window:inventory:'+title.toLowerCase().replace(/[^a-z0-9]+/g,'-').slice(0,120);
+  }
+  for(const source of sources){
+   source.node.setAttribute('data-command-source324','');
+   if(source.color&&hasColor)continue;
+   hasColor||=source.color;
+   const control=button(source.label);control.disabled=source.disabled;
+   select(control,()=>source.node.click());
+  }
+  if(!hasColor){
+   if(section)owner.dataset.colorKey67='workspace:'+owner.dataset.sectionId;
+   const color=button('Change color');
+   select(color,()=>{
+    // Keep the menu focus while sending the existing color command from this window.
+    const source=button('Change color');
+    source.dataset.campaign67='color';source.hidden=true;source.setAttribute('data-command-source324','');
+    owner.append(source);source.click();source.remove();
+   });
+  }
+  records.set(owner,{header,menu,list,sources});
+ }
+ function render(){
+  frame=0;
+  for(const owner of document.querySelectorAll(owners))mount(owner);
+ }
+ function schedule(){if(!frame)frame=requestAnimationFrame(render);}
+ const observer=new MutationObserver(entries=>{
+  if(entries.some(entry=>!entry.target.parentElement?.closest('.window-options324,.window-commands324')&&!entry.target.closest?.('.window-options324,.window-commands324')))schedule();
+ });
+ for(const root of [workspace,modalRoot,nativeDialog]){
+  if(root)observer.observe(root,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:['hidden','disabled','aria-disabled']});
+ }
+ document.addEventListener('pointerdown',event=>{
+  for(const menu of document.querySelectorAll('.more310[open],.window-commands324[open]'))if(!menu.contains(event.target))menu.open=false;
+ },true);
+ document.addEventListener('keydown',event=>{
+  if(event.key!=='Escape')return;
+  const menu=event.target.closest?.('.more310[open],.window-commands324[open]');
+  if(menu){event.preventDefault();event.stopImmediatePropagation();menu.open=false;menu.querySelector('summary').focus({preventScroll:true});}
+ },true);
+ schedule();
+})();
+</script>
 </body>
 </html>
