@@ -4190,20 +4190,23 @@ html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia
 
 </style>
 <style id="sepia-units315">
-/* A whole, readable unit group: it moves to the next toolbar row as needed. */
-html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 .app-header .weight-control315 {
- display:inline-flex!important;align-items:center!important;gap:8px!important;flex:0 0 auto!important;
- width:auto!important;min-width:max-content!important;max-width:none!important;margin:0!important;padding:0!important;
- opacity:1!important;white-space:nowrap!important;color:var(--ink)!important;
- font-size:max(14px,calc(14px * var(--text-scale58,1)))!important;line-height:1.3!important;
+/* Let the unit choices wrap below their label in a narrow More menu. */
+html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #header-menu .weight-control315 {
+ display:flex!important;align-items:center!important;justify-content:space-between;flex-wrap:wrap;gap:6px 8px!important;
+ width:100%!important;min-width:0!important;margin:0!important;padding:5px 9px!important;
+ color:var(--ink)!important;font:inherit!important;line-height:1.3!important;
 }
-html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 .app-header .weight-control315 .weight-caption315 {
- font:inherit!important;font-weight:500!important;letter-spacing:normal!important;text-transform:none!important;opacity:1!important;
+html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #header-menu .weight-caption315 {
+ display:inline-flex;align-items:center;gap:.65em;font:inherit!important;letter-spacing:normal!important;text-transform:none!important;
 }
-html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 .app-header .weight-choices315 {
+html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #header-menu .weight-caption315>svg {
+ width:1.1em;height:1.1em;flex:none;fill:none;stroke:var(--control-accent313,var(--moon-accent,var(--ink)));
+ stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;
+}
+html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #header-menu .weight-choices315 {
  display:inline-flex!important;align-items:stretch;gap:0!important;flex:none;border:1px solid var(--moon-silver,var(--line));border-radius:4px;overflow:visible;
 }
-html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 .app-header .weight-choices315>button {
+html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #header-menu .weight-choices315>button {
  font:inherit!important;font-size:max(14px,calc(14px * var(--text-scale58,1)))!important;font-weight:400!important;
  display:inline-flex!important;align-items:center!important;justify-content:center!important;flex:0 0 auto!important;
  width:auto!important;min-width:38px!important;max-width:none!important;min-height:34px!important;height:auto!important;padding:6px 9px!important;
@@ -4211,12 +4214,12 @@ html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia
  white-space:nowrap!important;letter-spacing:normal!important;text-transform:none!important;line-height:1.2!important;
  color:var(--ink)!important;background:transparent!important;opacity:1!important;overflow:visible!important;text-overflow:clip!important;
 }
-html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 .app-header .weight-choices315>button:first-child {border-left:0!important;}
-html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 .app-header .weight-choices315>button[aria-pressed="true"] {background:var(--theme-highlight312,var(--panel))!important;color:var(--moon-accent,var(--gold))!important;font-weight:600!important;}
-html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 .app-header .weight-choices315>button:focus-visible {outline:2px solid var(--moon-accent,var(--gold))!important;outline-offset:3px!important;z-index:1;}
-html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 .app-header .weight-control315>#weight-unit[hidden] {display:none!important;}
+html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #header-menu .weight-choices315>button:first-child {border-left:0!important;}
+html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #header-menu .weight-choices315>button[aria-pressed="true"] {background:var(--theme-highlight312,var(--panel))!important;color:var(--moon-accent,var(--gold))!important;font-weight:600!important;}
+html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #header-menu .weight-choices315>button:focus-visible {outline:2px solid var(--moon-accent,var(--gold))!important;outline-offset:3px!important;z-index:1;}
+html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #header-menu .weight-control315>#weight-unit[hidden] {display:none!important;}
 @media (pointer:coarse) {
- html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 .app-header .weight-choices315>button {min-width:44px!important;min-height:44px!important;}
+ html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #header-menu .weight-choices315>button {min-width:44px!important;min-height:44px!important;}
 }
 
 </style>
@@ -4229,11 +4232,11 @@ html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia
  </a>
  <label class="name-field"><input id="character-name" autocomplete="off" maxlength="100" aria-label="Character name" placeholder="Name"></label>
  <div class="header-tools"><button type="button" id="theme-button312" aria-haspopup="dialog" aria-controls="theme-dialog312" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18h1.1c1.6 0 2.2-1.8 1.2-2.8-.7-.9-.1-2.2 1-2.2H18a4 4 0 0 0 4-4c0-5-4.6-9-10-9Z"/><circle cx="7.3" cy="8.8" r="1"/><circle cx="11.8" cy="6.7" r="1"/><circle cx="16.5" cy="8.5" r="1"/><circle cx="6.7" cy="13.3" r="1"/></svg><span>Theme</span></button><button type="button" data-act="new">Character Creator</button><button type="button" data-act="s13-entry" data-sheet-kind13="switch">Characters</button><button type="button" data-act="s13-entry" data-sheet-kind13="vault-menu">Vault / Accounts</button>
-  <div class="unit-control weight-control315" role="group" aria-label="Weight display units" data-no-fit315><span class="weight-caption315">Weight</span><div class="weight-choices315"><button type="button" id="weight-cn315" data-weight-unit315="cn" aria-pressed="true" aria-label="Display weights in weight units">Wt.</button><button type="button" id="weight-lb315" data-weight-unit315="lb" aria-pressed="false" aria-label="Display weights in pounds">lb</button><button type="button" id="weight-kg315" data-weight-unit315="kg" aria-pressed="false" aria-label="Display weights in kilograms">kg</button></div><select id="weight-unit" aria-label="Weight display" hidden aria-hidden="true" tabindex="-1"><option value="cn">Wt.</option><option value="lb">lb</option><option value="kg">kg</option></select></div>
   <button type="button" data-action="discord">Discord export</button>
   <details class="header-menu" id="header-menu">
    <summary aria-label="More options" title="More options">⋯</summary>
    <div class="header-menu-panel">
+   <div class="unit-control weight-control315" role="group" aria-label="Weight display units" data-no-fit315><span class="weight-caption315"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v17M8 20h8M4 7h16M6 7l-3 7h6L6 7Zm12 0-3 7h6l-3-7ZM3 14a3 3 0 0 0 6 0m6 0a3 3 0 0 0 6 0"/></svg>Weight</span><div class="weight-choices315"><button type="button" id="weight-cn315" data-weight-unit315="cn" aria-pressed="true" aria-label="Display weights in weight units">Wt.</button><button type="button" id="weight-lb315" data-weight-unit315="lb" aria-pressed="false" aria-label="Display weights in pounds">lb</button><button type="button" id="weight-kg315" data-weight-unit315="kg" aria-pressed="false" aria-label="Display weights in kilograms">kg</button></div><select id="weight-unit" aria-label="Weight display" hidden aria-hidden="true" tabindex="-1"><option value="cn">Wt.</option><option value="lb">lb</option><option value="kg">kg</option></select></div>
     <div class="more-creation-commands" role="group" aria-labelledby="more-creation-label">
      <span id="more-creation-label">Create a sheet</span>
      <button type="button" data-act="create-kind43" data-kind43="npc" data-more-command322 aria-haspopup="dialog">NPC</button>
@@ -4265,7 +4268,8 @@ html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia
 <div id="modal-root"></div>
 <!-- The inert tracker document keeps Sepia and its portable exports self-contained. -->
 <style id="sepia-psionics-embed-style">
-#merged-workspace [data-section-id="psionics-tracker"]{grid-column:1 / -1;min-width:0;}
+#merged-workspace [data-group-id="psionics"]>.mw-group-body>.mw-empty{display:none;}
+#merged-workspace [data-group-id="psionics"]>.mw-group-body>.sepia-psionics-frame{grid-column:1 / -1;}
 .sepia-psionics-frame{display:block;width:100%;min-width:0;border:0;background:var(--panel);
  /* The tracker has its own responsive viewport. */
  zoom:calc(1 / var(--ui-scale58,1));
@@ -28742,7 +28746,6 @@ window.SepiaInventory={getState:()=>model.snapshot(),catalog:()=>catalog.map(x=>
   return '<div class="ledger-toolbar310">'+panel('Manage '+kind,manager)+'<input type="search" placeholder="Find '+kind+'…" aria-label="Find '+kind+'" data-filter310="'+kind+'"></div><div class="table-scroll310"><table class="compact-table310" data-ledger-table310="'+kind+'"><thead><tr><th>'+esc(kind[0].toUpperCase()+kind.slice(1))+'</th>'+fields.map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'+arr.filter(x=>!x.deleted).map(x=>{const a=kind==='people'?x.relationship:kind==='places'?x.kind:kind==='factions'?x.reputation:x.status;let b=kind==='places'?x.region:x.location;if(kind==='quests'&&x.placeId)try{b=R.WORKSPACE32.placePath(c(),x.placeId)}catch(_){}return '<tr><td>'+panel(x[titleKey]||x.name||'Unnamed',editor,x.id)+'<p class="note-preview310">'+esc(text(x.notes||x.description||''))+'</p></td><td>'+esc(a||'—')+'</td><td>'+esc(b||'—')+'</td></tr>'}).join('')+'</tbody></table></div>'+(!arr.length?empty('No '+kind+' recorded.'):'');}
  const statsIds=['attributes','saves','armor','hp','conditions','attack-matrix','history','xp','worship'];
  const magicIds=['known-spells','spellbooks','prepared-spells','turning','illusions','other-abilities'];
- const psionicsHost=document.createElement('div');
  let psionicsFrame,emptyPsionics;
  const psionicsBridge={
   activeCharacter(){
@@ -28766,7 +28769,7 @@ window.SepiaInventory={getState:()=>model.snapshot(),catalog:()=>catalog.map(x=>
    emptyVault.after(emptyPsionics);
   }
   if(emptyPsionics)emptyPsionics.hidden=hasCharacter;
-  const host=hasCharacter?psionicsHost:emptyPsionics;
+  const host=hasCharacter?document.getElementById('merged-workspace-group-psionics'):emptyPsionics;
   if(!psionicsFrame){
    const frame=document.createElement('iframe');
    frame.className='sepia-psionics-frame';
@@ -28786,12 +28789,10 @@ window.SepiaInventory={getState:()=>model.snapshot(),catalog:()=>catalog.map(x=>
    psionicsFrame=frame;
   }
   if(psionicsFrame.parentElement!==host){
-   if(host.moveBefore&&host.isConnected&&psionicsFrame.isConnected)host.moveBefore(psionicsFrame,null);
-   else host.append(psionicsFrame);
+   const before=hasCharacter?host.firstChild:null;
+   if(host.moveBefore&&host.isConnected&&psionicsFrame.isConnected)host.moveBefore(psionicsFrame,before);
+   else host.insertBefore(psionicsFrame,before);
   }
- }
- function psionicsTrackerRecord(){
-  return {id:'psionics-tracker',title:'Psionics tracker',group:'Psionics',node:psionicsHost};
  }
  function records(){const orig=originalRecords(),by=new Map(orig.map(r=>[r.id,r])),out=[];
   const add=(id,title,group,html)=>out.push({id,title,group,html});
@@ -28806,7 +28807,6 @@ window.SepiaInventory={getState:()=>model.snapshot(),catalog:()=>catalog.map(x=>
   reuse('background','Background','Character');
   reuse('skills','Exploration Skills','Skills');add('languages','Languages','Skills',languages());reuse('class-abilities','Class Abilities','Skills');reuse('senses','Senses','Skills');add('proficiencies','Weapon Proficiencies','Skills',proficiency());add('fighting-style','Fighting Style','Skills',fightingStyle());
   add('known-spells','Known Spells','Magic',known());add('spellbooks','Spellbooks','Magic',books());add('prepared-spells','Prepared Spells & Slots','Magic',prepared());add('turning','Turning Undead','Magic',turning());reuse('illusions','Disbelief & Control of Illusions','Magic');reuse('other-abilities','Other Abilities','Magic');
-  out.push(psionicsTrackerRecord());
   out.push({id:'purse',title:'Purse',group:'Treasure & Deeds',node:savedNodes.purse});add('deeds','Deeds','Treasure & Deeds',deeds());add('treasure','Treasure','Treasure & Deeds',treasure());
   add('experience-log','Experience','Log',experience());add('calendar','Calendar','Log',calendar());add('quests','Quests','Log',recordList('quests'));add('journal','Journal','Log',journal());add('factions','Factions','Log',recordList('factions'));add('places','Places','Log',recordList('places'));add('people','People','Log',recordList('people'));
   for(const id of ['retainers','hirelings','loyalty','applicants'])reuse(id,null,'Retainers');return out;
@@ -29920,7 +29920,7 @@ window.SepiaIcons313={open:openIcons,decorate,icon:markup,settings:()=>copy(pref
   const button=document.createElement('button');button.type='button';button.id='header-roll-history315';button.dataset.act='s13-entry';button.dataset.sheetKind13='history';
   const icon=document.createElement('span');icon.dataset.iconKey313='option:roll-history';icon.dataset.iconLabel313='Roll history';icon.setAttribute('aria-hidden','true');
   const label=document.createElement('span');label.textContent='Roll history';button.append(icon,label);
-  tools.insertBefore(button,tools.querySelector('.unit-control')||tools.querySelector('#header-menu'));
+  tools.insertBefore(button,tools.querySelector(':scope > #header-menu'));
  }
  const more=tools.querySelector('#header-menu>summary');
  if(more){more.textContent='More';more.setAttribute('aria-label','More options');}
