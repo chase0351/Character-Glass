@@ -11163,6 +11163,77 @@ for(const type of ['pointerdown','pointerup','mousedown','mouseup','click','dblc
 },{capture:true,passive:false});
 
 </script>
+<script id="sepia-intelligent-items">
+const SepiaDiceExpression = (() => {
+  function parse(text) {
+    const match = /^(\d{1,3})d(\d{1,4})([+-]\d{1,5})?$/i.exec(text);
+    if (!match) throw Error('Use NdS or NdS+M, for example 2d6+1.');
+    const count = Number(match[1]), sides = Number(match[2]), modifier = Number(match[3] || 0);
+    if (count < 1 || count > 200) throw Error('Use 1–200 dice.');
+    if (sides < 2 || sides > 10000) throw Error('Invalid die.');
+    return {count, sides, modifier};
+  }
+  return {parse};
+})();
+const SepiaIntelligentItems = (() => {
+  const maxPowers = 50;
+  const maxName = 200;
+  const maxDescription = 8000;
+  function integer(value, label) {
+    if (value == null) return undefined;
+    if (!Number.isSafeInteger(value) || value < 0) throw Error(label + ' must be a nonnegative whole number.');
+    return value;
+  }
+  function string(value, label, max) {
+    if (value == null) return '';
+    if (typeof value !== 'string' || value.length > max) throw Error(label + ' must be text up to ' + max + ' characters.');
+    return value;
+  }
+  function normalize(raw) {
+    if (raw == null) return undefined;
+    if (typeof raw !== 'object' || Array.isArray(raw)) throw Error('Invalid intelligent item information.');
+    const intelligence = integer(raw.intelligence, 'Item Intelligence');
+    const ego = integer(raw.ego, 'Item Ego');
+    const sourcePowers = raw.powers ?? [];
+    if (!Array.isArray(sourcePowers) || sourcePowers.length > maxPowers) throw Error('An intelligent item can track up to ' + maxPowers + ' powers.');
+    const ids = new Set();
+    const powers = sourcePowers.map(power => {
+      if (!power || typeof power !== 'object' || Array.isArray(power)) throw Error('Invalid item power.');
+      const id = string(power.id, 'Power ID', 120).trim();
+      const name = string(power.name, 'Power name', maxName).trim();
+      if (!id || ids.has(id)) throw Error('Missing or repeated item power ID.');
+      if (!name) throw Error('Enter a name for each power.');
+      ids.add(id);
+      const description = string(power.description, 'Power description', maxDescription);
+      const diceExpression = string(power.diceExpression, 'Power dice expression', 20).trim();
+      const usesMaximum = integer(power.usesMaximum, name + ' maximum uses');
+      const usesRemaining = integer(power.usesRemaining, name + ' remaining uses');
+      if (diceExpression) SepiaDiceExpression.parse(diceExpression);
+      if (usesRemaining !== undefined && usesMaximum !== undefined && usesRemaining > usesMaximum) throw Error(name + ' remaining uses cannot exceed maximum uses.');
+      return {
+        id, name,
+        ...(description.trim() ? {description} : {}),
+        ...(diceExpression ? {diceExpression} : {}),
+        ...(usesMaximum === undefined ? {} : {usesMaximum}),
+        ...(usesRemaining === undefined ? {} : {usesRemaining}),
+      };
+    });
+    if (intelligence === undefined && ego === undefined && !powers.length) return undefined;
+    return {
+      ...(intelligence === undefined ? {} : {intelligence}),
+      ...(ego === undefined ? {} : {ego}),
+      ...(powers.length ? {powers} : {}),
+    };
+  }
+  function apply(item, raw) {
+    const data = normalize(raw);
+    if (data) item.intelligentItem = data;
+    else delete item.intelligentItem;
+    return item;
+  }
+  return {normalize, apply, maxPowers, maxName, maxDescription};
+})();
+</script>
 <script>/* Loss-preserving Sepia 2.9.89 / Inventory 1.6.11 bridge. No persistence or UI side effects. */
 (function(root){
 'use strict';
@@ -11218,7 +11289,7 @@ function fromSepia(character,Core,options={}){
  for(const l of originalLocations.filter(l=>l.containerItem51)){assert(itemMap.has(l.containerItem51),'Container location refers to a missing item.');locationMap.set(l.id,itemMap.get(l.containerItem51));}
  const locate=(id,fallback)=>{if(id){assert(locationMap.has(id),'Missing storage location: '+id);return locationMap.get(id);}return locationMap.get(fallback)||'stored';};
  raw.locations=Object.entries(maps.locations).map(([id,l])=>({id,name:l.name||'Storage',carried:l.carrier==='character',capacityCn:nullable(l.capacity)}));
- raw.items=(c.inventory||[]).map(i=>{const id=itemMap.get(i.id),container=originalLocations.find(l=>l.containerItem51===i.id),slots=Object.entries(c.equipped||{}).filter(([,v])=>v===i.id).map(([k])=>k);maps.items[id]={original:copy(i),container:container?copy(container):null,slots};return {id,catalogId:i.catalogId||'',name:i.name,category:i.category||'custom',weaponType:i.weaponType||'',ac:nullable(i.ac??(i.category==='armor'?i.type:null)),qty:Number(i.qty??1),weightCn:nullable(i.weight),priceGp:nullable(i.cost),location:locate(i.placeId,i.category==='transport'?'transport':i.carried===false?'stored':'body'),container:!!container,capacityCn:nullable(container?.capacity),equipped:slots.length>0||!!i.equipped,equippedAs:i.equippedAs||slots.join(', '),notes:i.notes||''};});
+ raw.items=(c.inventory||[]).map(i=>{const id=itemMap.get(i.id),container=originalLocations.find(l=>l.containerItem51===i.id),slots=Object.entries(c.equipped||{}).filter(([,v])=>v===i.id).map(([k])=>k);maps.items[id]={original:copy(i),container:container?copy(container):null,slots};return SepiaIntelligentItems.apply({id,catalogId:i.catalogId||'',name:i.name,category:i.category||'custom',weaponType:i.weaponType||'',ac:nullable(i.ac??(i.category==='armor'?i.type:null)),qty:Number(i.qty??1),weightCn:nullable(i.weight),priceGp:nullable(i.cost),location:locate(i.placeId,i.category==='transport'?'transport':i.carried===false?'stored':'body'),container:!!container,capacityCn:nullable(container?.capacity),equipped:slots.length>0||!!i.equipped,equippedAs:i.equippedAs||slots.join(', '),notes:i.notes||''},i.intelligentItem);});
  // Mount cargo roots stay intact, with a linked transport row for Inventory controls.
  for(const animal of g.animals||[]){
   let mount=raw.items.find(i=>maps.items[i.id]?.original.id===animal.sourceItem);
@@ -11271,7 +11342,7 @@ function toSepia(character,ledger,options={}){
 
  for(const i of ledger.items.filter(i=>i.container&&i.category!=='transport'))locations.push({...copy(same?maps.items[i.id]?.container||{}:{}),id:loc(i.id),name:i.name,containerItem51:itemId.get(i.id),parentPlace51:loc(i.location),capacity:i.capacityCn??null,carrier:'stored'});
  const carried=id=>{const seen=new Set();while(!ledger.locations.some(l=>l.id===id)){assert(!seen.has(id),'Container cycle.');seen.add(id);const parent=ledger.items.find(i=>i.id===id&&i.container);assert(parent,'Missing parent container.');id=parent.location;}return !!ledger.locations.find(l=>l.id===id).carried;};
- c.inventory=ledger.items.filter(i=>!maps.books[i.id]&&!maps.animals?.[i.id]?.synthetic).map(i=>({...copy((same?maps.items[i.id]?.original:null)||(options.catalog||[]).find(x=>x.id===i.catalogId)||{}),id:itemId.get(i.id),catalogId:i.catalogId||'custom',name:i.name,category:i.category,weaponType:i.weaponType,ac:i.ac??null,qty:i.qty,weight:i.weightCn??null,sepiaWeightUnknown:i.weightCn==null,cost:i.priceGp??null,placeId:loc(i.location),carried:carried(i.location)&&i.category!=='transport',container51:i.category==='transport'?false:!!i.container,equipped:!!i.equipped,equippedAs:i.equippedAs||'',notes:i.notes||'',unitVersion15:1}));
+ c.inventory=ledger.items.filter(i=>!maps.books[i.id]&&!maps.animals?.[i.id]?.synthetic).map(i=>SepiaIntelligentItems.apply({...copy((same?maps.items[i.id]?.original:null)||(options.catalog||[]).find(x=>x.id===i.catalogId)||{}),id:itemId.get(i.id),catalogId:i.catalogId||'custom',name:i.name,category:i.category,weaponType:i.weaponType,ac:i.ac??null,qty:i.qty,weight:i.weightCn??null,sepiaWeightUnknown:i.weightCn==null,cost:i.priceGp??null,placeId:loc(i.location),carried:carried(i.location)&&i.category!=='transport',container51:i.category==='transport'?false:!!i.container,equipped:!!i.equipped,equippedAs:i.equippedAs||'',notes:i.notes||'',unitVersion15:1},i.intelligentItem));
  c.equipped=Object.fromEntries(Object.keys(c.equipped||{weapon:'',armor:'',shield:''}).map(k=>[k,'']));
  for(const i of ledger.items.filter(i=>i.equipped&&!maps.books[i.id])){let slots=same?maps.items[i.id]?.slots||[]:[];if(!slots.length&&['weapon','armor','shield'].includes(i.category))slots=[i.category];for(const slot of slots)c.equipped[slot]=itemId.get(i.id);}
  cargo.locations=locations;
@@ -15562,7 +15633,7 @@ function safeParse(text){assert(typeof text==='string'&&text.length<=15000000,'B
 function mergeShape(base,input){if(!input||typeof input!=='object'||Array.isArray(input))return base;for(const k of Object.keys(base)){if(!(k in input))continue;const a=base[k],b=input[k];if(a&&typeof a==='object'&&!Array.isArray(a)){base[k]=mergeShape(a,b);}else if(Array.isArray(a)){if(Array.isArray(b))base[k]=copy(b).slice(0,1000);}else if(a===null){base[k]=nullable(b);}else if(typeof b===typeof a)base[k]=b;}return base;}
 function migrate(v){const c=fresh();c.id=typeof v.id==='string'?v.id:uid();for(const k of ['name','player','race','class','deity','location','gameDate','notes','background','languages','abilityMethod','created','updated'])if(typeof v[k]==='string')c[k]=v[k];c.allegiance=v.alignment==='Neutrality'?'Neutral':v.alignment||'Law';c.morality=['Good','Evil'].includes(v.ethos)?v.ethos:'Neutral';for(const [k] of ABILITIES)c.abilities[k]=nullable(v.abilities?.[k]);const raw=nullable(v.hp?.[v.class]);c.hpMax=raw===null?null:v.hpMode==='manual'?raw:Math.max(1,Math.min(6,Math.max(1,raw))+conMod(c.abilities.con))+(v.class==='fighter'?1:0);c.hpCurrent=nullable(v.currentHP?.[v.class])??c.hpMax;c.xp=n(v.xp?.[v.class]);c.coins={...c.coins,...v.coins};c.inventory=(v.inventory||[]).map(i=>({...copy(i),id:i.uid||uid(),catalogId:i.id||'',qty:n(i.qty,1),refund:n(i.cost),ac:i.category==='armor'?n(i.type):null}));c.equipped={...c.equipped,...v.equipped};c.mechanics.unarmoredAC=n(v.unarmoredAC,9);c.mechanics.acOverride=nullable(v.acOverride);c.mechanics.missileExtra=n(v.missileExtra);c.relaxed=!!v.relaxed;c.magic.known=(v.known||[]).map(name=>({id:uid(),name,level:1,notes:''}));if(v.prepared){const spell=c.magic.known.find(x=>x.name===v.prepared);if(spell)c.magic.prepared=[{id:uid(),spellId:spell.id,name:spell.name,level:1,spent:!!v.spellSpent}];}c.magic.notes=v.spellNotes||'';c.magic.turningEnabled=v.turningEnabled!==false;c.notes+=(c.notes?'\n\n':'')+'Imported from Lantern v1: review campaign alignment, AC and class profile. No Life Point was charged.';c.log=Array.isArray(v.log)?v.log.map(x=>({at:x.at||x.time||'',text:String(x.text||x.detail||x.label||'Imported entry')})):[];
  for(const k of ['fighter','mage','cleric']){const hp=nullable(v.hp?.[k]);c.hpTracks[k]={max:hp===null?null:v.hpMode==='manual'?hp:Math.max(1,hp+conMod(c.abilities.con))+(k==='fighter'?1:0),current:nullable(v.currentHP?.[k])};c.xpTracks[k]=n(v.xp?.[k]);}return c;}
-function normalizeCharacterBase(v){assert(v&&typeof v==='object','Invalid character.');const c=v.version===2?mergeShape(fresh(),v):migrate(v);if(v.version===2){if(v.combat?.attack&&typeof v.combat.attack==='object')c.combat.attack={total:clamp(v.combat.attack.total,1,10000),remaining:clamp(v.combat.attack.remaining,0,10000),startedRound:clamp(v.combat.attack.startedRound,1,100000),startedSegment:clamp(v.combat.attack.startedSegment,1,10)};if(v.hpTracks&&typeof v.hpTracks==='object')c.hpTracks=copy(v.hpTracks);if(v.xpTracks&&typeof v.xpTracks==='object')c.xpTracks=copy(v.xpTracks);}c.id=String(c.id).slice(0,100);for(const id of [c.class,c.race])assert(/^[a-zA-Z0-9_-]{1,80}$/.test(id)&&!['constructor','prototype','__proto__'].includes(id),'Invalid character class or race ID.');c.level=Math.round(clamp(c.level,1,100));c.xp=Math.floor(clamp(c.xp,0,1e12));for(const [k]of ABILITIES)c.abilities[k]=c.abilities[k]===null?null:clamp(c.abilities[k],1,30);for(const k of Object.keys(goldValue))c.coins[k]=Math.floor(clamp(c.coins[k],0,1e9));c.hpMax=c.hpMax===null?null:clamp(c.hpMax,0,1e6);c.hpCurrent=c.hpCurrent===null?null:clamp(c.hpCurrent,-1000,1e6);c.expert.feats=c.expert.feats.filter(x=>x&&typeof x.name==='string');c.expert.pool=c.expert.pool.filter(x=>typeof x==='string');c.summoner.creatures=c.summoner.creatures.filter(x=>x&&typeof x.name==='string').map(x=>({...x,id:String(x.id||uid()),hd:clamp(x.hd,0.01,9999),cost:nullable(x.cost)===null?null:clamp(x.cost,0,1e9),remaining:nullable(x.remaining),status:['active','form','stored'].includes(x.status)?x.status:'stored'}));c.inventory=c.inventory.filter(x=>x&&typeof x.name==='string').map(x=>({...x,id:String(x.id||uid()),qty:clamp(x.qty,1,x.unitVersion15===1?1e11:1e6),weight:nullable(x.weight)===null?null:clamp(x.weight,0,1e9),refund:clamp(x.refund,0,1e9)}));const named=a=>a.filter(x=>x&&typeof x==='object'&&typeof x.name==='string');
+function normalizeCharacterBase(v){assert(v&&typeof v==='object','Invalid character.');const c=v.version===2?mergeShape(fresh(),v):migrate(v);if(v.version===2){if(v.combat?.attack&&typeof v.combat.attack==='object')c.combat.attack={total:clamp(v.combat.attack.total,1,10000),remaining:clamp(v.combat.attack.remaining,0,10000),startedRound:clamp(v.combat.attack.startedRound,1,100000),startedSegment:clamp(v.combat.attack.startedSegment,1,10)};if(v.hpTracks&&typeof v.hpTracks==='object')c.hpTracks=copy(v.hpTracks);if(v.xpTracks&&typeof v.xpTracks==='object')c.xpTracks=copy(v.xpTracks);}c.id=String(c.id).slice(0,100);for(const id of [c.class,c.race])assert(/^[a-zA-Z0-9_-]{1,80}$/.test(id)&&!['constructor','prototype','__proto__'].includes(id),'Invalid character class or race ID.');c.level=Math.round(clamp(c.level,1,100));c.xp=Math.floor(clamp(c.xp,0,1e12));for(const [k]of ABILITIES)c.abilities[k]=c.abilities[k]===null?null:clamp(c.abilities[k],1,30);for(const k of Object.keys(goldValue))c.coins[k]=Math.floor(clamp(c.coins[k],0,1e9));c.hpMax=c.hpMax===null?null:clamp(c.hpMax,0,1e6);c.hpCurrent=c.hpCurrent===null?null:clamp(c.hpCurrent,-1000,1e6);c.expert.feats=c.expert.feats.filter(x=>x&&typeof x.name==='string');c.expert.pool=c.expert.pool.filter(x=>typeof x==='string');c.summoner.creatures=c.summoner.creatures.filter(x=>x&&typeof x.name==='string').map(x=>({...x,id:String(x.id||uid()),hd:clamp(x.hd,0.01,9999),cost:nullable(x.cost)===null?null:clamp(x.cost,0,1e9),remaining:nullable(x.remaining),status:['active','form','stored'].includes(x.status)?x.status:'stored'}));c.inventory=c.inventory.filter(x=>x&&typeof x.name==='string').map(x=>SepiaIntelligentItems.apply({...x,id:String(x.id||uid()),qty:clamp(x.qty,1,x.unitVersion15===1?1e11:1e6),weight:nullable(x.weight)===null?null:clamp(x.weight,0,1e9),refund:clamp(x.refund,0,1e9)},x.intelligentItem));const named=a=>a.filter(x=>x&&typeof x==='object'&&typeof x.name==='string');
  c.psi.disciplines=named(c.psi.disciplines).map(x=>({...x,id:String(x.id||uid()),cost:nullable(x.cost),pool:['attack','defense'].includes(x.pool)?x.pool:'attack',mastery:String(x.mastery||''),notes:String(x.notes||'')}));for(const x of c.psi.disciplines)assert(x.cost===null||x.cost>=0,'Negative imported psionic cost rejected.');
  c.magic.known=named(c.magic.known).map(x=>({...x,id:String(x.id||uid()),level:Math.round(clamp(x.level,1,9))}));c.magic.prepared=named(c.magic.prepared).map(x=>({...x,id:String(x.id||uid()),level:Math.round(clamp(x.level,1,9)),spent:x.spent===true}));
  c.skills=named(c.skills).map(x=>({...x,id:String(x.id||uid()),target:nullable(x.target)===null?null:clamp(x.target,-100000,100000),notes:String(x.notes||'')}));
@@ -15777,6 +15848,7 @@ const ReadableTransfer16=(()=>{
  Object.assign(labels,{workspace32:'Tracker workspace',quests:'Quests',deletedQuests:'Deleted quests',deletions:'Deleted or cleared entries',illusionOverride:'Illusion tracker visibility',bookAway:'Entrusted spellbooks',bookMissing:'Removed physical spellbooks',parentId32:'Parent place identifier',giverId:'Quest giver identifier',placeId:'Location identifier',objectives:'Objectives',deadline:'Deadline',custody32:'Last equipment handoff',fromSheet:'Previous carrier identifier',fromName:'Previous carrier name',fromPlace:'Previous location identifier',bookLink32:'Physical spellbook ownership',ownerSheet:'Spellbook owner identifier',spellKey:'Known spell identifier',ownerId32:'Original character identifier'});
  Object.assign(labels,{henchmanAllowance33:'Henchman allowance notice',allowance:'Normal henchman allowance',overBy:'Henchmen above allowance'});
  Object.assign(labels,{startingHistory37:'Starting spell corrections',before37:'Before correction',after37:'After correction',removedSpellNames37:'Archived spell names',keptSpellIds37:'Retained learned spell identifiers',keptExisting37:'Previously learned spell retained',method37:'Starting spell procedure',rolledAt37:'Starting spell roll time',restoredAt37:'Correction restored at'});
+ Object.assign(labels,{intelligentItem:'Intelligent item',diceExpression:'Power dice expression',usesMaximum:'Maximum power uses',usesRemaining:'Remaining power uses'});
  const reverse=Object.fromEntries(Object.entries(labels).map(([k,v])=>[v,k]));reverse['Thief and exploration skills']='skills';reverse['Purse location']='pursePlace';
  function keyLabel(key){return labels[key]||'“'+String(key).replace(/”/g,'””')+'”';}
  function readKey(label){if(Object.hasOwn(reverse,label))return reverse[label];if(label.startsWith('“')&&label.endsWith('”'))return label.slice(1,-1).replace(/””/g,'”');throw Error('Unknown field “'+label+'”. Keep the exported field labels; edit their values instead.');}
@@ -18368,7 +18440,7 @@ case 'attack-start':R.beginAttack(c);break;
 case 'attack-end':c.combat.attack=null;break;
 case 'fists':c.combat.speed=1;c.combat.reach=0;R.log(c,'Bare fists: SF 1, contact reach. Armed defender first, +4 to hit and +4 damage.');break;
 case 'die':{const sides=R.n(button.dataset.sides);last='d'+sides+' = '+R.die(sides);R.log(c,last);toast(last);break;}
-case 'expression':{const exp=val('dice-expression'),match=exp.match(/^(\d{1,3})d(\d{1,4})([+-]\d{1,5})?$/i);R.assert(match,'Use NdS or NdS+M, for example 2d6+1.');const rolls=R.dice(Number(match[1]),Number(match[2])),mod=Number(match[3]||0);last=exp+': ['+rolls.join(', ')+'] '+sign(mod)+' = '+(rolls.reduce((a,b)=>a+b,0)+mod);R.log(c,last);toast(last);break;}
+case 'expression':{const exp=val('dice-expression'),{count,sides,modifier:mod}=SepiaDiceExpression.parse(exp),rolls=R.dice(count,sides);last=exp+': ['+rolls.join(', ')+'] '+sign(mod)+' = '+(rolls.reduce((a,b)=>a+b,0)+mod);R.log(c,last);toast(last);break;}
 case 'session-start':R.startSession(c,val('session-id'));break;
 case 'xp-award':{R.assert($('#xp-approved')?.checked,'Confirm DM approval and treasure disposition.');const type=val('xp-type'),v=numval('xp-value'),count=numval('xp-count',1);R.assert(v!==null&&v>=0&&count>=1,'Enter valid award values.');const base=type==='monster'?100*v*count:v;const result=R.award(c,state,base,val('xp-reason')||type);toast(`Kept ${result.retained} XP; ${result.lost} lost to cap${result.leveled?'; advanced one level':''}.`);break;}
 case 'split':{const out=R.splitXP(numval('split-total',0),numval('split-pcs',1),numval('split-hench',0),numval('split-hire',0),val('split-mode'));$('#split-result').innerHTML=notice('Each PC: '+num(out.pc)+' base XP; each classed henchman: '+num(out.hench)+'; each ordinary hireling: '+num(out.ordinary)+'. Not awarded.');return;}
@@ -26330,7 +26402,7 @@ persist();render();
     if (container && qty !== 1) fail('Each container must be recorded separately with a quantity of 1.');
     const name = text(raw.name, 'Item name', 240).trim();
     if (!name) fail('An item needs a name.');
-    return {
+    return SepiaIntelligentItems.apply({
       id: idText(raw.id, 'Item ID'),
       catalogId: text(raw.catalogId, 'Catalogue ID', 200),
       name,
@@ -26349,7 +26421,7 @@ persist();render();
       equipped: !!raw.equipped,
       equippedAs: text(raw.equippedAs, 'Equipped position', 120).trim(),
       notes: text(raw.notes, 'Item notes', 8000)
-    };
+    }, raw.intelligentItem);
   };
   const normalizeLocation = raw => {
     if (!isObject(raw)) fail('Each carrying location must be an object.');
@@ -26610,6 +26682,7 @@ persist();render();
       assertContainerDepth(this.state.items.map(x => x.id === id ? next : x), this.state.locations);
       assertTransportPlacement(this.state.items.map(x => x.id === id ? next : x), this.state.locations);
       Object.assign(item, next);
+      if (!Object.hasOwn(next, 'intelligentItem')) delete item.intelligentItem;
       return id;
     }
 
@@ -27985,7 +28058,7 @@ function mergeConfig(c){
  return SepiaCombat.normalize({...prior,classId,elfMode:c.mode==='mage'?'mage':'fighter',level:Math.max(1,c.level||1),intelligence:c.abilities.int,dexterity:c.abilities.dex,unarmoredAC:c.mechanics?.unarmoredAC??10,acOverride:mapped?(c.mechanics?.acOverride??null):SM.rules.ac(c,SM.state()),thac0Override:mapped?(c.mechanics?.thac0??null):SM.rules.thac0(c,SM.state()),targetAC:c.combat?.targetAC??10,targetArmor:c.combat?.targetArmor18||'custom',targetShield:!!c.combat?.targetShield18,targetACAdjustment:c.combat?.targetACAdjustment18||0,attackAdjustment:c.combat?.attackAdjustment18||0,attackReason:c.combat?.attackReason18||'',missileAdjustment:c.mechanics?.missileExtra||0,proficiencies:profs,training,styleId:style?.id||'',styleChoices});
 }
 function mergeRead(){const c=SM.current(),settings={...(c.sepiaMergedLedger?.settings||{})};if(!settings.weightUnit)settings.weightUnit=SM.rules.WORKSPACE40.unit(c);return MIG.fromSepia(c,InventoryCore,{books:SpellbookEquipment15.list(c),settings,combat:mergeConfig(c)});}
-function mergeSave(){
+function mergeSave(logEntry){
  if(mergeSaving)return;if(!SM.state().characters.some(c=>c.id===SM.current().id))throw Error('Create or import a character before changing this ledger.');mergeSaving=true;
  const c=SM.current(),before=JSON.parse(JSON.stringify(c));
  try{
@@ -27999,6 +28072,7 @@ function mergeSave(){
   next.x.proficiencies=[...existing.filter(x=>!SepiaTraining.canonicalId(x.name||x)),...config.proficiencies.map(id=>existing.find(x=>SepiaTraining.canonicalId(x.name||x)===id)||{id:SM.rules.uid(),name:SepiaTraining.weaponInfo(id)?.name||id,source:'Inventory weapon proficiency manager'})];
   const resolved=SepiaTraining.resolveStyle(config);if(config.styleId){next.style=resolved.name;next.x.styleResult={...SepiaTraining.styleById(config.styleId),weapons:resolved.weapons};next.styleNotes=resolved.weapons.join(', ');}else if(c.sepiaMergedLedger?.combat?.styleId){next.style='';next.styleNotes='';next.x.styleResult=null;}
   next.sepiaLedgerRevision=Number(c.sepiaLedgerRevision||0)+1;
+  if(logEntry)SM.rules.log(next,logEntry);
   Object.assign(c,next);if(!nativeProfile)model.state.combat=mergeConfig(c);
   if(!SM.persist())throw Error('The merged Vault could not be saved. Export a backup before closing.');
   $('save-status').textContent='Saved · '+new Date().toLocaleTimeString();$('storage-warning').hidden=true;
@@ -28099,7 +28173,7 @@ function icon(type){
 }
 function toast(message){$('toast').textContent=message;$('toast').classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').classList.remove('show'),3500);}
 function showError(e){const box=$('form-error');if($('dialog').open&&box)box.textContent=e.message||e;else toast(e.message||e);}
-function persist(){if(saveBlocked)throw Error('Resolve the saved data warning before editing.');mergeSave();}
+function persist(logEntry){if(saveBlocked)throw Error('Resolve the saved data warning before editing.');mergeSave(logEntry);}
 function commit(label,fn,options={}){const mergedBefore=model.snapshot(),mergedHistory=model.history.slice();
  if(saveBlocked)throw new Error('Resolve the saved-inventory warning first: use Import / Export to recover or start a new ledger.');
  const before=SepiaCombat.equipment(model);
@@ -28111,7 +28185,7 @@ function commit(label,fn,options={}){const mergedBefore=model.snapshot(),mergedH
   return value;
  });
  const refresh=options.weightOnly318?renderWeightDisplay318:render;
- try{persist();refresh();return result;}catch(e){model.state=InventoryCore.validate(mergedBefore);model.history=mergedHistory;refresh();throw e;}
+ try{persist(options.logEntry);refresh();return result;}catch(e){model.state=InventoryCore.validate(mergedBefore);model.history=mergedHistory;refresh();throw e;}
 }
 function applyDisplayPreferences318(){
  document.body.dataset.theme=model.state.settings.theme;
@@ -28232,8 +28306,8 @@ function rowPlaces310(x){
 }
 function itemRow(x,depth){
  const place=rowPlaces310(x),ownWeight=x.weightCn==null?null:x.weightCn*x.qty;
- const menu=rowMenu('item',x,'<label class="row-menu-field"><span>Storage Place</span><select class="location-select" data-move-kind="item" data-id="'+esc(x.id)+'">'+locationOptions(x.location,x.id,x.category==='transport')+'</select></label>'+(x.category==='transport'?'<button type="button" data-action="mounted-load" data-id="'+esc(x.id)+'">Mounted load</button>':'')+'<button type="button" data-action="edit-item" data-id="'+esc(x.id)+'">Properties</button>');
- return '<tr class="item-row '+(x.container?'container-item ':'')+(x.equipped?'equipped-row ':'')+(depth?'nested-item':'')+'" style="--depth:'+Math.min(depth,8)+'" draggable="true" data-kind="item" data-id="'+esc(x.id)+'" data-drop-location="'+esc(x.container?x.id:x.location)+'"><td class="selection-col"><input type="checkbox" data-select-row310="item:'+esc(x.id)+'" aria-label="Select '+esc(x.name)+'"></td><td class="inventory-name310"><div class="name-line310"><span class="grip" aria-hidden="true" title="Drag onto a container to pack">⠿</span><button type="button" class="name-button" data-inventory-name310="item" data-id="'+esc(x.id)+'" title="Hold to drag · Right-click for actions · Double-click for properties">'+esc(x.name)+'</button>'+armorMarkup(x)+menu+'</div>'+rowType('item',x)+'</td><td class="muted container-column310">'+(place.container?'<button type="button" data-action="locations">'+esc(place.container)+'</button>':'')+'</td><td class="muted"><button type="button" data-action="locations">'+esc(place.location)+'</button></td><td class="numeric muted">'+(x.priceGp==null?'—':fmt(x.priceGp*x.qty))+'</td><td class="numeric muted">'+fmt(x.qty)+'</td><td class="numeric weight-column310">'+weight(ownWeight,false)+'</td></tr>';
+ const menu=rowMenu('item',x,'<label class="row-menu-field"><span>Storage Place</span><select class="location-select" data-move-kind="item" data-id="'+esc(x.id)+'">'+locationOptions(x.location,x.id,x.category==='transport')+'</select></label>'+(x.category==='transport'?'<button type="button" data-action="mounted-load" data-id="'+esc(x.id)+'">Mounted load</button>':'')+(x.intelligentItem?.powers?.length?'<button type="button" data-action="item-powers" data-id="'+esc(x.id)+'">Track powers</button>':'')+'<button type="button" data-action="edit-item" data-id="'+esc(x.id)+'">Properties</button>');
+ return '<tr class="item-row '+(x.container?'container-item ':'')+(x.equipped?'equipped-row ':'')+(depth?'nested-item':'')+'" style="--depth:'+Math.min(depth,8)+'" draggable="true" data-kind="item" data-id="'+esc(x.id)+'" data-drop-location="'+esc(x.container?x.id:x.location)+'"><td class="selection-col"><input type="checkbox" data-select-row310="item:'+esc(x.id)+'" aria-label="Select '+esc(x.name)+'"></td><td class="inventory-name310"><div class="name-line310"><span class="grip" aria-hidden="true" title="Drag onto a container to pack">⠿</span><button type="button" class="name-button" data-inventory-name310="item" data-id="'+esc(x.id)+'" title="Hold to drag · Right-click for actions · Double-click for properties">'+esc(x.name)+'</button>'+armorMarkup(x)+menu+'</div>'+rowType('item',x)+itemPowerSummary(x)+'</td><td class="muted container-column310">'+(place.container?'<button type="button" data-action="locations">'+esc(place.container)+'</button>':'')+'</td><td class="muted"><button type="button" data-action="locations">'+esc(place.location)+'</button></td><td class="numeric muted">'+(x.priceGp==null?'—':fmt(x.priceGp*x.qty))+'</td><td class="numeric muted">'+fmt(x.qty)+'</td><td class="numeric weight-column310">'+weight(ownWeight,false)+'</td></tr>';
 }
 function coinRow(c,depth){
  const place=rowPlaces310(c),entrusted=c.ownerId40&&c.ownerId40!==SM.current().id;
@@ -28463,13 +28537,113 @@ function updateInventoryItem(id,next){
  if(next.qty>1)addInventoryItems({...item(id),qty:next.qty-1},{emptyCopies:true});
  return id;
 }
+function intelligenceSummary(data){
+ const attributes=[];
+ if(data.intelligence!==undefined)attributes.push('INT '+data.intelligence);
+ if(data.ego!==undefined)attributes.push('Ego '+data.ego);
+ return attributes.join(' · ');
+}
+function itemPowerSummary(x){
+ const data=x.intelligentItem;
+ if(!data)return '';
+ const attributes=intelligenceSummary(data);
+ const count=data.powers?.length||0;
+ return '<div class="item-power-summary">'+(attributes?'<small>'+esc(attributes)+'</small>':'')+
+  (count?'<button type="button" class="text-button" data-action="item-powers" data-id="'+esc(x.id)+'" aria-label="Track powers for '+esc(x.name)+'">'+count+' '+(count===1?'power':'powers')+'</button>':'')+'</div>';
+}
+function powerNumber(id,value){
+ return input(id,value??'','type="number" min="0" step="1"');
+}
+function itemPowerFields(power,index){
+ const prefix='item-power-'+index+'-';
+ return '<fieldset class="item-power-fields" data-power-id="'+esc(power.id)+'"><legend>Power</legend><div class="form-grid">'+
+  field('Power name',prefix+'name',input(prefix+'name',power.name,'data-power-field="name" maxlength="'+SepiaIntelligentItems.maxName+'"'))+
+  field('Dice expression',prefix+'diceExpression',input(prefix+'diceExpression',power.diceExpression,'data-power-field="diceExpression" maxlength="20" placeholder="2d6+1"'))+
+  field('Maximum uses',prefix+'usesMaximum',powerNumber(prefix+'usesMaximum',power.usesMaximum))+
+  field('Remaining uses',prefix+'usesRemaining',powerNumber(prefix+'usesRemaining',power.usesRemaining))+
+  '<div class="span-two">'+field('Description',prefix+'description','<textarea id="'+prefix+'description" data-power-field="description" rows="3" maxlength="'+SepiaIntelligentItems.maxDescription+'">'+esc(power.description||'')+'</textarea>')+'</div>'+
+  '</div><button type="button" class="text-button" data-action="remove-item-power">Remove power</button></fieldset>';
+}
+function itemIntelligenceFields(data={}){
+ const powers=data.powers||[];
+ return '<details class="span-two item-intelligence"><summary>Intelligent item</summary><div class="form-grid">'+
+  field('Intelligence','item-intelligence',powerNumber('item-intelligence',data.intelligence))+
+  field('Ego','item-ego',powerNumber('item-ego',data.ego))+
+  '<div class="span-two" id="item-power-fields">'+powers.map(itemPowerFields).join('')+'</div>'+
+  '<div class="span-two"><button type="button" data-action="add-item-power">Add power</button></div></div></details>';
+}
+function readItemIntelligence(){
+ const powers=[...$('item-power-fields').children].map(group=>{
+  const id=group.querySelector('[data-power-field="name"]').id.replace(/name$/,'');
+  return {
+   id:group.dataset.powerId,
+   name:$(id+'name').value,
+   description:$(id+'description').value,
+   diceExpression:$(id+'diceExpression').value,
+   usesMaximum:nullable(id+'usesMaximum'),
+   usesRemaining:nullable(id+'usesRemaining'),
+  };
+ }).filter(power=>power.name.trim()||power.description.trim()||power.diceExpression.trim()||power.usesMaximum!==null||power.usesRemaining!==null);
+ return {intelligence:nullable('item-intelligence'),ego:nullable('item-ego'),powers};
+}
+function powerUsesText(power){
+ if(power.usesRemaining===undefined)return power.usesMaximum===undefined?'':'Maximum uses: '+power.usesMaximum;
+ return 'Remaining uses: '+power.usesRemaining+(power.usesMaximum===undefined?'':' / '+power.usesMaximum);
+}
+function openItemPowers(id){
+ const source=item(id),characterId=SM.current().id;
+ if(!source?.intelligentItem?.powers?.length)throw Error('This item has no recorded powers.');
+ const attributes=intelligenceSummary(source.intelligentItem);
+ const cards=source.intelligentItem.powers.map(power=>{
+  const tracked=power.usesRemaining!==undefined;
+  const action=power.diceExpression?(tracked?'Roll and use':'Roll'):'Use';
+  const uses=powerUsesText(power);
+  return '<article class="item-power-card"><h3>'+esc(power.name)+'</h3>'+
+   (power.description?'<p class="item-power-description">'+esc(power.description)+'</p>':'')+
+   (power.diceExpression?'<p class="muted">Dice: '+esc(power.diceExpression)+'</p>':'')+
+   (uses?'<p class="muted" data-power-uses>'+esc(uses)+'</p>':'')+
+   (tracked||power.diceExpression?'<button type="button" data-action="use-item-power" data-power-id="'+esc(power.id)+'" aria-label="'+esc(action+' '+power.name)+'"'+(power.usesRemaining===0?' disabled':'')+'>'+action+'</button>':'')+
+   '</article>';
+ }).join('');
+ openModal('Powers · '+source.name,(attributes?'<p>'+esc(attributes)+'</p>':'')+cards+
+  '<p id="item-power-result" class="notice" role="status" hidden></p>'+errorBox()+
+  '<div class="dialog-actions"><button type="button" data-action="edit-item" data-id="'+esc(id)+'">Edit item</button><button type="button" data-action="close">Close</button></div>',{
+   actions:{'use-item-power':button=>{
+    if(SM.current().id!==characterId)throw Error('The selected character changed. Reopen the item.');
+    const latest=item(id),data=latest?.intelligentItem;
+    const power=data?.powers?.find(candidate=>candidate.id===button.dataset.powerId);
+    if(!power)throw Error('This item power is no longer recorded.');
+    if(power.usesRemaining===0)throw Error('This power has no remaining uses.');
+    const tracked=power.usesRemaining!==undefined;
+    if(!tracked&&!power.diceExpression)throw Error('This power has no dice or remaining uses recorded.');
+    const activePower=tracked?{...power,usesRemaining:power.usesRemaining-1}:power;
+    const description=[latest.name+' · '+power.name];
+    if(power.diceExpression){
+     const {count,sides,modifier}=SepiaDiceExpression.parse(power.diceExpression);
+     const rolls=SM.rules.dice(count,sides),total=rolls.reduce((sum,roll)=>sum+roll,modifier);
+     const adjustment=modifier?' '+(modifier>0?'+':'−')+' '+Math.abs(modifier):'';
+     description.push(power.diceExpression+': ['+rolls.join(', ')+']'+adjustment+' = '+total);
+    }
+    if(tracked)description.push(powerUsesText(activePower));
+    const result=description.join(' · ');
+    commit((tracked?'Use ':'Roll ')+power.name,()=>{
+     if(tracked)model.updateItem(id,{intelligentItem:{...data,powers:data.powers.map(candidate=>candidate.id===power.id?activePower:candidate)}});
+    },{logEntry:(power.diceExpression?'Item power roll: ':'Item power use: ')+result});
+    if(tracked){
+     button.closest('.item-power-card').querySelector('[data-power-uses]').textContent=powerUsesText(activePower);
+     button.disabled=activePower.usesRemaining===0;
+    }
+    const status=$('item-power-result');status.textContent=result;status.hidden=false;$('form-error').textContent='';
+   }}
+  });
+}
 function openItemEditor(source,mode='add',focusEquipped=false){
  const editing=mode==='edit';
  const raw=source?{...source}:{name:'',category:'custom',weightCn:null,priceGp:null,container:false,capacityCn:null,notes:''};
  const transport=raw.category==='transport';
  const isContainer=raw.container||transport;
  const where=raw.location||fallback(transport?'transport':isContainer?'body':['armor','shield'].includes(raw.category)?'body':'pack');
- let currentWeight=raw.weightCn,currentPrice=raw.priceGp;
+ let currentWeight=raw.weightCn,currentPrice=raw.priceGp,powerIndex=raw.intelligentItem?.powers?.length||0;
  const heading=editing?'Edit '+raw.name:mode==='purchase'?'Purchase '+(raw.name||'custom item'):'Add '+(raw.name||'custom item');
  openModal(heading,'<form id="item-form"><div class="form-grid">'+
  field('Item name','item-name',input('item-name',raw.name,'required maxlength="240"'+(focusEquipped?'':' data-focus')))+
@@ -28484,7 +28658,8 @@ function openItemEditor(source,mode='add',focusEquipped=false){
  '<div class="span-two"><label class="check-field"><input id="item-container" type="checkbox"'+(isContainer?' checked':'')+(transport?' disabled':'')+'> '+(transport?'Carries cargo':'This item is a container')+'</label><label class="check-field"><input id="item-equipped" type="checkbox"'+(raw.equipped?' checked':'')+(transport?' disabled':'')+'> Equipped / worn / ready</label></div>'+
  '<div id="item-equipped-position-field" class="span-two"'+(raw.equipped?'':' hidden')+'>'+field('Equipped position','item-equipped-as',input('item-equipped-as',raw.equippedAs||'','maxlength="120" list="equipment-position-options" autocomplete="off"'+(focusEquipped?' data-focus':'')))+'<datalist id="equipment-position-options">'+['Worn','Worn on torso','Worn on head','Worn on back','On belt','Right hand','Left hand','Both hands','Shield arm','Slung over shoulder','Sheathed at belt','Readied'].map(position=>'<option value="'+esc(position)+'"></option>').join('')+'</datalist></div>'+
  '<div id="capacity-field" class="span-two"'+(!isContainer?' hidden':'')+'>'+field('Contents capacity (Wt.)','item-capacity',numberInput('item-capacity',raw.capacityCn==null?'':raw.capacityCn),'Leave blank when capacity is unspecified.')+'</div>'+
- '<div class="span-two">'+field('Notes','item-notes','<textarea id="item-notes" maxlength="8000">'+esc(raw.notes||'')+'</textarea>')+'</div></div>'+
+ '<div class="span-two">'+field('Notes','item-notes','<textarea id="item-notes" maxlength="8000">'+esc(raw.notes||'')+'</textarea>')+'</div>'+
+ itemIntelligenceFields(raw.intelligentItem)+'</div>'+
  '<div class="price-total"><span>'+(mode==='purchase'?'Purchase total':'Standard Value')+'</span><strong id="item-total"></strong></div>'+
  (raw.weightBasis19?'<p class="catalog-count">Weight reference: '+esc(formatBasis(raw.weightBasis19))+'</p>':'')+errorBox()+'<div class="dialog-actions">'+(editing?'<button type="button" class="danger" data-action="delete-item" data-id="'+esc(raw.id)+'">Delete Item</button>':'<button type="button" data-action="back-catalog">← Catalog</button>')+'<button type="button" data-action="close">Cancel</button><button type="submit" class="primary">'+(editing?'Save changes':mode==='purchase'?'Continue to payment':'Add Item')+'</button></div></form>',{
  submit(e){
@@ -28496,6 +28671,7 @@ function openItemEditor(source,mode='add',focusEquipped=false){
   if(!Number.isFinite(quantity)||quantity<0||quantity>1e9||(!editing&&quantity===0))throw new Error(editing?'Enter a quantity from 0 to 1,000,000,000.':'Enter a quantity greater than 0, up to 1,000,000,000.');
   if(editing&&quantity===0){deleteItem(raw.id);return;}
   const next=SepiaCatalogWeights.stamp({name,category:transport?'transport':$('item-category').value,qty:nval('item-qty'),weightCn:$('item-weight').dataset.edited?nullable('item-weight'):currentWeight,priceGp:$('item-price').dataset.edited?nullable('item-price'):currentPrice,location:$('item-location').value,container,capacityCn:container?nullable('item-capacity'):null,equipped:$('item-equipped').checked,equippedAs:$('item-equipped-as').value,notes:$('item-notes').value,catalogId:raw.catalogId||raw.sourceId||(!editing&&raw.id?raw.id:''),...(raw.catalogWeightRevision===undefined?{}:{catalogWeightRevision:raw.catalogWeightRevision})},DB.weightAudit);
+  next.intelligentItem=SepiaIntelligentItems.normalize(readItemIntelligence());
   next.weaponType=next.category==='weapon'?$('item-weapon-type').value:'';
   next.ac=next.category==='armor'?($('item-armor-ac').dataset.edited?nullable('item-armor-ac'):raw.ac??null):null;
   if(next.category==='transport'&&!transport){next.container=true;next.location=fallback('transport');next.weightCn=0;}
@@ -28507,7 +28683,20 @@ function openItemEditor(source,mode='add',focusEquipped=false){
   if(e.target.id==='item-container'||e.target.id==='item-category')syncQuantity();
   if(e.target.id==='item-category'){$('item-weapon-field').hidden=e.target.value!=='weapon';$('item-armor-field').hidden=e.target.value!=='armor';}
   updateTotal();
- },actions:{'back-catalog':()=>openCatalog(mode==='purchase'?'purchase':'add'),'delete-item':()=>deleteItem(raw.id)}});
+ },actions:{
+  'back-catalog':()=>openCatalog(mode==='purchase'?'purchase':'add'),
+  'delete-item':()=>deleteItem(raw.id),
+  'add-item-power':()=>{
+   const host=$('item-power-fields');
+   if(host.children.length>=SepiaIntelligentItems.maxPowers)throw Error('This item already has the maximum number of tracked powers.');
+   host.insertAdjacentHTML('beforeend',itemPowerFields({id:SM.rules.uid(),name:''},powerIndex++));
+   host.lastElementChild.querySelector('input').focus({preventScroll:true});
+  },
+  'remove-item-power':button=>{
+   button.closest('[data-power-id]').remove();
+   $('item-power-fields').parentElement.querySelector('[data-action="add-item-power"]').focus({preventScroll:true});
+  }
+ }});
  function syncQuantity(){
   const carrier=$('item-category').value==='transport';
   if(carrier)$('item-container').checked=true;
@@ -28773,6 +28962,7 @@ function handleAction(button){
  case 'catalog':return openCatalog('add');
  case 'purchase-catalog':return openCatalog('purchase');
  case 'edit-item':return openItemEditor(item(button.dataset.id),'edit');
+ case 'item-powers':return openItemPowers(button.dataset.id);
  case 'edit-coins':return openCoins(button.dataset.location);
  case 'transfer':return openTransfer();
  case 'exchange':pendingPurchase=null;return openExchange();
@@ -29746,6 +29936,7 @@ function itemActions(row){const id=row.dataset.id,kind=row.dataset.kind,cid=char
  if(kind==='coin'){const c=model().state.coins.find(x=>x.id===id);if(!c)return [];return [{label:'Edit coins',run:same(()=>dispatch('edit-coins',{location:c.location}))},{label:'Transfer coins…',run:same(()=>dispatch('transfer'))},{label:'Make change…',run:same(()=>dispatch('exchange'))}];}
  const item=model().state.items.find(x=>x.id===id);if(!item)return [];const move=row.querySelector('[data-move-kind]');
  const list=[{label:'Properties…',run:same(()=>I.openItem(id))},{label:'Rename…',run:same(()=>window.SepiaLedgerUI.renameItem313(id))},{label:'Equip / pack…',run:same(()=>dispatch('edit-equipped-position',{id}))}];
+ if(item.intelligentItem?.powers?.length)list.push({label:'Track powers…',run:same(()=>dispatch('item-powers',{id}))});
  if(move){const locations=[...move.options].map(o=>({label:o.textContent+(o.value===item.location?' · current':''),disabled:o.disabled||o.value===item.location,reason:o.value===item.location?'This item is already here.':'This destination is unavailable.',run:same(()=>{I.commit('Move '+item.name,()=>model().move('item',id,o.value));})}));list.push({label:'Move to…',children:locations});}
  list.push({label:item.container?'Add an empty copy':'Add one',run:same(()=>dispatch('quantity',{id,delta:'1'}))},{label:'Use / remove one',run:same(()=>dispatch('quantity',{id,delta:'-1'}))},{label:'Delete item',danger:true,run:same(()=>I.context313.deleteItem(id))});return list;
 }
@@ -33165,5 +33356,14 @@ html:root body.sepia-ornate302.sepia-ledger310.register58 #modal-root .check-rol
  document.addEventListener('load', event => installTracker(event.target), true);
 })();
 </script>
+<style id="sepia-intelligent-item-style">
+#dialog :is(.item-intelligence,.item-power-card) {min-width:0;overflow-wrap:anywhere}
+#dialog .item-intelligence>.form-grid {margin-block-start:12px}
+#dialog .item-power-fields {min-width:0;margin:0 0 12px;padding:12px;border:1px solid var(--line)}
+#dialog .item-power-card {margin-block:10px;padding:12px;border:1px solid var(--line)}
+html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #dialog .item-power-description {white-space:pre-wrap!important}
+#dialog .item-power-card :is(h3,p,button) {margin-block:0 6px}
+.item-power-summary {display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 8px;min-width:0;overflow-wrap:anywhere}
+</style>
 </body>
 </html>
