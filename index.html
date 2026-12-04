@@ -13900,7 +13900,7 @@ const SepiaRules=(()=>{
  };
  const traitItems=Object.fromEntries(Object.entries(traitDetails).map(([race,rows])=>[race,rows.map(([,description])=>description)]));
  traitItems.elf=Origins96.ELF_TRAITS;
- const classItems={fighter:['May use all armor.','Receives one eligible Fighting Style; roll twice and choose one.','Proficient with starting Style weapons and weapons bought using starting wealth.','Untrained-weapon penalties are reduced by 1, minimum 0.'],mage:['May use daggers, plus weapons authorized by its Fighting Style.','No Fighting Style for Human or Pixie Magic-Users; eligible Elf and Orc Magic-Users may select Mage.','Starting spell Intelligence checks ignore failures before the first success, then stop at the next failure. Higher-level spells may be learned before they can be cast.','Each individual spell level occupies one 4-lb spellbook.','Cast spells are expended until replenished.','Ordinary preparation requires eight hours of good sleep, light and ten minutes per spell level.','Cannot wear armor while casting or memorizing; Elven magical-armor exception applies.'],cleric:['Human only; begins Law AND Good, the sole starting two-alignment exception.','All armor; blunt weapons only.','No Fighting Style.','No spells at character level 1; knows the full Cleric list from level 2, with level-based casting allowance.','Expended miracles replenish after a day of meditation on the deity; prayer requires a holy place.','Against intelligent non-evil opponents, may inflict only subdual damage at −2 to attack.','Turns undead with a holy symbol.'],expert:['Unfinished class; supplied learned feats and mechanics remain available.','Expert feats require no armor or shield.'],summoner:['Unfinished class; Rune Crest, Soul Gems and captured creatures retain their existing records.'],amazon:['Unfinished class; possessed psionic powers and resource records remain available.']};
+ const classItems={fighter:['May use all armor.','Receives one eligible Fighting Style; roll twice and choose one.','Proficient with starting Style weapons and weapons bought using starting wealth.','Untrained-weapon penalties are reduced by 1, minimum 0.'],mage:['May use daggers and weapons authorized by its Fighting Style. An Elf on the Magic-User track may also use staves.','No Fighting Style for Human or Pixie Magic-Users; eligible Elf and Orc Magic-Users may select Mage.','Starting spell Intelligence checks ignore failures before the first success, then stop at the next failure. Higher-level spells may be learned before they can be cast.','Each individual spell level occupies one 4-lb spellbook.','Cast spells are expended until replenished.','Ordinary preparation requires eight hours of good sleep, light and ten minutes per spell level.','Cannot wear armor while casting or memorizing; Elven magical-armor exception applies.'],cleric:['Human only; begins Law AND Good, the sole starting two-alignment exception.','All armor; blunt weapons only.','No Fighting Style.','No spells at character level 1; knows the full Cleric list from level 2, with level-based casting allowance.','Expended miracles replenish after a day of meditation on the deity; prayer requires a holy place.','Against intelligent non-evil opponents, may inflict only subdual damage at −2 to attack.','Turns undead with a holy symbol.'],expert:['Unfinished class; supplied learned feats and mechanics remain available.','Expert feats require no armor or shield.'],summoner:['Unfinished class; Rune Crest, Soul Gems and captured creatures retain their existing records.'],amazon:['Unfinished class; possessed psionic powers and resource records remain available.']};
  function defaults(){return {speedProfiles84:[],skillRepair:SkillCore.blank(),kind:'character',monster:{catalogueHistory21:[],catalogueEntry:'',catalogueRecord:'',acText:'',hdText:'',species:'',size:'Medium',hdDice:1,hdBonus:0,ac:9,move:'9″',attack:'',damage:'1d6',specialAttacks:'',specialDefenses:'',senses:'',intelligence:'',number:'1',lair:'',treasure:'',alignment:'Unaligned',saveProfile:'',saveLevel:1,saves:'',thac0:null,description:'',behavior:'',ecology:'',source:'',xp:null,hpRolls:[]},alignment:{evolved:false,initial:[],current:[],history:[],attempts:[]},skills:{enabled:false,approval:false,rules:skillDefaults(),generated:[],history:[]},calendar:{system:'harptos',festival:'',active:false,year:1,month:1,day:1,hour:8,minute:0,months:Harptos85.months(),eaters:1,includeAnimals:false,sourcePlaces:[],processed:[],journal:[]},personageTables:[],speedRules:[]};}
  function ensure(c){if(!c.sepia)c.sepia=defaults();return c.sepia;}
  function isMonster(c){return c.sepia?.kind==='monster';}
@@ -14392,12 +14392,16 @@ const WeaponClassification35=(()=>{
  'use strict';
  const token=v=>String(v??'').normalize('NFKC').trim().toLowerCase().replace(/[‘’ʼ]/g,"'").replace(/[\u2010-\u2015\u2212-]/g,' ').replace(/\s+/g,' ');
  const ALIASES={sword:'long sword','morning star':"footman's mace",halberd:'pole arm',pike:'pole arm','military pick':"footman's mace",'composite bow':'long bow',daggers:'dagger','throwing daggers':'throwing dagger',javelins:'javelin','hand axes':'hand axe','throwing axes':'throwing axe','throwing hammers':'throwing hammer',knives:'knife','throwing knives':'throwing knife','throwing spears':'throwing spear',clubs:'club',longbow:'long bow',shortbow:'short bow','two handed sword':'two handed sword',polearm:'pole arm',mace:"footman's mace",flail:"footman's flail",'light crossbow':'crossbow','heavy crossbow':'crossbow',dart:'darts',longsword:'long sword',shortsword:'short sword',broadsword:'broad sword',battleaxe:'battle axe','pole arms':'pole arm'};
- function key(value,rows){const id=String(value??'').trim().toLowerCase(),entry=(rows||[]).find(r=>r.id===id),v=token(entry?entry.name:value);return Object.prototype.hasOwnProperty.call(ALIASES,v)?ALIASES[v]:v;}
+ function isStaffName(value){
+  const name=token(value).replace(/(?:\s*\(\+\d+\)|\s*\+\d+)(?=\s|$)/g,' ').trim().replace(/\s+/g,' ');
+  return /^(?:.+?'s )?(?:staff|wooden staff|quarter ?staff|bo sticks|jo stick)$/.test(name);
+ }
+ function key(value,rows){const id=String(value??'').trim().toLowerCase(),entry=(rows||[]).find(r=>r.id===id),v=token(entry?entry.name:value);return isStaffName(v)?'staff':Object.prototype.hasOwnProperty.call(ALIASES,v)?ALIASES[v]:v;}
  function label(item){if(typeof WeaponProfile39!=='undefined')return WeaponProfile39.name(item);if(!item)return 'Unarmed';const explicit=String(item.weaponType??'').trim(),catalogue=Rules.D.items.find(x=>x.id===item.catalogId&&x.category==='weapon');const raw=explicit||String(item.originalName30||catalogue?.weaponType||catalogue?.name||item.name||'').trim();return Rules.weaponInfo(raw)?.name||raw;}
  function info(c,item){const name=label(item),training=Rules.weaponInfo(name)||null,penalty=Rules.untrainedPenalty(c,name);return {name,training,penalty,proficient:Rules.proficient(c,name),explicit:String(item?.weaponType??'').trim(),resolved:penalty!==null&&Number.isFinite(penalty)};}
  function set(c,id,value){return WeaponProfile39.set(c,id,value);const item=c.inventory.find(x=>x.id===id);Rules.assert(item&&item.category==='weapon','This weapon is no longer in the selected character’s inventory.');Rules.assert(typeof value==='string'&&value.length<=200,'Choose a canonical weapon type.');const raw=value.trim(),row=raw?Rules.weaponInfo(raw):null;Rules.assert(!raw||row,'Choose a weapon type from the proficiency list.');const before=item.weaponType;item.weaponType=row?row.name:'';return {item,before,after:item.weaponType};}
  function error(item){return 'No proficiency classification is available for '+label(item)+'. Choose the canonical weapon type in this weapon’s controls. Speed Factor and armor-table selections are separate.';}
- return {token,key,label,info,set,error};
+ return {token,key,isStaffName,label,info,set,error};
 })();
 
 /* Read-only retainer manifest: use the linked sheet's existing Pack calculations.
@@ -15627,7 +15631,20 @@ function proficient(c,name){const key=weaponKey(name);return c.inventory.some(i=
 function untrainedPenalty(c,name){if(proficient(c,name))return 0;const w=weaponInfo(name);if(!w)return null;return (baseClass(c)==='mage'?{easy:-2,difficult:-3,very:-7}:fighting(c)?{easy:0,difficult:-1,very:-3}:{easy:-1,difficult:-2,very:-4})[w.difficulty];}
 function rollStyle(c,theme){assert(themes(c).includes(theme),'This theme is not permitted to this race/class.');assert(!c.x.styleResult&&!c.style,'Only one Fighting Style is allowed.');assert(!c.x.styleOffers.length,'Choose from the saved two results before rolling again.');const table=D.styleTables[theme];c.x.styleOffers=dice(2,100).map(roll=>({roll,theme,...copy(table.find(r=>roll>=r.low&&roll<=r.high))}));log(c,'Fighting Style '+theme+': '+c.x.styleOffers.map(p=>(p.roll===100?'00 (100)':p.roll)+' '+p.name).join(' / ')+'. Choose one.');return c.x.styleOffers;}
 function chooseStyle(c,index,choices={}){assert(!c.x.styleResult&&!c.style,'A Fighting Style is already recorded.');const p=c.x.styleOffers[index];assert(p&&themes(c).includes(p.theme),'No eligible saved result.');let weapons=p.weapons.map((w,i)=>{if(w.includes('/')){const a=w.split('/');assert(a.includes(choices[i]),'Choose one weapon from '+w);return choices[i];}return w;});if(['dwarf','hobbit'].includes(c.race))weapons=weapons.map(w=>w==='Long Bow'?'Short Bow':w);c.x.styleResult={...copy(p),weapons};c.style=p.name;c.styleNotes=weapons.join(', ');c.x.styleOffers=[];for(const name of weapons.filter(x=>x!=='Shield'))if(!c.x.proficiencies.some(p=>weaponKey(p.name)===weaponKey(name)))c.x.proficiencies.push({name,origin:'Starting Fighting Style'});if(weapons.includes('Daggers')){c.x.dual.proficient=true;c.x.dual.main='Dagger';c.x.dual.off='Dagger';c.x.dual.mainXP=180;c.x.dual.offXP=180;}log(c,'Chose '+p.theme+' / '+p.name+': '+weapons.join(', '));}
-function permitted(c,i,s){if(SEP.isMonster(c))return true;if(['dwarf','hobbit'].includes(c.race)&&weaponKey(i.weaponType||i.name)==='long bow')return false;if(c.race==='pixie')return !!i.cosmetic||!!i.pixieSpecial;if(baseClass(c)==='mage'){if(i.category==='weapon')return weaponKey(i.weaponType||i.name)==='dagger'||styleWeapons(c).some(w=>weaponKey(w)===weaponKey(i.weaponType||i.name));if(['armor','shield'].includes(i.category))return true;}if(c.class==='cleric'&&i.category==='weapon')return ['blunt','sling'].includes(i.type);return permittedBase(c,i,s);}
+function permitted(c,i,s){
+ if(SEP.isMonster(c))return true;
+ if(['dwarf','hobbit'].includes(c.race)&&weaponKey(i.weaponType||i.name)==='long bow')return false;
+ if(c.race==='pixie')return !!i.cosmetic||!!i.pixieSpecial;
+ if(baseClass(c)==='mage'){
+  if(i.category==='weapon'){
+   const key=weaponKey(i.weaponType||i.name);
+   return key==='dagger'||(c.race==='elf'&&key==='staff')||styleWeapons(c).some(w=>weaponKey(w)===key);
+  }
+  if(['armor','shield'].includes(i.category))return true;
+ }
+ if(c.class==='cleric'&&i.category==='weapon')return ['blunt','sling'].includes(i.type);
+ return permittedBase(c,i,s);
+}
 function ac(c,s){if(SEP.isMonster(c))return c.sepia.monster.ac;if(c.mechanics.acOverride!==null)return n(c.mechanics.acOverride);const a=equipped(c,'armor'),sh=equipped(c,'shield');let v=(a&&permitted(c,a,s)?n(a.ac,n(a.type,10)):n(c.mechanics.unarmoredAC,10))-(sh&&permitted(c,sh,s)?1:0);if(sh&&permitted(c,sh,s)&&styleResult(c)?.weapons.includes('Shield'))v--;if(c.race==='pixie'){const sizes=['Medium','Large','Huge','Gargantuan'],at=sizes.indexOf(c.x.foeSize);if(at>=0)v-=4+at*2;}return v;}
 function buy(c,s,id,qty=1,unitPrice=null){const item=D.items.find(i=>i.id===id);assert(item,'Unknown item.');assert(ElfEquipment29.canAcquire(c,item,s),EquipmentRestriction52.reason(c,item,s));const i=buyBase(c,s,id,qty,unitPrice);i.creationPurchase=c.status==='draft';if(c.status==='draft'&&i.category==='weapon'&&!proficient(c,i.name))c.x.proficiencies.push({name:i.name,origin:'Starting-wealth purchase'});return i;}
 function elfAverage(c){const e=c.x.elf;assert(e.fighterHP!==null&&e.mageHP!==null,'Both Elf class HP totals must be recorded.');const wounds=c.hpMax===null?0:c.hpMax-n(c.hpCurrent);c.hpMax=Math.floor((n(e.fighterHP)+n(e.mageHP))/2);c.hpCurrent=c.hpMax-wounds;return c.hpMax;}
@@ -17403,7 +17420,7 @@ const EquipmentRestriction52=(()=>{
   const who=elf&&mage?'Elf currently on the Magic-User track':'Magic-User';
   if(['dwarf','hobbit'].includes(race)&&(key==='long bow'||i.catalogId==='long-bow'))out.push((race==='dwarf'?'Dwarf':'Hobbit')+' racial restriction: long bows cannot be used.');
   else if(race==='pixie'&&!i.cosmetic&&!i.pixieSpecial)out.push('Pixie equipment restriction: only cosmetic clothing or equipment specifically recorded as earned Pixie equipment is permitted.');
-  else if(mage&&i.category==='weapon')out.push(who+': only daggers or weapons allowed by the current Fighting Style may be equipped. This weapon is not included.');
+  else if(mage&&i.category==='weapon')out.push(who+': permitted weapons are daggers, '+(elf?'staves, ':'')+'and weapons allowed by the current Fighting Style.');
   else if(mage&&['armor','shield'].includes(i.category))out.push(who+': '+(elf?'ordinary armor and shields cannot be used on this track; the existing magical-armor/shield exception does not apply to this item.':'armor and shields cannot be used by this class.'));
   else if(c.class==='cleric'&&i.category==='weapon')out.push('Cleric weapon restriction: only blunt weapons and slings may be equipped; this item is recorded as '+(i.type||'a non-blunt weapon')+'.');
   else if(['armor','shield'].includes(i.category)&&Rules.profile(c,s).magic==='mage')out.push(cls+': this class uses the Magic-User magic profile, which does not permit armor or shields.');
@@ -25633,6 +25650,7 @@ persist();render();
     function weaponKey(value) {
       const direct = weaponsById.get(String(value == null ? '' : value).trim().toLowerCase());
       const normalized = token(direct ? direct.name : value);
+      if (typeof WeaponClassification35 !== 'undefined' && WeaponClassification35.isStaffName(normalized)) return 'staff';
       return own(data.aliases, normalized) ? data.aliases[normalized] : normalized;
     }
 
@@ -25867,8 +25885,13 @@ persist();render();
       const folk = race(config);
       if (['dwarf', 'hobbit'].includes(folk) && id === 'long-bow') return [(folk === 'dwarf' ? 'Dwarf' : 'Hobbit') + ' restriction: Long Bow cannot be used.'];
       if (baseClass(config) === 'mage') {
+        const standardWeapon = id === 'dagger' || (folk === 'elf' && id === 'staff');
         const style = resolveStyle(config);
-        if (id !== 'dagger' && !(style?.active && style.weaponIds.includes(id))) return ['Magic-Users may equip Dagger or the weapons of their current Fighting Style.'];
+        if (!standardWeapon && !(style?.active && style.weaponIds.includes(id))) {
+          return [folk === 'elf'
+            ? 'Elf Magic-Users may equip daggers, staves, or weapons from their current Fighting Style.'
+            : 'Magic-Users may equip Dagger or the weapons of their current Fighting Style.'];
+        }
       }
       if (baseClass(config) === 'cleric' && !['blunt', 'sling'].includes(item.type)) return ['Clerics may equip blunt weapons and slings. This equipment is not recorded as either.'];
       return [];
@@ -27183,6 +27206,8 @@ persist();render();
       const rows = list => list.filter(applicable).map(row => ({ id: row.id, name: row.name, text: row.text }));
       const race = rows(raceData.features);
       const classFeatures = rows(classData.features);
+      const weaponUse = classFeatures.find(row => row.id === 'mage-weapons');
+      if (weaponUse && profile.race === 'elf') weaponUse.text += ' Elves on the Magic-User track may also use staves.';
       const themes = training.themes(config);
       const style = classFeatures.find(row => ['fighter-style', 'mage-style-elf'].includes(row.id));
       if (style && themes.length) style.text += ' Eligible themes: ' + themes.join(', ') + '.';
