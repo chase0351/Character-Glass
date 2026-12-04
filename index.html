@@ -253,7 +253,7 @@ body.sheet13{background:var(--bg)}
 .npc16 .actions{margin:16px 0}.npc-brief16{margin:18px 0}.npc-brief16>div{padding:12px 0;border-bottom:1px solid var(--line)}.npc-brief16 dt{font:650 12px/1.45 var(--ui);color:var(--muted)}.npc-brief16 dd{margin:5px 0 0;font:17px/1.6 var(--serif);overflow-wrap:anywhere}.npc-result16,.npc-next16{padding:13px;margin:16px 0;border:1px solid var(--line);background:var(--panel2);font:14px/1.55 var(--ui)}.npc-next16 p{margin-top:8px}.npc-fields16{border:0;margin:12px 0;padding:0;min-width:0}.npc-fields16>label,.npc-fields16>.grid{margin-top:14px}#npc-brief-text16{min-height:340px}.head-actions #new-character16{font:600 12px var(--ui);min-height:44px;white-space:nowrap;padding:8px 12px;background:transparent;color:inherit;border:1px solid #888;border-radius:2px;flex-shrink:0}.head-actions #new-character16:hover{background:#333}.npc16 fieldset:disabled{opacity:.85}
 @media(max-width:520px){.header-inner{flex-wrap:wrap}.head-actions{width:100%;justify-content:space-between}.head-actions #new-character16{font-size:12px}.npc-brief16 dd{font-size:16px}.npc16 .actions .btn{flex:1 1 130px}.npc-fields16 .grid.two{grid-template-columns:1fr}}
 /* Override the legacy 48% header cap so the requested button remains usable. */
-.sheet13 .head-actions .sheet-person13{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1 1 auto}
+.sheet13 .head-actions .sheet-person13{min-width:0;overflow:visible;white-space:normal;flex:1 1 auto}
 @media(max-width:600px){.sheet13 .header-inner{flex-wrap:wrap}.sheet13 .head-actions{width:100%;max-width:none;flex:1 0 100%;justify-content:space-between;gap:8px}.sheet13 .head-actions .sheet-person13{text-align:left}.sheet13 .head-actions #new-character16{flex:0 0 auto}.sheet13 .head-actions .save-status{flex:0 0 auto;max-width:85px}}
 
 /* Adjacent reference on wide sheets; directly below Attacks on narrow screens. */
@@ -3611,7 +3611,7 @@ html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia
 html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #theme-dialog312 .theme-choice312:has(input:checked)::after{content:'✓';font:14px/1 Georgia,serif;color:var(--moon-accent);margin-left:auto}
 html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #theme-dialog312 .theme-background-grid312{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #theme-dialog312 .theme-background312{position:relative;display:flex;flex-direction:column;border:1px solid var(--line);padding:3px;background:var(--bg);cursor:pointer;font-size:12px!important;font-weight:400;color:var(--ink);min-width:0;line-height:1.2}
-html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #theme-dialog312 .theme-background312>img{display:block;width:100%;height:84px;object-fit:cover;border:0;opacity:.85}html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #theme-dialog312 .theme-background312>span:last-child{padding:6px 4px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #theme-dialog312 .theme-background312>img{display:block;width:100%;height:84px;object-fit:cover;border:0;opacity:.85}html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #theme-dialog312 .theme-background312>span:last-child{padding:6px 4px;white-space:normal}
 html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #theme-dialog312 .theme-background312:has(input:checked){border-color:var(--moon-accent);background:var(--theme-highlight312)}html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #theme-dialog312 .theme-background312:has(input:checked)::after{content:'✓';position:absolute;right:7px;top:7px;width:20px;height:20px;text-align:center;font-size:15px;line-height:20px;background:var(--theme-modal312);color:var(--moon-accent);border:1px solid var(--moon-accent)}
 html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #theme-dialog312 .theme-no-image312{display:grid;place-items:center;height:84px;color:var(--muted);background:var(--panel2);font-size:27px}
 html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 #theme-dialog312 .theme-upload-row312{display:flex;flex-wrap:wrap;gap:7px;margin-top:9px}
@@ -3706,9 +3706,9 @@ html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia
  html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 :is(.creator-style-offer101,.creator-purchase104,.creator-ready106,.creator-finish-confirm106,.creator-background98,.creator-rule98) { border-color:var(--moon-silver,var(--line))!important; }
  html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 :is(.is-selected310,.selected,.check-option.selected,.creator-style-offer101:focus-within,.creator97 [aria-selected="true"]) { background:var(--theme-highlight312)!important; }
  html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia-theme312 select option { background:var(--bg);color:var(--ink); }
- html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311 .creator97 :is(.creator-language-row103 strong,.creator-style-weapon101) { white-space:nowrap!important;overflow:hidden;text-overflow:ellipsis;display:block; }
- html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311 .creator97 :is(.creator-possession105,.creator-books105,.creator-prepared105) .btn { white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;min-width:0!important;max-width:100%!important;display:block!important; }
- html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311 :is(#merged-workspace,.creator97) li { white-space:nowrap;overflow:hidden;text-overflow:ellipsis; }
+ html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311 .creator97 :is(.creator-language-row103 strong,.creator-style-weapon101) { white-space:normal!important;display:block; }
+ html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311 .creator97 :is(.creator-possession105,.creator-books105,.creator-prepared105) .btn { white-space:normal!important;overflow:visible!important;height:auto!important;min-width:0!important;max-width:100%!important;display:block!important; }
+ html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311 :is(#merged-workspace,.creator97) li { white-space:normal; }
  html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311 .disabled-help313 { display:inline-flex;max-width:100%;min-width:0;position:relative;vertical-align:middle; }
  html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311 .disabled-help313:has([data-creator-action97="forward"]) { justify-self:end; }
  html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311 .disabled-help313:has(input:not([type="checkbox"]),select,textarea) { display:flex;width:100%; }
@@ -4710,12 +4710,10 @@ svg { flex: none; }
 .combat-initiative-form { grid-template-columns: repeat(2, minmax(0, 1fr)) auto; }
 .combat-initiative-form .field { gap: 1px; }
 .combat-initiative-form .field span, .combat-initiative-scores dt {
-  overflow: hidden;
   color: var(--muted);
   font-size: 12px;
   line-height: 1.25;
-  text-overflow: ellipsis;
-  white-space: nowrap;
+  white-space: normal;
 }
 .combat-initiative-form .field input { min-height: 25px; padding: 2px 3px; font-size: 13px; }
 .combat-initiative-form .button { min-height: 25px; padding: 3px 5px; font-size: 12px; white-space: nowrap; }
@@ -11144,7 +11142,7 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
   <div class="card-body" id="equipment-body">
    <select id="weight-unit" aria-label="Weight display" hidden aria-hidden="true" tabindex="-1"><option value="cn">Wt.</option><option value="lb">lb</option><option value="kg">kg</option></select>
    <div class="inventory-filters inventory-filters316"><label class="search-input inventory-search316"><span class="inventory-search-icon" data-icon-key313="option:equipment-search" data-icon-label313="Find equipment" aria-hidden="true"></span><input id="inventory-search" type="search" aria-label="Find equipment" placeholder="Find equipment…" autocomplete="off"></label><label class="inventory-filter316"><span>Show</span><select id="inventory-scope" aria-label="Filter inventory"><option value="all">All possessions</option><option value="equipped">Equipped only</option><option value="carried">Carried by character</option><option value="stored">Stored / transported</option><option value="containers">Containers</option></select></label><label class="inventory-filter316"><span>Order</span><select id="inventory-sort" aria-label="Sort equipment" title="Order items within each section"><option value="recorded">As listed</option><option value="alpha">Alphabetize · A–Z</option></select></label><label class="inventory-filter316"><span>Group</span><select id="inventory-view" aria-label="Organize equipment" title="Organize equipment"><option value="location">By location</option><option value="type">By type</option><option value="flat">Item list</option></select></label><button type="button" data-action="locations">Locations &amp; containers</button></div>
-   <div class="inventory-table-wrap"><table class="inventory-table"><thead data-no-fit315><tr><th scope="col" class="selection-col"><input type="checkbox" id="inventory-select-all310" aria-label="Select or deselect all visible items"></th><th scope="col">Name</th><th scope="col">Container</th><th scope="col"><button type="button" data-action="locations">Location</button></th><th scope="col" class="numeric">Worth (gp)</th><th scope="col" class="numeric">Qty.</th><th scope="col" class="numeric" id="weight-heading">Weight (Wt.)</th></tr></thead><tbody id="inventory-rows"></tbody></table><div id="empty-inventory" hidden></div></div>
+   <div class="inventory-table-wrap"><table class="inventory-table"><thead data-no-fit315><tr><th scope="col" class="selection-col"><input type="checkbox" id="inventory-select-all310" aria-label="Select or deselect all visible items"></th><th scope="col" class="inventory-name310">Name</th><th scope="col">Container</th><th scope="col"><button type="button" data-action="locations">Location</button></th><th scope="col" class="numeric">Worth (gp)</th><th scope="col" class="numeric">Qty.</th><th scope="col" class="numeric" id="weight-heading">Weight (Wt.)</th></tr></thead><tbody id="inventory-rows"></tbody></table><div id="empty-inventory" hidden></div></div>
    <div class="equipment-footer"><div class="equipment-utilities"><button type="button" class="text-button" data-action="rules">Weights &amp; prices</button><button type="button" class="text-button" id="undo" data-action="undo" disabled>Undo</button></div><div class="equipment-weight-total"><span>Total weight</span><strong id="equipment-total-weight" aria-label="Total carried weight"></strong></div></div>
   </div>
  </section><div id="merged-workspace"></div>
@@ -29388,21 +29386,22 @@ body[data-icons313=off] .sepia-icon313{display:none!important}
 #icons-dialog313 header{display:flex;align-items:center;justify-content:space-between;gap:10px}#icons-dialog313 label{display:block;margin:12px 0 6px;font-weight:600}#icons-dialog313 select,#icons-dialog313 input[type=search]{width:100%;padding:8px;border:1px solid var(--line);background:var(--panel2,var(--bg));color:var(--ink);font:inherit;min-width:0}#icons-dialog313 button{font:inherit;color:var(--ink);border:1px solid var(--line);border-radius:5px;background:var(--panel2,var(--bg));padding:7px 12px;cursor:pointer}#icons-dialog313 button:disabled{opacity:.5;cursor:not-allowed}
 #icons-dialog313 input[type=checkbox]{width:16px;height:16px;accent-color:var(--gold)}#icons-dialog313 p{margin:8px 0;color:var(--muted);font-size:.9em}#icons-dialog313 .icon-check313{display:flex;gap:8px;align-items:center;font-weight:400}#icons-preview313{display:flex;gap:14px;align-items:center;min-height:65px;background:var(--panel2,var(--bg));border:1px solid var(--line);border-radius:8px;padding:12px;margin:14px 0}#icons-preview313 .sepia-icon313{width:36px;height:36px;margin:0;flex-basis:36px}#icons-preview313 small{display:block;color:var(--muted)}.icons-actions313{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.icons-footer313{display:flex;justify-content:flex-end;gap:8px;margin-top:22px;border-top:1px solid var(--line);padding-top:14px}#icons-status313{min-height:1.5em;color:var(--gold)!important}#icons-error313{color:var(--danger)!important}.icon-target-help313{font-size:.82em!important}
 #context-menu313{box-sizing:border-box;position:fixed;inset:auto;margin:0;padding:5px;width:max-content;min-width:200px;max-width:min(350px,calc(100vw - 16px));max-height:min(520px,calc(100dvh - 16px));overflow:auto;z-index:2147483600;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink);box-shadow:0 14px 45px #0008;font:15px/1.3 var(--ui,system-ui)}
-#context-menu313[hidden]{display:none!important}#context-menu313 .context-title313{font-weight:700;padding:8px 10px;border-bottom:1px solid var(--line);margin-bottom:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--gold)}#context-menu313 button{display:flex;align-items:center;width:100%;border:0;border-radius:3px;padding:8px 10px;background:transparent;color:var(--ink);font:inherit;text-align:left;white-space:nowrap;cursor:pointer}#context-menu313 button:hover,#context-menu313 button:focus{background:color-mix(in srgb,var(--gold) 17%,transparent);outline:1px solid var(--gold)}#context-menu313 button[aria-disabled=true]{opacity:.5;cursor:not-allowed}#context-menu313 .danger313{color:var(--danger)}
+#context-menu313[hidden]{display:none!important}#context-menu313 .context-title313{font-weight:700;padding:8px 10px;border-bottom:1px solid var(--line);margin-bottom:4px;white-space:normal;color:var(--gold)}#context-menu313 button{display:flex;align-items:center;width:100%;border:0;border-radius:3px;padding:8px 10px;background:transparent;color:var(--ink);font:inherit;text-align:left;white-space:nowrap;cursor:pointer}#context-menu313 button:hover,#context-menu313 button:focus{background:color-mix(in srgb,var(--gold) 17%,transparent);outline:1px solid var(--gold)}#context-menu313 button[aria-disabled=true]{opacity:.5;cursor:not-allowed}#context-menu313 .danger313{color:var(--danger)}
 html:root body.sepia-ornate302.sepia-ledger310.register58 #inventory-rows tr[hidden]{display:none!important}
 html:root body.sepia-ornate302.sepia-ledger310.register58 .group-label{flex-wrap:nowrap!important;align-items:center!important;min-width:0!important}
-html:root body.sepia-ornate302.sepia-ledger310.register58 .group-label b{font-weight:700!important;text-transform:none!important;letter-spacing:normal!important;font-size:1.08em!important;white-space:nowrap!important;overflow:hidden;text-overflow:ellipsis}
+html:root body.sepia-ornate302.sepia-ledger310.register58 .group-label b{font-weight:700!important;text-transform:none!important;letter-spacing:normal!important;font-size:1.08em!important;white-space:normal!important}
 html:root body.sepia-ornate302.sepia-ledger310.register58 .inventory-folder313{display:flex!important;align-items:center;gap:4px;flex:1;min-width:0;padding:5px 2px!important;text-align:left!important;border:0!important;background:transparent!important;color:var(--gold)!important;line-height:1.2!important;white-space:nowrap!important;font:inherit!important;cursor:pointer}
 html:root body.sepia-ornate302.sepia-ledger310.register58 .inventory-folder313 .folder-arrow313{width:1em;flex:none;font-size:.85em}.inventory-folder313 .sepia-icon313{margin-right:2px}
 html:root body.sepia-ornate302.sepia-ledger310.register58 #merged-workspace :is(.mw-group-toggle,.mw-section-title){text-transform:none!important;font-weight:700!important;letter-spacing:normal!important}
 html:root body.sepia-ornate302.sepia-ledger310.register58 #merged-workspace [data-section-id=history]>.mw-section-header{display:none!important}
 html:root body.sepia-ornate302.sepia-ledger310.register58 #merged-workspace [data-section-id=history]>.mw-section-body{display:block!important}
 html:root body.sepia-ornate302.sepia-ledger310.register58 #equipment-card{container-type:inline-size;min-width:0!important}
-html:root body.sepia-ornate302.sepia-ledger310.register58 .inventory-table :is(td,th),html:root body.sepia-ornate302.sepia-ledger310.register58 .inventory-table .name-button{white-space:nowrap!important;overflow-wrap:normal!important;word-break:normal!important}
-html:root body.sepia-ornate302.sepia-ledger310.register58 .inventory-table .name-button{display:inline-flex!important;align-items:center!important;min-width:0!important;max-width:100%!important;overflow:hidden!important;text-overflow:ellipsis!important}
-html:root body.sepia-ornate302.sepia-ledger310.register58 .name-text313{display:block;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+html:root body.sepia-ornate302.sepia-ledger310.register58 .inventory-table :is(td,th),html:root body.sepia-ornate302.sepia-ledger310.register58 .inventory-table .name-button{white-space:normal!important;word-break:normal!important}
+html:root body.sepia-ornate302.sepia-ledger310.register58 .inventory-table .name-button{display:inline-flex!important;align-items:center!important;min-width:0!important;max-width:100%!important;overflow:visible!important;height:auto!important}
+html:root body.sepia-ornate302.sepia-ledger310.register58 .name-text313{display:block;min-width:0;white-space:normal}
 html:root body.sepia-ornate302.sepia-ledger310.register58 .inventory-table th{font-weight:700!important;font-size:1.04em!important;text-transform:none!important}
-html:root body.sepia-ornate302.sepia-ledger310.register58 .sheet-list13>*{white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;max-width:100%}
+html:root body.sepia-ornate302.sepia-ledger310.register58 .inventory-table thead .inventory-name310{width:35%!important}
+html:root body.sepia-ornate302.sepia-ledger310.register58 .sheet-list13>*{white-space:normal!important;overflow:visible!important;height:auto!important;max-width:100%}
 @container(max-width:680px){html:root body.sepia-ornate302.sepia-ledger310.register58 .inventory-table{min-width:510px!important;font-size:clamp(12px,2.8cqi,calc(18px * var(--text-scale58,1)))!important;table-layout:fixed!important}html:root body.sepia-ornate302.sepia-ledger310.register58 .inventory-table :is(td,th),html:root body.sepia-ornate302.sepia-ledger310.register58 .inventory-table .name-button{font-size:inherit!important;padding:4px!important}html:root body.sepia-ornate302.sepia-ledger310.register58 .inventory-table .inventory-name310{width:35%!important}.inventory-table .container-column310{max-width:80px}.inventory-table .name-line310{min-width:0}.inventory-table .grip{display:none!important}}
 @media(max-width:520px){#icons-dialog313{padding:15px}.icons-actions313 button{flex:1}#context-menu313{font-size:14px}}
 @media print{#icons-dialog313,#context-menu313,#icons-button313{display:none!important}html:root body.sepia-ornate302.sepia-ledger310.register58 #inventory-rows tr[hidden]{display:table-row!important}.inventory-folder313 .folder-arrow313{display:none}}
@@ -33033,5 +33032,128 @@ html:root body.sepia-ornate302.sepia-ledger310.register58 #modal-root .check-rol
  #checks-root .check-roll-panel326 .check-manual326 label {display:flex;align-items:center;gap:6px;flex-wrap:wrap}
 }
 </style>
+
+<script>
+(() => {
+ const installed = new WeakSet();
+ const fields = 'select:not([multiple]),input:not([type]),input:is([type="text"],[type="search"],[type="number"],[type="email"],[type="url"],[type="tel"])';
+ const tooltipId = 'sepia-full-field-value';
+
+ function addFullValueTip(doc) {
+  if (installed.has(doc)) return;
+  installed.add(doc);
+  const view = doc.defaultView;
+  const measure = doc.createElement('canvas').getContext('2d');
+  if (!measure) return;
+  const style = doc.createElement('style');
+  style.textContent = `#sepia-full-field-value {
+   position: fixed; inset: auto; margin: 0; z-index: 2147483601;
+   box-sizing: border-box; inline-size: max-content; max-inline-size: min(38rem, calc(100vw - 16px));
+   padding: 8px 11px; border: 1px solid var(--line, var(--rule, #808080));
+   background: var(--panel, #181c26); color: var(--ink, var(--text, #fff));
+   box-shadow: 0 3px 12px #0005; white-space: pre-wrap; overflow-wrap: anywhere;
+   font: inherit; line-height: 1.35; pointer-events: none;
+  }`;
+  doc.head.append(style);
+  const tip = doc.createElement('div');
+  tip.id = tooltipId;
+  tip.setAttribute('role', 'tooltip');
+  tip.setAttribute('popover', 'manual');
+  tip.setAttribute('data-no-fit315', '');
+  let target, hovered, dismissed;
+
+  function close() {
+   if (!target) return;
+   const otherDescriptions = (target.getAttribute('aria-describedby') || '').split(/\s+/)
+    .filter(id => id && id !== tooltipId);
+   if (otherDescriptions.length) target.setAttribute('aria-describedby', otherDescriptions.join(' '));
+   else target.removeAttribute('aria-describedby');
+   if (tip.matches(':popover-open')) tip.hidePopover();
+   tip.remove();
+   target = null;
+  }
+
+  function hiddenValue(field) {
+   if (!field?.matches(fields) || !field.isConnected || field === dismissed || (field.tagName === 'SELECT' && field.size > 1)) return '';
+   const label = field.tagName === 'SELECT' ? field.selectedOptions[0]?.label : field.value || field.placeholder;
+   if (!label?.trim() || !field.clientWidth) return '';
+   const cs = view.getComputedStyle(field);
+   const reserved = field.tagName === 'SELECT' ? Math.max(20, parseFloat(cs.fontSize)) :
+    field.type === 'search' || field.type === 'number' ? 18 : 0;
+   const width = field.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight) - reserved;
+   measure.font = cs.font || [cs.fontStyle, cs.fontWeight, cs.fontSize, cs.fontFamily].join(' ');
+   if ('letterSpacing' in measure) measure.letterSpacing = cs.letterSpacing === 'normal' ? '0px' : cs.letterSpacing;
+   return measure.measureText(label).width > width + 1 ? label : '';
+  }
+
+  function refresh(preferFocus = false) {
+   const focused = doc.activeElement;
+   const choices = preferFocus ? [focused, hovered] : [hovered, focused];
+   const field = choices.find(candidate => hiddenValue(candidate));
+   const value = hiddenValue(field);
+   if (!value) {
+    close();
+    return;
+   }
+   if (target !== field) {
+    close();
+    target = field;
+    const descriptions = target.getAttribute('aria-describedby');
+    target.setAttribute('aria-describedby', descriptions ? descriptions + ' ' + tooltipId : tooltipId);
+    (target.closest('dialog[open]') || target.closest('[role="dialog"]') || doc.body).append(tip);
+    tip.showPopover?.();
+   }
+   tip.textContent = value;
+   const rect = target.getBoundingClientRect();
+   const size = tip.getBoundingClientRect();
+   const left = Math.max(8, Math.min(rect.left, view.innerWidth - size.width - 8));
+   const below = rect.bottom + 6;
+   const top = below + size.height <= view.innerHeight - 8 ? below : Math.max(8, rect.top - 6 - size.height);
+   tip.style.left = left + 'px';
+   tip.style.top = top + 'px';
+  }
+
+  doc.addEventListener('pointerover', event => {
+   const field = event.target.closest?.(fields);
+   if (!field) return;
+   if (hovered !== field) dismissed = null;
+   hovered = field;
+   refresh();
+  });
+  doc.addEventListener('pointerout', event => {
+   if (event.target === hovered && (!(event.relatedTarget instanceof view.Node) || !hovered.contains(event.relatedTarget))) {
+    hovered = null;
+    refresh();
+   }
+  });
+  doc.addEventListener('focusin', () => { dismissed = null; refresh(true); });
+  doc.addEventListener('focusout', () => view.queueMicrotask(refresh));
+  for (const eventName of ['input', 'change']) {
+   doc.addEventListener(eventName, event => {
+    if (event.target === target || event.target === doc.activeElement) refresh();
+   });
+  }
+  doc.addEventListener('keydown', event => {
+   if (target && event.key === 'Escape') {
+    dismissed = target;
+    close();
+   }
+  });
+  doc.addEventListener('scroll', () => { if (target) refresh(); }, true);
+  view.addEventListener('resize', () => { if (target) refresh(); });
+  new MutationObserver(() => { if (target && !target.isConnected) close(); })
+   .observe(doc.body, { childList: true, subtree: true });
+ }
+
+ function installTracker(frame) {
+  if (!frame.matches?.('iframe.sepia-psionics-frame')) return;
+  const doc = frame.contentDocument;
+  if (doc?.querySelector('.app-shell')) addFullValueTip(doc);
+ }
+ addFullValueTip(document);
+ document.querySelectorAll('iframe.sepia-psionics-frame').forEach(installTracker);
+ document.addEventListener('load', event => installTracker(event.target), true);
+})();
+</script>
 </body>
 </html>
