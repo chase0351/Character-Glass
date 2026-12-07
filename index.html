@@ -34894,6 +34894,7 @@ function bootstrapGlass(){
  document.body.append(returns);
  const get=id=>root.querySelector("#cg-"+id);
  const nativeOverview=createGlassNativeOverview();
+ const demoPackId="glass-demo-pack";
  let view="body",back=false,hoverPart="",part="",hoverItem="",item="",wear=false,attribute="",hoverAttribute="",recentAttribute="",attributeReference=false,storageSelection=null,menuItem="",scheduled=0,active="",modifyLook=false;
  const itemBy=id=>model.items().find(row=>String(row.id)===String(id));
  const storage=createGlassStorage({
@@ -35114,7 +35115,11 @@ function bootstrapGlass(){
  }
  function render(){
   const c=model.character(),id=String(c?.id||"");
-  if(id!==active){active=id;part="";hoverPart="";item="";hoverItem="";attribute="";hoverAttribute="";recentAttribute="";attributeReference=false;storageSelection=null;wear=false;modifyLook=false;}
+  if(id!==active){
+   active=id;part="";hoverPart="";item="";hoverItem="";attribute="";hoverAttribute="";recentAttribute="";attributeReference=false;storageSelection=null;wear=false;modifyLook=false;
+   const demoPack=c?.inventory?.some(row=>row.id===demoPackId)&&model.equippedAt("back").some(row=>row.id===demoPackId);
+   if(demoPack){view="body";back=true;part="back";item=demoPackId;}
+  }
   get("character-name").textContent=characterActive()?c.name||"Unnamed character":"";
   const valid=characterActive();
   const canDemo=!valid||(!c.name&&model.items().length===0);
@@ -35134,24 +35139,25 @@ function bootstrapGlass(){
  }
  function createDemo(){
   const state=app.state();
-  const existing=state.characters.find(row=>row.inventory?.some(entry=>entry.id==="glass-demo-pack"));
+  const existing=state.characters.find(row=>row.inventory?.some(entry=>entry.id===demoPackId));
   if(existing){app.select(existing.id);schedule();return;}
   const rules=app.rules,c=rules.fresh();
+  const plate=window.SepiaInventory.catalog().find(row=>row.id==="plate");
+  const armorId="glass-demo-armor";
   Object.assign(c,{name:"Teldryn",hpCurrent:17,hpMax:17,abilities:{str:10,dex:8,con:11,int:15,wis:12,cha:5}});
   function gear(id,name,weight,cost,more={}){return {id,name,qty:1,weight,cost,category:"gear",placeId:"body",unitVersion15:1,carried:true,...more};}
   c.inventory=[
-   gear("glass-demo-pack","Leather backpack",20,5,{container51:true,equipped:true,equippedAs:"Worn on back"}),
-   gear("glass-demo-armor","Leather armor",150,15,{category:"armor",equipped:true,equippedAs:"Worn on torso"}),
-   gear("glass-demo-glove","Leather glove",10,1,{equipped:true,equippedAs:"Right hand"}),
-   gear("glass-demo-sack","Small sack",10,1,{container51:true}),
+   gear(demoPackId,"Leather backpack",20,5,{container51:true,equipped:true,equippedAs:"Worn on back"}),
+   gear(armorId,plate.name,plate.weight,plate.cost,{catalogId:plate.id,category:plate.category,ac:plate.ac,equipped:true,equippedAs:"Worn on torso"}),
    gear("glass-demo-rope","Rope, 50 feet",50,1,{catalogId:"rope"}),
    gear("glass-demo-rations","Dry rations, 1 week",50,5),
-   gear("glass-demo-torch","Torch",10,.2)
+   gear("glass-demo-torch","Torch",10,.2,{catalogId:"torches"})
   ];
+  c.equipped.armor=armorId;
   rules.CARGO.sync(c);
-  const pack=c.cargo.locations.find(loc=>loc.containerItem51==="glass-demo-pack");
+  const pack=c.cargo.locations.find(loc=>loc.containerItem51===demoPackId);
   if(pack){
-   for(const id of ["glass-demo-sack","glass-demo-rope","glass-demo-rations"])rules.CARGO.moveItem(c,id,pack.id);
+   for(const id of ["glass-demo-rope","glass-demo-rations","glass-demo-torch"])rules.CARGO.moveItem(c,id,pack.id);
   }
   rules.CARGO.sync(c);
   app.replaceState({...state,characters:[...state.characters,c],active:c.id});
