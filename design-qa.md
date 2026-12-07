@@ -25,4 +25,22 @@ Chrome at 1058 and 390 pixels passed the attribute hover and selection, gold-hig
 
 The overview uses the live Sepia coin ledger and load summary. An independent Chrome session opened Edit Coins, Transfer, Make Change, and the Encumbrance chart. The sourced bulk lookup matches 32 of 69 catalog records directly. Unsupported or ambiguous variants remain unrecorded.
 
+## NWN menu theme
+
+The [approved Character tab mockup](D:/Codex/Scratch/character-glass-nwn-attribute-symbols.png) and the [development capture](D:/Codex/Scratch/character-glass-menu-after-1536.png) show Teldryn from behind with the backpack selected. Each is 1536 × 1024 pixels at 1× density.
+
+- [Full-screen and focused attribute comparison](D:/Codex/Scratch/character-glass-menu-comparison.png)
+- [1058 px development capture](D:/Codex/Scratch/character-glass-menu-after-1058.png)
+- [390 px development capture](D:/Codex/Scratch/character-glass-menu-after-390.png)
+
+The first capture showed navy gutters, brown panels, gold dividers, ornate lettering, and a blank artwork area in the container description. The revised build uses nearly black panels, gray rules, ivory Georgia text, the raised Character tab, and the six 16 × 16 glyphs from the game. The matching container view shows its name, worn position, total weight, and existing worn-item artwork. Item rows, armor class, and the pack grid use live character data. Georgia has a slightly heavier appearance than the mockup lettering.
+
+The packing grid's narrow viewport overflow was fixed by constraining each cell to its column. The revised build passed width checks at all three sizes. Browser checks also passed for attribute hover and selection, mannequin flip, the backpack and purchase icons, overview, and return from Sheet tools. No runtime exceptions were observed in these checks.
+
+## Approved Character tab
+
+The [approved mockup](D:/Codex/Scratch/character-glass-original-icon-matching-backpack-mockup.png) and [development capture](D:/Codex/Scratch/character-glass-build/approved-design-desktop.png) share the dark frame, single-width dividers, gold Character tab profile, and mannequin controls. The worn backpack and its close-up show the same clasp, straps, and pouches from different angles. The capture uses live inventory rows, calculated armor class, and the saved pack contents.
+
+Chrome checks passed at 1536, 666, and 390 px. They covered front and rear plate artwork, fitted body regions, the switch back to the felt mannequin after unequipping plate, older saved gear records, and the worn and packing views. The purse, encumbrance, item icons, purchase catalog, and return from Sheet tools also passed.
+
 final result: passed
