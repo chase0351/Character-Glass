@@ -19,4 +19,10 @@ The five Character tab mockups cover the idle overview, equipped-item close-up, 
 
 The source-backed bulk lookup and bespoke item artwork cover an initial set of equipment. Separate character-sheet transfers are available through Sheet tools. The preview is served from a separate loopback origin.
 
+## Character tab annotation review
+
+Chrome at 1058 and 390 pixels passed the attribute hover and selection, gold-highlighted reference, mannequin silhouette and both torso views, AC display, individual bulk codes, inventory column fit, and overview and Sheet tools round-trip. The outlined figure uses separate contours for front and back. The storage and item lists flow with the page.
+
+The overview uses the live Sepia coin ledger and load summary. An independent Chrome session opened Edit Coins, Transfer, Make Change, and the Encumbrance chart. The sourced bulk lookup matches 32 of 69 catalog records directly. Unsupported or ambiguous variants remain unrecorded.
+
 final result: passed
