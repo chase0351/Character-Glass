@@ -1,4 +1,4 @@
-name: Publish Sepia
+name: Publish Character Glass
 
 on:
   push:
@@ -24,7 +24,7 @@ jobs:
       contents: read
       pages: read
     steps:
-      - name: Check out Sepia
+      - name: Check out Character Glass
         uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
 
       - name: Read Pages configuration

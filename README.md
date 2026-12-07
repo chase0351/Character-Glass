@@ -17,9 +17,9 @@ Use the curved arrow to flip the mannequin. Pick the backpack, then use the back
 ## Branches and releases
 
 - `development` holds Character Glass changes and the test build.
-- `main` is the release branch. Its initial baseline comes from Sepia's published branch.
+- `main` is the release branch. The Pages workflow publishes releases from this branch.
 - `upstream` points to the original Sepia project. Keep Character Glass changes on the fork.
 
-Keep `index.html` standalone. The local preview uses a dedicated origin for its Vault. Give any hosted preview a different origin from Sepia before accepting character data, since browser storage is shared by origin.
+Keep `index.html` standalone. Hosted builds use Character Glass storage keys, so players can use both apps on the same GitHub Pages domain. Use Vault / Accounts to bring over a Sepia backup.
 
 The packing view shows the earliest sourced bulk code in the current lookup for each matched item. Items without a comparable published value appear under Unplaced. Same-sheet moves in the Storage Directory use the inventory engine. Separate character-sheet transfers use Sheet tools.

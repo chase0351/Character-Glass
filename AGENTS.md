@@ -8,5 +8,5 @@
 - Requests to fix, improve, or update Sepia authorize development work, not publication. Do not push app changes to `main`, merge development changes into `main`, or manually run the publishing workflow unless the user explicitly requests a release or publication to the live site.
 - Before an authorized release, review the complete diff from `main` and verify that only the intended changes will be published. Preserve unrelated unfinished development work.
 - After an authorized release, verify the publishing result and bring `development` up to date without discarding unreleased work.
-- Keep the `Publish Sepia` workflow restricted to `refs/heads/main`. Development changes must not deploy to the public site. Keep any hosted Character Glass preview on a different origin from Sepia so the browser Vaults are isolated.
+- Keep the `Publish Character Glass` workflow restricted to `refs/heads/main`. Development changes must not deploy to the public site. Keep browser storage keys scoped to Character Glass on hosted builds, including previews that share an origin with Sepia.
 - Preserve the complete standalone app in `index.html`; do not replace it with a reduced or simplified app.
