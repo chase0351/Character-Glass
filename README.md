@@ -1,33 +1,25 @@
-# Sepia
+# Character Glass
 
-Sepia is a standalone tabletop character app.
+Character Glass is a standalone tabletop character app forked from [Sepia](https://github.com/chase0351/Sepia). The new Character tab uses Sepia's inventory, encumbrance, and Vault engine. Sheet tools opens the rest of the inherited app.
 
-**Live app:** https://chase0351.github.io/Sepia/
+## Test the development branch
 
-## Branches
-
-| Branch | Purpose |
-| --- | --- |
-| [development](https://github.com/chase0351/Sepia/tree/development) | Ongoing changes and testing. Changes here do not automatically update the live app. |
-| [main](https://github.com/chase0351/Sepia/tree/main) | The approved version published on GitHub Pages. |
-
-## Local development
-
-From the checkout on `development`, start the local preview with Python 3.
+Run this from the checkout with Python 3.
 
 ```sh
-python -B -m http.server 4173 --bind 127.0.0.1
+python -B -m http.server 4189 --bind 127.0.0.1
 ```
 
-Open [the local preview](http://127.0.0.1:4173/) and refresh after editing `index.html`. Use `git pull --ff-only` to bring in changes from GitHub and `git push` to publish your development commits.
+Open [Character Glass on port 4189](http://127.0.0.1:4189/). On first use, choose a local account, then select **Load demo character** on the blank sheet. The demo adds Teldryn alongside existing records. Use **Vault / Accounts** to import an existing backup when you want to test with your own character.
 
-## Release process
+Use the curved arrow to flip the mannequin. Pick the backpack, then use the backpack icon beneath the item list to switch between packing and worn views. Open **Storage** and right-click a destination folder to find an item to move. The folder's action button offers the same move list.
 
-1. Make and review app changes on `development`.
-2. Wait for the owner to explicitly request publication.
-3. Merge the approved changes into `main`.
-4. Check that the **Publish Sepia** workflow succeeds.
+## Branches and releases
 
-Changes to `index.html` or `.nojekyll` on `main` trigger publication. The publishing workflow also supports a manual redeployment of `main`; its jobs skip runs from other branches. Documentation-only changes do not deploy.
+- `development` holds Character Glass changes and the test build.
+- `main` is the release branch. Its initial baseline comes from Sepia's published branch.
+- `upstream` points to the original Sepia project. Keep Character Glass changes on the fork.
 
-See [AGENTS.md](AGENTS.md) for the development and release instructions followed by coding assistants.
+Keep `index.html` standalone. The local preview uses a dedicated origin for its Vault. Give any hosted preview a different origin from Sepia before accepting character data, since browser storage is shared by origin.
+
+The packing view shows the earliest sourced bulk code in the current lookup for each matched item. Items without a comparable published value appear under Unplaced. Same-sheet moves in the Storage Directory use the inventory engine. Separate character-sheet transfers use Sheet tools.
