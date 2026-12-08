@@ -1,0 +1,2083 @@
+{
+  "bookId": "adnd2-spells-arabian-adventures",
+  "entries": {
+    "published-spell:adnd2-spells-arabian-adventures:wizard-1-alternormalwinds": {
+      "sections": [
+        {
+          "page": 112,
+          "text": "Alter Normal Winds (Alteration)\n\nProvince: Wind Range: 0 Components: V, S, M Duration: 1 hour/level Casting Time: 1 round Area of Effect: Sphere 10 ft. in diameter/level Saving Throw: None\n\nThis spell enables the caster to harness a nonmagical wind and change its force by one rank, as shown on Table 79, “Weather Conditions,” in the DMG. For example, “becalmed” conditions (those found on a still day) can be become a light breeze. And a light breeze either can be diminished to becalmed conditions or increased to a favorable wind. The spell works equally well in an enclosed area, such as a dungeon, where “wind conditions” are considered becalmed.\n\nWizards who are levels 9 and under can modify only natural winds of storm force or less. They can increase a storm-force wind to gale-force, but cannot affect an existing gale-force wind. At 10th level, a wizard can alter gale-force winds, and at 15th level, he can reduce hurricane-force winds.\n\nThe change caused by this spell is immediate, with the area of effect centered on the caster. He can alter the wind only once (which means by one level only). As long as a wind is shaped by this spell, subsequent alter wind spells cannot affect the same area. Other magics that change wind or weather can affect an altered wind, however. When the alter wind spell ends, the air returns to its original state.\n\nAlter wind has no effect on creatures of elemental air. Nor does it affect creatures that use air in their attacks. The wind cannot deflect an enemy’s breath weapon and send it back toward the attacker, for example. However, alter wind does enable the caster to move nonmagical fog, dust, or poisonous gas out of his way, negating its effects for 1d6 rounds.\n\nThe material component of this spell is a small silver tube, through which the caster blows to attract the wind’s attention."
+        },
+        {
+          "page": 154,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Alter Normal Winds",
+                "Wiz 1",
+                "112"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-1-avertevileye": {
+      "sections": [
+        {
+          "page": 112,
+          "text": "Avert Evil Eye (Abjuration) Reversible\n\nProvince: Universal Range: Touch Components: V, S, M Duration: 24 hours/level Casting Time: 1 Area of Effect: 1 object and creature Saving Throw: None\n\nThis is a common and popular spell in the Land of Fate. The danger of the evil eye (see Chapter 5) is ever-present, and the wise and the cautious often seek protection from its glare.\n\nAvert evil eye protects one creature against this danger. The wizard casts the spell upon a single blue bead made of glass, while voicing the recipient’s common name (or identity). The caster must touch the bead, but he needn’t touch the recipient. The bead is then sewn into the fabric of the recipient’s outer clothing, or crushed and placed in the recipient’s drink. Most rulers with a wizard handy prefer the latter method; the outward show of such a bead might be construed as fear, and a wise emir does not show fear to his people.\n\nAs long as the bead is in the recipient’s possession—or for the duration of the spell, if it’s imbibed—any check against the evil eye is automatically effective. Further, avert evil eye provides a +1 bonus to all saving throws vs. enchantment/charm magic. It also provides a +2 saving throw bonus vs. the effects of the curse spell. It offers no protection against a curse wrought by other means (magical or otherwise).\n\nThe reverse of this spell, attract evil eye, requires a black bead instead of blue. The target is allowed a saving throw vs. spells; if it succeeds, he is immune and the bead is worthless. If the saving throw fails, the target attracts the evil eye automatically, regardless of his own modesty and humility, with all ill effects as noted for this foul curse (-2 penalty to saving throws, ability checks, and proficiency checks; new encounters are “indifferent” at best). In addition, the recipient of the reverse spell suffers a -1 penalty to all saving throws vs. enchantment/charm spells, as well as a -2 penalty when saving vs. all curses (not just those created by the spell)."
+        },
+        {
+          "page": 113,
+          "text": "Avert evil eye negates the effects of attract evil eye, but only if the former precedes the latter. Once the evil eye is upon the victim, only stronger magic such as remove curse or quest can remove it."
+        },
+        {
+          "page": 154,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Avert Evil Eye",
+                "Wiz 1",
+                "112"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-1-coolstrength": {
+      "sections": [
+        {
+          "page": 113,
+          "text": "Cool Strength (Alteration)\n\nProvince: Sea Range: Touch Components: V, S, M Duration: 12 hours/level Casting Time: 1 round Area of Effect: 1 creature Saving Throw: None\n\nCool strength prevents sunstroke, heat exhaustion, sunburn, and other harmful effects associated with hostile environments. The effects last 12 hours for every experience level the caster has. This spell is useful for desert travel as well as long voyages at sea—\n\nanywhere blistering heat is abundant and fresh water is scarce.\n\nEven a cold-blooded or water-based creature can benefit from this magic. The spell keeps damp-skinned creatures damp. However, it does not allow water-breathing creatures to function on dry land.\n\nThis magic cannot stave off the vultures indefinitely. Once its protection ends, cool strength will not work again on the same creature for twice the length of time its protection lasted; attempts to cast similar spells fail in the same way.\n\nThe material components of this spell are a pinch of sand, a drop of water, and a drop of blood from the recipient creature. Recipients that lack blood (e.g., sandlings) may substitute another life-giving bodily fluid. Creatures that totally lack any such fluid (e.g., undead) cannot receive the benefits of this spell."
+        },
+        {
+          "page": 154,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Cool Strength",
+                "Wiz 1",
+                "113"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-1-firetruth": {
+      "sections": [
+        {
+          "page": 113,
+          "text": "Fire Truth (Divination)\n\nProvince: Flame Range: 5 yds. Components: V, S, M Duration: 10 rounds Casting Time: 1 turn Area of Effect: 1 target creature Saving Throw: None\n\nBy means of this spell, the caster and those accompanying him can determine whether someone speaks the truth or knowingly lies. A special candle serves as the material component of this spell (see below). Its flame is fed by the veracity of the target individual’s words—whether they’re spoken aloud or given in sign language.\n\nWhen casting the spell, the wizard must light the candle in the presence of the target (no farther than 5 yards away). The wizard himself must question the target. The candle remains lit as long the target answers truthfully. An intentional half-truth or slight deception causes the flame to gutter. An outright lie extinguishes the flame, ending the spell. Otherwise the spell lasts 10 rounds, or for 10 questions, whichever comes first. At the end of that period, the flame flares brightly, then goes out.\n\nTruth is subjective to the target. If the target truly believes something, then the candle registers it as truth. “I don’t know” or a similar response has no effect on the candle if the target is truly ignorant.\n\nThe fire truth spell allows no saving throw, but it can be rendered useless by other magics, such as a philter of glibness or an undetectable lie (reverse of the priest spell detect lie).\n\nFire truth is used most often in business and matters of state, where the veracity is important, and the target creature is (supposedly) willing and interested in telling the truth. When signing a contract, for example, that target is often asked to verbally attest to his honesty. (“Do you swear that the information here is true? Do you plan to uphold this contract?”)\n\nThe candle required for this spell is made of a rare form of desert bee’s wax. It costs 300 gp ready-made, and is available only through holy men (usually moralists). The wizard can make the candle himself in a week, after investing 100 gp in the raw materials."
+        },
+        {
+          "page": 154,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Fire Truth",
+                "Wiz 1",
+                "113"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-1-float": {
+      "sections": [
+        {
+          "page": 114,
+          "text": "Float (Alteration)\n\nProvince: Sea Range: Touch Components: V, S, M Duration: 1 turn/level Casting Time: 1 Area of Effect: 1 creature or object Saving Throw: Neg.\n\nA recipient of this spell becomes exceptionally buoyant in water. He floats straight up to the surface like a cork, carrying up to 10 pounds of “baggage” per level of the caster. Air-breathing creatures with benefit of this spell are safe from drowning unless they are prevented from rising to the surface. The float spell does not imbue the recipient with the swimming proficiency, but it keeps a character on the surface, where he can breathe, at least until the spell wears off.\n\nIf the caster touches an object instead of a creature, he can successfully float an item weighing up to 10 pounds per experience level. (This is harder than lifting a creature, who in theory is already somewhat buoyant.) For example, an experienced wizard might use float to raise a treasure chest from the seafloor.\n\nAt roughly 50 feet per round, the ascent is swift, but the recipient stops if he (or it) encounters some obstacle. A floating creature moves around as he normally would; the spell does not interfere with normal swimming or movement, even if the recipient is diving or swimming downward. However, as soon as the individual stops swimming, he floats toward the surface. There are no ill effects of this rapid rise, regardless of his original depth.\n\nThe material component of float is a bit of cork. The wizard champs on it when casting the spell."
+        },
+        {
+          "page": 154,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Float",
+                "Wiz 1",
+                "114"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-1-movesand": {
+      "sections": [
+        {
+          "page": 114,
+          "text": "Move Sand (Evocation)\n\nProvince: Sand Range: 30 yds. Components: V, S, M Duration: 2 rounds or less Casting Time: 1 Area of Effect: 3-ft. cube/level Saving Throw: Special"
+        },
+        {
+          "page": 114,
+          "text": "This magic allows the caster to direct the movement of sand in a localized area—even against the forces of wind, gravity, and spells that are 2nd level or lower. Control is by sheer will and expressive gesture; the caster does not have to touch the sand directly, but he must be able to see it during the spellcasting. In all cases, movement of the sand is slow and obvious.\n\nThis spell only functions in areas with a large amount of loose sand or dry earth, such as a desert, beach, or windswept barren. All or part of the loose sand in the area can be moved (within limits of the spell). Move sand does nothing in areas of solid rock, abundant plant life, or great moisture; all three cause the spell to fail.\n\nMove sand can prevent sand from blowing or drifting into a designated area, or help the caster dig out an area that has been covered. It serves equally well in the careful removal of sand from buried objects (even the living). The spell also can serve to create a drift that temporarily blocks an enemy’s view.\n\nIn certain situations, move sand can be used to trigger a slide of sand from atop a dune, or to protect individuals caught in such a sandslide. To determine success, roll\n\n1d20 and note the result. Then roll 1d8 and add the caster’s level to determine a second result. If the second result is higher, the caster succeeds in triggering the sandslide. Otherwise the sand moves (or fails to move) normally.\n\nIf this spell is used to deliberately lift sand or dust that is stable or at rest in calm conditions, it can create a cloud which obscures an enemy’s vision. The cloud remains airborne for one round, and measures up to 20 feet by 10 feet across, by 5 feet deep. All missile attacks through such a cloud suffer a -1 THAC0 penalty. Saving throws against attacks that must be aimed—such as lightning bolts—are made with a +1 bonus.\n\nThe material component is a handful of sand."
+        },
+        {
+          "page": 155,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Move Sand",
+                "Wiz 1",
+                "114"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-1-sandjambiya": {
+      "sections": [
+        {
+          "page": 114,
+          "text": "Sand Jambiya (Evocation)\n\nProvince: Sand Range: Touch Components: V, S, M Duration: 1d6 rounds +1 round/level Casting Time: 1 Area of Effect: 1 item Saving Throw: None"
+        },
+        {
+          "page": 115,
+          "text": "This spell turns a fistful of sand into a keen-edged, dun-colored metallic blade, held firmly by the caster. Like an actual jambiya (a kind of dagger), it is double-edged and curved. The blade can measure no more than twice the length of the caster’s own hand, and it can weigh no more five pounds. (The caster determines the size.) The weapon is as hard as steel, but cannot be affected by magnetic forces or heat, and it is not a good conductor.\n\nThe sand jambiya deals 1d4 + 1 points of damage. For purposes of determining which creatures or objects are vulnerable to it, the blade is a +1 magical weapon. A sand jambiya crumbles into loose sand under the following conditions: when it’s dispelled, upon the caster’s mental command, upon the caster’s death or loss of consciousness, or at the end of the spell’s duration.\n\nWhen combined with flying jambiya, this spell can create an airborne weapon."
+        },
+        {
+          "page": 155,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Sand Jambiya",
+                "Wiz 1",
+                "114"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-1-sandquiet": {
+      "sections": [
+        {
+          "page": 115,
+          "text": "Sand Quiet (Alteration)\n\nProvince: Sand Range: Touch Components: V, S, M Duration: 1d4 rounds +1 round/level Casting Time: 1 Area of Effect: 1 creature or item Saving Throw: Neg.\n\nThis spell causes silence to reign in the area immediately surrounding a touched item or creature. The effects resemble those of the priest spell silence,\n\n15-foot radius, but without the area effect. The target is “muffled.” All sounds emanating from the target— including those caused by something striking it—are transmitted far away and emitted in a random location (defined below). Likewise, sounds created by something that is held by or attached to the target are randomly displaced.\n\nThe recipient item or being is allowed a saving throw. If the saving throw succeeds, the spell fails and is lost. As usual, a recipient who wishes to be silenced (such as the caster himself) can waive his saving throw.\n\nUnlike silence, sand quiet does not prevent the recipient from speaking words of activation, such as those for magical items. Nor does it prevent him from"
+        },
+        {
+          "page": 115,
+          "text": "uttering the vocal components of spellcasting. The recipient’s ability to cast a spell is unchanged as long as that spell does not have a sound-based effect. (The shout spell, for example, won’t work.) Noise-based attacks (such as the wail of a banshee or roar of an androsphinx) are not canceled. They still occur, but like any sound, their effects are turned elsewhere.\n\nWhere, then, do the “muffled” sounds go? They emanate from random locations as distant from their actual source as 2d6 miles plus 1 mile per level of the caster. The new location may lie in any of the eight cardinal directions from the source—i.e., north, south, east, west, and their combinations—but not up or down. (The DM rolls 1d8 and assigns a direction to each result.) Other individuals at these locations can hear the recipient of this spell clearly. These (often confused) individuals are also vulnerable to the effects of any sound-based attack cast against the recipient.\n\nDue to the injury, confusion, and annoyance such errant sounds can cause, several local emirs have forbidden the use of this spell within 20 miles of their palaces. Other rulers both permit and enjoy these interruptions. If the errant sounds appear interesting, the emirs may send out guards or mages to investigate. Adventurers should check local customs before casting sand quiet.\n\nThe material component of this spell is two handfuls of sand, sprinkled upon the recipient. In combat, a successful attack roll may be required to apply the sand."
+        },
+        {
+          "page": 155,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Sand Quiet",
+                "Wiz 1",
+                "115"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-1-sandslumber": {
+      "sections": [
+        {
+          "page": 115,
+          "text": "Sand Slumber (Enchantment/Charm)\n\nProvince: Sand Range: Touch Components: V, S, M Duration: 1d4 + 2 rounds Casting Time: 1 Area of Effect: 1 creature Saving Throw: Special\n\nThis spell causes a magical sleep to come upon a single, living being of any species, class, or level, provided the individual normally needs sleep. The spell cannot affect undead creatures or magical constructs. It can, however, affect genies and extradimensional beings."
+        },
+        {
+          "page": 116,
+          "text": "The target is allowed a saving throw vs. spells. If the save fails, the victim instantly sinks into a slumber for the duration of the spell, typically falling down and dropping held items. This fall never awakens the victim, but any subsequent violent impact or attack will do so. Noises alone cannot rouse the target of this spell. If the save succeeds, the victim is merely slowed—just as if he were affected by slow, a 3rd-level wizard spell—for a single round.\n\nThe material component of this spell is a pinch of fine sand, cast into or sprinkled upon the face of the being to be affected. In combat, a successful attack roll is required to apply the sand."
+        },
+        {
+          "page": 155,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Sand Slumber",
+                "Wiz 1",
+                "115"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-1-seasight": {
+      "sections": [
+        {
+          "page": 116,
+          "text": "Sea Sight (Divination)\n\nProvince: Sea Range: Touch Components: V, S, M Duration: 2 rounds/level Casting Time: 1 Area of Effect: 1 creature Saving Throw: None\n\nThe recipient of this spell gains the ability to see beneath the waves almost as easily as he can on land. His range of vision underwater becomes twice what it is normally. (See “underwater combat” in the Dungeon Master’s Guide for details.) For example, the base range of sight for characters is normally 50 feet in fresh water and 100 feet in sea water; with this spell, it becomes\n\n100 feet and 200 feet, respectively. Modifications because of depth, underwater vegetation, and darkness still apply. For example, at a depth of 50 feet in fresh water, a character can normally see 10 feet; with this spell, he can see 20 feet."
+        },
+        {
+          "page": 116,
+          "text": "More importantly, sea sight enables a recipient who is above the water’s surface to stare down into it without the problems of refraction and reflection. His range of vision equals his usual base range (doubled by the spell), minus his distance above the water. There is no depth penalty, but rules for darkness and vegetation still apply.\n\nFor example, an ocean-faring character can normally see up to 200 feet underwater with this spell. If he stands on a ship deck 20 feet above the water, he can still see 180 feet below the surface. In this way, he can watch for attackers swimming up from below.\n\nThe material component of sea sight is the eye of an octopus or squid, which is destroyed during the casting."
+        },
+        {
+          "page": 155,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Sea Sight",
+                "Wiz 1",
+                "116"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-1-tracelesstravel": {
+      "sections": [
+        {
+          "page": 116,
+          "text": "Traceless Travel (Alteration)\n\nProvince: Sand Range: Touch Components: V, S, M Duration: 1 turn/level Casting Time: 6 Area of Effect: Special Saving Throw: None\n\nThis spell allows the recipient—either an individual or his mount—to tread upon sandy ground without leaving a visible trace. On other terrains, the spell is worthless.\n\nThe caster must gather a handful of sand. Then he must shed a tear that falls to the ground. The teardrop leaves a visible stain, marking the spot where the spell effect begins. From that point on, the sand (or sandy terrain) will not show the recipient’s footprints—or any other physical track he normally would make. The sand creates a cushion of air above its surface upon which the recipient walks. The cushion remains for one round, allowing a pursuer or companion who follows closely to be similarly concealed, provided he takes exactly the same route.\n\nAlthough it is invisible to the naked eye, the path traveled by the recipient radiates magic for 1d4 turns after casting, regardless of how much the sand or air is subsequently disturbed. Further, creatures that track by scent or heat are not thwarted by this spell.\n\nAs noted, the material components of this spell are a handful of sand and the caster’s teardrop."
+        },
+        {
+          "page": 155,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Traceless Travel",
+                "Wiz 1",
+                "116"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-1-waterbane": {
+      "sections": [
+        {
+          "page": 117,
+          "text": "Waterbane (Abjuration)\n\nProvince: Sea Range: Touch Components: V, S, M Duration: 1 day or 1 day/level Casting Time: 1 Area of Effect: 1 creature or object Saving Throw: None\n\nThis spell keeps the caster, another being, or an object from getting wet. It offers protection against water in liquid form—saltwater as well as fresh. It does nothing against corrosive acids and poisons, however, even when they’re diluted in water. Further, the spell has no effect, either good or bad, upon creatures from the Elemental Plane of Water.\n\nA living recipient can walk through a pouring rain, dive into a pool, or stand beneath a waterfall, and he’ll still emerge with dry clothing and every hair in place. The spell does not prevent drowning. Nor does it enable the recipient to breathe underwater or swim if he could not do so before. It does, however, keep the recipient and everything on him dry for one day.\n\nWhen cast upon an object, waterbane renders it completely watertight for a period of one day per level of the caster. For instance, a grain barrel protected with waterbane can be cast into the sea, and then wash ashore several days later with its contents completely dry.\n\nThe material components of this spell are a bit of wax and some paper."
+        },
+        {
+          "page": 155,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Waterbane",
+                "Wiz 1",
+                "117"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-1-windcompass": {
+      "sections": [
+        {
+          "page": 117,
+          "text": "Wind Compass (Alteration)\n\nProvince: Wind Range: 0 Components: V, S, M Duration: 1 hour/level Casting Time: 1 Area of Effect: Caster Saving Throw: None\n\nBy casting this spell, the wizard creates a tiny, moaning wind that sounds in his ear alone. Its steady tone is anchored to a single compass direction chosen by the caster. When his ear is turned toward that"
+        },
+        {
+          "page": 117,
+          "text": "direction, the tone is correct. When the caster turns aside from that direction, moving his ear to the right or left, the tone rises or falls accordingly. Returning to the proper course restores the proper hum. Loud noises may drown out the hum, but ordinary conversation does not.\n\nThe wind compass spell is most useful on overcast nights and in blinding sandstorms, when visibility is greatly reduced. The spell allows the caster to travel unerringly in a chosen direction. It cannot guide him along a complex or circuitous route, however, nor can it help him find landmarks. It only reveals his heading (e.g., “northwest”).\n\nThe caster can choose to end this spell before its usual duration is up, if he so chooses. He does not have to concentrate to maintain it, however, and can cast other spells while the wind compass is in operation.\n\nThe material component of this spell is a bit of earth mixed with spittle, cast into the air."
+        },
+        {
+          "page": 155,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Wind Compass",
+                "Wiz 1",
+                "117"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-2-banishdazzle": {
+      "sections": [
+        {
+          "page": 118,
+          "text": "Banish Dazzle (Divination)\n\nProvince: Flame Range: Touch Components: V, S, M Duration: 2 rounds +1 round/level Casting Time: 2 Area of Effect: 1 creature Saving Throw: None\n\nThis magic enables the caster or another individual he touches to see clearly in or through blinding sun, free from the effects of heat shimmer. The recipient knows that mirages and common illusions (the result of 5th-level spells or less) are not real. The recipient also receives saving throw bonuses of +4 vs. color spray, fire charm and similar visual spells related to color, heat, or fire.\n\nThe recipient is not hindered by reflected sunlight— whether from a mirror, shiny shield, or other device intended to create glare. He enjoys normal “best conditions” when making an attack roll, for optimum missile fire and spell aiming.\n\nBanish dazzle also prevents the recipient from being blinded by bright light, including that caused by continual light and sundazzle. If the damage has already been done, banish dazzle can remove the effects of sundazzle and light. It cannot, however, remove the effects of continual light or more powerful spells. Nor can it protect the recipient against the effects of power word, blind.\n\nThe material component of this spell, consumed in the casting, is a shard of glass, gemstone, mica, or any clear crystal."
+        },
+        {
+          "page": 154,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Banish Dazzle",
+                "Wiz 2",
+                "118"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-2-depthwarning": {
+      "sections": [
+        {
+          "page": 118,
+          "text": "Depth Warning (Divination)\n\nProvince: Sea Range: Special Components: V, S, M Duration: 1 hour/level Casting Time: 2 Area of Effect: 1 boat Saving Throw: None\n\nBy means of this spell, a caster aboard a ship can alert the crew to a sudden change in depth. This is"
+        },
+        {
+          "page": 118,
+          "text": "particularly valuable if the change is the result of a\n\nreef, shoal, or underwater behemoth that may threaten the ship. The spell can detect any obstacle at least as large as the vessel’s own keel.\n\nWhen casting the spell, the wizard selects the depth that he wishes to monitor, up to 10 feet per experience level. The caster next decides whether to center the spell directly below the ship’s bow, or 40 yards in front of the bow. (If the ship changes its heading, “in front” changes accordingly.)\n\nThe spell creates an intangible and invisible “pole,” which probes straight down to the desired depth, at the location chosen. Whenever it detects a large obstacle, a small voice magically alerts the caster, reporting the depth of the water in his ear. Only the caster can hear this voice, and while it rouses him from an ordinary slumber, it cannot negate the effects of magical slumber or unconsciousness, nor does it interrupt other spellcasting. Ordinary noise, even the sound of the sea, does not negate this small voice, nor do magical or natural deafness.\n\nOnce it begins, the magical voice continues to provide “readings” of the obstacle’s depth in 10-foot increments. Each time the depth changes by 10 feet, the small voice records the change. If the depth increases to a level beyond that monitored by the spell, the small voice notes this fact, and then remains silent until the ship is again endangered.\n\nThis spell does not provide physical protection against a collision with large objects, only notification that they exist. A large, live object (such a whale) can activate the spell, provided the object is larger than the protected ship. Any nonliving object capable of damaging the ship is also noted.\n\nThe material component of this spell is a clear glass bead, which is crushed in the process of casting."
+        },
+        {
+          "page": 154,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Depth Warning",
+                "Wiz 2",
+                "118"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-2-dustcurtain": {
+      "sections": [
+        {
+          "page": 118,
+          "text": "Dust Curtain (Evocation)\n\nProvince: Sand Range: 10 yds./level Components: V, S, M Duration: Special Casting Time: 2 Area of Effect: 20-ft. × 20-ft. × 20-ft. cube/level Saving Throw: None"
+        },
+        {
+          "page": 119,
+          "text": "This spell creates a controlled gale that lifts a large amount of sand and dust from the ground and shapes it in the air. The caster must choose between two basic forms—a wall, or a blinding cloud that resembles a sandstorm. The former might be used to conceal the caster’s allies. The latter usually surrounds his foes. Once the shape is chosen, it can’t be changed. Within a round, the spell creates a wind strong enough to shape the cloud or wall to its full volume. The wind is not strong enough to cause damage, however.\n\nCreatures surrounded by a dust cloud fight as if they’re in total darkness, with a -4 penalty to their attack rolls. Individuals with the blind fighting proficiency are not affected, however.\n\nMissile weapons fired into, out of, or through either the cloud or dust-wall suffer a -1 penalty—assuming the target can still be seen. (This matches the results of move sand, a 1st-level spell.) Spellcasting is not affected by the dust curtain, except for reduced visibility.\n\nThe caster must concentrate continuously to maintain the dust curtain. If the caster’s concentration is broken, the cloud or wall of dust collapses and dissipates one round later. The same thing occurs after the caster is injured, dies, begins any spellcasting, becomes unconscious, or moves out of range of the cloud.\n\nWhile concentration is maintained, the caster can move the sand wall or cloud up to 10 yards horizontally and 10 yards vertically each round. A dispel magic spell will cause the dust curtain to collapse—as will any other magic that controls or creates winds (even a friendly effort, intended to move the curtain along).\n\nA spellcaster creating a cloud with this spell is not limited to an amorphous blob. He can also shape the dust into a djinni, a dragon, a mass of tentacles— whatever suits him. Like the other forms, this must be selected upon casting, and cannot be changed afterward. Such shapes are a matter of style; the effects remain the same as any cloud, and cannot be mistaken for the real thing.\n\nThe dust curtain can only be cast in an area with significant dust, sand, or loose soil to support a dust storm. The dusty earth of a village street is sufficient. Also suitable are a desert, a beach, or a tomb that has"
+        },
+        {
+          "page": 119,
+          "text": "not been disturbed for ages. But the stone of a city street won’t work, nor will an outcropping of solid rock or a jungle growth.\n\nThe wizard casts the spell with a whispered incantation. The material component is a handful of sand, blown from the caster’s hand."
+        },
+        {
+          "page": 154,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Dust Curtain",
+                "Wiz 2",
+                "118"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-2-enlargedesertcreature": {
+      "sections": [
+        {
+          "page": 119,
+          "text": "Enlarge Desert Creature (Alteration) Reversible\n\nProvince: Sand Range: 10 yds./level Components: V, S, M Duration: 1d6 rounds +1 round/level Casting Time: 2 Area of Effect: 1 creature Saving Throw: Neg.\n\nThis spell allows the caster to increase the size of a creature (including an intelligent one such as himself) in height, width, volume, strength, and weight. This increase also boosts the damage inflicted by the creature’s physical attacks proportionately. Before casting, wizards should note that they’ll gain no more and no less control over the enlarged creature than they had before.\n\nThe spell works best on desert creatures, but it can be cast on others, too. “Desert creatures” refers to animals and monsters that are normally found in desert terrain (as listed in the Monstrous Compendium), as well as individuals whose origins and backgrounds are in the desert (such as a desert nomad or tent-dweller).\n\nAnything carried or worn by the target of the spell increases along with him—except a rider, should the target be a mount. The target can grow to a size chosen by the caster, with a maximum 10 percent growth per level of the caster. Thus, a 10th-level wizard can bring about 100 percent growth (doubling size), while a 20th-level wizard can effect 200 percent growth (tripling the target creature’s original size). These are absolute maximums; neither the caster nor another wizard can cast multiple enlarge spells on any given creature. If someone tries, the spell cast first is effective, but all other enlarge spells are lost.\n\nAn ornery wizard might hope to harm the target by increasing its size beyond that of its immediate surroundings. That can’t happen. When the target"
+        },
+        {
+          "page": 120,
+          "text": "meets a resisting force (even a tent ceiling), growth\n\nstops before damage is incurred. The DM’s best\n\njudgement applies.\n\nAn enlarged creature can reach farther and move\n\nfaster. (The latter is particularly useful for a mount, provided the rider can remain seated.) Its new size\n\nnever hampers its normal activities, including flight or climbing. As noted, its damage and movement increase to the numbers appropriate to its new size, with all fractions dropped. However, the following statistics do not change: its Dexterity, number of attacks, Hit Dice, hit points, and saving throws. (For example, a scorpion could be increased to the size of a dog, but its poisonous stinger would be no more effective.)\n\nEvery target of enlarge desert creature is allowed a saving throw vs. spell to avoid its effects. The save begins with a -6 penalty, but the penalty is adjusted by +1 for every point of Intelligence above 12. Finally, if the target is not native to the desert, it gains another +1 bonus.\n\nThe reverse, diminish desert creature, allows the caster to down-size a target by 10 percent for each level of the caster, to a minimum of 10 percent of the original size. Thus a 10th-level wizard can shrink a beefy 6-foot-tall warrior to just half a foot. The diminished individual retains all Hit Dice and hit points, but attacks and movement rates are reduced accordingly, with all fractions dropped. Otherwise, the reverse works just as enlarge.\n\nThe material component of both versions of this spell is a small stick of mahogany or teak."
+        },
+        {
+          "page": 154,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Enlarge Desert Creature",
+                "Wiz 2",
+                "119"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-2-firearrows": {
+      "sections": [
+        {
+          "page": 120,
+          "text": "Fire Arrows (Alteration)\n\nProvince: Flame Range: 5 yds./level Components: V, S, M Duration: Instantaneous Casting Time: 2 Area of Effect: Special Saving Throw: Special\n\nThis magic causes a campfire to release fiery arrows on the caster’s behalf. The fire source must be within range, but need not be seen by the caster.\n\nWhen fire arrows is cast, the fire extinguishes itself instantly, exploding into fiery missiles. The spell"
+        },
+        {
+          "page": 120,
+          "text": "creates one fire arrow per level of the caster (regardless of the size of the original fire source). These short-lived streamers of flame leap from the fire source in a direction determined by the caster. If the caster does not choose a course, the arrows fly outward in random directions. A fire arrow travels up to 30 feet from its source, and can set fire to any combustibles it touches (“magical fire” saving throws required).\n\nA being endangered by a fire arrow must make two Dexterity checks. If both are successful, he avoids all harm. If one check succeeds, the victim suffers 1d4 points of fiery damage. If both checks fail, he incurs 2d4 points of flame damage. Multiple arrows force multiple checks.\n\nIn addition to a fire source, this spell requires a handful of sand, into which a drop of the caster’s spittle or tears has been placed. The caster blows the mixture off his palm."
+        },
+        {
+          "page": 154,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Fire Arrows",
+                "Wiz 2",
+                "120"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-2-flyingjambiya": {
+      "sections": [
+        {
+          "page": 120,
+          "text": "Flying Jambiya (Alteration)\n\nProvince: Wind Range: 10 yds./level Components: V, S, M Duration: 3 rounds +1 round/level Casting Time: 2 Area of Effect: 1 item Saving Throw: None\n\nThis specialized magic enables a wizard to send a blade after a target like a hawk after a desert rat. Only small weapons with metal blades work—such as the jambiya, knife, dirk, dagger, and the blade created by a sand jambiya spell. Otherwise, the weapon may be of any type. If the caster is not familiar or proficient with it, attacks are made with the usual THAC0 penalty (-5 for wizards).\n\nTo cast the spell, a wizard whispers an incantation, holds the chosen weapon in hand, blows on it, then throws or releases it. The caster directs the enchanted weapon against a specific individual. The weapon flies about to attack that opponent at a distance. The caster can change the target as long as the spell is maintained. In any case, he must be able to see his target; the weapon cannot fly without benefit of his sight.\n\nThe caster can move the weapon 60 feet per round. The weapon strikes once per round with the caster’s"
+        },
+        {
+          "page": 121,
+          "text": "normal THAC0 (and nonproficiency penalty, if applicable). It boasts a +2 bonus to attack rolls, and is considered a +2 magical weapon for purposes of what it can strike. (If the blade was magical before this spell was cast, add these benefits to its usual bonuses.) Damage, however, is at -1, to a minimum of 1. While animated, the weapon has an Armor Class of 0, and is considered to have 12 hit points. If it’s reduced to 0 or fewer hit points, the spell ends, but the weapon itself is not actually damaged.\n\nThe caster must concentrate on the flying jambiya continuously to keep it animated. The spell ends instantly if the caster dies, begins any other spellcasting, falls unconscious, or goes out of range. While the wizard is casting a flying jambiya, any injury to him ruins the spell. However, if the weapon is already animated, injury alone doesn’t end control over the weapon. If control is ever lost, the spell ends, and the weapon simply falls to the ground.\n\nIn addition to a suitable blade, this spell requires a teardrop from the caster."
+        },
+        {
+          "page": 154,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Flying Jambiya",
+                "Wiz 2",
+                "120"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-2-pillarofsand": {
+      "sections": [
+        {
+          "page": 121,
+          "text": "Pillar of Sand (Alteration)\n\nProvince: Sand Range: Touch Components: V, S, M Duration: 1 turn +1 round/level Casting Time: 2 Area of Effect: Special Saving Throw: Neg.\n\nThis spell creates a cylindrical pillar of sand that rises from the desert floor, carrying the target up toward the sky for a “bird’s eye” view. Characters within 10 feet of the recipient also rise, unless they manage to jump clear. The spell only works in a sandy region, since the sand that makes up the pillar is drawn from the surrounding area. The top of the pillar is a level circle with a 10-foot radius, centered around the recipient of the spell. After the spell is cast, the recipient can move, however.\n\nA successful saving throw prevents the pillar from forming beneath an unwilling recipient. Once the pillar is formed, no saving throw can hinder its progress. The pillar can rise as high as available sand allows, or as high as the caster desires, to a maximum"
+        },
+        {
+          "page": 121,
+          "text": "of 10 feet per level of the caster. Beings atop the pillar can see far away, reach high things, and possibly escape spells that are cast at “ground level.” However, if the sand pillar or those upon it strike another resisting object (a cave ceiling, for example), the pillar automatically stops rising.\n\nAside from such restrictions, the caster can raise and lower the pillar 10 feet per round at will, as if it was an elevator. The pillar has 50 hit points and is Armor Class 5. If physical attacks on the pillar “kill” it, or a dispel magic or dig spell is used on it, the pillar collapses.\n\nBeings atop a pillar can leave and return to it (e.g., stepping onto a castle wall, moving inside the castle, and then returning to the pillar) without affecting its continued existence. An individual atop the pillar also may fall if knocked from his perch by high winds or other means, or if the pillar collapses; in any case, normal falling damage applies.\n\nThe caster can collapse the pillar at any time by deliberate act of will. When the spell’s maximum duration has expired, the pillar also falls. Even if the"
+        },
+        {
+          "page": 122,
+          "text": "caster dies before that period ends, the pillar will not collapse unless the caster first makes a conscious choice to destroy it.\n\nThis spell requires enough sand to create the pillar, such as that found on a beach or in desert terrain."
+        },
+        {
+          "page": 155,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Pillar of Sand",
+                "Wiz 2",
+                "121"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-2-sandshadow": {
+      "sections": [
+        {
+          "page": 122,
+          "text": "Sand Shadow (Illusion/Phantasm)\n\nProvince: Sand Range: Touch Components: V, S, M Duration: 18 turns (3 hours) Casting Time: 2 Area of Effect: 1 creature Saving Throw: None\n\nThe sand shadow conceals one being completely as long as the recipient is mostly or wholly in shadow. Only those using magical detection can see him. If the recipient moves from shadow to shadow by crossing an unshaded area, he suddenly appears in the light, then vanishes again, and can do this repeatedly.\n\nThe spell lasts three hours. It cannot be ended prematurely by will of the caster or the recipient. However, dispel magic ends the sand shadow effect when cast upon the recipient. A light spell also makes the recipient visible again, but only while he remains within the light’s area of effect. A concealed recipient may also reveal his position by picking up an object— which remains visible unless a separate sand shadow spell is cast upon it.\n\nThe recipient can attack and be attacked without disrupting the sand shadow spell. Attack rolls against the recipient suffer a -4 THAC0 penalty. The recipient’s vision is not altered by the spell.\n\nThe casting of this spell requires a pinch of dry sand and an eyelash, which are tossed into the air."
+        },
+        {
+          "page": 155,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Sand Shadow",
+                "Wiz 2",
+                "122"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-2-sundazzle": {
+      "sections": [
+        {
+          "page": 122,
+          "text": "Sundazzle (Evocation)\n\nProvince: Flame Range: 10 yds./level Components: V, S, M Duration: 2 to 8 rounds Casting Time: 2 Area of Effect: 15-ft. radius area, 1 target/level Saving Throw: Neg."
+        },
+        {
+          "page": 122,
+          "text": "This spell can only be cast in full daylight, or in the presence of other magics that mimic full daylight, such as sunray or continual light. Its casting causes small, multi-colored spheres to appear and dance about, striking at the eyes of targets. The effects match those of the 2nd-level spell blindness for 2d4 rounds. A blinded target suffers a -4 attack roll penalty, and opponents gain a +4 bonus to attack rolls against him.\n\nThe caster can target one creature per experience level. All targets must be within a single area with a 15-foot radius. There is no bonus for using sundazzle to attack a single target rather than multiple targets.\n\nSundazzle only affects creatures that see normally. It doesn’t affect blind creatures, nor does it harm those which rely primarily on other senses or forms of detection. Against undead, sundazzle causes the itching associated with the 2nd-level spell irritation. As a result, the undead target’s Armor Class is worsened by 4 points and its attack rolls by 2 for the duration of the spell (2d4 rounds).\n\nThe material component of this spell is a small glob of sweet gum, which is destroyed in the process of casting."
+        },
+        {
+          "page": 155,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Sundazzle",
+                "Wiz 2",
+                "122"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-2-truebearing": {
+      "sections": [
+        {
+          "page": 122,
+          "text": "True Bearing (Divination)\n\nProvince: Sea Range: Special Components: V, S, M Duration: 1 turn Casting Time: 2 Area of Effect: 1 creature Saving Throw: None\n\nThe true bearing spell, used primarily by mariners, allows the recipient to pinpoint the direction in which a familiar landmark or geographical site lies. For one turn, he has a mental compass reading for a particular city, town, significant land feature, or the like. He must have visited this place before, even if it occurred by means of teleport or a magical gate. Further, the site sought by true bearing must be on the same plane of existence as the recipient. Its distance is irrelevant; the spell still reveals the proper direction, though not how far away it lies.\n\nIf the site is hidden by magic (i.e., concealed from magical detection), the spell fails. It also fails if the site"
+        },
+        {
+          "page": 123,
+          "text": "no longer exists (e.g, an oasis that has dried up or a town that has been completely razed). The spell will not guide the recipient toward a living thing. Nor can it locate anything portable such as a gem or a magical item, even if it’s currently stationary.\n\nIn order to cast this spell, the wizard seeking a true bearing must have water at least 10 feet deep beneath his feet. This, coupled with the “beeline” nature of the spell, makes it most useful to mariners far from land. Yet stories are told of one Habib Al-Anzaro, nicknamed “The Squishy,” who made great stilts out of hollow tubes and filled them with water. Habib was last seen galloping across the open desert like a crazed stork in pursuit of some ruins he had visited as a child.\n\nThe material component of this spell is a pinch of iron filings, swallowed by the caster."
+        },
+        {
+          "page": 155,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "True Bearing",
+                "Wiz 2",
+                "122"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-2-wallagainstnoise": {
+      "sections": [
+        {
+          "page": 123,
+          "text": "Wall Against Noise (Alteration)\n\nProvince: Wind Range: 10 yds./level Components: V, S, M Duration: 1 hour/level Casting Time: 2 Area of Effect: 30 ft. w. × 30 ft. h. × 1 in. thick Saving Throw: None\n\nThis spell creates a thin wall of air that prevents all sound and sound-based attacks from passing through it. The operative word is through; a sound made on one side of the wall is still audible and effective on that side.\n\nAny sound-based attack (such as a harpy’s song or a power word) is blocked by the wall against noise; anyone on the opposite side is immune to the attack. Those on the same side as the attack—or somehow within the wall—are still vulnerable. An attack that partially contacts the wall, or overlaps the end of it, only shields those who are directly behind the wall.\n\nA spell such as fireball, which has a verbal component but isn’t sound based, is not stopped by the wall. The caster can still summon the energies needed by speaking on one side of the wall, and then send the spell through it. Magical devices activated by words are also unaffected by the wall against noise. The wall still blocks sound, however. Hence, a fireball can penetrate it and explode on the far side, but the"
+        },
+        {
+          "page": 123,
+          "text": "explosion isn’t audible on the side from which it was cast.\n\nA wall against noise is most commonly used to secure an entrance against listening ears, as well as to protect the sultan’s chambers and harem from unwanted disturbances. It also negates errant sounds caused by the sand whisper spell, and blocks the spell clairaudience. In old tales, great cities ruled by marids used walls against noise to protect their citadels from the effects of horns of blasting and drums of panic.\n\nThe material component of this spell is a white feather, blown into the air. The feather disintegrates as it drifts downward, activating the spell."
+        },
+        {
+          "page": 155,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Wall Against Noise",
+                "Wiz 2",
+                "123"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-3-conversewithseacreatures": {
+      "sections": [
+        {
+          "page": 123,
+          "text": "Converse with Sea Creatures (Alteration)\n\nProvince: Sea Range: 0 Components: V, S, M Duration: 1 round/level Casting Time: 3 Area of Effect: Sphere with 10-yd. radius/level Saving Throw: None\n\nThis spell allows the caster to communicate with any sea creature whose intelligence is “animal” or higher. The caster can understand such creatures and respond in the correct tongue. The caster can converse with some or all of the sea creatures within the area of effect, even if they are of different races and do not speak each other’s languages.\n\nLike the priest spell speak with animals, this spell does not guarantee that the sea creatures will be friendly toward the caster. The creatures are free to forgo speech and simply attack the caster if they wish. Nor does this spell enable the caster to breathe underwater. If he can already (through ability, artifact, or spell), then the conversation can take place underwater. Otherwise, the caster must remain above, but still can be heard by those who dwell beneath the waves.\n\nThe material component of this spell is a small trumpet made of a shell, which is consumed by the spell’s casting."
+        },
+        {
+          "page": 154,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Converse with Sea Creatures",
+                "Wiz 3",
+                "123"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-3-dispelmirage": {
+      "sections": [
+        {
+          "page": 124,
+          "text": "Dispel Mirage (Abjuration)\n\nProvince: Universal Range: 30 yds. + 1 yd./level\n\nComponents: V, S, M\n\nDuration: Instantaneous Casting Time: 3 Area of Effect: 60 sq. ft./level. 10 ft. high\n\nSaving Throw: None\n\nThis spell creates a field that instantly destroys all natural illusions such as mirages. It also destroys magical illusions, including invisibility. There are three key exceptions. Dispel mirage does not identify or affect natural invisibility, illusions resulting from 6th-level spells and up, nor natural abilities that mimic such spells.\n\nThis spell instantly banishes visual deceptions that overlap the area of effect, touch it, or occur wholly within it. If the magics or illusions are normally continuous or renewable, they can recur one turn later.\n\nDispel mirage affects a continuous area of 60 square feet per level of the caster (e.g., 10 feet wide by 6 feet deep), 10 feet high. The area may take any shape the caster desires. For example, he could “fold” it in half to make it 20 feet high, covering 30 square feet at the base. Or he could fill a corridor 12 feet long by 5 feet wide, maintaining the 10-foot height. In open areas, the caster typically concentrates on a focal point, and the spell affects a spherical area centered on that point.\n\nThe material component of this spell is a handful of sand, scattered into the air during casting. The spell works in any type of terrain."
+        },
+        {
+          "page": 154,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Dispel Mirage",
+                "Wiz 3",
+                "124"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-3-findwater": {
+      "sections": [
+        {
+          "page": 124,
+          "text": "Find Water (Divination)\n\nProvince: Universal Range: Touch Components: V, S, M Duration: 1d12 turns +1 turn/level Casting Time: 1 round Area of Effect: Special Saving Throw: None\n\nThis involved incantation imbues one creature with a remarkable “nose” for water. The individual can smell (or otherwise sense) the presence of water"
+        },
+        {
+          "page": 124,
+          "text": "within 20 plus 1d8 miles per level of the caster. The recipient can identify the direction in which the water lies, as well as the approximate distance. He knows whether the water is within 10 feet of the surface, or located deeper. However, find water does not tell the recipient whether the water is pure or readily accessible,\n\nThe spell only recognizes water sources containing 10 gallons or more. (A nearby waterskin, for example, won’t count.) If the recipient is above ground, only water lying 100 or fewer feet below the surface can be found. If the recipient is below ground himself, the spell can help him locate water lying up to 100 feet above or below his depth.\n\nThe recipient’s chance of finding water equals the spell’s effective range in miles (roll percentile dice). Permanent water sources—wells, oases, cities, lakes, and seas—are always detected first. A second casting of this spell within the same area reveals other sources, if any exist. For each additional casting of the spell per day, the chance of finding water within range drops 10 percent. If the spell does not locate water, that simply means the magic failed; the area may or may not be\n\ndry.\n\nThe material component of this spell is a drop of the caster’s sweat, spittle, or tears."
+        },
+        {
+          "page": 154,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Find Water",
+                "Wiz 3",
+                "124"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-3-hissingsand": {
+      "sections": [
+        {
+          "page": 124,
+          "text": "Hissing Sand (Evocation)\n\nProvince: Sand Range: 10 yds./level Components: V, S, M Duration: 3 rounds Casting Time: 3 Area of Effect: Surface area 10 ft. × 10 ft./level of\n\nthe caster, 1 ft. deep Saving Throw: None\n\nThis spell causes sand (or loose earth) to flow 10 feet per round in a general direction chosen by the caster. The sand hisses softly as it drifts. It can’t bury large objects or creatures, or creatures that can move to evade it. It can cover small objects and corpses of human size or less. It also can obliterate tracks or markings.\n\nIf it’s used on slopes or dune slipfaces, the spell can start sandslides. In that case, a creature at the bottom"
+        },
+        {
+          "page": 125,
+          "text": "may indeed be buried, just as he would by a normal sandslide. (See Chapter 5 for details.) Sand running down cliff-faces forces creatures clinging or climbing there to make a successful Strength check each round. Failure means they lose their holds and fall. (The moving sand provides no cushion against normal falling damage.)\n\nThis spell moves only existing sand or loose soil. The latter includes mud, dust, gravel, or topsoil with virtually no plant cover. Cultivated soil won’t work. When casting hissing sand, the wizard must pour out roughly a cup of any liquid, which disappears."
+        },
+        {
+          "page": 154,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Hissing Sand",
+                "Wiz 3",
+                "124"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-3-revealinvisible": {
+      "sections": [
+        {
+          "page": 125,
+          "text": "Reveal Invisible (Divination)\n\nProvince: Wind Range: 10 yds./level Components: V, S Duration: 5 rounds/level Casting Time: 6 Area of Effect: Sphere with 15-ft. radius Saving Throw: None\n\nThis spell creates a sphere that no one can see. Yet invisible beings and objects within the sphere are clearly revealed to all observers. The spell strips away invisibility whether it’s a natural ability or the result of magic. The sphere has no effect on other illusion/phantasm magic, however. Nor can reveal invisible detect extraplanar beings, out of phase creatures, or displaced creatures—unless they are invisible.\n\nThe caster can move the sphere 30 feet horizontally and 10 feet vertically per round. Many casters choose to center the area of effect on themselves, and then will it to remain there. That allows the sphere to move with the caster, as fast as he can. The caster must decide where the spell is centered at the time of casting, and cannot change this later.\n\nNo saving throws are allowed against this sphere, although it is destroyed instantly if the caster is slain or loses consciousness. If a being or object’s invisibility is continuous, it will return when the reveal invisible spell expires or when the area of effect moves on."
+        },
+        {
+          "page": 155,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Reveal Invisible",
+                "Wiz 3",
+                "125"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-3-sandsword": {
+      "sections": [
+        {
+          "page": 125,
+          "text": "Sand Sword (Evocation)\n\nProvince: Sand Range: Touch Components: V, S, M Duration: 1d6 rounds +1 round/level Casting Time: 1 Area of Effect: 1 item Saving Throw: None\n\nLike sand jambiya, this spell creates a keen-edged, metallic blade that is as hard as steel, is unharmed by magnetic forces or heat, and is a poor conductor—all from a small parcel of sand. In this case, however, the blade is larger, and cannot be coupled with the flying jambiya spell. The sand sword can be as long as the\n\ncaster’s arm, but still cannot weigh more than five pounds. The weapon deals 2d4 points of damage per strike, and is considered magical for purposes of what it can hit (in effect, it is considered a +0 magical weapon).\n\nA sand sword crumbles into loose sand if the caster wills it, if the sword is dispelled, or if the spell’s duration ends. It also disintegrates upon the caster’s"
+        },
+        {
+          "page": 126,
+          "text": "death, but not if he merely falls unconscious. It can be wielded by someone other than the caster, but still falls apart if the caster wills it.\n\nThe sand sword can be created anywhere, provided that about two pounds of sand—the material component—are available. The sand can be reused."
+        },
+        {
+          "page": 155,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Sand Sword",
+                "Wiz 3",
+                "125"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-3-stonehull": {
+      "sections": [
+        {
+          "page": 126,
+          "text": "Stone Hull (Alteration)\n\nProvince: Sea Range: 10 yds. + 10 yds./level Components: V, S, M Duration: 1 turn + 1 turn/level Casting Time: 3 Area of Effect: 1 vessel up to 150 ft. long Saving Throw: None\n\nThis spell reinforces a ship’s hull with a magical aura, helping it withstand monster attacks, hidden shoals and reefs, and ramming attacks by other ships. It also counters the effects of spells such as warp wood and turn wood, but not fire. The seaworthiness of the craft under these conditions improves by 20 percent (see Table 77 in Chapter 14 of the DMG). The ship gains no improvement for situations other than those listed. For example, in storms or on extended voyages, the ship has its original seaworthiness.\n\nStone hull has a few drawbacks. The moment the spell is cast, the ship’s base movement per hour is halved, before any other modifiers are applied. The same is true of its emergency movement. In addition, the protected hull radiates a dweomer of alteration magic. The caster may dispel the stone hull at will, provided he’s within range of the ship.\n\nThe material component of this spell is a bit of pumice (a volcanic rock light enough to float on water). The pumice is consumed in the casting of the spell."
+        },
+        {
+          "page": 155,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Stone Hull",
+                "Wiz 3",
+                "126"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-3-sunscorch": {
+      "sections": [
+        {
+          "page": 126,
+          "text": "Sunscorch (Evocation)\n\nProvince: Flame Range: 5 yds./level Components: V, S Duration: Instantaneous Casting Time: 3 Area of Effect: 1 creature Saving Throw: 1/2"
+        },
+        {
+          "page": 126,
+          "text": "When a wizard casts this spell, an intense blast of heat emanates from his hand, forming a narrow beam that curves around obstacles and moves to follow its target, striking as unerringly as a magic missile spell. The beam bakes the target with 6d4 points of heat damage—plus an additional 2d4 if the creature is wearing armor or physically touching any metal weapon or item larger than a sword, including a shield.\n\nThe sunscorch spell does not require sun, heat, or even warm surroundings to work. However, a wizard cannot cast it underwater or through water, including rain or fog.\n\nThe magical heat of this spell affects living flesh only. Undead or nonliving objects are immune, even if they’re highly flammable or vulnerable to sunlight. Thus, a warrior carrying a skin of goat’s milk can be cooked to death while the milk remains cool and unspoiled."
+        },
+        {
+          "page": 155,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Sunscorch",
+                "Wiz 3",
+                "126"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-3-whisperingsand": {
+      "sections": [
+        {
+          "page": 126,
+          "text": "Whispering Sand (Alteration, Phantasm)\n\nProvince: Sand Range: Touch Components: V, S, M Duration: Special Casting Time: 3 Area of Effect: Special Saving Throw: None\n\nWhispering sand imbues a handful of sand with the ability to relate a message from the caster, aloud. At the time of casting, the caster must choose the sand that will “speak” (for example, a cupful in the bottom of a particular urn, or a small patch before an abandoned gate). He must also determine the conditions that will trigger the message—such as “when the one-armed barber appears before the gate” or “when the name of the sun-god is spoken before the urn.” (In this way, the spell resembles magic mouth.) The triggering event must occur within 30 yards of the talking sand. Finally, when casting the spell, the wizard must voice the message that the sand will repeat verbatim. The message may be up to five words for every level of the caster.\n\nWhen the conditions are met, the sand “speaks.” Anyone within 20 feet can hear the words clearly. The voice of the sand is hoarse and throaty, either male or"
+        },
+        {
+          "page": 127,
+          "text": "female (caster’s choice). It resembles no one’s voice in particular, although it mimics the pronunciation and tone that the wizard used during casting. Unlike magic mouth, no lips (or other visual features) appear to accompany the message.\n\nBesides a simple spoken message, whispering sand can deliver a spell that has only a verbal component, provided the caster has that spell in his repertoire. For example, one of the power word spells can replace the message. When the conditions triggering the whispering sand occur, the power word will be cast. The effects of such spells are centered on the sand that speaks. Whispering sand in no way enables a wizard to cast spells that he could not otherwise use. Normal saving throws apply for spells released by the whispering sand.\n\nUntil the whispering sand is triggered, the sand enchanted by the wizard radiates a dim aura of alteration and phantasm magic. If a spell has been placed within the sand, the aura is extremely strong. In addition, the aura matches the school of magic to which the implanted spell belongs.\n\nMoving the sand (including moving the container which holds it, or unduly disturbing the dust) destroys any spell placed within the whispering sand, though a normal message remains effective."
+        },
+        {
+          "page": 155,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Whispering Sand",
+                "Wiz 3",
+                "126"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-3-windshadow": {
+      "sections": [
+        {
+          "page": 127,
+          "text": "Wind Shadow (Alteration)\n\nProvince: Wind Range: Touch Components: V, S, M Duration: 9 rounds Casting Time: 3\n\nArea of Effect: 1 creature Saving Throw: None\n\nThe recipient of wind shadow takes on a translucent and almost weightless form, gliding silently upon a magical breeze. All items that he carries and wears undergo the same change, provided they are not living. The breeze trails behind him; no scent or air current precedes him to betray his movement. Nor does any footprint, track, or magical path mark his passage.\n\nThe magical breeze enables the recipient to float at his normal movement rate, in whatever horizontal direction he wishes. Although he typically hovers just"
+        },
+        {
+          "page": 127,
+          "text": "above the ground, he can also ascend or descend up to 70 feet per round by force of will. Against a strong natural or magical gale, the recipient moves at half his normal rate.\n\nThe recipient retains his original Armor Class. His THAC0 remains the same with one exception: when\n\nmaking missile attacks, he suffers a -1 attack roll penalty. He cannot speak aloud while in transit. Nor can he cast spells; movement is not stable enough. Because of these drawbacks, the caster often chooses to end the spell prematurely.\n\nThis spell is most useful for those who wish to bridge a chasm, or to sneak across a small distance undetected (such as from cover to cover). Silent and translucent, the recipient has a 65 percent chance of escaping detection by creatures that are not expecting or watching for him. When the recipient is passing humans—or passing creatures unable to smell more acutely than humans—his chance increases to 75 percent. However, he is only 40 percent likely to escape the notice of alert, watchful beings. If the recipient enters a well-guarded position such as an enclosure, bridge, or doorway, his chance drops to 10 percent.\n\nThe material component of this spell is a piece of silk or gossamer."
+        },
+        {
+          "page": 155,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Wind Shadow",
+                "Wiz 3",
+                "127"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-4-conjuresandlion": {
+      "sections": [
+        {
+          "page": 127,
+          "text": "Conjure Sand Lion (Conjuration/Summoning)\n\nProvince: Sand Range: 10 yds. Components: V, S, M Duration: 1d4 rounds +1 round/level Casting Time: 4 Area of Effect: Special Saving Throw: None\n\nA wizard conjures a faithful female spotted lion when this spell is cast. The beast’s statistics are AC 6, MV 12 (it can leap 30 feet), 6 + 2 HD, and THAC0 15. It attacks with a 1d12 bite and two 1d3 foreclaws. If both foreclaws hit, it rakes with its rear claws, each causing 2d4 points of damage. (For further detail, see “Cats, Great” in the Monstrous Compendium, Volume One.)"
+        },
+        {
+          "page": 128,
+          "text": "The sand lion roars when it first appears. It attacks only at the caster’s direction. The caster can “see” through the creature’s eyes, though his vision is otherwise unchanged. The caster does not have to maintain concentration to keep the cat in existence or under control. The sand lion fights to the death or until the spell ends, or until the caster dismisses the creature. It can serve as a steed (MV 9). It also can serve as a pack animal, carrying as much as a light horse and retaining a movement rate of 9.\n\nSpells of the enchantment/charm and necromancy schools do not affect the sand lion; nor do priest spells of the animal, healing, and necromantic spheres. However, spells that specifically affect creatures from the Elemental Plane of Earth, such as phase door, can harm the creature, even if such spells belong to the spheres and schools previously listed.\n\nThe material component of this spell is a handful of sand, tossed into the air. The sand becomes the spotted lion."
+        },
+        {
+          "page": 154,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Conjure Sand Lion",
+                "Wiz 4",
+                "127"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-4-enhancefirecreature": {
+      "sections": [
+        {
+          "page": 128,
+          "text": "Enhance Fire Creature (Alteration) Reversible\n\nProvince: Flame Range: 10 yds./level Components: V, S, M Duration: 1d6 rounds +1 round/level Casting Time: 4 Area of Effect: 1 creature Saving Throw: Neg.\n\nThis spell makes creatures of a fiery nature look and act tougher. (Recipients often waive their saving throws.) The spell can enhance creatures that dwell in fire or have the natural ability to manipulate fire, as well as creatures from the Elemental Plane of Fire. Examples include red dragons, hell hounds, efreet, fire elementals, flame monoliths, fire newts, and salamanders. Enhance fire creature does nothing to creatures who merely cast fire-based spells—even Mages of the True Flame. Nor does it affect individuals with fire-creating magical items such as flame-tongue swords.\n\nRecipients of this spell look bigger and more vigorous than before. Their flames are charged with scintillating yellow and purple streaks. More"
+        },
+        {
+          "page": 128,
+          "text": "importantly, all recipients gain a +1 bonus to their attack rolls, as well as +1 to damage. If a creature inflicts damage expressed as a number of dice (such as a red dragon’s breath weapon), then the bonus is +1 hit point for each die of damage before any other modification is made. Finally, creatures native to the Elemental Plane of Fire gain a +1 bonus to each Hit Die. Damage to such creatures is subtracted from the bonus hit points first.\n\nThe reverse of this spell, quench fire creatures, has the opposite result. Recipients look less vigorous, and their flames are duller and redder than usual. They suffer a -1 penalty to attack rolls. They also suffer a -1 penalty to each die of damage. Creatures from the Elemental Plane of Fire suffer a -1 loss from each of their Hit Dice immediately. A successful saving throw negates the effects of this spell.\n\nThe material component of enhance fire creature is a rag steeped in pitch. The material component of its reverse is a piece of damp cloth."
+        },
+        {
+          "page": 154,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Enhance Fire Creature",
+                "Wiz 4",
+                "128"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-4-ghostrigging": {
+      "sections": [
+        {
+          "page": 128,
+          "text": "Ghost Rigging (Conjuration/Summoning)\n\nProvince: Wind Range: 120 yds. Components: V, S, M Duration: 1 hour/level Casting Time: 4 Area of Effect: 1 vessel Saving Throw: None\n\nUsed primarily at sea, this magic creates a “ghostly” rigging on a ship or other vessel. It functions just as normal rigging does. Sorcerers typically use the spell to replace damaged sails or masts that have snapped— especially when the crew is no longer sufficient to rig the ship by other means.\n\nThe rigging always matches the vessel’s needs. Thus, an unmasted galleon gains three masts, each with a billowing set of sails. A raft or barge acquires a single sail, sufficient to help it on its way. The vessel moves at its normal base rate per hour and at its normal emergency speed.\n\nThe conjured rigging performs as normal rigging in all ways—even in combat. It is vulnerable to damage just as normal rigging would be. Further, dispel magic or a similar spell can destroy it."
+        },
+        {
+          "page": 129,
+          "text": "The rigging is translucent and glows dimly; sails provide a soft radiance even at night. The caster may place a personal symbol on the sails to advertise his presence. For instance, one sorcerer-pirate creates sails that resemble screaming faces, appearing and disappearing as the wind catches the ghostly fabric.\n\nThe material component of this spell is a bit of canvas and string. When the spell is cast, the components expand and change to become the ghostly rigging."
+        },
+        {
+          "page": 154,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Ghost Rigging",
+                "Wiz 4",
+                "128"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-4-miragewall": {
+      "sections": [
+        {
+          "page": 129,
+          "text": "Mirage Wall (Illusion/Phantasm)\n\nProvince: Wind Range: 20 yds./level Components: V, S, M Duration: 1 turn/level Casting Time: 4 Area of Effect: 2-ft. thick wall, 10 ft. × 10 ft./level Saving Throw: None\n\nThis spell creates a stationary illusion much like a backdrop or scenery curtain for a theatrical play. The mirage wall need not be vertical or even regular in its confines. It blankets the true scene and conceals it with another. For example, a cavern entrance might look like the adjacent cliff face, or a lush oasis might appear to be sandy dunes. Or a party of warriors lying in ambush might appear not to “be” at all.\n\nThe wizard must see the location that he intends to disguise before casting this spell. When the mirage is in place, the caster does not have to concentrate to maintain it. The mirage disappears if the caster wills it, or when the duration of the spell has ended. Dispel illusion and dispel mirage also can destroy the mirage wall (see those spells for details). In addition, the mirage wall ends if a living creature or spell passes through it. (Poking a hand through it is enough.) Physical objects, such as missile weapons, don’t destroy it, although they may provide a visual clue when sailing through it. A mirage wall does not block odors and sounds, either.\n\n(Hence, an ambush party must remain silent and, preferably, downwind.)\n\nThe material components of this spell are an eyelash, a pinch of sand, and some sweat from any source."
+        },
+        {
+          "page": 155,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Mirage Wall",
+                "Wiz 4",
+                "129"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-4-sandcone": {
+      "sections": [
+        {
+          "page": 129,
+          "text": "Sandcone (Evocation)\n\nProvince: Sand Range: 30 yds. Components: V, S, M Duration: Special Casting Time: 4 Area of Effect: Cone 10 ft. deep/level with 10-ft.\n\ndiameter/level Saving Throw: None\n\nWith this spell a wizard can excavate a cone-shaped area of sand at a location upon which he concentrates. The base of the cone is toward the surface; the tip points downward. Excavated sand (or dust) is transported to a random location 1d6 miles away. Often, the sand is dispersed in a windy gust. Only sand and dust are moved; rocks, plants, animals, and buried objects remain in place. As a result, this spell works best in regions of great expanses of sand, such as open desert.\n\nThe sandcone spell keeps the area clear of sand as long as the caster remains conscious and concentrating. When this ceases, sand falls in normally. The cone’s magic does not prevent sandslides or collapses if another individual begins excavating around the cone.\n\nSandcone has many applications. It enables the wizard to dig toward anticipated water and uncover buried beings or things. It can also create a prison or trap. For the last purpose, the caster can create a pit in the loose sand beneath an enemy’s feet. When the foe falls in, the caster deliberately ends the magic, trapping the opponent at the bottom of the pit\n\nThe material components of this spell are the hair of a desert rat (jerboa) and a pinch of sand."
+        },
+        {
+          "page": 155,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Sandcone",
+                "Wiz 4",
+                "129"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-4-shatterhull": {
+      "sections": [
+        {
+          "page": 129,
+          "text": "Shatterhull (Evocation)\n\nProvince: Sea Range: Touch Components: V, S Duration: Instantaneous Casting Time: 4 Area of Effect: Circle with 10-ft. diameter Saving Throw: Special\n\nThe shatterhull spell weakens a wooden structure that’s immersed in water. Usually, it is cast upon a"
+        },
+        {
+          "page": 130,
+          "text": "ship’s hull. The spell weakens the hull within the area of effect, creating multiple leaks that can cause the entire area to give way. A seaworthiness check determines whether the ship is holed. If the check fails, the ship starts to sink immediately. Even if the check succeeds, the small leaks must be plugged or sealed; otherwise a seaworthiness check must be made each subsequent hour.\n\nThe target need not be a ship, however. For example, shatterhull can be aimed at a wooden door in a flooded dungeon. In that case, the spell forces an immediate saving throw vs. crushing blow or the target is destroyed.\n\nThe material component of this spell is a thin glass needle, which is placed against the targeted surface."
+        },
+        {
+          "page": 155,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Shatterhull",
+                "Wiz 4",
+                "129"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-4-strengthenwatercreature": {
+      "sections": [
+        {
+          "page": 130,
+          "text": "Strengthen Water Creature (Alteration) Reversible\n\nProvince: Sea Range: 10 yds./level Components: V, S, M Duration: 1d4 rounds +1 round/level Casting Time: 4 Area of Effect: 1 creature +1 additional\n\ncreature/5 levels of caster Saving Throw: Neg.\n\nThis spell physically enhances creatures that live in or breathe while in water, as well as those from the Elemental Plane of Water. Examples include water weirds, water elementals, sea monoliths, fish, ocean-going mammals such as whales and dolphins, and native ocean races including locathah and sahuagin. The spell does nothing for beings that breathe underwater by artificial or magical means. Nor does it affect those who merely use water-based spells, including most wizards."
+        },
+        {
+          "page": 130,
+          "text": "Because most effects of this spell are beneficial, many recipients waive their saving throw. All recipients gain a +1 bonus to attack and damage rolls. If the damage inflicted by a creature is measured by a number of dice, then +1 is added to each die before any other modification is made.\n\nInoffensive statistics are boosted, too. Recipients from the Elemental Plane of Water gain 1 hit point per Hit Die, applied immediately. Any damage suffered by these creatures is subtracted from the bonus hit points first.\n\nIn addition, creatures that ordinarily need water to survive can survive without it for the duration of this spell. When the spell ends, however, their need for water immediately returns.\n\nA thin, bluish sheen coats the bodies of all recipients, radiating strong alteration magic. Otherwise, no visual change occurs.\n\nThe reverse of this spell is weaken water creature. Instead of a +1 bonus to attack and damage rolls, targets suffer a -1 penalty. Creatures from the Elemental Plane of Water lose 1 hit point from each Hit Die they have, reduced immediately. The same bluish sheen coats the recipients, radiating a strong aura of alteration magic. A successful saving throw negates the effects of this spell.\n\nThe material component of both spells is a glass of water. The caster throws it toward the target(s) to provide strength, and pours it on the ground to cause weakness."
+        },
+        {
+          "page": 155,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Strengthen Water Creature",
+                "Wiz 4",
+                "130"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-4-sunfire": {
+      "sections": [
+        {
+          "page": 130,
+          "text": "Sunfire (Evocation)\n\nProvince: Flame Range: 10 yds. + 10 yds./level Components: V, S, M Duration: Instantaneous Casting Time: 4 Area of Effect: Sphere with 20-ft. radius Saving Throw: 1/2\n\nThis spell creates a deadly and explosive ball of flame, said to be harnessed from the sun. Creatures killed by the sunfire are typically burned to ash. Damage equals those of a fireball: it causes 1d6 points of damage per level of the caster, up to a maximum of\n\n10d6. Creatures within the radius of the sphere suffer only half damage if they make a successful saving"
+        },
+        {
+          "page": 131,
+          "text": "throw vs. spells. Further, a sunfire consumes or melts flammable items in its area of effect (items are still allowed a saving throw vs. magical fire).\n\nYet there is one key difference between this spell and a fireball. The wizard who casts sunfire is immune to the spell effects. So are all nonliving items that he carries or wears. The caster can even center the spell on himself and still escape harm.\n\nThe material component of this spell is a ball of sticky gum."
+        },
+        {
+          "page": 155,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Sunfire",
+                "Wiz 4",
+                "130"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-4-sunwarp": {
+      "sections": [
+        {
+          "page": 131,
+          "text": "Sunwarp (Evocation, Illusion/Phantasm)\n\nProvince: Flame Range: Special Components: V, S, M Duration: 1 turn/level Casting Time: 1 round Area of Effect: Sheet 1 ft. thick, 20 ft. wide/level ×\n\n20 ft. high/level Saving Throw: None\n\nThis complex spell multiplies an image selected by the caster until it fills the area of effect, creating an impressive illusion. For example, one camel becomes a herd. Twelve desert riders become an army. The chosen image repeats itself across a blurred, wavering field, which appears to be distorted by natural heat shimmer. The illusion is equally convincing when viewed from the rear or the front.\n\nWhen casting this spell, the wizard must first view the image he intends to multiply through a small quartz crystal. Next, the wizard designates one object within the image—a bridle, for example, or a warrior’s dagger—as the focal point of the illusion. The wizard must have touched that item personally, though it’s not part of the actual spellcasting. The focal point “anchors” the illusion. It is the foremost point, and the area immediately around it is the clearest image within the illusion. (The focal point is not destroyed by the casting.) When the focal point moves, the illusion follows; when the focal point halts, the illusion halts, too.\n\nFor example, imagine that 10 warriors are attempting to look like a hundred (with a wizard’s help). One warrior’s dagger is the focal point; he rides slightly ahead of his companions. If he falls, and they"
+        },
+        {
+          "page": 131,
+          "text": "keep riding, suddenly nine warriors will emerge in front of a shimmering image—an image of one man down, repeated to look like nearly a hundred men down. If, however, one of the other warriors picks up the dagger and takes the dead man’s place, the illusion moves onward, more or less intact.\n\nLike a natural mirage, the sunwarp is derived from wavering heat. The spell draws warmth from the desert and sends it skyward, creating a stiff, hot breeze immediately behind the sheet. The sheet is hot enough to terrify a camel ridden through it, but it does no harm to combustibles or creatures.\n\nMoving through the sheet does not destroy it, nor does combat within it. Only dispel magic, dispel mirage, or the destruction of the focal point can bring down the illusion before it expires—unless the caster himself chooses to end it. He does not have to concentrate to maintain it. Even if he dies, the illusion survives him (until is destroyed or its duration has ended).\n\nThe material component of this spell, a small quartz crystal, is consumed by the casting."
+        },
+        {
+          "page": 155,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Sunwarp",
+                "Wiz 4",
+                "131"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-4-windblade": {
+      "sections": [
+        {
+          "page": 132,
+          "text": "Wind Blade (Evocation)\n\nProvince: Wind Range: 0 Components: V, S Duration: 1 round/level Casting Time: 4 Area of Effect: 1 item Saving Throw: None\n\nThis spell creates an invisible “sword” made of wind, which the caster can instantly extend from his hand at will and retract just as easily. He doesn’t actually grasp the blade, so he can hold something else while the spell is in use. If he’s already using another weapon, however, he cannot wield the wind blade simultaneously.\n\nThough the wind blade can’t be seen, it can be heard as a roaring wind. It doesn’t disturb the air around it, however. It batters targets instead of cutting, dealing 4d4 points of bludgeoning damage per round. It has a speed factor of 2. The blade strikes all visible, nonflying targets as if the caster was attacking a target of AC 10. Targets that are invisible or flying retain their normal Armor Class.\n\nThe wind blade is considered a normal, medium-sized weapon. It won’t affect creatures that can only be struck with magic. The blade is destroyed if the wizard begins spellcasting, but not if he simply activates a magical item. If the caster falls unconscious, the wind blade is also destroyed."
+        },
+        {
+          "page": 155,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Wind Blade",
+                "Wiz 4",
+                "132"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-5-deathsmoke": {
+      "sections": [
+        {
+          "page": 132,
+          "text": "Death Smoke (Evocation)\n\nProvince: Wind Range: 30 yds. Components: V, S, M Duration: 1d4 + 1 rounds Casting Time: 5 Area of Effect: Sphere with 20-ft. radius Saving Throw: 1/2\n\nThis spell creates a dark, billowing, noxious cloud that cannot be burned or blown away. Those trapped in the cloud fight as if in total darkness (even"
+        },
+        {
+          "page": 132,
+          "text": "creatures with infravision). In addition, they suffer 6d4 points of damage for each round of contact, unless they have no need to breathe (e.g., undead or nonliving things) or are protected in some manner vs. poisons. When the spell duration ends, the smoke fades harmlessly away.\n\nLike the cloudkill spell described in the Player’s Handbook, the death smoke is heavier than air. It seeks the lowest levels, flowing down stairs and into burrows. Although it cannot be affected by natural or magical winds, it can be deterred by physical objects in its path\n\n(such as stone wall, or a wall of iron spell). If cast underwater, this spell causes a harmless “burst” of vapor that rolls water away for one round.\n\nThe material components of death smoke are a crushed insect or arachnid, plus a pinch of sand. Both are consumed by the casting."
+        },
+        {
+          "page": 154,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Death Smoke",
+                "Wiz 5",
+                "132"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-5-desertfist": {
+      "sections": [
+        {
+          "page": 132,
+          "text": "Desert Fist (Evocation)\n\nProvince: Sand Range: 20 yds. Components: V, S, M Duration: 1 round Casting Time: 5 Area of Effect: 1 creature or object Saving Throw: None\n\nAn existing parcel of sand can rise up, form a fist, and pummel an enemy when this spell is cast. The fist (or tentacle) smashes against only one individual, chosen at the time of casting. The blow inflicts 4d4 points of damage. Any items worn or carried by the target must make a successful saving throw vs. crushing blow or be destroyed. If the fist is aimed specifically at an object (e.g., at a door, barred window, or cart), the target suffers a -4 penalty when making the save.\n\nThe fist’s THAC0 is 4. It does not cause any heaving or shifting of the surrounding sand, so it can’t form a barrier or throw a charging foe off his feet. It can leap up from the sand to attack a flying, jumping, or high-perched target up to 20 yards from the fist’s point of eruption.\n\nTo cast this spell, the wizard clenches his fist around a handful of sand, then brandishes it while uttering the incantation."
+        },
+        {
+          "page": 154,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Desert Fist",
+                "Wiz 5",
+                "132"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-5-firetrack": {
+      "sections": [
+        {
+          "page": 134,
+          "text": "Fire Track (Evocation)\n\nProvince: Flame Range: Up to 10 yds./level Components: V, S, M Duration: 1 round/level Casting Time: 5 Area of Effect: Special Saving Throw: None\n\nA fire track is a fiery spark that follows the path of a given individual as doggedly as a desert hound follows a scent. The caster identifies the target when casting the spell, either by name or by physical description (e.g., “the man who stole the emir’s purse today,” or “the woman I saw wearing the gray eye patch”). A spark of flame appears harmlessly at the caster’s fingertip—the faithful “hound” ready for the hunt.\n\nIf the target has not been within range during the last 24 hours, then the flame leaps off the caster’s finger, lands on the ground nearby, and extinguishes itself. If the target has been within range, the flame leaps off the caster’s fingertip and flies toward the target’s trail, striking the ground as soon as it “picks up the scent.”\n\nThe fire track is like a brilliant flame traveling along a fuse. In its wake is a faint line of scorched earth and dust, marking the path of its prey. (The scorch marks are easily swept clean.) The flame moves from 0 to 80 yards per round, at a speed chosen by the caster, for the spell’s duration. The fire track bums with the strength and brightness of a torch. It inflicts 1d6 points of damage upon those who get in its way, and sets combustible materials aflame. (A wise wizard does not use this spell to investigate burglaries in a cotton warehouse.)\n\nThe fire track can be foiled in a number of ways. It cannot cross water, and is extinguished by doing so. It can be snuffed out while in motion by strong breezes, blowing sand, and heavy rain. If the pursued individual takes to the air or teleports, the fire track circles in place until its time expires. Mere climbing, leaping, or jumping (even across a chasm) cannot foil the fire track, however, which always pursues in the correct direction.\n\nThe material components of this spell are a hair or droplet of blood from a saluqui (a desert greyhound), wrapped in wax. The wax is melted to cast the spell."
+        },
+        {
+          "page": 154,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Fire Track",
+                "Wiz 5",
+                "134"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-5-fleshmirage": {
+      "sections": [
+        {
+          "page": 134,
+          "text": "Flesh Mirage (Necromancy)\n\nProvince: Universal Range: Touch Components: V, S, M Duration: 1 round/level Casting Time: 1 turn Area of Effect: 1 creature plus caster Saving Throw: Neg.\n\nThis spell enables a wizard to “switch faces” with another creature, living or dead. It has no effect on the undead. The caster gains the touched individual’s facial features, while the target gains the caster’s, The caster must be able to see the features he intends to assume.\n\nThe caster does not gain any sensory abilities (or disabilities) associated with his new face. For example, if he copies a medusa’s face, he gains none of the creature’s gaze attacks. Likewise, if he copies a blind man’s face, he still retains his normal sight. The reverse is also true—that is, the blind man remains sightless despite his “new eyes.” Both individuals retain their normal voices, as well as height, bodily appearance, knowledge, spells, and spell-like abilities.\n\nFlesh mirage compensates for any unusual restriction that a new visage might otherwise cause. For instance, even if the caster’s new face has no apparent breathing holes, he can still breathe normally. And even if his new face has no apparent eyes, he can still see as he did before.\n\nThe flesh mirage serves as an effective disguise. It does radiate magic, however, which is identifiable as part of the necromantic school. Magics that detect and/or remove spells of the illusion school—such as banish dazzle or dispel mirage — do not affect this disguise; flesh mirage is not illusionary. Dispel magic or destroy magic can reverse the effects of this spell, returning each face to its origin.\n\nIf the creature touched by the caster is an unwilling target, he can make a saving throw vs. spells to avoid the transference. As usual, a willing target can simply forgo the saving throw.\n\nThe material components of this spell are a bit of plaster and glue, and a mirror, all of which are consumed by the casting."
+        },
+        {
+          "page": 154,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Flesh Mirage",
+                "Wiz 5",
+                "134"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-5-movedune": {
+      "sections": [
+        {
+          "page": 135,
+          "text": "Move Dune (Evocation)\n\nProvince: Sand Range: Special Components: V, S, M Duration: 1 round/level Casting Time: 5 Area of Effect: 10 ft. × 10 ft. × 10 ft./level Saving Throw: None\n\nWith this spell a caster can lift a heap of sand—or dust or gravel—and move it to a nearby location. To an observer, it looks as if the wizard levitates the load and sends it drifting through the air. The spell can move only small, dry, inorganic, and nonliving particles. It leaves wet soil (mud) and rocks behind, along with buried objects such as bones, treasure, and burrowing animals, revealing them for all to see. Also exposed are sentient creatures, including all types of elementals and landlike creatures such as sandlings.\n\nThe wizard can hoist a load occupying a 10-foot cube per experience level, usually part of a dune. He must be able to see the dune to lift it. He can move it up to 20 feet each round in any direction, The spell’s duration is one round per level. Once the sand is launched, he doesn’t need to concentrate to keep it moving, or even see it. The load moves in one mass. If the wizard deliberately drops it, the debris forms a cloud identical in effects to a sand shield, lasting 1d3 rounds. Creatures below a load that is dumped (as opposed to those who move into the resulting sand shield) can make a Dexterity check to avoid being buried.\n\nThe material component of this spell is a pinch of sand, blown upon by the caster."
+        },
+        {
+          "page": 155,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Move Dune",
+                "Wiz 5",
+                "135"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-5-shieldofwinds": {
+      "sections": [
+        {
+          "page": 135,
+          "text": "Shield of Winds (Evocation)\n\nProvince: Wind Range: 10 yds./level Components: V, S Duration: 1 round/level Casting Time: 5 Area of Effect: 30-ft. × 30-ft. vertical barrier,\n\n2 ft. thick Saving Throw: None"
+        },
+        {
+          "page": 135,
+          "text": "This spell creates a windy barrier that can be felt but not seen. The spell summons up breezes, draws them into thin “threads,” then weaves them into a tapestry of chaotic, whistling gusts. The result is a wall that is nearly impenetrable. No herd of beasts can batter through it; no titan can break it apart. Once created, the shield cannot be moved.\n\nMagical and nonmagical creatures cannot penetrate the shield of winds. Nor can nonmagical weapons. Gas clouds and whirlwinds are stopped, too, whether they’re magical or natural in origin. Moveable objects made of force cannot pass through, nor can prismatic spell effects and the like.\n\nSome assaults do penetrate the shield, however. Purely magical weapons can pass through, provided they have no solid, tangible form. For example, magic missiles, fireballs, and lightning bolts can penetrate the wall, but an\n\nexisting arrow enchanted with the flame arrow spell, or a +2 spear, cannot. The following assaults can also penetrate the wall: divination spells, magics such as charm, illusion spells such as phantasmal force, energy attacks, as well as sound and sound-based attacks.\n\nDispel magic and anti-magic shell can bring the wall down. The caster himself can also destroy it instantly at will. He doesn’t have to concentrate upon the wall to maintain it. In fact, the caster can die, leave the area, or undertake other spellcasting without affecting the shield in the slightest.\n\nA shield of winds has no material component other than sufficient air to create the wall. The spell can’t function underwater or in other places with a paucity of air."
+        },
+        {
+          "page": 155,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Shield of Winds",
+                "Wiz 5",
+                "135"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-5-shipshock": {
+      "sections": [
+        {
+          "page": 135,
+          "text": "Shipshock (Evocation)\n\nProvince: Sea Range: Touch Components: V, S, M Duration: 1 turn/level + 1d6 turns Casting Time: 5 Area of Effect: 1 ship Saving Throw: 1/2 or Neg.\n\nThis spell acts as a security device, protecting ships from underwater attacks. (It can protect other submerged wooden or reed structures, too.) Once cast, shipshock does nothing until the vessel is touched by a"
+        },
+        {
+          "page": 136,
+          "text": "living underwater creature with intelligence above “animal.” Most fish don’t qualify, so they can’t accidentally discharge the spell.\n\nWhen the spell is triggered, the ship releases a bright blast of electrical energy, inflicting 1d6 points of damage per level of the caster, to a maximum of 15d6. The individual who touched the ship (and caused the blast) makes a saving throw vs. spells; success indicates that only half damage is incurred. In addition, all creatures in the water within 100 feet of the discharge must make a saving throw vs. spells. Success means they suffer no damage; failure means they suffer half. The blast does not harm targets who are out of the water, including those aboard the ship. Nor does it harm the ship itself.\n\nShipshock carries only one charge. If the blast is not triggered before the duration of the spell elapses, it fades away harmlessly.\n\nThe material component of this spell is a small silver rod, which is pushed into the protected ship’s keel like a nail. The rod is consumed if the blast is triggered, but not if the charge merely fades."
+        },
+        {
+          "page": 155,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Shipshock",
+                "Wiz 5",
+                "135"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-5-waterblast": {
+      "sections": [
+        {
+          "page": 136,
+          "text": "Water Blast (Evocation)\n\nProvince: Sea Range: 10 yds./level Components: V, S, M Duration: Instantaneous Casting Time: 5 Area of Effect: 1 creature Saving Throw: Special\n\nA small, stoppered bottle (or vial) of water becomes an impressive weapon when this spell is cast. The wizard simply opens the bottle and aims. The water jets from the mouth, seeking out its target (one individual) much as a magic missile would do.\n\nThe water blast always strikes the target’s face if possible. Damage is 2d6. If the face is struck, the target also must make a saving throw vs. spells or be blinded (per the 2nd-level wizard spell) for 1d6 rounds. Sightless creatures are unaffected by the blinding attack.\n\nThe water in the bottle determines what kind of water makes up the blast—fresh, salt, muddy, or holy, for example. Against undead creatures, holy water"
+        },
+        {
+          "page": 137,
+          "text": "inflicts additional damage—twice what a normal splash of it would cause (or at least 4d6), in addition to blinding. If the bottle contains other liquids—e.g., acid or poison—the spell won’t work."
+        },
+        {
+          "page": 155,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Water Blast",
+                "Wiz 5",
+                "136"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-5-windcarpet": {
+      "sections": [
+        {
+          "page": 137,
+          "text": "Wind Carpet (Alteration)\n\nProvince: Wind Range: Touch Components: V, S, M Duration: 1 turn/level + 1d8 turns Casting Time: 5 Area of Effect: Special Saving Throw: None\n\nWhen this spell is cast, the recipient becomes the commander of a wondrous flying carpet, woven from a glowing magical force. The carpet measures 1 square foot per level of the caster, with rectangular dimensions. Though it’s wafer thin, it can carry up to\n\n100 pounds per level of the caster. The wind carpet moves up to 300 feet per round. Its maneuverability class is A. In combat, it can be destroyed by a successful dispel magic, or by physical or magical damage. The carpet has 5 hit points per level of the caster, Armor Class 8, and makes saving throws as a leather object.\n\nThe person touched is fully in control of the carpet. It flies smoothly and with stability, enabling the rider to recline, cast spells, study, or perform intricate tasks while floating along. In fact, the rider can never accidentally fall from the carpet, no matter what movements he or the carpet makes. Even if he flies upside down, the carpet remains “under” his feet, level and stable. However, items that he’s not carrying or wearing may fall (and they will if he’s upside down). Wind alone can never whisk cargo off the carpet.\n\nThe recipient can command the wind carpet to hover in one place or guide it with deft precision around obstacles and through gaps. The carpet can even tilt sideways or roll upside down to dump off intruders. The “pilot” remains in place, although other passengers and cargo are vulnerable to falling, as usual.\n\nOnly the person touched by the caster can command the carpet. While magics can destroy it, they can never wrest control of the carpet from this individual. Nor can anyone hamper its flight by gusts"
+        },
+        {
+          "page": 137,
+          "text": "of wind or even natural storms. Subject to its weight limits, the carpet can carry more than one living creature, but it is linked to only one. If the recipient is killed or knocked unconscious, the wind carpet fades immediately (possibly stranding its riders in midair).\n\nThe wind carpet does not confer any protection against creature, spell, or weapon attacks, but its shelter against winds extends above it in an invisible bubble as tall as the person touched by the caster. A wizard on a wind carpet, for example, is vulnerable to air elemental attacks or arrows. But he can fly right through a tornado and emerge unshaken, or even stay in the funnel cloud to study a spell.\n\nThe material component of this spell is a scrap of woven cloth, of any size. The cloth is consumed by the spell’s casting."
+        },
+        {
+          "page": 155,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Wind Carpet",
+                "Wiz 5",
+                "137"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-6-commandwaterspirits": {
+      "sections": [
+        {
+          "page": 137,
+          "text": "Command Water Spirits (Evocation)\n\nProvince: Sea Range: 10 yds./level Components: V, S, M Duration: 1 turn/level Casting Time: 6 Area of Effect: Special Saving Throw: None\n\nDespite its name, this spell commands no true spirits. It merely influences currents in the sea and other large bodies of water, enabling the caster to move objects on and under the surface. Results are impressive, leading many to believe they’re the work of spirits.\n\nThe caster can move any ship fully within range, up to its base move per hour, even in becalmed or adverse wind conditions. (See notes on ocean voyaging in Chapter 14 of the DMG.) The currents also can slow a ship within range of this spell, reducing its movement by half. The slowed ship incurs no other penalties, and the condition lasts until the spellcaster moves out of range.\n\nIn addition, the caster can move floating objects or creatures up to 60 feet per round along the surface. If an object is beneath the surface, the caster can move up to 20 pounds per level, at a maximum rate of 30"
+        },
+        {
+          "page": 138,
+          "text": "feet per round. In this fashion, he can raise an object from the seafloor and bring it to the surface.\n\nFinally, the currents can be manipulated into a strong undertow, dangerous to swimmers. To avoid being dragged under, a swimmer must make a Strength check with a -2 penalty, or a swimming proficiency check. If he fails, the swimmer then must make another Strength check each round thereafter to break free. (See “Holding Your Breath” in Chapter 14 of the Player’s Handbook.)\n\nThe material component of this spell is a clear glass, into which some water from the sea or lake is poured. The glass shatters at the end of the spell’s duration. Breaking or emptying the glass will end the spell prematurely."
+        },
+        {
+          "page": 154,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Command Water Spirits",
+                "Wiz 6",
+                "137"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-6-flameproof": {
+      "sections": [
+        {
+          "page": 138,
+          "text": "Flameproof (Abjuration)\n\nProvince: Flame Range: Touch Components: V, S, M Duration: 1 turn/level Casting Time: 6 Area of Effect: 1 creature or object Saving Throw: None\n\nThe recipient of this spell gains full immunity to normal fires and limited protection from magical flames. Ordinary flame—even molten lava and large bonfires—cannot harm him. Fire-breathing creatures\n\n(such as hell hounds or red dragons) and those made of flame (such as salamanders) suffer a -1 penalty to each die of damage when attacking the recipient. In addition, the recipient gains a +2 bonus on saving throws vs. magical fire, including wall of fire spells and fireballs.\n\nFlameproof cannot be combined with other spells and magical items that provide protection against flame. (Compare this with the magical item ring of fire resistance.) When cast upon a creature from the Elemental Plane of Fire, the spell has no effect.\n\nWhen cast upon an item, flamepoof renders that item immune to all flame, whether magical or natural in origin, for the duration of the spell. The item (and anything it contains) will remain at normal temperature, cool to the touch, despite immersion in lava or exposure to a red dragon’s breath weapon."
+        },
+        {
+          "page": 138,
+          "text": "The material component of this spell is a bit of candle wax. This spell has no effect, beneficial or otherwise, if cast upon a creature from the Elemental Plane of Fire."
+        },
+        {
+          "page": 154,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Flameproof",
+                "Wiz 6",
+                "138"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-6-flameofjustice": {
+      "sections": [
+        {
+          "page": 138,
+          "text": "Flame of Justice (Necromantic)\n\nProvince: Flame Range: 10 yds. Components: V, S, M Duration: 10 rounds Casting Time: 1 turn Area of Effect: 1 target Saving Throw: Special\n\nThe flame of justice is a more powerful (and in some minds, more twisted) version of the 1st-level fire truth spell. It is cast in much the same way, using a lit candle to determine truth or falsehood. However, the spell has two important changes.\n\nFirst, this spell causes part of the target’s body to burst into flame for each untruth spoken. The first untruth inflicts 1d4 points of damage, and each additional untruth inflicts 1d6. There is no saving throw against the casting of the spell, but for each untruth told, the recipient is allowed a saving throw vs. spells to halve the damage. (Damage still increases normally with each untruth; the result is divided by two.)\n\nSecondly, the ideal of “truth” is subjective to the caster, not the target. If the caster believes something to be true, even if it is incorrect, the target suffers the effects of telling the (unappealing) truth. Telling the questioner what he wants to hear is an excellent method of surviving the spell. Ignorance or silence is not a defense if the caster believes the target is hiding something. Half-truths and outright lies can spare the target, provided that the caster believes in them. The DM must adjudicate in such situations, but only the evil and black-hearted rogue would choose to disbelieve everything said only for the purpose of inflicting damage.\n\nThe spell is limited to 10 questions or 10 rounds, whichever comes first. An attack on the caster breaks the spell, provided the attack inflicts damage.\n\nThe flame of justice may aid a local ruler in trying someone accused of a serious crime, although in"
+        },
+        {
+          "page": 139,
+          "text": "gentle, civilized lands, fire truth is preferred. Mages of the True Flame (wizards who follow only the province of flame and persecute wizards of all others) often use the flame of justice to extract confessions.\n\nThe material component of this spell is the same as that for fire truth — a candle made of a rare form of desert bee’s wax. It costs 300 gp ready-made, and is available only through holy men (usually of the moralist faction). The wizard can make the candle himself in a week, after investing 100 gp in the raw materials."
+        },
+        {
+          "page": 154,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Flame of Justice",
+                "Wiz 6",
+                "138"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-6-partsand": {
+      "sections": [
+        {
+          "page": 139,
+          "text": "Part Sand (Alteration)\n\nProvince: Sand Range: 10 yds./level Components: V, S, M Duration: 5 rounds/level Casting Time: 6 Area of Effect: Special Saving Throw: None\n\nPart sand enables the caster to cause a prominence made of sand, gravel, or loose dirt—e.g., a dune, hill, knoll, or rise, not a depression or level ground—to move apart, forming a 20-foot-wide trough. This trough extends 10 feet in length and 3 feet deep per level of the caster. (For example, a 12th-level wizard can create a trough 20 feet wide, 120 feet long, and 36 feet deep.) The caster can also elect to cut a smaller trough. After aiming the initial cut, he cannot angle it to change direction. The magic holds the trough clear of slipping earth or sand for the duration of the spell. It even whisks away earth introduced into the trough by someone physically digging into its sides.\n\nIf the wizard’s trough meets a solid rock face, the trough is blocked. (It cannot get larger.) However, a"
+        },
+        {
+          "page": 139,
+          "text": "trough can be positioned along the edge of a rocky outcrop so as to expose it, provided the outcrop doesn’t extend across the width of the trough at any point.\n\nThis spell also can be used to inflict damage on an earth elemental or other being whose body is formed of earth or sand (such as a sandling or a sand lion conjured by spell). A creature that is in phase with such substances (such as a xorn) is also vulnerable. When the trough encounters such a creature, its progress ends immediately (digging no farther). The creature in the path of this spell immediately suffers 4d8 points of damage. Unlike part water, this spell does not panic such creatures—but it does force a saving throw vs. spell to avoid being slowed (to half movement rate and attacks) for 1d6 rounds.\n\nCreatures that are not earth-based are not harmed by part sand. Large, solid objects (such as corpses and living bodies) unearthed in the path of the trough merely settle to the bottom; they are not flung aside.\n\nTwo small stones are the material components of this spell."
+        },
+        {
+          "page": 155,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Part Sand",
+                "Wiz 6",
+                "139"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-6-sandshroud": {
+      "sections": [
+        {
+          "page": 139,
+          "text": "Sand Shroud (Evocation)\n\nProvince: Sand Range: 10 yds./level Components: V, S, M Duration: Instantaneous Casting Time: 6 Area of Effect: 1 creature or object/level Saving Throw: None\n\nThis spell causes sand or loose earth to open up under a target like a grave, and then swallow it up instantly. Enough sand or earth must be present—for example, the spell works in a desert setting or barren field, but not on cultivated land or solid rock. The target must be dead, undead, or never have lived. Its size must be “L” or less. It is buried 60 feet deep, without any mark or trace on the surface of its grave.\n\nIntelligent undead, animated magical items, and creatures able to assume gaseous form are imprisoned for only 2d8 rounds. The spell is typically used to quickly hide treasure or the evidence of a fatal fight.\n\nThe material component of this specialized magic is a lump of mud, clay, dried dung, or other powdery substance, which is crushed during spellcasting."
+        },
+        {
+          "page": 155,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Sand Shroud",
+                "Wiz 6",
+                "139"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-6-shipoffools": {
+      "sections": [
+        {
+          "page": 140,
+          "text": "Ship of Fools (Enchantment/Charm)\n\nProvince: Sea Range: 100 yds. + 10 yds./level Components: V, S, M Duration: 1 turn/level Casting Time: 6 Area of Effect: 1 vessel Saving Throw: Neg.\n\nThis is a specialized version of feeblemid (described in the Player’s Handbook). Instead of reducing wizards to idiocy, the ship of fools deprives a ship’s crew of all knowledge of the sea. The captain shouts gibberish orders, the crew pulls on the wrong lines, the charts become “unreadable,” and the navigator tipsy. Rowers\n\n(if present) row out of synch as the drum-beater conducts new experiments in freeform percussion.\n\nAs a result, the sailors perform like ordinary landlubbers. The seamanship and navigation proficiencies don’t work while this spell is in operation. Any other proficiency that can aid the ship is also banned. The speed of a rowed vessel is cut in half, and the vessel has a 20 percent chance of changing direction each round—30 degrees, right or left, determined randomly. The speed of a sailing vessel is reduced by a third, while the chance of a sudden change of tack increases to 40 percent per round.\n\nThe target of this spell is one vessel, which may include the vessel upon which the caster is standing. The ship’s captain is allowed a saving throw vs. spells. If he fails, he and his entire crew are under the effect of the ship of fools. If the captain succeeds, the ship is unaffected (good leadership outweighs foolish magics). Passengers, slaves, and other members who are not crew make individual saving throws. Player characters are always allowed individual saving throws. However, if a PC is captain, and he fails his saving throw, his entire crew is affected, excluding PCs,\n\nIf a captain under the effect of this spell is knocked unconscious, tied up, or otherwise “released” from command, his replacement (a new, temporary captain) must make a new saving throw—whether he’s an NPC or a PC. With this second saving throw, a previously unaffected individual may become “foolish.”"
+        },
+        {
+          "page": 140,
+          "text": "This spell usually helps a wizard at sea evade pursuers (who become bumbling fools) or to set up an opponent’s ship for assault. The disability of the crew applies only to their seamanship; they can fight, cast spells, and otherwise act normally.\n\nThe material component of ship of fools is a finger bone or nonmagical ring, taken from the body of someone who lived a good life and died happy. It is not consumed in the casting and is reusable."
+        },
+        {
+          "page": 155,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Ship of Fools",
+                "Wiz 6",
+                "140"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-6-summonwinddragons": {
+      "sections": [
+        {
+          "page": 140,
+          "text": "Summon Wind Dragons (Evocation)\n\nProvince: Wind Range: 10 yds./level Components: V, S, M Duration: 1 round/level Casting Time: 6 Area of Effect: Special Saving Throw: 1/2\n\nDespite its name, this spell does not summon any sort of creature. Instead, it enables the caster to create 1 to 10 small whirlwinds or vortices, dubbed “wind dragons.” These whirling, shadowy presences measure 6 feet in diameter, and move according to the mental direction of the caster. They dissipate harmlessly if the caster is struck in combat or ceases to concentrate on them.\n\nWind dragons whirl through the air at 210 feet per round, with maneuverability class A. They strike targets as directed by the caster, with a THAC0 of 10. Each whirlwind can strike once per round, inflicting 4d4 points of damage. The target is allowed a saving throw vs. spells; success halves the damage. The caster can direct each whirlwind against a different target,"
+        },
+        {
+          "page": 141,
+          "text": "but no more than two can attack any single target simultaneously. Although the wind dragons cannot actually lift or move solid objects, they can rake and shake living (and undead) bodies effectively. A target struck by a whirlwind cannot cast spells the same round, though his fighting ability is otherwise unaffected.\n\nThe material component of this spell is a cup of any sort. When casting, the wizard must blow into the cup while twirling it. The spell fails if cast in a place without air. For example, it won’t work underwater."
+        },
+        {
+          "page": 155,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Summon Wind Dragons",
+                "Wiz 6",
+                "140"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-7-createshade": {
+      "sections": [
+        {
+          "page": 141,
+          "text": "Create Shade (Alteration)\n\nProvince: Sand Range: 10 yds./level Components: V, S Duration: 1 turn/level + 2d4 turns Casting Time: 7 Area of Effect: One 10-ft. cube/level Saving Throw: None\n\nThis magic creates a cool, shaded patch of ground for the comfort, rest, and survival of creatures stranded in a hot desert or another sun-baked place. The area is clearly delineated by a patch of dark shade on the ground, though there is no object in the sky to cast such a shadow. Those within the area of effect require less water, just like characters in natural shade. (See Chapter 5.) The spell does not otherwise modify temperature,\n\nProvided they can all fit in the shaded area, any number of creatures can enjoy these benefits. In fact, this spell often attracts a large number of unwanted life-forms (such as insects). Other spells can be cast within the shaded area—for example, to eliminate unwanted intruders—without destroying the shade. Of course, dispel magic and destroy magic do cause the shade to disappear immediately.\n\nThe caster can end the effect instantly by act of will. He doesn’t have to concentrate to maintain it. He’s free to sleep, study spells, or undertake intricate activities within the shade, without risking its loss.\n\nCreate shade has no material component, but it must be cast on solid, natural ground (sand is okay). On a"
+        },
+        {
+          "page": 141,
+          "text": "roof or on the deck of a ship, it fails. Once cast, the shade cannot be moved. It remains in place regardless of the sun’s position."
+        },
+        {
+          "page": 154,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Create Shade",
+                "Wiz 7",
+                "141"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-7-createsoundstaff": {
+      "sections": [
+        {
+          "page": 141,
+          "text": "Create Soundstaff (Enchantment, Invasion)\n\nProvince: Wind Range: Special Components: V, S, M Duration: Special Casting Time: 6 Area of Effect: Special Saving Throw: Special\n\nThis spell helps dampen “excess” noise by gathering it in a wooden staff. The staff is planted in the ground or atop a roof when the spell is cast. For 60 days, it creates a spherical area of relative peace and quiet, up to 100 yards in any direction from the staff. Though normal conversations and spellcasting can occur in this area, the staff creates at least the illusion of a placid, peaceful area, even in the hubbub of a city marketplace or in a private garden beyond which a riot is occurring.\n\nThe staff “muffles” sonic attacks; all saving throws against such attacks in the area of effect gain a +1 bonus. More importantly, the staff fully absorbs all errant sounds “dumped” in the area as a result of sand whisper or similar magics. Sound-based attacks that are “dumped” by such magics are absorbed, too, and inflict no damage to those within the staff’s area of effect. (Examples include harpy songs, shout spells, and power word spells.)\n\nAfter 60 days, the staff can contain no more. It must be removed from its position before the start of the 61st day, or all magic within it is simply lost. (The same occurs, however, if the staff is moved prematurely.) Assuming the staff is removed promptly, it can function as a weapon for 10 days, emitting a sonic blast in the shape of a cone 60 feet long, with the tip at the staff, spreading to a base of 20 feet. Those caught within the blast suffer the effects of power word, stun. The staff can contain 2d6 of these charges. At the start of the eleventh day, any remaining magic dissipates harmlessly, leaving the staff ready to receive more sound—as soon as create soundstaff is cast upon it again."
+        },
+        {
+          "page": 143,
+          "text": "Ruling emirs or local councils often ask wizards to maintain soundstaves throughout their cities\n\n(assuming the area has wizards of sufficient power). The wizards usually do this in return for a small token of gratitude, such as favors from their rulers, or permission to conduct magical experiments undisturbed within the city confines.\n\nTo create a soundstaff, the caster must first fashion a staff of dark wood, with a white or blue stone worth at least 300 gp at its tip."
+        },
+        {
+          "page": 154,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Create Soundstaff",
+                "Wiz 7",
+                "141"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-7-lifeproof": {
+      "sections": [
+        {
+          "page": 143,
+          "text": "Lifeproof (Necromantic) Reversible\n\nProvince: Universal Range: Touch Components: V, S, M Duration: Special Casting Time: 3 turns Area of Effect: 1 creature Saving Throw: Neg.\n\nThis powerful incantation enables the caster to safely remove an intangible but vital part of the recipient’s life, transporting it through solid objects if need be. The caster places that part—called the Shadow of the Heart — in a closed glass container or a crystal. Once inside, the “shadow” becomes clearly visible as a translucent image of the recipient’s heart. No apparent change occurs in the recipient himself,\n\nalthough detect magic reveals a strong necromantic spell in operation, centering on his actual, still-beating heart.\n\nAs long as the Shadow of the Heart remains safely within the container, the recipient’s body can endure any amount of physical damage. When reduced to 0 or fewer hit points, the character doesn’t fall unconscious or die; he just keeps on going. His saving throws, attacks, and Hit Dice remain the same. “Negative” hit points are healed normally, as if the recipient suddenly has an endless supply.\n\nFor every 10 points of damage below 0, the recipient of this spell suffers a -1 penalty to Charisma. With sufficient loss, he looks as horrid as the undead, but he is otherwise unaffected. Charisma returns to its normal value when the individual is healed to a positive level of hit points (that is, 1 or more)."
+        },
+        {
+          "page": 143,
+          "text": "Although the recipient is effectively immune to magical and natural attacks that cause damage, he’s still vulnerable to other types of assaults (such as the death spell). He’s also vulnerable to poison. He still can be polymorphed. If a part of his body is severed, it still functions independently (as long as the spell is in effect), allowing the recipient to reattach it. (This is similar to a troll’s ability.)\n\nThe vessel or crystal holding the Shadow of the Heart must be within sight of the wizard as he’s casting the spell. Thereafter, the vessel can be any distance from the recipient’s body, without harm to the recipient. The crystal or glass is never more than 10 hit points in strength, and considered AC 10 (for it to be otherwise would violate the energies of the spell and therefore void it). Destroying the container kills the recipient. Only a full wish or similar enchantment can raise him from this grisly death.\n\nThe reverse of this spell, revoke lifeproof, brings a body and its Shadow of the Heart back together again. Other than a wish or limited wish, this is the only way to do so. The recipient must make a system shock roll, and if this fails, he dies. If the recipient’s hit points total 0 or fewer when revoke lifeproof is cast, the recipient dies a normal death.\n\nWizards often cast lifeproof on themselves as protection against an attack. Some cast it on others as an “insurance policy”—ensuring that a recipient returns from a quest or mission to reclaim that part of his life which the mage holds.\n\nThe spell’s material component, a glass container or crystal, must be transparent. It also must be at least 1 foot in diameter to contain the Shadow of the Heart."
+        },
+        {
+          "page": 154,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Lifeproof",
+                "Wiz 7",
+                "143"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-7-sunstone": {
+      "sections": [
+        {
+          "page": 143,
+          "text": "Sun Stone (Evocation)\n\nProvince: Flame Range: 5 yds./level Components: V, S, M Duration: 2 rounds Casting Time: 7 Area of Effect: Special Saving Throw: Special\n\nA small stone, held in the sunlight by the caster, becomes a magical incendiary missile when this spell is cast upon it. The sun stone becomes so hot that it"
+        },
+        {
+          "page": 144,
+          "text": "glows fiery red, but the caster can handle it safely. He must throw the stone during the same round or it loses its power.\n\nLike a magic missile, a sun stone must be aimed at a target that the caster can see or detect. Its range is 5 yards per experience level. The stone streaks through\n\nthe air, swooping around corners as needed to follow a moving target. The sun stone strikes with a THAC0 of 9, and is considered a +3 magical weapon for purposes of what it can hit. It bums its way into whatever it strikes, setting flammable items afire. The target suffers 4d4 points of damage, but after that, the stone returns to normal. There is no saving throw against this attack.\n\nIf a stone “misses” its target—i.e., if its attack roll fails—it falls to the ground. Beings who touch such a stone in the round after casting take half damage. If they make a successful saving throw, they suffer 1 hit point (per stone). After that, the stone returns to its original state and becomes harmless.\n\nA wizard can cast one sun stone for every three levels of experience. (Hence, a 15th-level wizard can cast five stones simultaneously.) Each stone has its own target—either the same individual or a different one, as desired by the caster."
+        },
+        {
+          "page": 155,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Sun Stone",
+                "Wiz 7",
+                "143"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-7-waterform": {
+      "sections": [
+        {
+          "page": 144,
+          "text": "Water Form (Alteration)\n\nProvince: Sea Range: Touch Components: V, S, M Duration: 1 turn +1 round/level Casting Time: 7 Area of Effect: 1 creature Saving Throw: Neg.\n\nThis spell transforms the recipient into a sentient creature made of elemental water, enabling him to flow as a liquid. Only his physical abilities change; his mind remains the same. The recipient no longer needs to eat or breathe. At will, he can seep into cracks and crevices, as well as uphill and around comers. The water form is cohesive, and the recipient can shape himself as desired—even retaining his original shape. When submerged in a lake or other watery environment, he does not dissipate, but he does become invisible. The recipient can end the effects of this spell whenever he wishes."
+        },
+        {
+          "page": 144,
+          "text": "The recipient takes half damage from all slashing and piercing weapons—normal or magical. Blunt weapons of all types inflict full damage. Full sunlight inflicts 1 point of damage per round, due to evaporation. Poison and gas-based attacks do nothing; the recipient is immune.\n\nMost magic affects the recipient, although some spells have greater or lesser effects. All fire-based magics inflict -1 point per die of damage. Electrical attacks such as lightning bolt inflict +1 point per die of damage. If targeted by a spell that affects water, the recipient can make a saving throw vs. spells. Spells that transmute water into another substance (such as transmute water to dust) cause the water form to end prematurely. The recipient returns to his original state—provided there’s enough room.\n\nIf the recipient is in a tight spot when this spell ends—e.g., in a pipe or a sealed bottle—then he automatically returns to normal form the first moment the surrounding space allows it. If part of the water form has been lost, or somehow separated from the\n\nwhole, then the largest remaining amount transforms back into the individual.\n\nThe material component of this spell is an eyedropper, which is broken during the spellcasting."
+        },
+        {
+          "page": 155,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Water Form",
+                "Wiz 7",
+                "144"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-8-cleansewater": {
+      "sections": [
+        {
+          "page": 144,
+          "text": "Cleanse Water (Abjuration)\n\nReversible\n\nProvince: Sea Range: Touch Components: V, S, M Duration: Permanent Casting Time: 1 round Area of Effect: 20-ft. cube/level Saving Throw: None\n\nWith this spell, a wizard can cleanse any poison, saltiness, unpleasant taste, or the like from a body of water. He renders it potable and refreshing, cool even in full desert sun. The spell can remove alcohol (and dissolved drugs) from drinks, and turns magical potions into pure water. At higher levels, a wizard can cleanse an entire oasis."
+        },
+        {
+          "page": 145,
+          "text": "Only one body of liquid can be cleansed at a time, however. A “body” is either the maximum area of effect, or the water within a container or boundary—whichever is smaller. For example, if the spell purifies a bucket of well water, it has no effect on the rest of the well. Within a closed system, the results of this transformation are permanent; they don’t end after any given duration. However, the spell does not prevent water from being polluted again in the future. More poison can be added to a drink, for example. And a purified pool with an inlet that’s polluted will soon be contaminated again. As a general rule, if a body of water has an inlet that is causing the pollution, the cleanliness lasts 1d6 days (this includes oases and wells).\n\nIf the spell is cast on a body of water too large to be cleansed entirely, the surrounding water soon taints the cleansed area again. For example, the wizard can cast the spell upon the ocean itself, creating a pure “pool” amidst the waves. In such a case, the affected area returns to its original state in 5d4 turns. (The wizard might be better served by casting the spell upon a barrel of water.)\n\nThe reverse of this spell is pollute water. It fouls a body of water with a class H ingested poison (onset in\n\n1 to 4 hours, inflicting 20 points of damage to the drinker, half that if a successful save vs. poison is made). Likewise, pollute water can transform a magical potion into a class H poison. The polluted fluid has an acrid, pungent, oily smell—easily detected by those who can smell such things. Other magics may conceal its deadly nature, however.\n\nThe effects of pollute water are as permanent as those of its reverse. Small amounts of water are permanently tainted, while those with an incoming flow of fresh water clear in 1d6 days. Water within another, larger body returns to normal in 5d4 turns. The poisoning of wells in civilized areas is regarded as treason throughout the cities and petty kingdoms of the Land of Fate. Those who engage in these activities are hunted down by the local authorities (or other adventurers).\n\nThe material component of both versions of this spell is a handful of sand, tainted with a drop of the caster’s own blood. The wizard adds the tainted sand to the water he intends to alter. Casting either"
+        },
+        {
+          "page": 145,
+          "text": "version drains 1d6 hit points from the wizard, which he can regain only through natural healing (not magical)."
+        },
+        {
+          "page": 154,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Cleanse Water",
+                "Wiz 8",
+                "144"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-8-sandworm": {
+      "sections": [
+        {
+          "page": 145,
+          "text": "Sand Worm (Necromancy)\n\nProvince: Sand Range: Touch Components: V, S, M Duration: 6 turns/level Casting Time: 8 Area of Effect: 1 creature Saving Throw: Neg.\n\nThis spell turns the recipient into a “sand worm”— a man-sized, mouthless, mute, mottled thing that no longer needs to breathe, eat, drink, or eliminate. It can burrow through sand with ease to hide or sleep beneath the surface. The worm can sense major temperature changes, such as nightfall on the surface above, but temperature extremes do not harm it. While underground, its infrared sense also allows it to detect warm-blooded creatures who are man-sized or larger within 30 feet; above ground the range is doubled. Transformation into worm-form heals 2d4 points of damage for the recipient.\n\nA sand worm can wriggle on the surface with a movement rate of 9. It can wriggle at the same rate upon a seafloor or lake bottom. (It can’t swim, though.) When burrowing beneath the sand, its movement rate increases to 12. The sand worm can carry objects up to the size and weight of an armored man—provided someone else ties the cargo to the worm. A sand worm has no limbs (or mouth) with which to hold anything.\n\nA sand worm’s Armor Class is 6 and its THAC0 is\n\n17. It can fight only by rolling over or slapping at an opponent with its bulk, inflicting 3d4 points of crushing damage per round. The spell recipient’s intellect and senses are unchanged, but the worm cannot speak or cast spells. Further, the recipient cannot escape his worm-form before the spell expires unless the caster wills it, or unless someone applies dispel magic or a similar spell.\n\nThe material component of this spell is any live worm, which must be swallowed by the caster."
+        },
+        {
+          "page": 155,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Sand Worm",
+                "Wiz 8",
+                "145"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-8-riverofsand": {
+      "sections": [
+        {
+          "page": 146,
+          "text": "River of Sand (Evocation)\n\nProvince: Sand Range: Special Components: V, S, M Duration: 1 round/3 levels of caster Casting Time: 8 Area of Effect: Cylindrical path with 20-ft. diameter,\n\n80 ft. long Saving Throw: Special\n\nThis spell creates a snakelike “river” of sand, 80 feet long, which barrels over obstacles in its path. To cast it, a wizard begins with a mouthful of sand. Then he whispers (or mumbles) an incantation, and spits the sand in the desired direction. The expelled sand travels along the ground, picking up more sand as it goes, gathering size and strength. Within one round, it becomes a roaring torrent.\n\nThe river travels 40 yards per round. During the first round, it has no destructive force, but it can sweep any item up to the size of a small hut or large wagon out of its path. Thereafter, the river has the power to tunnel through dunes, destroy structures, inflict siege damage as a ram, and strike beings so hard that their clothes and hair are stripped away.\n\nAll items in the river’s path must make a saving throw vs. crushing blow or be destroyed. Individuals in"
+        },
+        {
+          "page": 146,
+          "text": "the river’s path must make a successful Strength check to retain items that are carried or held.\n\nIf an individual tries to move out of the river’s way, he must make a Dexterity check. Success means that he’s flung 1d20 feet aside, taking 1d4 + 1 points of\n\nimpact damage. Failure means that he takes the full brunt of the river—a potentially fatal blow.\n\nAll creatures struck fully the river suffer 6d8 points of damage. They must also make a successful system shock roll. If the system shock roll fails, they perish instantly.\n\nThe caster cannot choose to restrict a river of sand’s length; it always grows to 80 feet. Nor can the caster change this juggernaut’s direction once it begins to flow.\n\nA mouthful of sand and the spittle it collects are the material components of this spell."
+        },
+        {
+          "page": 155,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "River of Sand",
+                "Wiz 8",
+                "146"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-8-unleashmonolith": {
+      "sections": [
+        {
+          "page": 146,
+          "text": "Unleash Monolith (Conjuration/Summoning)\n\nProvince: Flame, sea, wind, and sand Range: 120 yds. Components: V, S, M Duration: 1 turn/level Casting Time: 1 day Area of Effect: Special Saving Throw: None\n\nA form of elemental summoning, this spell brings a barely sentient creature made of elemental matter to the Prime Material Plane. The creature, called an elemental monolith, is composed of either elemental fire, water, air, or earth—in accordance with the caster’s calling. It proceeds to destroy everything and anything that stands in its way. It is stronger and less intelligent than an ordinary elemental of its type—and is therefore much more dangerous.\n\nOrdinary elementals are detailed in the Monstrous Compendium. The same statistics apply to monoliths, with the following changes: All monoliths have 30 Hit Dice. They are nonintelligent, and inflict twice as many damage dice as ordinary elementals. (The wind monolith inflicts 4d10, sand monolith, 8d8; flame monolith, 6d8; and the sea monolith, 10d6.)\n\nIt is not easy to open an interplanar gate to one of these creatures. A wizard must spend a full day of careful meditation and chanting to cast the spell."
+        },
+        {
+          "page": 147,
+          "text": "During that time he may not rest, sleep, or eat, else the preparation is ruined. Any disturbance during that time also disrupts his casting, ruining the spell.\n\nWhen the day ends, the caster must make a successful Constitution check to see if he has performed the spell correctly. If he has unleashed a monolith, he must make an immediate system shock roll. Bringing such creatures into this plane is stressful. If the system shock roll fails, the caster dies.\n\nThe monolith is uncontrolled upon arrival. Magic that normally brings elementals to “heel” has no effect on elemental monoliths. The creature sets about to destroy as much of the surrounding countryside as possible before the end of the spell’s duration. When the spell expires, the monolith fades out, returning to its native land (provided it was not destroyed or banished earlier).\n\nGiven the time and risk involved, wizards tend to reserve this spell for a special occasion. If he intends to survive, the caster should plan an escape route of some type—e.g., a teleport or other gate. In that way, he can avoid the vengeance of the monolith, as well as that of any surviving citizenry.\n\nThe material component for this spell varies according to the type of monolith being summoned:\n\nl A sand monolith requires a huge amount of loose sand or dust. A stretch of beach or desert is sufficient; the material in a dusty, abandoned room or on a dusty street is not. The sand monolith resembles a huge, 30- foot-tall humanoid made of dripping sand. Its eyes are yellow and glowing. Its maw is wide, open, and lipless.\n\nl A flame monolith requires a great amount of fire. The flame from a burning building (or another fire this size) is sufficient. The fire does not have to be burning during the entire casting time, but it must be present for the conclusion of the spell. The flame monolith appears as a 30-foot-long serpent with jade-green eyes and ivory fangs, which drip hot magma.\n\nl A wind monolith requires a huge amount of moving air, such as that of a storm front, hurricane, or tornado. Such conditions are not required throughout the entire casting time, though they are required at its conclusion. The storm can be magically created by someone other than the monolith’s caster. The wind monolith is a 30-foot-tall thunderhead with a humanoid shape. Its eyes appear as lightning bolts all over its body."
+        },
+        {
+          "page": 147,
+          "text": "l A sea monolith requires at the very least a small lake, and more likely a good-sized chunk of ocean. Anything less causes the spell to fail. Once conjured, the sea monolith appears as a 30-foot-tall humanoid mass of water with wide, thick limbs. Sea creatures may be seen swimming within the monolith’s body. The monolith’s eyes are a hellish red."
+        },
+        {
+          "page": 155,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Unleash Monolith",
+                "Wiz 8",
+                "146"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-9-conflagration": {
+      "sections": [
+        {
+          "page": 147,
+          "text": "Conflagration (Necromantic, Evocation)\n\nProvince: Flame Range: 20 yds./level Components: V, S, M Duration: 1 round/level of caster Casting Time: 9 Area of Effect: 1 creature Saving Throw: Special\n\nThis gruesome spell sets a living creature on fire, incinerating its hair, and clothing, and at least the top layer of flesh. The target suffers 2d6 points of damage each round, with no saving throw allowed. Individuals within 10 feet of the target are allowed a saving throw vs. spells. Failure means that they, too, lose 2d6 hit points; success means the damage is halved.\n\nAll items carried by the target must make a saving throw vs. magical fire at -2 or be destroyed. These flames are so intense that they set ablaze all other flammable items within 10 feet of the target, and melt soft metals, if such items fail a saving throw vs. magical fire. The spell creates an “extremely hot flame” as far as devices such as a ring of fire resistance are concerned.\n\nThe living target of the conflagration can move and fight normally as long as he lives, and all those within\n\n10 feet are subject to fire damage. He cannot cast spells, but can still use spell-like abilities.\n\nDeath brings no relief. When all his hit points are lost, the target’s corpse falls under the control of the caster. The wizard can animate his now-dead target by mental command, but cannot perform other spells in addition to commanding this movement.\n\nConflagration is difficult to thwart. Spraying the target with water or sand only creates a billowing cloud of steam or hot dust within 20 feet of the target, causing"
+        },
+        {
+          "page": 148,
+          "text": "1d6 points of additional damage to those within the cloud. Complete immersion in a large amount of water, or burial beneath the sand, reduces damage to 1 point per round for both the target and those within 10 feet. A well or reflecting pool does not contain enough water for this task, but a small lake does. A successful dispel\n\nmagic spell also puts out the fire.\n\nThe material component of this spell is a wax doll."
+        },
+        {
+          "page": 154,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Conflagration",
+                "Wiz 9",
+                "147"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-9-lifewater": {
+      "sections": [
+        {
+          "page": 148,
+          "text": "Life Water (Alteration, Necromancy)\n\nProvince: Sea Range: Touch Components: V, S, M Duration: Up to 1 day (see below) Casting Time: 9 Area of Effect: Up to 1 gallon Saving Throw: None\n\nThis spell transforms any liquid into a sweet-smelling serum that heals wounds and cures blindness, disease, poisoning, rotting (including “mummy rot”), magical feeblemindedness, and fungal growth (such as the transformation of flesh into green slime). Even life-threatening wounds are healed; lost limbs and organs regenerate instantly when the miraculous life water is applied! A severed head cannot be restored, however. As wondrous as the serum is, it cannot bring a recipient back to life, nor it can it restore a magically transformed creature to his original form.\n\nOne gallon of the serum entirely cures one man-sized being of all the ailments listed above, restoring all lost hit points in the process. An average-sized water skin filled with life water can cure one condition, or restore 3d8 hit points of physical damage. Immersing even a partial body in life water can restore the complete form, provided the body is not dead. (Any leftover body parts are worthless.) The serum is a topical treatment. As it is used, it is absorbed by the recipient and disappears. A pool created by this spell can be completely absorbed by several healings.\n\nAny liquid can serve as the material component of this spell—even a liquid devised by magical means. Leftover serum reverts to its original condition with the next setting of the sun."
+        },
+        {
+          "page": 154,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Life Water",
+                "Wiz 9",
+                "148"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-9-maelstrom": {
+      "sections": [
+        {
+          "page": 148,
+          "text": "Maelstrom (Conjuration/Summoning)\n\nProvince: Sea Range: 120 yds. + 10 yds./level Components: V, S, M Duration: 1d10 rounds Casting Time: 9 Area of Effect: Special Saving Throw: Special\n\nWhen cast upon the sea (or large lake), the maelstrom spell punches a hole right through the Prime Material Plane into the Elemental Plane of Water. A huge whirlpool appears for 1d10 rounds, attempting to suck everything into the Elemental Plane of Water. At the end of that time, the rift between the planes heals and the sea returns to normal.\n\nThe whirlpool consists of a dark center like a bullseye, surrounded by a ring of swirling water. The center has a 50-foot radius. The surrounding ring is another 100 yards wide (giving the entire whirlpool a\n\n150-foot radius). All vessels within the whirlpool’s center must make a seaworthiness check with a -20 percent modifier each round. Failure indicates that they are sucked into the Elemental Plane of Water. Success means they simply hold their ground; they have no choice but to hang on until the spell elapses or until they are sucked through to the Elemental Plane of Water.\n\nVessels within the 100-yard border around the center must also make a seaworthiness check each round. Success indicates that they can sail under “adverse” conditions. Creatures and spells that affect water (such as control water spirits) also may help them move from the area. Failure means they are dragged 20 yards toward the center.\n\nIndividuals in the border who are not aboard ships are dragged 50 yards per round toward the center. Allies who control water or use magic may help; mere swimming has no effect.\n\nAn individuals in the center of the maelstrom who is not aboard a vessel must make a saving throw vs. death magic each round to avoid being sucked through the whirlpool. Success indicates the character holds his ground. Failure calls for another saving throw. If a second save vs. death magic succeeds, the victim is"
+        },
+        {
+          "page": 150,
+          "text": "merely cast up somewhere else in the Prime Material Plane, with flotsam from a wreck. Characters from the same ship may be cast up as a group or scattered far apart (DM’s option). Those who fail the second saving throw are dragged fully into the Plane of Elemental Water. Unless these victims can breathe underwater somehow, or have friends among the marids near such an area, their prospects are grim: if they don’t drown, they’ll probably be enslaved by the marids.\n\nThe material component of this spell is a diamond worth at least 10,000 gp. The gem is crushed when the spell is cast."
+        },
+        {
+          "page": 154,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Maelstrom",
+                "Wiz 9",
+                "148"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-9-sandform": {
+      "sections": [
+        {
+          "page": 150,
+          "text": "Sand Form (Necromancy)\n\nProvince: Sand Range: Touch Components: V, S, M Duration: 1 day/level Casting Time: 1 turn Area of Effect: Special Saving Throw: None\n\nThis spell enables an individual touched by the caster to animate a body made of sand immediately. The recipient wills the sand body to move and act, and can even cast spells through it—all while his own body\n\nis safely up to 100 miles away. The sand body resembles the recipient as closely as a pile of sand can; unless illusionary magic is cast upon it, few will believe it to be living flesh.\n\nThe recipient (who may be caster) can see, hear, and sense through the sand form. The form can fight, talk hoarsely, and carry things—in fact, it can perform all tasks less exacting than lock-picking, sewing, and similar handicrafts. It can even go adventuring and earn experience points for its “master.”\n\nThe recipient’s mind functions in two places simultaneously—within the sand form, and within his real body. The real body can still sense (see, hear, smell, etc.) exactly as before, even benefiting from enhancements such as a magical ring. The tradeoff is paralysis. Aside from breathing, blinking, and moving his eyes, the recipient cannot move his real body while the sand form is animated. (A few friendly guards are a wise precaution. So is a pleasant or strategic view.) The real body does not need to eat, drink, or sleep. It"
+        },
+        {
+          "page": 150,
+          "text": "heals damage as if resting, regardless of the sand body’s activity.\n\nThe recipient is vulnerable when his sand form is the target of magical and psionic powers that affect the mind. The sand form can be fooled by illusion spells to the same degree as the recipient himself. They are of “like mind.”\n\nPhysical attacks against the sand form don’t damage the real body, but they do harm the sand form. The latter has a number of “hit points” equal to the recipient’s normal maximum (even if the recipient is currently crippled). The sand form has the recipient’s natural Armor Class, too. It can wear armor and carry weaponry, with the same restrictions that apply to the recipient. The sand body does not benefit from anything worn or carried by the recipient’s real body, however.\n\nCuts and bruises on the sand body are reflected by crumbling sand. Otherwise, the sand body can withstand attacks just as well as (or as poorly as) the recipient can normally. There are two exceptions: if the sand body is immersed in water for more than a turn, or exposed to heavy rain for the same time, it"
+        },
+        {
+          "page": 151,
+          "text": "disintegrates. If the sand form drops to 0 or fewer hit points or disintegrates, the owner must make a system shock roll. Failure indicates that the real body also dies.\n\nThe recipient of this spell can abandon his link with the sand form at any time, with no harm to himself. The sand form collapses into loose sand and the recipient immediately regains control of his real body. The same thing occurs when the spell ends, or if the sand form moves beyond the 100-mile limit or to another plane. Anything carried or worn by the sand form simply falls to the ground.\n\nIf the recipient of this spell wishes to teleport later, note that locales visited by the sand form will count at least as “seen casually.” While the sand form is animated, the recipient also can direct it to “carefully study” a locale.\n\nThe material components of this spell are a fistful of sand, plus a hair or piece of skin from the recipient."
+        },
+        {
+          "page": 155,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Sand Form",
+                "Wiz 9",
+                "150"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-spell:adnd2-spells-arabian-adventures:wizard-9-windtomb": {
+      "sections": [
+        {
+          "page": 151,
+          "text": "Windtomb (Alteration)\n\nProvince: Wind Range: 5 yards/level Components: V, S, M Duration: Permanent until dispelled Casting Time: 9 Area of Effect: 1 item or individual Saving Throw: Special\n\nThe casting of this spell creates a virtually impenetrable wall of wind around a person, place, or object. The windy barrier encircles the item and arcs over the top, preventing all entry. It can extend itself into a sphere, thwarting all attempts to dig under the barrier and gain entrance from below. Even if all the material around it is removed, the windtomb remains firmly in place.\n\nA windtomb can entrap one target as small as a dog (roughly 3 feet across) or as large as a keep (roughly 100 yards across). If the target is a building, all those within it are trapped. Living creatures at the heart of a windtomb are placed in a state of suspended animation. (See temporal stasis in the Player’s Handbook.)\n\nThe caster has three options when casting the windtomb. First, he must decide whether the swirling barrier of wind will howl and moan, or be silent as"
+        },
+        {
+          "page": 151,
+          "text": "death. Second, he must decide whether the tomb will appear as a swirling mass of color, or whether it will be invisible. In the former case, the contents will be blurred. In the latter, the contents will be as invisible as the barrier itself. Lastly, the caster must choose whether divination magic will reveal the contents of the windtomb, or whether the contents will remain secret.\n\nIf creatures try to breach the wall from without, they’re picked up, battered for a round, then tossed outside the area of effect, suffering 4d10 points of damage. Those who attempt to escape from within suffer the same fate, landing back inside the tomb. Even creatures in gaseous form, water form, or a similar state are battered and tossed if they attempt to breach the tomb.\n\nCreatures who are partially or wholly shifted into another dimension can escape damage when attempting to cross through the tomb. They still don’t succeed, however. This applies to creatures out of phase, as well as those in the astral or ethereal plane.\n\nThe windtomb scatters magic. Attempts to teleport or dimension door into or out of the tomb fail miserably; the individual attempting the act is randomly shunted to another location on the same side of the tomb. Similarly, other spells (including dispel magic and destroy magic) are bounced off in random directions. Only the power of a full wish or similar spell can bring down the walls of a windtomb.\n\nThe windtomb serves as the ultimate prison for dangerous creatures, unpopular royal relatives, perilous artifacts, and priceless treasures. Some haggard old wizards, weary of heroic interlopers, use the tomb as bait. An adventurer should always try to ascertain what exists at the heart of the storm before breaching the windtomb.\n\nThe material component of this spell is a small crystalline or glass figure of the item, person, or place to be entombed. This is custom work, performed by a glass-maker, and costs about 700 gp. The replica must be perfect (something a proficiency check can determine). If the replica is imperfect, a saving throw is allowed for the target—or for all those within the target. Otherwise, only a creature with inherent magic resistance can possibly shrug off the effects of the windtomb."
+        },
+        {
+          "page": 155,
+          "title": "Appendix B: Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Windtomb",
+                "Wiz 9",
+                "151"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Arabian Adventures",
+      "edition": "2e",
+      "printing": "1992"
+    }
+  }
+}

@@ -6346,10 +6346,4573 @@
      310.24
     ],
     "clips": [
-     [[128, 0, 123.1, 51.28], [128, 0, 387.87, 57.76]],
-     [[128, 1, 0, 0], [128, 1, 407.13, 310.24]]
+     [
+      [
+       128,
+       0,
+       123.1,
+       51.28
+      ],
+      [
+       128,
+       0,
+       387.87,
+       57.76
+      ]
+     ],
+     [
+      [
+       128,
+       1,
+       0,
+       0
+      ],
+      [
+       128,
+       1,
+       407.13,
+       310.24
+      ]
+     ]
     ],
     "endPage": 127
+   }
+  ]
+ },
+ "adnd2-spells-arabian-adventures": {
+  "filename": "2nd Edition (AD&D)/Al-Qadim/Arabian Adventures.pdf",
+  "book": "Arabian Adventures",
+  "edition": "2e",
+  "printing": "1992",
+  "offset": 1,
+  "gutter": 245,
+  "items": [
+   {
+    "name": "Alter Normal Winds",
+    "type": "Wizard",
+    "level": 1,
+    "page": 112,
+    "key": "wizard-1-alternormalwinds",
+    "start": [
+     113,
+     0,
+     171.79,
+     87.84
+    ],
+    "stop": [
+     113,
+     1,
+     134.83,
+     329.04
+    ],
+    "endPage": 112
+   },
+   {
+    "name": "Avert Evil Eye",
+    "type": "Wizard",
+    "level": 1,
+    "page": 112,
+    "key": "wizard-1-avertevileye",
+    "start": [
+     113,
+     1,
+     134.83,
+     329.04
+    ],
+    "stop": [
+     114,
+     0,
+     194.35,
+     24.96
+    ],
+    "endPage": 113
+   },
+   {
+    "name": "Cool Strength",
+    "type": "Wizard",
+    "level": 1,
+    "page": 113,
+    "key": "wizard-1-coolstrength",
+    "start": [
+     114,
+     0,
+     194.35,
+     24.96
+    ],
+    "stop": [
+     114,
+     1,
+     127.63,
+     266.88
+    ],
+    "endPage": 113
+   },
+   {
+    "name": "Fire Truth",
+    "type": "Wizard",
+    "level": 1,
+    "page": 113,
+    "key": "wizard-1-firetruth",
+    "start": [
+     114,
+     1,
+     127.63,
+     266.88
+    ],
+    "stop": [
+     115,
+     0,
+     130.83,
+     90.0
+    ],
+    "endPage": 113
+   },
+   {
+    "name": "Float",
+    "type": "Wizard",
+    "level": 1,
+    "page": 114,
+    "key": "wizard-1-float",
+    "start": [
+     115,
+     0,
+     130.83,
+     90.0
+    ],
+    "stop": [
+     115,
+     0,
+     594.75,
+     90.0
+    ],
+    "endPage": 114
+   },
+   {
+    "name": "Move Sand",
+    "type": "Wizard",
+    "level": 1,
+    "page": 114,
+    "key": "wizard-1-movesand",
+    "start": [
+     115,
+     0,
+     594.75,
+     90.0
+    ],
+    "stop": [
+     115,
+     1,
+     594.27,
+     330.72
+    ],
+    "endPage": 114
+   },
+   {
+    "name": "Sand Jambiya",
+    "type": "Wizard",
+    "level": 1,
+    "page": 114,
+    "key": "wizard-1-sandjambiya",
+    "start": [
+     115,
+     1,
+     594.27,
+     330.72
+    ],
+    "stop": [
+     116,
+     0,
+     383.23,
+     25.92
+    ],
+    "endPage": 115
+   },
+   {
+    "name": "Sand Quiet",
+    "type": "Wizard",
+    "level": 1,
+    "page": 115,
+    "key": "wizard-1-sandquiet",
+    "start": [
+     116,
+     0,
+     383.23,
+     25.92
+    ],
+    "stop": [
+     116,
+     1,
+     520.27,
+     267.12
+    ],
+    "endPage": 115
+   },
+   {
+    "name": "Sand Slumber",
+    "type": "Wizard",
+    "level": 1,
+    "page": 115,
+    "key": "wizard-1-sandslumber",
+    "start": [
+     116,
+     1,
+     520.27,
+     267.12
+    ],
+    "stop": [
+     117,
+     0,
+     447.35,
+     88.8
+    ],
+    "endPage": 116
+   },
+   {
+    "name": "Sea Sight",
+    "type": "Wizard",
+    "level": 1,
+    "page": 116,
+    "key": "wizard-1-seasight",
+    "start": [
+     117,
+     0,
+     447.35,
+     88.8
+    ],
+    "stop": [
+     117,
+     1,
+     323.13,
+     329.76
+    ],
+    "endPage": 116
+   },
+   {
+    "name": "Traceless Travel",
+    "type": "Wizard",
+    "level": 1,
+    "page": 116,
+    "key": "wizard-1-tracelesstravel",
+    "start": [
+     117,
+     1,
+     323.13,
+     329.76
+    ],
+    "stop": [
+     118,
+     0,
+     133.87,
+     26.88
+    ],
+    "endPage": 116
+   },
+   {
+    "name": "Waterbane",
+    "type": "Wizard",
+    "level": 1,
+    "page": 117,
+    "key": "wizard-1-waterbane",
+    "start": [
+     118,
+     0,
+     133.87,
+     26.88
+    ],
+    "stop": [
+     118,
+     0,
+     546.43,
+     27.84
+    ],
+    "endPage": 117
+   },
+   {
+    "name": "Wind Compass",
+    "type": "Wizard",
+    "level": 1,
+    "page": 117,
+    "key": "wizard-1-windcompass",
+    "start": [
+     118,
+     0,
+     546.43,
+     27.84
+    ],
+    "stop": [
+     119,
+     0,
+     135.36,
+     85.44
+    ],
+    "endPage": 117
+   },
+   {
+    "name": "Banish Dazzle",
+    "type": "Wizard",
+    "level": 2,
+    "page": 118,
+    "key": "wizard-2-banishdazzle",
+    "start": [
+     119,
+     0,
+     159.84,
+     84.0
+    ],
+    "stop": [
+     119,
+     0,
+     572.59,
+     83.76
+    ],
+    "endPage": 118
+   },
+   {
+    "name": "Depth Warning",
+    "type": "Wizard",
+    "level": 2,
+    "page": 118,
+    "key": "wizard-2-depthwarning",
+    "start": [
+     119,
+     0,
+     572.59,
+     83.76
+    ],
+    "stop": [
+     119,
+     1,
+     597.79,
+     325.44
+    ],
+    "endPage": 118
+   },
+   {
+    "name": "Dust Curtain",
+    "type": "Wizard",
+    "level": 2,
+    "page": 118,
+    "key": "wizard-2-dustcurtain",
+    "start": [
+     119,
+     1,
+     597.79,
+     325.44
+    ],
+    "stop": [
+     120,
+     1,
+     221.47,
+     269.04
+    ],
+    "endPage": 119
+   },
+   {
+    "name": "Enlarge Desert Creature",
+    "type": "Wizard",
+    "level": 2,
+    "page": 119,
+    "key": "wizard-2-enlargedesertcreature",
+    "start": [
+     120,
+     1,
+     221.47,
+     269.04
+    ],
+    "stop": [
+     121,
+     0,
+     534.71,
+     87.84
+    ],
+    "endPage": 120
+   },
+   {
+    "name": "Fire Arrows",
+    "type": "Wizard",
+    "level": 2,
+    "page": 120,
+    "key": "wizard-2-firearrows",
+    "start": [
+     121,
+     0,
+     534.71,
+     87.84
+    ],
+    "stop": [
+     121,
+     1,
+     372.47,
+     329.76
+    ],
+    "endPage": 120
+   },
+   {
+    "name": "Flying Jambiya",
+    "type": "Wizard",
+    "level": 2,
+    "page": 120,
+    "key": "wizard-2-flyingjambiya",
+    "start": [
+     121,
+     1,
+     372.47,
+     329.76
+    ],
+    "stop": [
+     122,
+     0,
+     404.15,
+     30.24
+    ],
+    "endPage": 121
+   },
+   {
+    "name": "Pillar of Sand",
+    "type": "Wizard",
+    "level": 2,
+    "page": 121,
+    "key": "wizard-2-pillarofsand",
+    "start": [
+     122,
+     0,
+     404.15,
+     30.24
+    ],
+    "stop": [
+     123,
+     0,
+     208.83,
+     89.28
+    ],
+    "endPage": 122
+   },
+   {
+    "name": "Sand Shadow",
+    "type": "Wizard",
+    "level": 2,
+    "page": 122,
+    "key": "wizard-2-sandshadow",
+    "start": [
+     123,
+     0,
+     208.83,
+     89.28
+    ],
+    "stop": [
+     123,
+     0,
+     596.19,
+     88.8
+    ],
+    "endPage": 122
+   },
+   {
+    "name": "Sundazzle",
+    "type": "Wizard",
+    "level": 2,
+    "page": 122,
+    "key": "wizard-2-sundazzle",
+    "start": [
+     123,
+     0,
+     596.19,
+     88.8
+    ],
+    "stop": [
+     123,
+     1,
+     434.19,
+     329.28
+    ],
+    "endPage": 122
+   },
+   {
+    "name": "True Bearing",
+    "type": "Wizard",
+    "level": 2,
+    "page": 122,
+    "key": "wizard-2-truebearing",
+    "start": [
+     123,
+     1,
+     434.19,
+     329.28
+    ],
+    "stop": [
+     124,
+     0,
+     343.95,
+     30.24
+    ],
+    "endPage": 123
+   },
+   {
+    "name": "Wall Against Noise",
+    "type": "Wizard",
+    "level": 2,
+    "page": 123,
+    "key": "wizard-2-wallagainstnoise",
+    "start": [
+     124,
+     0,
+     343.95,
+     30.24
+    ],
+    "stop": [
+     124,
+     1,
+     321.97,
+     271.2
+    ],
+    "endPage": 123
+   },
+   {
+    "name": "Converse with Sea Creatures",
+    "type": "Wizard",
+    "level": 3,
+    "page": 123,
+    "key": "wizard-3-conversewithseacreatures",
+    "start": [
+     124,
+     1,
+     343.95,
+     271.2
+    ],
+    "stop": [
+     125,
+     0,
+     133.63,
+     87.84
+    ],
+    "endPage": 123
+   },
+   {
+    "name": "Dispel Mirage",
+    "type": "Wizard",
+    "level": 3,
+    "page": 124,
+    "key": "wizard-3-dispelmirage",
+    "start": [
+     125,
+     0,
+     133.63,
+     87.84
+    ],
+    "stop": [
+     125,
+     0,
+     558.43,
+     87.12
+    ],
+    "endPage": 124
+   },
+   {
+    "name": "Find Water",
+    "type": "Wizard",
+    "level": 3,
+    "page": 124,
+    "key": "wizard-3-findwater",
+    "start": [
+     125,
+     0,
+     558.43,
+     87.12
+    ],
+    "stop": [
+     125,
+     1,
+     472.75,
+     327.12
+    ],
+    "endPage": 124
+   },
+   {
+    "name": "Hissing Sand",
+    "type": "Wizard",
+    "level": 3,
+    "page": 124,
+    "key": "wizard-3-hissingsand",
+    "start": [
+     125,
+     1,
+     472.75,
+     327.12
+    ],
+    "stop": [
+     126,
+     0,
+     293.95,
+     26.64
+    ],
+    "endPage": 125
+   },
+   {
+    "name": "Reveal Invisible",
+    "type": "Wizard",
+    "level": 3,
+    "page": 125,
+    "key": "wizard-3-revealinvisible",
+    "start": [
+     126,
+     0,
+     293.95,
+     26.64
+    ],
+    "stop": [
+     126,
+     1,
+     131.23,
+     266.64
+    ],
+    "endPage": 125
+   },
+   {
+    "name": "Sand Sword",
+    "type": "Wizard",
+    "level": 3,
+    "page": 125,
+    "key": "wizard-3-sandsword",
+    "start": [
+     126,
+     1,
+     131.23,
+     266.64
+    ],
+    "stop": [
+     127,
+     0,
+     221.23,
+     89.04
+    ],
+    "endPage": 126
+   },
+   {
+    "name": "Stone Hull",
+    "type": "Wizard",
+    "level": 3,
+    "page": 126,
+    "key": "wizard-3-stonehull",
+    "start": [
+     127,
+     0,
+     221.23,
+     89.04
+    ],
+    "stop": [
+     127,
+     0,
+     589.15,
+     88.56
+    ],
+    "endPage": 126
+   },
+   {
+    "name": "Sunscorch",
+    "type": "Wizard",
+    "level": 3,
+    "page": 126,
+    "key": "wizard-3-sunscorch",
+    "start": [
+     127,
+     0,
+     589.15,
+     88.56
+    ],
+    "stop": [
+     127,
+     1,
+     371.47,
+     328.32
+    ],
+    "endPage": 126
+   },
+   {
+    "name": "Whispering Sand",
+    "type": "Wizard",
+    "level": 3,
+    "page": 126,
+    "key": "wizard-3-whisperingsand",
+    "start": [
+     127,
+     1,
+     371.47,
+     328.32
+    ],
+    "stop": [
+     128,
+     0,
+     468.99,
+     23.76
+    ],
+    "endPage": 127
+   },
+   {
+    "name": "Wind Shadow",
+    "type": "Wizard",
+    "level": 3,
+    "page": 127,
+    "key": "wizard-3-windshadow",
+    "start": [
+     128,
+     0,
+     468.99,
+     23.76
+    ],
+    "stop": [
+     128,
+     1,
+     471.01,
+     263.52
+    ],
+    "endPage": 127
+   },
+   {
+    "name": "Conjure Sand Lion",
+    "type": "Wizard",
+    "level": 4,
+    "page": 127,
+    "key": "wizard-4-conjuresandlion",
+    "start": [
+     128,
+     1,
+     493.95,
+     264.0
+    ],
+    "stop": [
+     129,
+     0,
+     396.43,
+     88.8
+    ],
+    "endPage": 128
+   },
+   {
+    "name": "Enhance Fire Creature",
+    "type": "Wizard",
+    "level": 4,
+    "page": 128,
+    "key": "wizard-4-enhancefirecreature",
+    "start": [
+     129,
+     0,
+     396.43,
+     88.8
+    ],
+    "stop": [
+     129,
+     1,
+     398.35,
+     329.52
+    ],
+    "endPage": 128
+   },
+   {
+    "name": "Ghost Rigging",
+    "type": "Wizard",
+    "level": 4,
+    "page": 128,
+    "key": "wizard-4-ghostrigging",
+    "start": [
+     129,
+     1,
+     398.35,
+     329.52
+    ],
+    "stop": [
+     130,
+     0,
+     281.95,
+     23.76
+    ],
+    "endPage": 129
+   },
+   {
+    "name": "Mirage Wall",
+    "type": "Wizard",
+    "level": 4,
+    "page": 129,
+    "key": "wizard-4-miragewall",
+    "start": [
+     130,
+     0,
+     281.95,
+     23.76
+    ],
+    "stop": [
+     130,
+     1,
+     132.19,
+     263.52
+    ],
+    "endPage": 129
+   },
+   {
+    "name": "Sandcone",
+    "type": "Wizard",
+    "level": 4,
+    "page": 129,
+    "key": "wizard-4-sandcone",
+    "start": [
+     130,
+     1,
+     132.19,
+     263.52
+    ],
+    "stop": [
+     130,
+     1,
+     569.95,
+     264.72
+    ],
+    "endPage": 129
+   },
+   {
+    "name": "Shatterhull",
+    "type": "Wizard",
+    "level": 4,
+    "page": 129,
+    "key": "wizard-4-shatterhull",
+    "start": [
+     130,
+     1,
+     569.95,
+     264.72
+    ],
+    "stop": [
+     131,
+     0,
+     334.51,
+     90.72
+    ],
+    "endPage": 130
+   },
+   {
+    "name": "Strengthen Water Creature",
+    "type": "Wizard",
+    "level": 4,
+    "page": 130,
+    "key": "wizard-4-strengthenwatercreature",
+    "start": [
+     131,
+     0,
+     334.51,
+     90.72
+    ],
+    "stop": [
+     131,
+     1,
+     508.51,
+     333.36
+    ],
+    "endPage": 130
+   },
+   {
+    "name": "Sunfire",
+    "type": "Wizard",
+    "level": 4,
+    "page": 130,
+    "key": "wizard-4-sunfire",
+    "start": [
+     131,
+     1,
+     508.51,
+     333.36
+    ],
+    "stop": [
+     132,
+     0,
+     271.63,
+     26.88
+    ],
+    "endPage": 131
+   },
+   {
+    "name": "Sunwarp",
+    "type": "Wizard",
+    "level": 4,
+    "page": 131,
+    "key": "wizard-4-sunwarp",
+    "start": [
+     132,
+     0,
+     271.63,
+     26.88
+    ],
+    "stop": [
+     133,
+     0,
+     134.87,
+     86.64
+    ],
+    "endPage": 131
+   },
+   {
+    "name": "Wind Blade",
+    "type": "Wizard",
+    "level": 4,
+    "page": 132,
+    "key": "wizard-4-windblade",
+    "start": [
+     133,
+     0,
+     134.87,
+     86.64
+    ],
+    "stop": [
+     133,
+     0,
+     536.92,
+     86.4
+    ],
+    "endPage": 132
+   },
+   {
+    "name": "Death Smoke",
+    "type": "Wizard",
+    "level": 5,
+    "page": 132,
+    "key": "wizard-5-deathsmoke",
+    "start": [
+     133,
+     0,
+     559.43,
+     86.88
+    ],
+    "stop": [
+     133,
+     1,
+     360.23,
+     327.84
+    ],
+    "endPage": 132
+   },
+   {
+    "name": "Desert Fist",
+    "type": "Wizard",
+    "level": 5,
+    "page": 132,
+    "key": "wizard-5-desertfist",
+    "start": [
+     133,
+     1,
+     360.23,
+     327.84
+    ],
+    "stop": [
+     135,
+     0,
+     132.67,
+     86.16
+    ],
+    "endPage": 132
+   },
+   {
+    "name": "Fire Track",
+    "type": "Wizard",
+    "level": 5,
+    "page": 134,
+    "key": "wizard-5-firetrack",
+    "start": [
+     135,
+     0,
+     132.67,
+     86.16
+    ],
+    "stop": [
+     135,
+     1,
+     132.43,
+     327.12
+    ],
+    "endPage": 134
+   },
+   {
+    "name": "Flesh Mirage",
+    "type": "Wizard",
+    "level": 5,
+    "page": 134,
+    "key": "wizard-5-fleshmirage",
+    "start": [
+     135,
+     1,
+     132.43,
+     327.12
+    ],
+    "stop": [
+     136,
+     0,
+     131.03,
+     28.8
+    ],
+    "endPage": 134
+   },
+   {
+    "name": "Move Dune",
+    "type": "Wizard",
+    "level": 5,
+    "page": 135,
+    "key": "wizard-5-movedune",
+    "start": [
+     136,
+     0,
+     131.03,
+     28.8
+    ],
+    "stop": [
+     136,
+     0,
+     581.27,
+     28.32
+    ],
+    "endPage": 135
+   },
+   {
+    "name": "Shield of Winds",
+    "type": "Wizard",
+    "level": 5,
+    "page": 135,
+    "key": "wizard-5-shieldofwinds",
+    "start": [
+     136,
+     0,
+     581.27,
+     28.32
+    ],
+    "stop": [
+     136,
+     1,
+     544.31,
+     269.28
+    ],
+    "endPage": 135
+   },
+   {
+    "name": "Shipshock",
+    "type": "Wizard",
+    "level": 5,
+    "page": 135,
+    "key": "wizard-5-shipshock",
+    "start": [
+     136,
+     1,
+     544.31,
+     269.28
+    ],
+    "stop": [
+     137,
+     1,
+     433.87,
+     328.32
+    ],
+    "endPage": 136
+   },
+   {
+    "name": "Water Blast",
+    "type": "Wizard",
+    "level": 5,
+    "page": 136,
+    "key": "wizard-5-waterblast",
+    "start": [
+     137,
+     1,
+     433.87,
+     328.32
+    ],
+    "stop": [
+     138,
+     0,
+     192.19,
+     28.32
+    ],
+    "endPage": 137
+   },
+   {
+    "name": "Wind Carpet",
+    "type": "Wizard",
+    "level": 5,
+    "page": 137,
+    "key": "wizard-5-windcarpet",
+    "start": [
+     138,
+     0,
+     192.19,
+     28.32
+    ],
+    "stop": [
+     138,
+     1,
+     343.15,
+     268.8
+    ],
+    "endPage": 137
+   },
+   {
+    "name": "Command Water Spirits",
+    "type": "Wizard",
+    "level": 6,
+    "page": 137,
+    "key": "wizard-6-commandwaterspirits",
+    "start": [
+     138,
+     1,
+     367.63,
+     268.8
+    ],
+    "stop": [
+     139,
+     0,
+     331.95,
+     87.12
+    ],
+    "endPage": 138
+   },
+   {
+    "name": "Flameproof",
+    "type": "Wizard",
+    "level": 6,
+    "page": 138,
+    "key": "wizard-6-flameproof",
+    "start": [
+     139,
+     0,
+     331.95,
+     87.12
+    ],
+    "stop": [
+     139,
+     1,
+     194.43,
+     327.84
+    ],
+    "endPage": 138
+   },
+   {
+    "name": "Flame of Justice",
+    "type": "Wizard",
+    "level": 6,
+    "page": 138,
+    "key": "wizard-6-flameofjustice",
+    "start": [
+     139,
+     1,
+     194.43,
+     327.84
+    ],
+    "stop": [
+     140,
+     0,
+     280.75,
+     26.88
+    ],
+    "endPage": 139
+   },
+   {
+    "name": "Part Sand",
+    "type": "Wizard",
+    "level": 6,
+    "page": 139,
+    "key": "wizard-6-partsand",
+    "start": [
+     140,
+     0,
+     280.75,
+     26.88
+    ],
+    "stop": [
+     140,
+     1,
+     404.83,
+     270.48
+    ],
+    "endPage": 139
+   },
+   {
+    "name": "Sand Shroud",
+    "type": "Wizard",
+    "level": 6,
+    "page": 139,
+    "key": "wizard-6-sandshroud",
+    "start": [
+     140,
+     1,
+     404.83,
+     270.48
+    ],
+    "stop": [
+     141,
+     0,
+     134.87,
+     88.8
+    ],
+    "endPage": 139
+   },
+   {
+    "name": "Ship of Fools",
+    "type": "Wizard",
+    "level": 6,
+    "page": 140,
+    "key": "wizard-6-shipoffools",
+    "start": [
+     141,
+     0,
+     134.87,
+     88.8
+    ],
+    "stop": [
+     141,
+     1,
+     260.63,
+     328.56
+    ],
+    "endPage": 140
+   },
+   {
+    "name": "Summon Wind Dragons",
+    "type": "Wizard",
+    "level": 6,
+    "page": 140,
+    "key": "wizard-6-summonwinddragons",
+    "start": [
+     141,
+     1,
+     260.63,
+     328.56
+    ],
+    "stop": [
+     142,
+     0,
+     292.99,
+     25.92
+    ],
+    "endPage": 141
+   },
+   {
+    "name": "Create Shade",
+    "type": "Wizard",
+    "level": 7,
+    "page": 141,
+    "key": "wizard-7-createshade",
+    "start": [
+     142,
+     0,
+     319.25,
+     25.68
+    ],
+    "stop": [
+     142,
+     1,
+     180.91,
+     264.72
+    ],
+    "endPage": 141
+   },
+   {
+    "name": "Create Soundstaff",
+    "type": "Wizard",
+    "level": 7,
+    "page": 141,
+    "key": "wizard-7-createsoundstaff",
+    "start": [
+     142,
+     1,
+     180.91,
+     264.72
+    ],
+    "stop": [
+     144,
+     0,
+     270.91,
+     26.88
+    ],
+    "endPage": 143
+   },
+   {
+    "name": "Lifeproof",
+    "type": "Wizard",
+    "level": 7,
+    "page": 143,
+    "key": "wizard-7-lifeproof",
+    "start": [
+     144,
+     0,
+     270.91,
+     26.88
+    ],
+    "stop": [
+     144,
+     1,
+     558.19,
+     269.28
+    ],
+    "endPage": 143
+   },
+   {
+    "name": "Sun Stone",
+    "type": "Wizard",
+    "level": 7,
+    "page": 143,
+    "key": "wizard-7-sunstone",
+    "start": [
+     144,
+     1,
+     558.19,
+     269.28
+    ],
+    "stop": [
+     145,
+     0,
+     447.4,
+     85.2
+    ],
+    "endPage": 144
+   },
+   {
+    "name": "Water Form",
+    "type": "Wizard",
+    "level": 7,
+    "page": 144,
+    "key": "wizard-7-waterform",
+    "start": [
+     145,
+     0,
+     447.4,
+     85.2
+    ],
+    "stop": [
+     145,
+     1,
+     474.04,
+     327.36
+    ],
+    "endPage": 144
+   },
+   {
+    "name": "Cleanse Water",
+    "type": "Wizard",
+    "level": 8,
+    "page": 144,
+    "key": "wizard-8-cleansewater",
+    "start": [
+     145,
+     1,
+     496.79,
+     328.08
+    ],
+    "stop": [
+     146,
+     1,
+     181.39,
+     265.44
+    ],
+    "endPage": 145
+   },
+   {
+    "name": "Sand Worm",
+    "type": "Wizard",
+    "level": 8,
+    "page": 145,
+    "key": "wizard-8-sandworm",
+    "start": [
+     146,
+     1,
+     181.39,
+     265.44
+    ],
+    "stop": [
+     147,
+     0,
+     131.51,
+     87.6
+    ],
+    "endPage": 145
+   },
+   {
+    "name": "River of Sand",
+    "type": "Wizard",
+    "level": 8,
+    "page": 146,
+    "key": "wizard-8-riverofsand",
+    "start": [
+     147,
+     0,
+     131.51,
+     87.6
+    ],
+    "stop": [
+     147,
+     1,
+     355.67,
+     328.56
+    ],
+    "endPage": 146
+   },
+   {
+    "name": "Unleash Monolith",
+    "type": "Wizard",
+    "level": 8,
+    "page": 146,
+    "key": "wizard-8-unleashmonolith",
+    "start": [
+     147,
+     1,
+     355.67,
+     328.56
+    ],
+    "stop": [
+     148,
+     1,
+     233.8,
+     267.84
+    ],
+    "endPage": 147
+   },
+   {
+    "name": "Conflagration",
+    "type": "Wizard",
+    "level": 9,
+    "page": 147,
+    "key": "wizard-9-conflagration",
+    "start": [
+     148,
+     1,
+     257.08,
+     268.32
+    ],
+    "stop": [
+     149,
+     0,
+     242.15,
+     88.32
+    ],
+    "endPage": 148
+   },
+   {
+    "name": "Life Water",
+    "type": "Wizard",
+    "level": 9,
+    "page": 148,
+    "key": "wizard-9-lifewater",
+    "start": [
+     149,
+     0,
+     242.15,
+     88.32
+    ],
+    "stop": [
+     149,
+     1,
+     130.79,
+     330.96
+    ],
+    "endPage": 148
+   },
+   {
+    "name": "Maelstrom",
+    "type": "Wizard",
+    "level": 9,
+    "page": 148,
+    "key": "wizard-9-maelstrom",
+    "start": [
+     149,
+     1,
+     130.79,
+     330.96
+    ],
+    "stop": [
+     151,
+     0,
+     291.95,
+     88.8
+    ],
+    "endPage": 150
+   },
+   {
+    "name": "Sand Form",
+    "type": "Wizard",
+    "level": 9,
+    "page": 150,
+    "key": "wizard-9-sandform",
+    "start": [
+     151,
+     0,
+     291.95,
+     88.8
+    ],
+    "stop": [
+     152,
+     0,
+     382.99,
+     26.88
+    ],
+    "endPage": 151
+   },
+   {
+    "name": "Windtomb",
+    "type": "Wizard",
+    "level": 9,
+    "page": 151,
+    "key": "wizard-9-windtomb",
+    "start": [
+     152,
+     0,
+     382.99,
+     26.88
+    ],
+    "stop": [
+     153,
+     0,
+     0,
+     0
+    ],
+    "endPage": 151
+   }
+  ]
+ },
+ "adnd2-spells-dragon-kings": {
+  "filename": "2nd Edition (AD&D)/Dark Sun/Dragon Kings Hardcover.pdf",
+  "book": "Dragon Kings",
+  "edition": "2e",
+  "printing": "1992",
+  "offset": 1,
+  "gutter": 245,
+  "items": [
+   {
+    "name": "Wakefulness",
+    "type": "Wizard",
+    "level": 2,
+    "page": 83,
+    "key": "wizard-2-wakefulness",
+    "start": [
+     84,
+     0,
+     175.38,
+     14.28
+    ],
+    "stop": [
+     84,
+     0,
+     580.26,
+     15.72
+    ],
+    "endPage": 83,
+    "listed": [
+     80,
+     "Wakefulness (in DK)"
+    ]
+   },
+   {
+    "name": "Spider Strand",
+    "type": "Wizard",
+    "level": 4,
+    "page": 83,
+    "key": "wizard-4-spiderstrand",
+    "start": [
+     84,
+     0,
+     604.5,
+     17.16
+    ],
+    "stop": [
+     85,
+     0,
+     265.94,
+     23.64
+    ],
+    "endPage": 84,
+    "listed": [
+     80,
+     "Spider Strand (in DK)"
+    ]
+   },
+   {
+    "name": "Improved Haste",
+    "type": "Wizard",
+    "level": 6,
+    "page": 84,
+    "key": "wizard-6-improvedhaste",
+    "start": [
+     85,
+     0,
+     293.06,
+     22.68
+    ],
+    "stop": [
+     85,
+     1,
+     152.41,
+     285.96
+    ],
+    "endPage": 84,
+    "listed": [
+     81,
+     "Improved Haste (in DK)"
+    ]
+   },
+   {
+    "name": "Improved Slow",
+    "type": "Wizard",
+    "level": 6,
+    "page": 84,
+    "key": "wizard-6-improvedslow",
+    "start": [
+     85,
+     1,
+     152.41,
+     285.96
+    ],
+    "stop": [
+     85,
+     1,
+     536.9,
+     285.24
+    ],
+    "endPage": 84
+   },
+   {
+    "name": "Conjure Greater Elemental",
+    "type": "Wizard",
+    "level": 7,
+    "page": 84,
+    "key": "wizard-7-conjuregreaterelemental",
+    "start": [
+     85,
+     1,
+     561.14,
+     285.72
+    ],
+    "stop": [
+     86,
+     0,
+     382.15,
+     230.28
+    ],
+    "endPage": 85,
+    "listed": [
+     81,
+     "Conjure Greater Elemental (in DK)"
+    ]
+   },
+   {
+    "name": "Sands of Time",
+    "type": "Wizard",
+    "level": 7,
+    "page": 85,
+    "key": "wizard-7-sandsoftime",
+    "start": [
+     86,
+     1,
+     161.02,
+     295.56
+    ],
+    "stop": [
+     87,
+     1,
+     154.13,
+     283.32
+    ],
+    "endPage": 86,
+    "listed": [
+     81,
+     "Sands of Time (in DK)"
+    ]
+   },
+   {
+    "name": "Semipermanency",
+    "type": "Wizard",
+    "level": 7,
+    "page": 86,
+    "key": "wizard-7-semipermanency",
+    "start": [
+     87,
+     1,
+     154.13,
+     283.32
+    ],
+    "stop": [
+     88,
+     1,
+     152.26,
+     274.68
+    ],
+    "endPage": 87,
+    "listed": [
+     81,
+     "Semipermanency (in DK)"
+    ]
+   },
+   {
+    "name": "Protection from Time",
+    "type": "Wizard",
+    "level": 8,
+    "page": 87,
+    "key": "wizard-8-protectionfromtime",
+    "start": [
+     88,
+     1,
+     178.66,
+     274.2
+    ],
+    "stop": [
+     89,
+     0,
+     268.46,
+     18.12
+    ],
+    "endPage": 88,
+    "listed": [
+     81,
+     "Protection From Time (in DK)"
+    ]
+   },
+   {
+    "name": "Vampiric Youthfulness",
+    "type": "Wizard",
+    "level": 9,
+    "page": 88,
+    "key": "wizard-9-vampiricyouthfulness",
+    "start": [
+     89,
+     0,
+     292.7,
+     17.64
+    ],
+    "stop": [
+     90,
+     0,
+     266.84,
+     15.48
+    ],
+    "endPage": 89,
+    "listed": [
+     81,
+     "Vampiric Youthfulness (in DK)"
+    ]
+   },
+   {
+    "name": "Abrasion",
+    "type": "Wizard",
+    "level": 10,
+    "page": 89,
+    "key": "wizard-10-abrasion",
+    "start": [
+     90,
+     0,
+     517.25,
+     15.24
+    ],
+    "stop": [
+     90,
+     1,
+     517.01,
+     277.32
+    ],
+    "endPage": 89,
+    "listed": [
+     81,
+     "Abrasion"
+    ]
+   },
+   {
+    "name": "Advanced Domination",
+    "type": "Wizard",
+    "level": 10,
+    "page": 89,
+    "key": "wizard-10-advanceddomination",
+    "start": [
+     90,
+     1,
+     517.01,
+     277.32
+    ],
+    "stop": [
+     91,
+     0,
+     525.77,
+     25.08
+    ],
+    "endPage": 90,
+    "listed": [
+     81,
+     "Advanced Domination"
+    ]
+   },
+   {
+    "name": "Defiler Metamorphosis",
+    "type": "Wizard",
+    "level": 10,
+    "page": 90,
+    "key": "wizard-10-defilermetamorphosis",
+    "start": [
+     91,
+     0,
+     525.77,
+     25.08
+    ],
+    "stop": [
+     92,
+     1,
+     381.61,
+     279.48
+    ],
+    "endPage": 91,
+    "listed": [
+     81,
+     "Defiler Metamorphosis"
+    ]
+   },
+   {
+    "name": "Defiling Regeneration",
+    "type": "Wizard",
+    "level": 10,
+    "page": 91,
+    "key": "wizard-10-defilingregeneration",
+    "start": [
+     92,
+     1,
+     381.61,
+     279.48
+    ],
+    "stop": [
+     93,
+     0,
+     457.85,
+     18.36
+    ],
+    "endPage": 92,
+    "listed": [
+     81,
+     "Defiling Regeneration"
+    ]
+   },
+   {
+    "name": "Defiling Stasis",
+    "type": "Wizard",
+    "level": 10,
+    "page": 92,
+    "key": "wizard-10-defilingstasis",
+    "start": [
+     93,
+     0,
+     457.85,
+     18.36
+    ],
+    "stop": [
+     93,
+     1,
+     471.53,
+     280.68
+    ],
+    "endPage": 92,
+    "listed": [
+     81,
+     "Defiling Stasis"
+    ]
+   },
+   {
+    "name": "Dome of Invulnerability",
+    "type": "Wizard",
+    "level": 10,
+    "page": 92,
+    "key": "wizard-10-domeofinvulnerability",
+    "start": [
+     93,
+     1,
+     471.53,
+     280.68
+    ],
+    "stop": [
+     94,
+     0,
+     380.22,
+     13.08
+    ],
+    "endPage": 93,
+    "listed": [
+     81,
+     "Dome of Invulnerability"
+    ]
+   },
+   {
+    "name": "Enchanted Armaments",
+    "type": "Wizard",
+    "level": 10,
+    "page": 93,
+    "key": "wizard-10-enchantedarmaments",
+    "start": [
+     94,
+     0,
+     380.22,
+     13.08
+    ],
+    "stop": [
+     95,
+     1,
+     151.3,
+     281.16
+    ],
+    "endPage": 94,
+    "listed": [
+     81,
+     "Enchanted Armaments"
+    ]
+   },
+   {
+    "name": "Enslave Elemental",
+    "type": "Wizard",
+    "level": 10,
+    "page": 94,
+    "key": "wizard-10-enslaveelemental",
+    "start": [
+     95,
+     1,
+     151.3,
+     281.16
+    ],
+    "stop": [
+     96,
+     0,
+     567.58,
+     11.16
+    ],
+    "endPage": 95,
+    "listed": [
+     81,
+     "Enslave Elemental"
+    ]
+   },
+   {
+    "name": "Immediate Animation",
+    "type": "Wizard",
+    "level": 10,
+    "page": 95,
+    "key": "wizard-10-immediateanimation",
+    "start": [
+     96,
+     0,
+     567.58,
+     11.16
+    ],
+    "stop": [
+     96,
+     1,
+     527.01,
+     274.44
+    ],
+    "endPage": 95,
+    "listed": [
+     81,
+     "Immediate Animation"
+    ]
+   },
+   {
+    "name": "Just Soveriegn",
+    "type": "Wizard",
+    "level": 10,
+    "page": 95,
+    "key": "wizard-10-justsoveriegn",
+    "start": [
+     96,
+     1,
+     527.01,
+     274.44
+    ],
+    "stop": [
+     98,
+     0,
+     274.09,
+     21.96
+    ],
+    "endPage": 97,
+    "listed": [
+     81,
+     "Just Sovereign"
+    ]
+   },
+   {
+    "name": "Life Extension",
+    "type": "Wizard",
+    "level": 10,
+    "page": 97,
+    "key": "wizard-10-lifeextension",
+    "start": [
+     98,
+     0,
+     274.09,
+     21.96
+    ],
+    "stop": [
+     98,
+     1,
+     232.58,
+     283.32
+    ],
+    "endPage": 97,
+    "listed": [
+     81,
+     "Life Extension"
+    ]
+   },
+   {
+    "name": "Magical Minions",
+    "type": "Wizard",
+    "level": 10,
+    "page": 97,
+    "key": "wizard-10-magicalminions",
+    "start": [
+     98,
+     1,
+     232.58,
+     283.32
+    ],
+    "stop": [
+     100,
+     1,
+     303.73,
+     284.04
+    ],
+    "endPage": 99,
+    "listed": [
+     81,
+     "Magical Minions"
+    ]
+   },
+   {
+    "name": "Masquerade",
+    "type": "Wizard",
+    "level": 10,
+    "page": 99,
+    "key": "wizard-10-masquerade",
+    "start": [
+     100,
+     1,
+     303.73,
+     284.04
+    ],
+    "stop": [
+     101,
+     0,
+     353.69,
+     24.12
+    ],
+    "endPage": 100,
+    "listed": [
+     81,
+     "Masquerade"
+    ]
+   },
+   {
+    "name": "Mass Fanaticism",
+    "type": "Wizard",
+    "level": 10,
+    "page": 100,
+    "key": "wizard-10-massfanaticism",
+    "start": [
+     101,
+     0,
+     353.69,
+     24.12
+    ],
+    "stop": [
+     101,
+     1,
+     448.25,
+     287.64
+    ],
+    "endPage": 100,
+    "listed": [
+     81,
+     "Mass Fanaticism"
+    ]
+   },
+   {
+    "name": "Mountain Fortress",
+    "type": "Wizard",
+    "level": 10,
+    "page": 100,
+    "key": "wizard-10-mountainfortress",
+    "start": [
+     101,
+     1,
+     448.25,
+     287.64
+    ],
+    "stop": [
+     103,
+     1,
+     151.89,
+     287.64
+    ],
+    "endPage": 102,
+    "listed": [
+     81,
+     "Mountain Fortress"
+    ]
+   },
+   {
+    "name": "Pact",
+    "type": "Wizard",
+    "level": 10,
+    "page": 102,
+    "key": "wizard-10-pact",
+    "start": [
+     103,
+     1,
+     151.89,
+     287.64
+    ],
+    "stop": [
+     104,
+     1,
+     164.45,
+     284.52
+    ],
+    "endPage": 103,
+    "listed": [
+     81,
+     "Pact"
+    ]
+   },
+   {
+    "name": "Preserver Metamorphosis",
+    "type": "Wizard",
+    "level": 10,
+    "page": 103,
+    "key": "wizard-10-preservermetamorphosis",
+    "start": [
+     104,
+     1,
+     164.45,
+     284.52
+    ],
+    "stop": [
+     107,
+     0,
+     147.98,
+     22.44
+    ],
+    "endPage": 104,
+    "listed": [
+     81,
+     "Preserver Metamorphosis"
+    ]
+   },
+   {
+    "name": "Prolific Forestation",
+    "type": "Wizard",
+    "level": 10,
+    "page": 106,
+    "key": "wizard-10-prolificforestation",
+    "start": [
+     107,
+     0,
+     147.98,
+     22.44
+    ],
+    "stop": [
+     108,
+     0,
+     196.34,
+     19.56
+    ],
+    "endPage": 107,
+    "listed": [
+     81,
+     "Prolific Forestation"
+    ]
+   },
+   {
+    "name": "Prolific Vegetation",
+    "type": "Wizard",
+    "level": 10,
+    "page": 107,
+    "key": "wizard-10-prolificvegetation",
+    "start": [
+     108,
+     0,
+     196.34,
+     19.56
+    ],
+    "stop": [
+     109,
+     0,
+     286.42,
+     18.6
+    ],
+    "endPage": 108,
+    "listed": [
+     81,
+     "Prolific Vegetation"
+    ]
+   },
+   {
+    "name": "Pure Breed",
+    "type": "Wizard",
+    "level": 10,
+    "page": 108,
+    "key": "wizard-10-purebreed",
+    "start": [
+     109,
+     0,
+     286.42,
+     18.6
+    ],
+    "stop": [
+     110,
+     0,
+     158.82,
+     9.0
+    ],
+    "endPage": 108,
+    "listed": [
+     81,
+     "Pure Breed"
+    ]
+   },
+   {
+    "name": "Raise Nation",
+    "type": "Wizard",
+    "level": 10,
+    "page": 109,
+    "key": "wizard-10-raisenation",
+    "start": [
+     110,
+     0,
+     158.82,
+     9.0
+    ],
+    "stop": [
+     110,
+     1,
+     293.45,
+     271.08
+    ],
+    "endPage": 109,
+    "listed": [
+     81,
+     "Raise Nation"
+    ]
+   },
+   {
+    "name": "Recruitment",
+    "type": "Wizard",
+    "level": 10,
+    "page": 109,
+    "key": "wizard-10-recruitment",
+    "start": [
+     110,
+     1,
+     293.45,
+     271.08
+    ],
+    "stop": [
+     111,
+     0,
+     368.97,
+     16.92
+    ],
+    "endPage": 110,
+    "listed": [
+     81,
+     "Recruitment"
+    ]
+   },
+   {
+    "name": "Reverse Loyalties",
+    "type": "Wizard",
+    "level": 10,
+    "page": 110,
+    "key": "wizard-10-reverseloyalties",
+    "start": [
+     111,
+     0,
+     368.97,
+     16.92
+    ],
+    "stop": [
+     111,
+     1,
+     436.65,
+     281.4
+    ],
+    "endPage": 110,
+    "listed": [
+     81,
+     "Reverse Loyalties"
+    ]
+   },
+   {
+    "name": "Rift",
+    "type": "Wizard",
+    "level": 10,
+    "page": 110,
+    "key": "wizard-10-rift",
+    "start": [
+     111,
+     1,
+     436.65,
+     281.4
+    ],
+    "stop": [
+     112,
+     0,
+     357.53,
+     15.72
+    ],
+    "endPage": 111,
+    "listed": [
+     81,
+     "Rift"
+    ]
+   },
+   {
+    "name": "Rolling Road",
+    "type": "Wizard",
+    "level": 10,
+    "page": 111,
+    "key": "wizard-10-rollingroad",
+    "start": [
+     112,
+     0,
+     357.53,
+     15.72
+    ],
+    "stop": [
+     112,
+     1,
+     356.57,
+     278.04
+    ],
+    "endPage": 111,
+    "listed": [
+     81,
+     "Rolling Road"
+    ]
+   },
+   {
+    "name": "Undead’s Lineage",
+    "type": "Wizard",
+    "level": 10,
+    "page": 111,
+    "key": "wizard-10-undeadslineage",
+    "start": [
+     112,
+     1,
+     356.57,
+     278.04
+    ],
+    "stop": [
+     113,
+     0,
+     582.57,
+     20.76
+    ],
+    "endPage": 112,
+    "listed": [
+     81,
+     "Undead’s Lineage"
+    ]
+   },
+   {
+    "name": "Wall of Ash",
+    "type": "Wizard",
+    "level": 10,
+    "page": 112,
+    "key": "wizard-10-wallofash",
+    "start": [
+     113,
+     0,
+     582.57,
+     20.76
+    ],
+    "stop": [
+     115,
+     0,
+     0,
+     0
+    ],
+    "endPage": 112,
+    "listed": [
+     81,
+     "Wall of Ash"
+    ]
+   },
+   {
+    "name": "Deep Breath",
+    "type": "Priest",
+    "level": 1,
+    "page": 117,
+    "key": "priest-1-deepbreath",
+    "start": [
+     118,
+     0,
+     179.38,
+     4.2
+    ],
+    "stop": [
+     118,
+     1,
+     158.49,
+     266.76
+    ],
+    "endPage": 117,
+    "listed": [
+     114,
+     "Deep Breath (in DK)"
+    ]
+   },
+   {
+    "name": "Elemental Bonding",
+    "type": "Priest",
+    "level": 1,
+    "page": 117,
+    "key": "priest-1-elementalbonding",
+    "start": [
+     118,
+     1,
+     158.49,
+     266.76
+    ],
+    "stop": [
+     118,
+     1,
+     607.29,
+     269.88
+    ],
+    "endPage": 117,
+    "listed": [
+     114,
+     "Elemental Bonding (in DK)"
+    ]
+   },
+   {
+    "name": "Proof Against Undeath",
+    "type": "Priest",
+    "level": 1,
+    "page": 117,
+    "key": "priest-1-proofagainstundeath",
+    "start": [
+     118,
+     1,
+     607.29,
+     269.88
+    ],
+    "stop": [
+     119,
+     1,
+     145.3,
+     284.76
+    ],
+    "endPage": 118,
+    "listed": [
+     114,
+     "Proof Against Undeath (in DK)"
+    ]
+   },
+   {
+    "name": "Clear Water",
+    "type": "Priest",
+    "level": 2,
+    "page": 118,
+    "key": "priest-2-clearwater",
+    "start": [
+     119,
+     1,
+     169.3,
+     284.04
+    ],
+    "stop": [
+     120,
+     0,
+     387.02,
+     15.24
+    ],
+    "endPage": 119,
+    "listed": [
+     114,
+     "Clear Water (in DK)"
+    ]
+   },
+   {
+    "name": "Winds of Change",
+    "type": "Priest",
+    "level": 2,
+    "page": 119,
+    "key": "priest-2-windsofchange",
+    "start": [
+     120,
+     0,
+     387.02,
+     15.24
+    ],
+    "stop": [
+     120,
+     1,
+     353.18,
+     276.84
+    ],
+    "endPage": 119,
+    "listed": [
+     114,
+     "Winds of Change (in DK)"
+    ]
+   },
+   {
+    "name": "Conjure Lesser Elemental",
+    "type": "Priest",
+    "level": 3,
+    "page": 119,
+    "key": "priest-3-conjurelesserelemental",
+    "start": [
+     120,
+     1,
+     380.3,
+     278.04
+    ],
+    "stop": [
+     121,
+     0,
+     402.58,
+     18.12
+    ],
+    "endPage": 120,
+    "listed": [
+     114,
+     "Conjure Lesser Elemental (in DK)"
+    ]
+   },
+   {
+    "name": "Protection from Weather",
+    "type": "Priest",
+    "level": 4,
+    "page": 120,
+    "key": "priest-4-protectionfromweather",
+    "start": [
+     121,
+     0,
+     426.58,
+     18.6
+    ],
+    "stop": [
+     121,
+     1,
+     538.42,
+     281.16
+    ],
+    "endPage": 120,
+    "listed": [
+     114,
+     "Protection FromWeather (in DK)"
+    ]
+   },
+   {
+    "name": "Good Weather",
+    "type": "Priest",
+    "level": 5,
+    "page": 120,
+    "key": "priest-5-goodweather",
+    "start": [
+     121,
+     1,
+     560.5,
+     281.16
+    ],
+    "stop": [
+     122,
+     1,
+     323.61,
+     271.8
+    ],
+    "endPage": 121,
+    "listed": [
+     115,
+     "Good Weather (in DK)"
+    ]
+   },
+   {
+    "name": "Ironskin",
+    "type": "Priest",
+    "level": 5,
+    "page": 121,
+    "key": "priest-5-ironskin",
+    "start": [
+     122,
+     1,
+     323.61,
+     271.8
+    ],
+    "stop": [
+     123,
+     0,
+     149.5,
+     6.84
+    ],
+    "endPage": 121,
+    "listed": [
+     115,
+     "Ironskin (in DK)"
+    ]
+   },
+   {
+    "name": "Sands of Time",
+    "type": "Priest",
+    "level": 5,
+    "page": 122,
+    "key": "priest-5-sandsoftime",
+    "start": [
+     123,
+     0,
+     149.5,
+     6.84
+    ],
+    "stop": [
+     123,
+     1,
+     372.45,
+     268.92
+    ],
+    "endPage": 122,
+    "listed": [
+     115,
+     "Sands of Time (in DK)"
+    ]
+   },
+   {
+    "name": "Tree Growth",
+    "type": "Priest",
+    "level": 5,
+    "page": 122,
+    "key": "priest-5-treegrowth",
+    "start": [
+     123,
+     1,
+     372.45,
+     268.92
+    ],
+    "stop": [
+     124,
+     0,
+     304.5,
+     18.36
+    ],
+    "endPage": 123,
+    "listed": [
+     115,
+     "Tree Growth (in DK)"
+    ]
+   },
+   {
+    "name": "Silt Tides",
+    "type": "Priest",
+    "level": 6,
+    "page": 123,
+    "key": "priest-6-silttides",
+    "start": [
+     124,
+     0,
+     324.9,
+     18.36
+    ],
+    "stop": [
+     125,
+     0,
+     190.3,
+     20.04
+    ],
+    "endPage": 124,
+    "listed": [
+     115,
+     "Silt Tides (in DK)"
+    ]
+   },
+   {
+    "name": "Unliving Identity",
+    "type": "Priest",
+    "level": 6,
+    "page": 124,
+    "key": "priest-6-unlivingidentity",
+    "start": [
+     125,
+     0,
+     190.3,
+     20.04
+    ],
+    "stop": [
+     125,
+     1,
+     283.66,
+     283.8
+    ],
+    "endPage": 124,
+    "listed": [
+     115,
+     "Unliving Identity (in DK)"
+    ]
+   },
+   {
+    "name": "Conjure Greater Elemental",
+    "type": "Priest",
+    "level": 7,
+    "page": 124,
+    "key": "priest-7-conjuregreaterelemental",
+    "start": [
+     125,
+     1,
+     305.5,
+     283.8
+    ],
+    "stop": [
+     126,
+     0,
+     149.38,
+     26.76
+    ],
+    "endPage": 124,
+    "listed": [
+     115,
+     "Conjure Greater Elemental (in DK)"
+    ]
+   },
+   {
+    "name": "Silt Cyclone",
+    "type": "Priest",
+    "level": 7,
+    "page": 125,
+    "key": "priest-7-siltcyclone",
+    "start": [
+     126,
+     0,
+     149.38,
+     26.76
+    ],
+    "stop": [
+     126,
+     1,
+     162.82,
+     289.08
+    ],
+    "endPage": 125,
+    "listed": [
+     115,
+     "Silt Cyclone (in DK)"
+    ]
+   },
+   {
+    "name": "Alter Climate",
+    "type": "Priest",
+    "level": 8,
+    "page": 125,
+    "key": "priest-8-alterclimate",
+    "start": [
+     126,
+     1,
+     186.82,
+     289.08
+    ],
+    "stop": [
+     127,
+     0,
+     409.89,
+     20.28
+    ],
+    "endPage": 126,
+    "listed": [
+     115,
+     "Alter Climate"
+    ]
+   },
+   {
+    "name": "Create Oasis",
+    "type": "Priest",
+    "level": 8,
+    "page": 126,
+    "key": "priest-8-createoasis",
+    "start": [
+     127,
+     0,
+     409.89,
+     20.28
+    ],
+    "stop": [
+     128,
+     0,
+     289.66,
+     5.76
+    ],
+    "endPage": 127,
+    "listed": [
+     115,
+     "Create Oasis"
+    ]
+   },
+   {
+    "name": "Forever Minions",
+    "type": "Priest",
+    "level": 8,
+    "page": 127,
+    "key": "priest-8-foreverminions",
+    "start": [
+     128,
+     0,
+     289.66,
+     5.76
+    ],
+    "stop": [
+     128,
+     1,
+     318.22,
+     268.8
+    ],
+    "endPage": 127,
+    "listed": [
+     115,
+     "Forever Minions"
+    ]
+   },
+   {
+    "name": "Hasten Crops",
+    "type": "Priest",
+    "level": 8,
+    "page": 127,
+    "key": "priest-8-hastencrops",
+    "start": [
+     128,
+     1,
+     318.22,
+     268.8
+    ],
+    "stop": [
+     129,
+     0,
+     542.01,
+     21.96
+    ],
+    "endPage": 128,
+    "listed": [
+     115,
+     "HastenCrops"
+    ]
+   },
+   {
+    "name": "Reverse Winds",
+    "type": "Priest",
+    "level": 8,
+    "page": 128,
+    "key": "priest-8-reversewinds",
+    "start": [
+     129,
+     0,
+     542.01,
+     21.96
+    ],
+    "stop": [
+     129,
+     1,
+     529.05,
+     284.76
+    ],
+    "endPage": 128,
+    "listed": [
+     115,
+     "Reverse Winds"
+    ]
+   },
+   {
+    "name": "Wild Weather",
+    "type": "Priest",
+    "level": 8,
+    "page": 128,
+    "key": "priest-8-wildweather",
+    "start": [
+     129,
+     1,
+     529.05,
+     284.76
+    ],
+    "stop": [
+     130,
+     0,
+     501.58,
+     8.4
+    ],
+    "endPage": 129,
+    "listed": [
+     115,
+     "Wild Weather"
+    ]
+   },
+   {
+    "name": "Air of Permanence",
+    "type": "Priest",
+    "level": 9,
+    "page": 129,
+    "key": "priest-9-airofpermanence",
+    "start": [
+     130,
+     0,
+     531.82,
+     7.92
+    ],
+    "stop": [
+     130,
+     1,
+     502.77,
+     270.96
+    ],
+    "endPage": 129,
+    "listed": [
+     115,
+     "Air of Permanence"
+    ]
+   },
+   {
+    "name": "Disruption",
+    "type": "Priest",
+    "level": 9,
+    "page": 129,
+    "key": "priest-9-disruption",
+    "start": [
+     130,
+     1,
+     502.77,
+     270.96
+    ],
+    "stop": [
+     131,
+     1,
+     150.81,
+     288.36
+    ],
+    "endPage": 130,
+    "listed": [
+     115,
+     "Disruption"
+    ]
+   },
+   {
+    "name": "Mountainous Barrier",
+    "type": "Priest",
+    "level": 9,
+    "page": 130,
+    "key": "priest-9-mountainousbarrier",
+    "start": [
+     131,
+     1,
+     150.81,
+     288.36
+    ],
+    "stop": [
+     132,
+     0,
+     278.66,
+     7.0
+    ],
+    "endPage": 131,
+    "listed": [
+     115,
+     "Mountainous Barrier"
+    ]
+   },
+   {
+    "name": "Pocket Dimension",
+    "type": "Priest",
+    "level": 9,
+    "page": 131,
+    "key": "priest-9-pocketdimension",
+    "start": [
+     132,
+     0,
+     278.66,
+     7.0
+    ],
+    "stop": [
+     133,
+     0,
+     437.93,
+     22.44
+    ],
+    "endPage": 132,
+    "listed": [
+     115,
+     "Pocket Dimension"
+    ]
+   },
+   {
+    "name": "Prolific Vegetation",
+    "type": "Priest",
+    "level": 9,
+    "page": 132,
+    "key": "priest-9-prolificvegetation",
+    "start": [
+     133,
+     0,
+     437.93,
+     22.44
+    ],
+    "stop": [
+     134,
+     0,
+     291.34,
+     11.88
+    ],
+    "endPage": 133,
+    "listed": [
+     115,
+     "Prolific Vegetation"
+    ]
+   },
+   {
+    "name": "Storm Legion",
+    "type": "Priest",
+    "level": 9,
+    "page": 133,
+    "key": "priest-9-stormlegion",
+    "start": [
+     134,
+     0,
+     291.34,
+     11.88
+    ],
+    "stop": [
+     135,
+     0,
+     152.26,
+     21.96
+    ],
+    "endPage": 133,
+    "listed": [
+     115,
+     "Storm Legion"
+    ]
+   },
+   {
+    "name": "Cleanse",
+    "type": "Priest",
+    "level": 10,
+    "page": 134,
+    "key": "priest-10-cleanse",
+    "start": [
+     135,
+     0,
+     175.3,
+     23.64
+    ],
+    "stop": [
+     135,
+     1,
+     585.21,
+     284.76
+    ],
+    "endPage": 134,
+    "listed": [
+     115,
+     "Cleanse"
+    ]
+   },
+   {
+    "name": "Insect Host",
+    "type": "Priest",
+    "level": 10,
+    "page": 134,
+    "key": "priest-10-insecthost",
+    "start": [
+     135,
+     1,
+     585.21,
+     284.76
+    ],
+    "stop": [
+     136,
+     1,
+     207.86,
+     272.52
+    ],
+    "endPage": 135,
+    "listed": [
+     115,
+     "Insect Host"
+    ]
+   },
+   {
+    "name": "Planar Vassal",
+    "type": "Priest",
+    "level": 10,
+    "page": 135,
+    "key": "priest-10-planarvassal",
+    "start": [
+     136,
+     1,
+     207.86,
+     272.52
+    ],
+    "stop": [
+     137,
+     0,
+     356.09,
+     25.56
+    ],
+    "endPage": 136,
+    "listed": [
+     115,
+     "Planar Vassal"
+    ]
+   },
+   {
+    "name": "Prolific Forestation",
+    "type": "Priest",
+    "level": 10,
+    "page": 136,
+    "key": "priest-10-prolificforestation",
+    "start": [
+     137,
+     0,
+     356.09,
+     25.56
+    ],
+    "stop": [
+     138,
+     0,
+     154.21,
+     21.96
+    ],
+    "endPage": 136,
+    "listed": [
+     115,
+     "Prolific Forestation"
+    ]
+   },
+   {
+    "name": "Rift",
+    "type": "Priest",
+    "level": 10,
+    "page": 137,
+    "key": "priest-10-rift",
+    "start": [
+     138,
+     0,
+     154.21,
+     21.96
+    ],
+    "stop": [
+     138,
+     1,
+     154.7,
+     282.84
+    ],
+    "endPage": 137,
+    "listed": [
+     115,
+     "Rift"
+    ]
+   },
+   {
+    "name": "Silt Bridge",
+    "type": "Priest",
+    "level": 10,
+    "page": 137,
+    "key": "priest-10-siltbridge",
+    "start": [
+     138,
+     1,
+     154.7,
+     282.84
+    ],
+    "stop": [
+     139,
+     0,
+     0,
+     0
+    ],
+    "endPage": 137,
+    "listed": [
+     115,
+     "Silt Bridge"
+    ]
+   }
+  ]
+ },
+ "adnd2-spells-volos-guide-to-all-things-magical": {
+  "filename": "2nd Edition (AD&D)/Forgotten Realms/Volo's Guide to all Things Magical.pdf",
+  "book": "Volo’s Guide to All Things Magical",
+  "edition": "2e",
+  "printing": "1996",
+  "offset": 1,
+  "gutter": 260,
+  "items": [
+   {
+    "name": "Wardmist",
+    "type": "Wizard",
+    "level": 7,
+    "page": 9,
+    "key": "wizard-7-wardmist",
+    "start": [
+     10,
+     1,
+     558.58,
+     299.84
+    ],
+    "indexRow": [
+     "Wardmist",
+     "Wiz 7",
+     "9"
+    ],
+    "stop": [
+     11,
+     1,
+     655.1,
+     291.2
+    ],
+    "endPage": 10
+   },
+   {
+    "name": "Web of Ways",
+    "type": "Wizard",
+    "level": 7,
+    "page": 10,
+    "key": "wizard-7-webofways",
+    "start": [
+     11,
+     1,
+     655.1,
+     291.2
+    ],
+    "indexRow": [
+     "Web of Ways",
+     "Wiz 7",
+     "10"
+    ],
+    "stop": [
+     12,
+     0,
+     373.93,
+     32.0
+    ],
+    "endPage": 11
+   },
+   {
+    "name": "Wandering Symbol",
+    "type": "Wizard",
+    "level": 9,
+    "page": 11,
+    "key": "wizard-9-wanderingsymbol",
+    "start": [
+     12,
+     0,
+     385.54,
+     31.28
+    ],
+    "indexRow": [
+     "Wandering Symbol",
+     "Wiz 9",
+     "11"
+    ],
+    "stop": [
+     12,
+     1,
+     205.02,
+     297.44
+    ],
+    "endPage": 11
+   },
+   {
+    "name": "Wandering Glyphs",
+    "type": "Priest",
+    "level": 5,
+    "page": 11,
+    "key": "priest-5-wanderingglyphs",
+    "start": [
+     12,
+     1,
+     234.78,
+     296.96
+    ],
+    "indexRow": [
+     "Wandering Glyphs",
+     "Pr 5",
+     "11"
+    ],
+    "stop": [
+     13,
+     0,
+     0,
+     0
+    ],
+    "endPage": 11
+   },
+   {
+    "name": "Dweomerflow",
+    "type": "Wizard",
+    "level": 4,
+    "page": 20,
+    "key": "wizard-4-dweomerflow",
+    "start": [
+     21,
+     0,
+     356.5,
+     26.48
+    ],
+    "indexRow": [
+     "Dweomerflow",
+     "Wiz 4",
+     "20"
+    ],
+    "stop": [
+     21,
+     1,
+     135.94,
+     292.64
+    ],
+    "endPage": 20
+   },
+   {
+    "name": "Merald’s Meld",
+    "type": "Wizard",
+    "level": 4,
+    "page": 20,
+    "key": "wizard-4-meraldsmeld",
+    "start": [
+     21,
+     1,
+     135.94,
+     292.64
+    ],
+    "indexRow": [
+     "Merald’s Meld",
+     "Wiz 4",
+     "20"
+    ],
+    "stop": [
+     21,
+     1,
+     482.5,
+     292.64
+    ],
+    "endPage": 20
+   },
+   {
+    "name": "Obar’s Lesser Purification",
+    "type": "Wizard",
+    "level": 4,
+    "page": 20,
+    "key": "wizard-4-obarslesserpurification",
+    "start": [
+     21,
+     1,
+     482.5,
+     292.64
+    ],
+    "indexRow": [
+     "Obar’s Lesser Purification",
+     "Wiz 4",
+     "20"
+    ],
+    "stop": [
+     22,
+     0,
+     152.41,
+     30.56
+    ],
+    "endPage": 21
+   },
+   {
+    "name": "Abeyance",
+    "type": "Wizard",
+    "level": 5,
+    "page": 21,
+    "key": "wizard-5-abeyance",
+    "start": [
+     22,
+     0,
+     164.5,
+     30.08
+    ],
+    "indexRow": [
+     "Abeyance",
+     "Wiz 5",
+     "21"
+    ],
+    "stop": [
+     22,
+     0,
+     427.06,
+     30.32
+    ],
+    "endPage": 21
+   },
+   {
+    "name": "Eternal Flame",
+    "type": "Wizard",
+    "level": 5,
+    "page": 21,
+    "key": "wizard-5-eternalflame",
+    "start": [
+     22,
+     0,
+     427.06,
+     30.32
+    ],
+    "indexRow": [
+     "Eternal Flame",
+     "Wiz 5",
+     "21"
+    ],
+    "stop": [
+     22,
+     1,
+     425.29,
+     296.48
+    ],
+    "endPage": 21
+   },
+   {
+    "name": "Focal Stone",
+    "type": "Wizard",
+    "level": 5,
+    "page": 21,
+    "key": "wizard-5-focalstone",
+    "start": [
+     22,
+     1,
+     425.29,
+     296.48
+    ],
+    "indexRow": [
+     "Focal Stone",
+     "Wiz 5",
+     "21"
+    ],
+    "stop": [
+     23,
+     0,
+     540.97,
+     25.52
+    ],
+    "endPage": 22
+   },
+   {
+    "name": "Veladar’s Vambrace",
+    "type": "Wizard",
+    "level": 5,
+    "page": 22,
+    "key": "wizard-5-veladarsvambrace",
+    "start": [
+     23,
+     0,
+     540.97,
+     25.52
+    ],
+    "indexRow": [
+     "Veladar’s Vambrace",
+     "Wiz 5",
+     "22"
+    ],
+    "stop": [
+     23,
+     1,
+     194.65,
+     292.16
+    ],
+    "endPage": 22
+   },
+   {
+    "name": "Crown Meld",
+    "type": "Wizard",
+    "level": 6,
+    "page": 22,
+    "key": "wizard-6-crownmeld",
+    "start": [
+     23,
+     1,
+     206.74,
+     291.92
+    ],
+    "indexRow": [
+     "Crown Meld",
+     "Wiz 6",
+     "22"
+    ],
+    "stop": [
+     23,
+     1,
+     509.77,
+     291.2
+    ],
+    "endPage": 22
+   },
+   {
+    "name": "Wondrous Web",
+    "type": "Wizard",
+    "level": 6,
+    "page": 22,
+    "key": "wizard-6-wondrousweb",
+    "start": [
+     23,
+     1,
+     509.77,
+     291.2
+    ],
+    "indexRow": [
+     "Wondrous Web",
+     "Wiz 6",
+     "22"
+    ],
+    "stop": [
+     24,
+     0,
+     448.09,
+     30.56
+    ],
+    "endPage": 23
+   },
+   {
+    "name": "Awakening",
+    "type": "Wizard",
+    "level": 7,
+    "page": 23,
+    "key": "wizard-7-awakening",
+    "start": [
+     24,
+     0,
+     460.42,
+     29.6
+    ],
+    "indexRow": [
+     "Awakening",
+     "Wiz 7",
+     "23"
+    ],
+    "stop": [
+     24,
+     1,
+     375.69,
+     295.52
+    ],
+    "endPage": 23
+   },
+   {
+    "name": "Azundel’s Purification",
+    "type": "Wizard",
+    "level": 7,
+    "page": 23,
+    "key": "wizard-7-azundelspurification",
+    "start": [
+     24,
+     1,
+     375.69,
+     295.52
+    ],
+    "indexRow": [
+     "Azundel’s Purification",
+     "Wiz 7",
+     "23"
+    ],
+    "stop": [
+     25,
+     0,
+     216.82,
+     23.12
+    ],
+    "endPage": 24
+   },
+   {
+    "name": "Blood Link",
+    "type": "Wizard",
+    "level": 7,
+    "page": 24,
+    "key": "wizard-7-bloodlink",
+    "start": [
+     25,
+     0,
+     216.82,
+     23.12
+    ],
+    "indexRow": [
+     "Blood Link",
+     "Wiz 7",
+     "24"
+    ],
+    "stop": [
+     25,
+     0,
+     500.26,
+     23.36
+    ],
+    "endPage": 24
+   },
+   {
+    "name": "Dweomer Divination",
+    "type": "Wizard",
+    "level": 8,
+    "page": 24,
+    "key": "wizard-8-dweomerdivination",
+    "start": [
+     25,
+     0,
+     510.82,
+     22.88
+    ],
+    "indexRow": [
+     "Dweomer Divination",
+     "Wiz 8",
+     "24"
+    ],
+    "stop": [
+     25,
+     1,
+     520.52,
+     289.28
+    ],
+    "endPage": 24
+   },
+   {
+    "name": "Dweomerflow",
+    "type": "Priest",
+    "level": 4,
+    "page": 27,
+    "key": "priest-4-dweomerflow",
+    "start": [
+     28,
+     0,
+     571.34,
+     32.24
+    ],
+    "indexRow": [
+     "Dweomerflow",
+     "Pr 4",
+     "27"
+    ],
+    "stop": [
+     28,
+     1,
+     667.25,
+     298.4
+    ],
+    "endPage": 27
+   },
+   {
+    "name": "Abeyance",
+    "type": "Priest",
+    "level": 5,
+    "page": 27,
+    "key": "priest-5-abeyance",
+    "start": [
+     28,
+     1,
+     679.58,
+     297.68
+    ],
+    "indexRow": [
+     "Abeyance",
+     "Pr 5",
+     "27"
+    ],
+    "stop": [
+     29,
+     0,
+     341.38,
+     23.36
+    ],
+    "endPage": 28
+   },
+   {
+    "name": "Eternal Flame",
+    "type": "Priest",
+    "level": 5,
+    "page": 28,
+    "key": "priest-5-eternalflame",
+    "start": [
+     29,
+     0,
+     341.38,
+     23.36
+    ],
+    "indexRow": [
+     "Eternal Flame",
+     "Pr 5",
+     "28"
+    ],
+    "stop": [
+     29,
+     1,
+     352.17,
+     289.04
+    ],
+    "endPage": 28
+   },
+   {
+    "name": "Focal Stone",
+    "type": "Priest",
+    "level": 5,
+    "page": 28,
+    "key": "priest-5-focalstone",
+    "start": [
+     29,
+     1,
+     352.17,
+     289.04
+    ],
+    "indexRow": [
+     "Focal Stone",
+     "Pr 5",
+     "28"
+    ],
+    "stop": [
+     30,
+     0,
+     146.17,
+     30.8
+    ],
+    "endPage": 29
+   },
+   {
+    "name": "Higher Consecration",
+    "type": "Priest",
+    "level": 6,
+    "page": 29,
+    "key": "priest-6-higherconsecration",
+    "start": [
+     30,
+     0,
+     158.26,
+     30.56
+    ],
+    "indexRow": [
+     "Higher Consecration",
+     "Pr 6",
+     "29"
+    ],
+    "stop": [
+     30,
+     0,
+     567.69,
+     31.04
+    ],
+    "endPage": 29
+   },
+   {
+    "name": "Holy Might",
+    "type": "Priest",
+    "level": 6,
+    "page": 29,
+    "key": "priest-6-holymight",
+    "start": [
+     30,
+     0,
+     567.69,
+     31.04
+    ],
+    "indexRow": [
+     "Holy Might",
+     "Pr 6",
+     "29"
+    ],
+    "stop": [
+     30,
+     1,
+     241.78,
+     296.72
+    ],
+    "endPage": 29
+   },
+   {
+    "name": "Holy Vesting",
+    "type": "Priest",
+    "level": 6,
+    "page": 29,
+    "key": "priest-6-holyvesting",
+    "start": [
+     30,
+     1,
+     241.78,
+     296.72
+    ],
+    "indexRow": [
+     "Holy Vesting",
+     "Pr 6",
+     "29"
+    ],
+    "stop": [
+     31,
+     0,
+     251.14,
+     24.8
+    ],
+    "endPage": 30
+   },
+   {
+    "name": "Awakening",
+    "type": "Priest",
+    "level": 7,
+    "page": 30,
+    "key": "priest-7-awakening",
+    "start": [
+     31,
+     0,
+     261.46,
+     24.08
+    ],
+    "indexRow": [
+     "Awakening",
+     "Pr 7",
+     "30"
+    ],
+    "stop": [
+     31,
+     1,
+     219.69,
+     290.24
+    ],
+    "endPage": 30
+   },
+   {
+    "name": "Blood Link",
+    "type": "Priest",
+    "level": 7,
+    "page": 30,
+    "key": "priest-7-bloodlink",
+    "start": [
+     31,
+     1,
+     219.69,
+     290.24
+    ],
+    "indexRow": [
+     "Blood Link",
+     "Pr 7",
+     "30"
+    ],
+    "stop": [
+     31,
+     1,
+     513.94,
+     290.0
+    ],
+    "endPage": 30
+   },
+   {
+    "name": "Dweomer Divination",
+    "type": "Priest",
+    "level": 7,
+    "page": 30,
+    "key": "priest-7-dweomerdivination",
+    "start": [
+     31,
+     1,
+     513.94,
+     290.0
+    ],
+    "indexRow": [
+     "Dweomer Divination",
+     "Pr 7",
+     "30"
+    ],
+    "stop": [
+     32,
+     0,
+     546.09,
+     28.4
+    ],
+    "endPage": 31
+   },
+   {
+    "name": "Permanency Prayer",
+    "type": "Priest",
+    "level": 7,
+    "page": 31,
+    "key": "priest-7-permanencyprayer",
+    "start": [
+     32,
+     0,
+     546.09,
+     28.4
+    ],
+    "indexRow": [
+     "Permanency Prayer",
+     "Pr 7",
+     "31"
+    ],
+    "stop": [
+     32,
+     1,
+     262.17,
+     294.32
+    ],
+    "endPage": 31
+   },
+   {
+    "name": "Ritual of Transference",
+    "type": "Priest",
+    "level": 7,
+    "page": 31,
+    "key": "priest-7-ritualoftransference",
+    "start": [
+     32,
+     1,
+     262.17,
+     294.32
+    ],
+    "indexRow": [
+     "Ritual of Transference*",
+     "Pr 7",
+     "31"
+    ],
+    "stop": [
+     33,
+     0,
+     705.55,
+     36.56
+    ],
+    "endPage": 32
+   },
+   {
+    "name": "Blueshine",
+    "type": "Wizard",
+    "level": 4,
+    "page": 59,
+    "key": "wizard-4-blueshine",
+    "start": [
+     60,
+     0,
+     248.3,
+     26.24
+    ],
+    "indexRow": [
+     "Blueshine",
+     "Wiz 4",
+     "59"
+    ],
+    "stop": [
+     60,
+     0,
+     544.22,
+     37.04
+    ],
+    "endPage": 59
+   },
+   {
+    "name": "Moonfire",
+    "type": "Wizard",
+    "level": 2,
+    "page": 68,
+    "key": "wizard-2-moonfire",
+    "start": [
+     69,
+     0,
+     502.9,
+     27.44
+    ],
+    "indexRow": [
+     "Moonfire",
+     "Wiz 2",
+     "68"
+    ],
+    "stop": [
+     69,
+     1,
+     280.81,
+     294.08
+    ],
+    "endPage": 68
+   },
+   {
+    "name": "Flamsterd's Flamestrike",
+    "type": "Wizard",
+    "level": 4,
+    "page": 68,
+    "key": "wizard-4-flamsterdsflamestrike",
+    "start": [
+     69,
+     1,
+     291.37,
+     293.6
+    ],
+    "indexRow": [
+     "Flamsterd’s Flamestrike",
+     "Wiz 4",
+     "68"
+    ],
+    "stop": [
+     70,
+     0,
+     0,
+     0
+    ],
+    "endPage": 68
+   },
+   {
+    "name": "Insulation",
+    "type": "Wizard",
+    "level": 1,
+    "page": 70,
+    "key": "wizard-1-insulation",
+    "start": [
+     71,
+     0,
+     608.26,
+     25.76
+    ],
+    "indexRow": [
+     "Insulation",
+     "Wiz 1",
+     "70"
+    ],
+    "stop": [
+     71,
+     1,
+     289.54,
+     292.4
+    ],
+    "endPage": 70
+   },
+   {
+    "name": "Lightning Bug",
+    "type": "Wizard",
+    "level": 1,
+    "page": 70,
+    "key": "wizard-1-lightningbug",
+    "start": [
+     71,
+     1,
+     289.54,
+     292.4
+    ],
+    "indexRow": [
+     "Lightning Bug",
+     "Wiz 1",
+     "70"
+    ],
+    "stop": [
+     71,
+     1,
+     466.81,
+     292.16
+    ],
+    "endPage": 70
+   },
+   {
+    "name": "Lightning Rod",
+    "type": "Wizard",
+    "level": 3,
+    "page": 70,
+    "key": "wizard-3-lightningrod",
+    "start": [
+     71,
+     1,
+     478.66,
+     291.92
+    ],
+    "indexRow": [
+     "Lightning Rod",
+     "Wiz 3",
+     "70"
+    ],
+    "stop": [
+     72,
+     0,
+     99.65,
+     29.36
+    ],
+    "endPage": 70
+   },
+   {
+    "name": "Hailcone",
+    "type": "Wizard",
+    "level": 4,
+    "page": 71,
+    "key": "wizard-4-hailcone",
+    "start": [
+     72,
+     0,
+     111.74,
+     29.12
+    ],
+    "indexRow": [
+     "Hailcone",
+     "Wiz 4",
+     "71"
+    ],
+    "stop": [
+     72,
+     0,
+     363.5,
+     29.12
+    ],
+    "endPage": 71
+   },
+   {
+    "name": "Nautical Ball Lightning",
+    "type": "Wizard",
+    "level": 4,
+    "page": 71,
+    "key": "wizard-4-nauticalballlightning",
+    "start": [
+     72,
+     0,
+     363.5,
+     29.12
+    ],
+    "indexRow": [
+     "Nautical Ball Lightning",
+     "Wiz 4",
+     "71"
+    ],
+    "stop": [
+     72,
+     1,
+     100.7,
+     294.8
+    ],
+    "endPage": 71
+   },
+   {
+    "name": "Thunderlance",
+    "type": "Wizard",
+    "level": 4,
+    "page": 71,
+    "key": "wizard-4-thunderlance",
+    "start": [
+     72,
+     1,
+     100.7,
+     294.8
+    ],
+    "indexRow": [
+     "Thunderlance",
+     "Wiz 4",
+     "71"
+    ],
+    "stop": [
+     72,
+     1,
+     603.41,
+     296.24
+    ],
+    "endPage": 71
+   },
+   {
+    "name": "Lightning Reflection",
+    "type": "Wizard",
+    "level": 5,
+    "page": 71,
+    "key": "wizard-5-lightningreflection",
+    "start": [
+     72,
+     1,
+     615.5,
+     296.24
+    ],
+    "indexRow": [
+     "Lightning Reflection",
+     "Wiz 5",
+     "71"
+    ],
+    "stop": [
+     73,
+     0,
+     160.57,
+     25.04
+    ],
+    "endPage": 72
+   },
+   {
+    "name": "Lightning Snake",
+    "type": "Wizard",
+    "level": 7,
+    "page": 72,
+    "key": "wizard-7-lightningsnake",
+    "start": [
+     73,
+     0,
+     172.66,
+     24.8
+    ],
+    "indexRow": [
+     "Lightning Snake",
+     "Wiz 7",
+     "72"
+    ],
+    "stop": [
+     73,
+     0,
+     549.37,
+     24.8
+    ],
+    "endPage": 72
+   },
+   {
+    "name": "Lightning Ring",
+    "type": "Wizard",
+    "level": 8,
+    "page": 72,
+    "key": "wizard-8-lightningring",
+    "start": [
+     73,
+     0,
+     561.22,
+     24.56
+    ],
+    "indexRow": [
+     "Lightning Ring",
+     "Wiz 8",
+     "72"
+    ],
+    "stop": [
+     73,
+     1,
+     246.34,
+     290.48
+    ],
+    "endPage": 72
+   },
+   {
+    "name": "Lightning Storm",
+    "type": "Wizard",
+    "level": 8,
+    "page": 72,
+    "key": "wizard-8-lightningstorm",
+    "start": [
+     73,
+     1,
+     246.34,
+     290.48
+    ],
+    "indexRow": [
+     "Lightning Storm",
+     "Wiz 8",
+     "72"
+    ],
+    "stop": [
+     73,
+     1,
+     498.34,
+     290.24
+    ],
+    "endPage": 72
+   },
+   {
+    "name": "Web of Lightning",
+    "type": "Wizard",
+    "level": 8,
+    "page": 72,
+    "key": "wizard-8-weboflightning",
+    "start": [
+     73,
+     1,
+     498.34,
+     290.24
+    ],
+    "indexRow": [
+     "Web of Lightning",
+     "Wiz 8",
+     "72"
+    ],
+    "stop": [
+     74,
+     0,
+     205.34,
+     26.96
+    ],
+    "endPage": 73
+   },
+   {
+    "name": "Dragonshape",
+    "type": "Wizard",
+    "level": 9,
+    "page": 73,
+    "key": "wizard-9-dragonshape",
+    "start": [
+     74,
+     0,
+     205.34,
+     26.96
+    ],
+    "indexRow": [
+     "Dragonshape",
+     "Wiz 9",
+     "73"
+    ],
+    "stop": [
+     74,
+     1,
+     215.17,
+     292.64
+    ],
+    "endPage": 73
+   },
+   {
+    "name": "Tempestcone",
+    "type": "Wizard",
+    "level": 9,
+    "page": 73,
+    "key": "wizard-9-tempestcone",
+    "start": [
+     74,
+     1,
+     215.17,
+     292.64
+    ],
+    "indexRow": [
+     "Tempestcone",
+     "Wiz 9",
+     "73"
+    ],
+    "stop": [
+     75,
+     0,
+     0,
+     0
+    ],
+    "endPage": 73
+   },
+   {
+    "name": "Teleport Object",
+    "type": "Wizard",
+    "level": 3,
+    "page": 75,
+    "key": "wizard-3-teleportobject",
+    "start": [
+     76,
+     1,
+     181.3,
+     294.08
+    ],
+    "indexRow": [
+     "Teleport Object",
+     "Wiz 3",
+     "75"
+    ],
+    "stop": [
+     77,
+     0,
+     192.73,
+     23.84
+    ],
+    "endPage": 76
+   },
+   {
+    "name": "Arrow Swarm",
+    "type": "Wizard",
+    "level": 5,
+    "page": 76,
+    "key": "wizard-5-arrowswarm",
+    "start": [
+     77,
+     0,
+     204.58,
+     23.12
+    ],
+    "indexRow": [
+     "Arrow Swarm",
+     "Wiz 5",
+     "76"
+    ],
+    "stop": [
+     77,
+     1,
+     182.17,
+     289.76
+    ],
+    "endPage": 76
+   },
+   {
+    "name": "Dimensional Thrust",
+    "type": "Wizard",
+    "level": 6,
+    "page": 76,
+    "key": "wizard-6-dimensionalthrust",
+    "start": [
+     77,
+     1,
+     194.26,
+     289.28
+    ],
+    "indexRow": [
+     "Dimensional Thrust",
+     "Wiz 6",
+     "76"
+    ],
+    "stop": [
+     77,
+     1,
+     486.97,
+     289.76
+    ],
+    "endPage": 76
+   },
+   {
+    "name": "Mass Teleport",
+    "type": "Wizard",
+    "level": 7,
+    "page": 76,
+    "key": "wizard-7-massteleport",
+    "start": [
+     77,
+     1,
+     499.06,
+     289.04
+    ],
+    "indexRow": [
+     "Mass Teleport",
+     "Wiz 7",
+     "76"
+    ],
+    "stop": [
+     78,
+     0,
+     197.29,
+     29.84
+    ],
+    "endPage": 77
+   },
+   {
+    "name": "Teleport Fireball",
+    "type": "Wizard",
+    "level": 8,
+    "page": 77,
+    "key": "wizard-8-teleportfireball",
+    "start": [
+     78,
+     0,
+     209.62,
+     29.6
+    ],
+    "indexRow": [
+     "Teleport Fireball",
+     "Wiz 8",
+     "77"
+    ],
+    "stop": [
+     78,
+     0,
+     428.41,
+     29.84
+    ],
+    "endPage": 77
+   },
+   {
+    "name": "Waethra’s Warm Welcome",
+    "type": "Wizard",
+    "level": 9,
+    "page": 77,
+    "key": "wizard-9-waethraswarmwelcome",
+    "start": [
+     78,
+     0,
+     440.74,
+     29.12
+    ],
+    "indexRow": [
+     "Waethra’s Warm Welcome",
+     "Wiz 9",
+     "77"
+    ],
+    "stop": [
+     78,
+     1,
+     659.29,
+     296.24
+    ],
+    "endPage": 77
+   },
+   {
+    "name": "Blaenther’s Bowls",
+    "type": "Priest",
+    "level": 5,
+    "page": 77,
+    "key": "priest-5-blaenthersbowls",
+    "start": [
+     78,
+     1,
+     671.14,
+     296.0
+    ],
+    "indexRow": [
+     "Blaenther’s Bows",
+     "Pr 5",
+     "77"
+    ],
+    "stop": [
+     79,
+     0,
+     470.21,
+     25.04
+    ],
+    "endPage": 78
+   },
+   {
+    "name": "Sacrosanct",
+    "type": "Priest",
+    "level": 7,
+    "page": 78,
+    "key": "priest-7-sacrosanct",
+    "start": [
+     79,
+     0,
+     481.3,
+     24.8
+    ],
+    "indexRow": [
+     "Sacrosant",
+     "Pr 7",
+     "78"
+    ],
+    "stop": [
+     79,
+     1,
+     188.98,
+     288.08
+    ],
+    "endPage": 78
+   },
+   {
+    "name": "Sash of Spells",
+    "type": "Wizard",
+    "level": 9,
+    "page": 81,
+    "key": "wizard-9-sashofspells",
+    "start": [
+     82,
+     0,
+     578.02,
+     26.96
+    ],
+    "indexRow": [
+     "Sash of Spells",
+     "Wiz 9",
+     "81"
+    ],
+    "stop": [
+     83,
+     0,
+     162.1,
+     27.44
+    ],
+    "endPage": 82
+   },
+   {
+    "name": "Ritual of Twin Burnings",
+    "type": "Wizard",
+    "level": 9,
+    "page": 118,
+    "key": "wizard-9-ritualoftwinburnings",
+    "start": [
+     119,
+     0,
+     229.78,
+     23.12
+    ],
+    "indexRow": [
+     "Ritual of Twin Burnings",
+     "Wiz 9",
+     "118"
+    ],
+    "stop": [
+     119,
+     0,
+     618.06,
+     21.92
+    ],
+    "endPage": 118
    }
   ]
  }

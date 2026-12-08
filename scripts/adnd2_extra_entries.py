@@ -4,6 +4,8 @@ import re
 from dataclasses import dataclass
 from pathlib import Path
 
+from encyclopedia_magica_entries import extract_indexed_encyclopedia, indexed_books
+
 
 ARTIFACTS = "adnd2-book-of-artifacts"
 VOLO = "adnd2-volos-all-things-magical"
@@ -221,6 +223,17 @@ BOOKS = {
                         ("continuallight,fire", "continual light, fire")),
     }]),
 }
+
+
+for book_id, indexed_items in indexed_books().items():
+    if book_id not in BOOKS or not book_id.startswith(ENCYCLOPEDIA_PREFIX):
+        raise ValueError(f"Unknown Encyclopedia Magica volume: {book_id}")
+    legacy = {item["key"]: {**item, "distinct": True} for item in BOOKS[book_id]["items"]}
+    items = {item["key"]: item for item in indexed_items}
+    for key, item in legacy.items():
+        if key not in items or "sections" not in items[key]:
+            items[key] = item
+    BOOKS[book_id]["items"] = list(items.values())
 
 
 @dataclass(frozen=True)
@@ -534,5 +547,7 @@ def extract(book_id, doc, record, offset, context):
         sections.extend(tables)
         return {"sections": sections, "incomplete": not sections}
     if book_id.startswith(ENCYCLOPEDIA_PREFIX):
+        if "start" in record or "sections" in record:
+            return extract_indexed_encyclopedia(doc, record, offset, context)
         return extract_encyclopedia(doc, record, offset)
     return {"sections": [], "incomplete": True}

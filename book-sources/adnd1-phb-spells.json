@@ -1817,7 +1817,7 @@
         },
         {
           "page": 48,
-          "text": "Area of Effect: One creature\n\nExplanation/Description: Upon casting a speak with dead spell, the cleric is able to ask several questions of a dead creature in a set period of time and receive answers according to the knowledge of that creature. Of course, the cleric must be able to converse in the language which the dead creature once used. The length of time the creature has been dead is a factor, since only higher level clerics can converse with the long-dead. Likewise, the number of questions which can be answered and the length of time in which the questions can be asked are dependent upon the level of experience of the cleric. The cleric needs a holy symbol and burning incense in order to cast this spell upon the body, remains, or portion thereof.\n\nMaximum"
+          "text": "Area of Effect: One creature\n\nExplanation/Description: Upon casting a speak with dead spell, the cleric is able to ask several questions of a dead creature in a set period of time and receive answers according to the knowledge of that creature. Of course, the cleric must be able to converse in the language which the dead creature once used. The length of time the creature has been dead is a factor, since only higher level clerics can converse with the long-dead. Likewise, the number of questions which can be answered and the length of time in which the questions can be asked are dependent upon the level of experience of the cleric. The cleric needs a holy symbol and burning incense in order to cast this spell upon the body, remains, or portion thereof."
         },
         {
           "page": 48,
@@ -1862,7 +1862,7 @@
             ],
             "headers": [
               "Level of Experience",
-              "Length of Time Dead",
+              "Maximum Length of Time Dead",
               "Time Questioned",
               "Number of Questions"
             ]
@@ -3596,7 +3596,12 @@
               [
                 "Driving sleet/Heavy snow",
                 "",
-                "Gale Hurricane- Typhoon"
+                "Gale"
+              ],
+              [
+                "",
+                "",
+                "Hurricane-Typhoon"
               ]
             ]
           }

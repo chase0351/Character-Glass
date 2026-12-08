@@ -5,7 +5,516 @@
       "sections": [
         {
           "page": 838,
-          "text": "Pillow of Regeneration\nXP Value: 800\nGP Value: 4,000\nPOLYHEDRON Newszine 43\nUsually found mixed with bedclothes or on furni-\nture, this magical cushion doubles the rate at\nwhich hit points are regained and cuts by half the\ntime needed in rest to regain spells. Time must be\nspent actually reclining against the cushion."
+          "text": "XP Value: 800\nGP Value: 4,000\nPOLYHEDRON Newszine 43\n\nUsually found mixed with bedclothes or on furniture, this magical cushion doubles the rate at which hit points are regained and cuts by half the time needed in rest to regain spells. Time must be spent actually reclining against the cushion.",
+          "title": "Pillow of Regeneration"
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume III",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-3:pipe-of-heated-wind": {
+      "sections": [
+        {
+          "page": 838,
+          "text": "XP Value:\nGP Value:\nDRAGON Magazine 73\n\nThis pipe looks like a curved metal pipe that is closed at one end. When the command word inscribed on the side is spoken, hot air streams from the open end. It is ordinarily used to dry things, especially hair.",
+          "title": "Pipe of Heated Wind"
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume III",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-3:pitcher-of-blending": {
+      "sections": [
+        {
+          "page": 838,
+          "text": "XP Value: 300\nGP Value: 1,500\nDRAGON Magazine 73\n\nThis is a black, covered pitcher or cylinder with one button on it. Objects are placed in the pitcher, the button is pushed one or more times, and the lid is closed; the item then blends, smashes, and breaks up whatever is inside. However, if anything harder than food or similarly soft material is blended, the item probably ceases to function permanently. Chunks of ice are the hardest usable material, and only if they are in a supporting liquid. The number of times the button is pushed determines how long the smashing goes on.",
+          "title": "of Blending"
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume III",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-3:continuous-water-pitcher": {
+      "sections": [
+        {
+          "page": 838,
+          "text": "XP Value: 600\nGP Value: 1,800\nDRAGON Magazine 73\n\nThis is a half-gallon open glass pitcher. Each day up to five gallons of water can be poured from the pitcher, provided it has not been tightly covered at any time in the preceding 24 hours.",
+          "title": "Continuous Water"
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume III",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-3:plank": {
+      "sections": [
+        {
+          "page": 838,
+          "text": "XP Value: 700\nGP Value: 3,500\nWar Captain’s Companion\n\nThis magical item is popular among the piratical and privateering humans throughout the Greyspace crystal sphere. When extended, the plank magically stretches far beyond the gravity plane and atmosphere envelope of the ship. Prisoners destined to “walk the plank” are sent out on it to be sent adrift in wildspace and suffocate.\n\nOn the plank, a step taken is actually the equivalent of four steps, meaning a character taking yard-long strides actually moves 4 yards with every step. This allows the blindfolded plank walker to be set adrift much faster than normal. It also helps alleviate the irritating tendency of prisoners to stand at the brink of disaster overlong. The plank can be extended once an hour.",
+          "title": "Plank"
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume III",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-3:book-plate": {
+      "sections": [
+        {
+          "page": 839,
+          "text": "XP Value: 750\nGP Value: 3,750\nThe Book of Marvelous Magic\n\nThis item may be found in one of two forms—either as a round paper seal affixed to the inside front cover of a book (magical or otherwise), or as a fine pewter dinner plate, 1-foot in diameter. If found as a paper seal in a book, a command word causes the entire book to turn into a pewter plate, returnable by use of another command word. If found in pewter form, the command turns it into a normal, but blank spell book (with affixed book plate seal), usable by any wizard. The book thus created can hold up to 20 spells, and no more.",
+          "title": "Book"
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume III",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-3:plate-of-counterfeiting": {
+      "sections": [
+        {
+          "page": 839,
+          "text": "XP Value: 1,200\nGP Value: 6,000\nThe Book of Marvelous Magic\n\nThis fine, pewter dinner plate, on command, causes one gold piece to appear upon it. The gold may bear a perfect replica of a seal of any local or royal mint, or plain and featureless, as commanded by the user. A coin thus created is not magical, but it cannot be differentiated from normally minted coins. However, there is a 1% chance per use that the reigning mintsmith sees a vision of user and plate producing counterfeit coins. The plate functions once per day.",
+          "title": "of Counterfeiting"
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume III",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-3:dinner-plate": {
+      "sections": [
+        {
+          "page": 839,
+          "text": "XP Value: 600\nGP Value: 3,000\nThe Book of Marvelous Magic\n\nThis fine pewter dinner plate, a foot in diameter, produces food if it is warmed slightly over a cooking fire. It produces three such meals per day, each containing enough food for one human-sized being. The food is tasty and nutritious, regardless of who is eating it.",
+          "title": "Dinner"
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume III",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-3:leomunds-plate": {
+      "sections": [
+        {
+          "page": 839,
+          "text": "XP Value: 700\nGP Value: 3,500\nDRAGON Magazine 28\n\nThese devices appear in many forms, sometimes as platters, sometimes plates, mugs or goblets, but in all cases they are made of engraved silver, gold, or platinum. The value of the metal and engraving is not visible until the plate is commanded to function. When told to fill itself, it produces an excellent meal of epicurean quality (enough for 4 people in the case of a platter). The plate or platter functions three times a day. The item must be cleaned with sweet water or holy water at least once a week or it will never function again. Cleaning is not necessary if the item has not been used during any given week.",
+          "title": "Leomund’s"
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume III",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-3:platter-of-purity": {
+      "sections": [
+        {
+          "page": 839,
+          "text": "XP Value: 1,000\nGP Value: 5,000\nNeedle\n\nThis golden serving platter is 1-foot wide and 2 feet long, with golden handles on each end. Any consumables placed on its surface become purified in three rounds, poisons are negated and potions are turned to pure water. No living thing can be affected, nor any nonconsumable items.",
+          "title": "Platter of Purity"
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume III",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-3:platter-of-purity-ii": {
+      "sections": [
+        {
+          "page": 839,
+          "text": "XP Value: 500\nGP Value: 5,000\nPOLYHEDRON Magazine 26\n\nThe platter of purity is a golden serving platter 1-foot wide and 2 feet long, with golden handles on each end. Any consumables placed on its surface are purified in three rounds. Poisons are negated, but, unfortunately, potions are turned into pure water. No living thing can be affected, nor can any nonconsumable items.",
+          "title": "Platter of Purity II"
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume III",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-3:plumalitter": {
+      "sections": [
+        {
+          "page": 839,
+          "text": "XP Value: 800\nGP Value: 5,000\nMaztica Campaign Set\n\nThe plumalitter is a work of featherweaving that is the only Maztican equivalent of a wagon. It is a rectangle of thick, fluffy plumage some 6 feet wide, 10 feet long, and 1 foot thick. It can carry up to 750 pounds. It requires a command word, but not an elevate spell, to activate. It will follow the one who commands it, matching his speed at a movement rate up to 18. It can rise or lower at a rate of 30 feet per round.",
+          "title": "Plumalitter"
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume III",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-3:plumastone": {
+      "sections": [
+        {
+          "page": 839,
+          "text": "XP Value: 1,600\nGP Value: 8,000\nMaztica Campaign Set\n\nThe artisan who creates this talisman must be a weaponmaker as well as a master of pluma. An item of plumastone is an enchanted weapon with an obsidian tip or edge. It can be a maca, a knife, a bundle of three spears, or a quiver of 10 arrows.\n\nThe objects are not subject to the normal breakage rules of obsidian-tipped weapons. In addition, each receives a +2 benefit to attack, and a +3 to damage.",
+          "title": "Plumastone"
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume III",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-3:draw-poker": {
+      "sections": [
+        {
+          "page": 840,
+          "text": "XP Value: 600\nGP Value: 3,000\nThe Book of Marvelous Magic\n\nThis item appears to be and functions as a poker of fire control in all respects, but it has a 25% chance per use of malfunctioning. If so, the user is drawn into the fire being controlled (no saving throw). All control of the fire is immediately lost, and all of the victim’s fire resistances are temporarily negated. The victim then takes fire damage based on the size of the fire—1d6 points per round from campfires, up to 3d6 points per round from large blazes. The fire magically continues to burn, regardless of any magical or ordinary attempts to douse it, and the victim cannot be removed until a remove curse spell is applied.",
+          "title": "Draw"
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume III",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-3:poker-of-fire-control": {
+      "sections": [
+        {
+          "page": 840,
+          "text": "XP Value: 5,000\nGP Value: 25,000\nThe Book of Marvelous Magic\n\nThis poker may be placed into flames and a command word spoken. After that, by concentrating for one round, the user may reduce the fire to mere embers or increase it to a great bonfire. The poker affects only normal fires and has no effect on magical flames. It functions three times a day for up to one hour per use; if the user’s concentration is broken or the fuel is consumed by the great bonfire (burning at 10 times the normal rate), the effect ends.",
+          "title": "of Fire Control"
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume III",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-3:poker-of-searing": {
+      "sections": [
+        {
+          "page": 840,
+          "text": "XP Value: 700\nGP Value: 3,500\nThe Book of Marvelous Magic\n\nWhen commanded, this poker heats itself to red-hot temperature. The poker may, after that, be used as a spear, inflicting 1d6 points of fire damage in addition. No saving throw applies, but any magical or innate fire resistance negates the heat damage. The poker cools in one turn but may be heated three times per day. Any additional heating does not gain the heat damage bonus and there is a 10% chance that it may permanently destroy the poker.",
+          "title": "of Searing"
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume III",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-3:poker-of-summoning": {
+      "sections": [
+        {
+          "page": 840,
+          "text": "XP Value: 600\nGP Value: 3,000\nThe Book of Marvelous Magic\n\nThis poker appears to be, and functions as, a poker of fire control in all respects. On command, it summons a 12-HD fire elemental (AC 0; Dmg 2d8) that obeys the summoner as long as the poker is held with both hands. The summoner must concentrate to control the elemental and is subject to the usual rules for summoning and controlling elementals.",
+          "title": "of Summoning"
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume III",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-3:baphomets-bardiche": {
+      "sections": [
+        {
+          "page": 841,
+          "text": "XP Value: 11,200\nGP Value: 80,000\nThe Lost Caverns of Tsojcanth\n\nBaphomet’s bardiche, is a long poleaxe that inflicts 3d4+8 points of damage and causes armor, shields, and weapons struck by it to save vs. crushing blow or be destroyed.",
+          "title": "Baphomet’s Bardiche"
+        },
+        {
+          "page": 840,
+          "table": {
+            "headers": [
+              "Roll",
+              "Polearm Type"
+            ],
+            "rows": [
+              [
+                "05–07",
+                "Bardiche"
+              ]
+            ]
+          },
+          "title": "Polearm"
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume III",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-3:belials-military-fork": {
+      "sections": [
+        {
+          "page": 841,
+          "text": "XP Value: 11,000\nGP Value: 75,000\nMonster Manual II\n\nBelial uses a huge military fork +4 in combat. This weapon causes the creature struck to save vs. spell or be affected as if smitten by a symbol of pain.",
+          "title": "Belial’s Military Fork"
+        },
+        {
+          "page": 840,
+          "table": {
+            "headers": [
+              "Roll",
+              "Polearm Type"
+            ],
+            "rows": [
+              [
+                "65–67",
+                "Military Fork"
+              ]
+            ]
+          },
+          "title": "Polearm"
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume III",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-3:blessed-trident": {
+      "sections": [
+        {
+          "page": 841,
+          "text": "XP Value: 2,400\nGP Value: 16,000\nOtherlands\n\nLand-based paladins seek out holy avenger swords, rare swords that give many abilities to the paladins who wield them. Holy avengers are even more scarce under the seas. The paladins in the Order of the Dolphin use special tridents created by the Dargonesti wizards and priests. To a nonpaladin, the trident acts as a +1 weapon with no other abilities. In the hands of a paladin, it becomes a +4 weapon, that does +8 points of damage against lawful or chaotic evil opponents.\n\nIn addition, the trident bestows 25% magic resistance to the wielder. The trident also can cure serious wounds and know alignment, each three times a day. The trident also enables the paladin to communicate with any sea creature encountered.",
+          "title": "Blessed Trident"
+        },
+        {
+          "page": 841,
+          "table": {
+            "headers": [
+              "Roll",
+              "Polearm Type"
+            ],
+            "rows": [
+              [
+                "91–92",
+                "Trident"
+              ]
+            ]
+          },
+          "title": "Polearm"
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume III",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-3:trident-of-commanding-water-creatures": {
+      "sections": [
+        {
+          "page": 841,
+          "text": "XP Value: 1,200\nGP Value: 6,000\nGREYHAWK\n\nThis device functions in the same manner as a staff of commanding, but it functions only with regard to water-dwellers within a 60-foot radius of its user. It functions for 12 turns each time it is used, and it has 24 charges. It may not be recharged.",
+          "title": "Trident of Commanding Water Creatures"
+        },
+        {
+          "page": 841,
+          "table": {
+            "headers": [
+              "Roll",
+              "Polearm Type"
+            ],
+            "rows": [
+              [
+                "91–92",
+                "Trident"
+              ]
+            ]
+          },
+          "title": "Polearm"
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume III",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-3:fishers-trident-of-fish-command": {
+      "sections": [
+        {
+          "page": 841,
+          "text": "XP Value: 500\nGP Value: 4,000\n1992 Fantasy Collector Card 24\n\nThe Fisher’s chaotic good trident is the archetypical version of its kind. It uses no charges in its function. The trident magically causes all fish to stay 10 feet or more away. It also forces all fish within 10 feet to roll a successful saving throw vs. spell or they are forced to obey any simple commands of the user (such as “attack that creature” or “swarm around that group of creatures”). The trident is also a +3 magical weapon in its own right (5 Ego points).",
+          "title": "Fisher’s Trident of Fish Command"
+        },
+        {
+          "page": 841,
+          "table": {
+            "headers": [
+              "Roll",
+              "Polearm Type"
+            ],
+            "rows": [
+              [
+                "91–92",
+                "Trident"
+              ]
+            ]
+          },
+          "title": "Polearm"
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume III",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-3:fork-of-jabbing": {
+      "sections": [
+        {
+          "page": 841,
+          "text": "XP Value: —\nGP Value: 1,000\nThe Book of Marvelous Magic\n\nThis copper-colored fork is identical to a fork of travel but when commanded to function, it attacks the user. It hits every round, inflicting 1 point of damage each time, regardless of Armor Class, immunities, or other defenses. It can only be stopped by a remove curse spell, but is treated as AC 0 for the attempt at touching it. This remedy causes the fork to disappear.",
+          "title": "Fork of Jabbing"
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume III",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-3:fork-of-travel": {
+      "sections": [
+        {
+          "page": 841,
+          "text": "XP Value: 2,000\nGP Value: 10,000\nThe Book of Marvelous Magic\n\nThis copper fork may be placed at any intersection, and it will point (on command) toward either the most dangerous, safest, shortest, or longest route, as desired by the user. It may be used three times per day. For answers about distance, the destination must be known and named.",
+          "title": "Fork of Travel"
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume III",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-3:lacedonbane": {
+      "sections": [
+        {
+          "page": 842,
+          "text": "XP Value: 1,000\nGP Value: 10,000\nDRAGON Magazine 48\n\nThis +1/+3 vs. lacedons weapon is frequently found in the possession of a triton or in a triton lair. All tridents of this sort have a neutral good alignment and are most effective when used against the marine variety of the ghoul.",
+          "title": "Lacedonbane"
+        },
+        {
+          "page": 841,
+          "table": {
+            "headers": [
+              "Roll",
+              "Polearm Type"
+            ],
+            "rows": [
+              [
+                "91–92",
+                "Trident"
+              ]
+            ]
+          },
+          "title": "Polearm"
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume III",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-3:mephistopheless-fork": {
+      "sections": [
+        {
+          "page": 842,
+          "text": "XP Value: 3,200\nGP Value: 16,000\nMonster Manual II\n\nThis great, three-tined fork +3 can, on command, deliver 3d4 points of cold, electrical, or fire damage, saving throw vs. spell applicable. Each function is usable three times per day. These damage points are in addition to all other damage caused by the weapon.",
+          "title": "Mephistopheles’s Fork"
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume III",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-3:niords-great-trident": {
+      "sections": [
+        {
+          "page": 842,
+          "text": "XP Value: 4,200\nGP Value: 21,000\nDRAGON Magazine 110\n\nNiord uses a great trident +4, that combines the powers of fish command and submission, striking for 3d10 points of damage with a +4 bonus. (Strength bonuses are added after that as well.) Those not of lawful good alignment are unable to grasp this trident.",
+          "title": "Niord’s Great Trident"
+        },
+        {
+          "page": 841,
+          "table": {
+            "headers": [
+              "Roll",
+              "Polearm Type"
+            ],
+            "rows": [
+              [
+                "91–92",
+                "Trident"
+              ]
+            ]
+          },
+          "title": "Polearm"
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume III",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-3:o-wata-tsu-mis-jade-trident": {
+      "sections": [
+        {
+          "page": 842,
+          "text": "XP Value: 2,100\nGP Value: 10,500\nLegends & Lore\n\nWhen struck by the avatar’s jade trident, victims must save vs. petrification or be stuck on its prongs. In such cases, the avatar may elect to turn the shaft of the trident, rotating the razor sharp prongs and doing 2d10 points of automatic damage each round. This weapon is also called Shio-Zuchi’s Trident.",
+          "title": "O-Wata-Tsu-Mi’s Jade Trident"
+        },
+        {
+          "page": 841,
+          "table": {
+            "headers": [
+              "Roll",
+              "Polearm Type"
+            ],
+            "rows": [
+              [
+                "91–92",
+                "Trident"
+              ]
+            ]
+          },
+          "title": "Polearm"
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume III",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-3:persanas-trident": {
+      "sections": [
+        {
+          "page": 842,
+          "text": "XP Value: 3,000\nGP Value: 15,000\nMonster Mythology\n\nThe avatar’s trident +3 paralyzes opponents by touch for 3d4 turns unless a successful saving throw is made vs. paralyzation at −2.",
+          "title": "Persana’s Trident"
+        },
+        {
+          "page": 841,
+          "table": {
+            "headers": [
+              "Roll",
+              "Polearm Type"
+            ],
+            "rows": [
+              [
+                "91–92",
+                "Trident"
+              ]
+            ]
+          },
+          "title": "Polearm"
         }
       ],
       "incomplete": false,

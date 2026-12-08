@@ -5,7 +5,470 @@
       "sections": [
         {
           "page": 1273,
-          "text": "Aric's Staff of Power\nXP Value: 12,000\nGP Value: 75,000\n1992 Fantasy Collector Card 22\nAric's version of this powerful staff is a variation\nof the staff of power. The following powers con-\nsume one charge: continual light, fire burst, dark-\nness 5' radius, ray of enfeeblement, cone of cold,\nand ride the wind. Expending two charges will\ngrant the following: shield 5' radius, globe of\ninvulnerability, and lower resistance. In addition,\nthe staff gives Aric a +2 bonus to his Armor Class\nand saving throws, and a +4 bonus to saving\nthrows vs. alteration spells. Expending charges\ndoes not cause additional damage."
+          "text": "XP Value: 12,000\nGP Value: 75,000\n1992 Fantasy Collector Card 22\n\nAric’s version of this powerful staff is a variation of the staff of power. The following powers consume one charge: continual light, fire burst, darkness 5′ radius, ray of enfeeblement, cone of cold, and ride the wind. Expending two charges will grant the following: shield 5′ radius, globe of invulnerability, and lower resistance. In addition, the staff gives Aric a +2 bonus to his Armor Class and saving throws, and a +4 bonus to saving throws vs. alteration spells. Expending charges does not cause additional damage.",
+          "title": "Aric’s Staff of Power"
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume IV",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-4:staff-of-battle": {
+      "sections": [
+        {
+          "page": 1273,
+          "text": "XP Value: 1,000\nGP Value: 5,000\nDRAGON Magazine 173\n\nThis staff is a +3 weapon that cannot be cut by any blade. Its magical speed enables its bearer to strike first in any round, and it attracts all missiles (even magic missiles) passing within 10 feet of any part of it. The missiles avoid striking any living being, but touch the staff and are absorbed harmlessly. If a staff of battle’s attack roll (adjusted with its bonus) is 20 or greater, any armed opponent that it strikes must make a successful Dexterity check on 4d6 or be disarmed, the opponent’s weapon flying out of immediate reach (1d10+10 feet away). These functions are all automatic and continuous, and do not drain any charges.\n\nA staff of battle can repel (as the 6th-level wizard spell repulsion) all creatures within 10 feet. This power drains two charges per use and can be exercised only once every six rounds. The repulsion lasts for only two rounds, after that affected creatures are free to return.\n\nOnce per day (144 turns), a staff bearer can designate any successful hit to be a thunderstrike. The decision must be made immediately upon striking the target, and the blow instantly drains eight charges from the staff (insufficient charges produce no result). A thunderstrike can be heard as a deep, booming noise; it is a magical force sufficient to deal double damage to any opponent of human-size or smaller (no saving throw) and triple damage to all larger creatures. Any creature struck must make a successful Dexterity check on 1d20 to avoid being thrown to the ground, and also make a successful Strength check on 1d20 or be stunned for 1d3 rounds. If stunned, the victim reels helplessly; gains a −3 penalty to Armor Class; is unable to attack, cast spells, or concentrate; and is liable to drop any held weapons or other objects unless a Dexterity check on 1d20 is made for each.\n\nIf used against nonliving objects, a thunderstrike does 1 point of structural damage and forces any object it strikes to successfully save vs. crushing blow at a −3 penalty or be crushed.",
+          "title": "of Battle"
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume IV",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-4:staff-of-battle-ii": {
+      "sections": [
+        {
+          "page": 1273,
+          "text": "XP Value: 1,000\nGP Value: 5,000\nDRAGON Magazine 179\n\nThis staff +1 allows its user double the normal number of attacks allowed per round. Once a day, it can also be thrown while spinning and does double normal damage to the first being it strikes.",
+          "title": "of Battle II"
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume IV",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-4:blackstaff": {
+      "sections": [
+        {
+          "page": 1273,
+          "text": "XP Value: 1,000\nGP Value: 10,000\nIuz the Evil\n\nThis ghastly blackwood staff is shod with silver bands and topped by a carved head that is banded and decorated with runes of Iuz’s cult. Only the highest-level (13+) priests of Iuz can possess a blackstaff, and very few of these staves exist. The staff may only be used by priests or clerics. Blackstaffs are charged items, rechargeable by the joint efforts of a priest of level 16+ and a wizard of the same level. They have a range of effects, some of which do not require the use of charges. A blackstaff is a +3 magical weapon, but on a successful attack roll of an unmodified 18, 19, or 20, it inflicts double damage (2d6+6) on creatures of good alignment.\n\nA priest employing a blackstaff is permanently protected from good as long as he or she wields the staff. By gripping the staff firmly and touching one target creature, the priest may cast command or cause fear (reverse of remove fear) three times per day each. These functions do not expend charges.\n\nBy expending one charge, the priest may create any of the following effects:\n• Create a screaming skull.\n• Create an 8-HD fireball.\n• Cast cause critical wounds to a range of 30 yards.\n• Create an acid vortex of 10-foot radius to a range of 60 yards. Damage is 8d4 points, halved if a successful saving throw vs. staves is made.\n\nBy expending two charges, the priest may create any of the following effects:\n• Summon a vampiric mist that persists for up to six hours.\n• Inflict a death touch, which requires a successful attack roll to be made in melee combat.\n• Cause harm to an opponent, again requiring a successful melee hit.",
+          "title": "Blackstaff"
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume IV",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-4:caduceus": {
+      "sections": [
+        {
+          "page": 1274,
+          "text": "XP Value: 900\nGP Value: 9,000\nDRAGON QUEST® Game\n\nThis magical staff is carved from oakwood. It has two feathered wings on top and two snakes coiled around the staff. Three times per adventure, the holder of the caduceus may command it to cure someone. The effects of this magic are the same as the spell of the same name (in other words, 1d8 points of damage are healed). Only priests can use this item.",
+          "title": "Caduceus"
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume IV",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-4:staff-of-caracanomnos": {
+      "sections": [
+        {
+          "page": 1274,
+          "text": "XP Value: 2,500\nGP Value: 15,000\nThe Milenian Scepter\n\nIt is believed that Caracanomnos created this staff from the bones of his own father, who was himself a powerful sorcerer. Over the years, the staff has gained a reputation for its destructive power, having been the doom of several Milenian heroes who sought to defeat Caracanomnos.\n\nThe staff is made of fused bones and topped by a leering skull. The eye sockets of the skull are filled with obsidian. The staff is only usable by wizards. It may be wielded as a staff +2. Additionally, it may be used to duplicate the following magical spell effects:\n• Curse: Black beams from skull’s eyes, range, two charges.\n• Darkness: One charge, radius 10 yards.\n• Magic missile: Four missiles per round, one charge.",
+          "title": "of Caracanomnos"
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume IV",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-4:catstaff": {
+      "sections": [
+        {
+          "page": 1274,
+          "text": "XP Value: 6,000\nGP Value: 13,000\nDRAGON Magazine 99\n\nThis item is a black, 7-foot-long staff of stout wood, topped with a sculpted knob resembling a cat’s head. When carried or strapped to one’s person, it imparts abilities related to silent movement and concealment. The bearer of a catstaff is able to perform the following thief-based skills.",
+          "title": "Catstaff"
+        },
+        {
+          "page": 1274,
+          "table": {
+            "headers": [
+              "Skill",
+              "Percentage Change for Success"
+            ],
+            "rows": [
+              [
+                "Climb walls",
+                "98%"
+              ],
+              [
+                "Move silently",
+                "70%"
+              ],
+              [
+                "Hide in shadows",
+                "94%"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 1274,
+          "text": "The user can also see with infravison to a 60-foot range, and cast shadow six times per day. This shadow is a 10-foot-radius globe of semidarkness centered on the staff; the gloom does not block infravision, and is negated by a light source within its confines. It can be dispelled by magical (not normal) light that touches its periphery. Unless dispelled or canceled by the desire of the staff holder it remains in effect for 1d4 turns. The shadow does not allow normal vision into or through its area of effect, and as such serves as a defense against visual attacks (gaze weapons, hypnotic and dazzling effects, and the like).\n\nThe catstaff is a magical weapon and can be used in combat as a normal quarterstaff would be; however, it has no bonuses to attack or damage. It can be employed as a weapon while any or all of its magical properties are being used. The staff never makes any noise while tapping, scraping, striking, or otherwise contacting solid objects. Many of these staves contain secret compartments for the carrying of small items such as thieves’ tools, spell components, magical tokens, and the like. If broken in two, all magical properties are lost."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume IV",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-4:catstaff-ii": {
+      "sections": [
+        {
+          "page": 1274,
+          "text": "XP Value: 6,000\nGP Value: 13,000\nThe Magister\n\nThis item is a black, 7-foot-long staff of stout wood topped with a sculpted knob resembling a cat’s head. When carried or strapped to one’s person, it gives the user the abilities of silent movement and concealment. The bearer of a catstaff is able to climb walls (if both hands are free) and move silently as a 9th-level thief, hide in shadows with a 94% chance of success, see with infravision to a 60-foot range, and cast shadow six times a day. The shadow is a globe of semidarkness, 10-foot-radius, centered on the staff; its gloom does not block infravision, and is negated by a light source within its confines. It can be dispelled by magical (but not normal) light that touches its periphery, and unless dispelled or canceled by the desire of the staff holder, it remains in effect for 1d4+1 turns. The shadow does not allow normal vision into or through its area of effect, and serves as a defense against visual attacks (gaze weapons, hypnotic and dazzling effects, and the like).\n\nThe catstaff is a magical weapon and can be used in combat as a normal quarterstaff, although it gives no bonuses to attack or damage rolls. It can be employed as a weapon while any or all of its magical properties are being used. The staff never makes any noise while itself tapping, scraping, striking, or otherwise contacting any solid object. Many such staves contain secret compartments for carrying small items such as thieves’ tools, spell components, magical tokens, and the like. If it is broken, the staff’s magical properties are all lost.",
+          "title": "Catstaff II"
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume IV",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-4:wand-of-death": {
+      "sections": [
+        {
+          "page": 1478,
+          "text": "XP Value: 20,000\nGP Value: 100,000\nEldritch Wizardry\n\nOrcus holds the wand of death (also known as Orcus’s wand) that is a rod of obsidian topped with a skull. This instrument causes death (or annihilation) to any creature, save those of like status (other fiends, godlings, and similar creatures), merely by touching their flesh."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume IV",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-4:wand-of-defoliation": {
+      "sections": [
+        {
+          "page": 1478,
+          "text": "XP Value: 1,000\nGP Value: 6,000\nUnearthed Arcana\n\nThis wand is never constructed of any sort of wood; instead, ivory or bone is typically the major component. It has the following functions:\n• When one charge is expended, all chlorophyll in a 30-foot radius from the wand is destroyed. Thus, leaves turn to autumnal colors and drop off, grass becomes brown and dry, and so forth.\n• When two charges are expended, all normal plant life within the 30-foot radius area of effect withers and dies. Sentient plant creatures and other unnatural sorts of plants will not necessarily be killed, but they will each suffer 1d6 points of damage. If so desired, the possessor of the wand can direct the force of this power into a cone-shaped area of 30-foot length, widening to 10-foot diameter at the farthest point from the wand. Effects are the same as for the spherical area of effect, except that sentient and abnormal plant life within the cone suffer 6d6 points of damage instead of only 1d6. Any plant-creature or other abnormal plant that lies partially within the conical area of effect is entitled to a saving throw vs. wand and if successful takes only ½ damage (3d6)."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume IV",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-4:wand-of-earth-and-stone": {
+      "sections": [
+        {
+          "page": 1479,
+          "table": {
+            "headers": [
+              "XP Value",
+              "GP Value"
+            ],
+            "rows": [
+              [
+                "Normal: 2,000",
+                "10,000"
+              ],
+              [
+                "Powerful: 3,000",
+                "15,000"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 1479,
+          "text": "Dungeon Master Guide\n\nA wand of this sort is typically short and tipped with some form of mineral. It is imbued with the following powers:"
+        },
+        {
+          "page": 1479,
+          "table": {
+            "rows": [
+              [
+                "Dig",
+                "½ charge per use"
+              ],
+              [
+                "Passwall",
+                "1 charge per use"
+              ],
+              [
+                "Move earth",
+                "2 charges per use"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 1479,
+          "text": "In addition, 50% of these wands have the following powers:"
+        },
+        {
+          "page": 1479,
+          "table": {
+            "rows": [
+              [
+                "Transmute mud to rock",
+                "1 charge per use"
+              ],
+              [
+                "Transmute rock to mud",
+                "1 charge per use"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume IV",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-4:wand-of-enemy-detection": {
+      "sections": [
+        {
+          "page": 1480,
+          "text": "XP Value: 2,000\nGP Value: 10,000\nDungeon Master Guide\n\nThis wand pulses in the wielder’s hand and points in the direction of any creatures hostile to the bearer of the device. The creatures can be invisible, ethereal, astral, out of phase, hidden, disguised, or in plain sight. Detection range is a 60-foot sphere. The function requires one charge to operate for one turn. The wand can be recharged."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume IV",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-4:wand-of-fear": {
+      "sections": [
+        {
+          "page": 1480,
+          "text": "XP Value: 3,000\nGP Value: 15,000\nDungeon Master Guide\n\nWhen a fear wand is activated, a pale amber ray springs from the tip of the wand in a cone 60 feet long by 20 feet in base diameter that flashes on and instantly disappears. Each creature touched by the ray must roll a successful saving throw vs. wand or react as per a fear spell (1st-level priest spell, remove fear reversal). In other words, creatures affected by the wand turn and move at fastest possible speed away from the wielder for six rounds. Each use costs one charge. It can operate just once per round. The wand can be recharged."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume IV",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-4:wand-of-feathers": {
+      "sections": [
+        {
+          "page": 1480,
+          "text": "XP Value: 3,000\nGP Value: 15,000\nPolyhedron Newszine 82\n\nThese wands are approximately 18 inches long, made of rune-carved wood, and tipped with a small clump of multicolored feathers, making them look much like feather dusters. A wand of feathers casts four different spells and usually has with 10d10 charges.\n• Gust of wind, two charges.\n• Tasha’s uncontrollable hideous laughter, one charge.\n• Unseen Servant, one charge (lasts two hours).\n• Cantrip, one charge.\n\nAll spells are cast as if the wielder were a 6th-level wizard."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume IV",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-4:wand-of-fireballs": {
+      "sections": [
+        {
+          "page": 1481,
+          "text": "XP Value: 2,000\nGP Value: 16,000\nUnearthed Arcana\n\nThis wand simply enables the wielder to cast a fireball spell as if he or she were a wizard of 6th level. Damage is 6d6 points, with saving throws applicable for half damage. The wand can be recharged by any wizard of at least 8th level."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume IV",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-4:wand-of-fireballs-ii": {
+      "sections": [
+        {
+          "page": 1481,
+          "text": "XP Value: 2,000\nGP Value: 16,000\nDungeons & Dragons Rules Cyclopedia\n\nThis wand creates a fireball effect (as if using the wizard spell) up to 240 feet away. All victims take 6d6 points of fire damage, but they may make a saving throw vs. wand for half damage. The wand cannot be recharged."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume IV",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-4:wand-of-flame-extinguishing": {
+      "sections": [
+        {
+          "page": 1481,
+          "text": "XP Value: 1,500\nGP Value: 10,000\nDungeon Master Guide\n\nThis sort of wand has three separate functions:\n• Nonmagical fires of normal size can be extinguished without using any charges. Normal size includes anything up to the size of a bonfire or a fire in a regular fireplace—equal to four to six billets of wood burning hotly.\n• To extinguish large nonmagical fires, flaming oil in quantity equal to a gallon or more, the fire produced by a fiend, a flame tongue sword, or a burning hands spell, one charge is expended from the wand. Continual magical flames, such as those of a sword or a creature able to ignite, will be extinguished for six rounds and will flare up again after that time.\n• When applied to large magical fires such as"
+        },
+        {
+          "page": 1482,
+          "text": "from fireball, flame strike, or wall of fire spells, two charges are expended from the wand as the flames are extinguished. If the device is used upon a creature composed of flame (a fire elemental, for instance), a successful attack roll inflicts 6d6 points of damage upon the creature."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume IV",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-4:wand-of-fog": {
+      "sections": [
+        {
+          "page": 1482,
+          "text": "XP Value: 1,750\nGP Value: 8,000\nDungeon Magazine 14\n\nWhen activated, this wand creates 1,000 cubic feet of fog per round for 1d6+6 rounds, like the 1st-level illusion spell wall of fog. Such usage drains the wand of one charge. The initial 10′×10′×10′ fog cube can be centered on any area within 60′ of the wand user and within his or her range of vision. On subsequent rounds, additional cubes of fog can be created in adjacent 10′×10′×10′ areas as willed by the wand user. Each fog cube persists for one turn after its creation. The wand is usable by all classes and may be recharged by illusionists of 12th or higher level."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume IV",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-4:wand-of-fog-control": {
+      "sections": [
+        {
+          "page": 1482,
+          "text": "XP Value: 4,000\nGP Value: 20,000\nPolyhedron Newszine 79\n\nUsually made of hardwood, a wand of fog control looks like a discarded twig. Appearances are deceiving, however, as this is a powerful magical item. When a charge is expended, the wand creates a bank of fog that encompassed 60,000 cubic feet. The fog obscures normal sight and infravision beyond four feet. A second charge allows the wielder to shape the cloud. Another charge creates a path through the fog that is 6 feet high by 6 feet wide and follows a course dictated by the wielder. The duration of the fog is 10 minutes unless the wielder expends another charge to remove the fog earlier. Wands of fog control are found with 1d100 charges."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume IV",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-4:wand-of-freshness": {
+      "sections": [
+        {
+          "page": 1482,
+          "text": "XP Value: 1,500\nGP Value: 7,500\nPolyhedron Newszine 79\n\nThese wands are always a bright color and are usually decorated with etchings of flowers. By expending a charge, the wielder is able to turn rancid, spoiled food into fresh, delicious fare. A single charge will cover one cubic foot of food. Wands of freshness are found with 1d100 charges and can easily be recharged."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume IV",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-4:wand-of-ice-storms": {
+      "sections": [
+        {
+          "page": 1483,
+          "text": "XP Value: 2,500\nGP Value: 20,000\nUnearthed Arcana\n\nThis device enables the wielder to cause an ice storm just as if he or she were a wizard of 7th level. Either damaging hail or sleet and slippery conditions are possible (see the ice storm spell explanation). The wand can be recharged by a wizard of 9th level."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume IV",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-4:wand-of-illusion": {
+      "sections": [
+        {
+          "page": 1484,
+          "text": "XP Value: 3,000\nGP Value: 20,000\nDungeon Master Guide\n\nThis wand creates audible and visual illusions (audible glamer, phantasmal force). The wand emits an invisible ray, with a 140-foot maximum range. The effect has an initiative modifier of +3. The wand wielder must concentrate on the illusion in order to maintain it—the user may move normally but can’t engage in combat during this time. Each portion costs one charge to effect and one per round to continue. The wand may be recharged."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume IV",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-4:iron-wand": {
+      "sections": [
+        {
+          "page": 1484,
+          "text": "XP Value: 19,000\nGP Value: 95,000\nGods, Demigods, & Heroes\n\nThis device makes all invisible things appear if within 30 yards of it. It can make objects disappear as disappearing dust, it acts as a staff of striking, and will grow to any length and become roughened for easy climbing."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume IV",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-4:wand-of-light": {
+      "sections": [
+        {
+          "page": 1485,
+          "text": "XP Value: 50\nGP Value: 250\nNeedle\n\nThis odd and flexible wand is made of an unknown substance. If struck against any hard object, it glows to 30-foot radius for one turn, then goes dark. It can be used as often as desired and has no charges."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume IV",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-4:wand-of-lightening": {
+      "sections": [
+        {
+          "page": 1485,
+          "text": "XP Value: 1,000\nGP Value: 7,500\nDragon Magazine 35\n\nThis wand, whether directed at an opponent or oneself, will cause the operator to gradually become weightless. Once the wand is activated it cannot be stopped until the process is complete (5 rounds). Treat as gaseous form to see if the victim is blown by air currents, although the victim will obviously not be able to pass through cracks or holes."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume IV",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-4:wand-of-lightning-bolts-ii": {
+      "sections": [
+        {
+          "page": 1485,
+          "text": "XP Value: 2,000\nGP Value: 16,000\nDungeons & Dragons Rules Cyclopedia\n\nThis creates a lightning bolt (as if using the wizard spell), starting up to 240 feet away and 60 feet long from that point. The victims take 6d6 points of electrical damage, but they may make a saving throw vs. wand for half damage."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume IV",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-4:lightwand": {
+      "sections": [
+        {
+          "page": 1485,
+          "table": {
+            "headers": [
+              "XP Value",
+              "GP Value"
+            ],
+            "rows": [
+              [
+                "Ring: 200",
+                "2,000"
+              ],
+              [
+                "Wand: 30",
+                "300"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 1485,
+          "text": "Polyhedron Magazine 26\n\nA lightwand produces soft light to a 30-foot radius when struck against a hard object. This effect lasts for one turn per strike. The wand can be used as often as desired, and uses no charges. A lightwand can also be fitted with a special ring, about 2 inches across. The ring focuses and amplifies the light, creating a damaging beam when the ring is slid along the wand. The maximum rate of fire is two shots per turn. The ray has a range of 120 feet and can inflict 2d8 points of damage to a target creature with a successful attack roll. Any target is treated as AC 10, modified only for magic and Dexterity bonuses. The victim may make a saving throw vs. wand for one-half damage. There are no class restrictions, but weapon proficiency applies. Fog or other obscurement cuts the range to 10 feet or less. The ring uses one charge per shot (whether hit or miss), and has 20 charges when new."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume IV",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-4:mace-wand-of-lightning": {
+      "sections": [
+        {
+          "page": 1486,
+          "text": "XP Value: 4,000\nGP Value: 40,000\nEgg of the Phoenix\n\nThis is a special combination weapon, it acts as a mace +2 and as a wand of lightning. The wand (handle) can be recharged. Once the wand uses its last charge, the weapon loses its magical abilities."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume IV",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-4:wand-of-magic-missiles": {
+      "sections": [
+        {
+          "page": 1487,
+          "text": "XP Value: 4,000\nGP Value: 35,000\nDungeon Master Guide\n\nThis wand discharges magic missiles similar to those of the 1st-level wizard spell of the same name. The missile causes 1d4+1 points of damage. It always hits its target when the wand is wielded by a wizard; otherwise an attack roll is required. The wand has an initiative modifier of +3, and each missile costs one charge. A maximum of two may be expended in one round. The wand may be recharged."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume IV",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-4:wand-of-negation": {
+      "sections": [
+        {
+          "page": 1488,
+          "text": "XP Value: 3,500\nGP Value: 15,000\nDungeon Master Guide\n\nThis device negates the spell or magical functions of rods, staves, wands, and other magical items. The individual with the negation wand points the device, and a pale-gray beam shoots forth to touch the target device or individual. This totally negates any wand function, and makes any other spell or magical function from a device 75% likely to be negated, regardless of the level or power of the spell. The wand can function once per round, and each negation drains one charge. The wand cannot be recharged."
         }
       ],
       "incomplete": false,

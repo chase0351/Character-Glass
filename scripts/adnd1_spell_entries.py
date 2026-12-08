@@ -1,6 +1,7 @@
 """Text-only spell passages from the local first-edition rulebooks."""
 
 from collections import defaultdict
+from itertools import zip_longest
 from pathlib import Path
 import re
 import unicodedata
@@ -328,6 +329,28 @@ def _body_sections(book_id, doc, record, offset, context):
 def extract(book_id, doc, record, offset, context):
     sections = _body_sections(book_id, doc, record, offset, context)
     note = None
+    if book_id == "adnd1-phb-spells" and record["type"] == "Cleric":
+        if record["name"] == "Control Weather":
+            # The three lists are laid out independently on the printed page.
+            clouds = ("CLEAR WEATHER", "Very clear", "Light clouds or hazy", "PARTLY CLOUDY WEATHER",
+                      "Clear weather", "Cloudy", "Mist/Light rain/small hail", "Sleet/Light snow", "CLOUDY WEATHER",
+                      "Partly cloudy", "Deep clouds", "Fog", "Heavy rain/Large hail", "Driving sleet/Heavy snow")
+            temperature = ("HOT WEATHER", "Warm weather", "Sweltering heat", "WARM WEATHER", "Hot weather",
+                           "Cool weather", "COOL WEATHER", "Warm weather", "Cold weather", "COLD WEATHER",
+                           "Cool weather", "Arctic cold")
+            wind = ("CALM", "Dead calm", "Light breeze", "LIGHT WIND", "Calm", "Strong wind", "STRONG WIND",
+                    "Light wind", "Gale", "GALE", "Strong wind", "Storm", "STORM", "Gale", "Hurricane-Typhoon")
+            for section in sections:
+                table = section.get("table", {})
+                if table.get("rows", [[]])[0][:1] == ["CLEAR WEATHER"]:
+                    table["rows"] = [list(row) for row in zip_longest(clouds, temperature, wind, fillvalue="")]
+        elif record["name"] == "Speak With Dead":
+            for section, following in zip(sections, sections[1:]):
+                text = section.get("text", "")
+                headers = following.get("table", {}).get("headers", [])
+                if text.endswith("\n\nMaximum") and headers[1:2] == ["Length of Time Dead"]:
+                    section["text"] = text.removesuffix("\n\nMaximum")
+                    headers[1] = "Maximum Length of Time Dead"
     if book_id == "adnd1-phb-spells" and record["name"] == "Holy (Unholy) Word":
         for section in sections:
             table = section.get("table", {})

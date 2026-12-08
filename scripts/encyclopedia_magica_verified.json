@@ -1,0 +1,1490 @@
+{
+  "adnd2-encyclopedia-magica-1": [
+    {
+      "key": "abacus-of-calculation",
+      "name": "Abacus of Calculation",
+      "page": 25,
+      "sections": [
+        {
+          "page": 25,
+          "text": "XP Value: 1,200\nGP Value: 12,000\nDragon Magazine 73\n\nThis device is a simple wooden frame, about 8 by 10 inches. Several heavy wires are strung across the frame, parallel to one another. On each wire are 10 wooden balls. When mathematical formulas involving numbers (adding, subtracting, multiplying, dividing and simple operations) are spoken near the object, the balls shift about and the answer is spoken aloud by a disembodied voice."
+        }
+      ],
+      "type": "miscellaneous"
+    },
+    {
+      "key": "p26-c1-y27131",
+      "name": "Air Spores",
+      "page": 26,
+      "sections": [
+        {
+          "page": 26,
+          "text": "XP Value: 500\nGP Value: 2,500\nTome of Magic\n\nRumors indicate that the famed wizard Mordom created these odd, pollen spores. Only a few wizards know how to make them today. Air spores that still exist are usually sequestered as specimens of study in the labs of powerful wizards.\n\nWhen air spores are ingested by a creature, the spores work their way into the creature's lungs. There they grow, reproduce, and die. While living out their lives, they create oxygen that the host body can use to breathe when deprived of oxygen from the environment. The spores can live for 2d4 days.\n\nIn a normal environment, the spores hinder the character's normal respiration, causing all Constitution checks to be made with a −4 penalty. Fortunately, 12 hours of breathing in a normal environment for each day the spores were used will clear the lungs of the colony."
+        }
+      ],
+      "type": "miscellaneous"
+    },
+    {
+      "key": "p26-c1-y51330",
+      "name": "Chandrasakar's Air Spores",
+      "page": 26,
+      "sections": [
+        {
+          "page": 26,
+          "text": "XP Value: 1,000\nGP Value: 5,000\n1992 Fantasy Collector Card 394\n\nIt is rumored that Chandrasakar saved a crew of Reigar with these special air spores. The story goes that he was deep in wildspace, in a stolen elven flitter, when he encountered a Reigar ship whose air envelope had been exhausted. Chandrasakar had ingested some stolen, space-borne air spores and no longer required an oxygen envelope to sustain him. While attempting mouth-to-mouth resuscitation on a Reigar, it soon became clear that the air spores were transmittable, which saved the entire Reigar crew."
+        }
+      ],
+      "type": "miscellaneous"
+    },
+    {
+      "key": "p26-c2-y36227",
+      "name": "Al-Azid's Ghostly Palace",
+      "page": 26,
+      "sections": [
+        {
+          "page": 26,
+          "text": "XP Value: 4,000\nGP Value: 40,000\nSecrets of the Lamp\n\nThis huge palace of fine white marble and slender minarets is magically linked to the Ethereal Plane. It can be called into existence from that plane by the owner of the magical key to the palace's front gate. The owner of the key can summon the ghostly palace whenever needed, though it is only visible at night, when its walls shine in the darkness. By day the palace is invisible from the outside, though once inside, visitors can see its features easily.\n\nThe chambers within are well appointed, and gentle fountains play. Invisible musicians strum soothing tunes, and unseen servants take care of whatever cleaning, cooking, and menial chores the owner demands with a clap of the hands.\n\nAl-Azid's ghostly palace is also subject to a curse, cast by Al-Azid to prevent others from enjoying his mansion after his death. Whoever bears the key that opens its doors is perpetually haunted by an invisible stalker."
+        }
+      ],
+      "type": "miscellaneous"
+    },
+    {
+      "key": "p27-c2-y3551",
+      "name": "Amulet Against Crystal Balls & ESP",
+      "page": 27,
+      "sections": [
+        {
+          "page": 27,
+          "text": "XP Value: 4,000\nGP Value: 15,000\nDungeons & Dragons Expert Rules Set\n\nThe wearer of this item is automatically protected from being spied on by someone using a crystal ball or any type of ESP."
+        }
+      ],
+      "type": "miscellaneous"
+    },
+    {
+      "key": "p27-c2-y11515",
+      "name": "Amulet Against Disease",
+      "page": 27,
+      "sections": [
+        {
+          "page": 27,
+          "text": "XP Value: 350\nGP Value: 1,000\nThe Glory of Rome\n\nThis Roman magical item is an amulet inscribed to various gods and spirits of healing. It functions as a periapt of health (total protection vs. disease), but only against one specific form of disease or illness."
+        }
+      ],
+      "type": "miscellaneous"
+    },
+    {
+      "key": "p28-c1-y3562",
+      "name": "Amulet of Arachnid Control",
+      "page": 28,
+      "sections": [
+        {
+          "page": 28,
+          "text": "XP Value: 2,000\nGP Value: 8,000\nWar Captain's Companion\n\nThis amulet can control one giant or 1d10 normal arachnids of any type. This includes beings who have magically assumed arachnid form in whole or in part. Arachnids are allowed a saving throw if they have an Intelligence of three or better. Unlike the ring of arachnid control, all neogi (even the Great Old Masters) must make a saving throw vs. spell at a -2 penalty in order to avoid being magically compelled to obey the command of the amulet's wearer. (If successful, the neogi can choose whether or not to obey.)"
+        }
+      ],
+      "type": "miscellaneous"
+    },
+    {
+      "key": "p28-c1-y21802",
+      "name": "Amulet of the Beast",
+      "page": 28,
+      "sections": [
+        {
+          "page": 28,
+          "table": {
+            "headers": [
+              "XP Value",
+              "GP Value"
+            ],
+            "rows": [
+              [
+                "Ivory: —",
+                "3,500"
+              ],
+              [
+                "Silver: —",
+                "5,000"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 28,
+          "text": "RAVENLOFT* Campaign Set\n\nTwo versions of the amulet exist—one is made of silver, the other of ivory. Both show the image of a wild, wolfish beast bonded in chains. Each amulet is round, and has a small hole at the top for threading a cord or chain.\n\nThe silver amulet functions only when worn by a lycanthrope. As long as the creature carries the amulet somewhere on his or her person, lycanthropy is suppressed. Even a true lycanthrope cannot change shape while holding the silver amulet. No magical force prevents its removal, but the owner may protect it by other means.\n\nThe ivory amulet, when touched to a character, gives its victim the symptoms of lycanthropy. (It does not affect creatures who are already lycanthropes.) Most ivory amulets produce \"werewolves,\" but a given amulet could mimic any form of the disease. The amulet is magically attached to its owner until a remove curse spell is cast. Even then, the victim must save vs. spell successfully to be free of the amulet. Not every victim wants such freedom, however. When the amulet is gone, so are the symptoms of lycanthropy."
+        }
+      ],
+      "type": "miscellaneous"
+    },
+    {
+      "key": "p28-c1-y56098",
+      "name": "Amulet of the Cairn Hills",
+      "page": 28,
+      "sections": [
+        {
+          "page": 28,
+          "text": "XP Value: 2,000\nGP Value: 18,000\nGreyhawk* Adventures\n\nOriginally created to protect the common folk from the spirits that haunt these hills, this amulet has become a favorite among grave robbers. It allows a saving throw vs. spell to avoid any special attacks from undead (aging, energy drain, fear, disease, Strength drain). Physical attacks and spells cast by undead are unaffected. A successful saving throw against an undead attack uses one charge, except the following: a two-level energy drain uses two charges, and aging uses one charge per 10 years of aging. The amulet has 2d10 charges and is not rechargeable."
+        }
+      ],
+      "type": "miscellaneous"
+    },
+    {
+      "key": "p29-c1-y13750",
+      "name": "Amulet of Caterpillar Control",
+      "page": 29,
+      "sections": [
+        {
+          "page": 29,
+          "text": "XP Value: 5\nGP Value: 25\nDragon Magazine 30\n\nThe amulet of caterpillar control allows the wearer to control the actions of 4 to 24 garden caterpillars."
+        }
+      ],
+      "type": "miscellaneous"
+    },
+    {
+      "key": "p29-c1-y21694",
+      "name": "Amulet of Charm Resistance",
+      "page": 29,
+      "sections": [
+        {
+          "page": 29,
+          "table": {
+            "headers": [
+              "XP Value",
+              "GP Value"
+            ],
+            "rows": [
+              [
+                "+3: 1,500",
+                "8,000"
+              ],
+              [
+                "+4: 2,000",
+                "10,000"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 29,
+          "text": "Top Ballista\n\nThese small amulets of brass or bronze allow the wearer to save against all charm effects (charm person spells, the charm song of a harpy, the charm of a vampire) with a +4 bonus,"
+        }
+      ],
+      "type": "miscellaneous"
+    },
+    {
+      "key": "p29-c1-y33163",
+      "name": "Amulet of Charming",
+      "page": 29,
+      "sections": [
+        {
+          "page": 29,
+          "text": "XP Value: 2,500\nGP Value: 12,500\nPolyhedron Newszine 50\n\nAnyone viewing the amulet is favorably disposed to the wearer (saving throw vs. spell negates the effect). Furthermore, the wearer's Charisma and comeliness are raised 3 points."
+        }
+      ],
+      "type": "miscellaneous"
+    },
+    {
+      "key": "p29-c1-y42353",
+      "name": "Amulet of Cheetah Speed",
+      "page": 29,
+      "sections": [
+        {
+          "page": 29,
+          "text": "XP Value: 1,000\nGP Value: 4,000\nDungeon Magazine 15\n\nThis is an ordinary silver amulet engraved with the silhouette of a long-legged cat on one side. The movement rate of anyone wearing this amulet increases by 2. Once per day, the wearer can run at the speed of a cheetah (MV 45 for three rounds). This amulet works only for lightly encumbered characters wearing nonbulky or no armor."
+        }
+      ],
+      "type": "miscellaneous"
+    },
+    {
+      "key": "p29-c1-y56033",
+      "name": "Amulet of Communication",
+      "page": 29,
+      "sections": [
+        {
+          "page": 29,
+          "text": "XP Value: 1,000\nGP Value: 5,000\nKara-Tur\n\nThis amulet allows a person to communicate clearly with anyone who understands another dialect of the same parent tongue. The maker of the amulet must know the parent tongue at the time the amulet is constructed. These amulets are much favored by foreign merchants and are commonly found at the gatherings of the Issacortae chieftains each year. Bearers of these amulets are often recognized as special messengers."
+        }
+      ],
+      "type": "miscellaneous"
+    },
+    {
+      "key": "p29-c2-y11425",
+      "name": "Amulet of Dragon Warding",
+      "page": 29,
+      "sections": [
+        {
+          "page": 29,
+          "text": "XP Value: 8,000\nGP Value: 47,500\nDragon Mountain* Campaign Set\n\nThe amulet of dragon warding has the following powers: it acts as bracers, AC 0 and as a ring of spell turning. The amulet glows with a pure gold light. Any character touching it knows all of its powers,"
+        }
+      ],
+      "type": "miscellaneous"
+    }
+  ],
+  "adnd2-encyclopedia-magica-2": [
+    {
+      "endPage": 419,
+      "key": "p419-c1-y26434",
+      "name": "Dust of Disappearance",
+      "page": 419,
+      "sections": [
+        {
+          "page": 419,
+          "text": "of Disappearance XP Value: 1,000 GP Value: 5,000 DUNGEON MASTER Guide, 1st Edition This dust looks just like dust of appearance, and it is typically stored in the same manner and quantity. All things touched by it reflect and bend light of all sorts (infrared and ultraviolet included), becoming invisible. Normal sight is useless when trying to locate dusted creatures or objects—they can't even be detected by magical means, let alone anything else. Even detect invisi-bility spells don't work. Dust of appearance, however, does reveal people and objects made invisible by dust of disappearance.\n\nInvisibility bestowed by the dust lasts for 2d10 turns (1d10+10 if sprinkled carefully upon an object). Attacking while invisible is possible, always by surprise if the opponent fails to note the invisible thing and always at an Armor Class 4 bet-ter than normal (while invisibility lasts). Unlike the invisibility spell, dust of disappearance remains effective even after an attack is made."
+        }
+      ],
+      "type": "miscellaneous"
+    },
+    {
+      "endPage": 419,
+      "key": "p419-c1-y52690",
+      "name": "Dust of Dryness",
+      "page": 419,
+      "sections": [
+        {
+          "page": 419,
+          "text": "of Dryness XP Value: 250 GP Value: 750 DUNGEON MASTER Guide, 1st Edition This special dust has many uses. If a pinch is cast into a cubic yard of water, the liquid is instantly transformed to nothingness, and the dust pinch becomes a marble-sized pellet, floating or resting where it was cast. If the pellet is hurled down, it breaks and releases the same volume of water."
+        },
+        {
+          "page": 419,
+          "text": "When the dust is sprinkled over an area (such as with a wave of the arm), it negates & precipitation or cloudburst spell, or else dries up as much as 15 cubic feet of water. The dust affects only water (whether fresh, salt, brackish, or alkaline), not other liquids.\n\nIf the dust is employed against a water elemental or similar creature, the creature must save vs. spell or be destroyed. A successful save still inflicts 5d6 points of damage upon the water creature.\n\nA pouch of this dust contains 1d6+4 pinches."
+        }
+      ],
+      "type": "miscellaneous"
+    },
+    {
+      "endPage": 420,
+      "key": "p420-c2-y3763",
+      "name": "Dust, Fodder",
+      "page": 420,
+      "sections": [
+        {
+          "page": 420,
+          "text": "Fodder XP Value: 200/pinch GP Value: 600/pinch DRAGON Magazine 178 This is the solution to many logistical problems. A single pinch of this magical dust added to a gallon of water balloons out into a heap of veg-etable fodder sufficient to feed 30 horses or the equivalent for a day. It usually comes in a small, flat box of 3d4+1 pinches. A single dry pinch, if consumed inadvertently, expands to kill the imbiber in gruesome fashion—save vs. death magic at+1 or die."
+        }
+      ],
+      "type": "miscellaneous"
+    },
+    {
+      "endPage": 421,
+      "key": "p420-c2-y57379",
+      "name": "Dust of Illusion",
+      "page": 420,
+      "sections": [
+        {
+          "page": 420,
+          "text": "of Illusion XP Value: 500 GP Value: 1,500 DUNGEON MASTER Guide, 1st Edition This unremarkable powder resembles chalk dust or powdered graphite—unless one stares at it."
+        },
+        {
+          "page": 421,
+          "text": "Stare at it and the dust changes color and form. Put a pinch of dust of illusion on a creature and the creature appears to become any other creature of similar shape, with a size variance of 50% (plus or minus) from the actual size of the effected creature. An unwilling recipient is allowed a sav-ing throw vs. spell to escape the effect. Thus, a halfling could appear as a human of small stature, a human as an ogre, a pegasus as a mule, etc.\n\nThe individual who sprinkles the magical dust must envision the illusion desired as the powder is shaken over the affected subject. The illusion-ary power lasts for 1d6+6 hours unless otherwise dispelled. A typical pouch of this dust contains 1d10+10 pinches of the substance."
+        }
+      ],
+      "type": "miscellaneous"
+    },
+    {
+      "endPage": 421,
+      "key": "p421-c2-y12770",
+      "name": "Dust of Mind Dulling",
+      "page": 421,
+      "sections": [
+        {
+          "page": 421,
+          "text": "of Mind Dulling XP Value: 1,000 GP Value: 3,000 Tome of Magic This dust appears to be harmless, but it is the bane of Spellcasters. One pinch of the dust can be flung up to 30 feet from the user and scatters to fill a sphere with a 5-foot radius.\n\nAll Spellcasters within the area must make a saving throw vs. spell or find their minds dulled and their wits slowed. All casting times less than one round are increased by two as the wizards hesitate, trying to remember the procedures. Spells that normally require one round to cast now require one full round plus a casting time of 5 on the following round; spells which normally have a casting time of two rounds or longer now require 50% more time to cast. The dust persists in the area for one turn unless somehow removed (a gust of wind spell would be helpful). Those Spellcasters affected by the dust are impaired for 1d4+1 turns after that."
+        }
+      ],
+      "type": "miscellaneous"
+    },
+    {
+      "endPage": 422,
+      "key": "p422-c1-y23493",
+      "name": "Dust, Rust",
+      "page": 422,
+      "sections": [
+        {
+          "page": 422,
+          "text": "Rust XP Value: 1,000 GP Value: 5,000 DRAGON Magazine 86 Rust dust looks like a fine metallic powder simi-lar to dust of appearance or other magical dust. It is usually contained in small silk pouches for dis-persal by hand or spread by blowing the dust through a hollow bone tube. If it is shaken out by hand, one pouch will cover a 10-foot, radial area; dust blown from a tube will create a cone 20 feet long, 1 foot wide at the start and 15 feet wide at the end. Usually, idle containers of either sort may be found at one time.\n\nAny nonprecious, metallic materials within the area of effect of rust dust rust (or otherwise deteriorate) and fall into useless scrap one round after contact. Precious metals (gold, platinum, and silver, for instance) are not affected. Objects of iron, copper, bronze, tin, and similar metals or alloys (including mithral and adamantite) are affected automatically if the metal of the item is nonmagical.\n\nMagic items (swords, armor, shields, rings of protection, and similar items) must save as if struck by a rust monster, gaining a 10% chance to withstand the dust for every \"plus\" of enchant-ment; thus, a sword +4 has a 40% chance of not corroding. Magical items or objects without a \"plus\" rating (such as an iron flask, iron golem, or ring of spell storing), have a 10% chance to save against the dust. All such saving throws must be rerolled every time a new dose of rust dust is encountered."
+        }
+      ],
+      "type": "miscellaneous"
+    },
+    {
+      "endPage": 422,
+      "key": "p422-c2-y4034",
+      "name": "Dust, Sleep",
+      "page": 422,
+      "sections": [
+        {
+          "page": 422,
+          "text": "Sleep XP Value: 400 GP Value: 800 Dragon Dawn Sleep dust is created with the aid of pixie-cast sleep spells. Its physical components consist of exceptionally rare ingredients—the dusty coating of pixie wings and the breath of a hibernating bear, among others. These ingredients, hulderfolk magic, and the unusual sleep spells of the faeriekind give the dust its surprising potency. A sparse handful causes a giant to slumber; a sprin-kle puts a human-sized person to sleep, and a sin-gle pinch is sufficient to bespell kender and other diminutive humanoids. Even elves are not immune to its effects, which are differently achieved from those of an ordinary sleep spell. When sleep dust touches a living target, that person (or animal) falls asleep immediately, into an enchanted slumber lasting 1d4+1 hours. There is no saving throw allowed to resist the effect. The dust is most efficient when sifted upon persons from above, or cast on them from a short distance (a foot or two) away. Sleep dust is light, and easily blows away in a breeze. If it should blow back on the one who cast it, that person is as susceptible to its effects as any other. Once it settles to the ground or other surface, its magical dweomer dis-charges, and it has no more power to cause sleep. If an insufficient portion is cast on the target (as, for example, when just a pinch lands upon a giant), the victim is allowed a saving throw vs. spell to resist the dust's effects. Failure means slumber for 1d3 hours."
+        }
+      ],
+      "type": "miscellaneous"
+    },
+    {
+      "endPage": 422,
+      "key": "p422-c2-y55439",
+      "name": "Dust, Small Bird Repulsion",
+      "page": 422,
+      "sections": [
+        {
+          "page": 422,
+          "text": "Small Bird Repulsion XP Value: 50 GP Value: 250 DRAGON Magazine 30 Probably a pest-control device, the dust of small bird repulsion, sprinkled on an area of up to 20 feet square, prevents any bird smaller than an eagle from landing there for one year."
+        }
+      ],
+      "type": "miscellaneous"
+    },
+    {
+      "endPage": 423,
+      "key": "p423-c1-y21043",
+      "name": "Dust of Sneezing and Choking",
+      "page": 423,
+      "sections": [
+        {
+          "page": 423,
+          "text": "of Sneezing and Choking XP Value:- GP Value: 1,000 DUNGEON MASTER Guide, 1st Edition This fine dust appears to be either dust of appear-ance or disappearance. If spread, however, it causes those within a 20-foot radius to fall into fits of sneezing and coughing. Those who fail a saving throw vs. poison die immediately; those who make the saving throw are disabled, choking for 5d4 rounds."
+        }
+      ],
+      "type": "miscellaneous"
+    },
+    {
+      "endPage": 423,
+      "key": "p423-c2-y3979",
+      "name": "Dust of Trail Dispersion",
+      "page": 423,
+      "sections": [
+        {
+          "page": 423,
+          "text": "of Trail Dispersion XP Value: 200 GP Value: 600 The Complete Thief's Handbook A generous pinch of this magical dust, scattered over the beginning or head of a trail (such as at the bottom of a wall surrounding a house that was burgled, at the point where the thief reached the ground) prevents the trail from being followed by normal sensory methods (rangers, bloodhounds). The dust is usually found in a small box, or pack-ets; one container is usually sufficient for 1d4+4 uses."
+        }
+      ],
+      "type": "miscellaneous"
+    },
+    {
+      "endPage": 420,
+      "key": "p419-c2-y17311",
+      "name": "Dust of Dullness",
+      "page": 419,
+      "sections": [
+        {
+          "page": 419,
+          "text": "of Dullness\n\nXP Value: 250 GP Value: 500\n\nMordenkainen's Fantastic Adventure\n\nThis appears to be normal, silty dust. One large pinch affects one human-sized creature; a handful can affect 1d4+1 human-sized creatures. It may be thrown up to 10 feet, cascading down upon intended targets. When the dust is cast on any liv-ing creature with senses (sight, taste, hearing, touch, smell, and/or a \"sixth sense\" such as psion-ics or magic that provide unusual sensory capabili-ties), roll 1d6, and consult the table below. The number rolled affects all senses with a number equal to or lower than the result. (Example: A roll of 3 would affect sight, taste, and hearing.)"
+        },
+        {
+          "page": 419,
+          "table": {
+            "headers": [
+              "Roll",
+              "Sense"
+            ],
+            "rows": [
+              [
+                "1",
+                "Sight: Vision is blurred for 1d6 hours."
+              ]
+            ]
+          }
+        },
+        {
+          "page": 419,
+          "table": {
+            "rows": [
+              [
+                "1-3",
+                "-3 penalty to attack."
+              ],
+              [
+                "4-8",
+                "-5 penalty to attack and -3 penalty to movement rate; attempts at faster move-ment result in a stumble and fall, for no damage."
+              ],
+              [
+                "9-0",
+                "Blinded"
+              ]
+            ]
+          },
+          "title": "Roll 1d10 to find the severity:"
+        },
+        {
+          "page": 419,
+          "table": {
+            "rows": [
+              [
+                "2",
+                "Taste: The victim loses the sense of taste for 1d6 hours."
+              ],
+              [
+                "3",
+                "Hearing: The victim is deaf for 1d6 turns; a -1 penalty applies to all initiative rolls, and the victim suffers a 50% chance of being surprised in situations where sound (footsteps, howling, etc.) is the pri-mary factor. Unless some nonaural sig-naling method is used, the victim does not react to unseen situations until after a 1d4 initiative delay (or until physically warned by other characters)."
+              ],
+              [
+                "4",
+                "Touch: The victim cannot feel anything for 1d6 turns, including being touched, burned, frozen, etc. A penalty of -3 applies"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 420,
+          "text": "to the movement rate, and any attempt at running results in a stumble and fall (for no damage) within one round. Dexterity is temporarily penalized by -2 points. When holding objects in hand, there is a 30% chance per object of dropping it, checked each turn and whenever an item is used."
+        },
+        {
+          "page": 420,
+          "table": {
+            "rows": [
+              [
+                "5",
+                "Smell: The victim loses all olfactory fac-ulties for 1d6 turns, and cannot smell anything (a boon when investigating garbage heaps)."
+              ],
+              [
+                "6",
+                "Sixth Sense: The victim may not receive, transmit, use, or interpret psychic, magi-cal, or psionic powers for 1d6 turns. All those functions related to dreams, intu-itions, \"hunches,\" extra sensory percep-tions, and/or magical spells or items that would produce, heighten, or elaborate these areas are \"wiped clean\" from the victim's mind. No telepathic or empathic communication is possible. Spells affected are listed below. Magical items that resemble these spells are treated in the same way, and their use is not pos-sible. Spells affected/negated:"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 420,
+          "text": "Priest/Druid: All detect spells, commune -with nature, commune, divination, find traps, find the path, know alignment, locate animals, locate object, locate plants, stone tell, and true seeing.\n\nWizard: All detect spells, clairvoyance, claurau-dience, contact other plane, ESP, identify, legend lore, locate object, mass suggestion, mind blank, nondetection, suggestion, telekinesis, true sight, vision, and wizard eye."
+        }
+      ],
+      "type": "miscellaneous"
+    }
+  ],
+  "adnd2-encyclopedia-magica-3": [
+    {
+      "endPage": 838,
+      "key": "pillow-of-regeneration",
+      "name": "Pillow of Regeneration",
+      "page": 838,
+      "sections": [
+        {
+          "page": 838,
+          "text": "XP Value: 800\nGP Value: 4,000\nPOLYHEDRON Newszine 43\n\nUsually found mixed with bedclothes or on furniture, this magical cushion doubles the rate at which hit points are regained and cuts by half the time needed in rest to regain spells. Time must be spent actually reclining against the cushion.",
+          "title": "Pillow of Regeneration"
+        }
+      ],
+      "type": "miscellaneous"
+    },
+    {
+      "endPage": 838,
+      "key": "pipe-of-heated-wind",
+      "name": "Pipe of Heated Wind",
+      "page": 838,
+      "sections": [
+        {
+          "page": 838,
+          "text": "XP Value:\nGP Value:\nDRAGON Magazine 73\n\nThis pipe looks like a curved metal pipe that is closed at one end. When the command word inscribed on the side is spoken, hot air streams from the open end. It is ordinarily used to dry things, especially hair.",
+          "title": "Pipe of Heated Wind"
+        }
+      ],
+      "type": "miscellaneous"
+    },
+    {
+      "endPage": 838,
+      "key": "pitcher-of-blending",
+      "name": "Pitcher of Blending",
+      "page": 838,
+      "sections": [
+        {
+          "page": 838,
+          "text": "XP Value: 300\nGP Value: 1,500\nDRAGON Magazine 73\n\nThis is a black, covered pitcher or cylinder with one button on it. Objects are placed in the pitcher, the button is pushed one or more times, and the lid is closed; the item then blends, smashes, and breaks up whatever is inside. However, if anything harder than food or similarly soft material is blended, the item probably ceases to function permanently. Chunks of ice are the hardest usable material, and only if they are in a supporting liquid. The number of times the button is pushed determines how long the smashing goes on.",
+          "title": "of Blending"
+        }
+      ],
+      "type": "miscellaneous"
+    },
+    {
+      "endPage": 838,
+      "key": "continuous-water-pitcher",
+      "name": "Continuous Water Pitcher",
+      "page": 838,
+      "sections": [
+        {
+          "page": 838,
+          "text": "XP Value: 600\nGP Value: 1,800\nDRAGON Magazine 73\n\nThis is a half-gallon open glass pitcher. Each day up to five gallons of water can be poured from the pitcher, provided it has not been tightly covered at any time in the preceding 24 hours.",
+          "title": "Continuous Water"
+        }
+      ],
+      "type": "miscellaneous"
+    },
+    {
+      "endPage": 838,
+      "key": "plank",
+      "name": "Plank",
+      "page": 838,
+      "sections": [
+        {
+          "page": 838,
+          "text": "XP Value: 700\nGP Value: 3,500\nWar Captain’s Companion\n\nThis magical item is popular among the piratical and privateering humans throughout the Greyspace crystal sphere. When extended, the plank magically stretches far beyond the gravity plane and atmosphere envelope of the ship. Prisoners destined to “walk the plank” are sent out on it to be sent adrift in wildspace and suffocate.\n\nOn the plank, a step taken is actually the equivalent of four steps, meaning a character taking yard-long strides actually moves 4 yards with every step. This allows the blindfolded plank walker to be set adrift much faster than normal. It also helps alleviate the irritating tendency of prisoners to stand at the brink of disaster overlong. The plank can be extended once an hour.",
+          "title": "Plank"
+        }
+      ],
+      "type": "miscellaneous"
+    },
+    {
+      "endPage": 839,
+      "key": "book-plate",
+      "name": "Book Plate",
+      "page": 839,
+      "sections": [
+        {
+          "page": 839,
+          "text": "XP Value: 750\nGP Value: 3,750\nThe Book of Marvelous Magic\n\nThis item may be found in one of two forms—either as a round paper seal affixed to the inside front cover of a book (magical or otherwise), or as a fine pewter dinner plate, 1-foot in diameter. If found as a paper seal in a book, a command word causes the entire book to turn into a pewter plate, returnable by use of another command word. If found in pewter form, the command turns it into a normal, but blank spell book (with affixed book plate seal), usable by any wizard. The book thus created can hold up to 20 spells, and no more.",
+          "title": "Book"
+        }
+      ],
+      "type": "miscellaneous"
+    },
+    {
+      "endPage": 839,
+      "key": "plate-of-counterfeiting",
+      "name": "Plate of Counterfeiting",
+      "page": 839,
+      "sections": [
+        {
+          "page": 839,
+          "text": "XP Value: 1,200\nGP Value: 6,000\nThe Book of Marvelous Magic\n\nThis fine, pewter dinner plate, on command, causes one gold piece to appear upon it. The gold may bear a perfect replica of a seal of any local or royal mint, or plain and featureless, as commanded by the user. A coin thus created is not magical, but it cannot be differentiated from normally minted coins. However, there is a 1% chance per use that the reigning mintsmith sees a vision of user and plate producing counterfeit coins. The plate functions once per day.",
+          "title": "of Counterfeiting"
+        }
+      ],
+      "type": "miscellaneous"
+    },
+    {
+      "endPage": 839,
+      "key": "dinner-plate",
+      "name": "Dinner Plate",
+      "page": 839,
+      "sections": [
+        {
+          "page": 839,
+          "text": "XP Value: 600\nGP Value: 3,000\nThe Book of Marvelous Magic\n\nThis fine pewter dinner plate, a foot in diameter, produces food if it is warmed slightly over a cooking fire. It produces three such meals per day, each containing enough food for one human-sized being. The food is tasty and nutritious, regardless of who is eating it.",
+          "title": "Dinner"
+        }
+      ],
+      "type": "miscellaneous"
+    },
+    {
+      "endPage": 839,
+      "key": "leomunds-plate",
+      "name": "Leomund’s Plate",
+      "page": 839,
+      "sections": [
+        {
+          "page": 839,
+          "text": "XP Value: 700\nGP Value: 3,500\nDRAGON Magazine 28\n\nThese devices appear in many forms, sometimes as platters, sometimes plates, mugs or goblets, but in all cases they are made of engraved silver, gold, or platinum. The value of the metal and engraving is not visible until the plate is commanded to function. When told to fill itself, it produces an excellent meal of epicurean quality (enough for 4 people in the case of a platter). The plate or platter functions three times a day. The item must be cleaned with sweet water or holy water at least once a week or it will never function again. Cleaning is not necessary if the item has not been used during any given week.",
+          "title": "Leomund’s"
+        }
+      ],
+      "type": "miscellaneous"
+    },
+    {
+      "endPage": 839,
+      "key": "platter-of-purity",
+      "name": "Platter of Purity",
+      "page": 839,
+      "sections": [
+        {
+          "page": 839,
+          "text": "XP Value: 1,000\nGP Value: 5,000\nNeedle\n\nThis golden serving platter is 1-foot wide and 2 feet long, with golden handles on each end. Any consumables placed on its surface become purified in three rounds, poisons are negated and potions are turned to pure water. No living thing can be affected, nor any nonconsumable items.",
+          "title": "Platter of Purity"
+        }
+      ],
+      "type": "miscellaneous"
+    },
+    {
+      "endPage": 839,
+      "key": "platter-of-purity-ii",
+      "name": "Platter of Purity II",
+      "page": 839,
+      "sections": [
+        {
+          "page": 839,
+          "text": "XP Value: 500\nGP Value: 5,000\nPOLYHEDRON Magazine 26\n\nThe platter of purity is a golden serving platter 1-foot wide and 2 feet long, with golden handles on each end. Any consumables placed on its surface are purified in three rounds. Poisons are negated, but, unfortunately, potions are turned into pure water. No living thing can be affected, nor can any nonconsumable items.",
+          "title": "Platter of Purity II"
+        }
+      ],
+      "type": "miscellaneous"
+    },
+    {
+      "endPage": 839,
+      "key": "plumalitter",
+      "name": "Plumalitter",
+      "page": 839,
+      "sections": [
+        {
+          "page": 839,
+          "text": "XP Value: 800\nGP Value: 5,000\nMaztica Campaign Set\n\nThe plumalitter is a work of featherweaving that is the only Maztican equivalent of a wagon. It is a rectangle of thick, fluffy plumage some 6 feet wide, 10 feet long, and 1 foot thick. It can carry up to 750 pounds. It requires a command word, but not an elevate spell, to activate. It will follow the one who commands it, matching his speed at a movement rate up to 18. It can rise or lower at a rate of 30 feet per round.",
+          "title": "Plumalitter"
+        }
+      ],
+      "type": "miscellaneous"
+    },
+    {
+      "endPage": 839,
+      "key": "plumastone",
+      "name": "Plumastone",
+      "page": 839,
+      "sections": [
+        {
+          "page": 839,
+          "text": "XP Value: 1,600\nGP Value: 8,000\nMaztica Campaign Set\n\nThe artisan who creates this talisman must be a weaponmaker as well as a master of pluma. An item of plumastone is an enchanted weapon with an obsidian tip or edge. It can be a maca, a knife, a bundle of three spears, or a quiver of 10 arrows.\n\nThe objects are not subject to the normal breakage rules of obsidian-tipped weapons. In addition, each receives a +2 benefit to attack, and a +3 to damage.",
+          "title": "Plumastone"
+        }
+      ],
+      "type": "weapons"
+    },
+    {
+      "endPage": 840,
+      "key": "draw-poker",
+      "name": "Draw Poker",
+      "page": 840,
+      "sections": [
+        {
+          "page": 840,
+          "text": "XP Value: 600\nGP Value: 3,000\nThe Book of Marvelous Magic\n\nThis item appears to be and functions as a poker of fire control in all respects, but it has a 25% chance per use of malfunctioning. If so, the user is drawn into the fire being controlled (no saving throw). All control of the fire is immediately lost, and all of the victim’s fire resistances are temporarily negated. The victim then takes fire damage based on the size of the fire—1d6 points per round from campfires, up to 3d6 points per round from large blazes. The fire magically continues to burn, regardless of any magical or ordinary attempts to douse it, and the victim cannot be removed until a remove curse spell is applied.",
+          "title": "Draw"
+        }
+      ],
+      "type": "miscellaneous"
+    },
+    {
+      "endPage": 840,
+      "key": "poker-of-fire-control",
+      "name": "Poker of Fire Control",
+      "page": 840,
+      "sections": [
+        {
+          "page": 840,
+          "text": "XP Value: 5,000\nGP Value: 25,000\nThe Book of Marvelous Magic\n\nThis poker may be placed into flames and a command word spoken. After that, by concentrating for one round, the user may reduce the fire to mere embers or increase it to a great bonfire. The poker affects only normal fires and has no effect on magical flames. It functions three times a day for up to one hour per use; if the user’s concentration is broken or the fuel is consumed by the great bonfire (burning at 10 times the normal rate), the effect ends.",
+          "title": "of Fire Control"
+        }
+      ],
+      "type": "miscellaneous"
+    },
+    {
+      "endPage": 840,
+      "key": "poker-of-searing",
+      "name": "Poker of Searing",
+      "page": 840,
+      "sections": [
+        {
+          "page": 840,
+          "text": "XP Value: 700\nGP Value: 3,500\nThe Book of Marvelous Magic\n\nWhen commanded, this poker heats itself to red-hot temperature. The poker may, after that, be used as a spear, inflicting 1d6 points of fire damage in addition. No saving throw applies, but any magical or innate fire resistance negates the heat damage. The poker cools in one turn but may be heated three times per day. Any additional heating does not gain the heat damage bonus and there is a 10% chance that it may permanently destroy the poker.",
+          "title": "of Searing"
+        }
+      ],
+      "type": "weapons"
+    },
+    {
+      "endPage": 840,
+      "key": "poker-of-summoning",
+      "name": "Poker of Summoning",
+      "page": 840,
+      "sections": [
+        {
+          "page": 840,
+          "text": "XP Value: 600\nGP Value: 3,000\nThe Book of Marvelous Magic\n\nThis poker appears to be, and functions as, a poker of fire control in all respects. On command, it summons a 12-HD fire elemental (AC 0; Dmg 2d8) that obeys the summoner as long as the poker is held with both hands. The summoner must concentrate to control the elemental and is subject to the usual rules for summoning and controlling elementals.",
+          "title": "of Summoning"
+        }
+      ],
+      "type": "miscellaneous"
+    },
+    {
+      "endPage": 841,
+      "key": "baphomets-bardiche",
+      "name": "Baphomet’s Bardiche",
+      "page": 841,
+      "sections": [
+        {
+          "page": 841,
+          "text": "XP Value: 11,200\nGP Value: 80,000\nThe Lost Caverns of Tsojcanth\n\nBaphomet’s bardiche, is a long poleaxe that inflicts 3d4+8 points of damage and causes armor, shields, and weapons struck by it to save vs. crushing blow or be destroyed.",
+          "title": "Baphomet’s Bardiche"
+        },
+        {
+          "page": 840,
+          "table": {
+            "headers": [
+              "Roll",
+              "Polearm Type"
+            ],
+            "rows": [
+              [
+                "05–07",
+                "Bardiche"
+              ]
+            ]
+          },
+          "title": "Polearm"
+        }
+      ],
+      "type": "weapons"
+    },
+    {
+      "endPage": 841,
+      "key": "belials-military-fork",
+      "name": "Belial’s Military Fork",
+      "page": 841,
+      "sections": [
+        {
+          "page": 841,
+          "text": "XP Value: 11,000\nGP Value: 75,000\nMonster Manual II\n\nBelial uses a huge military fork +4 in combat. This weapon causes the creature struck to save vs. spell or be affected as if smitten by a symbol of pain.",
+          "title": "Belial’s Military Fork"
+        },
+        {
+          "page": 840,
+          "table": {
+            "headers": [
+              "Roll",
+              "Polearm Type"
+            ],
+            "rows": [
+              [
+                "65–67",
+                "Military Fork"
+              ]
+            ]
+          },
+          "title": "Polearm"
+        }
+      ],
+      "type": "weapons"
+    },
+    {
+      "endPage": 841,
+      "key": "blessed-trident",
+      "name": "Blessed Trident",
+      "page": 841,
+      "sections": [
+        {
+          "page": 841,
+          "text": "XP Value: 2,400\nGP Value: 16,000\nOtherlands\n\nLand-based paladins seek out holy avenger swords, rare swords that give many abilities to the paladins who wield them. Holy avengers are even more scarce under the seas. The paladins in the Order of the Dolphin use special tridents created by the Dargonesti wizards and priests. To a nonpaladin, the trident acts as a +1 weapon with no other abilities. In the hands of a paladin, it becomes a +4 weapon, that does +8 points of damage against lawful or chaotic evil opponents.\n\nIn addition, the trident bestows 25% magic resistance to the wielder. The trident also can cure serious wounds and know alignment, each three times a day. The trident also enables the paladin to communicate with any sea creature encountered.",
+          "title": "Blessed Trident"
+        },
+        {
+          "page": 841,
+          "table": {
+            "headers": [
+              "Roll",
+              "Polearm Type"
+            ],
+            "rows": [
+              [
+                "91–92",
+                "Trident"
+              ]
+            ]
+          },
+          "title": "Polearm"
+        }
+      ],
+      "type": "weapons"
+    },
+    {
+      "endPage": 841,
+      "key": "trident-of-commanding-water-creatures",
+      "name": "Trident of Commanding Water Creatures",
+      "page": 841,
+      "sections": [
+        {
+          "page": 841,
+          "text": "XP Value: 1,200\nGP Value: 6,000\nGREYHAWK\n\nThis device functions in the same manner as a staff of commanding, but it functions only with regard to water-dwellers within a 60-foot radius of its user. It functions for 12 turns each time it is used, and it has 24 charges. It may not be recharged.",
+          "title": "Trident of Commanding Water Creatures"
+        },
+        {
+          "page": 841,
+          "table": {
+            "headers": [
+              "Roll",
+              "Polearm Type"
+            ],
+            "rows": [
+              [
+                "91–92",
+                "Trident"
+              ]
+            ]
+          },
+          "title": "Polearm"
+        }
+      ],
+      "type": "weapons"
+    },
+    {
+      "endPage": 841,
+      "key": "fishers-trident-of-fish-command",
+      "name": "Fisher’s Trident of Fish Command",
+      "page": 841,
+      "sections": [
+        {
+          "page": 841,
+          "text": "XP Value: 500\nGP Value: 4,000\n1992 Fantasy Collector Card 24\n\nThe Fisher’s chaotic good trident is the archetypical version of its kind. It uses no charges in its function. The trident magically causes all fish to stay 10 feet or more away. It also forces all fish within 10 feet to roll a successful saving throw vs. spell or they are forced to obey any simple commands of the user (such as “attack that creature” or “swarm around that group of creatures”). The trident is also a +3 magical weapon in its own right (5 Ego points).",
+          "title": "Fisher’s Trident of Fish Command"
+        },
+        {
+          "page": 841,
+          "table": {
+            "headers": [
+              "Roll",
+              "Polearm Type"
+            ],
+            "rows": [
+              [
+                "91–92",
+                "Trident"
+              ]
+            ]
+          },
+          "title": "Polearm"
+        }
+      ],
+      "type": "weapons"
+    },
+    {
+      "endPage": 841,
+      "key": "fork-of-jabbing",
+      "name": "Fork of Jabbing",
+      "page": 841,
+      "sections": [
+        {
+          "page": 841,
+          "text": "XP Value: —\nGP Value: 1,000\nThe Book of Marvelous Magic\n\nThis copper-colored fork is identical to a fork of travel but when commanded to function, it attacks the user. It hits every round, inflicting 1 point of damage each time, regardless of Armor Class, immunities, or other defenses. It can only be stopped by a remove curse spell, but is treated as AC 0 for the attempt at touching it. This remedy causes the fork to disappear.",
+          "title": "Fork of Jabbing"
+        }
+      ],
+      "type": "weapons"
+    },
+    {
+      "endPage": 841,
+      "key": "fork-of-travel",
+      "name": "Fork of Travel",
+      "page": 841,
+      "sections": [
+        {
+          "page": 841,
+          "text": "XP Value: 2,000\nGP Value: 10,000\nThe Book of Marvelous Magic\n\nThis copper fork may be placed at any intersection, and it will point (on command) toward either the most dangerous, safest, shortest, or longest route, as desired by the user. It may be used three times per day. For answers about distance, the destination must be known and named.",
+          "title": "Fork of Travel"
+        }
+      ],
+      "type": "miscellaneous"
+    },
+    {
+      "endPage": 842,
+      "key": "lacedonbane",
+      "name": "Lacedonbane",
+      "page": 842,
+      "sections": [
+        {
+          "page": 842,
+          "text": "XP Value: 1,000\nGP Value: 10,000\nDRAGON Magazine 48\n\nThis +1/+3 vs. lacedons weapon is frequently found in the possession of a triton or in a triton lair. All tridents of this sort have a neutral good alignment and are most effective when used against the marine variety of the ghoul.",
+          "title": "Lacedonbane"
+        },
+        {
+          "page": 841,
+          "table": {
+            "headers": [
+              "Roll",
+              "Polearm Type"
+            ],
+            "rows": [
+              [
+                "91–92",
+                "Trident"
+              ]
+            ]
+          },
+          "title": "Polearm"
+        }
+      ],
+      "type": "weapons"
+    },
+    {
+      "endPage": 842,
+      "key": "mephistopheless-fork",
+      "name": "Mephistopheles’s Fork",
+      "page": 842,
+      "sections": [
+        {
+          "page": 842,
+          "text": "XP Value: 3,200\nGP Value: 16,000\nMonster Manual II\n\nThis great, three-tined fork +3 can, on command, deliver 3d4 points of cold, electrical, or fire damage, saving throw vs. spell applicable. Each function is usable three times per day. These damage points are in addition to all other damage caused by the weapon.",
+          "title": "Mephistopheles’s Fork"
+        }
+      ],
+      "type": "weapons"
+    },
+    {
+      "endPage": 842,
+      "key": "niords-great-trident",
+      "name": "Niord’s Great Trident",
+      "page": 842,
+      "sections": [
+        {
+          "page": 842,
+          "text": "XP Value: 4,200\nGP Value: 21,000\nDRAGON Magazine 110\n\nNiord uses a great trident +4, that combines the powers of fish command and submission, striking for 3d10 points of damage with a +4 bonus. (Strength bonuses are added after that as well.) Those not of lawful good alignment are unable to grasp this trident.",
+          "title": "Niord’s Great Trident"
+        },
+        {
+          "page": 841,
+          "table": {
+            "headers": [
+              "Roll",
+              "Polearm Type"
+            ],
+            "rows": [
+              [
+                "91–92",
+                "Trident"
+              ]
+            ]
+          },
+          "title": "Polearm"
+        }
+      ],
+      "type": "weapons"
+    },
+    {
+      "endPage": 842,
+      "key": "o-wata-tsu-mis-jade-trident",
+      "name": "O-Wata-Tsu-Mi’s Jade Trident",
+      "page": 842,
+      "sections": [
+        {
+          "page": 842,
+          "text": "XP Value: 2,100\nGP Value: 10,500\nLegends & Lore\n\nWhen struck by the avatar’s jade trident, victims must save vs. petrification or be stuck on its prongs. In such cases, the avatar may elect to turn the shaft of the trident, rotating the razor sharp prongs and doing 2d10 points of automatic damage each round. This weapon is also called Shio-Zuchi’s Trident.",
+          "title": "O-Wata-Tsu-Mi’s Jade Trident"
+        },
+        {
+          "page": 841,
+          "table": {
+            "headers": [
+              "Roll",
+              "Polearm Type"
+            ],
+            "rows": [
+              [
+                "91–92",
+                "Trident"
+              ]
+            ]
+          },
+          "title": "Polearm"
+        }
+      ],
+      "type": "weapons"
+    },
+    {
+      "endPage": 842,
+      "key": "persanas-trident",
+      "name": "Persana’s Trident",
+      "page": 842,
+      "sections": [
+        {
+          "page": 842,
+          "text": "XP Value: 3,000\nGP Value: 15,000\nMonster Mythology\n\nThe avatar’s trident +3 paralyzes opponents by touch for 3d4 turns unless a successful saving throw is made vs. paralyzation at −2.",
+          "title": "Persana’s Trident"
+        },
+        {
+          "page": 841,
+          "table": {
+            "headers": [
+              "Roll",
+              "Polearm Type"
+            ],
+            "rows": [
+              [
+                "91–92",
+                "Trident"
+              ]
+            ]
+          },
+          "title": "Polearm"
+        }
+      ],
+      "type": "weapons"
+    }
+  ],
+  "adnd2-encyclopedia-magica-4": [
+    {
+      "endPage": 1273,
+      "key": "arics-staff-of-power",
+      "name": "Aric’s Staff of Power",
+      "page": 1273,
+      "sections": [
+        {
+          "page": 1273,
+          "text": "XP Value: 12,000\nGP Value: 75,000\n1992 Fantasy Collector Card 22\n\nAric’s version of this powerful staff is a variation of the staff of power. The following powers consume one charge: continual light, fire burst, darkness 5′ radius, ray of enfeeblement, cone of cold, and ride the wind. Expending two charges will grant the following: shield 5′ radius, globe of invulnerability, and lower resistance. In addition, the staff gives Aric a +2 bonus to his Armor Class and saving throws, and a +4 bonus to saving throws vs. alteration spells. Expending charges does not cause additional damage.",
+          "title": "Aric’s Staff of Power"
+        }
+      ],
+      "type": "staves"
+    },
+    {
+      "endPage": 1273,
+      "key": "staff-of-battle",
+      "name": "Staff of Battle",
+      "page": 1273,
+      "sections": [
+        {
+          "page": 1273,
+          "text": "XP Value: 1,000\nGP Value: 5,000\nDRAGON Magazine 173\n\nThis staff is a +3 weapon that cannot be cut by any blade. Its magical speed enables its bearer to strike first in any round, and it attracts all missiles (even magic missiles) passing within 10 feet of any part of it. The missiles avoid striking any living being, but touch the staff and are absorbed harmlessly. If a staff of battle’s attack roll (adjusted with its bonus) is 20 or greater, any armed opponent that it strikes must make a successful Dexterity check on 4d6 or be disarmed, the opponent’s weapon flying out of immediate reach (1d10+10 feet away). These functions are all automatic and continuous, and do not drain any charges.\n\nA staff of battle can repel (as the 6th-level wizard spell repulsion) all creatures within 10 feet. This power drains two charges per use and can be exercised only once every six rounds. The repulsion lasts for only two rounds, after that affected creatures are free to return.\n\nOnce per day (144 turns), a staff bearer can designate any successful hit to be a thunderstrike. The decision must be made immediately upon striking the target, and the blow instantly drains eight charges from the staff (insufficient charges produce no result). A thunderstrike can be heard as a deep, booming noise; it is a magical force sufficient to deal double damage to any opponent of human-size or smaller (no saving throw) and triple damage to all larger creatures. Any creature struck must make a successful Dexterity check on 1d20 to avoid being thrown to the ground, and also make a successful Strength check on 1d20 or be stunned for 1d3 rounds. If stunned, the victim reels helplessly; gains a −3 penalty to Armor Class; is unable to attack, cast spells, or concentrate; and is liable to drop any held weapons or other objects unless a Dexterity check on 1d20 is made for each.\n\nIf used against nonliving objects, a thunderstrike does 1 point of structural damage and forces any object it strikes to successfully save vs. crushing blow at a −3 penalty or be crushed.",
+          "title": "of Battle"
+        }
+      ],
+      "type": "staves"
+    },
+    {
+      "endPage": 1273,
+      "key": "staff-of-battle-ii",
+      "name": "Staff of Battle II",
+      "page": 1273,
+      "sections": [
+        {
+          "page": 1273,
+          "text": "XP Value: 1,000\nGP Value: 5,000\nDRAGON Magazine 179\n\nThis staff +1 allows its user double the normal number of attacks allowed per round. Once a day, it can also be thrown while spinning and does double normal damage to the first being it strikes.",
+          "title": "of Battle II"
+        }
+      ],
+      "type": "staves"
+    },
+    {
+      "endPage": 1273,
+      "key": "blackstaff",
+      "name": "Blackstaff",
+      "page": 1273,
+      "sections": [
+        {
+          "page": 1273,
+          "text": "XP Value: 1,000\nGP Value: 10,000\nIuz the Evil\n\nThis ghastly blackwood staff is shod with silver bands and topped by a carved head that is banded and decorated with runes of Iuz’s cult. Only the highest-level (13+) priests of Iuz can possess a blackstaff, and very few of these staves exist. The staff may only be used by priests or clerics. Blackstaffs are charged items, rechargeable by the joint efforts of a priest of level 16+ and a wizard of the same level. They have a range of effects, some of which do not require the use of charges. A blackstaff is a +3 magical weapon, but on a successful attack roll of an unmodified 18, 19, or 20, it inflicts double damage (2d6+6) on creatures of good alignment.\n\nA priest employing a blackstaff is permanently protected from good as long as he or she wields the staff. By gripping the staff firmly and touching one target creature, the priest may cast command or cause fear (reverse of remove fear) three times per day each. These functions do not expend charges.\n\nBy expending one charge, the priest may create any of the following effects:\n• Create a screaming skull.\n• Create an 8-HD fireball.\n• Cast cause critical wounds to a range of 30 yards.\n• Create an acid vortex of 10-foot radius to a range of 60 yards. Damage is 8d4 points, halved if a successful saving throw vs. staves is made.\n\nBy expending two charges, the priest may create any of the following effects:\n• Summon a vampiric mist that persists for up to six hours.\n• Inflict a death touch, which requires a successful attack roll to be made in melee combat.\n• Cause harm to an opponent, again requiring a successful melee hit.",
+          "title": "Blackstaff"
+        }
+      ],
+      "type": "staves"
+    },
+    {
+      "endPage": 1274,
+      "key": "caduceus",
+      "name": "Caduceus",
+      "page": 1274,
+      "sections": [
+        {
+          "page": 1274,
+          "text": "XP Value: 900\nGP Value: 9,000\nDRAGON QUEST® Game\n\nThis magical staff is carved from oakwood. It has two feathered wings on top and two snakes coiled around the staff. Three times per adventure, the holder of the caduceus may command it to cure someone. The effects of this magic are the same as the spell of the same name (in other words, 1d8 points of damage are healed). Only priests can use this item.",
+          "title": "Caduceus"
+        }
+      ],
+      "type": "staves"
+    },
+    {
+      "endPage": 1274,
+      "key": "staff-of-caracanomnos",
+      "name": "Staff of Caracanomnos",
+      "page": 1274,
+      "sections": [
+        {
+          "page": 1274,
+          "text": "XP Value: 2,500\nGP Value: 15,000\nThe Milenian Scepter\n\nIt is believed that Caracanomnos created this staff from the bones of his own father, who was himself a powerful sorcerer. Over the years, the staff has gained a reputation for its destructive power, having been the doom of several Milenian heroes who sought to defeat Caracanomnos.\n\nThe staff is made of fused bones and topped by a leering skull. The eye sockets of the skull are filled with obsidian. The staff is only usable by wizards. It may be wielded as a staff +2. Additionally, it may be used to duplicate the following magical spell effects:\n• Curse: Black beams from skull’s eyes, range, two charges.\n• Darkness: One charge, radius 10 yards.\n• Magic missile: Four missiles per round, one charge.",
+          "title": "of Caracanomnos"
+        }
+      ],
+      "type": "staves"
+    },
+    {
+      "endPage": 1274,
+      "key": "catstaff",
+      "name": "Catstaff",
+      "page": 1274,
+      "sections": [
+        {
+          "page": 1274,
+          "text": "XP Value: 6,000\nGP Value: 13,000\nDRAGON Magazine 99\n\nThis item is a black, 7-foot-long staff of stout wood, topped with a sculpted knob resembling a cat’s head. When carried or strapped to one’s person, it imparts abilities related to silent movement and concealment. The bearer of a catstaff is able to perform the following thief-based skills.",
+          "title": "Catstaff"
+        },
+        {
+          "page": 1274,
+          "table": {
+            "headers": [
+              "Skill",
+              "Percentage Change for Success"
+            ],
+            "rows": [
+              [
+                "Climb walls",
+                "98%"
+              ],
+              [
+                "Move silently",
+                "70%"
+              ],
+              [
+                "Hide in shadows",
+                "94%"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 1274,
+          "text": "The user can also see with infravison to a 60-foot range, and cast shadow six times per day. This shadow is a 10-foot-radius globe of semidarkness centered on the staff; the gloom does not block infravision, and is negated by a light source within its confines. It can be dispelled by magical (not normal) light that touches its periphery. Unless dispelled or canceled by the desire of the staff holder it remains in effect for 1d4 turns. The shadow does not allow normal vision into or through its area of effect, and as such serves as a defense against visual attacks (gaze weapons, hypnotic and dazzling effects, and the like).\n\nThe catstaff is a magical weapon and can be used in combat as a normal quarterstaff would be; however, it has no bonuses to attack or damage. It can be employed as a weapon while any or all of its magical properties are being used. The staff never makes any noise while tapping, scraping, striking, or otherwise contacting solid objects. Many of these staves contain secret compartments for the carrying of small items such as thieves’ tools, spell components, magical tokens, and the like. If broken in two, all magical properties are lost."
+        }
+      ],
+      "type": "staves"
+    },
+    {
+      "endPage": 1274,
+      "key": "catstaff-ii",
+      "name": "Catstaff II",
+      "page": 1274,
+      "sections": [
+        {
+          "page": 1274,
+          "text": "XP Value: 6,000\nGP Value: 13,000\nThe Magister\n\nThis item is a black, 7-foot-long staff of stout wood topped with a sculpted knob resembling a cat’s head. When carried or strapped to one’s person, it gives the user the abilities of silent movement and concealment. The bearer of a catstaff is able to climb walls (if both hands are free) and move silently as a 9th-level thief, hide in shadows with a 94% chance of success, see with infravision to a 60-foot range, and cast shadow six times a day. The shadow is a globe of semidarkness, 10-foot-radius, centered on the staff; its gloom does not block infravision, and is negated by a light source within its confines. It can be dispelled by magical (but not normal) light that touches its periphery, and unless dispelled or canceled by the desire of the staff holder, it remains in effect for 1d4+1 turns. The shadow does not allow normal vision into or through its area of effect, and serves as a defense against visual attacks (gaze weapons, hypnotic and dazzling effects, and the like).\n\nThe catstaff is a magical weapon and can be used in combat as a normal quarterstaff, although it gives no bonuses to attack or damage rolls. It can be employed as a weapon while any or all of its magical properties are being used. The staff never makes any noise while itself tapping, scraping, striking, or otherwise contacting any solid object. Many such staves contain secret compartments for carrying small items such as thieves’ tools, spell components, magical tokens, and the like. If it is broken, the staff’s magical properties are all lost.",
+          "title": "Catstaff II"
+        }
+      ],
+      "type": "staves"
+    },
+    {
+      "key": "wand-of-death",
+      "name": "Wand of Death",
+      "page": 1478,
+      "sections": [
+        {
+          "page": 1478,
+          "text": "XP Value: 20,000\nGP Value: 100,000\nEldritch Wizardry\n\nOrcus holds the wand of death (also known as Orcus’s wand) that is a rod of obsidian topped with a skull. This instrument causes death (or annihilation) to any creature, save those of like status (other fiends, godlings, and similar creatures), merely by touching their flesh."
+        }
+      ],
+      "type": "wands"
+    },
+    {
+      "key": "wand-of-defoliation",
+      "name": "Wand of Defoliation",
+      "page": 1478,
+      "sections": [
+        {
+          "page": 1478,
+          "text": "XP Value: 1,000\nGP Value: 6,000\nUnearthed Arcana\n\nThis wand is never constructed of any sort of wood; instead, ivory or bone is typically the major component. It has the following functions:\n• When one charge is expended, all chlorophyll in a 30-foot radius from the wand is destroyed. Thus, leaves turn to autumnal colors and drop off, grass becomes brown and dry, and so forth.\n• When two charges are expended, all normal plant life within the 30-foot radius area of effect withers and dies. Sentient plant creatures and other unnatural sorts of plants will not necessarily be killed, but they will each suffer 1d6 points of damage. If so desired, the possessor of the wand can direct the force of this power into a cone-shaped area of 30-foot length, widening to 10-foot diameter at the farthest point from the wand. Effects are the same as for the spherical area of effect, except that sentient and abnormal plant life within the cone suffer 6d6 points of damage instead of only 1d6. Any plant-creature or other abnormal plant that lies partially within the conical area of effect is entitled to a saving throw vs. wand and if successful takes only ½ damage (3d6)."
+        }
+      ],
+      "type": "wands"
+    },
+    {
+      "key": "wand-of-earth-and-stone",
+      "name": "Wand of Earth and Stone",
+      "page": 1479,
+      "sections": [
+        {
+          "page": 1479,
+          "table": {
+            "headers": [
+              "XP Value",
+              "GP Value"
+            ],
+            "rows": [
+              [
+                "Normal: 2,000",
+                "10,000"
+              ],
+              [
+                "Powerful: 3,000",
+                "15,000"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 1479,
+          "text": "Dungeon Master Guide\n\nA wand of this sort is typically short and tipped with some form of mineral. It is imbued with the following powers:"
+        },
+        {
+          "page": 1479,
+          "table": {
+            "rows": [
+              [
+                "Dig",
+                "½ charge per use"
+              ],
+              [
+                "Passwall",
+                "1 charge per use"
+              ],
+              [
+                "Move earth",
+                "2 charges per use"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 1479,
+          "text": "In addition, 50% of these wands have the following powers:"
+        },
+        {
+          "page": 1479,
+          "table": {
+            "rows": [
+              [
+                "Transmute mud to rock",
+                "1 charge per use"
+              ],
+              [
+                "Transmute rock to mud",
+                "1 charge per use"
+              ]
+            ]
+          }
+        }
+      ],
+      "type": "wands"
+    },
+    {
+      "key": "wand-of-enemy-detection",
+      "name": "Wand of Enemy Detection",
+      "page": 1480,
+      "sections": [
+        {
+          "page": 1480,
+          "text": "XP Value: 2,000\nGP Value: 10,000\nDungeon Master Guide\n\nThis wand pulses in the wielder’s hand and points in the direction of any creatures hostile to the bearer of the device. The creatures can be invisible, ethereal, astral, out of phase, hidden, disguised, or in plain sight. Detection range is a 60-foot sphere. The function requires one charge to operate for one turn. The wand can be recharged."
+        }
+      ],
+      "type": "wands"
+    },
+    {
+      "key": "wand-of-fear",
+      "name": "Wand of Fear",
+      "page": 1480,
+      "sections": [
+        {
+          "page": 1480,
+          "text": "XP Value: 3,000\nGP Value: 15,000\nDungeon Master Guide\n\nWhen a fear wand is activated, a pale amber ray springs from the tip of the wand in a cone 60 feet long by 20 feet in base diameter that flashes on and instantly disappears. Each creature touched by the ray must roll a successful saving throw vs. wand or react as per a fear spell (1st-level priest spell, remove fear reversal). In other words, creatures affected by the wand turn and move at fastest possible speed away from the wielder for six rounds. Each use costs one charge. It can operate just once per round. The wand can be recharged."
+        }
+      ],
+      "type": "wands"
+    },
+    {
+      "key": "wand-of-feathers",
+      "name": "Wand of Feathers",
+      "page": 1480,
+      "sections": [
+        {
+          "page": 1480,
+          "text": "XP Value: 3,000\nGP Value: 15,000\nPolyhedron Newszine 82\n\nThese wands are approximately 18 inches long, made of rune-carved wood, and tipped with a small clump of multicolored feathers, making them look much like feather dusters. A wand of feathers casts four different spells and usually has with 10d10 charges.\n• Gust of wind, two charges.\n• Tasha’s uncontrollable hideous laughter, one charge.\n• Unseen Servant, one charge (lasts two hours).\n• Cantrip, one charge.\n\nAll spells are cast as if the wielder were a 6th-level wizard."
+        }
+      ],
+      "type": "wands"
+    },
+    {
+      "key": "wand-of-fireballs",
+      "name": "Wand of Fireballs",
+      "page": 1481,
+      "sections": [
+        {
+          "page": 1481,
+          "text": "XP Value: 2,000\nGP Value: 16,000\nUnearthed Arcana\n\nThis wand simply enables the wielder to cast a fireball spell as if he or she were a wizard of 6th level. Damage is 6d6 points, with saving throws applicable for half damage. The wand can be recharged by any wizard of at least 8th level."
+        }
+      ],
+      "type": "wands"
+    },
+    {
+      "key": "wand-of-fireballs-ii",
+      "name": "Wand of Fireballs II",
+      "page": 1481,
+      "sections": [
+        {
+          "page": 1481,
+          "text": "XP Value: 2,000\nGP Value: 16,000\nDungeons & Dragons Rules Cyclopedia\n\nThis wand creates a fireball effect (as if using the wizard spell) up to 240 feet away. All victims take 6d6 points of fire damage, but they may make a saving throw vs. wand for half damage. The wand cannot be recharged."
+        }
+      ],
+      "type": "wands"
+    },
+    {
+      "endPage": 1482,
+      "key": "wand-of-flame-extinguishing",
+      "name": "Wand of Flame Extinguishing",
+      "page": 1481,
+      "sections": [
+        {
+          "page": 1481,
+          "text": "XP Value: 1,500\nGP Value: 10,000\nDungeon Master Guide\n\nThis sort of wand has three separate functions:\n• Nonmagical fires of normal size can be extinguished without using any charges. Normal size includes anything up to the size of a bonfire or a fire in a regular fireplace—equal to four to six billets of wood burning hotly.\n• To extinguish large nonmagical fires, flaming oil in quantity equal to a gallon or more, the fire produced by a fiend, a flame tongue sword, or a burning hands spell, one charge is expended from the wand. Continual magical flames, such as those of a sword or a creature able to ignite, will be extinguished for six rounds and will flare up again after that time.\n• When applied to large magical fires such as"
+        },
+        {
+          "page": 1482,
+          "text": "from fireball, flame strike, or wall of fire spells, two charges are expended from the wand as the flames are extinguished. If the device is used upon a creature composed of flame (a fire elemental, for instance), a successful attack roll inflicts 6d6 points of damage upon the creature."
+        }
+      ],
+      "type": "wands"
+    },
+    {
+      "key": "wand-of-fog",
+      "name": "Wand of Fog",
+      "page": 1482,
+      "sections": [
+        {
+          "page": 1482,
+          "text": "XP Value: 1,750\nGP Value: 8,000\nDungeon Magazine 14\n\nWhen activated, this wand creates 1,000 cubic feet of fog per round for 1d6+6 rounds, like the 1st-level illusion spell wall of fog. Such usage drains the wand of one charge. The initial 10′×10′×10′ fog cube can be centered on any area within 60′ of the wand user and within his or her range of vision. On subsequent rounds, additional cubes of fog can be created in adjacent 10′×10′×10′ areas as willed by the wand user. Each fog cube persists for one turn after its creation. The wand is usable by all classes and may be recharged by illusionists of 12th or higher level."
+        }
+      ],
+      "type": "wands"
+    },
+    {
+      "key": "wand-of-fog-control",
+      "name": "Wand of Fog Control",
+      "page": 1482,
+      "sections": [
+        {
+          "page": 1482,
+          "text": "XP Value: 4,000\nGP Value: 20,000\nPolyhedron Newszine 79\n\nUsually made of hardwood, a wand of fog control looks like a discarded twig. Appearances are deceiving, however, as this is a powerful magical item. When a charge is expended, the wand creates a bank of fog that encompassed 60,000 cubic feet. The fog obscures normal sight and infravision beyond four feet. A second charge allows the wielder to shape the cloud. Another charge creates a path through the fog that is 6 feet high by 6 feet wide and follows a course dictated by the wielder. The duration of the fog is 10 minutes unless the wielder expends another charge to remove the fog earlier. Wands of fog control are found with 1d100 charges."
+        }
+      ],
+      "type": "wands"
+    },
+    {
+      "key": "wand-of-freshness",
+      "name": "Wand of Freshness",
+      "page": 1482,
+      "sections": [
+        {
+          "page": 1482,
+          "text": "XP Value: 1,500\nGP Value: 7,500\nPolyhedron Newszine 79\n\nThese wands are always a bright color and are usually decorated with etchings of flowers. By expending a charge, the wielder is able to turn rancid, spoiled food into fresh, delicious fare. A single charge will cover one cubic foot of food. Wands of freshness are found with 1d100 charges and can easily be recharged."
+        }
+      ],
+      "type": "wands"
+    },
+    {
+      "key": "wand-of-ice-storms",
+      "name": "Wand of Ice Storms",
+      "page": 1483,
+      "sections": [
+        {
+          "page": 1483,
+          "text": "XP Value: 2,500\nGP Value: 20,000\nUnearthed Arcana\n\nThis device enables the wielder to cause an ice storm just as if he or she were a wizard of 7th level. Either damaging hail or sleet and slippery conditions are possible (see the ice storm spell explanation). The wand can be recharged by a wizard of 9th level."
+        }
+      ],
+      "type": "wands"
+    },
+    {
+      "key": "wand-of-illusion",
+      "name": "Wand of Illusion",
+      "page": 1484,
+      "sections": [
+        {
+          "page": 1484,
+          "text": "XP Value: 3,000\nGP Value: 20,000\nDungeon Master Guide\n\nThis wand creates audible and visual illusions (audible glamer, phantasmal force). The wand emits an invisible ray, with a 140-foot maximum range. The effect has an initiative modifier of +3. The wand wielder must concentrate on the illusion in order to maintain it—the user may move normally but can’t engage in combat during this time. Each portion costs one charge to effect and one per round to continue. The wand may be recharged."
+        }
+      ],
+      "type": "wands"
+    },
+    {
+      "key": "iron-wand",
+      "name": "Iron Wand",
+      "page": 1484,
+      "sections": [
+        {
+          "page": 1484,
+          "text": "XP Value: 19,000\nGP Value: 95,000\nGods, Demigods, & Heroes\n\nThis device makes all invisible things appear if within 30 yards of it. It can make objects disappear as disappearing dust, it acts as a staff of striking, and will grow to any length and become roughened for easy climbing."
+        }
+      ],
+      "type": "wands"
+    },
+    {
+      "key": "wand-of-light",
+      "name": "Wand of Light",
+      "page": 1485,
+      "sections": [
+        {
+          "page": 1485,
+          "text": "XP Value: 50\nGP Value: 250\nNeedle\n\nThis odd and flexible wand is made of an unknown substance. If struck against any hard object, it glows to 30-foot radius for one turn, then goes dark. It can be used as often as desired and has no charges."
+        }
+      ],
+      "type": "wands"
+    },
+    {
+      "key": "wand-of-lightening",
+      "name": "Wand of Lightening",
+      "page": 1485,
+      "sections": [
+        {
+          "page": 1485,
+          "text": "XP Value: 1,000\nGP Value: 7,500\nDragon Magazine 35\n\nThis wand, whether directed at an opponent or oneself, will cause the operator to gradually become weightless. Once the wand is activated it cannot be stopped until the process is complete (5 rounds). Treat as gaseous form to see if the victim is blown by air currents, although the victim will obviously not be able to pass through cracks or holes."
+        }
+      ],
+      "type": "wands"
+    },
+    {
+      "key": "wand-of-lightning-bolts-ii",
+      "name": "Wand of Lightning Bolts II",
+      "page": 1485,
+      "sections": [
+        {
+          "page": 1485,
+          "text": "XP Value: 2,000\nGP Value: 16,000\nDungeons & Dragons Rules Cyclopedia\n\nThis creates a lightning bolt (as if using the wizard spell), starting up to 240 feet away and 60 feet long from that point. The victims take 6d6 points of electrical damage, but they may make a saving throw vs. wand for half damage."
+        }
+      ],
+      "type": "wands"
+    },
+    {
+      "key": "lightwand",
+      "name": "Lightwand",
+      "page": 1485,
+      "sections": [
+        {
+          "page": 1485,
+          "table": {
+            "headers": [
+              "XP Value",
+              "GP Value"
+            ],
+            "rows": [
+              [
+                "Ring: 200",
+                "2,000"
+              ],
+              [
+                "Wand: 30",
+                "300"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 1485,
+          "text": "Polyhedron Magazine 26\n\nA lightwand produces soft light to a 30-foot radius when struck against a hard object. This effect lasts for one turn per strike. The wand can be used as often as desired, and uses no charges. A lightwand can also be fitted with a special ring, about 2 inches across. The ring focuses and amplifies the light, creating a damaging beam when the ring is slid along the wand. The maximum rate of fire is two shots per turn. The ray has a range of 120 feet and can inflict 2d8 points of damage to a target creature with a successful attack roll. Any target is treated as AC 10, modified only for magic and Dexterity bonuses. The victim may make a saving throw vs. wand for one-half damage. There are no class restrictions, but weapon proficiency applies. Fog or other obscurement cuts the range to 10 feet or less. The ring uses one charge per shot (whether hit or miss), and has 20 charges when new."
+        }
+      ],
+      "type": "wands"
+    },
+    {
+      "key": "mace-wand-of-lightning",
+      "name": "Mace-Wand of Lightning",
+      "page": 1486,
+      "sections": [
+        {
+          "page": 1486,
+          "text": "XP Value: 4,000\nGP Value: 40,000\nEgg of the Phoenix\n\nThis is a special combination weapon, it acts as a mace +2 and as a wand of lightning. The wand (handle) can be recharged. Once the wand uses its last charge, the weapon loses its magical abilities."
+        }
+      ],
+      "type": "wands"
+    },
+    {
+      "key": "wand-of-magic-missiles",
+      "name": "Wand of Magic Missiles",
+      "page": 1487,
+      "sections": [
+        {
+          "page": 1487,
+          "text": "XP Value: 4,000\nGP Value: 35,000\nDungeon Master Guide\n\nThis wand discharges magic missiles similar to those of the 1st-level wizard spell of the same name. The missile causes 1d4+1 points of damage. It always hits its target when the wand is wielded by a wizard; otherwise an attack roll is required. The wand has an initiative modifier of +3, and each missile costs one charge. A maximum of two may be expended in one round. The wand may be recharged."
+        }
+      ],
+      "type": "wands"
+    },
+    {
+      "key": "wand-of-negation",
+      "name": "Wand of Negation",
+      "page": 1488,
+      "sections": [
+        {
+          "page": 1488,
+          "text": "XP Value: 3,500\nGP Value: 15,000\nDungeon Master Guide\n\nThis device negates the spell or magical functions of rods, staves, wands, and other magical items. The individual with the negation wand points the device, and a pale-gray beam shoots forth to touch the target device or individual. This totally negates any wand function, and makes any other spell or magical function from a device 75% likely to be negated, regardless of the level or power of the spell. The wand can function once per round, and each negation drains one charge. The wand cannot be recharged."
+        }
+      ],
+      "type": "wands"
+    }
+  ]
+}

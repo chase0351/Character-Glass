@@ -1,0 +1,3235 @@
+{
+  "bookId": "adnd2-spells-volos-guide-to-all-things-magical",
+  "entries": {
+    "published-spell:adnd2-spells-volos-guide-to-all-things-magical:wizard-7-wardmist": {
+      "sections": [
+        {
+          "page": 9,
+          "text": "Wardmist\n\n(Wiz 7; Evocation, Alteration, Enchantment/Charm)"
+        },
+        {
+          "page": 9,
+          "table": {
+            "rows": [
+              [
+                "Range:",
+                "Special"
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Duration:",
+                "Permanent"
+              ],
+              [
+                "Casting Time:",
+                "1 hour"
+              ],
+              [
+                "Area of Effect:",
+                "Special"
+              ],
+              [
+                "Saving Throw:",
+                "Special"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 10,
+          "text": "The caster must stand in an area that will become part of the ward and visualize the route of the desired ward boundary. An area of 600 square feet per level of the caster may be enclosed. If the wizard tries to enclose too large an area, the spell fails and is wasted. Wizards casting simultaneous wardmists may combine their protections.\n\nThe spell creates a wardmist. This is a 30-foot-high, 60-foot-wide band of permanent, milky-white mist that must rest on the ground, floor, or other solid surface. (It need not be level) The area protected by the ward is mea-sured from the inner edge of the wardmist. The thickness of the mist is not included. The ward extends 40 feet beneath the surface of the ground and may be narrower than 60 feet in width wherever desired. Its boundaries can twist and turn corners as sharply and as often as desired to protect a certain area, and they may exclude whatever areas the caster desires. Once cast, a wardmist cannot be moved.\n\nA wardmist can always be freely entered or left. Beings entering it are sensed by the spell, which reacts by flashing a radiant or audible warning (or both, as desired) to a specific spot or being. The spot or being is set upon casting, and it cannot be changed thereafter. Such a warning would still function in the location of a destroyed room—even in midair—-or inside the tomb of a dead being.\n\nWarnings classify those who enter the wardmist into two categories: those who bear ward tokens and intruders. Wardmist warnings transmit numbers and general locations of all intruders.\n\nSight and all known magical and psionic means of scrying do not work through the boundaries of a wardmist. A being in the mist can see through the mist to a distance of about 10 feet in darkness and 40 feet when light is present. One cannot see out of the mist though, even if one is only inches away from its edge. One cannot see out of the mist to either the area it excludes or the area it encloses. A wardmist can be seen over freely by any-one tall enough or stationed high enough to be able to do so.\n\nWhen visibility is reduced by darkness, intruders in a wardmist who do not use lamps, markers, or other means of proceeding in a straight path will move in a random direction each round of movement in which they fail a secret Intelligence ability check. It is possible to wander, lost, in a wardmist for quite some time.\n\nThe caster of a wardmist spell can try to link certain types of magically animated or undead monsters to the ward as it is forming to serve as guardian monsters. To become guardians, these monsters must be pres-ent, and must fail a saving throw vs. spell.\n\nWhen an intruder reaches a certain locale in a wardmist or has been in the mist for a set time, some guardian monsters are teleported to within 20 feet of the intruder. The types and numbers of guardian monsters are set by the initial wardmist spell but are limited by the available stable of guardians. Their typical orders are to attack and destroy all intruders, although some may be instructed to subdue, disarm, and capture while dealing as little damage as possible.\n\nGuardian monsters are kept in stasis by the wardmist when not active. They do not age, heal, or eat. They become inactive 2d4 rounds after an intruder is slain or leaves the warded area. A guardian monster can be healed at any time by application of the proper potions or spells. A destroyed guardian is forever gone. It cannot be resurrected or replaced by the ward-mist spell. Monsters can be unleashed to wander in an existing wardmist, but to be linked to and teleported about by the ward, they must be part of the ini-tial wardmist casting. Only the types of magically created or undead monsters listed in the boxed text at left can be linked to a wardmist, although individual mages may have successfully modified their wardmist spells to augment this list. Tales exist of wards defended by golems and even by undead titans.\n\nMages may combine their efforts when creating a wardmist so as to give it multiple sets of guardians of the same or different types. Each mage casts a wardmist spell at the same time, though only one ward is created, and it is set to a single sort of ward token.\n\nA few wards are linked to more powerful guardians, such as liches assisted by robed and hooded skeletons (to look like other liches or"
+        },
+        {
+          "page": 10,
+          "text": "mages). These skeletons are imbued with spell ability to cast combat spells and have magic mouths cast on them to allow them to “speak.” They act as decoys and are used to identify spellcasting intruders to their lich. There are even reports of multiple invisible stalkers linked to a wardmist— each being freed from servitude in Toril after they slay a cer-tain number of intruders.\n\nA wardmist does not seem to exist for a being who carries the proper token. Ward tokens must be made of a certain material, and they must bear a certain rune that is drawn while a secret word is uttered. The mate-rial, the rune, and the word are all set during the ward’s casting, and they cannot be changed thereafter. For convenience, tokens to a particular ward are usually of a common shape and size, but the wardmist recog-nizes anything of the right material that bears the right rune. Some ward tokens have been inset into the pommels of swords, for instance, or baked into clay jugs or statuettes. In some large holdings, warders carry rings of varying tokens just as they do rings of keys. Tokens can be made freely after the casting of a wardmist— but the requirements for a valid token cannot be changed without using another wardmist spell.\n\nA being bearing a valid token cannot see or be affected by a wardmist and is not subject to attacks by any guardian monsters linked to the ward-mist. An intruder who seizes a valid token from another being, even while in battle with a guardian, is instantly free of such guardian monster attacks.\n\nOnly one wardmist spell can exist in a given area. If a dispel magic is cast on a wardmist, it increases visibility around the caster by 20 feet, delays the appearance of any guardian monsters by a round, and sets off an immediate warning. Only a limited wish or wish can destroy a wardmist. Even repeated dispel magics will fail, and an anti-magic shell cannot form within a wardmist. If this is attempted, the anti-magic shell is wasted, and the wardmist is unaffected.\n\nThe most common addition to a wardmist is a band of armed human guards assigned to respond to the magic’s warnings. Spell triggers are also popular. These are spells that have specific preset conditions to set them off; they then launch the effects of other “hanging” spells, also cast earlier.\n\nThe material components of this spell are an amount of silver larger in total volume than the caster’s fist, phase spider silk, and three powdered pieces of amber of no less than 500 gp value each. Other material compo-nents may be required if unusual spells or monsters are to be linked to the wardmist.\n\nTypical Wardmist Guardian Monsters"
+        },
+        {
+          "page": 10,
+          "table": {
+            "rows": [
+              [
+                "d8",
+                "Number & Type of Monsters"
+              ],
+              [
+                "1",
+                "2d6 baneguards* (MCA1)"
+              ],
+              [
+                "2",
+                "1d3 blazing bones† (MCA1)"
+              ],
+              [
+                "3",
+                "2d8 bonebats*"
+              ],
+              [
+                "4",
+                "3d4 helmed horrors* (MCA1)"
+              ],
+              [
+                "5",
+                "3d4 skeletons or 2d4 monster skeletons (MM)"
+              ],
+              [
+                "6",
+                "1d2 watchghosts‡"
+              ],
+              [
+                "7",
+                "1d2 wraiths (MM)"
+              ],
+              [
+                "8",
+                "2d12 zombies (MM)"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 10,
+          "text": "Monsters marked with an asterisk (*) appear in the revised FORGOTTEN RE A L M S® Campaign Setting box. Those appearing in the MO N S T R O U S M A N U A L™ game accessory are denoted by “MM,” and those in the MONSTROUS COMPENDIUM® Annual volumes have the volume number appended to the abbreviation “MCA.” Those marked with a dagger (†) appear in the Ruins of Myth Drannor boxed set. A diesis (‡) denotes those in the Ruins of Undermountain boxed set DMs lacking a particular source should substitute another monster from the list."
+        },
+        {
+          "page": 128,
+          "title": "Appendix II: Spell and Magical Item Index",
+          "table": {
+            "rows": [
+              [
+                "Wardmist",
+                "Wiz 7",
+                "9"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Volo’s Guide to All Things Magical",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-volos-guide-to-all-things-magical:wizard-7-webofways": {
+      "sections": [
+        {
+          "page": 10,
+          "text": "Web of Ways (Wiz 7; Alteration, Conjuration Summoning)"
+        },
+        {
+          "page": 10,
+          "table": {
+            "rows": [
+              [
+                "Range:",
+                "Touch"
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Duration:",
+                "Special"
+              ],
+              [
+                "Casting Time:",
+                "3 turns"
+              ],
+              [
+                "Area of Effect:",
+                "Two to seven doors or doorways"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 11,
+          "text": "This spell is cast on two to seven doors or doorways located within a 1-mile-radius sphere, all of which must be touched by the caster during the casting of the spell. Web of ways has one of two effects. If one or none the doors or doorways bear no enchantments of their own, this spell causes beings passing through any of its effected doors or door-ways to be whisked via a teleport without error journey to the destina-tion reached by another of the seven doors, either at random or in a set substitution dictated by the nature of the beings attempting to pass through the doors, the equipment they carry, and/or the direction of their travel. Such set sequences and the variables that control them are fixed through specific conditions set during the spell’s casting and unal-terable thereafter, in the same way as the activation of a magic mouth spell is set. This use of this spell is permanent.\n\nIf two or more doors or doorways do carry enchantments (even tempo-rary or one-shot magics), this spell causes their magic to be translocated from one door to another in a similar random or predetermined way established during the spells casting as described above under the first use of the spell. If a door’s magic is later exhausted, it remains part of the rota-tion until the magic of all but one door is gone, which ends the spell.\n\nThe first or second use of a web of ways spell can also be shattered by casting dispel magic on all of its doors and doorways. The caster of a web of ways spell is rendered immune to the translocation effects and to all enchantments on the doors involved.\n\nThe material components of this spell are an arachnid with seven legs, any item that has been previously transported by a teleport or dimension door spell, and one rock crystal of at least 25 gp value for every door or doorway to be involved in the spell."
+        },
+        {
+          "page": 128,
+          "title": "Appendix II: Spell and Magical Item Index",
+          "table": {
+            "rows": [
+              [
+                "Web of Ways",
+                "Wiz 7",
+                "10"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Volo’s Guide to All Things Magical",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-volos-guide-to-all-things-magical:wizard-9-wanderingsymbol": {
+      "sections": [
+        {
+          "page": 11,
+          "text": "Wandering Symbol\n\n(Wiz 9; Alteration, Conjuration/Summoning, Invocation/Evocation)\n\nRange: Touch Components: V, S, M"
+        },
+        {
+          "page": 11,
+          "table": {
+            "rows": [
+              [
+                "Duration:",
+                "Special"
+              ],
+              [
+                "Casting Time:",
+                "2 turns"
+              ],
+              [
+                "Area of Effect:",
+                "Special"
+              ],
+              [
+                "Saving Throw:",
+                "Special"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 11,
+          "text": "This spell is cast to include two to nine different surfaces located within a 1-mile-radius sphere, all of which must be touched by the caster during the casting of the spell. This enchantment creates two magical symbols of the types described in the 8th-level symbol spell and having all of the properties of those writings save that the caster cannot trigger and is immune to all effects of his or her own symbols. In addi-tion, wandering symbols are not stationary. They can move by them-selves to one of the up to nine different surfaces touched during casting. (If less than nine spots are touched, less than nine are utilized.) Except initially, when the symbols must appear at two different spots, each of the chosen surfaces can hold one or both of the symbols.\n\nWandering symbols stay at specified surfaces until triggered to go to others or move about from designated surface to surface at random. Nonrandom appearance sequences and conditions are set at the time of the spell’s casting and cannot later be changed. Triggered symbols deal their usual damage to intruders activating them and are spent in doing so. A wandering symbol spell is not ended by the discharge of only one of its symbols, and the symbols can be commanded to keep apart during casting, so that only one ever appears in a given location. The expenditure of all symbols in a wandering symbol spell or a dispel magic successfully cast on all of the symbol locations set in its casting ends the spell.\n\nThe nine surfaces (often doors) set during spellcasting become “sen-sors” for the spell. The symbols can be called to a locale when one of the"
+        },
+        {
+          "page": 11,
+          "text": "surfaces designated by the spell detects either the approach of a crea-ture of a certain alignment; the discharge of magic in an adjacent area that is not sourced in the caster of the wandering symbols spell; or the approach of any creature who does not bear a certain token, wear a certain uniform or badge, or speak a certain password.\n\nFor each of the surface locations the wandering symbols is to be able to travel among, the material components of this spell are a sweet water potion, gem dust from translucent crushed gemstones (of one color or colorless) worth not less than 1,000 gp, and powdered black opal worth not less than 1,000 gp."
+        },
+        {
+          "page": 128,
+          "title": "Appendix II: Spell and Magical Item Index",
+          "table": {
+            "rows": [
+              [
+                "Wandering Symbol",
+                "Wiz 9",
+                "11"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Volo’s Guide to All Things Magical",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-volos-guide-to-all-things-magical:priest-5-wanderingglyphs": {
+      "sections": [
+        {
+          "page": 11,
+          "text": "Wandering Glyphs (Pr 5; Abjuration, Evocation)"
+        },
+        {
+          "page": 11,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Guardian"
+              ],
+              [
+                "Range:",
+                "Touch"
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Duration:",
+                "Special"
+              ],
+              [
+                "Casting Time:",
+                "Special"
+              ],
+              [
+                "Area of Effect:",
+                "Special"
+              ],
+              [
+                "Saving Throw:",
+                "Special"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 11,
+          "text": "This spell is cast to include two to six different surfaces located within a 1-mile-radius sphere, all of which must be touched and out-lined with burning incense by the caster during the casting of the spell as in the 3rd-level priest glyph of warding spell. Wandering glyphs creates two glyphs of the same type as those created by a glyph of warding7 spell; the glyphs have all of the properties of normal glyphs of warding save that the caster cannot trigger and is immune to all effects of his or her own glyphs of warding. In addition, wandering glyphs are not stationary. They can move by themselves to one of the up to six dif-ferent surfaces touched during casting, though they can never both be in the same place. (If less than six spots are touched, less than six are utilized.)\n\nThe time required to cast the spell is equal to the time required to trace the areas desired to be protected by the glyphs. This time is equal to 1 round for every 5 square feet of area to be protected. A caster can protect at each of up to six locations an area equal to a square the sides of which are equal to his or her level in feet. The casting of this spell may in no case exceed 8 hours.\n\nWandering glyphs stay at specified surfaces until triggered to go to others or move about from designated surface to surface at random. Nonrandom appearance sequences and conditions are set at the time of the spell’s casting and cannot later be changed. Triggered glyphs deal their usual damage to intruders activating them and are spent in doing so. A wandering glyph spell is not ended by the discharge of only one of its glyphs, and the glyphs can be commanded to keep apart during cast-ing, so that only one ever appears in a given location. The expenditure of all glyphs in a wandering glyph spell ends the spell.\n\nThe six surfaces (often doors) set during spellcasting become “sen-sors” for the spell. The glyphs of warding can be called to a locale when one of the surfaces designated by the spell detects either the approach of a creature of a certain alignment; the discharge of magic in an adja-cent area that is not sourced in the caster of the wandering glyphs spell; or the approach of any creature who does not bear a certain token, wear a certain uniform or badge, or speak a certain password.\n\nThe material components of this spell are enough incense to trace the areas to be protected, a drop of holy (or unholy) water for each loca-tion, and a black opal worth at least 250 gp. If any location to be pro-tected exceeds 50 square feet, the locations must also be sprinkled with at least 2,000 (total) gp worth of powdered diamond."
+        },
+        {
+          "page": 11,
+          "text": "7 Some glyphs are detailed in the Pages From the Mages sourcebook, aside from the general guidelines given in the Player’s Handbook."
+        },
+        {
+          "page": 128,
+          "title": "Appendix II: Spell and Magical Item Index",
+          "table": {
+            "rows": [
+              [
+                "Wandering Glyphs",
+                "Pr 5",
+                "11"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Volo’s Guide to All Things Magical",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-volos-guide-to-all-things-magical:wizard-4-dweomerflow": {
+      "sections": [
+        {
+          "page": 20,
+          "text": "Dweomerflow (Wiz 4; Alteration)"
+        },
+        {
+          "page": 20,
+          "table": {
+            "rows": [
+              [
+                "Range:",
+                "20 yards or touch"
+              ],
+              [
+                "Components:",
+                "V, S"
+              ],
+              [
+                "Duration:",
+                "1 round"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 20,
+          "text": "C a s t i n g T i m e : 4"
+        },
+        {
+          "page": 20,
+          "table": {
+            "rows": [
+              [
+                "Area of Effect:",
+                "One person or one item"
+              ],
+              [
+                "Saving Throw:",
+                "Special"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 20,
+          "text": "This spell can be cast in one of two fashions. In the first version, dweomerflow is cast on a spellcaster by another being or by the spell-caster himself or herself. The spell causes the next spell the recipient spellcaster casts to be unaffected in casting and particulars but to flow from the caster into a prepared receptacle instead of taking its usual effect. No saving throws are required or permitted by the spell-caster or the receptacle. Appropriate receptacles include a focal stone, a crystal ball, or another item that can hold magics within itself, such as a magical item in need of recharging, crucibles tem-porarily empowered by spells to accept enchantments, artifacts, and the like. If the item is destroyed or later affected by spells that force it to disgorge stored magics, the “flowed” spell is released then.\n\n• Dweomerflow creates a resonating field between the recipient spellcaster and the item to be infused with a spell. If the item is not present or not within range when the spell takes effect, the dweomerflow creates a ghostly swirling radiance which fades if an alternative item cannot be found or brought within range within the single round of the spell’s duration, and the spell is wasted.\n\nThe second version of dweomerflow allows the spellcaster to transfer charges or stored spells from item to item, such as a charge from one wand of lightning to another or a spell from one ring of spell storing to another. When this version of dweomerflow is cast, a saving throw vs. spell must be made by both items involved. If the sending item fails its saving throw, the dweomer-flow spell is ruined, but no charges or stored spells are lost. If the\n\nreceiving spell fails its saving throw, the charge or spell being transferred is lost—sometimes with spectacular effects—along with the dweomerflow. In this version of the spell, the spellcaster"
+        },
+        {
+          "page": 20,
+          "text": "must be touching both items involved to provide a “bridge” for the spell energy involved."
+        },
+        {
+          "page": 128,
+          "title": "Appendix II: Spell and Magical Item Index",
+          "table": {
+            "rows": [
+              [
+                "Dweomerflow",
+                "Wiz 4",
+                "20"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Volo’s Guide to All Things Magical",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-volos-guide-to-all-things-magical:wizard-4-meraldsmeld": {
+      "sections": [
+        {
+          "page": 20,
+          "text": "Merald’s Meld (Wiz 4; Alteration)\n\nRange: Touch Components: V, S, M"
+        },
+        {
+          "page": 20,
+          "table": {
+            "rows": [
+              [
+                "Duration:",
+                "Permanent"
+              ],
+              [
+                "Casting Time:",
+                "1 round"
+              ],
+              [
+                "Area of Effect:",
+                "Two nonliving objects"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 20,
+          "text": "This spell is used to bind two objects together without any physi-cal attachments. The caster must touch both items to be linked and move them into conjunction with each other into the desired join position; the magic then forms a permanent join. Organic objects can be melded, but living or undead material cannot.\n\nThe two items need not be materials that would normally adhere to each other and need not fit to form a large meeting sur-face; Meralds meld fuses them into a join that is unbreakable under normal circumstances. The two melded items are not actu-ally altered in any way, which is why a particular item can be involved in an infinite number of melds.\n\nA Merald’s meld can be broken, separating the fused items without harming them in any way, by application of four dispel magic spells specifically to the join or joins unless a crown meld was later applied to the linked items. If a crown meld has been applied, all of the melds are impervious to any number of dispel magics as if the entire item were made without magical joinery.\n\nIf an item containing melds fails an item saving throw, the most common result is that one of the melds fails, separating the joined pieces, rather than the materials of the item being shattered, burned, or otherwise affected. Again, the joins do not separate in this way if a crown meld has been applied.\n\nThe material components of this spell are a flake or drop of resin, an iron filing or sliver, a strand of spider silk, and a paste made of ground legumes."
+        },
+        {
+          "page": 128,
+          "title": "Appendix II: Spell and Magical Item Index",
+          "table": {
+            "rows": [
+              [
+                "Merald’s Meld",
+                "Wiz 4",
+                "20"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Volo’s Guide to All Things Magical",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-volos-guide-to-all-things-magical:wizard-4-obarslesserpurification": {
+      "sections": [
+        {
+          "page": 20,
+          "text": "Obar’s Lesser Purification (Wiz 4; Abjuration)\n\nRange: 3 yards Components: V, S, M Duration: Permanent Casting Time: 4"
+        },
+        {
+          "page": 20,
+          "table": {
+            "rows": [
+              [
+                "Area of Effect:",
+                "One item or a volume of liquid or raw materials no greater than the caster’s body volume"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 20,
+          "text": "This spell destroys any curses, magical tracers linked to other spells or magics, and remnants of previous magics from a single nonliving item (which may be composed of any number of materi-als) or a single body of liquid (in puddle form or filling a con-tainer). The spell causes its target material to glow to indicate the presence of active or not-yet-unleashed magics in the item or sub-stances the spell is applied to, but it does not trigger, alter, or iden-tify such dweomers. Obar’s lesser purification affects dry or powdered materials of the same volume as a liquid if they are gathered into a heap or continuous volume (for example, filling a cup or coffer), but does not affect recently living materials, such as the bodies of beings who have been dead for less than a month or who are now undead. Obar’s lesser purification also serves to purge liquids—such as those used in the making of potions or magic-related unguents, baths, or tinctures—of impurities, either"
+        },
+        {
+          "page": 21,
+          "text": "natural or magical in origin. It performs this secondary function simultaneously with its major dweomer-related purging.\n\nThe material components are a pinch of limestone dust, a pinch of salt, and three drops from a potion of sweet water."
+        },
+        {
+          "page": 128,
+          "title": "Appendix II: Spell and Magical Item Index",
+          "table": {
+            "rows": [
+              [
+                "Obar’s Lesser Purification",
+                "Wiz 4",
+                "20"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Volo’s Guide to All Things Magical",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-volos-guide-to-all-things-magical:wizard-5-abeyance": {
+      "sections": [
+        {
+          "page": 21,
+          "text": "Abeyance (Wiz 5; Alteration)\n\nRange: Touch C o m p o n e n t s : V , S Duration: Special Casting Time: 5"
+        },
+        {
+          "page": 21,
+          "table": {
+            "rows": [
+              [
+                "Area of Effect:",
+                "1 focal stone or 1 magical item"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 21,
+          "text": "This spell may be cast in one of two forms. In the most com-monly used form, this magic freezes another spell that has earlier been cast into a focal stone so that it will delay its execution indefi-nitely, not taking effect for years, if need be, until released by a dweomerflow, wondrous web or holy vesting spell; by the shatter-ing of the focal stone; or by certain other spells that can extract magics from within such a magical prison, (It should be noted that dispel magic is not one of these.) The abeyance is broken by any such contact, freeing the spell to take instant effect, but if the contact is with a dweomerflow, wondrous web, or holy vesting spell, the abeyance fades but the stored magic is not released, being conveyed instead to another magical receptacle.\n\nThe second way that abeyance can be used affects only magical items (not artifacts). If the caster of the abeyance manages to directly touch a magical item with his or her bare flesh as this spell is cast, the next time the magical item is activated, its effect is delayed from taking effect for 1 round, and the abeyance dissipates thereafter."
+        },
+        {
+          "page": 128,
+          "title": "Appendix II: Spell and Magical Item Index",
+          "table": {
+            "rows": [
+              [
+                "Abeyance",
+                "Wiz 5",
+                "21"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Volo’s Guide to All Things Magical",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-volos-guide-to-all-things-magical:wizard-5-eternalflame": {
+      "sections": [
+        {
+          "page": 21,
+          "text": "Eternal Flame (Wiz 5; Alteration, Necromancy)\n\nRange: Touch Components: V, S, M Duration: Special Casting Time: 5"
+        },
+        {
+          "page": 21,
+          "table": {
+            "rows": [
+              [
+                "Area of Effect:",
+                "One item or body not exceeding twice the caster’s own body volume in size"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 21,
+          "text": "The name of this spell comes from a poetic name for magic attributed originally to the elves. Eternal flame can be cast to affect an item or a body. If this spell is cast on an object or body that has a volume more than twice that of the caster, it fails and is wasted.\n\nTransmitted only by direct touch, this spell imbues an item with a receptive neutral enchantment that causes it to readily\n\naccept later magics cast or transferred (by dweomerflow spells, for example) into it. In other words, eternal flame allows magic to be fed into an item simply by casting spells in the normal way and choosing the item as the target, but then willing the spell to enter and not harm the item. (In other words, it makes a dweomerflow spell unnecessary unless a spell is being transferred from another item such as a focal stone.)  One spell or magical effect per level of the caster of the eternal flame can enter the affected item without a saving throw being needed for the item, any chance of the trans-fer failing, or any damage occurring to spell or item. There is no time limit to this entry of powers, but the opportunity to imbue them is ended by the casting of an awakening spell on the item.\n\nNote that unlike the enchant an item spell, eternal flame merely allows an item to hold enchantments within itself—it does not"
+        },
+        {
+          "page": 21,
+          "text": "enchant the item so as to allow it to emit enchantments flowed into it as controllable powers. In other words, an item affected by an eternal flame spell bears a dweomer and may hold magics within it, but it is not a usable magical item until the magics to give it powers have been conveyed into it and an awakening spell suc-cessfully cast upon it. (In other words, this spell handles only the very beginnings of the process that the enchant an item spell encompasses.) Unless or until power transfer occurs and an awak-ening spell is cast, the item is an item storing magic that no one can call upon in any controlled way—though if the item itself is shattered, the magics within it will usually find instant and explo-sive release.\n\nThis spell can also be cast on living, dead, or undead mam-malian bodies by touch. It completely attunes body tissues to fully receive a spell. The next spell to come into contact with a body prepared by an eternal flame spell takes full effect, exhibiting max-imum possible duration, beneficial effect, damage, or whatever— even if a saving throw is normally necessary for the body to be affected at all—and does not require the affected being to make any saving throw, system shock survival roll, or resurrection sur-vival roll, even if one is normally imperative. (Note that a clerical turning or dispelling attempt is not a spell.) Two schools of wiz-ardry spells are exceptions to this: enchantment/charm and illu-sion/phantasm. An eternal flame does not cause the effectiveness of enchantment/charm or illusion/phantasm spells to be changed for the affected body at all.\n\nThe material component of an eternal flame spell is a spark struck by the impact of an item bearing a dweomer from a rock, bladed weapon, or metal item that bears some sort of dweomer.\n\n(Neither item is harmed in any way by the spell.)"
+        },
+        {
+          "page": 128,
+          "title": "Appendix II: Spell and Magical Item Index",
+          "table": {
+            "rows": [
+              [
+                "Eternal Flame",
+                "Wiz 5",
+                "21"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Volo’s Guide to All Things Magical",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-volos-guide-to-all-things-magical:wizard-5-focalstone": {
+      "sections": [
+        {
+          "page": 21,
+          "text": "Focal Stone (Wiz 5; Alteration)"
+        },
+        {
+          "page": 21,
+          "table": {
+            "rows": [
+              [
+                "Range:",
+                "Touch"
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Duration:",
+                "Permanent"
+              ],
+              [
+                "Casting Time:",
+                "1 round"
+              ],
+              [
+                "Area of Effect:",
+                "1 clear or translucent gemstone of crystalline structure no larger in size than the caster’s balled fist"
+              ],
+              [
+                "Saving Throw:",
+                "Special"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 21,
+          "text": "This spell transforms the internal structure of a clear or translucent gemstone of crystalline structure no larger in size than the caster’s balled fist to enable it to receive and hold a spell dweomer (usually cast into it by use of a dweomerflow spell). At the time the spell is cast, roll an item saving throw for the gem-stone vs. magical fire (rock, crystal vs. magical fire). Success means that the spell is successful; failure destroys the gemstone. Gemstones of above-normal quality may receive a bonus to the saving throw at the DM’s discretion (usually from +1 to up to +3 for flawless or otherwise extremely exceptional quality stones).\n\nThe gemstone glows with a soft internal radiance once focal stone is cast (which in some markets raises its value), and it emits a faint dweomer. If immersed in a poisonous liquid, the focal stone turns a vivid purple and can be commanded by touch and will to neutralize poison. If so commanded, the focal stone dissolves and is destroyed, but it leaves the liquid safe to drink or touch.\n\nA focal stone otherwise has no special properties; contrary to popular belief, it cannot reach out and trap spells cast near it or suck in passing enchanted creatures, though it is an ideal recepta-"
+        },
+        {
+          "page": 22,
+          "text": "Andratha casts focal stone.\n\ncle for the life force of a being using a magic jar spell. The focal stone spell does not prevent the focal stone from being shattered by deliberate attack (a crushing blow, for instance), but does pre-vent it from being damaged by natural and magical heat, flame, lava, extreme cold, or mineral contamination. Shattering a focal stone immediately unleashes the full effects of any spell stored in it in a manner determined by the DM. A dispel magic cast on such a stone does not affect it or any stored magics.\n\nThe material component is a pinch of any sort of opal dust."
+        },
+        {
+          "page": 128,
+          "title": "Appendix II: Spell and Magical Item Index",
+          "table": {
+            "rows": [
+              [
+                "Focal Stone",
+                "Wiz 5",
+                "21"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Volo’s Guide to All Things Magical",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-volos-guide-to-all-things-magical:wizard-5-veladarsvambrace": {
+      "sections": [
+        {
+          "page": 22,
+          "text": "Veladar’s Vambrace (Wiz 5; Alteration)\n\nRange: Touch Components: V, S, M Duration: Permanent Casting Time: 5"
+        },
+        {
+          "page": 22,
+          "table": {
+            "rows": [
+              [
+                "Area of Effect:",
+                "One item no larger in volume than the caster’s body volume"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 22,
+          "text": "This spell serves to strengthen inorganic substances so they do not rot or age. The caster touches one item, which may be crafted of any number of inorganic substances joined together but must not be larger in total volume than the caster’s body, and the vam-brace takes effect. Organic substances, such as glues, can be pres-ent in the object, but if they make up more than a tenth of its total volume, the spell fails. Any fractures or weaknesses existing in the item are purged, so that it is whole, looks like new and is free of blemishes. In addition, fragile substances are hardened, and hard"
+        },
+        {
+          "page": 22,
+          "text": "substances made more resilient; an item treated with Veladar’s vambrace gains a bonus of +5 on all item saving throws vs. acid, crushing blow, disintegration, fall, normal fire, and cold.\n\nThe material components of this spell are a whole diamond of not less than 2,000 gp value, a sliver or chunk of ironwood of the same size or larger than the diamond, a piece of chitin of about the same size from a beholder, ankheg, or bulette, and a drop of giant slug spittle."
+        },
+        {
+          "page": 128,
+          "title": "Appendix II: Spell and Magical Item Index",
+          "table": {
+            "rows": [
+              [
+                "Veladar’s Vambrace",
+                "Wiz 5",
+                "22"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Volo’s Guide to All Things Magical",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-volos-guide-to-all-things-magical:wizard-6-crownmeld": {
+      "sections": [
+        {
+          "page": 22,
+          "text": "Crown Meld (Wiz 6; Alteration)\n\nRange: Touch Components: V, S, M"
+        },
+        {
+          "page": 22,
+          "table": {
+            "rows": [
+              [
+                "Duration:",
+                "Permanent"
+              ],
+              [
+                "Casting Time:",
+                "1 round"
+              ],
+              [
+                "Area of Effect:",
+                "One item"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 22,
+          "text": "This spell is used by mages to securely bind together either the melded pieces of an item that will later be made into a magical item or—more rarely—to securely bind a fragile item (a repaired boat, for example) upon whose wholeness lives will depend. A crown meld is necessary whenever more than four different substances are used in the making of a magical item or whenever four or more Merald’s meld spells are used in the construction of such an item.\n\nA crown meld links multiple preexisting melds together into a resilient whole, fusing disparate pieces into a single item so that they are one whole, unflawed, continuous piece. If the item is later subjected to stress—for instance, placed in a situation where it must make a saving throw—the item makes a single saving throw and is considered, for the purposes of the result, to be made entirely of whichever of its component substances gets the most favorable saving throw. For instance, a ceremonial scepter made of wood topped with a glass figurine crown melded to it would save as thin wood against a fall, but as glass against fire.\n\nThe material components of this spell are a lump of resin as large as the caster’s thumb, an iron nail, a strand of spider silk, a handful of paste made of ground legumes, and a flawless diamond of any size and at least 2,000 gp value."
+        },
+        {
+          "page": 128,
+          "title": "Appendix II: Spell and Magical Item Index",
+          "table": {
+            "rows": [
+              [
+                "Crown Meld",
+                "Wiz 6",
+                "22"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Volo’s Guide to All Things Magical",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-volos-guide-to-all-things-magical:wizard-6-wondrousweb": {
+      "sections": [
+        {
+          "page": 22,
+          "text": "Wondrous Web (Wiz 6; Alteration)\n\nRange: Touch Components: V, S, M"
+        },
+        {
+          "page": 22,
+          "table": {
+            "rows": [
+              [
+                "Duration:",
+                "1 round/level"
+              ],
+              [
+                "Casting Time:",
+                "1 round"
+              ],
+              [
+                "Area of Effect:",
+                "Special"
+              ],
+              [
+                "Saving Throw:",
+                "Special"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 22,
+          "text": "This spell is used to imbue readied items with magical powers. The caster touches first the destination item and then any other items that hold magic that is to be drained into the destination item. The items to be drained may be potions, spell scrolls, parch-ments with magical command words or inscriptions, focal stones, or existing magical items.\n\nA wondrous web forms a humming network of glowing, white, visible lines of magical force as the caster touches the various items to be involved. These remain visible until the spell ends, whereupon they fade. One power or control property is trans-ferred per round to the destination item. The absorption of pow-ers can often be seen by observers due to the sequential disappearance of focal stones, spell scrolls, and the like. Powers"
+        },
+        {
+          "page": 23,
+          "text": "and magical controls drained by a wondrous web are transferred intact to the destination item and there combined harmoniously, being held within the item in stable magical stasis until the item is awakened by use of an awakening spell. (Control conditions are attached to the magics they are intended for, powers that are to work in sequence are arranged that way, and so on.)\n\nOnly existing magical items are allowed a saving throw against this spell. Any item having less than three effects or functions has a base saving throw of 7; any item with four or more effects or functions has a base saving throw of 9 and adds one point per function beyond four. If the item successfully saves against the effect of wondrous web, it is unaffected. If it fails, the wondrous web draws a random function out of it. If any of its effects or func-tions drain charges to function, they are affected first, and 1d4 charges are transferred per round, not the ability to perform the function. For items lacking charges, the ability to perform the effect is permanently taken from the item, possibly destroying it or rendering it nonmagical. The wondrous web spell provides no mit-igation or protection against any explosive effects that might be built in to the destruction of an item.\n\nWondrous web can be ended prematurely if the caster so wills. Whichever magic is in transit (if any remain untransferred) when the spell is ended is ruined and lost, but those that have already entered the destination item are unaffected, as are the powers or properties not yet taken from their original holding places. A dis-pel magic also disrupts a wondrous web spell, but other magical\n\nattacks (short of a properly worded limited wish or wish spell) do not affect it. Missiles or thrown weapons that strike a wondrous web are teleported a 1d6x10 feet away in a random direction but are otherwise unharmed.\n\nThe material components are six strands of spider silk and a piece of fishing net or lace."
+        },
+        {
+          "page": 128,
+          "title": "Appendix II: Spell and Magical Item Index",
+          "table": {
+            "rows": [
+              [
+                "Wondrous Web",
+                "Wiz 6",
+                "22"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Volo’s Guide to All Things Magical",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-volos-guide-to-all-things-magical:wizard-7-awakening": {
+      "sections": [
+        {
+          "page": 23,
+          "text": "Awakening (Wiz 7; Enchantment, Invocation)\n\nRange: Touch Components: V, S, M"
+        },
+        {
+          "page": 23,
+          "table": {
+            "rows": [
+              [
+                "Duration:",
+                "Permanent"
+              ],
+              [
+                "Casting Time:",
+                "2 rounds"
+              ],
+              [
+                "Area of Effect:",
+                "One item"
+              ],
+              [
+                "Saving Throw:",
+                "Special"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 23,
+          "text": "This spell is used to activate a touched magical item bearing mul-tiple enchantments or exhibiting multiple functions. It is an alterna-tive to the better-known enchant an item spell, but accomplishes less. To create a magical item with an awakening spell, several other spells must be used first, including eternal flame and usually wondrous web or holy vesting and various dweomerflow castings. Awakening can be used on a magical item that has been created with an enchant an item spell if additional powers are added to the item after its initial creation and enough use of the item has occurred to call upon all of the original powers at least once.\n\nWhen the spell is cast, the item must make a saving throw to determine if the awakening has been successful. The item’s base saving throw is the same as the caster’s saving throw vs. spell, modified as follows: a -1 penalty per being other than the spell-caster who cast spells on the item during preparation or con-tributed magics that were put into the item before the awakening attempt, a +1 bonus per meld and crown meld spell existing on the item, and a +1 bonus if both an eternal flame and a Veladar’s"
+        },
+        {
+          "page": 23,
+          "text": "vambrace, Nulathoe’s ninemen, or holy might spell were cast on the item before the awakening attempt. These bonuses are cumu-lative, but a roll of 1 is always a failure.\n\nThe failure of an awakening attempt means either the item crumbles to worthless dust or explodes violently. Roll 1d6; a result of 1 or 2 means an explosion occurs similar to a fireball centered on the item that deals 1d6 points of damage per level of the awak-ening caster and in addition destroys the item utterly. A roll of 4-6 means that the item collapses into dust. A wind will rise from nowhere to carry this dust away, and even if some dust is some-how retained, it is magically inert and worthless.\n\nSuccess of the awakening attempt means the item is awakened instantly into operation. It functions perfectly, though if the creator has been careless or inattentive in his or her preparations, the item’s performance may involve some surprises. A successful awak-ening may be heralded by a flash of light from the item, but this effect is never a harmful discharge of wild magic or item powers.\n\nThe material components for this spell are a single wizard spell scroll bearing at least as many spells as the item has functions, a gem of any sort of not less than 2,500 gp value each for each item function, and a living plant that has been altered by magic. Some sages believe an awakening is more likely to succeed (an additional\n\n+l bonus to the item’s saving throw at the DM’s discretion) if a random dweomer-bearing component is also present in the spell-casting components."
+        },
+        {
+          "page": 128,
+          "title": "Appendix II: Spell and Magical Item Index",
+          "table": {
+            "rows": [
+              [
+                "Awakening",
+                "Wiz 7",
+                "23"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Volo’s Guide to All Things Magical",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-volos-guide-to-all-things-magical:wizard-7-azundelspurification": {
+      "sections": [
+        {
+          "page": 23,
+          "text": "Azundel’s Purification (Wiz 7; Abjuration)"
+        },
+        {
+          "page": 23,
+          "table": {
+            "rows": [
+              [
+                "Range:",
+                "3 yards"
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Duration:",
+                "Permanent"
+              ],
+              [
+                "Casting Time:",
+                "1 round"
+              ],
+              [
+                "Area of Effect:",
+                "One item or a volume of liquid or raw materials no greater than the caster’s body volume"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 23,
+          "text": "Similar to Obar’s lesser purification, this more potent spell destroys any curses, magical tracers linked to other spells or magics, and remnants of previous magics from a single nonliving item (which may be composed of any number of materials) or a single body of liq-uid (in puddle form or filling a container). In addition, Azundel’s purification expunges any existing wizard spells or special spell-like abilities imposed by a wizard on an item without setting them off. Note that such magics are not identified, but simply obliterated. The spell causes its target material to glow to indicate the presence of active or not-yet-unleashed priest spells or priest-imposed spell-like abilities in the item or substances the spell is applied to that are not removed by this spell. It does not trigger, alter, or identify such dweomers, nor does it destroy or remove them.\n\nAzundel’s purification affects dry or powdered materials of the same volume as a liquid if they are gathered into a heap or contin-uous volume (for example, filling a cup or coffer), but does not affect recently living materials, such as the bodies of beings who have been dead for less than a month or who are now undead. Azundel’s purification also serves to purge liquids—such as those\n\nused in the making of potions or magic-related unguents, baths, or tinctures—of impurities, either natural or magical in origin. It performs this secondary function simultaneously with its major dweomer-related purging.\n\nIf this spell is cast twice on the same item or material, regardless of how much time elapses between the castings, all component"
+        },
+        {
+          "page": 24,
+          "text": "parts of the item are rendered as fine as possible. All internal and visible imperfections are removed, and the craftsmanship of the material’s shaping and adornment, plus the nature of the material itself is raised to the finest possible state. A crude cudgel or a toy sword, for example, could be transformed into exceptional show-pieces by this spell, items fine enough to take the most powerful and complex magical enchantments.\n\nThe material components of this spell are a pinch of dust from a powdered focal stone, a flawless diamond of any size or value, and at least three drops of a potion of sweet water."
+        },
+        {
+          "page": 128,
+          "title": "Appendix II: Spell and Magical Item Index",
+          "table": {
+            "rows": [
+              [
+                "Azundel’s Purification",
+                "Wiz 7",
+                "23"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Volo’s Guide to All Things Magical",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-volos-guide-to-all-things-magical:wizard-7-bloodlink": {
+      "sections": [
+        {
+          "page": 24,
+          "text": "Blood Link (Wiz 7; Necromancy)\n\nRange: Touch Components: V, S, M"
+        },
+        {
+          "page": 24,
+          "table": {
+            "rows": [
+              [
+                "Duration:",
+                "1 turn"
+              ],
+              [
+                "Casting Time:",
+                "1 round"
+              ],
+              [
+                "Area of Effect:",
+                "1 sentient creature"
+              ],
+              [
+                "Saving Throw:",
+                "Neg."
+              ]
+            ]
+          }
+        },
+        {
+          "page": 24,
+          "text": "This spell can only be used in conjunction with a permanency wizard spell or a permanency prayer priest spell. It must be cast within 1 turn preceding either of these spells to have any effect at all.\n\nA blood link enables a caster to drain another sentient creature of the 1-point Constitution loss involved in casting a permanency-related magic. Unwitting or unwilling target creatures gain a sav-ing throw to break a blood link, avoiding this loss. The caster must touch this target creature. If the creature is able to move, hostile, or suspicious, a successful attack roll is required.\n\nNote that use of this spell is not a good act; good- and neutral-aligned casters imperil their moral standing unless there are divine commands or other circumstances mitigating the spell’s use (such as a willing worshiper of the same faith or a loved one desiring to make the sacrifice for the spellcaster). The DM must adjudicate such situations.\n\nThe material components of this spell are a short length of chain carved from zalantar wood, three walnut shell halves, and a drop of blood."
+        },
+        {
+          "page": 128,
+          "title": "Appendix II: Spell and Magical Item Index",
+          "table": {
+            "rows": [
+              [
+                "Blood Link",
+                "Wiz 7",
+                "24"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Volo’s Guide to All Things Magical",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-volos-guide-to-all-things-magical:wizard-8-dweomerdivination": {
+      "sections": [
+        {
+          "page": 24,
+          "text": "Dweomer Divination (Wiz 8; Divination)"
+        },
+        {
+          "page": 24,
+          "table": {
+            "rows": [
+              [
+                "Range:",
+                "Touch"
+              ],
+              [
+                "Components:",
+                "V, S"
+              ],
+              [
+                "Duration:",
+                "1 round/level"
+              ],
+              [
+                "Casting Time:",
+                "3 rounds"
+              ],
+              [
+                "Area of Effect:",
+                "One item"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 24,
+          "text": "This spell reveals things about a touched item in an unfolding process that continues until all information about the item has been gained or the spell duration expires. If the same caster employs another dweomer divination on an item already examined by him or her by use of this spell, the magic skips over informa-tion the caster has already gained to reveal new information.\n\nIn the first round of a dweomer divination, all dweomers pres-ent on the item or linked to it are revealed; on the second round, any alignment or class restrictions or special benefits associated with the item are identified; in the third round, the primary func-tion or most powerful dweomer on the item is fully revealed—in other words, how it works—to the dweomer divination caster; dur-ing the fourth round any word of activation or command process"
+        },
+        {
+          "page": 24,
+          "text": "associated with that primary power is revealed; and on the fifth round, anything wrong with, or missing from, the functioning of that power is clearly and fully identified. These successive rounds of inquiry occur even if there are no words or magical problems associated with the power, and at the end of each round, the caster is made positively aware of such absences.\n\nOn subsequent rounds, this process is repeated for any addi-tional item powers or properties after the primary or most power-ful one in descending order of intensity of their dweomer or importance of their effect until all item powers have been explored.\n\n(In other words, the cycle of rounds three through five repeats as necessary.) The spell then turns to revealing any additional control words or operating restrictions on the item for a round (such as special purposes or personal linkages), recharging methods or the confirmed absence of same on the next round, and some images of how the item was made on subsequent rounds.\n\nNote that all information gained after the first round occurs only for items that have been enchanted, not normal tools, furni-ture, or garments. Upon normal items dweomer divination essen-tially performs as a very sophisticated, but ultimately little more informative, detect magic.\n\nA dweomer divination ends immediately if the caster neglects to touch or handle the item for an entire round or if the item is found to bear no dweomer. Note that a powerful spell that touches an item—a fireball blast that flings a weapon down a hall, for example—leaves a\n\ntrace dweomer on the item for 1 day per level of the spell, so that nonenchanted items can still bear trace dweomers. Magics meant to be permanent or long-lasting and spells that wait quiescent indefi-nitely for specific trigger conditions to occur leave dweomers of much longer duration—months or years per spell level—on items in contact with them. The spell reveals the approximate nature of such associate dweomers, but not what their precise damage, extent, or trigger conditions were or are.\n\nNote that a dweomer divination provides no protection against curses or magical traps placed on items other than to identify them in its unfolding process, and it does not delay or prevent such traps’ or curses’ normal functioning in any way. Dweomer divination may well also not reveal side effects of using an item that its enchanter did not intend or foresee."
+        },
+        {
+          "page": 128,
+          "title": "Appendix II: Spell and Magical Item Index",
+          "table": {
+            "rows": [
+              [
+                "Dweomer Divination",
+                "Wiz 8",
+                "24"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Volo’s Guide to All Things Magical",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-volos-guide-to-all-things-magical:priest-4-dweomerflow": {
+      "sections": [
+        {
+          "page": 27,
+          "text": "Dweomerflow (Pr 4; Alteration)"
+        },
+        {
+          "page": 27,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "All"
+              ],
+              [
+                "Range:",
+                "20 yards or touch"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 27,
+          "text": "Components: V,S Duration: 1 round Casting Time: 7"
+        },
+        {
+          "page": 27,
+          "table": {
+            "rows": [
+              [
+                "Area of Effect:",
+                "One person or one item"
+              ],
+              [
+                "Saving Throw:",
+                "Special"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 27,
+          "text": "This spell can be cast in one of two fashions. In the first ver-sion, dweomer flow is cast on a spellcaster by another being or by the spellcaster himself or herself. The spell causes the next spell the recipient spellcaster casts to be unaffected in casting and par-ticulars but to flow from the caster into a prepared receptacle instead of taking its usual effect. No saving throws are required or"
+        },
+        {
+          "page": 27,
+          "text": "permitted by the spellcaster or the receptacle. Appropriate recep-tacles include a focal stone, a crystal ball, or another item that can hold magics within itself, such as a magical item in need of recharging, crucibles temporarily empowered by spells to accept enchantments, artifacts, and the like. If the item is destroyed or later affected by spells that force it to disgorge stored magics, the “flowed” spell is released then.\n\nDweomerflow creates a resonating field between the recipient spellcaster and the item to be infused with a spell. If the item is not present or not within range when the spell takes effect, the dweomerflow creates a ghostly swirling radiance which fades if an alternative item cannot be found or brought within range within the single round of the spell’s duration, and the spell is wasted.\n\nA holy water font or consecrated altar can accept up to a dozen flowed spells to be released separately, one per round, at any time thereafter by any being of the faith the holy object is consecrated to who touches the altar and wills the magics forth. The targets, aims, and areas of effect of such magics are under the silent men-tal control of the being unleashing them, who need not be the caster of the dweomerflow or even of a class or level necessary to normally wield such magics. Any individual who is not aware of what magics are stored in a holy font or altar requires 1 round of contact with the holy object per stored spell to identify and gain control over such magics. One randomly chosen magic at a time is revealed—but only to beings of the same faith as the holy object or to wizards and priests employing dweomer divination or similar powerful magics.\n\nSpells of fifth or greater level must be accompanied by an abeyance spell cast on the altar or spell vessel within 1 turn of their being flowed into it—or they erupt back out again, visiting their full effects, at a random time and at a random target or area of effect. (Previous abeyance spells cast into the same altar or ves-sel do not suffice to govern a newly arrived flowed magic.)\n\nMost temple and shrine altars are imbued with powerful offen-sive spells by high-ranking clergy of the faith for lesser priests to use in defending the holy ground against intruders. Those plan-ning to despoil an altar are warned that breakage of a holy object; its exposure to fire, lightning, or the touch of unholy water; or cold iron used to chisel away holy symbols or inscriptions almost always awakens stored magics—to take effect right where the cause of their activation occurs!\n\nThe second version of dweomerflow allows the spellcaster to transfer charges or stored spells from item to item, such as a charge from one wand of lightning to another or a spell from one ring of spell storing to another. When this version of dweomerflow is cast, a saving throw vs. spell must be made by both items involved. If the sending item fails its saving throw, the dweomer-flow spell is ruined, but no charges or stored spells are lost. If the\n\nreceiving spell fails its saving throw, the charge or spell being transferred is lost—sometimes with spectacular effects—along with the dweomerflow. In this version of the spell, the spellcaster must be touching both items involved to provide a “bridge” for the spell energy involved."
+        },
+        {
+          "page": 128,
+          "title": "Appendix II: Spell and Magical Item Index",
+          "table": {
+            "rows": [
+              [
+                "Dweomerflow",
+                "Pr 4",
+                "27"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Volo’s Guide to All Things Magical",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-volos-guide-to-all-things-magical:priest-5-abeyance": {
+      "sections": [
+        {
+          "page": 27,
+          "text": "Abeyance (Pr 5; Alteration)"
+        },
+        {
+          "page": 27,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "All"
+              ],
+              [
+                "Range:",
+                "Touch"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 27,
+          "text": "Components: V,S"
+        },
+        {
+          "page": 28,
+          "text": "Duration: Special Casting Time: 8"
+        },
+        {
+          "page": 28,
+          "table": {
+            "rows": [
+              [
+                "Area of Effect:",
+                "l focal stone or 1 magical item"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 28,
+          "text": "This spell may be cast in one of two forms. In the most com-monly used form, this magic freezes another spell that has earlier been cast into a focal stone so that it will delay its execution indefi-nitely, not taking effect for years, if need be, until released by a dweomerflow, wondrous web or holy vesting spell; by the shatter-ing of the focal stone; or by certain other spells that can extract magics from within such a magical prison. (It should be noted that dispel magic is not one of these.) The abeyance is broken by any such contact, freeing the spell to take instant effect, but if the contact is with a dweomerflow, wondrous web, or holy vesting spell, the abeyance fades but the stored magic is not released, being conveyed instead to another magical receptacle.\n\nThe second way that abeyance can be used affects only magical items (not artifacts). If the caster of the abeyance manages to directly touch a magical item with his or her bare flesh as this spell is cast, the next time the magical item is activated, its effect is delayed from taking effect for 1 round, and the abeyance dissi-pates thereafter."
+        },
+        {
+          "page": 128,
+          "title": "Appendix II: Spell and Magical Item Index",
+          "table": {
+            "rows": [
+              [
+                "Abeyance",
+                "Pr 5",
+                "27"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Volo’s Guide to All Things Magical",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-volos-guide-to-all-things-magical:priest-5-eternalflame": {
+      "sections": [
+        {
+          "page": 28,
+          "text": "Eternal Flame (Pr 5; Alteration, Necromancy)"
+        },
+        {
+          "page": 28,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "All, Elemental Fire, Necromantic"
+              ],
+              [
+                "Range:",
+                "Touch"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 28,
+          "text": "Components: V, S, M Duration: Special Casting Time: 8"
+        },
+        {
+          "page": 28,
+          "table": {
+            "rows": [
+              [
+                "Area of Effect:",
+                "One item or body not exceeding twice the caster’s own body volume in size"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 28,
+          "text": "The name of this spell comes from a poetic name for magic attributed originally to the elves. Eternal flame can be cast to affect an item or a body. If this spell is cast on an object or body that has a volume more than twice that of the caster, it fails and is wasted.\n\nTransmitted only by direct touch, this spell imbues an item with a receptive neutral enchantment that causes it to readily accept later magics cast or transferred (by dweomerflow spells, for example) into it. In other words, eternal flame allows magic to be fed into an item simply by casting spells in the normal way and choosing the item as the target, but then willing the spell to enter and not harm the item. (In other words, it makes a dweomeflow spell unnecessary unless a spell is being transferred from another item such as a focal stone.) One spell or magical effect per level of the caster of the eternal flame can enter the affected item without a saving throw being needed for the item, any chance of the transfer failing, or any damage occurring to spell or item. There is no time limit to this entry of powers, but the opportunity to imbue them is ended by the casting of an awaken-ing spell on the item.\n\nNote that unlike the enchant an item spell, eternal flame merely allows an item to hold enchantments within itself—it does not enchant the item so as to allow it to emit enchantments flowed into it as controllable powers. In other words, an item affected by an eternal flame spell bears a dweomer and may hold magics within it, but it is not a usable magical item until the magics to give it powers have been conveyed into it and an awakening spell successfully cast upon it. (In other words, this spell handles only the very beginnings"
+        },
+        {
+          "page": 28,
+          "text": "of the process that the enchant an item spell encompasses.) Unless or until power transfer occurs and an awakening spell is cast, the item is an item storing magic that no one can call upon in any con-trolled way—though if the item itself is shattered, the magics within it will usually find instant and explosive release.\n\nThis spell can also be cast on living, dead, or undead mam-malian bodies by touch. It completely attunes body tissues to fully receive a spell. The next spell to come into contact with a body prepared by an eternal flame spell takes full effect, exhibiting max-imum possible duration, beneficial effect, damage, or whatever— even if a saving throw is normally necessary for the body to be affected at all—and does not require the affected being to make any saving throw, system shock survival roll, or resurrection sur-vival roll, even if one is normally imperative. (Note that a clerical turning or dispelling attempt is not a spell.) Two schools of wiz-ardry spells are exceptions to this: enchantment/charm and illu-sion/phantasm. An eternal flame does not cause the effectiveness of enchantment/charm or illusion/phantasm spells to be changed for the affected body at all.\n\nThe material component of an eternal flame spell is a spark struck by the impact of an item bearing a dweomer from a rock, bladed weapon, or metal item that bears some sort of dweomer.\n\n(Neither item is harmed in any way by the spell.)"
+        },
+        {
+          "page": 128,
+          "title": "Appendix II: Spell and Magical Item Index",
+          "table": {
+            "rows": [
+              [
+                "Eternal Flame",
+                "Pr 5",
+                "28"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Volo’s Guide to All Things Magical",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-volos-guide-to-all-things-magical:priest-5-focalstone": {
+      "sections": [
+        {
+          "page": 28,
+          "text": "Focal Stone (Pr 5; Alteration)"
+        },
+        {
+          "page": 28,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "All, Elemental Earth"
+              ],
+              [
+                "Range:",
+                "Touch"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 28,
+          "text": "Components: V S, M"
+        },
+        {
+          "page": 28,
+          "table": {
+            "rows": [
+              [
+                "Duration:",
+                "Permanent"
+              ],
+              [
+                "Casting Time:",
+                "1 round"
+              ],
+              [
+                "Area of Effect:",
+                "1 clear or translucent gemstone of crystalline structure no larger in size than the caster’s balled fist"
+              ],
+              [
+                "Saving Throw:",
+                "Special"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 28,
+          "text": "This spell transforms the internal structure of a clear or translucent gemstone of crystalline structure no larger in size than the caster’s balled fist to enable it to receive and hold a spell dweomer (usually cast into it by use of a dweomerflow spell). At the time the spell is cast, roll an item saving throw for the gem-stone vs. magical fire (rock, crystal vs. magical fire). Success means that the spell is successful; failure destroys the gemstone. Gemstones of above-normal quality may receive a bonus to the saving throw at the DM’s discretion (usually from + 1 to up to + 3 for flawless or otherwise extremely exceptional quality stones).\n\nThe gemstone glows with a soft internal radiance once focal stone is cast (which in some markets raises its value), and it emits a faint dweomer. If immersed in a poisonous liquid, the focal stone turns a vivid purple and can be commanded by touch and will to neutralize poison. If so commanded, the focal stone dissolves and is destroyed, but it leaves the liquid safe to drink or touch.\n\nA focal stone otherwise has no special properties; contrary to popular belief, it cannot reach out and trap spells cast near it or suck in passing enchanted creatures, though it is an ideal recepta-cle for the life force of a being using a magic jar spell. The focal stone spell does not prevent the focal stone from being shattered by deliberate attack la crushing blow, for instance), but does pre-vent it from being damaged by natural and magical heat, flame, lava, extreme cold, or mineral contamination. Shattering a focal stone immediately unleashes the full effects of any spell stored in"
+        },
+        {
+          "page": 29,
+          "text": "it in a manner determined by the DM. A dispel magic cast on such a stone does not affect it or any stored magics.\n\nThe material component is a pinch of any sort of opal dust."
+        },
+        {
+          "page": 128,
+          "title": "Appendix II: Spell and Magical Item Index",
+          "table": {
+            "rows": [
+              [
+                "Focal Stone",
+                "Pr 5",
+                "28"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Volo’s Guide to All Things Magical",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-volos-guide-to-all-things-magical:priest-6-higherconsecration": {
+      "sections": [
+        {
+          "page": 29,
+          "text": "Higher Consecration (Pr 6; Alteration, Evocation)"
+        },
+        {
+          "page": 29,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "All"
+              ],
+              [
+                "Range:",
+                "Touch"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 29,
+          "text": "Components: V S, M"
+        },
+        {
+          "page": 29,
+          "table": {
+            "rows": [
+              [
+                "Duration:",
+                "Permanent"
+              ],
+              [
+                "Casting Time:",
+                "2 rounds"
+              ],
+              [
+                "Area of Effect:",
+                "One item"
+              ],
+              [
+                "Saving Throw:",
+                "Special"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 29,
+          "text": "This spell dedicates an item to the service of the caster’s deity, cleansing it of all other influences (especially those of other deities). The caster performs the prayer, touches the item, and an item saving throw is made. If the item fails this saving throw, it crumbles to dust or is consumed by fire. If it succeeds, the item is cleansed and dedi-cated to the deity. Typically, the success of the spell is demonstrated by the item briefly levitating and exuding a blue-white glow, but a deity may choose a different color of radiant glow, may wreath the item in unending flame, or may even make it vanish if the casting priest is deemed unworthy or unready to possess the item or its con-tinued possession by the faithful is imperiled by events, such as an impending attack on the temple where the spell is cast.\n\nThe item’s saving throw is the same as the caster’s own saving throw vs. spell, modified by the following cumulative factors: + 1 if the item has been specially crafted by the caster or others dedi-cated to the service of the deity; +1 if the higher consecration is cast on an altar consecrated to the deity or ground sacred to the deity; + 1 if the item is being prepared at the command of the deity (either expressly or through dream visions); +1 if all of the mater-ial components have either been made or gathered personally by the caster; -1 if unholy water is omitted; -1 if holy water is omit-ted; -2 if plain water is used; and -2 if the caster knows the item is physically flawed or incomplete.\n\nThe material components for this spell are the priest’s holy symbol and a spark struck from flint by a piece of cold iron (spark, flint, and iron are all consumed in the casting); a pinch of earth from a dung heap on which plants have grown; a drop of holy water; a drop of unholy water; and a vial of air from a cavern, room, or passage in which a dragon used its breath weapon within 1 turn of the sealing of the vial."
+        },
+        {
+          "page": 128,
+          "title": "Appendix II: Spell and Magical Item Index",
+          "table": {
+            "rows": [
+              [
+                "Higher Consecration",
+                "Pr 6",
+                "29"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Volo’s Guide to All Things Magical",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-volos-guide-to-all-things-magical:priest-6-holymight": {
+      "sections": [
+        {
+          "page": 29,
+          "text": "Holy Might (Pr 6; Alteration)"
+        },
+        {
+          "page": 29,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "All, Creation"
+              ],
+              [
+                "Range:",
+                "Touch"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 29,
+          "text": "Components: V, S, M Duration: Permanent Casting Time: 9"
+        },
+        {
+          "page": 29,
+          "table": {
+            "rows": [
+              [
+                "Area of Effect:",
+                "One item no larger in volume than twice the caster’s body volume"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 29,
+          "text": "This spell serves to strengthen inorganic substances so they do not rot or age. The caster touches one item, which may be crafted of any number of inorganic substances joined together but must not be larger in total volume than twice the caster’s body, and holy might takes effect. Organic substances, such as glues, can be pres-ent in the object, but if they make up more than a tenth of its total"
+        },
+        {
+          "page": 29,
+          "text": "volume, the spell fails. Any fractures or weaknesses existing in the item are purged, so that it is whole, looks like new and is free of blemishes. In addition, fragile substances are hardened, and hard substances made more resilient; an item treated with holy might gains a bonus of +6 on all item saving throws vs. acid, crushing blow, disintegration, fall, normal fire, and cold.\n\nThe material components of this spell are a whole and unflawed ruby, emerald, or sapphire of not less than 3,000 gp value, a sliver or chunk of duskwood of the same size or larger than the diamond, a piece of chitin of about the same size from a beholder, ankheg, or bulette, a piece of obsidian of any size, and a black dragon acid."
+        },
+        {
+          "page": 128,
+          "title": "Appendix II: Spell and Magical Item Index",
+          "table": {
+            "rows": [
+              [
+                "Holy Might",
+                "Pr 6",
+                "29"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Volo’s Guide to All Things Magical",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-volos-guide-to-all-things-magical:priest-6-holyvesting": {
+      "sections": [
+        {
+          "page": 29,
+          "text": "Holy Vesting (Pr 6; Alteration, Evocation)"
+        },
+        {
+          "page": 29,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "All, Creation"
+              ],
+              [
+                "Range:",
+                "Touch"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 29,
+          "text": "Components: V, S, M"
+        },
+        {
+          "page": 29,
+          "table": {
+            "rows": [
+              [
+                "Duration:",
+                "1 turn + 1 round/3 levels"
+              ],
+              [
+                "Casting Time:",
+                "3 rounds"
+              ],
+              [
+                "Area of Effect:",
+                "Special"
+              ],
+              [
+                "Saving Throw:",
+                "Special"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 29,
+          "text": "This spell is used to imbue readied items with magical powers. The caster touches first the destination item and then any other items that hold magic that is to be drained into the destination item. The items to be drained may be potions, spell scrolls, parch-ments with magical command words or inscriptions, focal stones, or existing magical items.\n\nA holy vesting creates a shimmering disturbance in the air between the readied recipient item and any items being drained. This shimmering remains visible until the spell ends, whereupon it fades. One power or control property is transferred per round to the destination item. The absorption of powers can often be seen by observers due to the sequential disappearance of focal stones, spell scrolls, and the like. Powers and magical controls drained by a won-drous web are transferred intact to the destination item and there combined harmoniously, being held within the item in stable magical stasis until the item is awakened by use of an awakening spell. (Con-trol conditions are attached to the magics they are intended for, pow-ers that are to work in sequence are arranged that way, and so on.)\n\nOnly existing magical items are allowed a saving throw against this spell. Any item having less than three effects or functions has a base saving throw of 9; any item with four or more effects or functions has a base saving throw of 11 and adds one point per function beyond four. If the item successfully saves against the effect of holy vesting, it is unaffected. If it fails, the holy vesting draws a random function out of it. If any of its effects or functions drain charges to function, they are affected first, and 1d4 charges are transferred per round, not the ability to perform the function. For items lacking charges, the ability to perform the effect is per-manently taken from the item, possibly destroying it or rendering it nonmagical. The holy vesting spell provides no mitigation or protection against any explosive effects that might be built in to the destruction of an item.\n\nHoly vesting can be ended prematurely if the caster so wills. Whichever magic is in transit (if any remain untransferred) when the spell is ended is ruined and lost, but those that have already entered the destination item are unaffected, as are the powers or properties not yet taken from their original holding places, A dis-pel magic also disrupts a holy vesting spell if the spell is not being"
+        },
+        {
+          "page": 30,
+          "text": "performed on an altar dedicated to the caster’s deity (which pro-vides it immunity from this spell), but other magical attacks (short\n\nof a properly worded limited wish or wish spell) do not affect it. Missiles or thrown weapons that strike the caster of a holy vesting while the spell is being cast have the normal likelihood of ruining the casting of holy vesting, but once the spell is cast, they have no effect on its progress unless the caster loses consciousness or per-ishes, which ends the holy vesting prematurely as described above.\n\nThe material components of this spell are one drop of holy water consecrated to the caster’s deity for the item to be imbued, one for each source of magic to be connected to it, and a stick or block of burned incense."
+        },
+        {
+          "page": 128,
+          "title": "Appendix II: Spell and Magical Item Index",
+          "table": {
+            "rows": [
+              [
+                "Holy Vesting",
+                "Pr 6",
+                "29"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Volo’s Guide to All Things Magical",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-volos-guide-to-all-things-magical:priest-7-awakening": {
+      "sections": [
+        {
+          "page": 30,
+          "text": "Awakening (Pr 7; Enchantment, Invocation)"
+        },
+        {
+          "page": 30,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "All, Creation"
+              ],
+              [
+                "Range:",
+                "Touch"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 30,
+          "text": "Components: V, S, M"
+        },
+        {
+          "page": 30,
+          "table": {
+            "rows": [
+              [
+                "Duration:",
+                "Permanent"
+              ],
+              [
+                "Casting Time:",
+                "3 rounds"
+              ],
+              [
+                "Area of Effect:",
+                "One item"
+              ],
+              [
+                "Saving Throw:",
+                "Special"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 30,
+          "text": "This spell is used to activate a touched magical item bearing mul-tiple enchantments or exhibiting multiple functions. It is an alterna-tive to the better-known enchant an item spell, but accomplishes less. To create a magical item with an awakening spell, several other spells must be used first, including eternal flame and usually won-drous web or holy vesting and various dweomerflow castings. Awak-ening can be used on a magical item that has been created with an enchant an item spell if additional powers are added to the item after its initial creation and enough use of the item has occurred to call upon all of the original powers at least once.\n\nWhen the spell is cast, the item must make a saving throw to determine if the awakening has been successful. The item’s base saving throw is the same as the caster’s saving throw vs. spell, modified as follows: a -1 penalty per being other than the spell-caster who cast spells on the item during preparation or con-tributed magics that were put into the item before the awakening attempt (unless those beings are clergy members of the same faith as the caster of the awakening), a +1 bonus per meld and crown meld spell existing on the item, and a +1 bonus if both an eternal flame and a Veladar’s vambrace, holy might, or Nulathoe’s ninemen\n\nspell were cast on the item before the awakening attempt, and a\n\n+1 bonus if the awakening is cast on or before an altar of the deity of the caster’s faith. These bonuses are cumulative, but a roll of 1 is always a failure.\n\nThe failure of an awakening attempt means either the item crumbles to worthless dust or explodes violently. Roll 1d6; a result of 1 or 2 means an explosion occurs similar to a fireball centered on the item that deals 1d6 points of damage per level of the awak-ening caster and in addition destroys the item utterly. A roll of 4-6 means that the item collapses into dust. A wind will rise from nowhere to carry this dust away, and even if some dust is some-how retained, it is magically inert and worthless.\n\nSuccess of the awakening attempt means the item is awakened instantly into operation. It functions perfectly, though if the creator has been careless or inattentive in his or her preparations, the item’s performance may involve some surprises. A successful awak-"
+        },
+        {
+          "page": 30,
+          "text": "ening may be heralded by a flash of light from the item, but this effect is never a harmful discharge of wild magic or item powers.\n\nThe material components for this spell are a single priest spell scroll bearing at least as many spells as the item has functions, a gem of any sort of not less than 2,500 gp value each for each item function, and a living plant that has been altered by magic. Some sages believe an awakening is more likely to succeed (an additional\n\n+1 bonus to the item’s saving throw at the DM’s discretion) if a random dweomer-bearing component is also present in the spell-casting components."
+        },
+        {
+          "page": 128,
+          "title": "Appendix II: Spell and Magical Item Index",
+          "table": {
+            "rows": [
+              [
+                "Awakening",
+                "Pr 7",
+                "30"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Volo’s Guide to All Things Magical",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-volos-guide-to-all-things-magical:priest-7-bloodlink": {
+      "sections": [
+        {
+          "page": 30,
+          "text": "Blood Link (Pr 7; Necromancy)"
+        },
+        {
+          "page": 30,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Necromantic"
+              ],
+              [
+                "Range:",
+                "Touch"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 30,
+          "text": "Components: V, S, M"
+        },
+        {
+          "page": 30,
+          "table": {
+            "rows": [
+              [
+                "Duration:",
+                "1 turn"
+              ],
+              [
+                "Casting Time:",
+                "1 round"
+              ],
+              [
+                "Area of Effect:",
+                "1 sentient creature"
+              ],
+              [
+                "Saving Throw:",
+                "Neg."
+              ]
+            ]
+          }
+        },
+        {
+          "page": 30,
+          "text": "This spell can only be used in conjunction with a permanency wizard spell or a permanency prayer priest spell. It must be cast within 1 turn preceding either of these spells to have any effect at all.\n\nA blood link enables a caster to drain another sentient creature of the 1-point Constitution loss involved in casting a permanency-related magic. Unwitting or unwilling target creatures gain a sav-ing throw to break a blood link, avoiding this loss. The caster must touch this target creature. If the creature is able to move, hostile, or suspicious, a successful attack roll is required.\n\nNote that use of this spell is not a good act; good- and neutral-aligned casters imperil their moral standing unless there are divine commands or other circumstances mitigating the spell’s use (such as a willing worshiper of the same faith or a loved one desiring to make the sacrifice for the spellcaster). The DM must adjudicate such situations.\n\nThe material components of this spell are a short length of chain carved from zalantar wood, a drop of blood, a drop of holy water, and a drop of unholy water."
+        },
+        {
+          "page": 128,
+          "title": "Appendix II: Spell and Magical Item Index",
+          "table": {
+            "rows": [
+              [
+                "Blood Link",
+                "Pr 7",
+                "30"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Volo’s Guide to All Things Magical",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-volos-guide-to-all-things-magical:priest-7-dweomerdivination": {
+      "sections": [
+        {
+          "page": 30,
+          "text": "Dweomer Divination (Pr 7; Divination)"
+        },
+        {
+          "page": 30,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Divination"
+              ],
+              [
+                "Range:",
+                "Touch"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 30,
+          "text": "C o m p o n e n t s : V , S"
+        },
+        {
+          "page": 30,
+          "table": {
+            "rows": [
+              [
+                "Duration:",
+                "1 round/level"
+              ],
+              [
+                "Casting Time:",
+                "3 rounds"
+              ],
+              [
+                "Area of Effect:",
+                "One item"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 30,
+          "text": "This spell reveals things about a touched item in an unfolding process that continues until all information about the item has been gained or the spell duration expires. If the same caster employs another dweomer divination on an item already examined by him or her by use of this spell, the magic skips over informa-tion the caster has already gained to reveal new information.\n\nIn the first round of a dweomer divination, all dweomers pres-ent on the item or linked to it are revealed; on the second round, any alignment or class restrictions or special benefits associated with the item are identified; in the third round, the primary func-tion or most powerful dweomer on the item is fully revealed—in other words, how it works—to the dweomer divination caster; dur-"
+        },
+        {
+          "page": 31,
+          "text": "ing the fourth round any word of activation or command process associated with that primary power is revealed; and on the fifth round, anything wrong with, or missing from, the functioning of that power is clearly and fully identified. These successive rounds of inquiry occur even if there are no words or magical problems associated with the power, and at the end of each round, the caster is made positively aware of such absences.\n\nOn subsequent rounds, this process is repeated for any addi-tional item powers or properties after the primary or most power-ful one in descending order of intensity of their dweomer or importance of their effect until all item powers have been explored. (In other words, the cycle of rounds three through five repeats as necessary.) The spell then turns to revealing any addi-tional control words or operating restrictions on the item for a round (such as special purposes or personal linkages), recharging methods or the confirmed absence of same on the next round, and some images of how the item was made on subsequent rounds.\n\nNote that all information gained after the first round occurs only for items that have been enchanted, not normal tools, furni-ture, or garments. Upon normal items dweomer divination essen-tially performs as a very sophisticated, but ultimately little more informative, detect magic.\n\nA dweomer divination ends immediately if the caster neglects to touch or handle the item for an entire round or if the item is found to bear no dweomer. Note that a powerful spell that touches an item—a fireball blast that flings a weapon down a hall, for example—leaves a trace dweomer on the item for 1 day per level of the spell, so that nonenchanted items can still bear trace dweomers. Magics meant to be permanent or long-lasting and spells that wait quiescent indefi-nitely for specific trigger conditions to occur leave dweomers of much longer duration—months or years per spell level—on items in contact with them. The spell reveals the approximate nature of such associate dweomers, but not what their precise damage, extent, or trigger conditions were or are.\n\nNote that a dweomer divination provides no protection against curses or magical traps placed on items other than to identify them in its unfolding process, and it does not delay or prevent such traps’ or curses’ normal functioning in any way. Dweomer divination may well also not reveal side effects of using an item that its enchanter did not intend or foresee."
+        },
+        {
+          "page": 128,
+          "title": "Appendix II: Spell and Magical Item Index",
+          "table": {
+            "rows": [
+              [
+                "Dweomer Divination",
+                "Pr 7",
+                "30"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Volo’s Guide to All Things Magical",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-volos-guide-to-all-things-magical:priest-7-permanencyprayer": {
+      "sections": [
+        {
+          "page": 31,
+          "text": "Permanency Prayer (Pr 7; Alteration)"
+        },
+        {
+          "page": 31,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "All, Creation"
+              ],
+              [
+                "Range:",
+                "Touch"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 31,
+          "text": "C o m p o n e n t s : V , S"
+        },
+        {
+          "page": 31,
+          "table": {
+            "rows": [
+              [
+                "Duration:",
+                "Permanent"
+              ],
+              [
+                "Casting Time:",
+                "3 rounds"
+              ],
+              [
+                "Area of Effect:",
+                "One item’s enchantments"
+              ],
+              [
+                "Saving Throw:",
+                "Special"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 31,
+          "text": "This spell renders the enchantments on an item permanent. No presently known form of a permanency prayer can cause the effects of cast spells to last permanently or render their effects permanent upon a being.\n\nThe caster of the permanency prayer touches his or her holy symbol and the item to be affected and calls upon his or her deity to accept the item’s service for eternity. A saving throw is then made. There is a 12 in 20 chance that the permanency prayer is successful, cumulatively modified as follows: +1 if the caster"
+        },
+        {
+          "page": 31,
+          "text": "casts the spell on an altar consecrated to the deity or at a spot sacred to the deity; +1 if the caster has performed an exceptional service for the deity’s causes within the season (and not cast any other permanency prayer spells); +3 if the caster is preparing the item in accordance with the commands of the deity (whether direct commands or those given through visions or dreams); -1 if the caster intends to make any use of the item for personal gain or aggrandizement; and -2 if the item is flawed, damaged, or incomplete.\n\nWhether or not the spell succeeds—and a caster knows if she or he has or has not by the feeling of exaltation or chill foreboding they feel upon touching the item after the spell is done—the caster loses 1 point of Constitution (unless she or he has employed a blood link to transfer the loss of vitality to another being)."
+        },
+        {
+          "page": 128,
+          "title": "Appendix II: Spell and Magical Item Index",
+          "table": {
+            "rows": [
+              [
+                "Permanency Prayer",
+                "Pr 7",
+                "31"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Volo’s Guide to All Things Magical",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-volos-guide-to-all-things-magical:priest-7-ritualoftransference": {
+      "sections": [
+        {
+          "page": 31,
+          "text": "Ritual of Transference* (Pr 7; Alteration)"
+        },
+        {
+          "page": 31,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "All, Creation"
+              ],
+              [
+                "Range:",
+                "20 yards"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 31,
+          "text": "Components: V, S, M"
+        },
+        {
+          "page": 31,
+          "table": {
+            "rows": [
+              [
+                "Duration:",
+                "1 turn"
+              ],
+              [
+                "Casting Time:",
+                "1 turn"
+              ],
+              [
+                "Area of Effect:",
+                "One item"
+              ],
+              [
+                "Saving Throw:",
+                "Special"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 31,
+          "text": "This complicated cooperative spell ritual allows its participants to cast spells into a prepared item or being; to transfer charges of magical energy from one item to another; or to infuse an item or being with powers from another magical item, altar, artifact, or other item of great power. The usual use of the ritual of transfer-ence is to infuse an item with magic. The spell is sometimes employed to empower devout lay worshipers with the means to help in a mission or defend a holy place, but it is only rarely used to imbue priests with spells beyond their capabilities. The only powers that can be transferred into a being are those which are spell-like in nature; the ability of say, a rod of lordly might to change into a climbing pole or a magical weapon could not be transferred.\n\nThe caster must have touched the destination being or item (or one of its component parts) or at least one of the donor sources of magic at some time in the past, but no contact with them is neces-sary during casting. A droning chant is begun and must continue unbroken for the entire turn of casting, though the initial caster can cease to chant without ruining the spell if other participants are chanting.\n\nOnce a ritual of transference is begun to be cast, other priests can participate by casting their own ritual of transference or a com-bine spell and touching the caster of the original spell with their bare flesh. Once the turn-long casting of a ritual is complete, the spell lasts for another turn, and it is during this time that partici-pants can cast spells of their own into the item or being. If a partici-pant casts a spell at the wrong item or being (in other words, not the spell’s designated recipient), the spell takes its normal effect, and the mistaken (or hostile) participant’s involvement with the rit-ual is broken. Note that the ritual lasts for 1 turn following the initial turn of casting; additional participants do not extend its length by the casting of their own ritual spells.\n\nAny number of spells or charges can enter the recipient item or person during the same round without causing harm or affecting each other, but all spells take their normal casting times. Charge transference is one charge per level of the transferring priest per"
+        },
+        {
+          "page": 32,
+          "text": "round. Magical item effects take 1 round each to transfer.\n\nAs each spell, set of charges, or magical item effect enters the recipient being or item, a saving throw is made by the recipient being or item:\n\nIf the recipient of the ritual of transference is a creature, the creature makes its usual saving throw vs. spell; every time that throw succeeds, the transferred spell or magical item effect suc-cessfully enters the being. Every time the throw fails, the magic dis-sipates and is lost. Spells and effects do not affect a being as if they had been cast at it or used on it, but become magic stored within the recipient under his or her mental control in addition to any memorized spells or natural spell-like powers they possess.\n\nIf the recipient of the ritual of transference is an item, its saving throw is a base 12 in 20 chance. Every time that throw succeeds, the transferred spell, magical item effect, or set of charges suc-cessfully enters the item. Every time the throw fails, the magic dis-sipates and is lost. Spells and effects do not affect an item as if they had been cast at it or used on it, but become magic stored within the recipient item that is used to imbue it with certain powers.\n\nBoth creature and item saving throws are cumulatively modi-fied as follows: +2 per priest other than the initial caster that par-ticipates in the ritual; +1 if the recipient item or being is in or on an altar or other sacred spot or object; -1 for a spell or magical charge transferred into the recipient by a being other than the ini-tial caster; -1 per priest participating who does not serve the same deity as the initial caster; -2 if any hostile magic is cast into the recipient or so as to affect any participating priest during the ritual of transference; and -5 per participant who is slain or deliberately wounded during the casting. Since repeated saving throws are made, events which occur during the ritual’s duration only effect saving throws made after they occur. The ritual does not protect its participants in any way.\n\nBeings who have had spells or magical item abilities trans-ferred into them can use these stored magics in one of two ways: They may unleash them by silent act of will as the same spells or abilities they absorbed or they may absorb them as healing energy, transforming a stored magic into a curative effect upon themselves. Only one spell may be unleashed during a round, but any number of curative effects may be instantly performed during a round and may even be combined with a stored spell unleashing or the recipient being’s normal actions for a round. Unleashed spells require no casting time, components, or skill at wielding magic, and their unleashed effects perform as if they were wielded by their original source caster or item. Curative energy gained is 1d4 points of healing for every spell level used up; a par-tially transformed spell cannot be cast forth, and extra points of healing gained above damage taken by the being are lost and wasted. Stored spells or magical item abilities remain until they are used by the spell recipient.\n\nThe material components are two properly consecrated holy symbols: the priest’s own and another dedicated to the same deity that is consumed during the casting."
+        },
+        {
+          "page": 128,
+          "title": "Appendix II: Spell and Magical Item Index",
+          "table": {
+            "rows": [
+              [
+                "Ritual of Transference*",
+                "Pr 7",
+                "31"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Volo’s Guide to All Things Magical",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-volos-guide-to-all-things-magical:wizard-4-blueshine": {
+      "sections": [
+        {
+          "page": 59,
+          "text": "Blueshine (Wiz 4; Alteration)\n\nRange: Touch Components: V, S, M"
+        },
+        {
+          "page": 59,
+          "table": {
+            "rows": [
+              [
+                "Duration:",
+                "Permanent"
+              ],
+              [
+                "Casting Time:",
+                "4"
+              ],
+              [
+                "Area of Effect:",
+                "The metal parts of any one item that is less than the caster’s own body volume in size"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 59,
+          "text": "This spell serves to alter and protect metals. The caster touches one item, which may be crafted of any number of inorganic sub-stances joined together but must not be larger in total volume than the caster’s body, and the blueshine instantly takes effect. Organic substances, such as glues, can be present in the object, but if they make up more than a tenth of its total volume, the spell fails. Any fractures or weaknesses existing in the item are purged, so that they are whole, look like new, and are free of blemishes. In addition, the metals are made more resistant to acids. An item treated with blueshine gains a bonus of + 1 on all item saving throws vs. acid and all corrosive effects, from venom to various bloods to ochre jelly secretions to black dragon acid. A blueshine spell also prevents future rusting and purges the metals of all oxi-dation, causing affected metal to revert to its former state, not merely melting rust away and leaving the item thinner or with gaps and holes. All metals treated with a blueshine spell glow with a deep blue sheen when they catch available light.\n\nThe material component for this spell is a small piece of cobalt blue glass or a chip of a blue-hued gemstone."
+        },
+        {
+          "page": 128,
+          "title": "Appendix II: Spell and Magical Item Index",
+          "table": {
+            "rows": [
+              [
+                "Blueshine",
+                "Wiz 4",
+                "59"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Volo’s Guide to All Things Magical",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-volos-guide-to-all-things-magical:wizard-2-moonfire": {
+      "sections": [
+        {
+          "page": 68,
+          "text": "Moonfire (Wiz 2; Alteration)\n\nRange: Special Components: V, S, M Duration: 1 round/level Casting Time: 2"
+        },
+        {
+          "page": 68,
+          "table": {
+            "rows": [
+              [
+                "Area of Effect:",
+                "Up to one cubic foot per level of the caster"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 68,
+          "text": "This spell is a wizardly variant of the moonfire power conferred by Eilistraee on her priestesses. It was researched by several mages of Myth Drannor. The spell effect is identical to the priestesses’ power save that it produces only a single manifestation of radiance.\n\nMoonfire can range from a faint glow to a clear, bright (but not blinding) light, varying in hue as the caster desires through blue-white, soft green, white, and silver. It cannot equal or exceed full sunlight (daylight) for purposes of fighting undead, but serves as a source of illumination for reading, finding one’s way, and attract-ing others to a desired location. Moonfire does equal the strongest moonlight for natural and magical purposes.\n\nMoonfire lasts for one round per level of its caster. Concentra-tion is not required to maintain it, but it can be ended at any time"
+        },
+        {
+          "page": 68,
+          "text": "by the summoner or by any application of dispel magic or dark-ness, which the moonfire negates during its own destruction.\n\nMoonfire always appears to emanate from some part of the caster’s body, but it can move about as the user wills. Wizards of 6th level or higher can cause moonfire to move away from their bodies altogether, drifting about in a manner akin to dancing lights. Moonfire moves about its caster’s body as rapidly as desired, but when no longer in contact with the spellcaster it can drift in any direction and through the tiniest openings at a rate of up to 40 feet per round, as the caster wills. When the caster’s con-centration turns to other things, adrift moonfire hangs motionless, and does not continue in the direction it may have been moving. Moonfire can fill as large or small an area as the mage desires, up to the volume limits of one cubic foot per level of the caster.\n\nThe material component of this spell is a pinch of crushed moonstone sprinkled in the air in front of the spellcaster."
+        },
+        {
+          "page": 128,
+          "title": "Appendix II: Spell and Magical Item Index",
+          "table": {
+            "rows": [
+              [
+                "Moonfire",
+                "Wiz 2",
+                "68"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Volo’s Guide to All Things Magical",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-volos-guide-to-all-things-magical:wizard-4-flamsterdsflamestrike": {
+      "sections": [
+        {
+          "page": 68,
+          "text": "Flamsterd's Flamestrike (Wiz 4; Evocation)\n\nRange: 10 yards/level Components: V, S, M"
+        },
+        {
+          "page": 68,
+          "table": {
+            "rows": [
+              [
+                "Duration:",
+                "Special"
+              ],
+              [
+                "Casting Time:",
+                "4 (1 round if set as a trap)"
+              ],
+              [
+                "Area of Effect:",
+                "One creature"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 68,
+          "text": "Saving Throw: ½\n\nThis specialized fire spell can be used both as a direct attack and as a guardian trap. In either case, it affects one creature only, and its flames appear in a roaring spiral around the victim. A Flams-terd’s flamestrike does 2d6 points of damage plus 1 point of damage per level of the caster and is a menace to clothing, carried items, and other flammable materials adjacent to the victim, requiring successful item saving throws vs. magical fire from them (or they are destroyed). Unlike a fireball, a Flamsterd’s flamestrike does not explode outward to affect all beings in an area.\n\nA Flamsterd’s framestrike ruins any ongoing spellcasting its victim is attempting and endangers any unprotected accouterments (in the aforementioned manner). When used as a trap, a Flamsterd’s flamestrike must be cast on a small piece of metal (typically a copper\n\npiece is used) and a series of specific triggering conditions equivalent to those of a magic mouth spell uttered over it. The trap is then set to activate when the conditions are met, a waiting spell that can be detected as magic but not as a trap. The conditions typically involve dis-turbing the focal item, and the Flamsterd’s flamestrike can wait indefi-nitely until the conditions are fulfilled. The conditions cannot include anything involving detection of actions at a distance—in other words, casting a specific spell or entering an area—if the coin is not disturbed by doing so. If a dispel magic is cast on the focal object before it is dis-turbed or other conditions triggering the Flamsterds flamestrike are fulfilled, the flamestrike is dispersed without taking effect.\n\nThere is no time limit between casting and activation if a Flam-sterd’s flamestrike is set as a trap. If one or more beings fulfill the conditions of a set Flamsterd’s flamestrike, the first one to do so is affected. If they do so simultaneously, the spell still affects only one being, and its target should be determined randomly.\n\nThe material components of this spell are a pinch of saltpeter, a pinch of iron filings, a piece of phosphorous, and a pinch of ashes. These are consumed in the casting, but any focal item that the spell may be trapping is not."
+        },
+        {
+          "page": 128,
+          "title": "Appendix II: Spell and Magical Item Index",
+          "table": {
+            "rows": [
+              [
+                "Flamsterd’s Flamestrike",
+                "Wiz 4",
+                "68"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Volo’s Guide to All Things Magical",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-volos-guide-to-all-things-magical:wizard-1-insulation": {
+      "sections": [
+        {
+          "page": 70,
+          "text": "Insulation (Wiz 1; Abjuration, Alteration)"
+        },
+        {
+          "page": 70,
+          "table": {
+            "rows": [
+              [
+                "Range:",
+                "Touch"
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 70,
+          "text": "Casting Time: 1"
+        },
+        {
+          "page": 70,
+          "table": {
+            "rows": [
+              [
+                "Duration:",
+                "2 rounds/level"
+              ],
+              [
+                "Area of Effect:",
+                "Creature touched"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 70,
+          "text": "69 Volo: Nevermind how I gained access to them. Elminster: The presence in the thunderstaff of lightning reflection and lightning ring indicates that its maker had an extended friendship with at least one of the Seven Sisters, as those two spells were invented by them. (Those two spells are also detailed in The Seven Sisters game accessory hailcone and thunderlance are also found in Pages From the Mages, lightning snake is new, and the other spells are repeated here as drawn from disparate sources for the reader’s convenience.)"
+        },
+        {
+          "page": 70,
+          "text": "This spell provides the caster with a temporary resistance to all electrical effects or spells. The recipient of the spell gains a +3 bonus to saving throws against such attack forms, and all damage actually sustained is reduced by half (round damage down, but not below 1 point). Thus, if the effect allows a saving throw and if the saving throw is failed, me protected creature sustains one-half damage, and if the saving throw is successful, only one-quarter damage is sustained.\n\nThe material component must be placed between the recipi-ent’s foot (shod or unshod) and the ground and stood on. It must be touched by the recipient at all times during the spell duration or the spell is ineffective (though not terminated). If conditions are wet—in other words, the recipient is standing in water or in a thunderstorm—the bonus on the saving throw is reduced to +1. The resistance to damage is unchanged.\n\nThe material component of this spell is a l-inch-square piece of rubber."
+        },
+        {
+          "page": 128,
+          "title": "Appendix II: Spell and Magical Item Index",
+          "table": {
+            "rows": [
+              [
+                "Insulation",
+                "Wiz 1",
+                "70"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Volo’s Guide to All Things Magical",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-volos-guide-to-all-things-magical:wizard-1-lightningbug": {
+      "sections": [
+        {
+          "page": 70,
+          "text": "Lightning Bug (Wiz 1; Alteration, Evocation)\n\nRange: 15 yards+ 10 yards/level C o m p o n e n t s : V , S Casting Time: 1"
+        },
+        {
+          "page": 70,
+          "table": {
+            "rows": [
+              [
+                "Duration:",
+                "Instantaneous"
+              ],
+              [
+                "Area of Effect:",
+                "1 creature or target"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 70,
+          "text": "This spell was invented by Gemidan of Waterdeep and is generally only known to him, Khelben, Laeral, the Waterdeep mages’ guild, and members of the city watch. Merging magic missile with shocking grasp, this spell allows its casters to generate a missile of electrical\n\nenergy and cast it unerringly at a target. When it hits the target (or an electrical conductor that touches an opponent’s body), the lightning bug discharges 1d6 points of damage plus 1 point per level of the wiz-ard (to a maximum of 15th level). (For example, an 11th-level mage would generate an electrical missile of 1d6+ 11 points of damage.)"
+        },
+        {
+          "page": 128,
+          "title": "Appendix II: Spell and Magical Item Index",
+          "table": {
+            "rows": [
+              [
+                "Lightning Bug",
+                "Wiz 1",
+                "70"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Volo’s Guide to All Things Magical",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-volos-guide-to-all-things-magical:wizard-3-lightningrod": {
+      "sections": [
+        {
+          "page": 70,
+          "text": "Lightning Rod (Wiz 3; Alteration) Reversible\n\nRange: Touch Components: V, S, M Casting Time: 7"
+        },
+        {
+          "page": 70,
+          "table": {
+            "rows": [
+              [
+                "Duration:",
+                "Special"
+              ],
+              [
+                "Area of Effect:",
+                "One object"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 70,
+          "text": "This spell forces magical lightning to a specific spot deter-mined by the caster. When cast, the wizard touch a metal object to become the lightning rod (a sword, a lamppost, or a gold piece). The focal point of the spell cannot be alive or heavier than 100 pounds. When any ranged electrical attacks occur within 150 feet of something affected by lightning rod, the energy is redirected and absorbed into that object, negating the attack and destroying the object . If someone is in contact with a item affected by light-ning rod, that person receives the full damage of the attack. Unless an item affected by lightning rod is struck by a lightning bolt, a lightning bug spell, or other magical electricity, the spell lasts for up to 48 hours."
+        },
+        {
+          "page": 128,
+          "title": "Appendix II: Spell and Magical Item Index",
+          "table": {
+            "rows": [
+              [
+                "Lightning Rod",
+                "Wiz 3",
+                "70"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Volo’s Guide to All Things Magical",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-volos-guide-to-all-things-magical:wizard-4-hailcone": {
+      "sections": [
+        {
+          "page": 71,
+          "text": "Hailcone (Viz 4; Evocation)\n\nRange: 10 yards/level Components: V, S, M Casting Time: 4"
+        },
+        {
+          "page": 71,
+          "table": {
+            "rows": [
+              [
+                "Duration:",
+                "1 round"
+              ],
+              [
+                "Area of Effect:",
+                "30-foot diameter cone"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 71,
+          "text": "The spellcaster causes large hailstones (2 inches across and greater) to rain down in a conical area from a point 30 feet above a surface or target downward in a cone that opens to a 30-foot base diameter. Creatures within this area of effect suffer 3d10 points of damage, and any exposed items must make a successful item saving throw vs. crushing blow to avoid being damaged or destroyed\n\n(DM’s discretion).\n\nIf the spell is cast in midair, there is a danger zone up to 30 feet below the broad base of the cone. Creatures in this area take 1d10 points of damage, and items that are fragile and exposed must make a successful item saving throw vs. crushing blow or be dam-aged. Creatures beneath the danger zone might be struck by odd hailstones and thus become aware of the spell’s effect, but these hailstones have no appreciable force and inflict no damage.\n\nThe material components of the hailcone are a pinch of dust and a few drops of water."
+        },
+        {
+          "page": 128,
+          "title": "Appendix II: Spell and Magical Item Index",
+          "table": {
+            "rows": [
+              [
+                "Hailcone",
+                "Wiz 4",
+                "71"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Volo’s Guide to All Things Magical",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-volos-guide-to-all-things-magical:wizard-4-nauticalballlightning": {
+      "sections": [
+        {
+          "page": 71,
+          "text": "Nautical Ball Lightning (Wiz 4; Conjuration)\n\nRange: 60 yards Components: V, S"
+        },
+        {
+          "page": 71,
+          "table": {
+            "rows": [
+              [
+                "Casting Time:",
+                "1 round"
+              ],
+              [
+                "Duration:",
+                "1 round/level"
+              ],
+              [
+                "Area of Effect:",
+                "1 ball per 5 levels"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 71,
+          "text": "Saving Throw: ½\n\nThis spell creates one ball of lightning for every 5 levels of the caster. Each ball can be sent to a different target, and balls of lightning are usually targeted at the members of a ship’s crew. A ball of lightning is 2 feet in diameter and flies through the air at to strike its target at a movement rate of 24. Once it impacts its target, whether the target, it moves rapidly along nearby surfaces in random directions: up masts, along decks, down ladders, and so forth, at a movement rate of 12. If it moves within 15 feet of another living being, it “chases” that being until it strikes this new target, and then begins random movement until it acquires a new target, continuing this cycle until it becomes stuck at a certain location, such as the top of a mast or at the end of a yardarm (10% chance rolled each round after the first if the\n\nball’s current location indicates the possibility), or the spell’s duration ends.\n\nA ball of lightning inflicts 1 point of damage per level of the spellcaster each time it touches a living creature. It automatically strikes a living creature who is its initial target, provided the target cannot outrun it; if it acquires new targets after the first, it auto-matically strikes them if its movement and theirs could intersect in a given round. If a ball becomes stuck at a certain spot, the lightning starts a small fire on a roll of 5 or 6 on 1d6. Creatures at that same location take 1 point of damage per level of the spell-caster each round they are in contact with the ball."
+        },
+        {
+          "page": 128,
+          "title": "Appendix II: Spell and Magical Item Index",
+          "table": {
+            "rows": [
+              [
+                "Nautical Ball Lightning",
+                "Wiz 4",
+                "71"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Volo’s Guide to All Things Magical",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-volos-guide-to-all-things-magical:wizard-4-thunderlance": {
+      "sections": [
+        {
+          "page": 71,
+          "text": "Thunderlance (Wiz 4; Evocation)\n\nRange: 0 Components: V, S, M Casting Time: 4"
+        },
+        {
+          "page": 71,
+          "table": {
+            "rows": [
+              [
+                "Duration:",
+                "1 round/level or until discharged"
+              ],
+              [
+                "Area of Effect:",
+                "Caster"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 71,
+          "text": "Upon casting this spell, a faint, gray, shimmering force comes into being in the general shape of a staff or spear. The force can extend up to 20 feet from the caster’s pointed finger and retract or grow to the desired size, but it always remains a straight lance of force. Any creature which touches or is touched by the thunderlance takes 4d6 points of damage. The lance discharges with a loud clap of thunder (but the noise does no damage).\n\nOnce so discharged, the thunderlance fades out of existence. The thunderlance can also be willed out of existence by the caster at any time without hitting anyone. The thunderlance dis-appears without inflicting any damage if the caster dies, loses consciousness, or casts any other spells. Full conscious control is not necessary to command the thunderlance, allowing the caster to move and fight normally while carrying the lance.\n\nThe lance can be used as a barrier or a trap against attacking creatures, but it is most often used as a weapon. The lance attacks creatures at their lowest unarmored Armor Class (a dragon would still be AC 2 but a mounted knight would be AC 10). Any non-innate armor is ignored, but Dexterity and magical bonuses do apply to the target’s Armor Class.\n\nThe touch of a thunderlance destroys a shield spell, a wall of force, a minor globe of invulnerability, and similar, minor abju-ration magics of 5th level or less. Higher level abjuration spells are unaffected by the thunderlance. In either case, the thunder-lance is discharged and fades upon striking such a magical bar-rier. A thunderlance can pass through fire and water (including ice) unharmed, even if the fire, water, or ice is the result of a spells.\n\nAs a bonus, the thunderlance absorbs magic missiles directed at the wielder. For every magic missile so absorbed, the lance inflicts 1d4+1 additional points of damage when dis-charged. The thunderlance can absorb and then discharge one magic missile for every three levels of the caster. Additional magic missiles are absorbed but do not increase its discharge\n\n“Magic missiles” include other spells with similar properties, such as major missile and Snilloc’s snowball. Each of these spells, if absorbed in the thunderlance, adds 1d4+1 more points of damage to the thunderlance, regardless of the typical damage of the spell.\n\nThe material component of this spell is a small, silver spear."
+        },
+        {
+          "page": 128,
+          "title": "Appendix II: Spell and Magical Item Index",
+          "table": {
+            "rows": [
+              [
+                "Thunderlance",
+                "Wiz 4",
+                "71"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Volo’s Guide to All Things Magical",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-volos-guide-to-all-things-magical:wizard-5-lightningreflection": {
+      "sections": [
+        {
+          "page": 71,
+          "text": "Lightning Reflection (Wiz 5; Abjuration, Alteration)\n\nRange: 0 Components: V, S, M Casting Time: 5"
+        },
+        {
+          "page": 71,
+          "table": {
+            "rows": [
+              [
+                "Duration:",
+                "1 turn"
+              ],
+              [
+                "Area of Effect:",
+                "1 being"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 71,
+          "text": "This spell protects the caster or a touched recipient (and all worn or carried material) against all effects of electrical and light-ning energy discharges; it also protects against magic missiles. All"
+        },
+        {
+          "page": 72,
+          "text": "such attacks are reflected straight back at their sources for full nor-mal effect. Magical or natural lightning and other raw energy dis-charges are protected against. Fire is not protected against.\n\nThe material components of the spell are a drop of quicksilver and a shard of metal of any size."
+        },
+        {
+          "page": 128,
+          "title": "Appendix II: Spell and Magical Item Index",
+          "table": {
+            "rows": [
+              [
+                "Lightning Reflection",
+                "Wiz 5",
+                "71"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Volo’s Guide to All Things Magical",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-volos-guide-to-all-things-magical:wizard-7-lightningsnake": {
+      "sections": [
+        {
+          "page": 72,
+          "text": "Lightning Snake (Wiz 7; Evocation)\n\nRange: 0 Components: V, S, M Duration: 4 rounds Casting Time: 7 Area of Effect: Special Saving Throw: ½\n\nThis spell causes a crawling, flickering bolt of lightning 5 feet wide to emerge from the caster’s body and streak away in a straight line 90 feet in whatever direction the caster wills. It then turns (as the caster directs) to travel in a straight line in another direction for another 90 feet and the round ends. The lightning snake turns again to begin its next round of journeying and turns turn once more halfway through that second round, repeating this mode of travel for a third and fourth round before expiring. Contact with a lightning snake deals all creatures 10d6 points of damage per round (save for half damage). An item that saves against a snake is immune to all damage from it, but a creature takes damage for each round in which it is struck by the same snake.\n\nThe first rush of a lightning snake cannot miss, but the caster must roll 1d10 for all other chosen turns. A result of 1-3 or 8-10 means the snake travels precisely as the caster intends, but a result of 7 through 10 means it veers. Consult the Scatter Diagram in the DUNGEON MASTER Guide under “Grenadelike Missiles,” and match the roll to the paths indicated by 4, 5, 6, or 7 on that dia-gram, treating the 8-10 line as the intended path of the snake. There is one immunity to veering: The caster can unerringly cause the snake to rebound 180░ back upon itself. Note that this spell could well harm friends of the caster—though the caster, along with any worn, carried, or touched items, is never harmed by contact with his or her own lightning snake.\n\nThe material components of this spell are a piece of bent wire or a bent nail or pin, a piece of amber, a bit of fur, and a scrap of metal of any sort that has previously been struck by lightning."
+        },
+        {
+          "page": 128,
+          "title": "Appendix II: Spell and Magical Item Index",
+          "table": {
+            "rows": [
+              [
+                "Lightning Snake",
+                "Wiz 7",
+                "72"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Volo’s Guide to All Things Magical",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-volos-guide-to-all-things-magical:wizard-8-lightningring": {
+      "sections": [
+        {
+          "page": 72,
+          "text": "Lightning Ring (Wiz 8; Evocation)\n\nRange: 10 feet/level Components: V, S, M Casting Time: 8"
+        },
+        {
+          "page": 72,
+          "table": {
+            "rows": [
+              [
+                "Duration:",
+                "8 rounds (or 1 round)"
+              ],
+              [
+                "Area of Effect:",
+                "Special"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 72,
+          "text": "Saving Throw: ½\n\nThis spell surrounds the caster with a bright white, crackling, chest-high ring of lightning. The ring moves with the caster, who can cast other spells without harming the ring’s functioning after the round in which the ring is established. While encircled by the ring, the caster is immune to damage from all lightning attacks.\n\nTwice per round, the ring can emit a lightning bolt that streaks straight outward in a direction chosen by the caster. (The bolt rebounds at an angle chosen by the DM if it strikes something solid"
+        },
+        {
+          "page": 72,
+          "text": "and nonliving.) Such bolts are 5 feet wide and 80 feet long and cause 8d6 points of damage to all creatures in their path. If crea-tures who are struck make a successful saving throw vs. spell, they suffer only half damage.\n\nAlternatively, this spell can be cast to discharge all at once. The ring forms in one round, spinning about the caster (who is pro-tected against all lightning damage for that round), then rises straight up and fires eight lightning bolts at once at up to eight dif-ferent targets chosen by the caster. In doing so, the spell exhausts itself. The bolts do the same damage and have the same dimensions as those cast by the continuing-duration version of the spell.\n\nThe material components of this spell are a ring of any size fash-ioned of glass and a bit of fur from any animal."
+        },
+        {
+          "page": 128,
+          "title": "Appendix II: Spell and Magical Item Index",
+          "table": {
+            "rows": [
+              [
+                "Lightning Ring",
+                "Wiz 8",
+                "72"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Volo’s Guide to All Things Magical",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-volos-guide-to-all-things-magical:wizard-8-lightningstorm": {
+      "sections": [
+        {
+          "page": 72,
+          "text": "Lightning Storm (Wiz 8; Evocation)"
+        },
+        {
+          "page": 72,
+          "table": {
+            "rows": [
+              [
+                "Range:",
+                "40 yards +10 yards/level"
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 72,
+          "text": "Casting Time: 8"
+        },
+        {
+          "page": 72,
+          "table": {
+            "rows": [
+              [
+                "Duration:",
+                "1 round"
+              ],
+              [
+                "Area of Effect:",
+                "70-foot-diameter sphere"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 72,
+          "text": "Saving Throw: ½\n\nThis spell creates electrical discharges within a spherical area. Bolts of lightning leap repeatedly about within this area, regard-less of the presence or location of metal, water, or other conduc-tors. All beings within this area take 6d12 points of damage unless they are immune to electrical damage, and all items must make an item saving throw vs. electricity. The spell prevents lightning from traveling along normal conductive paths out of spell range. People in full armor or bathers in a moat located just outside the spell’s area of effect are unharmed.\n\nCasters of a lightning storm are always unharmed by the spell, even if they stand in the center of the effect. They are also unharmed by any other electrical attacks or effects during the spell’s duration.\n\nThe material components of this spell are a shard of glass, a scrap of fur, a piece of silver, and a flint."
+        },
+        {
+          "page": 128,
+          "title": "Appendix II: Spell and Magical Item Index",
+          "table": {
+            "rows": [
+              [
+                "Lightning Storm",
+                "Wiz 8",
+                "72"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Volo’s Guide to All Things Magical",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-volos-guide-to-all-things-magical:wizard-8-weboflightning": {
+      "sections": [
+        {
+          "page": 72,
+          "text": "Web of Lightning (Wiz 8; Evocation, Alteration)\n\nRange: 40 yards +10 yards/level Components: V, S, M Casting Time: 8"
+        },
+        {
+          "page": 72,
+          "table": {
+            "rows": [
+              [
+                "Duration:",
+                "Instantaneous"
+              ],
+              [
+                "Area of Effect:",
+                "Special"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 72,
+          "text": "Saving Throw: ½\n\nThis spell causes the simultaneous discharge of six lightning bolts. Identical in properties to those bolts created by a lightning bolt spell except that they may not be forked, these bolts do 7d6 points of damage each and manifest in one of two ways.\n\nOne manifestation is widely used on battlefields: a starburst of six bolts radiating out from a single point visualized or chosen directly by the caster, who need not see its location. Four bolts spring out in the cardinal directions (forming an equal-armed cross), and two additional bolts leap out in two of the diagonals in quadrants chosen by the caster.\n\nThe other manifestation of the spell is a ricocheting web within a 60-foot-diameter sphere. The sphere can be altered to fill a 30- foot by 30-foot room or smaller area but not increased in volume. Compressing it does not affect damage or other spell properties."
+        },
+        {
+          "page": 73,
+          "text": "This effect is often fit into a single doorway, with the bolts leaping from the frame as an intruder steps through.\n\nIn either manifestation, target beings must make saving throws individually against all six bolts They save against fewer bolts if the path of a bolt leaves them out of harm’s way, as in most uses of the starburst.\n\nThe material components of this spell are four lodestones or a bit of fur, and a small, smooth rod of amber, crystal, or glass."
+        },
+        {
+          "page": 128,
+          "title": "Appendix II: Spell and Magical Item Index",
+          "table": {
+            "rows": [
+              [
+                "Web of Lightning",
+                "Wiz 8",
+                "72"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Volo’s Guide to All Things Magical",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-volos-guide-to-all-things-magical:wizard-9-dragonshape": {
+      "sections": [
+        {
+          "page": 73,
+          "text": "Dragonshape (Wiz 9; Alteration)\n\nRange: Touch Components: V, S, M Casting Time: 9"
+        },
+        {
+          "page": 73,
+          "table": {
+            "rows": [
+              [
+                "Duration:",
+                "Special"
+              ],
+              [
+                "Area of Effect:",
+                "Person touched"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 73,
+          "text": "This spell enables the caster or another being to take the form of a type of dragon the caster has personally seen. A specific indi-vidual dragon cannot be mimicked, including avatars of dragon deities. The spell can be cast on any person of 15th or higher level. Unless the person shares one alignment (ethos or moral) with the dragon form selected, the spell fails.\n\nThe person acquires all the powers of that type of dragon, including but not limited to innate spell-like abilities, immunities, magic resistance, breath weapon, fear aura, senses, movement, Armor Class, THAC0, and all physical abilities. Any age category up to adult can be chosen by the caster. An individual affected by the spell retains his or her own Intelligence, but cannot cast any of his or her own memorized spells while in dragon form (though dragon spell abilities may become available). The person’s own racial or magical abilities do not function in dragon form.\n\nAll items that are worn or carried temporarily become part of the dragon form; they cannot be used and have no effect while the person is in dragon form. Items that have been set aside can be worn or used by the dragon, so long as they can be used by the\n\ndragon (that is, manipulated with altered speech, claws, and so on—further, the item must either change size or be easily adapted to the dragon form).\n\nThe number of Hit Dice the dragon form has depends on the age and type of dragon. The change to dragon form requires a roll for hit points unique to the particular casting, which is not adjusted for Constitution or other factors. A character slain in dragon form remains a (dead) dragon. Parts taken from a slain dragonshaped individual spoil any magical operation they are used for.\n\nChanging back to normal form can be done by the recipient at will and takes only a second; this ends the spell. Otherwise, the spell lasts one turn per caster level. The recipient’s remaining hit points after the change are proportional to the dragon form’s remaining hit points (round fractions up). The individual must make a successful system shock check immediately after the change or be incapacitated for a full day.\n\nEach time after the first that the spell is cast within any 10-day period, a system shock check to avoid death is required for the caster. Also, the recipient likewise checks upon each change, from human to dragon and from dragon to human, if the change to dragon form is made more than once in any 10-day period.\n\nAt the DM’s option, mastering a dragon power sufficiently to use it in combat may require 1d3 rounds if the recipient is unused to"
+        },
+        {
+          "page": 73,
+          "text": "the shape of the particular dragon. Except for purely physical abili-ties such as flying, biting, and breathing, unmastered powers, including draconic combat maneuvers, cannot be used effectively. Furthermore, to equal the skill of a true dragon in the use of dra-conic powers requires more practice than the duration of the spell easily provides.\n\nThe material component is an incisor tooth from a great wyrm of the dragon type whose shape the recipient will assume. If avail-able for sale at all, these might be had for 2,000 gp to 20,000 gp each, depending on the type and rarity of the dragon."
+        },
+        {
+          "page": 128,
+          "title": "Appendix II: Spell and Magical Item Index",
+          "table": {
+            "rows": [
+              [
+                "Dragonshape",
+                "Wiz 9",
+                "73"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Volo’s Guide to All Things Magical",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-volos-guide-to-all-things-magical:wizard-9-tempestcone": {
+      "sections": [
+        {
+          "page": 73,
+          "text": "Tempestcone (Wiz 9; Alteration, Evocation)"
+        },
+        {
+          "page": 73,
+          "table": {
+            "rows": [
+              [
+                "Range:",
+                "Touch"
+              ],
+              [
+                "Components:",
+                "V, S"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 73,
+          "text": "C a s t i n g T i m e : 9"
+        },
+        {
+          "page": 73,
+          "table": {
+            "rows": [
+              [
+                "Duration:",
+                "1 round/level"
+              ],
+              [
+                "Area of Effect:",
+                "One creature"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 73,
+          "text": "This spell creates a shadowy, upright cone of force surround-ing one creature touched by the caster (which can be the caster). The cone comes to a point a few feet above the recipient’s head and extends to the floor (or, if the caster is flying, falling, or other-wise removed from a solid surface, to just below the lowest part of the caster’s body). The tempestcone moves with the recipient and seems to be a faintly shrieking, tumultuous chaos of whirling winds and shadowy clouds, Its only effect is to “drink” all magic coming into contact with it, including magical item charges expended and spells cast by the caster it is protecting, and trans-form them into magic missiles.\n\nThe recipient of a tempestcone is unharmed by the whirling cone of winds and is unaffected by all incoming spell effects; the magic missiles created by a tempestcone whirl around the cone until hurled unerringly at targets within 140 feet by the being enveloped by the cone. The protected creature can hurl the mis-siles even if it is not a spellcaster; a mental command is all that is needed. The missiles are identical in all respects to those created by a magic missile spell.\n\nA tempest cone creates two magic missiles per spell level absorbed, each doing 1d4+1 points of damage and flying unerr-ingly toward their target at MV 24 (A). If the projectiles pass more than 140 feet from the cone or are unused when the spell expires, they fade away harmlessly. Magical item discharges for which no\n\nspell equivalent exists are considered 6th level for purposes of generating magic missiles."
+        },
+        {
+          "page": 128,
+          "title": "Appendix II: Spell and Magical Item Index",
+          "table": {
+            "rows": [
+              [
+                "Tempestcone",
+                "Wiz 9",
+                "73"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Volo’s Guide to All Things Magical",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-volos-guide-to-all-things-magical:wizard-3-teleportobject": {
+      "sections": [
+        {
+          "page": 75,
+          "text": "Teleport Object (Wiz 3; Alteration)\n\nRange: 0 Components: V, S, M Duration: Instantaneous Casting Time: 3"
+        },
+        {
+          "page": 75,
+          "table": {
+            "rows": [
+              [
+                "Area of Effect:",
+                "One small item"
+              ],
+              [
+                "Saving Throw:",
+                "Special"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 75,
+          "text": "This spell transports small, nonliving items to other locales in Faerûn. The caster touches the object, which must not be tethered or in the grasp of another being, while making a gesture with one hand. The material component of the spell vanishes, consumed by the spell—and the object is whisked away to any location on the same plane.\n\nItems to be teleported may be of any volume, so long as they are not undead and do not exceed a weight of 1d3 ounces plus one ounce per level of the caster. Magical items are allowed an item sav-ing throw vs. lightning to avoid being affected, and any bonuses the item has work to modify the roll. If this saving throw succeeds or if an ineligible or too heavy item is chosen as the target of the spell, the magic does not function, but the spell is not lost.\n\nMagical item functions do not operate as the magic transports them, so they cannot let fly when they arrive at their new location. Any items on fire when transported by this spell are extinguished\n\nen route. Only single items may be affected by this spell: If a caster attempts to move a bag of small items (such as gems, coins, or keys) the items will remain, and the bag alone—intact and still fastened closed if it began the journey that way—makes the trip.\n\nItems affected by a teleport object spell always arrive safely with-out falling or striking other solids. They arrive gently on a surface, not inside a foe, a container, or body of water. The caster can only send objects to a destination she or he has personally visited or seen either first-hand, through a familiar, or using scrying magic or a scrying item. The arrival is always safe, but there is a 20% base chance that the object arrives d100 feet away from its intended rest-ing place, with the following cumulative modifiers: -12% if the intended destination is very familiar to the caster, +10% if the desti-nation has altered since the caster last viewed it, +15% if the caster has only seen the spot once or twice, -1% for every 5 gp of value of the material component above 25 gp, and -2% per level of the caster above 10th. The object may arrive on a higher or lower surface than intended, anywhere in a 100-foot-radius spherical area around the desired place of arrival; its direction away from that desired spot can be determined by use of the Scatter Diagram (under “Grenadelike Missiles” in the DUNGEON MASTER Guide). If a solid object or active magical effect occupies the intended place of arrival or the actual spot the object heads for, it is deflected an additional d100 feet in a random direction, but arrives safely. Note that the caster is not made aware of where the object actually ends up when it is sent."
+        },
+        {
+          "page": 76,
+          "text": "Written messages can readily be sent by means of this spell. If two wizards cast teleport object spells together, two items can be sent to exactly the same place and to arrive together, spatially oriented just as they were when they left the casters. (To determine just where they arrive, use the better percentage chance of the two castings.)\n\nThe material component of this spell is a clear or translucent, naturally faceted gemstone (in other words, a crystal, not a cut jewel) of not less than 25 gold pieces in value."
+        },
+        {
+          "page": 128,
+          "title": "Appendix II: Spell and Magical Item Index",
+          "table": {
+            "rows": [
+              [
+                "Teleport Object",
+                "Wiz 3",
+                "75"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Volo’s Guide to All Things Magical",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-volos-guide-to-all-things-magical:wizard-5-arrowswarm": {
+      "sections": [
+        {
+          "page": 76,
+          "text": "Arrow Swarm (Wiz 5; Alteration, Evocation)\n\nRange: Special Components: V, S, M"
+        },
+        {
+          "page": 76,
+          "table": {
+            "rows": [
+              [
+                "Duration:",
+                "1 round"
+              ],
+              [
+                "Casting Time:",
+                "1 round"
+              ],
+              [
+                "Area of Effect:",
+                "A 90-foot-long cone with a 45-foot-diameter base"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 76,
+          "text": "Saving Throw: ½\n\nThis spell transforms a single nonmagical arrow, which must be fired from a bow by a person other than the caster as the caster touches the arrow and intones the incantation, into a deadly cone of arrowfire that emerges from extradimensional space somewhere else in Faerûn, at a time of the caster’s choosing. The arrow van-ishes when the spell is cast and is consumed by the spell, which creates two short-lived duplicates of the arrow for each experience level of the caster up to 15th level. These arrows cannot be poi-soned or aflame, nor can they carry a disease or any other magic aside from the spell they are a part of—such as a curse—even if the original arrow did.\n\nThese multiple magical arrows do 1d6 damage each, but when striking, they race about like excited minnows in a school, passing through organic material rather than striking and staying, and dart-ing about with many changes of direction rather than flying once and then falling. At the end of two rounds of such swirling, they fade away, but until then they occupy a conical area expanding out 90 feet from an unseen point of origin, widening 5 feet in diameter for every 10 feet from the point of the cone. (In other words, the cone is 5 feet in diameter 10 feet from the point of origin, 10 feet in diameter 20 feet from the point of origin, 15 feet in diameter 30 feet from the point of origin, etc.) This area of flight cannot pass through walls, ceilings, floors, or other solid, continuous inorganic barriers, and so can be constricted by surroundings. Constricted or not, the cone of arrows does the same damage: All living creatures in the cone must make a successful saving throw vs. spell at -2 or be struck by all arrows; those who successfully save are struck by only half the arrows.\n\nWhen this spell is cast, the caster chooses the spot where its point of origin will take effect, which must be no more than 12 feet above a spot on the same plane where the caster has physically stood within the last 24 hours, and the general direction of the cone (either as a compass direction plus up or down, or toward a known feature such as a door, table, or “the large open end of the room”). The caster also decides if the spell will take effect instantly or be programmed.\n\nIf the latter choice is made, the spell is governed by a set of con-ditions enunciated aloud during casting—conditions with the same limitations as a magic mouth spell. The presence of a known, named individual or magical item, either unique or one of a type, can be part of the trigger conditions.\n\nProgrammed arrow swarms have waited undetected for years before suddenly appearing and erupting, but they cannot pass"
+        },
+        {
+          "page": 76,
+          "text": "through or form within a minor globe of invulnerability or any more powerful magical barrier, and do not trigger if their programmed conditions are met when such an effect is present at their desig-nated point of origin. A dispel magic cast on the point of origin or a properly worded limited wish or wish spell destroys an arrow swarm without triggering it.\n\nThe material component for this spell is one flight arrow."
+        },
+        {
+          "page": 128,
+          "title": "Appendix II: Spell and Magical Item Index",
+          "table": {
+            "rows": [
+              [
+                "Arrow Swarm",
+                "Wiz 5",
+                "76"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Volo’s Guide to All Things Magical",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-volos-guide-to-all-things-magical:wizard-6-dimensionalthrust": {
+      "sections": [
+        {
+          "page": 76,
+          "text": "Dimensional Thrust (Wiz 6; Alteration)\n\nRange: 3 yards/level C o m p o n e n t s : S Duration: Instantaneous Casting Time: 2"
+        },
+        {
+          "page": 76,
+          "table": {
+            "rows": [
+              [
+                "Area of Effect:",
+                "One being"
+              ],
+              [
+                "Saving Throw:",
+                "Neg."
+              ]
+            ]
+          }
+        },
+        {
+          "page": 76,
+          "text": "This spell transports a single being (who may be unwitting or hostile) a short distance in a desired direction. Arrival is always pre-cise and safe but may place the transported being in a trap, prison, or other peril. Unwilling targets are entitled to a saving throw vs. spell. If the saving throw is successful, the target is not effected, and the spell is wasted. If the saving throw is failed, the spell takes effect as described below.\n\nThe caster must be able to see the target creature as the spell is cast; the spell range refers to how distant that creature can be for the spell to work, not how far it can be moved. The caster need not touch the target, and casting is a simple matter of making a gesture while concentrating on the intended destination, which must be within 150 yards of the target creature and can either be a specific locale (for\n\nexample, a room) that the caster has previously viewed or been in or an unknown spot that is approximately a specific distance and com-pass direction distant from where the target is now. If the chosen des-tination is a body of water, the magic relocates the target away from it, but it can place the target high on a mountain ledge or pinnacle or at the depths of a well or ravine—so long as a dry, solid surface can be found to land on and the 150-yard distance of travel is not exceeded."
+        },
+        {
+          "page": 128,
+          "title": "Appendix II: Spell and Magical Item Index",
+          "table": {
+            "rows": [
+              [
+                "Dimensional Thrust",
+                "Wiz 6",
+                "76"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Volo’s Guide to All Things Magical",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-volos-guide-to-all-things-magical:wizard-7-massteleport": {
+      "sections": [
+        {
+          "page": 76,
+          "text": "Mass Teleport (Wiz 7; Alteration)\n\nRange: 3 yards C o m p o n e n t s : V , S"
+        },
+        {
+          "page": 76,
+          "table": {
+            "rows": [
+              [
+                "Duration:",
+                "Instantaneous"
+              ],
+              [
+                "Casting Time:",
+                "1 round"
+              ],
+              [
+                "Area of Effect:",
+                "One being per level of the caster within 3 yards of the caster"
+              ],
+              [
+                "Saving Throw:",
+                "Special"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 76,
+          "text": "This spell instantly transports one being per level of the caster (one of whom may be the caster) to another locale on Toril. Beings to be transported must be within 10 feet of the caster; they may touch of the caster if they desire, but need not do so. In addition to themselves, transportees may take with them all clothing and gear up to a weight limit equal to their nude body weight. (If a being is carrying too much, determine what gets left behind randomly.)\n\nThe caster makes a percentile roll, modified by -1% for every passenger that is not the caster and consults the table given in the DUNGEON MASTER Guide under the teleport spell to determine if arrival is safe or not. A single roll governs the entire transported party: A “high” result confers falling damage upon them all, and a “low” result either places transportees safely in a lower room or"
+        },
+        {
+          "page": 77,
+          "text": "cavern or brings them into contact with something solid, If the lat-ter result occurs, each transportee must make a saving throw vs. spell. If the saving throw is failed, the transportee is slain and his or her body then rebounded back to the spot where she or he was standing when the mass teleport was cast. If the saving throw is suc-cessful, the being is instead flung to a random destination else-where in Faerûn to land safely with all his or her gear, but without any companions nearby."
+        },
+        {
+          "page": 128,
+          "title": "Appendix II: Spell and Magical Item Index",
+          "table": {
+            "rows": [
+              [
+                "Mass Teleport",
+                "Wiz 7",
+                "76"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Volo’s Guide to All Things Magical",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-volos-guide-to-all-things-magical:wizard-8-teleportfireball": {
+      "sections": [
+        {
+          "page": 77,
+          "text": "Teleport Fireball (Wiz 8; Alteration)\n\nRange: 10 miles/level Components: V, S, M"
+        },
+        {
+          "page": 77,
+          "table": {
+            "rows": [
+              [
+                "Duration:",
+                "Instantaneous"
+              ],
+              [
+                "Casting Time:",
+                "1 round"
+              ],
+              [
+                "Area of Effect:",
+                "20-foot-radius sphere"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 77,
+          "text": "Saving Throw: ½\n\nThis spell creates a fireball (dealing 1d6 points of damage per level of the caster up to 10th level) akin to that created by the 3rd-level wizard spell fireball, except that it appears and detonates at another location within spell range. The table given in the DUNGEON MASTER Guide under the teleport spell is then consulted to deter-mine if arrival is safe or not. “Low” results means the spell is wasted and takes no effect, and “high” results form and burst above the intended fireball location. Otherwise, the fireball is on target. Crea-tures caught in the area of effect are allowed a saving throw vs. spell to take only half damage; all items within reach of the fiery burst must also make item saving throws vs. magical fire.\n\nThe material components of this spell are a pinch of saltpeter, a piece of phosphorous, and a pinch of iron filings."
+        },
+        {
+          "page": 128,
+          "title": "Appendix II: Spell and Magical Item Index",
+          "table": {
+            "rows": [
+              [
+                "Teleport Fireball",
+                "Wiz 8",
+                "77"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Volo’s Guide to All Things Magical",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-volos-guide-to-all-things-magical:wizard-9-waethraswarmwelcome": {
+      "sections": [
+        {
+          "page": 77,
+          "text": "Waethra’s Warm Welcome\n\n(Wiz 9; Abjuration, Alteration, Evocation)\n\nRange: 0 Components: V, S, M"
+        },
+        {
+          "page": 77,
+          "table": {
+            "rows": [
+              [
+                "Duration:",
+                "Special"
+              ],
+              [
+                "Casting Time:",
+                "2 rounds"
+              ],
+              [
+                "Area of Effect:",
+                "A sphere with a radius of 10 feet/level of the caster"
+              ],
+              [
+                "Saving Throw:",
+                "Special"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 77,
+          "text": "This spell protects an area that is outlined by a flickering spell glow during the spell’s casting, but the glow fades upon the spell’s comple-tion. The protected area is spherical, centered on the caster, and has a radius of 10 feet per level of the caster. Once the casting is complete, this designated area intercepts all intruding beings (other than the caster) who are employing magic or psionics that allow them to travel astrally, travel ethereally, or translocate (in other words, teleport, dimension door, and the like) as they enter and returns them to where they began their journey by a roundabout way. One being per level of the caster can be given a warm welcome before the spell is exhausted. The welcome does not allow intruders to see into or release anything into the protected area before it whisks them away.\n\nIntruders are first transported into an extradimensional space whose darkness is lit only by countless whirling magic missile like energy bolts. They fall through this area for one round and must make a saving throw vs. spell four times. For each failure, roll 1d8; the result is how many bolts strike the intruding being. Each bolt bursts on contact, doing 1d4+1 points of damage."
+        },
+        {
+          "page": 77,
+          "text": "Keldrick Minniver experiences Waethra’s Warm welcome.\n\nThe intruding being then falls out of the void of bolts to a loca-tion 70 feet above where its journey first began. (In other words, if they traveled by various means or over several days to reach the area protected by the warm welcome, its magic returns them to the place where they first set out on that journey from, not merely to the beginning of its last stage.) This location may even be on another plane from the protected area. Arrival above the spot where an intruding beings journey began is always safe; it may be shifted up, down, or sideways some distance to avoid arriving in solid objects (such as the roof of a building or the ceiling of a cham-ber), but its arrival is always into empty air. Unless the intruder can fly or avoid damage by magical means (such as a feather fall spell), falling damage (7d6 points worth) then applies.\n\nThe spell’s material components are a strand of spiderweb, two daggers, the eye of a phase spider, and two drops of the ichor of an astral dreadnought (see the PLANESCAPE™ MONSTROUS COMPENDIUM Appendix II)."
+        },
+        {
+          "page": 128,
+          "title": "Appendix II: Spell and Magical Item Index",
+          "table": {
+            "rows": [
+              [
+                "Waethra’s Warm Welcome",
+                "Wiz 9",
+                "77"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Volo’s Guide to All Things Magical",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-volos-guide-to-all-things-magical:priest-5-blaenthersbowls": {
+      "sections": [
+        {
+          "page": 77,
+          "text": "Blaenther’s Bowls (Pr 5; Alteration)"
+        },
+        {
+          "page": 77,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Summoning"
+              ],
+              [
+                "Range:",
+                "20 yards"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 77,
+          "text": "Components: V, S, M Duration: 1 turn/level"
+        },
+        {
+          "page": 78,
+          "table": {
+            "rows": [
+              [
+                "Casting Time:",
+                "1 round"
+              ],
+              [
+                "Area of Effect:",
+                "Special"
+              ],
+              [
+                "Saving Throw:",
+                "Special"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 78,
+          "text": "This spell creates a dimensional linkage between two surfaces, each of which must be smaller in surface area than the caster’s body and separated by no more than 100 feet per level of the caster after the spell is cast. (The surfaces must be within 20 yards when the spell is first cast.) The caster must have touched both surfaces with his or her bare flesh at some time before the spell is cast, but how long ago is immaterial.\n\nThis spell, devised long ago by Blaenther Oldryn, a priest of Wau-keen, teleports small nonliving items placed on one surface to the other. Blaenther used this spell as most priests do today: to whisk coin offerings from a bowl to an inner area and to send scrolls, weapons, and needed items to clergy members stationed by the bowl as requested (by prewritten notes dropped into the bowl or by rung gongs).\n\nItems must be able to fit totally upon or within the enchanted sur-faces to be transported. Each surface can send one item per round to the other, and a particular Haenther’s bowls spell can only affect send an item one way; it must be picked up and set down again on the des-tination surface to return to its origination surface. When dealing with the sequence of items to be transported, the first item to be placed on a surface is transported first. If many items are on a surface, the one that has been there longest is transported before the others; for items with identical seniority, randomly determine which moves. Items that are too large are unaffected, as are those that are being held onto by a living or dead being. Living or undead substances touching the linked surfaces are unaffected by the spell. Either linked surface can be moved about without breaking the magic, so long as the two never pass more than 100 feet per level of the caster apart.\n\nThe spell’s material components are a pinch of gold dust, a spi-ral of fine wire, and a carved ivory or bone arrow of any size with an arrowheads at both ends."
+        },
+        {
+          "page": 128,
+          "title": "Appendix II: Spell and Magical Item Index",
+          "table": {
+            "rows": [
+              [
+                "Blaenther’s Bows",
+                "Pr 5",
+                "77"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Volo’s Guide to All Things Magical",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-volos-guide-to-all-things-magical:priest-7-sacrosanct": {
+      "sections": [
+        {
+          "page": 78,
+          "text": "Sacrosanct (Pr 7; Abjuration, Alteration)\n\nSphere: Guardian 0 Range: Components: V, S, M"
+        },
+        {
+          "page": 78,
+          "table": {
+            "rows": [
+              [
+                "Duration:",
+                "1 day/level"
+              ],
+              [
+                "Casting Time:",
+                "1 round"
+              ],
+              [
+                "Area of Effect:",
+                "A sphere with a radius of 10 feet/caster’s level"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 78,
+          "text": "This spell is commonly used to keep unauthorized persons out of temple vaults and holy areas. It protects an area that is outlined by a radiant glow during the spell’s casting, but the glow fades upon the spell’s completion. The protected area is spherical, centered on the caster, and has a radius of 10 feet per level of the caster. Once the casting is complete, this designated area intercepts all intruding beings (other than the caster) who are employing magic or psionics that allow them to travel astrally, travel ethereally, or translocate (in other words, teleport, dimension door, and the like) as they enter the area, prohibiting them from seeing into or introducing anything into the immobile area and redirecting them to a random location elsewhere in Faerûn.\n\nThe redirected being always reaches this new destination safely. It cannot be chosen by the caster of the sacrosanct, but it is viewed by everyone in the protected area—all of whom also receive a general"
+        },
+        {
+          "page": 78,
+          "text": "idea of its distance and direction—as the redirected being reaches it. A clear, detailed, but translucent image of the would-be intruder—or rather, the outward form of that being, which may be a disguise—is also displayed to all beings in the protected area as this occurs.\n\nThe material components of this spell are a piece of rubber, a small mirror or reflective item, and the eye of an owl or other crea-ture able to see in dim light."
+        },
+        {
+          "page": 128,
+          "title": "Appendix II: Spell and Magical Item Index",
+          "table": {
+            "rows": [
+              [
+                "Sacrosant",
+                "Pr 7",
+                "78"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Volo’s Guide to All Things Magical",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-volos-guide-to-all-things-magical:wizard-9-sashofspells": {
+      "sections": [
+        {
+          "page": 81,
+          "text": "Sash of Spells (Wiz 9; Alteration, Conjuration, Evocation)\n\nRange: 0 Components: V,S"
+        },
+        {
+          "page": 81,
+          "table": {
+            "rows": [
+              [
+                "Duration:",
+                "Special"
+              ],
+              [
+                "Casting Time:",
+                "1 turn"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 81,
+          "table": {
+            "rows": [
+              [
+                "Area of Effect:",
+                "Special"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 81,
+          "text": "This potent spell betrays its presence by a diagonal line of radiance on its caster’s body (hence its name). The glow of a sash of spells shines through clothing, magical darkness, and disguises, and it simply cannot be hidden. The casting of a sash of spells is begun with a word and ges-ture, and ended with another word and gesture. In the eight rounds between, the line of radiance hangs in front of its caster, curling down to touch his or her feet, and receives all spells cast into it by the sash-caster or others (priests or wizards) during this time at a rate of one spell per round. Such spells must be cast normally with any usual mate-rial components, but the radiance serves as their target. Whatever the normal area of effect or result of a spell, it is swallowed by the radiance without taking effect. (If two or more spells are cast into the radiance on the same round, all such simultaneous spells are lost, dissipating harm-lessly, but they have no effect on spells already absorbed by the radi-ance, or on its absorption in rounds to come.)\n\nAbsorbed spells can be of any sort, regardless of the alignment, class, faith, or schools of expertise of the sash-caster, who is insulated from any personal effects of spells in the sash; spells cast into the sash may also be of any level. Moreover, if two copies of the same spell (in other words, two wizardly dispel magic spells or two priestly dispel magic prayers, but not a dispel magic from each class) are cast into it, the sash itself generates a third “free” copy of the spell, increasing its capacity beyond the normal eight spells. (It is possible to fill the sash with eight copies of the same spell—usually magic missile, dispel magic, fireball, or lightning bolt—and gain four extras).\n\nWhen the sash-casting ends, the radiance drifts quickly around the caster’s body and joins its two ends; the sash of spells is ready to use. The caster is instantly made aware of all stored spells, including their precise effects and amount of damage, and can release them at any time thereafter, even if years pass before they are all used.\n\nSpells can only be released from the sash by a free-willed (not charmed, psionically coerced, or otherwise controlled) mind, and that mind can only belong to the wearer of the sash, who is almost always the caster. A sash can be transferred from its caster to another being by one round of direct flesh-to-flesh contact and a willed transfer—but both the caster and the recipient must be willing or no transfer occurs. When such a transfer is made, both the sash-giver and the person receiving the sash suffer 2d4 points of damage from the wild surges of magical energy involved.\n\nOne spell per round can be unleashed from the sash by its wearer. Such spells have a “release* casting time of 1 since their actual casting time has already been fulfilled, and their release is a matter of silent will alone. If the wearer of the sash is a spellcaster, she or he can also cast in the usual manner any one memorized spell during the same round that has a casting time of 9 or less.\n\nThe death of the sash-wearer causes all stored spells in the sash to erupt spectacularly at random targets, often with strange results. Noth-"
+        },
+        {
+          "page": 82,
+          "text": "ing short of a limited wish or wish spell can take a sash out of existence, and dispel magic and similar spells cannot force even a single spell out of a sash involuntarily. The presence of a sash removes all weariness or need to sleep from its wearer, but a being can wear only one sash at a time; those attempting to cast another sash of spells find that the spell is wasted until the first one is used up."
+        },
+        {
+          "page": 128,
+          "title": "Appendix II: Spell and Magical Item Index",
+          "table": {
+            "rows": [
+              [
+                "Sash of Spells",
+                "Wiz 9",
+                "81"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Volo’s Guide to All Things Magical",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-volos-guide-to-all-things-magical:wizard-9-ritualoftwinburnings": {
+      "sections": [
+        {
+          "page": 118,
+          "text": "Ritual of Twin Burnings (Wiz 9; Evocation)\n\nRange: Within sight of Thakorsil’s Seat Components: V, S, M"
+        },
+        {
+          "page": 118,
+          "table": {
+            "rows": [
+              [
+                "Duration:",
+                "Special"
+              ],
+              [
+                "Casting Time:",
+                "24 hours per rune"
+              ],
+              [
+                "Area of Effect:",
+                "Special"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 118,
+          "text": "This complicated and deeply evil wizard spell is a ritual binding used to permanently bind a creature to Thakorsil’s Seat. If used in conjunction with any other artifact, or not in the presence of the Seat, it has no effect.\n\nEach time this ritual is used, a rune of chaos is created, a mystical symbol that progressively binds a creature to the Seat. In order to permanently bind an individual to the Seat, nine runes must be inscribed, one on each side of the nine-sided crystalline pyramid that surrounds the Seat itself. The victim must be imprisoned upon the seat by the use of other magic while the runes are crafted. Once the ninth rune is created, the victim may physically leave the Seat but is permanently and totally enslaved to the wizard who created the runes of chaos.\n\nThere are three prerequisites to a ritual of twin burnings. First, the ritual may only be performed once per month, during the full moon. Second, each rune requires the sacrifice of a good-aligned human mage of increasing level (at least equal to that of the number of the rune to be created). Observers have reported that existing runes on the Seat emit eerie chords of deep, musical sound during such a sac-rifice. Victims of the sacrifice are completely destroyed, and their very essence is consumed to create the rune (hence the twin burnings of the name—body and spirit) The first rune requires the sacrifice of a 1st-level mage, the second one of 2nd-level, and so on. The third con-dition of the ritual is that this sacrifice must be performed near the Seat and requires a full night and day to complete. If the caster of the ritual is disturbed at any time, the spell is broken and the process can-not be performed again until the next month.\n\nThe material component of this spell is the good-aligned human mage of the requisite level."
+        },
+        {
+          "page": 128,
+          "title": "Appendix II: Spell and Magical Item Index",
+          "table": {
+            "rows": [
+              [
+                "Ritual of Twin Burnings",
+                "Wiz 9",
+                "118"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Volo’s Guide to All Things Magical",
+      "edition": "2e",
+      "printing": "1996"
+    }
+  }
+}
