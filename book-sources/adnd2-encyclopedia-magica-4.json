@@ -1,0 +1,17 @@
+{
+  "bookId": "adnd2-encyclopedia-magica-4",
+  "entries": {
+    "published-magic:extra:adnd2-encyclopedia-magica-4:arics-staff-of-power": {
+      "sections": [
+        {
+          "page": 1273,
+          "text": "Aric's Staff of Power\nXP Value: 12,000\nGP Value: 75,000\n1992 Fantasy Collector Card 22\nAric's version of this powerful staff is a variation\nof the staff of power. The following powers con-\nsume one charge: continual light, fire burst, dark-\nness 5' radius, ray of enfeeblement, cone of cold,\nand ride the wind. Expending two charges will\ngrant the following: shield 5' radius, globe of\ninvulnerability, and lower resistance. In addition,\nthe staff gives Aric a +2 bonus to his Armor Class\nand saving throws, and a +4 bonus to saving\nthrows vs. alteration spells. Expending charges\ndoes not cause additional damage."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume IV",
+      "edition": "2e",
+      "printing": "1995"
+    }
+  }
+}

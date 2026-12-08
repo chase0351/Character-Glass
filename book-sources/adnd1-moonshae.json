@@ -1,0 +1,282 @@
+{
+  "bookId": "adnd1-moonshae",
+  "entries": {
+    "published-magic:extra:adnd1-moonshae:druids-cudgel": {
+      "sections": [
+        {
+          "page": 61,
+          "text": "Druid’s Cudgel\n\nThis magical club can be fashioned by a druid from the limb of a freshly dead oak tree. The tree must have been killed by some natural cause, such as light-ning, drought, blight, or flood, that does not cause a weakening of the wood. The cudgel cannot be fashioned from a tree that has been killed by the actions of man.\n\nThe cudgel must be whittled smooth on the day preceding a full moon, and then immersed in the waters of a Moonwell from sunset to sunrise through the night of a full moon. When removed in the morning, it will be enchanted.\n\nA druid’s cudgel is a +1 magic weap-on that inflicts 2-7 points of damage to small- and medium-sized creatures, and 2-5 points to large victims. It can be enhanced with a shillelagh spell, which adds an additional +1 to hit and dam-age."
+        },
+        {
+          "page": 61,
+          "text": "Torque of the Goddess\n\nThis is a silver band that can be worn about the neck. It is commonly used as ornamentation by druids and other members of the Ffolk. The torque of the goddess functions in all respects as a ring of protection, +1 or +2, and can be used in conjunction with most magi-cal rings, but not with other rings of protection.\n\nIn addition, the torque of the goddess provides its wearer with immunity to the disease of lycanthropy, though not the damage from a lycanthrope’s attacks. The wearer receives a +2 to all attack and damage rolls against lycan-thropes. Although the torque does not give a weapon than cannot harm a lycanthrope the ability to do so, the wearer can damage a lycanthrope with his bare hands or biting attacks. A\n\ntorque can also be used as a collar for a dog."
+        }
+      ],
+      "incomplete": false,
+      "book": "FR2 Moonshae",
+      "edition": "1e",
+      "printing": "1987"
+    },
+    "published-magic:extra:adnd1-moonshae:cauldron-of-doom": {
+      "sections": [
+        {
+          "page": 61,
+          "text": "Cauldron of Doom\n\nThis unique and potent item was cast by an ancient blacksmith under the watchful eye of the Beast, Kazgoroth. Its last rumored location was the Castle of Skulls in Llyrath Forest on the island of Gwynneth.\n\nThe cauldron can be used to create a zombie-like monster from a human corpse. If a corpse is thrown into the cauldron, it is imbued with a mindless form of animation; it will answer the"
+        },
+        {
+          "page": 61,
+          "text": "commands of the one who threw it into the cauldron.\n\nThe zombie thus created is identical to a normal zombie, with a couple of exceptions. It has 4 (rather than 2) Hit Dice and thus attacks as a 4-HD mon-ster. It also has an Armor Class of 5.\n\nYoke of Boar Harnessing"
+        }
+      ],
+      "incomplete": false,
+      "book": "FR2 Moonshae",
+      "edition": "1e",
+      "printing": "1987"
+    },
+    "published-magic:extra:adnd1-moonshae:yoke-of-boar-harnessing": {
+      "sections": [
+        {
+          "page": 61,
+          "text": "Yoke of Boar Harnessing\n\nThese rare devices are of druidic design and can be used to harness a pair of boars or giant boars to the will of the bearer. Such boars can be harnessed to a chariot, cart, plow, or other towed object. Alternatively, the harness can be separated into two pieces, mastering two boars for riding purposes. Crea-tures larger than dwarves or elves (Lle-wyrr) can ride only giant boars.\n\nThe harnessed boar responds to all of the commands of the bearer, but it does not receive any magical increase in intelligence. Thus tasks that could nor-mally be learned by the creature can automatically be performed while under the harness, but the boar cannot perform unusually complicated tasks."
+        }
+      ],
+      "incomplete": false,
+      "book": "FR2 Moonshae",
+      "edition": "1e",
+      "printing": "1987"
+    },
+    "published-magic:extra:adnd1-moonshae:yoke-of-flight": {
+      "sections": [
+        {
+          "page": 61,
+          "text": "Yoke of Flight\n\nThis large yoke can be used to har-ness a pair of horses. When in use, the horses have the power of flight and can pull a chariot through the air at a speed of 36”.\n\nTo take off, the chariot must race in a straight line at a speed of at least 12” per round. When the command word is"
+        },
+        {
+          "page": 62,
+          "text": "spoken, the vehicle lifts off the ground and soars into the air. It must travel at least 12” per turn to remain airborne; at a slower speed it automatically crash-es. The chariot flies with Maneuverabil-ity Class E.\n\nLanding requires a straight path at least 18” long. It takes two rounds to slow down enough to maneuver freely on the ground."
+        }
+      ],
+      "incomplete": false,
+      "book": "FR2 Moonshae",
+      "edition": "1e",
+      "printing": "1987"
+    },
+    "published-magic:extra:adnd1-moonshae:yoke-of-underwater-action": {
+      "sections": [
+        {
+          "page": 62,
+          "text": "Yoke of Underwater Action\n\nThis yoke, like the yoke of flight, enables a pair of horses to carry a char-iot through a medium it could not nor-mally enter. In this case, the environment is water.\n\nThe horses can pull the chariot at their normal movement rate. The horses have no difficulty breathing, nor do any riders who remain upon the chariot."
+        }
+      ],
+      "incomplete": false,
+      "book": "FR2 Moonshae",
+      "edition": "1e",
+      "printing": "1987"
+    },
+    "published-magic:extra:adnd1-moonshae:avenging-hammer": {
+      "sections": [
+        {
+          "page": 62,
+          "text": "Avenging Hammer\n\nThis is a mighty war hammer that requires a Strength of at least 18 to wield. It functions as a lucern hammer\n\n+2 in most combat situations.\n\nWhen the hammer of vengeance is wielded against an opponent wearing metal armor, including chain mail, the hammer’s special ability can be employed. On any hit upon a metal-armored individual with a roll of 18 to 20 (on 1d20), the metal armor is smashed and rendered useless. The shards fall immediately to the ground, leaving the victim unprotected for all subsequent attacks."
+        }
+      ],
+      "incomplete": false,
+      "book": "FR2 Moonshae",
+      "edition": "1e",
+      "printing": "1987"
+    },
+    "published-magic:extra:adnd1-moonshae:sword-of-cymrych-hugh": {
+      "sections": [
+        {
+          "page": 62,
+          "text": "Sword of Cymrych Hugh\n\nThis potent artifact is the personal weapon of the first High King. It serves as a long sword +4 for combat pur-poses. It also has the special ability of\n\ndetect demons within a 36” radius. This ability is usable at will.\n\nThe sword was specifically designed to battle the Beast, Kazgoroth. When that enemy is within 36” of the sword, and the wielder touches the sword by the hilt, he must make a successful sav-"
+        },
+        {
+          "page": 62,
+          "text": "ing throw vs. spell or be compelled to seek out the monster and battle it directly."
+        }
+      ],
+      "incomplete": false,
+      "book": "FR2 Moonshae",
+      "edition": "1e",
+      "printing": "1987"
+    },
+    "published-magic:extra:adnd1-moonshae:druid-staff": {
+      "sections": [
+        {
+          "page": 62,
+          "text": "Druid Staff\n\nThe druid staff is a shaft of oak with a head carved in the shape of a wild ani-mal, usually a boar, wolf, deer, or eagle. The staff allows the user to perform several special functions.\n\nIt can be used to summon animals of the type carved onto the staff. At a cost of two charges, the user can send out a call. All animals of the appropriate type within 12 miles hasten to the druid as quickly as possible. Once they reach the druid, they act as if under an animal control spell.\n\nThe staff can also be used to cast ani-mal control on any animal within sight of the staff, at a cost of one charge.\n\nThe staff functions as a magical weap-on, with a +2 bonus to attack, inflicting 1d6 + 2 points of damage on a success-ful hit.\n\nThe staff also functions as a python staff, with the characteristics of the staff of the serpent as detailed in the DMG. This includes the destruction of the staff if the snake is killed. Using the\n\nstaff as a snake costs one charge.\n\nAt a cost of two charges, the staff can be used to cast one of the following dru-idical spells:"
+        },
+        {
+          "page": 62,
+          "table": {
+            "rows": [
+              [
+                "Call Lightning",
+                "Plant Growth"
+              ],
+              [
+                "Dispel Magic",
+                "Cure Disease"
+              ],
+              [
+                "Cure Serious",
+                "Speak With"
+              ],
+              [
+                "Wounds",
+                "Plants"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 62,
+          "text": "Once per month, with no cost in charges, the staff can perform one of the following greater abilities:"
+        },
+        {
+          "page": 62,
+          "table": {
+            "rows": [
+              [
+                "Wall of Fire",
+                "Insect Plague"
+              ],
+              [
+                "Transmute Rock to",
+                "Wall of Thorns"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 62,
+          "text": "Mud"
+        },
+        {
+          "page": 62,
+          "table": {
+            "rows": [
+              [
+                "Conjure Fire",
+                "Conjure Earth"
+              ],
+              [
+                "Elemental",
+                "Elemental"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 62,
+          "text": "After using its greater power once, the staff only regains this ability if it is recharged in a Moonwell beneath a full"
+        },
+        {
+          "page": 62,
+          "text": "moon, as explained in the Deities of the Moonshaes section (page 21)."
+        }
+      ],
+      "incomplete": false,
+      "book": "FR2 Moonshae",
+      "edition": "1e",
+      "printing": "1987"
+    },
+    "published-magic:extra:adnd1-moonshae:runestick": {
+      "sections": [
+        {
+          "page": 62,
+          "text": "Runestick\n\nThe runestick is a kind of magical wand that can be created by a druid of 7th level or higher, but only if he has a Dexterity of at least 14. The runestick is a short piece of oak (about 12 inches long), carved with a detailed pattern of runes, and then wrapped in mistletoe or holly. It can be used to store up to five spell levels of druidical spells.\n\nThe stick takes 1d4 hours to create for each spell level cast into it (roll separately for each spell). Upon completing the runestick, the druid must cast upon it the spells he wishes to store. The runestick crumbles to dust one month after its cre-ation; it cannot be recharged.\n\nThe spells stored in the runestick are cast at the level of the druid who enchanted the runestick. It can be used by any druid who knows the command word. It can also be used by any maiden of pure heart (use the unicorn test to determine this) who knows the com-mand word. However, when used by a non-druid, the effects of the spells (radi-us, range, damage, etc.) are halved and victim receives a +4 modifier to his sav-ing throw."
+        }
+      ],
+      "incomplete": false,
+      "book": "FR2 Moonshae",
+      "edition": "1e",
+      "printing": "1987"
+    },
+    "published-magic:extra:adnd1-moonshae:golden-sickle": {
+      "sections": [
+        {
+          "page": 63,
+          "text": "Golden Sickle\n\nA golden sickle contains 2d6 charges when found. It has two abilities:\n\n* Without expending a charge, the golden sickle allows the user to pass\n\nwithout trace, exactly as the druid spell of the same name. This does require the user to concentrate.\n\nBy expending a charge, the user can employ the plant door spell to open a pathway through tangled or solid plant growth. Unlike the normal spell, how-ever, the plant door spell from the sick-le always lasts one turn and the path can be used by anyone. It can be up to 120 feet long."
+        },
+        {
+          "page": 63,
+          "text": "Magical Sickles\n\nThese devices are of two types, as explained below. In addition to the spe-cial effects listed, a magical sickle can be used as a magical weapon: +2 to hit and inflicting 1d4 + 2 points of damage to all sizes of victims."
+        }
+      ],
+      "incomplete": false,
+      "book": "FR2 Moonshae",
+      "edition": "1e",
+      "printing": "1987"
+    },
+    "published-magic:extra:adnd1-moonshae:black-sickle-blightbringer": {
+      "sections": [
+        {
+          "page": 63,
+          "text": "Black Sickle (Blightbringer)\n\nThe black sickle is an arcane device of potent evil. When it strikes a plant, that plant and all others within a 30-foot radius immediately wither and die. Ani-mated plant-type creatures, such as treants, shambling mounts, and mobile fungi, receive a saving throw vs. spell to avoid the effect. Even if the save is suc-cessful, however, the animated plant must remove itself from the area of the blight as quickly as possible."
+        },
+        {
+          "page": 63,
+          "text": "Magical Sickles\n\nThese devices are of two types, as explained below. In addition to the spe-cial effects listed, a magical sickle can be used as a magical weapon: +2 to hit and inflicting 1d4 + 2 points of damage to all sizes of victims."
+        }
+      ],
+      "incomplete": false,
+      "book": "FR2 Moonshae",
+      "edition": "1e",
+      "printing": "1987"
+    },
+    "published-magic:extra:adnd1-moonshae:mug-of-plenty": {
+      "sections": [
+        {
+          "page": 63,
+          "text": "Mug of Plenty\n\nThis device is a large clay beer mug. When a command word is spoken, it immediately fills with light or dark ale or thick mead, as the user wishes. When drained, the command word will cause it to fill again. While not particu-larly useful on adventures (although you never know...), this is perhaps the most popular magical item among the isles."
+        }
+      ],
+      "incomplete": false,
+      "book": "FR2 Moonshae",
+      "edition": "1e",
+      "printing": "1987"
+    },
+    "published-magic:extra:adnd1-moonshae:helm-of-seabreathing": {
+      "sections": [
+        {
+          "page": 63,
+          "text": "Helm of Seabreathing\n\nThis is a limited version of the helm of underwater action. It allows the wearer to breathe underwater, at any depth, but in no way enhances his movement or vision."
+        }
+      ],
+      "incomplete": false,
+      "book": "FR2 Moonshae",
+      "edition": "1e",
+      "printing": "1987"
+    },
+    "published-magic:extra:adnd1-moonshae:figurehead-of-blessing": {
+      "sections": [
+        {
+          "page": 63,
+          "text": "Figurehead Of Blessing\n\nThis device is most commonly employed by the northmen to guard the longship of a king or other impor-tant individual.\n\nA vessel with this figurehead can go 1” faster than the usual top speed for that type of vessel, regardless of wheth-er it is under oar or sail power. When-ever the steersman or captain makes an Intelligence Check to avoid or detect hazards, a +2 bonus applies to the character’s Intelligence score. The fig-urehead increases the hull value of a"
+        },
+        {
+          "page": 63,
+          "text": "vessel by 10% (round fractions up).\n\nPerhaps its most important function is to grant the ship a partial immunity to turbulent seas. A ship with this figure-head treats any type of rough weather as the next calmest weather type, as shown of the Wind Direction and Force Table of the DMG, page 54. Thus a hur-ricane is as a storm to this ship, a storm is treated as a strong gale, etc.\n\nFinally, if a fire strikes the vessel, the degree of damage inflicted is also modi-fied to the next more favorable class, as also shown in the DMG, page 54. Heavy Damage becomes Moderate to Heavy Damage, and so forth."
+        }
+      ],
+      "incomplete": false,
+      "book": "FR2 Moonshae",
+      "edition": "1e",
+      "printing": "1987"
+    },
+    "published-magic:extra:adnd1-moonshae:folding-coracle": {
+      "sections": [
+        {
+          "page": 63,
+          "text": "Folding Coracle\n\nThis device is similar to a folding boat, except that it does not create such a grand vessel nor does it take up as much space when it is collapsed.\n\nThe folding coracle looks like a small leather patch when folded—about the size of a large playing card. In fact, the patch may be sewn to a piece of cloth-ing as a means of disguising it. When the command word is spoken, it expands into a skin-and-strut craft that is circular and about eight feet in diam-eter. Up to six human-sized passengers can travel in it."
+        }
+      ],
+      "incomplete": false,
+      "book": "FR2 Moonshae",
+      "edition": "1e",
+      "printing": "1987"
+    }
+  }
+}

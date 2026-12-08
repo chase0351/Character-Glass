@@ -4179,8 +4179,8 @@ html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia
 <style>
 .cg-book-source{display:grid;grid-template-columns:minmax(0,1fr);gap:.45em;min-inline-size:0;margin:.3em 0 .75em;padding:.45em 0 .7em;border-bottom:1px solid #393126}
 .cg-book-source p{margin:0}
-.cg-book-local-content{display:grid;grid-template-columns:minmax(0,1fr);gap:.6em;min-inline-size:0}
-.cg-book-local-content [data-cg-source-retry]{justify-self:start}
+.cg-book-source-content{display:grid;grid-template-columns:minmax(0,1fr);gap:.6em;min-inline-size:0}
+.cg-book-source-content [data-cg-source-retry]{justify-self:start}
 .cg-book-source[data-cg-source-lazy]>summary{width:fit-content;color:var(--cg-focus,#e7c280);cursor:pointer}
 .cg-book-source-section{display:grid;grid-template-columns:minmax(0,1fr);gap:.4em;min-inline-size:0;overflow-wrap:anywhere}
 .cg-book-source-section + .cg-book-source-section{padding-top:.55em;border-top:1px solid #393126}
@@ -11373,6 +11373,8 @@ const CharacterGlassMagicSource = (() => {
   ]);
   const localPreview = ['http://127.0.0.1:4189','http://localhost:4189'].includes(location.origin);
   const localReader = 'http://127.0.0.1:4213';
+  const canReadSource = location.protocol==='http:'||location.protocol==='https:';
+  const hostedBooks = new Map();
   const sourceRequests = new WeakMap();
   const escape = value => String(value).replace(/[&<>"']/g, char => ({
     '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'
@@ -11385,7 +11387,7 @@ const CharacterGlassMagicSource = (() => {
     return element;
   }
 
-  function localStatus(message) {
+  function sourceStatus(message) {
     const status = sourceText('p','cg-book-source-status',message);
     status.setAttribute('role','status');
     status.tabIndex = -1;
@@ -11423,8 +11425,8 @@ const CharacterGlassMagicSource = (() => {
       group.append(sourceText('p','cg-book-source-caption',source.pageLabel||'Printed page '+source.page));
       content.append(group);
     }
-    if(!sections.length)content.append(localStatus('Exact source text is unavailable for this entry.'));
-    else if(incomplete || sourceNote)content.append(localStatus(sourceNote || 'Some source text is unavailable for this entry.'));
+    if(!sections.length)content.append(sourceStatus('Exact source text is unavailable for this entry.'));
+    else if(incomplete || sourceNote)content.append(sourceStatus(sourceNote || 'Some source text is unavailable for this entry.'));
     return content;
   }
 
@@ -11440,8 +11442,33 @@ const CharacterGlassMagicSource = (() => {
     return Boolean(source.text?.trim()||table);
   }
 
+  function validSourceResult(result) {
+    return Array.isArray(result?.sections)&&result.sections.every(validSource)&&
+      (result.sourceNote==null||typeof result.sourceNote==='string');
+  }
+
+  function bundleEntry(entries, id) {
+    return entries&&Object.hasOwn(entries,id)?entries[id]:null;
+  }
+
+  async function fetchHostedText(bookId,id,signal) {
+    const cached = bundleEntry(hostedBooks.get(bookId),id);
+    if(validSourceResult(cached))return cached;
+
+    const url = new URL('book-sources/'+bookId+'.json',location.href);
+    const response = await fetch(url,{credentials:'omit',cache:'no-cache',redirect:'error',signal});
+    if(!response.ok)throw new Error('Original source unavailable');
+    const bundle = await response.json();
+    const result = bundleEntry(bundle?.entries,id);
+    if(bundle?.bookId!==bookId||!validSourceResult(result))throw new Error('Invalid original source');
+    hostedBooks.set(bookId,bundle.entries);
+    return result;
+  }
+
   async function fetchOriginalText(record,signal) {
     const bookId = record.readerBook || books.get(record.book.replace(/^AD&D /,''));
+    if(typeof bookId!=='string'||!/^[a-z0-9-]+$/.test(bookId))throw new Error('Unknown book source');
+    if(!localPreview)return fetchHostedText(bookId,record.id,signal);
     const query = new URLSearchParams({id:record.id,page:record.page,end:record.endPage??record.page,item:record.name});
     const response = await fetch(localReader+'/source/'+bookId+'?'+query,{
       headers:{'X-Character-Glass':'local-book-reader'}, credentials:'omit',
@@ -11449,19 +11476,18 @@ const CharacterGlassMagicSource = (() => {
     });
     if(!response.ok)throw new Error('Original source unavailable');
     const result = await response.json();
-    if(!Array.isArray(result?.sections)||!result.sections.every(validSource)||
-      (result.sourceNote!=null&&typeof result.sourceNote!=='string'))throw new Error('Invalid original source');
+    if(!validSourceResult(result))throw new Error('Invalid original source');
     return result;
   }
 
   async function read(section, record) {
-    if(!localPreview||!section?.hasAttribute('data-cg-source-local'))return;
+    if(!section?.hasAttribute('data-cg-source-load'))return;
     sourceRequests.get(section)?.abort();
     const controller = new AbortController();
     sourceRequests.set(section,controller);
-    const timer = setTimeout(()=>controller.abort(),8000);
-    const body = section.querySelector('.cg-book-local-content');
-    const status = localStatus('Loading original source text\u2026');
+    const timer = setTimeout(()=>controller.abort(),localPreview?8000:20000);
+    const body = section.querySelector('.cg-book-source-content');
+    const status = sourceStatus('Loading original source text\u2026');
     const retryFocused = body.contains(document.activeElement);
     section.dataset.cgSourceState = 'loading';
     body.replaceChildren(status);
@@ -11491,7 +11517,8 @@ const CharacterGlassMagicSource = (() => {
       retry.addEventListener('click',()=>read(section,record));
       const transferFocus = document.activeElement===status;
       section.dataset.cgSourceState = 'error';
-      body.replaceChildren(localStatus('The local book reader is unavailable.'),retry);
+      const message = localPreview?'The local book reader is unavailable.':'The published book entry could not be loaded.';
+      body.replaceChildren(sourceStatus(message),retry);
       if(transferFocus)retry.focus({preventScroll:true});
     } finally {
       clearTimeout(timer);
@@ -11516,7 +11543,7 @@ const CharacterGlassMagicSource = (() => {
 
   document.addEventListener('close',event=>{
     if(!(event.target instanceof HTMLDialogElement)||event.target.open)return;
-    for(const section of event.target.querySelectorAll('[data-cg-source-local]')) {
+    for(const section of event.target.querySelectorAll('[data-cg-source-load]')) {
       sourceRequests.get(section)?.abort();
     }
   },true);
@@ -11524,12 +11551,12 @@ const CharacterGlassMagicSource = (() => {
   function contents(record, embed) {
     const citation = '<div class="cg-book-source-citation">'+CharacterGlassBookMagic.citation(record)+'</div>';
     const marker = ' class="cg-book-source" data-cg-book-source="'+escape(record.id)+'"';
-    if(!localPreview)return '<div'+marker+' data-cg-source-state="unavailable">'+citation+
-      '<p class="cg-book-source-status">Exact source text is available in the local preview.</p></div>';
-    const body = citation+'<div class="cg-book-local-content"></div>';
-    const local = marker+' data-cg-source-local';
-    return embed?'<div'+local+' data-cg-source-embed data-cg-source-state="loading">'+body+'</div>':
-      '<details'+local+' data-cg-source-lazy data-cg-source-state="idle"><summary>Original book entry</summary>'+body+'</details>';
+    if(!canReadSource)return '<div'+marker+' data-cg-source-state="unavailable">'+citation+
+      '<p class="cg-book-source-status">Open the live site or local preview to read the original book entry.</p></div>';
+    const body = citation+'<div class="cg-book-source-content"></div>';
+    const loadable = marker+' data-cg-source-load';
+    return embed?'<div'+loadable+' data-cg-source-embed data-cg-source-state="loading">'+body+'</div>':
+      '<details'+loadable+' data-cg-source-lazy data-cg-source-state="idle"><summary>Original book entry</summary>'+body+'</details>';
   }
 
   return {contents,read};
@@ -11693,7 +11720,7 @@ const CharacterGlassSpellCatalog = (() => {
         },
       }
     );
-    CharacterGlassMagicSource.read(document.querySelector('#dialog-content [data-cg-source-local]'), record);
+    CharacterGlassMagicSource.read(document.querySelector('#dialog-content [data-cg-source-load]'), record);
   }
 
   function openForRules(entry) {
@@ -30160,7 +30187,7 @@ function openPublishedMagicEntry(id,mode){
    }
   }
  });
- CharacterGlassMagicSource.read($('dialog-content').querySelector('[data-cg-source-local]'),record);
+ CharacterGlassMagicSource.read($('dialog-content').querySelector('[data-cg-source-load]'),record);
 }
 
 function openCatalog(mode='add'){

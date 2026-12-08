@@ -1,0 +1,1633 @@
+{
+  "bookId": "odnd-spells-eldritch-wizardry",
+  "entries": {
+    "published-spell:odnd-spells-eldritch-wizardry:druid-1-predict-weather": {
+      "sections": [
+        {
+          "page": 22,
+          "text": "Predict Weather: With this spell the druid is able to forecast the weather in the local (2 square miles × level of druid) area with 95% accuracy unless the weather is modiﬁed by some magical means. Forecast: 12 hours."
+        },
+        {
+          "page": 13,
+          "title": "Spells Table · Level 1",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "1",
+                "Predict Weather"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-eldritch-wizardry:druid-1-locate-animals": {
+      "sections": [
+        {
+          "page": 22,
+          "text": "Locate Animals: A spell similar to that used by magic-users to locate objects. It differs in that only the type of animal to be located must be known."
+        },
+        {
+          "page": 13,
+          "title": "Spells Table · Level 1",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "2",
+                "Locate Animals"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-eldritch-wizardry:druid-1-detect-snares-pits": {
+      "sections": [
+        {
+          "page": 22,
+          "text": "Detect Snares & Pits: This is the equivalent of a clerical spell to detect traps, but it can only be employed outdoors. Its duration is 1 hour + level of druid."
+        },
+        {
+          "page": 13,
+          "title": "Spells Table · Level 1",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "3",
+                "Detect Snares & Pits"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-eldritch-wizardry:druid-1-detect-magic": {
+      "sections": [
+        {
+          "page": 22,
+          "text": "Detect Magic: This spell is exactly the same as the spell of the same name for magic-users."
+        },
+        {
+          "page": 13,
+          "title": "Spells Table · Level 1",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "4",
+                "Detect Magic"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-eldritch-wizardry:druid-1-purify-water": {
+      "sections": [
+        {
+          "page": 22,
+          "text": "Purify Water: A limited form of the clerical “Purify Food and Water” spell, which affects only water, but is otherwise the same."
+        },
+        {
+          "page": 13,
+          "title": "Spells Table · Level 1",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "5",
+                "Purify Water"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-eldritch-wizardry:druid-1-faerie-fire": {
+      "sections": [
+        {
+          "page": 22,
+          "text": "Faerie Fire: By using this spell the caster limns the object he desires with a pale glow. This luminescence causes no damage and shows only the outlines of the object. Area coverage: 10 square feet + level of druid. Duration: 6 turns. Range: 6”."
+        },
+        {
+          "page": 13,
+          "title": "Spells Table · Level 1",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "6",
+                "Faerie Fire"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-eldritch-wizardry:druid-2-produce-flame": {
+      "sections": [
+        {
+          "page": 22,
+          "text": "Produce Flame: By means of this spell the druid can cause a bright ﬂame (about equal to the light of a small lanthorn) to spring forth from his palm. Although it will not harm him, it will ignite combustible materials touched by it. The ﬂame can be hurled by the druid to a maximum of 3”, and it will then extinguish itself (although it can combust inﬂammables if it strikes them). The druid can extinguish the ﬂame at will. Duration: 2 turns × level of druid."
+        },
+        {
+          "page": 13,
+          "title": "Spells Table · Level 2",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "1",
+                "Produce Flame"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-eldritch-wizardry:druid-2-locate-plants": {
+      "sections": [
+        {
+          "page": 22,
+          "text": "Locate Plants: Similar to the spell to locate animals, except that it applies strictly to vegetation."
+        },
+        {
+          "page": 13,
+          "title": "Spells Table · Level 2",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "2",
+                "Locate Plants"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-eldritch-wizardry:druid-2-speak-with-animals": {
+      "sections": [
+        {
+          "page": 22,
+          "text": "Speak with Animals: Same as the cleric spell of the same name."
+        },
+        {
+          "page": 13,
+          "title": "Spells Table · Level 2",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "3",
+                "Speak with Animals"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-eldritch-wizardry:druid-2-cure-light-wounds": {
+      "sections": [
+        {
+          "page": 22,
+          "text": "Cure Light Wounds: Same as the cleric spell of the same name."
+        },
+        {
+          "page": 13,
+          "title": "Spells Table · Level 2",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "4",
+                "Cure Light Wounds"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-eldritch-wizardry:druid-2-obscurement": {
+      "sections": [
+        {
+          "page": 22,
+          "text": "Obscurement: When this spell is employed the druid causes a misty cloud of vapor to form around him. The size of the cloud covers an area equal to 100 cubic feet × level of druid. Duration: 1 turn × level of druid."
+        },
+        {
+          "page": 13,
+          "title": "Spells Table · Level 2",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "5",
+                "Obscurement"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-eldritch-wizardry:druid-2-create-water": {
+      "sections": [
+        {
+          "page": 22,
+          "text": "Create Water: Same as the clerical spell of this name."
+        },
+        {
+          "page": 13,
+          "title": "Spells Table · Level 2",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "6",
+                "Create Water"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-eldritch-wizardry:druid-2-heat-metal": {
+      "sections": [
+        {
+          "page": 22,
+          "text": "Heat Metal: A spell which enables the druid to cause metal objects of ferrous nature to become progressively warm, hot, and then searing hot. The amount of metal which can be af-fected by this spell is a function of the level of the druid using it. For each level he has attained the druid can affect approximately 200 gold piece weight of ferrous metal. Flesh in contact with the metal heated by this spell suffers burns and is accordingly damaged. Fire resistance"
+        },
+        {
+          "page": 23,
+          "text": "negates this effect. Metal stays at the searing temperature for two turns (the ﬁrst of which will blister a hand and make it unusable for 1 day or cause 1–2 points of damage to the other parts of the body, except the head which will take one point of damage and cause the person to become dizzy), the second of which will cause a hand still in contact with the metal to be se-verely burned and unusable for 1–3 weeks, cause an additional 2–3 points damage to a body in contact with the metal, and inﬂict an additional two points of damage to a head in contact with the heated metal — as well as causing the creature so affected to become unconscious for from 2–8 turns. Range: 3”."
+        },
+        {
+          "page": 13,
+          "title": "Spells Table · Level 2",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "7",
+                "Heat Metal"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-eldritch-wizardry:druid-2-warp-wood": {
+      "sections": [
+        {
+          "page": 23,
+          "text": "Warp Wood: By use of this spell the druid causes straight shafts (and similar objects) to become bent. The amount of wood which can be so warped is dependent upon the level of the druid, with a rough conversion of one spear shaft of 6’ length or six arrow shafts per two levels the druid has attained. Note that the planks of a boat or even a ship could be affected by this spell. Range: 6”. Wood warped by this spell is permanently damaged."
+        },
+        {
+          "page": 13,
+          "title": "Spells Table · Level 2",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "8",
+                "Warp Wood"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-eldritch-wizardry:druid-3-pyrotechnics": {
+      "sections": [
+        {
+          "page": 23,
+          "text": "Pyrotechnics: Same as the magic-user spell of this name."
+        },
+        {
+          "page": 13,
+          "title": "Spells Table · Level 3",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "1",
+                "Pyrotechnics"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-eldritch-wizardry:druid-3-protection-from-fire": {
+      "sections": [
+        {
+          "page": 23,
+          "text": "Protection from Fire: A very powerful spell which has a varying effect. If cast upon a per-son other than a druid it simply confers invulnerability from common ﬁre, as well as the effects of a ring of ﬁre resistance against magical ﬁres. If cast upon a druid it also gives complete protection from magical ﬁre (including ﬁre balls, meteor swarms, Type VI demon immolation, and dragon ﬁre), but exposure to such magical ﬁres will immediately cancel the spell as of the next turn. Otherwise, its duration is 3 turns + level of druid."
+        },
+        {
+          "page": 13,
+          "title": "Spells Table · Level 3",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "2",
+                "Protection/Fire"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-eldritch-wizardry:druid-3-call-lightning": {
+      "sections": [
+        {
+          "page": 23,
+          "text": "Call Lightning: This spell is dependent upon the prevailing weather. If there is any sort of storm above (including a tornado) the druid is able to call down a lightning bolt of 8 dice + level of the druid. Usable outdoors only. Frequency: 1 bolt per ten minutes. Range: 36”. Note: The lightning comes down in a perpendicular path, and it can strike objects in the sky as well as those upon the ground."
+        },
+        {
+          "page": 13,
+          "title": "Spells Table · Level 3",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "3",
+                "Call Lightning"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-eldritch-wizardry:druid-3-cure-disease": {
+      "sections": [
+        {
+          "page": 23,
+          "text": "Cure Disease: Same as the cleric spell of the same name."
+        },
+        {
+          "page": 13,
+          "title": "Spells Table · Level 3",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "4",
+                "Cure Disease"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-eldritch-wizardry:druid-3-hold-animal": {
+      "sections": [
+        {
+          "page": 23,
+          "text": "Hold Animal: Same as a hold monster spell, except that it applies to mammals, birds, rep-tiles, and ﬁsh of up to approximately 200 pounds body weight × level of druid (halve weight for non-mammals). Range: 6”. Duration: 1 turn + level of druid."
+        },
+        {
+          "page": 13,
+          "title": "Spells Table · Level 3",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "5",
+                "Hold Animal"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-eldritch-wizardry:druid-3-plant-growth": {
+      "sections": [
+        {
+          "page": 23,
+          "text": "Plant Growth: Same as the magic-user spell “Growth/Plant.”"
+        },
+        {
+          "page": 13,
+          "title": "Spells Table · Level 3",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "6",
+                "Plant Growth"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-eldritch-wizardry:druid-3-water-breathing": {
+      "sections": [
+        {
+          "page": 23,
+          "text": "Water Breathing: Same as the magic-user spell of the same name."
+        },
+        {
+          "page": 13,
+          "title": "Spells Table · Level 3",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "7",
+                "Water Breathing"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-eldritch-wizardry:druid-3-neutralize-poison": {
+      "sections": [
+        {
+          "page": 23,
+          "text": "Neutralize Poison: Same as the cleric spell of the same name."
+        },
+        {
+          "page": 13,
+          "title": "Spells Table · Level 3",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "8",
+                "Neutralize Poison"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-eldritch-wizardry:druid-4-produce-fire": {
+      "sections": [
+        {
+          "page": 23,
+          "text": "Produce Fire: When employed this spell produces a common ﬁre with a maximum area of coverage of 10 square feet. Combustible materials touched by the ﬁre will, naturally, catch ﬁre. The spell can be reversed to extinguish a natural ﬁre (including ﬂaming oil, for example) over the same area. Range: 3”. Duration: 1 turn."
+        },
+        {
+          "page": 13,
+          "title": "Spells Table · Level 4",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "1",
+                "Produce Fire"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-eldritch-wizardry:druid-4-protection-from-lightning": {
+      "sections": [
+        {
+          "page": 23,
+          "text": "Protection from Lightning: Similar to a protection from ﬁre, by means of this spell the druid immunizes himself from all electrical attacks. Upon being struck by lightning, however, the spell is instantly negated. Duration: 6 turns + level of druid."
+        },
+        {
+          "page": 13,
+          "title": "Spells Table · Level 4",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "2",
+                "Protection/Lightning"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-eldritch-wizardry:druid-4-speak-with-plants": {
+      "sections": [
+        {
+          "page": 23,
+          "text": "Speak with Plants: Same as the cleric spell of the same name."
+        },
+        {
+          "page": 13,
+          "title": "Spells Table · Level 4",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "3",
+                "Speak with Plants"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-eldritch-wizardry:druid-4-plant-door": {
+      "sections": [
+        {
+          "page": 24,
+          "text": "Plant Door: By means of this spell the druid is able to pass through the densest of plant growth, including the solid trunks of trees. The “door” is opened only for him (although another druid or a dryad could also follow). The druid may choose to stay within an oak upon which he has cast this spell. The “door” opens a path up to 3’ wide, 6’ high, and 100’ long. Duration: 3 turns + level of druid."
+        },
+        {
+          "page": 13,
+          "title": "Spells Table · Level 4",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "4",
+                "Plant Door"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-eldritch-wizardry:druid-4-insect-plague": {
+      "sections": [
+        {
+          "page": 24,
+          "text": "Insect Plague: Same as the cleric spell of the same name."
+        },
+        {
+          "page": 13,
+          "title": "Spells Table · Level 4",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "5",
+                "Insect Plague"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-eldritch-wizardry:druid-4-control-temperature-10-r": {
+      "sections": [
+        {
+          "page": 24,
+          "text": "Control Temperature, 10’ r.: This spell allows the druid to alter the temperature within the indicated radius to vary by +/– 50 degrees (warmer or colder than surrounding temperature). Mistletoe is required. Duration: 3 turns + level of druid."
+        },
+        {
+          "page": 13,
+          "title": "Spells Table · Level 4",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "6",
+                "Control Temp.. 10’r."
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-eldritch-wizardry:druid-4-cure-serious-wounds": {
+      "sections": [
+        {
+          "page": 24,
+          "text": "Cure Serious Wounds: Same as the cleric spell of this name."
+        },
+        {
+          "page": 13,
+          "title": "Spells Table · Level 4",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "7",
+                "Cure Serious Wounds"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-eldritch-wizardry:druid-4-animal-summoning-i": {
+      "sections": [
+        {
+          "page": 24,
+          "text": "Animal Summoning I: The equivalent of the clerical “Conjure Animals” spell."
+        },
+        {
+          "page": 13,
+          "title": "Spells Table · Level 4",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "8",
+                "Animal Summoning I"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-eldritch-wizardry:druid-4-hallucinatory-forest": {
+      "sections": [
+        {
+          "page": 24,
+          "text": "Hallucinatory Forest: When cast this spell will cause any creature (other than another druid or a magical forest creature or a treant) to absolutely believe it is actually there and act accord-ingly. It can be dispelled by a dispel magic spell or a reverse of the druid spell which brought it into being. The area it covers is equal to 3” square × level of druid. Range: 6” to nearest edge."
+        },
+        {
+          "page": 13,
+          "title": "Spells Table · Level 4",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "9",
+                "Hallucinatory Forest"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-eldritch-wizardry:druid-4-dispel-magic": {
+      "sections": [
+        {
+          "page": 24,
+          "text": "Dispel Magic: Same as the magic-user spell of this name."
+        },
+        {
+          "page": 13,
+          "title": "Spells Table · Level 4",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "10",
+                "Dispel Magic"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-eldritch-wizardry:druid-5-wall-of-fire": {
+      "sections": [
+        {
+          "page": 24,
+          "text": "Wall of Fire: Same as the magic-user spell of this name."
+        },
+        {
+          "page": 13,
+          "title": "Spells Table · Level 5",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "1",
+                "Wall of Fire"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-eldritch-wizardry:druid-5-control-winds": {
+      "sections": [
+        {
+          "page": 24,
+          "text": "Control Winds: One turn after this spell is uttered the winds within a 24” range of the druid can be either calmed or increased to great force (which will drive ﬂying creatures from the air, bend medium-sized trees, make sailing impossible except before the gale, etc.). The center of this effect moves with the druid who cast the spell. A higher level druid always is able to use a like spell to counter it with success. A druid of 11th level has a range of 32”, at 12th level the range is 40”, and at 13th level the range is 48”. Duration: 6 turns + level of druid."
+        },
+        {
+          "page": 13,
+          "title": "Spells Table · Level 5",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "2",
+                "Control Winds"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-eldritch-wizardry:druid-5-pass-plant": {
+      "sections": [
+        {
+          "page": 24,
+          "text": "Pass Plant: By means of this spell the druid is able to travel from a tree of one sort to another of the same species within a radius of 48”. Trees which can be used are: Oak (12” distance bonus), ash, yew, linden (12” penalty), elm (12” penalty), other deciduous trees (18” penalty), coniferous trees (24” penalty). The tree must be living and of a girth approximately equal to or greater than that of the druid concerned. If a like tree does not exist within the range then the spell fails, and on the next time period considered the druid emerges from the tree through which he intended to pass."
+        },
+        {
+          "page": 13,
+          "title": "Spells Table · Level 5",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "3",
+                "Pass Plant"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-eldritch-wizardry:druid-5-hold-plant": {
+      "sections": [
+        {
+          "page": 24,
+          "text": "Hold Plant: Similar to a magic-user spell for holding monsters, except that this spell will affect only vegetable matter which is self-ambulatory or magically animated. It will, for example, stop plant growth. It will affect treants. It will affect fungoid life forms. Duration: 6 turns + level of druid. Range: 3” + level of druid."
+        },
+        {
+          "page": 13,
+          "title": "Spells Table · Level 5",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "4",
+                "Hold Plant"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-eldritch-wizardry:druid-5-animal-growth": {
+      "sections": [
+        {
+          "page": 24,
+          "text": "Animal Growth: Same as the magic-user spell “Growth of Animals.”"
+        },
+        {
+          "page": 13,
+          "title": "Spells Table · Level 5",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "5",
+                "Animal Growth"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-eldritch-wizardry:druid-5-commune-with-nature": {
+      "sections": [
+        {
+          "page": 24,
+          "text": "Commune with Nature: This spell allows the druid to commune with higher powers, much as a cleric communes. However, it must be performed outdoors, and the answers given will only be of the sort which pertain to Nature (farm and ﬁeld, wood and stream and the like)."
+        },
+        {
+          "page": 13,
+          "title": "Spells Table · Level 5",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "6",
+                "Commune with Nature"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-eldritch-wizardry:druid-5-anti-plant-shell": {
+      "sections": [
+        {
+          "page": 24,
+          "text": "Anti-Plant Shell: This spell is very similar to the anti-magic spell of a magic-user, its differ-ence being that it provides absolute protection from attacks by plants or similar living vegetable matter."
+        },
+        {
+          "page": 13,
+          "title": "Spells Table · Level 5",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "7",
+                "Anti-Plant Shell"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-eldritch-wizardry:druid-5-transmute-rock-to-mud": {
+      "sections": [
+        {
+          "page": 24,
+          "text": "Transmute Rock to Mud: Same as the magic-user spell."
+        },
+        {
+          "page": 13,
+          "title": "Spells Table · Level 5",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "8",
+                "Transmute Rock-Mud"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-eldritch-wizardry:druid-5-turn-sticks-to-snakes": {
+      "sections": [
+        {
+          "page": 25,
+          "text": "Turn Sticks to Snakes: Same as the cleric spell of that name."
+        },
+        {
+          "page": 13,
+          "title": "Spells Table · Level 5",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "9",
+                "Turn Sticks to Snakes"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-eldritch-wizardry:druid-5-animal-summoning-ii": {
+      "sections": [
+        {
+          "page": 25,
+          "text": "Animal Summoning II: This is a spell with twice the strength of “Animal Summoning I.”"
+        },
+        {
+          "page": 13,
+          "title": "Spells Table · Level 5",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "10",
+                "Animal Summoning II"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-eldritch-wizardry:druid-6-conjure-fire-elemental": {
+      "sections": [
+        {
+          "page": 25,
+          "text": "Conjure Fire Elemental: Same as a magic-user elemental conjuring spell, except that the druid may call only a ﬁre elemental. However, because of the relationship which druids have to ﬁre the elemental will not turn upon the druid, regarding him as a friend of sorts. Additionally, due to this same relationship, it is possible that the druid may raise 1–3 salamanders instead of a ﬁre elemental (1 chance in 12) or that an exceptionally large ﬁre elemental (15–20 dice) will come to the summons (1 chance in 20)."
+        },
+        {
+          "page": 13,
+          "title": "Spells Table · Level 6",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "1",
+                "Conjure Fire Elemental"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-eldritch-wizardry:druid-6-weather-summoning": {
+      "sections": [
+        {
+          "page": 25,
+          "text": "Weather Summoning: By means of this conjuration a druid is able to cause virtually any sort of weather he desires to prevail in the area (at least a 5 mile radius). The weather called for must be commensurate with the season and the climate. Very extreme weather (torrential rain, winds of hurricane force, heat wave over normal highs by 15 or more degrees, cold in the same extreme, a blizzard, giant hail, etc.) can only be summoned by a druid of 11th or higher level. Druids may act in concert in order to summon harmonious weather sorts, i.e. very cold and a blizzard, rain and winds of great force, etc. When the weather summoned arrives it is not under the control of the druid. The delay after the conjuration is made until the weather summoned is 3 turns plus 5 - 20 turns minus the level of the druid summoning the weather. The ﬁrst effects of the spell will become apparent after three turns (storm clouds on the horizon, an increase or decrease in temperature, etc.)"
+        },
+        {
+          "page": 13,
+          "title": "Spells Table · Level 6",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "2",
+                "Weather Summoning"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-eldritch-wizardry:druid-6-transport-via-plants": {
+      "sections": [
+        {
+          "page": 25,
+          "text": "Transport via Plants: A spell quite similar to the pass plant spell, but by using this spell the druid is able to transfer himself from the plant at hand to any plant of a similar species which the druid has seen or heard about. If the desired destination plant is not alive, the spell fails as a pass plant spell does. If there is an error (as in teleporting) the druid goes to a different spe-cies of plant—which could be many times removed from that he desired, thus a great distance away. This spell can be used but once per day. If the druid desires he may choose to simply remain inside the plant instead of transporting from it; in this case he may remain inside for up to 24 hours, and while inside may observe everything around him with his full senses and those of the plant as well."
+        },
+        {
+          "page": 13,
+          "title": "Spells Table · Level 6",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "3",
+                "Transport via Plants"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-eldritch-wizardry:druid-6-anti-animal-shell": {
+      "sections": [
+        {
+          "page": 25,
+          "text": "Anti-Animal Shell: This spell is similar to the anti-plant shell. It provides absolute protection from basic animal types (including giant animals, insects, giant insects, birds and reptiles but excluding such fantastic animals as centaurs, gorgons, and so forth). Those inside the shell are not able to attack, however, either by normal or magical means. Duration: 3 turns + level of druid."
+        },
+        {
+          "page": 13,
+          "title": "Spells Table · Level 6",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "4",
+                "Anti-Animal Shell"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-eldritch-wizardry:druid-6-animal-summoning-iii": {
+      "sections": [
+        {
+          "page": 25,
+          "text": "Animal Summoning III: A spell which is a quadruple strength “Animal Summoning I” spell."
+        },
+        {
+          "page": 13,
+          "title": "Spells Table · Level 6",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "5",
+                "Animal Summoning III"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-eldritch-wizardry:druid-6-finger-of-death": {
+      "sections": [
+        {
+          "page": 25,
+          "text": "Finger of Death: The spell of the anti-cleric, but it may be used by druids only when their lives are in dire peril."
+        },
+        {
+          "page": 13,
+          "title": "Spells Table · Level 6",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "6",
+                "Finger of Death"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-eldritch-wizardry:druid-6-feeblemind": {
+      "sections": [
+        {
+          "page": 25,
+          "text": "Feeblemind: Same as the magic-user spell."
+        },
+        {
+          "page": 13,
+          "title": "Spells Table · Level 6",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "7",
+                "Feeblemind"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-eldritch-wizardry:druid-6-turn-wood": {
+      "sections": [
+        {
+          "page": 25,
+          "text": "Turn Wood: When this spell is cast a wall of force moves forth from the druid, and any wooden objects in its path, objects such as spear shafts, weapon hafts, bows, arrows, quar-rels, shields of wood, etc., are pushed back. Any creature holding onto such items will either be dragged back also, or the wood will splinter and the pieces go back. The breadth of the wall of wood turning is 6” to either side of the druid. The force moves away from the druid at 4” per turn. Range: 2” x level of druid. Duration: 1 turn + level of druid. Note: The druid need not control the spell once it has been set in motion."
+        },
+        {
+          "page": 13,
+          "title": "Spells Table · Level 6",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "8",
+                "Turn Wood"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-eldritch-wizardry:druid-7-fire-storm": {
+      "sections": [
+        {
+          "page": 26,
+          "text": "Fire Storm: This spell creates a ﬁre of intensity equal to a “wall of ﬁre” in a large area. This magical conﬂagration will last but one turn, but all combustible material within the area af-fected will continue to burn thereafter. The spell can be reversed to extinguish normal ﬁres in an area twice that of the maximum possible area of the druid’s ﬁre storm.\n\nThere is a 5% per level of the druid casting the spell chance of the reversal working to extin-guish magical ﬁres of up to the area of the possible ﬁre storm area. Area: Minimum, 3 square inches; maximum, 3 square inches × level of druid."
+        },
+        {
+          "page": 13,
+          "title": "Spells Table · Level 7",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "1",
+                "Fire Storm"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-eldritch-wizardry:druid-7-control-weather": {
+      "sections": [
+        {
+          "page": 26,
+          "text": "Control Weather: Same as the magic-user spell of that name."
+        },
+        {
+          "page": 13,
+          "title": "Spells Table · Level 7",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "2",
+                "Control Weather"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-eldritch-wizardry:druid-7-conjure-earth-elemental": {
+      "sections": [
+        {
+          "page": 26,
+          "text": "Conjure Earth Elemental: Similar to the magic-user spell for elemental conjuration except that only an earth elemental can be brought forth, and the druid need not control the elemental, as it will not turn upon him."
+        },
+        {
+          "page": 13,
+          "title": "Spells Table · Level 7",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "3",
+                "Conjure Earth Elemental"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-eldritch-wizardry:druid-7-animate-rock": {
+      "sections": [
+        {
+          "page": 26,
+          "text": "Animate Rock: This spell is similar to an animate any object spell of a cleric, but it affects only stone. Up to approximately 26 cubic feet of stone can be animated (2 cubic feet × level of druid). The rock will move at 2–4” per turn, the faster speeds for rock-masses which are basically of an ambulatory shape such as statues. The animated rock will probably obey the druid animating it (70% chance). Duration: 6 turns."
+        },
+        {
+          "page": 13,
+          "title": "Spells Table · Level 7",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "4",
+                "Animate Rock"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-eldritch-wizardry:druid-7-reincarnation": {
+      "sections": [
+        {
+          "page": 26,
+          "text": "Reincarnation: Similar to the spell of that name used by magic-users but with a bias towards animals."
+        },
+        {
+          "page": 13,
+          "title": "Spells Table · Level 7",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "5",
+                "Reincarnate"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-eldritch-wizardry:druid-7-creeping-doom": {
+      "sections": [
+        {
+          "page": 26,
+          "text": "Creeping Doom: A spell which calls up a horde of small and deadly insects, myriapods and arachnids. They appear within 1–3 turns of being called. From 100 to 1,000 come. The mass of small creatures then move forward to attack whatever they are commanded to, provided it is within 6” at the time they are instructed. They will pursue until the prey is beyond a 24” range (or until it or they are otherwise destroyed). Note: This spell is employable in non-outdoor situ-ations as well as outdoors."
+        },
+        {
+          "page": 13,
+          "title": "Spells Table · Level 7",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "6",
+                "Creeping Doom"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-eldritch-wizardry:druid-7-confusion": {
+      "sections": [
+        {
+          "page": 26,
+          "text": "Confusion: Same as the magic-user spell."
+        },
+        {
+          "page": 13,
+          "title": "Spells Table · Level 7",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "7",
+                "Confusion"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-eldritch-wizardry:druid-7-transmute-metal-to-wood": {
+      "sections": [
+        {
+          "page": 26,
+          "text": "Transmute Metal to Wood: When this spell is used upon any metal it will permanently change it into some type of wood (saving throws apply). The amount of metal that can be transmuted is equal to a weight of 50 gold pieces times the level of the druid. Affect area 1 square inch. Range: 6”"
+        },
+        {
+          "page": 13,
+          "title": "Spells Table · Level 7",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "8",
+                "Transmute Metal-Wood"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    }
+  }
+}

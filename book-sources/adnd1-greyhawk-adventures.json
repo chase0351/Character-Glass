@@ -1,0 +1,1307 @@
+{
+  "bookId": "adnd1-greyhawk-adventures",
+  "entries": {
+    "published-magic:extra:adnd1-greyhawk-adventures:admundfort-ring-of-leadership": {
+      "sections": [
+        {
+          "page": 73,
+          "text": "Admundfort Ring of Leadership (F): This silver ring was created by a wizard in the service of the Knights of the Shield. The ring is traditionally given between rangers and paladins of at least 9th level, in return for loyal friend-ship or unexpected favor.\n\nThe ring allows a fighter to attract twice as many men-at-arms as normal as followers. The ring also gives a + 25% bonus to the loyalty of such followers. If a fighter loses the ring, he or she retains the followers, but no longer receives the loyalty bonus. X.P. value: 1,500 x.p. G.P. value: 8,500 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:amulet-of-furyondy": {
+      "sections": [
+        {
+          "page": 76,
+          "text": "Amulet of Furyondy: The first of these amulets were enchanted to protect the good natives of Furyondy, though they have since been used by characters of many lands and alignments. Hung around the neck from a silver chain, the amulet bestows a remove curse upon any wearer who is cursed. The amulet glows, expending one charge, and any curse subject to the spell remove curse is broken. For exam-ple, it will immediately allow a character to be rid of a cursed item, such as a helm of alignment change, although it will not cure lycanthropy. The amulet has 2-7 charges and cannot be recharged. X.P. value: 1,400 x.p. G.P. value: 7,000 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:amulet-of-spinecastle": {
+      "sections": [
+        {
+          "page": 76,
+          "text": "Amulet of Spinecastle: The wizards of the Kingdom of Aerdy created this amulet to aid in the war against the northern barbarians. After the fall of Spinecastle, the amu-let disappeared. Scholars assumed it didn’t survive the wrath of the barbarians, but stories of the amulet’s use still surface in the Bone March.\n\n’\n\nOnce per hour this golden amulet can be commanded to radiate a magical aura in a 30’ radius for one turn. The aura has negative effects on all northern barbarians, rais-ing their superstitious fears and generating a hatred toward magic. Those of 1st to 4th level must save versus spell or immediately retreat out of the area of effect for ld8 turns. Those of 5th to 7th level must save versus spell or be stunned for one round. Those of higher level suffer a - 1 on their “to hit” rolls. X.P. value: 900 x.p. G.P. value: 4,500 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:amulet-of-the-cairn-hills": {
+      "sections": [
+        {
+          "page": 76,
+          "text": "Amulet of the Cairn Hills: Originally created to protect the common folk from the spirits that haunt these hills, this amulet has become a favorite among graverobbers. It allows a saving throw versus spell to avoid any special attacks from undead (aging, energy drain, fear, disease, strength drain, etc.). Physical attacks and spells cast by undead are unaffected by the amulet. A successful saving throw against an undead attack uses 1 charge, except the following: a two-level energy drain uses two charges, and aging uses 1 charge per 10 years of aging. The amulet has 2-20 charges and cannot be recharged. X.P. value: 2,000 x.p. G.P. value: 18,000 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:anvil-of-the-lortmil-mountains": {
+      "sections": [
+        {
+          "page": 77,
+          "text": "Anvil of the Lortmil Mountains: This blacksmith’s tool was enchanted in a shrine of Moradin, king of the dwarven gods. It allows a dwarven weaponsmith to create extremely strong and sharp blades. Each weapon takes twice as long to create, but when finished is either a normal weapon (on an unsuccessful proficiency check) or a weapon of fine qual-ity (on a successful proficiency check). All weapons of fine quality created by this anvil are worth 100 times the cost of a normal weapon of the same type. It is rumored that this anvil was used to forge legendary magical weapons for the dwarves. X.P. value: 3,000 x.p. G.P. value: 30,000 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:axe-of-sulward-2": {
+      "sections": [
+        {
+          "page": 88,
+          "text": "Axe of Sulward +2: Magically sharpened to aid woods-men in cutting the rare woods to be exported from the Lord-ship of the Isles, this axe can also serve as a valuable weapon. Though it causes damage as a battle axe + 1 , its\n\n+ 2 bonus is gained only against wooden objects and plants.\n\nOn a roll 4 higher than the required “to hit” roll, the axe destroys an opponent’s wooden shield. X.P. value: 400 x.p. G.P. value: 2,250 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:bear-cloak-of-the-sulhaut-mountains": {
+      "sections": [
+        {
+          "page": 77,
+          "text": "Bear Cloak of the Sulhaut Mountains (C, F): Many years ago, tribal shamans called upon their gods to\n\nenchant the hide of a cave bear slain in combat. The cloak became a powerful aid in their struggle to survive against the hostile creatures and the forces of nature that forever threaten their tribes. The fur cloak included a bear-head cap, pelt, and claws. The cloak allowed the wearer to speak with animals twice per day and hold animal once per day. It also increased the wearer’s strength to 18(50) and gave 50% immunity to fear. Once a week, the wearer could turn into a cave bear for ld4 + 2 hours. The current location of the cloak is unknown. X.P. value: 1,500 x.p. G.P. value: 17,500 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:bisselite-wand-of-peace": {
+      "sections": [
+        {
+          "page": 75,
+          "text": "Bisselite Wand of Peace (C): This item has served the clerics and border guards of the March of Bissel. Once per day it can cause all mortal beings in a 50‘ radius to save versus wands or become calm and unwilling to fight. Calmed beings will defend themselves against attack, but will not attack or otherwise take hostile action. However, those affected do not necessarily become friendly. The duration of the effect is 3 turns. X.P. value: 3,000 x.p. G.P. value: 15,000 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:black-arrow-of-iuz": {
+      "sections": [
+        {
+          "page": 88,
+          "text": "Black Arrow of Iuz + 3 Carved from the bone of a black dragon, this enchanted arrow strikes at +3 “to hit” and damage. The arrow reappears in the owner’s quiver each dawn after it is used, i.e. this item is permanent unless lost to a special attack form, deliberately destroyed, etc. Once per day, an archer can call upon its deadly powers, causing the target to save versus death magic or die immediately."
+        },
+        {
+          "page": 88,
+          "text": "Good-aligned characters save at -2. This power must be summoned before the arrow is shot, and a miss wastes its killing magic for that day. X.P. value: 750 x.p. G.P. value: 7,500 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:black-crown-of-aerdy": {
+      "sections": [
+        {
+          "page": 77,
+          "text": "Black Crown of Aerdy: This evil headgear was worn by one of the original Overkings of the House of Naelex in the ancient Great Kingdom. Whether the crown was enchant-ed by an evil wizard, or whether it merely became a recep-tacle for the Overking’s cruel spirit is not known. The powers of the crown exist only to recreate the greatness and wickedness of the fallen empire.\n\nOnce donned, the crown will not be voluntarily given up. It will raise intelligence by + 2 and wisdom by + 3 (to racial maximums) and confer one level of magical or clerical abil-ity. Characters who aren’t magic-users or clerics can select one level of clerical or magic-user ability-player’s choice.\n\nWhen the crown is put on, and each month thereafter, character must save once versus spell or become lawful evil, and then must save again versus spell or be overcome with megalomania. Once both of these are in effect, the character must make a saving throw versus spells each month or lose a point of constitution. Any character totally drained by the crown becomes a spectre guarding it.\n\nThe crown can be removed only by use of a wish or equiv-alent. While this removes the benefits of the item, only then can the alignment change be reversed by a remove\n\ncurse and an atonement spell, while the character’s person-ality can be restored only with a heal spell. X.P. value: -- x.p. G.P. value: 2,000 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:black-sails-of-schnai": {
+      "sections": [
+        {
+          "page": 77,
+          "text": "Black Sails of Schnai: Enchanted in the land of Snow Barbarians and blessed by shamans of their barbaric gods, these square sails are hoisted only on the funeral ships of great barbarian heroes and lords. The deceased warrior’s body is burned along with the ship and all but a small piece of the sail. Afterwards, the character’s spirit can be called on by the tribal chiefs in time of battle by burning the remainder of the sail. The spirit appears as a spectral"
+        },
+        {
+          "page": 77,
+          "text": "einheriar (spirit warrior) and fights on the side of the tribe until destroyed. These einheriar will usually have 4 to 12 hit dice and will require + 1 weapons to hit. They will bear the equipment they used in life. Such creatures can be turned as special undead. It is reported that several villag-es have up to 10 of these spirit warriors on call. X.P. value: 1,000 x.p. G.P. value: 5,000 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:casket-of-furyondy": {
+      "sections": [
+        {
+          "page": 77,
+          "text": "Casket of Furyondy: Clerics of Furyondy first enchant-ed this finely-engraved wooden coffin to preserve the bodies of the honorable deceased. Any lawful good cleric can activate its powers by placing into the casket the body of a human or demi-human who not more than nine days dead, then casting a bless spell upon the body. The casket preserves the body from decay indefinitely. The deceased character can be returned to life by a resurrection spell after any length of time. For purposes of resurrection sys-tem shock, the subject’s constitution is considered to be 3 points above the current ability score (no maximum). He or she also receives the benefits of heal once the resurrection is complete. X.P. value: 2,500 x.p. G.P. value: 27,500 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:chalice-of-the-shield-lands": {
+      "sections": [
+        {
+          "page": 77,
+          "text": "Chalice of the Shield Lands: This golden chalice was enchanted in response to the growing menace of the Horned Society. It allows a lawful good fighter to temporar-ily become a paladin of the same level for a single quest, with all appropriate powers and abilities of a paladin. The chalice can be activated only by a lawful good cleric who performs a ceremony that includes special vows and the\n\nquest spell. The fighter takes vows to the cause of lawful good, then drinks holy water from the chalice. Thereafter he or she can act as a paladin, with alignment changed to lawful good for the duration of the assigned quest. Devia-tion from the vows may cause the loss of some or all acquired powers, at the discretion of the DM. The failure of the quest will cause the chalice to shatter. X.P. value: 3,000 x.p. G.P. value: 25,000 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:cheetah-cloak-of-amedio": {
+      "sections": [
+        {
+          "page": 78,
+          "text": "Cheetah Cloak of Amedio: This yellow, black-spotted cheetah hide was enchanted by the original tribesmen of the Amedio jungle. It gives the wearer a +3 dexterity bonus (to racial maximum). Once every 3 turns the wearer can sprint for 3 rounds at a movement rate of 45”. At night under a moonless sky, the wearer can turn into a cheetah for up to 6 hours in any 24 hour period. X.P. value: 1,500 x.p. G.P. value: 15,000 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:cloak-of-the-hellfurnaces": {
+      "sections": [
+        {
+          "page": 78,
+          "text": "Cloak of the Hellfurnaces: Created by a wizard who sought treasure in the volcanic mountains, this magical red garment provides protection against many of the vol-canic dangers, and gives protection against similar dan-gers from other sources. The wearer takes only half damage from natural heat sources. The cloak also protects the wearer from sparks and hot ash ejected during a vol-\n\ncanic eruption, but not chunks of rock (called “bombs” or “blocks”). The cloak’s hood has a strip of cloth that can be wrapped around a character’s mouth and nose to keep dust and ash from entering the character’s lungs; this also pro-vides a + 3 saving throw bonus against inhaled poison.\n\nThe cloak provides a +2 bonus to all saving throws against magical fire or fiery dragon breath, and reduces damage by 1 point per die (each die will inflict a minimum of 1 point of damage). X.P. value: 2,000 x.p. G.F. value: 8,000 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:coin-of-almor": {
+      "sections": [
+        {
+          "page": 78,
+          "text": "Coin of Almor: This cursed item was created not to harm its owner, but to benefit those in need. It is a normal-looking platinum coin that affects any character who intends to keep it for himself, and not share it with others. That character must save versus spell or be overcome with great feelings of philanthropy. No matter what the charac-ter’s alignment, he will want to give wealth to the poor and needy. The character will not keep more than 50 g.p. at any one time, and instead will hold extra money only until a suitable NPC (preferably a beggar, peasant, etc.) accepts the money as a gift. Such generosity does not extend to the character’s magical items, which are generally useless to laborers and farmers. The character’s uncontrollable gen-erosity can be ended only by a remove curse spell. X.P. value: -- x.p. G.P. value: 500 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:collar-of-tusmit": {
+      "sections": [
+        {
+          "page": 78,
+          "text": "Collar of Tusmit: This adamantite neck-shield was enchanted by a wizard who bore an unnatural fear of decapitation. He wore it until his death, though the collar gave no protection against the magical spells that killed him. The collar offers no armor class bonus, but provides immunity from decapitation, especially from vorpal weap-ons. Full hit point damage is still received, but the wearer will still have his head attached. X.P. value: 1,000 x.p. G.P. value: 5,000 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:cord-of-ekbir-1": {
+      "sections": [
+        {
+          "page": 88,
+          "text": "Cord of Ekbir +1: Since strangulation is the favorite attack method of assassins and thieves in the civilized northwest, a magical garrote was destined to appear in the hands of Ekbiran murderers. This black cord strikes at + 1 “to hit,” and forces the victim to save versus spell or be stunned and unable to resist the attack. X.P. value: 450 x.p. G.P. value: 4,500 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:coruskian-stone": {
+      "sections": [
+        {
+          "page": 78,
+          "text": "Coruskian Stone: Set in a golden necklace, this green stone was enchanted by a Nyrondese spellcaster who sought to control the griffons of the Coruskian Mountains. Though the magical item worked well, the wizard over-looked his inability to ride airborne creatures, and he met his doom at the bottom of a deep and jagged chasm. Since then, the stone has been used by the nomads and tribesmen who happen to find it.\n\nThe stone gives its owner the ability to charm griffons (sav-ing throw applicable) once per day. Charmed griffons will"
+        },
+        {
+          "page": 78,
+          "text": "allow the charmer and his or her allies to ride them. Airborne riding maneuvers that do not require a proficiency check can be accomplished using land-based riding techniques, but air-borne maneuvers that require a check automatically fail if the rider has no proficiency in airborne riding. If the wearer rides a griffon into combat, the chances of breaking the spell\n\nare doubled (check before the battle). X.P. value: 1,500 x.p. G.P. value: 8,000 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:crown-of-blackmoor": {
+      "sections": [
+        {
+          "page": 78,
+          "text": "Crown of Blackmoor: This black, iron headpiece bears a large fire opal at the front. It was created by a powerful lich who used it to spread evil and destruction through the world, and now only the most wicked (or foolish) characters seek, its powers.\n\nWhen the crown is placed on the head of a deceased evil character who had reached at least 18th level as magic-user, it animates the character as a lich. A system shock survival check is necessary, modified by - 1% per 5 years after the wizard’s death, or the wizard’s body disintegrates to dust can never be brought back to life again. The lich’s\n\nintelligence score starts at 0, but increases by one per day until supra-genius intelligence is reached. At that time the lich gains the full powers and abilities of its kind.\n\nThe character placing the crown has no control over the lich, so a reaction check is necessary, with the following cumulative modifiers:"
+        },
+        {
+          "page": 78,
+          "table": {
+            "rows": [
+              [
+                "Good-aligned",
+                "- 30%"
+              ],
+              [
+                "Evil-aligned",
+                "+ 10%"
+              ],
+              [
+                "Paladin, fighter, or thief",
+                "- 20%"
+              ],
+              [
+                "Cleric",
+                "+ 10%"
+              ],
+              [
+                "Magic-user",
+                "+ 20%"
+              ],
+              [
+                "0-level character",
+                "- 50%"
+              ],
+              [
+                "1st to 5th level",
+                "- 30%"
+              ],
+              [
+                "6th to 11th level",
+                "- 20%"
+              ],
+              [
+                "12th to 18th level",
+                "- 10%"
+              ],
+              [
+                "Over 21st level",
+                "+ 10%"
+              ],
+              [
+                "Offers treasure (per 500 g.p. value)",
+                "+ 1%"
+              ]
+            ],
+            "headers": [
+              "Summoner",
+              "Modifier"
+            ]
+          }
+        },
+        {
+          "page": 78,
+          "text": "A deceased PC who is brought back as a lich becomes an NPC under the Dungeon Master’s control. The lich may have been a friend and companion to the player characters, but will tend to leave their company to pursue its own path. X.P. value: -- x.p. G.P. value: 80,000 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:cursed-ring-of-the-great-kingdom": {
+      "sections": [
+        {
+          "page": 73,
+          "text": "Cursed Ring of the Great Kingdom: This cursed magical item was created by a wizard who was loyal to the Great Kingdom. Though the ring has only limited power, its use to plague the diplomats of the Iron League was well known."
+        },
+        {
+          "page": 73,
+          "text": "Once it has been placed on a character’s finger, the ring causes problems when the wearer attempts to use his cha-risma reaction bonus. As the character tries to make a good impression, he will commit an embarrassing faux pas instead. The effect depends upon the occasion: If the encounter requires manners, the character might belch; if it is a solemn event, he might giggle; if it requires silence, he might sneeze; if it requires the character’s full attention, he might yawn; and so on.\n\nA character making a successful saving throw versus spell is unaffected and receives his normal charisma bonus. If the saving throw is failed, the character receives a - 50% penalty to the reaction check. The ring itself can be removed from the unfortunate character’s finger, but the curse remains until negated by a remove curse spell. Note that the ring can be passed to many owners, and the ring can affect them all equally. X.P.value: - G.P. value: 2,000 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:dark-wand-of-the-sulhaut-mountains": {
+      "sections": [
+        {
+          "page": 75,
+          "text": "Dark Wand of the Sulhaut Mountains: This ebony wand was enchanted by an elven magic-user who traveled from Loftwick to the Sulhaut Mountains to hunt down the\n\nancient enemies of his race. The wand is a specialized ver-sion of the wand of enemy detection.\n\nThe wand has two functions. First, it can be used to dis-cover the direction of the nearest drow or drider. The user simply so commands and pivots until the wand reacts.\n\nSecond, the wand can be used to observe a drow or drider. When pointed in the proper direction and commanded, the wand will create an illusory image of the nearest drow elf or drider in that direction and his or her immediate sur-roundings. The wand user receives a vague impression of distance (e.g., within a mile, within 5 miles, far away). The image lasts one turn and reveals whatever that drow or drider is doing in some detail, but not enough for the user to be able to, for example, read a scroll being read by the subject.\n\nThe range of the wand is 10 miles per charge expended. X.P. value: 1,500 x.p. G.P. value: 8,000 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:diplomacy-rod-of-furyondy": {
+      "sections": [
+        {
+          "page": 74,
+          "text": "Diplomacy Rod of Furyondy: This rod was created for use by the Prince of Furyondy, though his disappearance left it in the hands of less noble officials. The rod gives the holder a + 15% reaction bonus when negotiating or debat-ing with other intelligent creatures.\n\nOnce per day the rod allows the holder to cast a sugges-tion spell by expending a charge from the rod. The sugges-tion must involve matters of peace or cooperation, or the subjects of the spell will receive a + 1 saving throw bonus. The rod holds up to 25 charges and is rechargable. X.P. value: 4,000 x.p. G.P. value: 15,000 g.p.\n\nRod of the Aerdi Sea (M): This defensive weapon was fashioned for use by merchants who sail the pirate-infested waters between Hepmonaland and the Great Kingdom. It allows the wielder to cast the following effects by expend-ing a certain number of charges from the rod:"
+        },
+        {
+          "page": 74,
+          "table": {
+            "rows": [
+              [
+                "fog cloud",
+                "1"
+              ],
+              [
+                "spectral forces",
+                "2"
+              ],
+              [
+                "programmed illusion",
+                "3"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 74,
+          "text": "The rod takes 5 segments to activate, and the user can move normally (not melee) and concentrate to maintain the effect. The rod has a range of 240 yards and affects an area 180’ on a side. Illusions not closely related to the sea or sailing are saved against at + 1. X.P. value: 5,000 x.p. G.P. value: 25,000 g.p.\n\nRod of Onnwal (M): This magical rod was originally cre-ated to help protect the inhabitants of Onnwal against the fierce storms that regularly lash the Sea of Gearnat. It is also known to have been used effectively against dust storms in the Bright Desert, blizzards in the northern countries, and on the windy peaks of various mountain ranges.\n\nUpon command, the rod causes air in a 50’ radius to become calm, with a wind velocity of 0. It can be used to negate damage to structures as long as the side against which the wind is blowing can be included in the rod’s radi-us of effect. However, the rod does not influence rain, snow, or any solid objects carried upon the wind and hurled into its area of effect. The rod also will not protect a flight of missiles that is fired or hurled out of its area of effect.\n\nThe rod has will prevent damage from creatures employ-ing high winds as a special form of attack. For example, an air elemental would be able to attack normally, but would not be able to attack in whirlwind form.\n\nEach use of the rod drains one charge. Each charge lasts one hour, and the rod can be recharged. X.P. value: 4.000 X.D. G.P. value: 15.000 E.D."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:disk-of-the-azure-sea": {
+      "sections": [
+        {
+          "page": 78,
+          "text": "Disk of the Azure Sea: This item, popular among sea traders, was originally sold to a rich merchant on the coast of Keoland. As wide as a man’s hand, the wooden disk bears a small circle of gold in the center. When it is set on the bow of a ship and a prayer is spoken to Fharlanghan, god of travel, the ship is protected for the next 24 hours. During that time, if buccaneers, pirates, or raiders from beneath the waves try to attack, there is a 75% chance a misty fog will come up, allowing the ship to escape with no damage. Failing that, the attack occurs as normal. X.P. value: 1,000 x.p. G.P. value: 10,000 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:dream-cap-of-veluna": {
+      "sections": [
+        {
+          "page": 79,
+          "text": "Dream Cap of Veluna: This cap was enchanted by a wiz-ard who sought to unlock the mysteries of the inner mind. The result of his work is a small leather cap that can affect the future of a sleeping wearer.\n\nFor each full night spent asleep, the wearer of the cap experiences dreams of warning. The sleeper dreams of the next creature or force that will threaten or attack him. If the character will be attacked by an NPC, monster, spell, or natural hazard, the cap will reveal it in a dream. How-ever, the threatening creature/force is usually symbolized rather than revealed in actual form. For example, a mino-taur may appear as a bull or a large, hairy man; a fireball may appear as a landscape of flames (such as the Elemen-tal Plane of Fire).\n\nThe dreamer must save versus paralyzation to face the danger courageously. If the saving throw is passed, he gains a +2 bonus to saving throws, ability checks, and “to hit” rolls while encountering the real danger when it actu-ally arrives. If the saving throw is failed, the character has not faced his fears, and receives a -2 penalty to saving throws, ability checks, and “to hit” rolls in the actual encounter.\n\nThe character will always remember a dream caused by this cap, though the DM need not mention the memory unless the player asks. After the actual encounter with the danger, a character can make an intelligence check to make the connection between the dream and reality. Thus, the cap’s owner may not realize the cap’s powers until after many nights of premonitions. X.P. value: 1,500 x.p. G.P. value: 7,500 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:eyepatch-of-tenh": {
+      "sections": [
+        {
+          "page": 79,
+          "text": "Eyepatch of Tenh This black patch is often found in the possession of clerics and judges because of its power to dis-cover truth. When it is worn over an undamaged eye, the wearer can see all invisible, astral, and ethereal creatures within normal visual range. Also, illusions and poly-morphed creatures/objects can be seen for what they really are. The eyepatch gives a - 5 modifier to rolls for disbeliev-ing a phantasmal killer spell. The patch cannot be used more than 1 turn at a time, or more than thrice per day without causing permanent damage to the eye, headaches, and other complaints. X.P. value: 2,000 x.p. G.P. value: 15,000 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:fire-wand-of-suloise": {
+      "sections": [
+        {
+          "page": 75,
+          "text": "Fire Wand of Suloise 0: This wand may have been the device that caused the destruction of the Sue1 Empire, or it may have been created to reproduce the event. No scholar doubts that its creator was a wizard of great power and vio-lent tendencies. The wand is rarely bought or sold, since few magic-users dare to use it. Often it merely falls into the hands of an unsuspecting spellcaster who never realizes its full powers and dangers until too late.\n\nThe wand can summon a deadly “fire” to rain down in a 60’ cube from a range of up to 80 yards. The “fire” inflicts 5 points of damage per round to all creatures, regardless of protections, resistances, or immunities to normal or magi-cal flame. Such damage cannot be cured by any spell less powerful than a heal spell. Furthermore, the fire will destroy buildings of less than stone construction, and will evaporate free-standing liquid to a depth of 1 foot per round. Objects exposed to the “fire” must save versus dis-\n\nintegration or be destroyed. Note, however, that matter is burned to dust and ashes, not vaporized. Though the wand"
+        },
+        {
+          "page": 76,
+          "text": "itself is never affected by the fire, the wand has a 5% chance of malfunction, in which case the effect is centered upon the wand user.\n\nThe fire requires 3 charges to operate and has a mini-mum duration of 6 rounds. After this the caster can end the rain by concentrating for a round and making a saving throw versus spells. Each round the wand continues to operate will drain 1 more charge. If the wand is emptied, then the fiery rain vanishes and the wand explodes, engulf-ing the magic-user and everything within 10’ in a blast that inflicts 3d10 points of damage.\n\nThe wand can be recharged, but only in the Quasi- Elemental Plane of Ash, which lies between the the Ele-mental Plane of Fire and the Negative Material Plane. X.P. value: 4,000 x.p. G.P. value: 35,000 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:flaming-mirror-of-tenh": {
+      "sections": [
+        {
+          "page": 79,
+          "text": "Flaming Mirror of Tenh (MI: This mirror is a silver oval, 6’ tall and 3‘ wide, set in an oak stand. It was enchanted by a plane-traveling wizard who sought easy access to her favorite plane, that of Elemental Fire. Few other magic-users have shared her enthusiasm for that dangerous place, though some have found use for the mirror.\n\nThe command word causes the mirror to open a gate to the Elemental Plane of Fire. The plane can be observed, entered, or exited through the mirror. Each round the gate remains open, there is a 10% chance that a fire elemental will leap through the mirror into the Prime Material Plane, and will seek to kill and burn everything in sight. The mirror has a maximum of 30 charges, though it can be recharged. One charge is spent for each round that the gate is open. When all charges are drained, the mirror shatters. X.P. value: 2,000 x.p. G.P. value: 8,000 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:gemcutters-tools-of-sunndi": {
+      "sections": [
+        {
+          "page": 79,
+          "text": "Gemcutter’s Tools of Sunndi: This magical set of vises, hammers, blades, and chisels was enchanted by the moun-tain dwarves who work the gemstone mines in the County of Sunndi. It helps any character with gem cutting profi-ciency to increase the value of his work. For individual stones, the cutter can make a proficiency check to gain a modifier to the Gem Base Value talbe in the DMG. The DM rolls ld8 to determine the modifier:"
+        },
+        {
+          "page": 79,
+          "table": {
+            "rows": [
+              [
+                "1-5",
+                "-1"
+              ],
+              [
+                "6-7",
+                "-2"
+              ],
+              [
+                "8",
+                "-3"
+              ]
+            ],
+            "headers": [
+              "Roll",
+              "Modifier"
+            ]
+          }
+        },
+        {
+          "page": 79,
+          "text": "The tools are also useful for finishing stones in a mine; the cutter can add 20-50% to the final average value listed on table 34: Gemstone Quality in the Dungeoneer’s Sur-vival Guide. A gem cutter with these tools can demand up to four times the normal fees for his services. X.P. value: 3,000 x.p. G.P. value: 25,000 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:goblet-of-the-great-kingdom": {
+      "sections": [
+        {
+          "page": 79,
+          "text": "Goblet of the Great Kingdom: Created for use by the tyrants of Aerdy (who had good reason to fear assassina-tion), this magical goblet appears to be a normal drinking vessel made of polished oak. However, the goblet automati-cally neutralizes all venoms and poisonous liquids that are stored in it for at least one round. X.P. value: 1,200 x.p. G.P. value: 8,000 g.p. ,"
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:golden-circlet-of-greyhawk": {
+      "sections": [
+        {
+          "page": 79,
+          "text": "Golden Circlet of Greyhawk (M, T): This golden circlet was fashioned for use by the Lord Mayor of Greyhawk, and is rumored to be in his treasure vaults. When worn on the head, the circlet allows a character to summon a band of thieves in much the same way as a horn of valhalla sum-mons fighters:\n\nUser is 4th level or less-summons ld4 4th level thieves User is 5th-8th level-summons ld4 8th level thieves User is 9th-12th level-summons ld4 12th level thieves User is 13th level or more-summons one 18th level thief\n\nwith maximum ability scores\n\nThe user can employ the circlet at less than its full powers if desired. The summoned thieves are friendly to the user, but refuse foolhardy tasks: “GO fight that demon,” would get a good laugh from them. The thieves remain for eight hours or until they are killed. The 12th level and lesser thieves all have average statics, wear leather armor, use short swords, and have normal thief equipment. The 18th level thief has an armor class of 2 (still wearing leather armor), uses a short sword +3, and is 30% likely to steal the best magical item he can use from any treasure hoard found during his stay there; it vanishes when he does. X.P. value: 2,000 x.p. G.P. value: 30,000 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:golden-girdle-of-urnst": {
+      "sections": [
+        {
+          "page": 79,
+          "text": "Golden Girdle of Urnst Created to protect a powerful magic-user against malevolent warriors, this magical gar-ment is made of red silk strewn with golden flakes. It is enchanted to give a + 3 armor class bonus against swords of any type, though other weapons are unaffected. X.P. value: 500 x.p. G.P. value: 3,000 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:hasty-barge-of-nyr-dyv": {
+      "sections": [
+        {
+          "page": 80,
+          "text": "Hasty Barge of Nyr Dyv: This magical boat was created by a wizard who had been adopted by the people of Nyr Dyv. The magic-user gave it as a gift to a Rhennee noble, and the wizard was in turn made a noble by the grateful lake people.\n\nThe barge looks like a common vessel of the Rhennee. It is 14’ wide and 35’ long. Upon command it can move at twice normal speed or 60 miles per day, for unlimited time and under its own magical power. Four heavy crossbows are mounted along each side, and more can be added. The barge has a lugsail that can be raised in windy weather to hide the magical nature of its movement.\n\nThe hasty barge magically repels water creatures with less than low intelligence. These will not attack the barge, and get no saving throw against the effect. X.P. value: 2,500 x.p. G.P. value: 30,000 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:headband-of-the-corusk-mountains": {
+      "sections": [
+        {
+          "page": 80,
+          "text": "Headband of the Corusk Mountains: Carved from the skull of an ancient white dragon, this headband was enchanted by a powerful wizard who sought to drive the mountain dwarves from their homes and rich mines. Though the magic-user died in a cloud of throwing axes from the dwarven army, the item was never recovered, and\n\nso remains lost (or possibly in someone’s possession) in the Corusk Mountains. The headband allows the wearer to affect white dragons as a potion of white dragon control, and also gives airborne riding proficiency with white dragons a - 2 die roll modifier.\n\nThe wearer is totally resistant to white dragon breath and all effects of cold attacks (spells, weather, or any other type of cold). X.l? value: 1,800 x.p. G.P. value: 18,000 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:headband-of-the-jotens": {
+      "sections": [
+        {
+          "page": 80,
+          "text": "Headband of the Jotens (C, M): This strip of elk fur was enchanted to insure the safety of travelers in the Jotens. When worn around a character’s head, the item allows its wearer to understand the psychology of hill giants. If the wearer can communicate with hill giants, he receives any reaction modifier he or she wishes, down to - 60% or up to\n\n+25%. Once per day the character can inspire one of the following emotions in a group of hill giants:"
+        },
+        {
+          "page": 80,
+          "table": {
+            "rows": [
+              [
+                "Courage",
+                "-20% morale bonus (see DMQ"
+              ],
+              [
+                "Fear",
+                "+ 20% morale penalty"
+              ],
+              [
+                "Anger",
+                "-40% reaction modifier, +2 “to hit,” and +2 damage against the object of anger"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 80,
+          "text": "These emotions can be inspired in any group of 12 or less hill giants, including friendly ones. The emotions last 2d8 turns and must affect a single group within the eyesight of the wearer. X.P. value: 800 x.p. G.P. value: 4,500 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:healing-cap-of-veluna": {
+      "sections": [
+        {
+          "page": 80,
+          "text": "Healing Cap of Veluna ? This small cloth cap was enchanted to help clerics of Veluna heal the dying and wounded. When worn by a cleric, it restores double the number of hit points restored by any of the various cure wound spells. X.P. value: 4,000 x.p. G.P. value: 22,500 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:holy-medallion-of-almor": {
+      "sections": [
+        {
+          "page": 80,
+          "text": "Holy Medallion of Almor (C): This golden medallion was created while Almor was under the Great Kingdom’s rule. The clerics of Almor foresaw great evil coming to Fla-naess, so they enchanted this item to help keep peace.\n\nOnce per day the medallion’s powers can be used on one human, demi-human, or humanoid within a 30 yard range. The affected creature must save versus spell or become extremely nauseated by violence. The mere sight of vio-lence causes the affected creature to save versus poison or become helpless and unable to take action for 2-5 rounds. If the creature attempts to physically harm another living creature, it must save versus poison at -5 or suffer the same effect as above. Also, the creature suffers the penal-ties of - 3 “to hit” and damage, and an affected PC or NPC has strength, wisdom, and dexterity scores halved while he or she continues to act violently. Certain spells (such as strength) can help the victim, but only remove curse will completely free a creature. The medallion’s effects last for 24 hours. X.P. value: 1,200 x.p. G.P. value: 9,000 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:holy-star-of-the-bright-desert": {
+      "sections": [
+        {
+          "page": 80,
+          "text": "Holy Star of the Bright Desert: This is a copper star marked with the silver axe and energy bolts of Heironeous the Invincible. It was fashioned by dervishes to aid them in their holy battles against infidels. The star gives a good wearer 30% immunity to fear, and a +20% bonus to reac-tions with dervishes in the Bright Desert. An evil-aligned wearer has a -4 penalty all saving throws involving fear (magical or otherwise), and has a +20% morale penalty.\n\nThe device glows brightly within 30 feet of any extremely evil creature (cf. detect evil spell). X.P. value: 1,000 x.p. G.P. value: 6,000 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:holy-symbol-of-greyhawk": {
+      "sections": [
+        {
+          "page": 78,
+          "text": "Holy Symbol of Greyhawk Hung from a gold chain, this golden symbol was enchanted to symbolize the power of its home city. The symbol gives a wearer the combined effects of the bless andprotection from evil spells, which can be called on once per day. X.P. value: 300 x.p. G.P. value: 3,000 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:horn-of-the-azure-sea": {
+      "sections": [
+        {
+          "page": 80,
+          "text": "Horn of the Azure Sea: This magical horn was created by an evil high priest who sought a source of undead to befriend and control. “he mention of this item causes all sailors and ocean-faring merchants great distress, and they refuse to sail with a character whom they suspect of owning the horn.\n\nOnce per week, only at night on the open sea, the horn can summon a ghost ship. The ship appears in 2-5 rounds, materializing from the Ethereal plane into the Border Ethereal, where it can be seen from the Prime Material plane. The vessel is usually large and multi-decked, with two or three masts and tattered sails. It is white and trans-parent, and it makes no sound. For ten turns, it floats beside the ship upon which the summoner stands, then vanishes back into the Deep Ethereal.\n\nAny character who sees the ghost ship must save versus spell or be struck with fear for one turn. The summoner himself is immune from this effect.\n\nThe ghost ship appears to be deserted, but is actually haunted by the following types of undead"
+        },
+        {
+          "page": 80,
+          "table": {
+            "rows": [
+              [
+                "1-2",
+                "1-4 apparitions"
+              ],
+              [
+                "3-4",
+                "1 ghost"
+              ],
+              [
+                "5-7",
+                "3-12 shadows"
+              ],
+              [
+                "8-0",
+                "1-4 spectres"
+              ]
+            ],
+            "headers": [
+              "ldlO Roll",
+              "Undead"
+            ]
+          }
+        },
+        {
+          "page": 81,
+          "text": "These undead do not normally make themselves known, but there is a 75% chance that one of them will transfer to the summoner’s ship. Thereafter it will reluctantly obey the orders of the summoner for the rest of the summoner’s life or until it is destroyed. X.P. value: 750 x.p. G.P. value: 5,000 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:horn-of-the-barrier-peaks": {
+      "sections": [
+        {
+          "page": 81,
+          "text": "Horn of the Barrier Peaks: This iron instrument was enchanted by a dwarven smith to cement the friendship between demi-humans and giant eagles. It is not used often\n\nout of respect to the great birds, but has found occasional use in desperate times.\n\nThe horn is usable only once per week. In areas where giant eagles dwell, it can summon 7-12 giant eagles, and they arrive in 4-7 rounds. If dwarves, elves, or halflings are in danger, the eagles will attack whatever is threatening them and/or carry the demi-humans (and their compan-ions) to safety. The eagles will not fight to the death or risk their lives uselessly, but will call reinforcements if more humans or demi-humans need to be saved from danger.\n\n‘Ib ensure that the eagles continue to answer to the horn’s call, a those rescued must accept a geas to perform some service for the eagles. Failure for all those rescued to do so breaks the ancient pact and causes the horn to shatter. X.P. value: 3,000 x.p. G.P. value: 18,000 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:horn-of-the-vast-swamp": {
+      "sections": [
+        {
+          "page": 81,
+          "text": "Horn of the Vast Swamp (C, M): This conch shell was enchanted by a renegade magic-user who was banished by the Count of Sunndi for criminal behavior. The wizard sought to gain power over the inhabitants of his new home, though he paid a heavy price for it (see explanation below).\n\nThe horn summons 7-12 giant toads. Any summoner can command these toads for a number of rounds equal to twice his level. A non-evil summoner must make a saving throw versus spells or lose control of the toads and be attacked by them. Each use of the horn causes the summoner to save versus spells or permanently lose 3 wisdom points. The summoner will not notice the change until his wisdom score drops to 0, when he becomes a giant toad. The cumu-lative changes are:\n\nTotal Wisdom"
+        },
+        {
+          "page": 81,
+          "table": {
+            "rows": [
+              [
+                "3",
+                "glassy eyes, warts"
+              ],
+              [
+                "6",
+                "light green hair"
+              ],
+              [
+                "9",
+                "frog-like facial features, croaking voice"
+              ],
+              [
+                "12",
+                "dark green skin"
+              ],
+              [
+                "15",
+                "bloated body, hunched back"
+              ]
+            ],
+            "headers": [
+              "Points Lost",
+              "Effect"
+            ]
+          }
+        },
+        {
+          "page": 81,
+          "text": "X.P. value: 1000 x.p. G.P. value: 2,500 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:iron-crown-of-the-bandit-kingdoms": {
+      "sections": [
+        {
+          "page": 81,
+          "text": "Iron Crown of the Bandit Kingdoms: Fashioned in the land of warriors, this metal headgear completely removes the chance for the following spell-like powers to work on the wearer: feu< charm person, magic jar, suggestion, and hold person. A fighter gains one level and a cleric or magic-user loses one level while wearing the device. X.P. value: 3,000 x.p. G.P. value: 35,000 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:iron-gauntlet-of-urnst": {
+      "sections": [
+        {
+          "page": 88,
+          "text": "Iron Gauntlet of Urnst This item was created by an iron-fisted wizard who wanted a magical item to symbolize his philosophy of life. It is a leather gauntlet covered with flat iron plates on the upper surface. When used in melee combat, the wearer has one attack per round at + 2 “to hit.” Damage inflicted is determined as per the following table:\n\nDieRoll Result"
+        },
+        {
+          "page": 88,
+          "table": {
+            "rows": [
+              [
+                "1-12’",
+                "glancing blow-ld6 points"
+              ],
+              [
+                "13-16",
+                "solid punch-2d6 points"
+              ],
+              [
+                "17-19",
+                "hard punch-3d6 points and opponent is stunned next round crushing blow-4d6 points and opponent is stunned for next 3 rounds"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 88,
+          "text": "Add +4 to the next “to hit” and result rolls against a stunned opponent instead of +2. X.P. value: 2,000 x.p. G.P. value: 12,000 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:iron-pin-of-the-icy-sea": {
+      "sections": [
+        {
+          "page": 81,
+          "text": "Iron Pin of the Icy Sea: Set in a circular container of transparent crystal, this pin was originally used by the barbarian hunters/raiders who sail the Icy Sea in the foggy summer. One command will make the pin point always eastward. A second command can make it point to the desired destination. Furthermore, if outside magical or supernatural forces affecting navigation are active, the crystal will glow.\n\nLike a lodestone, however, the item is subject to strong magnetic forces, and offers no protection against natural navigational hazards, such as the gigantic icebergs that loom in the northern fog. X.P. value: 500 x.p. G.P. value: 4,500 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:lantern-of-greyhawk": {
+      "sections": [
+        {
+          "page": 81,
+          "text": "Lantern of Greyhawk (BOO X.P.; 7,000 g.p.): This hooded lantern was found by looters in the abandoned castle of Zagig Yragerne, the Mad Archmage. Exactly why he used it remains a mystery, though many people suspect that it served as a guard against the supernatural creatures with which he dealt. Once per day, the lantern can shine a magi-cal light for one turn. This light renders visible all invisi-ble’, out-of-phase, and ethereal creatures in a 50’ radius. The ethereal creatures will then be visible as transparent, ghost-like entities.\n\nThis light also automatically turns any undead as a 15th level cleric. X.P. value: 3,000 x.p. G.P. value: 25,000 g.p.\n\n."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:locket-of-the-great-kingdom": {
+      "sections": [
+        {
+          "page": 81,
+          "text": "Locket of the Great Kingdom (M): This item was cre-ated by a wizard who greatly feared death. It has since been used by two or three other spellcasters, though usu-ally at the expense of another living creature. Under stress the locket makes saving throws as a hard metal.\n\nWhen the command word is spoken, the locket draws in the magic-user’s psyche (soul) and holds it safe. If the char-\n\nacter later dies, his or her life force travels to the locket (cf. magic jar spell). If the owner is on a different plane than the locket, his life force has 7 days to return to locket or the psyche departs to the outer plane of the character’s align-ment. Once the life force is in the locket, it is aware of events that occur in a 50’ radius, though it cannot commu-nicate with creatures that are not telepathic or have appro-priate spell abilities. If the locket is destroyed while containing a psyche but no life force, the psyche is utterly and irrevocably annihilated; but if it is destroyed while containing the life force, the psyche travels to the outer plane of the character’s alignment, allowing resurrection.\n\nThe locket allows the life force three spell-like abilities, each usable once per day: animate dead (a single skeleton or body only), magic jar (as the magic-user’s spell), and feeblemind, at the user’s own level. Note that an animated body (zombie) or skeleton has all the characteristics of the monster, but has the user’s intelligence. Also, a zombie that is animated for more than 60 days must save versus death each additional day or turn into a skeleton. X.P. value: 3,500 x.p. G.P. value: 25,000 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:lucky-ring-of-the-wild-coast": {
+      "sections": [
+        {
+          "page": 73,
+          "text": "Lucky Ring of the Wild Coast This magical ring was created by a wizard who liked to gamble, though his great-est gamble was to use it under the suspicious eyes of the Thieves Guild. The ring increases a gambler’s chances of winning, and is prized among the rogues of the Wild Coast. The user can choose to add or subtract one from each die rolled in a game of chance. The direction of the change must be stated before any roll is made. Thus, a 3d6 roll of 2, 4, and 6 can be decreased to 1,3, and 5, or increased to 3,5, and 6. The ring is useful only to a character who is actually gambling, and has no effect on “to hit” or damage rolls, saving throws, etc. X.P. value: 500 x.p. G.P. value: 3,500 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:medallion-of-malog": {
+      "sections": [
+        {
+          "page": 81,
+          "text": "Medallion of Malog (M): Hung on a golden necklace, this medallion was created in the evil temples of the capital of the Horned Society. It allows any magic-user with a mini-mum of 12 intelligence and 10 wisdom to perform a mon-ster summoning V spell once per week. X.P. value: 1,500 x.p. G.P. value: 7,500 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:medegian-bracelet-of-lost-ships": {
+      "sections": [
+        {
+          "page": 82,
+          "text": "Medegian Bracelet of Lost Ships: This silver disk con-tains a zircon stone that was enchanted by a greedy wizard who used it to attain great wealth before he was captured and hung by pirates.\n\nThe stone in the bracelet glows red on the side that faces the nearest sunken ship within 1 mile. When the gem enters within 50’ of horizontal (not vertical) distance from a sunken ship, the stone glows blue. When the command word is spoken, the bracelet causes the sunken ship to rise to the surface for 2 turns.\n\nThe bracelet has up to 25 charges and cannot be recharged. The detection ability drains no charges, but raising a sunken ship drains a number of charges depend-ing on the size of the ship:\n\nSmall boat or barge Small galley Large galley Small merchant ship Warship Large merchant ship For each sunken vessel found, there is a 25% chance that 1-6 other lost ships lie in the same area. Only one ship can be raised at a time. Each vessel has a 75% chance of being inhabited by a random monster. Lost ships tend to consist mostly of rotting wood covered with seaweed. Each charac-ter who boards a raised ship has a 20% chance per turn of taking 1-6 damage from falling through unstable floor-boards (optional dexterity check to avoid damage). Note also that a ship broken into several fragments may require several separate charges, and that a badly shattered ship may not be recoverable by this means. X.P. value: 1,500 x.p. G.P. value: 15,000 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:necklace-of-almor": {
+      "sections": [
+        {
+          "page": 82,
+          "text": "Necklace of Almor: Appearing as a rusted, worthless piece of jewelry, this item was enchanted by a spiteful wiz-ard who wore the it all of his life. Ironically, his peaceful death did not activate its vengeful powers. Other wearers have since used it.\n\nThe item is cursed, it cannot be removed once it is put on except with the aid of a remove curse spell. Its magic takes effect only if an intelligent creature causes the wearer’s vie lent death. Nine days aRer death, the wearer rises as a walk-ing corpse, whose single goal is to destroy those responsible for its death. It will ignore any except those who interfere with it, and then only until the interference ends.\n\nThe power of the item animates the body, allowing it to regenerate damage as a troll (3 hp per round), or to animate a fresh body nearby if the original body was destroyed. The animated corpse is immune to clerical turns, holy water, or other clerical items; the only sure way to destroy the body is to burn it to ashes.\n\nFor purposes of combat, the animated corpse will have 8 hit dice, and will attack by strangling for 2d8 points of damage, which is continuous once the initial attack succeeds. It single mindedly attacks the creature responsible for its death.\n\nAlthough all damage will be eventually regenerated (or another body taken), the corpse will show an irreversible process of decay. After 15 days, during which the wearer will try to take his revenge, the character’s psyche can no longer remain and will depart forever from the Prime Material Plane; neither reincarnation nor resurrection is possible once this occurs."
+        },
+        {
+          "page": 82,
+          "text": "There is a 50% chance that the wearer will transfer his vengence to others than the creature responsible for its death, under the following conditions: 1) the others were with the primary subject when the wearer was killed, 2) the others aided the primary subject and were present when the primary subject was slain, and 3) the others slew the primary subject, frustrating the wearer’s desire for revenge. Otherwise, the wearer departs when his vengence is completed or his time runs out. X.P. value: -- x.p. G.P. value: 2,000 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:oracles-of-greyhawk": {
+      "sections": [
+        {
+          "page": 82,
+          "text": "Oracles of Greyhawk (M): Appearing to be crystal balls with slight tinges of color, these were created many years ago for the then-Lord Mayor. However, no one is sure how many oracles are still in the government’s possession, and how many have been lost or stolen.\n\nThe oracles can be asked one question per day, as if the magic-user was consulting a sage (see DMG.) There are seven known oracles:"
+        },
+        {
+          "page": 82,
+          "table": {
+            "rows": [
+              [
+                "red ‘",
+                "Horned Society"
+              ],
+              [
+                "orange",
+                "Wild Coast"
+              ],
+              [
+                "yellow",
+                "Kingdom of Furyondy"
+              ],
+              [
+                "green",
+                "Gnarley Forest"
+              ],
+              [
+                "blue",
+                "Shield Lands"
+              ],
+              [
+                "violet",
+                "City of Greyhawk"
+              ],
+              [
+                "brown",
+                "Cairn Hills"
+              ]
+            ],
+            "headers": [
+              "Color",
+              "Area of Knowledge"
+            ]
+          }
+        },
+        {
+          "page": 82,
+          "text": "Possible questions might include populations of humans and demi-humans, numbers and types of troops, types of mon-sters, and special knowledge categories (see DMg) listed under Humankind, Demi-humankind, Fauna, and Flora. Each question may be considered to be in the oracle’s major field unless the question pertains to a different geographi-cal area or to a field of study not listed above. Due to the alignment of the items’ creator, the chance of knowing an answer is also affected by the questioner’s alignment:"
+        },
+        {
+          "page": 82,
+          "table": {
+            "rows": [
+              [
+                "lawful",
+                "+ 10%"
+              ],
+              [
+                "chaotic",
+                "- 10%"
+              ],
+              [
+                "good",
+                "+ 10%"
+              ],
+              [
+                "evil",
+                "- 15%"
+              ],
+              [
+                "neutral",
+                "+25%"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 82,
+          "text": "These modifiers are cumulative. X.P. value: 2,000 x.p. G.P. value: 12,000 g.p. Paints of Blackmoor: This set of multicolored paints was enchanted when the city of Blackmoor was in full power. After the city and castle fell into ruin, the magic-user used the paints to insure his own survival in the hostile land.\n\nEach set has five applications of each color. Each color comes in a tiny jar held in a box of holding (as the smallest bag of holding). The paint is applied all over the body of the user and lasts for 24 hours. During this time its effects can only be taken away by a remove curse.\n\nRed: transforms the user into a 7th level fighter with an\n\nAC of 2, a two-handed sword + I , and 70 hit points.\n\nBlue: transforms the user into a 7th level cleric with an\n\nAC of 3, a footman’s mace +2, and 60 hit points. Spells should be selected immediately: 3-lst, 3-2nd, 2-3rd, 1-4th."
+        },
+        {
+          "page": 83,
+          "text": "Green: transforms the user into a 7th level ranger with an\n\nAC of 4, a longbow +3, and 55 hit points.\n\nBlack: transforms the user into a 7th level thief with an\n\nAC of 5, a dagger +2, and 32 hit points.\n\nWhite: transforms the user into a 7th level paladin with\n\nan AC of 1, a long sword +3, and 67 hit points.\n\nBrown: Transforms the user into a 7th level druid with an\n\nAC of 6, a quarter staff +2, and 44 hit points.\n\nUsing the paints twice in a 24 hour period results in instant death for the user. Upon return to normal the user regains ld12 lost hit points. For purposes of operating in the assumed class, all ability scores are treated as at least the minimum starting scores required for the class for the duration of the effect. A transformed character has all the memories of the original character but the have the powers of the new class. Failure to adhere strictly to the limits of the assumed class will break the magic and restore the original form. A transformed character is proficient in the new weapon magically acquired (which vanishes with the effect) and in any weapons they might have known before the transformation. (Note: X.P. value and g.p. value are per pot of color.) X.P. value: 300*** x.p. G.P. value: 2,500*** g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:prism-of-greyhawk": {
+      "sections": [
+        {
+          "page": 83,
+          "text": "Prism of Greyhawk @I): This crystal sorcerer’s tool was enchanted to enhance the prism’s ability to create dazzling colors. The prism can cast two spells, each once per day: color spray (as a 6th-level spell caster) and hypnoticpattern. Note that the prism must be used in the presence of direct sunlight. It cannot be used under moonlight, normal torch-light, or daylight on an overcast day. X.P. value: 1,000 x.p. G.P. value: 4,500 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:purple-gem-of-the-vesve-forest": {
+      "sections": [
+        {
+          "page": 83,
+          "text": "Purple Gem of the Vesve Forest (F): Set in a silver bracelet, this magical gemstone has occasionally been used by the elven wizards who created it. However, the King of Furyondy refuses to admit the gem’s existence because he prefers that elven warriors join his own infantry, not form troops outside his command.\n\nThe gem allows a sylvan or high elf to summon an elven army for a single declared purpose. The user can raise a number of elves equal to his or her age. This army takes a week to gather and can be kept together only as long as the stated goal is still in effect. In addition to the lesser mem-bers of the army, the summoner will gain seven aides: two magic-users, two clerics, and three rangers 1-3 levels lower than the user’s level. X.P. value: 3,000 x.p. G.P. value: 35,000 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:razor-claws": {
+      "sections": [
+        {
+          "page": 88,
+          "text": "Razor Claws of Chakyik +2 (F, TI: These were created by a magic-user loyal to the Tiger Lord of the northwest. Always appearing in pairs, each razor claw of the set con-\n\nsists of four curved daggers attached to a leather gauntlet. The weapon gives +2 “to hit” and ld6+2 damage, and requires no special proficiency for use. When both claws are used at once, the character has two attacks per round if his or her class level does not already allow it. X.P. value: 1,500 x.p. G.P. value: 7,500 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:ring-of-the-pomarj": {
+      "sections": [
+        {
+          "page": 73,
+          "text": "Ring of the Pomarj: This black ring was created by a wizard from the Wild Coast. Hating all inhabitants of the Pomarj, he used it to gather troops of goblins, ogres, or orcs. He then led these troops into battle against the humanoids of the Pomarj. The ring is considered a threat by many oth-er lands other as well.\n\nThe ring allows a character of evil alignment to gather a horde of goblins, ogres, or orcs (in much the same fashion as a barbarian horde is summoned). The wearer of the ring decides which race he wishes to gather, and can gather a number of creatures determined by his experience point total:"
+        },
+        {
+          "page": 73,
+          "table": {
+            "rows": [
+              [
+                "Goblin",
+                "X.P. divided by 750"
+              ],
+              [
+                "Ogre",
+                "X.P. divided by 4000"
+              ],
+              [
+                "Orc",
+                "X.P. divided by 1000"
+              ]
+            ],
+            "headers": [
+              "Race",
+              "Horde Size"
+            ]
+          }
+        },
+        {
+          "page": 73,
+          "text": "The horde can be raised only on the Wild Coast, and must be raised for a specific, short-term purpose. For example, the horde might be gathered to attack a rival tribe, to raid the County of Ulek, or to destroy elves in Celene. It takes the horde at least a week to assemble and, whatever its purpose, the horde will remain together for a maximum number of weeks equal to half of the ring wielder’s level. Deviation from the stated purpose may cause the horde to disband sooner, at the DMs option. Disbanded humanoids will return to the Wild Coast by the quickest and safest route. Note that the ring does not charm, beguile, or other-wise compel obedience, and that a ring wielder whose humanoids disband will not receive a warm welcome the next time he returns to them. The ring can be used but thrice in one year. X.P. value: 4,000 x.p. G.P. value: 20,000 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:robe-of-veluna": {
+      "sections": [
+        {
+          "page": 83,
+          "text": "Robe of Veluna: Enchanted by a wizard who enjoyed the luxuries of wealth, this purple garment gives its wearer the physical appearance of nobility: well-groomed hair, clean skin, and rich, colorful clothes of silk and fine wool. The character’s charisma rises by 2 points (to racial maxi-mum), and he or she will tend to be treated with respect by members of a civilized society (i.e. a +15% reaction by NPCs below Upper Middle Class). However, etiquette and social graces are left to the character’s intelligence, cha-risma, and training."
+        },
+        {
+          "page": 83,
+          "text": "In trading with others the robe gives its wearer a 20% chance to make a more favorable deal. X.P. value: 2,000 x.p. G.P. value: 10,000 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:rod-of-welkwood": {
+      "sections": [
+        {
+          "page": 74,
+          "text": "Rod of Welkwood (C): Fashioned from an oaken branch, this item was created by druids serving the woodsmen who inhabit this majestic forest. As they enchanted the branch, they instilled in it their awe and respect for the great trees and vegetation that set this woodland apart.\n\nThe rod can be used as a shillelagh (magical weapon, + 1 “to hit,” damage 2-8 versus S and M or 2-5 vs L). If charges are expended, the following effects can be created as if by an 8th level druid\n\nentangle 1 plant growth 2 wall of thorns 3 This rod has up to 25 charges and can be recharged. X.P. value: 5,000 x.p. G.P. value: 25,000 g.p.\n\nSkull-Staff of Hepmonaland (C, M): This is a 7‘ long pole that is topped with a skull with a wild mane of white hair and sharp, demonic features. The shaman who uses the staff claims that it is the skull of an ancient demon, though many suspect that it belonged to an evil wizard who died in the hands of head-hunters in Hepmonaland. The skull can magically cause fear in any creature gazing upon the skull when this power is invoked.\n\nIts secondary powers, which require no charges, are a personal protection from evil effect that surrounds the wielder, and displacement, as a cloak of displacement (a + 2 bonus to armor class and saving throws, and the first attack misses) against creatures from the lower planes. The rod has up to 25 charges and cannot be recharged. X.P. value: 5,000 x.p. G.P. value: 20,000 g.p.\n\nStaff of Gnatmarsh (C, M): Enchanted by a shaman of the tribesmen in Gnatmarsh, this staff has the following spell-like functions:\n\n1. Death ray against a single insect or insectoid monster, fatal unless a saving throw versus death ray is suc-cessful (1 charge).\n\n2. Animate dead insect or fallen insect life in a 10’ area (2 charges).\n\n3. Summon ld4 +2 friendly thri-kreen (or insects decid-ed by the DM) to fight for the summoner for 8 hours or until until slain (at which time they disappear, 3 charges). The staff can be recharged. X.P. value: 4,000 x.p. G.P. value: 20,000 g.p.\n\nStaff of Hornwood (M): This wooden staff was enchanted by a wizard who wanted to make his travels in the wilder-ness less dangerous. When the command word is spoken, the staff creates an area of antipathy in a 20’ radius that will be avoided by normal animals (including giant varia-tions) unless attacked by the staff holder or his party. Ani-mals with higher than animal intelligence can enter the\n\nI\n\nwarded area if a successful saving throw versus rod, staff or wand is made.\n\nEnchanted creatures of the forest will be irritated by the operation of the staff; 75% of the time these will leave the area in disgust, and the other 25% of the time they will take steps to drive away the staff holder."
+        },
+        {
+          "page": 75,
+          "text": "The staff can also be used as a melee weapon, in which case the antipathy effect will cause any animal struck to flee the encounter, subject to any applicable saving throw.\n\nEach such hit drains a charge from the staff.\n\nNote that with sufficient time and effort, animals can be trained to withstand the effects of this staff. The staff can be recharged. X.P. value: 4,000 x.p. G.P. value: 15,000 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:scant-wand-of-storms": {
+      "sections": [
+        {
+          "page": 75,
+          "text": "Scant Wand of Storms (M): This wand was created in the capital city of Onnwal, and has been used against raiding warships from the South Province. Its creator was undoubtedly influenced by observing the furious weather in the Sea of Gearnat.\n\nThe wand is usable only outdoors and creates various weather effects with the expenditure of charges:\n\nwall of fog precipitation gust of wind\n\ncloudburst chain lightning influence weather\n\nChain lightning is similar to the magic-user’s spell, but with a range of 70 yards. The bolt strikes the first object targeted for 6d6 of damage (half damage if a saving throw versus wands is successful), arcs randomly to another object within range for 5d6 of damage, then to another for 4d6, etc. The bolt continues arcing to from each object struck, ending when a sixth object has been struck for 1 die of damage.\n\nInfluence weather is similar to the spell control weather, but can be used only to increase cloudiness, rain/snowfall,\n\nand/or wind velocity."
+        },
+        {
+          "page": 75,
+          "text": "Each time the wand is used, the general weather condi-tions over a broad area can become unexpectedly severe. The chance for and type of severe weather depends on the original effect that the caster has attempted to summon:\n\nChance for\n\nEffect Severe Typeof Charges Attempted Weather Weather Drained"
+        },
+        {
+          "page": 75,
+          "table": {
+            "rows": [
+              [
+                "wall of fog",
+                "10%",
+                "Thick, persistent fog",
+                "3"
+              ],
+              [
+                "precipitation",
+                "10%",
+                "Rain or snow squall",
+                "3"
+              ],
+              [
+                "gust of wind",
+                "20%",
+                "Gale or tornado",
+                "4"
+              ],
+              [
+                "cloudburst",
+                "20%",
+                "Hailstorm or severe",
+                ""
+              ],
+              [
+                "",
+                "",
+                "snow",
+                "4"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 75,
+          "text": "chain\n\nlightning 30% Lightning storm 5\n\ninfluence\n\nweather 30% Heavy rain or blizzard 5 The charges drained for severe weather are immediately lost from the wand if the severe weather occurs. The wand can, be recharged. X.P. value: 6,000 x.p. G.P. value: 40,000 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:scarf-of-the-dry-steppes": {
+      "sections": [
+        {
+          "page": 83,
+          "text": "Scarf of the Dry Steppes This brown garment was enchanted by an evil wizard who used it against the der-vishes of the Dry Steppes. Though the dervishes eventu-ally caught and imprisoned the magic-user, they never found the item, and so it disappeared into the wasteland, possibly into the hands of the nomads or tribesmen who fre-quent the land.\n\nOnce per week the scarf allows a magic-user to summon ld4 invisible stalkers. The summoner must save versus spell to control the creatures, at - 5 if good-aligned and at\n\n+ 2 if evil-aligned. If the saving throw fails, then the stalk-ers will attack if the summoner is good; otherwise they will depart. If the saving throw is successful, the magic-user can command a service that can be carried out within 200 miles. X.P. value: 2,000 x.p. G.P. value: 12,500 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:sceptre-of-the-forgotten-city": {
+      "sections": [
+        {
+          "page": 83,
+          "text": "Sceptre of the Forgotten City: A relic of a lost civiliza-tion, this wand-like sceptre is a 2‘ long shaft of silver with a large red gem at the tip. It was used by some of the original lords of the Suel Imperium, and when that kingdom was burned into the Sea of Dust, the wand was lost. A recent expedition from Yeomanry rediscovered the wand, and those explorers claimed that it came from the Forgotten City itself. Whether or not that claim is true, the sceptre certainly contains some of the greatness that built the lost empire, and much of the madness that destroyed it.\n\nWhen the command word is spoken, the holder of the sceptre receives a bonus of two wisdom points and four cha-risma points (to racial maximums) for 4 + ld6 days. He must then make a successful saving throw versus spell or become confused until a remove curse is received; this will also remove the beneficial effects of the sceptre.\n\nThe sceptre has 5-11 charges (2d4 +3). Each use costs one charge, and the sceptre cannot be recharged. A character who attempts to use the sceptre more than once per week must save versus spell or lose four intelligence points per-manently, and then must make a successful system shock survival check or die, X.P. value: 1,000 x.p. G.P. value: 5,500 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:silver-crown-of-veluna": {
+      "sections": [
+        {
+          "page": 83,
+          "text": "Silver Crown of Veluna: Encrusted with small green gems, this item recently appeared among the ruling clerics of Veluna. The Canon himself has often worn it, though he may sometimes loan it to trusted agents of Veluna when they embark on important, holy missions.\n\nThe crown radiates protection from evil when worn by a lawful character. A lawful good or neutral good character receives +4 wisdom (to racial maximum) while the crown is worn. A lawful evil character who wears the crown tem-porarily has a -4 wisdom penalty, while a neutral evil character has a - 2 penalty. A chaotic evil character cannot use the crown at all. X.P. value: 2,000 x.p. G.P. value: 22,500 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:star-of-celene": {
+      "sections": [
+        {
+          "page": 84,
+          "text": "Star of Celene: Set on a silver necklace, this golden medallion was given as a gift to a halfling thief who per-formed great services for high elves in Celene. The item was intended for use by the halfling and his family and friends, though no one knows who has it now.\n\nThe star gives a good-aligned wearer a +20% reaction bonus from NPC elves. This bonus is halved for elves above 4th level, and negated for elves above 8th level. The star causes an evil-aligned wearer 1 point of electrical damage per touch and will not function. X.P. value: 500 x.p. G.P. value: 2,000 g.p.\n\nStorm Rider of the Gearnat Sea: This large merchant ship is enchanted to withstand the violent storms and huge waves of the Sea of Gearnat in spring and autumn. Many merchants gathered their wealth to pay the wizard who enchanted it. A bloody fight erupted afterwards when the deed of ownership mysteriously disappeared. Now the Storm Rider is an item for anyone strong enough to take it and crafty enough to keep it. The vessel ignores the effects of storms sailing as if in a brisk breeze at all times. Waves flatten out when the keel touches them and the effects of rain or snow do not touch any part of the ship. X.P. value: 5,000 x.p. G.P. value: 50,000 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:sword-of-the-wild-coast-3": {
+      "sections": [
+        {
+          "page": 88,
+          "text": "Sword of the Wild Coast +3: This cursed two-handed sword was enchanted by a bitter magic-user to expose the “true inner personalities that all warriors possess”.\n\nThis weapon causes its owner to save versus-spell or become neutral evil and a lover of battle. Modifiers to the\n\nsaving throw depend on the victim’s class:"
+        },
+        {
+          "page": 88,
+          "table": {
+            "rows": [
+              [
+                "paladin",
+                "+6"
+              ],
+              [
+                "ranger",
+                "+3"
+              ],
+              [
+                "fighter or thief",
+                "-3"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 88,
+          "text": "If the saving throw is failed, the wielder will always be looking for a fight and always fighting to the death. If he sees a fight or a drawn weapon, he seldom resists the urge to enter battle. Even the threat of combat causes him to make a wisdom check or immediately attack. The charac-ter can be released only by a remove curse spell. If a charac-ter dies while under this curse, his psyche travels to the outer plane of Acheron, never to return.\n\nAny character can attempt to wield this weapon, but one who is not neutral evil does not receive its magical bonuses. Also, a good-aligned character takes 1-4 points of\n\nelectrical damage per use of it. X.P. value: -- x.p. G.P. value: 1,000 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:tapestry-of-ekbir": {
+      "sections": [
+        {
+          "page": 84,
+          "text": "Tapestry of Ekbir: This 10’ X 15’ woven tapestry displays a scene of a dark river in a bleak, rocky landscape. The tap-estry was intended to be a gate from Ekbir to the lower planes for disposal of its worst criminals. It is rumored, however, that the tapestry actually opens into a previously undiscovered plane and not one of the lower planes, although the landscape is bleak enough.\n\nThe command word causes a branch of the river to enter the Prime Material Plane. The water rushes out from the tapestry and forms a 10’ wide, 5’ deep river. It flows for 50‘ before vanishing back into the plane that it normally occu-pies. The river exists in the Prime Material Plane for 3 turns, and can only be summoned once per month. The water is brackish and evil-smelling, and the current is\n\nswift and strong.\n\nA character who enters the river must make a strength check or be swept along with the water. This check must be made every five rounds, or once per 10’ of the river traveled by swimming, whichever comes first. A character who fails the check in the last 10’ of the river is carried through the gate into the land beyond and cannot return back through the gate. X.P. value: 1,250 x.p. G.P. value: 12,500 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:tiger-cloak-of-chakyik": {
+      "sections": [
+        {
+          "page": 84,
+          "text": "Tiger Cloak of Chakyik (C, F, T): Fashioned from the complete hide of an adult tiger, this cloak includes a tiger-head cap, skin, and claws dangling at the sides. It was the favorite magical item of the Tiger Lord and the lesser khans, until it disappeared.\n\nThe cloak gives the wearer a + 20% reaction from Tiger Nomads, but a -50% reaction from Wolf Nomads and tribes of the Burneal Forest. In melee, the wearer of the cloak enters a berserk rage and gains a +3 strength ( + 50% for fighters with 18 strength) to racial maximums, but loses any dexterity bonus to his armor class. Ifhe or she wishes to cease fighting while live enemies are in sight, the character must save versus spell or continue to attack. X.P. value: 1,500 x.p. G.P. value: 12,500 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:timeglass-of-the-mage": {
+      "sections": [
+        {
+          "page": 84,
+          "text": "Timeglass of the Mage (M): Appearing to be a 1’ tall hour glass, this magical item made its sudden appearance in the hands of an adventurer who had forced his way into the Valley of the Mage. He returned with only the timeglass and the scars of many dangerous encounters. Since then, the timeglass has been sought by many spell-casters because of its reputed powers, which are rumored to be as follows:\n\nVanish time. Time itself will bypass a 30’ cubic area for 1 hour per 1 charge expended. Subjective time does not pass for those within the area, and they simply appear to vanish for the intervening time. They reappear at the end of the duration set by the number of charges expended.\n\nAgeless casting. If the timeglass is held while casting a spell that would normally age the caster (such as gate or wish), the spell will instead drain 1 charge from the timeglass for each year the caster would have aged.\n\nRestore youth. Youth can be restored to the the wielder or any creature of his choice upon command. The proc-ess drains 1 charge from the timeglass and one level from the wielder, and will restore 2 years of youth to the subject creature. The level given up cannot be restored, (doing so will cancel the time reversal); the level must be earned anew.\n\nSecondary power. Once per 24 hour period, the owner can invert the timeglass and command one of the follow-ing spell effects to‘occur: time stop, haste, slow, or part water. Each use ages the wielder 1 year, except timestop, which ages the wielder 2 years.\n\nThe timeglass has up 25 charges and is not rechargeable. When the last charge is expended, it shatters into useless fragments. Note: It is rumored that this device is of extra-planar origin and cannot be constructed on the Prime Material Plane. X.l? value: 5,000 x.p. G.P. value: 50,000 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:trident-of-the-oljatt-sea-2": {
+      "sections": [
+        {
+          "page": 88,
+          "text": "Trident of the Oljatt Sea +2: Rumored to be a weapon of sahuagin fighters, this weapon gives a bonus of + 2 “to hit” and damage. Once per turn, it can fire a jet of steam in an area 60’ long, 20’ high, and 20’ wide. The steam inflicts 6-36 points of damage (6d6), half if a successful saving throw versus spell is made. When fired under water, the steam travels only half the distance, and causes half dam-age (a saving throw for one-quarter damage is applicable). X.P. value: 1,500 x.p. G.P. value: 12,000 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:turbans-of-tusmit": {
+      "sections": [
+        {
+          "page": 84,
+          "text": "Turbans of Tusmit (C, M): These colorful garments have been used for many purposes in Tusmit. Some of these tur-bans have led their owners to great wealth and fame, while others have caused their owners horrible suffering.\n\nEach turban can summon one of the geniekind each week. The genie’s reaction and the course of the action is decided in play. There are five turbans, each of a different color:\n\nBrown Turban of Jann Summoning (500 X.P.; 2,000 g.p.) Grey Turban of Djinni Summoning (1,000 X.P.; 3,000 g.p.) Black Turban ofDao Summoning (1,000 X.P.; 2,000 g.p.) Red Turban of Efreeti Summoning (1,000 X.P.; 2,500 x.p.1\n\nWhite Turban of Marid Summoning((1,500 X.P.; 3,000 g.p.)\n\nThe summoned genie must obey the first order of the tur-ban wearer. From then on there is a 5% cumulative chance per additional order (over the life of the turban) that the summoned genie may ignore the order and instead attack the summoner. There is no way to tell how many times each turban has been used. Ifthe genie associated with the turban is killed, the turban is useless."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:wand-of-highfolk": {
+      "sections": [
+        {
+          "page": 76,
+          "text": "Wand of Highfolk (C, M): A favorite weapon of high elves in the northwest, this wand causes dissension between humans, demi-humans, or humanoids of evil alignment in a 30’ X 30’ area. Any of these creatures that fail a saving throw versus wands will become unusually factious and quarrelsome, convinced that their allies are in fact danger-ous enemies. This may lead to open fighting: those affect-ed by the wand must make a saving throw versus spell at each significant provocation to avoid coming to blows.\n\nIf the DM desires, attacks by common enemies or strong leadership may improve the saving throws, while mali-cious insults or actual blows may worsen them. The effect of the wand lasts a maximum of ld6 turns, less if one fac-tion has been slain. X.P. value: 4,000 x.p. G.P. value: 18,000 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:war-staff-of-nyrond": {
+      "sections": [
+        {
+          "page": 75,
+          "text": "War Staff of Nyrond (M) Just after Nyrondal troops will-ingly withdrew from the Theocracy of the Pale and the County of Urnst, a Nyrondal wizard created this staff because he feared that other lands might see this as a sign of weakness and attack the Kingdom of Nyrond. Though such attacks never occurred, the staffwas useful to certain powerful magic-users guarding the borders of Nyrond.\n\nPossession of this wooden staff allows a magic-user of at least 11th level to attract personal followers as a fighter of name level. A magic-user can use the staff only once per year, and it must remain in the spellcaster’s possession for a full month after the followers have gathered, or the troops will disband and desert. Once the month has passed, the troops will be personally loyal to the spellcaster for one year, barring exceptional conditions or poor treatment. Note that this in no way affects the hiring of men-at-arms in the normal fashion. X.P. value: 5,000 x.p. G.P. value: 30,000 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:warlord-blade-of-the-shield": {
+      "sections": [
+        {
+          "page": 88,
+          "text": "Warlord Blade of the Shield Lands (F): This magical broadsword +2 increases its possessor’s leadership ability in combat. Thus, a Commander’s charisma is considered to be 18, giving a + 2 morale modifier to troops under his com-mand. The sword also doubles his or her command radius and gives his or her troops a +2 discipline modifier. X.P. value: 1,600 x.p. G.P. value: 8,000 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    },
+    "published-magic:extra:adnd1-greyhawk-adventures:yatil-wand-of-zooming": {
+      "sections": [
+        {
+          "page": 76,
+          "text": "Yatil Wand of Zooming: This item was created by moun-taineers of the Yatils to ease their travels among the jagged slopes and ledges. However, the wand has since become a device of mischief, and the cause of many-deaths.\n\nThe wand can affect one object or creature at a time, “zooming” up to 2000 g.p. weight (200 pounds) per charge expended, to a maximum weight of 600 pounds. Zooming movement is in a straight line, and any creature moved in this fashion is responsible for its own landing. The maxi-mum distance is loo’, though a shorter distance can be specified by the wand’s user. An unwilling creature can save versus wand to avoid the effect.\n\nAn object or creature can be hurled horizontally through the air and accelerated as if falling vertically if twice the normal number of charges are expended. A creature that hits an obstacle takes ld6 points of damage for every 10’ traveled; items save versus fall. A 30-foot “zoom”, for example, inflicts a total of 3d6 points of damage upon a character striking a solid surface. Note that a creature hurled over the edge of a cliff takes no damage from the “zoom”, but does suffer normal falling damage.\n\nIf insufficient charges are expended, the results will be correspondingly slight. X.P. value: 3,500 x.p. G.P. value: 17,500 g.p."
+        }
+      ],
+      "incomplete": false,
+      "book": "Greyhawk Adventures",
+      "edition": "1e",
+      "printing": "1988"
+    }
+  }
+}

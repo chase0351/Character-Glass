@@ -1,0 +1,68 @@
+{
+  "bookId": "adnd2-the-rod-of-seven-parts",
+  "entries": {
+    "published-magic:extra:adnd2-the-rod-of-seven-parts:ointment-of-protection-from-fungi": {
+      "sections": [
+        {
+          "page": 13,
+          "text": "Ointment of Protection from Fungi: This ointment is an original creation of the drow alchemist Istovahn (see Book I, page 58). Usually kept in sealed jars, this liquid is to be applied externally. The application makes its user invulnerable to most fungi, including the special attacks of violet fungi and phycomids. A creature coated in the ointment is also protected from the rhizomes of gas spores.\n\nXP Value: 1,000 GP Value: 5,000"
+        }
+      ],
+      "incomplete": false,
+      "book": "The Rod of Seven Parts, Book III: Adventures",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-magic:extra:adnd2-the-rod-of-seven-parts:vaati-blade": {
+      "sections": [
+        {
+          "page": 13,
+          "text": "Vaati Blade: During the war against chaos, the vaati equipped their greatest heroes with enchanted blades that functioned as +4 weapons on the Prime Material Plane and +3 weapons anywhere else in the multiverse.\n\nSince the war, most of the blades have been lost or destroyed, but a few remain. All vaati blades are Law-ful Neutral. A vaati blade with an Intelligence score has a special purpose to defeat chaos and grants its wielder a +2 bonus to all saving throws against attacks launched by chaotic creatures and reduces the damage from such attacks by -2 hit points per die (minimum one point per die)."
+        },
+        {
+          "page": 13,
+          "table": {
+            "rows": [
+              [
+                "XP Value: 2,000",
+                "GP Value: 10,000"
+              ],
+              [
+                "Special: 3,000",
+                "15,000"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "The Rod of Seven Parts, Book III: Adventures",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-magic:extra:adnd2-the-rod-of-seven-parts:wand-of-vapors": {
+      "sections": [
+        {
+          "page": 13,
+          "text": "Wand of Vapors: These devices are typically fash-ioned from materials such as ivory, alabaster, or smoky quartz. Only wizards can use the wand. The wand can create the following wizard spell effects:\n\n• Wall of fog: The effect fills eight 10-foot cubes. The range is 30 yards and the duration is 2d4+6 rounds. The effect drains one charge and works just like the lst-level spell.\n\n• Stinking cloud: The effect fills a 20-foot cube up to 30 yards away. It lasts 6 rounds. The effect drains two charges and works just like the 2nd-level spell.\n\n• Cloudkill: The effect creates a cloud of deadly vapor 40 feet long, 20 feet high, and 20 feet wide up to 10 yapis away. It lasts 6 rounds, drains 3 charges, and works just like the 5th level spell.\n\nXP Value: 4,500 GP Value: 25,000"
+        }
+      ],
+      "incomplete": false,
+      "book": "The Rod of Seven Parts, Book III: Adventures",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-magic:extra:adnd2-the-rod-of-seven-parts:wind-chariot": {
+      "sections": [
+        {
+          "page": 13,
+          "text": "Wind Chariot: The vaati created these powerful conveyances for rapid transport; they are virtually unknown outside the Vale of Aaqa. When deacti-vated, a wind chariot looks like a flat silver disc one foot across and 2 inches thick. When a character steps on the disc and speaks the proper command word, the disc transforms into a white cloud about 8 feet across. When a second command word is spoken, the cloud spins, forming a whirlwind 40 feet high. The user and up to 10 man-sized companions can ride the whirlwind.\n\nThe whirlwind moves at a minimum speed of 9, but its top speed is 36 (maneuverability B); the user chooses the exact movement rate. The whirlwind causes no damage, but it negates all wind and gas effects, magical or natural, within 30 feet of the user. The character and his passengers can pass through gale force winds, cloudkill spells, or the winds of Pan-demonium without ill effects. Creatures from the Ele-mental Plane of Air can enter the radius only with the user's permission, and cannot attack the user or his companions unless they attack first.\n\nThe user can take no other actions while controlling the chariot, but a successful attack on him does not affect the chariot.\n\nA third command word allows the user to instrui the chariot to travel alone to any destination name or to wait at a specified location within 300 yards o: the caster and come when called for. The chariot assumes its cloud form when waiting. The chariot immune to all attacks while in cloud or whirlwind form. In disc form, it makes item saving throws as metal, with a +4 bonus.\n\nFive percent of all wind chariots can create an Ottiluke's resilient sphere effect around the user and his passengers. The sphere's diameter can be from 5 to 15 feet at the user's option.\n\nXP Value: — GP Value: 100,000+"
+        }
+      ],
+      "incomplete": false,
+      "book": "The Rod of Seven Parts, Book III: Adventures",
+      "edition": "2e",
+      "printing": "1996"
+    }
+  }
+}

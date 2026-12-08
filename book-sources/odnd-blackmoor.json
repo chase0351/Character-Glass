@@ -1,0 +1,161 @@
+{
+  "bookId": "odnd-blackmoor",
+  "entries": {
+    "published-magic:od-d:supplement-ii-blackmoor:0": {
+      "sections": [
+        {
+          "page": 24,
+          "text": "RING OF FREEDOM: Allows one to move as if they were in air and allows you to inflict normal\n(surface) damage on opponent.",
+          "title": "RING OF FREEDOM"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement II: Blackmoor",
+      "edition": "OD&D",
+      "printing": "9th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-ii-blackmoor:1": {
+      "sections": [
+        {
+          "page": 24,
+          "text": "RING OF MOVEMENT: Same affects as ring of flying but instead of Air it works for swimming\nin water.",
+          "title": "RING OF MOVEMENT"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement II: Blackmoor",
+      "edition": "OD&D",
+      "printing": "9th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-ii-blackmoor:2": {
+      "sections": [
+        {
+          "page": 24,
+          "text": "CLEARWATER POTION: Removes all salt from water in a 10' globe around the point of\nrelease.",
+          "title": "CLEARWATER POTION"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement II: Blackmoor",
+      "edition": "OD&D",
+      "printing": "9th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-ii-blackmoor:3": {
+      "sections": [
+        {
+          "page": 24,
+          "text": "MANTA RAY CLOAK: Moves one at the same speed as a manta ray, enables one to breath\nwater and also fights as a manta ray when released to do so.",
+          "title": "MANTA RAY CLOAK"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement II: Blackmoor",
+      "edition": "OD&D",
+      "printing": "9th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-ii-blackmoor:4": {
+      "sections": [
+        {
+          "page": 24,
+          "text": "NECKLACE OF WATER BREATHING: Allows one to breath water for 2½ days (then requires\na ½ day rest after the 2½ days constant use).",
+          "title": "NECKLACE OF WATER BREATHING"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement II: Blackmoor",
+      "edition": "OD&D",
+      "printing": "9th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-ii-blackmoor:5": {
+      "sections": [
+        {
+          "page": 24,
+          "text": "TRIDENT OF FISH CONTROL: Will allow the wielder to control any non-air breathing swimming creature (except P.M.O.W.)",
+          "title": "TRIDENT OF FISH CONTROL"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement II: Blackmoor",
+      "edition": "OD&D",
+      "printing": "9th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-ii-blackmoor:6": {
+      "sections": [
+        {
+          "page": 24,
+          "text": "NET OF SNAREING: Will automatically snare any swimming target, up to a range of 50' towards which it is thrown.",
+          "title": "NET OF SNAREING"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement II: Blackmoor",
+      "edition": "OD&D",
+      "printing": "9th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-ii-blackmoor:7": {
+      "sections": [
+        {
+          "page": 24,
+          "text": "BLACK PEARLS: Treat as magic amulet good for one additional spell, which the magic user\ncould normally perform.",
+          "title": "BLACK PEARLS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement II: Blackmoor",
+      "edition": "OD&D",
+      "printing": "9th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-ii-blackmoor:8": {
+      "sections": [
+        {
+          "page": 24,
+          "text": "GOLD PEARL: As black pearl but for Clerics.",
+          "title": "GOLD PEARL"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement II: Blackmoor",
+      "edition": "OD&D",
+      "printing": "9th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-ii-blackmoor:9": {
+      "sections": [
+        {
+          "page": 24,
+          "text": "RED PEARL: Allows Fighters to heal up to ten hit points a day when held to wound.",
+          "title": "RED PEARL"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement II: Blackmoor",
+      "edition": "OD&D",
+      "printing": "9th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-ii-blackmoor:10": {
+      "sections": [
+        {
+          "page": 24,
+          "text": "HELM OF UNDERWATER VISION: Allows the wearer to see 180\" in any water not blocked\nby rocks or plants, etc.",
+          "title": "HELM OF UNDERWATER VISION"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement II: Blackmoor",
+      "edition": "OD&D",
+      "printing": "9th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-ii-blackmoor:11": {
+      "sections": [
+        {
+          "page": 44,
+          "text": "These fifth level magic-users each wear a Ring of Killer Frog Control, worth 1,200 gold pieces each."
+        }
+      ],
+      "incomplete": true,
+      "sourceNote": "Blackmoor mentions the ring on page 44 and gives its value. It has no standalone description in this book.",
+      "book": "Supplement II: Blackmoor",
+      "edition": "OD&D",
+      "printing": "9th printing, November 1979"
+    }
+  }
+}

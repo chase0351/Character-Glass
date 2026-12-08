@@ -1,0 +1,1886 @@
+{
+  "bookId": "adnd1-magister-spells",
+  "entries": {
+    "published-spell:adnd1-magister-spells:cleric-4-censure": {
+      "sections": [
+        {
+          "page": 4,
+          "text": "Censure"
+        },
+        {
+          "page": 4,
+          "text": "(Conjuration/Summoning) Level: 4 Components: V,S,M Range: Touch Casting Time: 4 segments Duration: 66 turns/level Saving Throw: Neg. Area of Effect: One Creature Explanation/Description: To enact this spell, the cleric must touch a target creature with his or her holy symbol (the material component of the spell, which is not consumed in the casting). If a successful hit roll indicates that the cleric has done so, the cleric then by word and gesture “casts out” the target of the spell. That target creature is allowed a save vs. spell, and if this fails, the creature is marked by the spell. The mark is visible only to the casting cleric and others of the same faith. Other cler-ics of the same alignment who worship other deities instinctively react with fear, hatred, and aversion to a censured creature, and do not trust nor willingly aid it.\n\nThose faithful to the same deity able to see the mark will refuse to aid or even approach the creature, and will ignore it if it attempts to deal with them, or drive it away if it tries to enter a building, home, or even a territory controlled by one who can see the mark. The mark is invisible to the one bearing it, who may not even know of its existence if it was bestowed in a bat-tle or while the victim was asleep or unconscious, and shines clearly through clothing or disguises.\n\nWorshippers can thus readily spy upon and follow those marked as ene-mies, even in crowds or busy city streets. It will be revealed to others by a detect magic, and can readily be removed by a dispel magic. Clerics are warned that misuse of such a spell will bring about divine disfavor."
+        },
+        {
+          "page": 28,
+          "title": "The Spells of the Forgotten Realms",
+          "table": {
+            "headers": [
+              "Level",
+              "Spell Name",
+              "School",
+              "Book"
+            ],
+            "rows": [
+              [
+                "4",
+                "Censure",
+                "(Conjuration/Summoning)",
+                "BOB"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": true,
+      "sourceNote": "The description specifies a cleric caster. The printed spell table omits the cleric marker.",
+      "book": "FR4 The Magister",
+      "edition": "1e",
+      "printing": "1987"
+    },
+    "published-spell:adnd1-magister-spells:magic-user-4-beltyrn-s-burning-blood": {
+      "sections": [
+        {
+          "page": 4,
+          "text": "Beltyrn’s Burning Blood"
+        },
+        {
+          "page": 4,
+          "text": "(Necromantic)"
+        },
+        {
+          "page": 4,
+          "table": {
+            "rows": [
+              [
+                "Level: 4",
+                "Components: V,S,M"
+              ],
+              [
+                "Range: 1\"/level",
+                "Saving Throw: Neg."
+              ]
+            ]
+          }
+        },
+        {
+          "page": 4,
+          "text": "Casting Time: 4 segments Duration: 3 rounds Area of Effect: One creature\n\nExplanation/Description: By means of this spell, a magic-user can cause any creature who is presently bearing open, bleeding wounds (i.e. one who has been damaged by edged weapons recently and those wounds have not yet been dressed or healed) to suffer 3-12 hit points worth of additional damage per round, by causing a subtle, tempo-rary change in the victim’s blood which causes it to be corrosive to adjacent tis-sue.\n\nObviously, the creature must have blood to be affected (elementals, undead, and many non-Prime Material Plane creatures are immune—as are all creatures immune or even resistant to corrosive or fiery damage), and the material components of the spell are the presence of exposed blood in the victim and a pinch of saltpeter. The spell causes no damage if the target’s saving throws (versus spell, and all at\n\n-3) are successful; for each of the 3 rounds of the spell (during which the caster need not continue concentra-tion, but may turn to casting other spells or undertaking other activities) the target must save. In any round in which the target saves, no damage is inflicted by the spell but such a result has no influence on the saving throws of any remaining rounds; a successful saving throw never means the spell is unable to ever affect the target. No hit roll is required for this spell, and the target need not even be visible to the caster, but the target must be within range of and known to the caster, and cannot be astral or ethereal, to be affected. The caster must visualize the target (or the target’s location) during casting.\n\nTargets who have altered their shape or entered other objects (such as a tree, or stone) are still vulnerable to this spell."
+        },
+        {
+          "page": 5,
+          "text": "Creatures who have powers of regenera-tion may only be vulnerable to this spell for a single round, or two rounds."
+        },
+        {
+          "page": 28,
+          "title": "The Spells of the Forgotten Realms",
+          "table": {
+            "headers": [
+              "Level",
+              "Spell Name",
+              "School",
+              "Book"
+            ],
+            "rows": [
+              [
+                "4",
+                "Beltyn’s Burning Blood",
+                "(Necromantic)",
+                "BOB"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "FR4 The Magister",
+      "edition": "1e",
+      "printing": "1987"
+    },
+    "published-spell:adnd1-magister-spells:magic-user-5-hold-vapor": {
+      "sections": [
+        {
+          "page": 5,
+          "text": "Hold Vapor"
+        },
+        {
+          "page": 5,
+          "text": "(Conjuration/Summoning) Level: 5 Components: V,S,M Range: 1\"/level Casting Time: 5 segments Duration: Special Saving Throw: Special Area of Effect: 2\" radius globe +1\" radius/level Explanation/Description: This spell allows a magic-user to halt or prevent the movement of any visible cloud(s) or vapor in a given area distinct from the air around, such as a breath weapon, pyrotechnics, fog cloud, cloudkill, or incendiary cloud. Such enforced immo-bility may be continued for as long as the caster continues to chant and con-centrate on holding the vapor. If such a hold is ever lost (through the caster being silenced for an entire round—the chant can be interrupted for short periods—or rendered unconscious, or ceasing concentration to cast another spell) it can never be regained except by use of another spell: the hold is broken and the magic expires. The hold pre-vents the gas cloud(s) from altering shape, breaking up, or moving about in any way. Oxygen (i.e. the “air”) may pass freely through and about such vapor, dissipating it if its formative mag-ic expires, and allowing, for example, a flammable vapor to burn or explode if it is held by a hold vapor and attacked with fire.\n\nThe hold is absolute, even in the face of natural gales or magical gusts of\n\nwind (unless these affect the chanting magic-user, not the vapor, enough to break the hold, as described above). If"
+        },
+        {
+          "page": 5,
+          "text": "the gaseous form is that of an intelligent creature who is normally in control of personal movement, such as a wind\n\nwalking cleric or a vampire in gaseous form, the affected creature receives saving throws as follows: the hold is absolute in the first round of its exist-ence, a saving throw versus spell at -6 is allowed on the second round, at -5 on the third, at -4 on the fourth, and so on, up to a maximum of +6 on the 14th round and any rounds thereafter. If such a saving throw is successful, the spell ends instantly, and the creature is free to move. Until the spell is so bro-ken, a gaseous-form creature cannot move, nor can it change to a non-gaseous form even if it normally has the ability to do so. Note that spectral, ethe-real, and insubstantial forms (such as those of many undead) that are not gas-eous cannot be affected by this spell. This spell cannot be used to push or direct a vapor, or control it in any way, but only to halt and hold it.\n\nThe material component of this spell is a balloon or bladder into which the caster blows."
+        },
+        {
+          "page": 29,
+          "title": "The Spells of the Forgotten Realms",
+          "table": {
+            "headers": [
+              "Level",
+              "Spell Name",
+              "School",
+              "Book"
+            ],
+            "rows": [
+              [
+                "5",
+                "Hold Vapor",
+                "(Conjuration/Summoning)",
+                "BOB"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "FR4 The Magister",
+      "edition": "1e",
+      "printing": "1987"
+    },
+    "published-spell:adnd1-magister-spells:magic-user-6-shaeroon-s-scimitar": {
+      "sections": [
+        {
+          "page": 5,
+          "text": "Shaeroon’s Scimitar"
+        },
+        {
+          "page": 5,
+          "text": "(Evocation) Level: 6 Components: V,S,M Range: 2\" Casting Time: 6 segments Duration: Special Saving Throw: Neg. Area of Effect: Special Explanation/Description: By means of this spell, a magic-user brings into being a shimmering, scimitar-shaped blade of force. This scimitar appears in the air directly above a target creature, hanging point downwards some two feet above the head (or uppermost point) of the target creature. Invisible to"
+        },
+        {
+          "page": 5,
+          "text": "all but the caster and those employing detect magic, the scimitar has no physi-cal existence, and cannot be attacked, magically repulsed or dispelled, or left behind by teleportation or travel to oth-er planes. It will fall (upon the target creature only, regardless of physical or magical barriers) upon the fulfillment of a single condition set verbally during casting of the scimitar, doing one point of damage per level of the caster of the scimitar The unwitting target creature is allowed a saving throw at this time (versus spell) and if successful, the scim-itar dissipates harmlessly into nothing-ness, a n d t h e s p e l l i s w a s t e d . Otherwise, it plummets downwards in 1 segment, vanishing upon contact with the target’s body, dealing its damage in a convulsion of wracking pain that momentarily affects movement, speech, spellcasting, and even posture—victims of a scimitar often fall, writhing, to the ground. Typical condi-tions include the target creature utter-ing a certain name or word, or commencing spellcasting, or drawing a weapon, or going to sleep. The condi-tion cannot be tied to a specific time or location (i.e. it can be “entering a room”, but cannot be “entering a particular room only”), and in some cases many years have passed between the casting of a scimitar and its striking. A limited\n\nwish, wish, alter reality, or similar very powerful magic can destroy the scimitar—unless, of course, the casting of such a magic is the condition which will cause the scimitar to fall. The mate-rial component of this spell is a minia-ture scimitar carved of rock crystal, clear diamond, or clear sapphire (of a value of not less than 300 gp; minia-tures of the latter two substances may cost ten times that)."
+        },
+        {
+          "page": 29,
+          "title": "The Spells of the Forgotten Realms",
+          "table": {
+            "headers": [
+              "Level",
+              "Spell Name",
+              "School",
+              "Book"
+            ],
+            "rows": [
+              [
+                "6",
+                "Shaeroon’s Scimitar",
+                "(Evocation)",
+                "BOB"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "FR4 The Magister",
+      "edition": "1e",
+      "printing": "1987"
+    },
+    "published-spell:adnd1-magister-spells:druid-3-greenwood": {
+      "sections": [
+        {
+          "page": 6,
+          "text": "Greenwood (Alteration)"
+        },
+        {
+          "page": 6,
+          "text": "Level: 3 Components: V,S,M\n\nRange: 1\"/level Casting Time: 3 segments Duration: 1 turn/level Saving Throw: None Area of Effect: Nine cubic feet, plus 1 cubic foot per level Explanation/Description: By means of this spell, a druid can temporarily make dead and withered trees appear living, green and healthy. Dead or bare (e.g. in winter) trees, shrubs, or vines can be made to cloak themselves in leaves (enough to afford concealment, but not enough to use for an entangle spell). Dry firewood can be made damp enough that it won’t light—or, if already alight, the flames will die down to a thick, choking smoke (in a cloud equal in effects to that produced by the druid-ic pyrotechnics spell). Dry, seasoned wood (such as a ship’s mast) can be made to bend and snap under a strain like green wood; rotten wood (such as an old bridge or ruin) will usually col-lapse or become unsafe to carry any future load.\n\nDamage to plants suffered by such a\n\ncondition is permanent, but the wood"
+        },
+        {
+          "page": 6,
+          "text": "will otherwise revert to its former state at the expiration of the spell."
+        },
+        {
+          "page": 28,
+          "title": "The Spells of the Forgotten Realms",
+          "table": {
+            "headers": [
+              "Level",
+              "Spell Name",
+              "School",
+              "Book"
+            ],
+            "rows": [
+              [
+                "3(d)",
+                "Greenwood",
+                "(Alteration)",
+                "BOT"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "FR4 The Magister",
+      "edition": "1e",
+      "printing": "1987"
+    },
+    "published-spell:adnd1-magister-spells:druid-5-control-vapor": {
+      "sections": [
+        {
+          "page": 6,
+          "text": "Control Vapor"
+        },
+        {
+          "page": 6,
+          "text": "(Alteration-Conjuration/Summoning) Level: 5 Components: V,S,M Range: 4\" Casting Time: 6 segments Duration: 1 round/level Saving Throw: None Area of Effect: 1\"/leve1 radius hemi-sphere Explanation/Description: By means of this spell, a druid is able to alter the movement rate and direction of natural or magical smokes and vapors, includ-ing incendiary clouds, smoke ghosts, breath weapons, and creatures in gas-eous form. Within the area of effect, wind effects are negated, even if of magical origin, and the druid is able to hold the vapor stationary or move it up to 1\"/level per round in any desired direction. If the vapor passes out of the stationary area of effect of the spell, control is lost.\n\nUnlike the fifth level magic-user spell hold vapor, creatures in gaseous form (such as vampires) and those wind walking receive no saving throw against the spell. Vapors cannot alter their form or split it unless the druid wills, although creatures normally able to alter their gaseous form into another form can do so despite the druid’s wish-es, although this process takes twice as long as it ordinarily does. Clouds of insects and similar insubstantial or amorphous-form but non-gaseous crea-tures or groups of creatures are not affected by this spell."
+        },
+        {
+          "page": 29,
+          "title": "The Spells of the Forgotten Realms",
+          "table": {
+            "headers": [
+              "Level",
+              "Spell Name",
+              "School",
+              "Book"
+            ],
+            "rows": [
+              [
+                "5(d)",
+                "Control Vapor",
+                "(Alteration-Conjuration Summoning)",
+                "BOT"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "FR4 The Magister",
+      "edition": "1e",
+      "printing": "1987"
+    },
+    "published-spell:adnd1-magister-spells:magic-user-9-phezult-s-sleep-of-ages": {
+      "sections": [
+        {
+          "page": 6,
+          "text": "Phezult’s Sleep of Ages"
+        },
+        {
+          "page": 6,
+          "text": "(Alteration) Reversible Level: 9 Components: V,S,M Range: 1\" per level of caster Casting Time: 3 rounds Duration: Permanent Saving Throw: Neg. Area of Effect: All living creatures in range\n\nExplanation/Description: By means of this spell, a stasis field is created about"
+        },
+        {
+          "page": 6,
+          "text": "the spell focus, radiating outwards in an expanding sphere through solid rock and other physical or magical bar-riers (only an anti-magic shell; prismatic sphere, or a closed cube- or spherically-shaped wall of force will stop its effects), 2\" per round, until it reaches a maximum spherical volume of 1\" radi-us per level of the caster. All living crea-tures within this field except the caster and any beings protected as noted above must save vs. spell or be placed in suspended animation, whether they wish to or not. Creatures of level or hit dice equal to, greater than, or up to three levels or dice less than the spell-caster save “at par”; creatures of 4 to seven dice or levels less than the caster save at -1, and creatures of even lesser levels save at an additional -1 penalty per level less than seven below the cast-er’s. The body functions of affected creatures virtually cease, but they do not die as a direct result of this state— nor will they grow older as the years pass. If a creature in stasis is slain by another means (physical attack, crush-ing or burial or drowning due to physi-cal changes around the body, and the like), stasis ends instantly and the body will decay normally, for the affected victim only.\n\nThe caster requires his or her own blood (at least nine drops) smeared into an unbroken ring on any stable surface (usually stone) of a radius not more than the overall length of the caster’s hand (wrist to fingertips), into which are placed at least six 500-gp value gems, of any sort. This is the “spell focus” referred to above. When the spellcasting is complete, four of these gems vanish, consumed in the act of releasing the spell’s power. The rest fuel the stasis field, and dwindle slowly as the time passes (roughly 1 year of stasis being yielded per 10 gp of gem value). Removal of any gemstone from the cir-cle, except by its consumption by the field, or the breaking of the ring itself, instantly ends the stasis effect, as will using up all of the gems, but any num-ber of gems that will fit can be added to"
+        },
+        {
+          "page": 7,
+          "text": "the inside of the ring at any time to “refuel” the spell, extending its period of efficacy.\n\nThe stasis can be lifted from individ-ual creatures without harm and with-out releasing other creatures under the same stasis by casting temporal rein-statement (cf. temporal stasis in the PLAYERS HANDBOOK) or the reverse of this spell, Phezult’s awakening (which requires neither gems nor blood in its casting, but merely seven drops of pure or holy water) upon the spell focus rather than upon individual creatures. The stasis field shrinks gradually to nothingness at the same rate at which it originally expanded, freeing any crea-tures formerly within it instantly, and without any lingering effects as it does so. No further gemstone material is lost.\n\nCreatures entering the field after it has reached its full extent, even dec-ades or centuries after the spell was cast must save vs. spell to avoid falling into stasis. The penalties for their level or hit dice described above apply, but so does a +3 bonus to the save for any creature arriving in the field after it has stabilized at full extent. Such a save must be made each time a creature enters the stasis field, even if it has entered and been unaffected before; but each creature need save only once per exposure to a particular sleep of ages stasis field. Creatures who are physically removed from such a field without being magically roused will wake up by themselves 2-8 rounds after such removal, with no ill effects; the casting of a dispel magic will awaken such beings instantly if cast upon them when they are outside a field, but physi-cal means will not hurry the process. A creature taken out of a stasis field and then taken back in before awakening returns to stasis without becoming con-scious. Creatures in stasis who are men-tally contacted by magic or psionics while within the field do not respond, and the being contacting them is placed in stasis (temporary, awakening after 2- 8 rounds as described above) each time such contact is attempted."
+        },
+        {
+          "page": 29,
+          "title": "The Spells of the Forgotten Realms",
+          "table": {
+            "headers": [
+              "Level",
+              "Spell Name",
+              "School",
+              "Book"
+            ],
+            "rows": [
+              [
+                "9",
+                "Phezult’s Sleep of Ages",
+                "(Alteration)",
+                "BOT"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "FR4 The Magister",
+      "edition": "1e",
+      "printing": "1987"
+    },
+    "published-spell:adnd1-magister-spells:magic-user-5-caddelyn-s-catastrophe": {
+      "sections": [
+        {
+          "page": 7,
+          "text": "Caddelyn’s Catastrophe"
+        },
+        {
+          "page": 7,
+          "text": "(Enchantment/Charm) Level: 5 Components: V,S,M Range: 1\"/level Casting Time: 5 segments Area of Effect: 1-4 creatures Saving Throw: ½ Explanation/Description: This improv-ed version of the fumble spell allows the caster to affect up to four creatures if desired, all of whom must be visible to the caster during casting. If four creatures are attacked, their saving throws (vs. spell) are normal; if three are attached, all save at -1; if two are attacked, they save at -2; and if only"
+        },
+        {
+          "page": 7,
+          "text": "one is attacked, the save is at -3. Crea-tures who make their save are slowed (cf. slow spell, PLAYERS HANDBOOK) for the duration of the spell; creatures who fail immediately drop all held objects, trip or stumble if running or charging, tall if balanced on a ledge or climbing, and have any spellcasting ruined. Any missile attack launched by an affected creature will miss (the spell takes effect instantly!), and any physical attach will be at -2 to hit. If it was a weapon attack, the weapon is dropped and the attack becomes a bare fists attack. Dropped items may well suffer damage (saving throws to avoid). Target creatures must be within range, but need not be together; they may be on opposite sides of the caster. Affected creatures who move out of the spell range are freed of the spell, but they will suffer its effects again (no saving throw) if they re-enter spell range before the spell expires. (Magic may be cast normally from outside the spell range into it.)\n\nThe material components for this spell are a banana peel or melon rind and a tallow candle or lump of animal fat."
+        },
+        {
+          "page": 29,
+          "title": "The Spells of the Forgotten Realms",
+          "table": {
+            "headers": [
+              "Level",
+              "Spell Name",
+              "School",
+              "Book"
+            ],
+            "rows": [
+              [
+                "5",
+                "Caddelyn’s Catastrophe",
+                "(Enchantment/Charm)",
+                "CW"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "FR4 The Magister",
+      "edition": "1e",
+      "printing": "1987"
+    },
+    "published-spell:adnd1-magister-spells:magic-user-9-spell-ward": {
+      "sections": [
+        {
+          "page": 7,
+          "text": "Spell Ward (Abjuration)"
+        },
+        {
+          "page": 7,
+          "text": "Level: 9 Components: V,S,M Range: Touch Casting Time: 1 round Duration: 1 turn/level Saving Throw: None Area of Effect: One creature Explanation/Description: By means of this spell, which utilizes as its material component a drop of the caster’s blood and a powdered diamond (of not less than 6,000 gp initial value), the caster confers immunity on him or herself or a single other creature touched by the caster during casting to a single spell.\n\nThe particular spell must be chosen at the time of casting, and the protec-tion does not extend to different spells which have similar effects, although it does extend to lesser versions of the same thing (protection against delayed blast fireball does extend to fireballs,"
+        },
+        {
+          "page": 8,
+          "text": "for instance, but not Melf’s minute meteors — and not a fireball effect cre-ated by a limited wish or wish spell, or an illusionist’s shadow magic fireball), and slightly different versions of the chosen spell as cast by other character classes. Immunity is total; i.e. even where no saving throws are normally allowed, the protected being will simply be totally unaffected by the spell, as will clothing and objects held or carried on his or her immediate person. The spell can be an area-effect spell, but the indi-vidual’s protection cannot be extended to others, even if the protected being embraces or shields them.\n\nThe protection lasts for 1 turn per level of the caster regardless of how many times it is tested. A maximum of two spell wards can be in place on any one person at any time."
+        },
+        {
+          "page": 29,
+          "title": "The Spells of the Forgotten Realms",
+          "table": {
+            "headers": [
+              "Level",
+              "Spell Name",
+              "School",
+              "Book"
+            ],
+            "rows": [
+              [
+                "9",
+                "Spell Ward",
+                "(Abjuration)",
+                "CW"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "FR4 The Magister",
+      "edition": "1e",
+      "printing": "1987"
+    },
+    "published-spell:adnd1-magister-spells:magic-user-1-catapult": {
+      "sections": [
+        {
+          "page": 8,
+          "text": "Catapult"
+        },
+        {
+          "page": 8,
+          "table": {
+            "rows": [
+              [
+                "Level: 1",
+                "Components: V,S,M"
+              ],
+              [
+                "Range: 14\"",
+                "Casting Time: 1 segment"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 8,
+          "text": "Duration: 1 round Saving Throw: None Area of Effect: One object Explanation/Description: By means of"
+        },
+        {
+          "page": 8,
+          "text": "this magic, the caster causes any single, small (i.e. of less than 30 gp weight) object touched to immediately flash in a straight line along the caster’s pointing finger to its maximum range (when it reaches that maximum, the object will fall harmlessly straight down to the ground). Although this spell is some-times used to move harmful objects away or transfer keys, coins, and the like to other beings, it is most often employed as an offensive weapon. If any being is struck by the flying object, it does whatever its normal damage would be (i.e. normal sling stone, bullet, dart, or dagger damage, or 1-2 for small stones, and 1-3 for larger stones) plus 1 point due to its velocity. It strikes as a\n\n+3 magic missile weapon, considering the base hit chance as equal to the spell-caster’s when striking directly. This spell can only so affect one object. If the object (the spell’s material component) touched is heavier than the spell’s limi-tations, it quivers, but does not fly, and the spell is lost."
+        },
+        {
+          "page": 28,
+          "title": "The Spells of the Forgotten Realms",
+          "table": {
+            "headers": [
+              "Level",
+              "Spell Name",
+              "School",
+              "Book"
+            ],
+            "rows": [
+              [
+                "1",
+                "Catapult",
+                "(Alteration)",
+                "DL"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "FR4 The Magister",
+      "edition": "1e",
+      "printing": "1987"
+    },
+    "published-spell:adnd1-magister-spells:magic-user-1-detho-s-delirium": {
+      "sections": [
+        {
+          "page": 8,
+          "text": "Detho’s Delirium (Necromantic)"
+        },
+        {
+          "page": 8,
+          "text": "Level: 1 Components: V,S,M Range: Touch Casting Time: 2 segments Duration: 1 round plus 1 round/level Saving Throw: Neg Area of Effect: One creature Explanation/Description: The caster of this spell touches a being who is drugged, drunken, sleeping, or uncon-scious, while speaking the mystic words and ringing a small silver or brass bell. The touched creature receives a saving throw against spells at\n\n-2; if the save is failed, the creature will begin to speak. (A creature feigning drunkenness or unconsciousness will never be affected by the spell.) The affected being speaks at random, in all languages known to it, and on random topics, rambling. It cannot hear ques-tions and cannot be forced by mental or magical control to give specific answers—any attempt to use such con-trol is 96% likely to awaken the crea-ture. While the creature speaks, there"
+        },
+        {
+          "page": 9,
+          "text": "is a 22% chance per round (not cumula-tive) that it will reveal names, truena-mes, passwords, words of activation, codes, directions, and other useful information. Note that the speaker will rarely identify such fragments of speech for what they truly are, and hearers must speculate themselves on meanings. Dreams, rumors, jokes and fairy tales may be mumbled by a speak-ing creature, not merely factual infor-mation.\n\nThe spell will be broken before its expiry if the affected creature is awak-ened."
+        },
+        {
+          "page": 28,
+          "title": "The Spells of the Forgotten Realms",
+          "table": {
+            "headers": [
+              "Level",
+              "Spell Name",
+              "School",
+              "Book"
+            ],
+            "rows": [
+              [
+                "1",
+                "Detho’s Delirium",
+                "(Necromantic)",
+                "DL"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "FR4 The Magister",
+      "edition": "1e",
+      "printing": "1987"
+    },
+    "published-spell:adnd1-magister-spells:magic-user-2-decastave": {
+      "sections": [
+        {
+          "page": 9,
+          "text": "Decastave (Evocation)"
+        },
+        {
+          "page": 9,
+          "table": {
+            "rows": [
+              [
+                "Level: 2",
+                "Components: V,S,M"
+              ],
+              [
+                "Range: 0",
+                "Casting Time: 2 segments"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 9,
+          "text": "Duration: 1 round plus 1 round/level Saving Throw: None Area of Effect: Special Explanation/Description: By means of a piece of wood and the gestures and phrases of casting, a magic-user can create a temporary “ten-foot pole” of force with this spell. The material com-ponent is instantly consumed, and from the caster’s forefinger a two-inch-radius, ten-foot-long, faintly glowing beam of force springs into being. It moves as the finger is pointed, and lasts as long as the caster wills (or until the spell expires, whichever occurs first), or until the spellcaster casts another spell.\n\nThe pole cannot be cut—any metal which passes through it will cause it to harmlessly wink out of existence—or bent, but will support any weight. It also cannot be shortened; if it strikes an obstacle, the caster must move it, or the obstacle, or will it out of existence, to proceed. It cannot be removed from the end of the caster’s finger, although the caster (and other creatures) can grasp it. The staff can be used as a weapon, for 1-6 damage, by sweeping it from side to side, or jabbing it forwards, by movements of the caster’s guiding fin-ger. Normal hit rolls apply; it is consid-ered a magical weapon with no pluses. Note that no shock or blow felt by the magical staff is felt by the finger."
+        },
+        {
+          "page": 9,
+          "text": "A creature grasping the staff must exert a total of 18 strength to hamper its movements. Once only if the caster wishes, a decastave can be used to rob a target of 1-4 hit points and transfer them to the wielder of the staff. The tar-get must be touched by the end of the staff (hit roll required) and the caster must will the staff to drain energy. It will vanish in a pulse of force, draining\n\n1-4 hp (no saving throw) and transfer-ring them instantly to the caster. If the caster is uninjured, excess hp are lost after 1 turn. Any damage incurred by the caster during that time is first taken from these phantom hit points; if the caster is at less than full hp at the end of the turn and phantom hit points remain, all remaining points are absorbed at that time as healing, any excess being lost.\n\nThe excess hit points can never be transferred to any other creature. Such phantom hit points do not confer any higher-level or hit-dice saving throw bonuses on the caster."
+        },
+        {
+          "page": 28,
+          "title": "The Spells of the Forgotten Realms",
+          "table": {
+            "headers": [
+              "Level",
+              "Spell Name",
+              "School",
+              "Book"
+            ],
+            "rows": [
+              [
+                "2",
+                "Decastave",
+                "(Evocation)",
+                "DL"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "FR4 The Magister",
+      "edition": "1e",
+      "printing": "1987"
+    },
+    "published-spell:adnd1-magister-spells:magic-user-2-flying-fist": {
+      "sections": [
+        {
+          "page": 9,
+          "text": "Flying Fist (Evocation)"
+        },
+        {
+          "page": 9,
+          "text": "Level: 2 Components: V,S Range: 1\" distant per level Casting Time: 2 segments Duration: 1 round/level Saving Throw: None Area of Effect: Special Explanation/Description: Invented by the mage Alcimer (and once known as “Alcimer’s Flying Fist,” ere he died and his apprentices all made use of it), this spell enables the caster to create a “fist” of force. Forming at the end of the round in which the spell is cast, the hand is invisible to all but the caster.\n\nIt can move 12\" per round, but can-not pass beyond 1\" distant from the caster per level of the caster. The fist can hover in mid-air, swoop, swerve, and dart through openings as the caster directs, but it will disappear if the cast-er casts another spell or is rendered unconscious. Physical combat, speech, climbing, movement, and other activi-ties on the caster’s part will not destroy the fist."
+        },
+        {
+          "page": 9,
+          "text": "Although the fist can exist for one round per level of the caster, it can per-form only three things. It can grab fall-ing, floating, or levitating objects of hand-size or less, any 10gp weight or less and carry them about for up to 2 rounds ere it drops them. Such objects (keys, ioun stones, etc.) may be in the possession of another creature, but the fist does not have the strength to tear weapons free of fastenings, material components or scrolls out of a being’s grasp, etc. It can overcome magnetic pulls, but can only hold its own against a gust of wind or other severe opposing air disturbance. It can push or slap a single creature sufficient to cause a mis-sile attack to be at -1 to hit, a catching attempt by the being to be 20% more likely to fail than otherwise, and to delay (not ruin) spellcasting for one round. It can also attack, striking as a blow (not a missile, and hence unstop-pable by a shield or any protection from missiles magic), as though it was the caster (but at +2 to hit), and doing\n\n1-2 points of damage. A successful punching attack by the fist ruins spellcasting during the round it strikes.\n\nA flying fist can be readily dispelled by a dispel magic cast on the fist or on its caster, and cannot penetrate walls of force, anti-magic shells, or more power-ful magical barriers. It is AC 4 (AC 7 to opponents who can see invisible as an ability or by means of temporary mag-ic), and can be destroyed by any attack that deals it 5 or more points of damage, or any combination of attacks dealing it at least 5 hit points of damage in a single round (cumulative damage does not apply to the fist)."
+        },
+        {
+          "page": 28,
+          "title": "The Spells of the Forgotten Realms",
+          "table": {
+            "headers": [
+              "Level",
+              "Spell Name",
+              "School",
+              "Book"
+            ],
+            "rows": [
+              [
+                "2",
+                "Flying Fist",
+                "(Evocation)",
+                "DL"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "FR4 The Magister",
+      "edition": "1e",
+      "printing": "1987"
+    },
+    "published-spell:adnd1-magister-spells:magic-user-2-quimby-s-enchanting-gourmet": {
+      "sections": [
+        {
+          "page": 10,
+          "text": "Quimby’s Enchanting Gourmet"
+        },
+        {
+          "page": 10,
+          "text": "(Conjuration/Summoning)"
+        },
+        {
+          "page": 10,
+          "table": {
+            "rows": [
+              [
+                "Level: 2",
+                "Components: V,S,M"
+              ],
+              [
+                "Range: 0",
+                "Casting Time: 2 segments"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 10,
+          "text": "Duration: 6 turns plus 1 turn/level Saving Throws: None Area of Effect: 4\" radius of spellcaster\n\nExplanation/Description: The fat, food-loving mage Quimby devised this improved unseen servant magic as a means of providing himself with gour-met meals while studying in solitude or traveling alone. It is a magical force under the control of the magic-user, able to stir, carry pots, measure ingredi-ents, cut, garnish, turn hot food while it is cooking, and so on. It is no stronger than an unseen servant, nor more dex-trous than its caster, but it can cook without the direct concentration of supervision of the caster, if the menu is a meal the magic-user has seen pre-pared (or prepared him- or herself) at some time. The enchanting gourmet can be dispelled (at will by the caster, and by the use of dispel magic by oth-ers), or destroyed by dealing it 6 points of damage. The material components are the foodstuffs to be prepared, a drop of the caster’s blood, a piece of string, and a block of wood of any size."
+        },
+        {
+          "page": 28,
+          "title": "The Spells of the Forgotten Realms",
+          "table": {
+            "headers": [
+              "Level",
+              "Spell Name",
+              "School",
+              "Book"
+            ],
+            "rows": [
+              [
+                "2",
+                "Quimby’s Enchanting Gourmet",
+                "(Conjuration/Summoning)",
+                "JO"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "FR4 The Magister",
+      "edition": "1e",
+      "printing": "1987"
+    },
+    "published-spell:adnd1-magister-spells:magic-user-2-waves-of-weariness": {
+      "sections": [
+        {
+          "page": 10,
+          "text": "Waves of Weariness"
+        },
+        {
+          "page": 10,
+          "text": "(Enchantment/Charm)"
+        },
+        {
+          "page": 10,
+          "table": {
+            "rows": [
+              [
+                "Level: 2",
+                "Components: V,S,M"
+              ],
+              [
+                "Range: 12\"",
+                "Casting Time: 2 segments"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 10,
+          "text": "Duration: 1 round Saving Throw: Neg. Area of Effect: One creature Explanation/Description: By means of this spell, the caster causes all move-ments (including speech) of one crea-"
+        },
+        {
+          "page": 10,
+          "text": "ture to be slowed down enough to delay spellcasting and physical attacks for one round. Missile attacks and attacks using magic wands, rings, and similar items can be performed in the same round they were begun by a deter-mined victim of this spell who con-tinues to struggle against its effects (i.e. to utter a word of activation), but this attack always takes effect last in the round. Any intended target of this spell must be seen by the caster at some point during spellcasting, must be pointed at, and must be within range for the spell to take effect. Intended tar-gets save vs. spell (no modifiers apply) to avoid.\n\nOnly targets with either intelligence or wisdom of greater than 12 can strug-gle against the weariness effect of this spell enough to deliver the aforemen-tioned attacks; all others collapse for the round due to the intense sleepy, tired, worn-out feelings the spell causes. Climbing beings must make a Strength Check to avoid falling."
+        },
+        {
+          "page": 28,
+          "title": "The Spells of the Forgotten Realms",
+          "table": {
+            "headers": [
+              "Level",
+              "Spell Name",
+              "School",
+              "Book"
+            ],
+            "rows": [
+              [
+                "2",
+                "Waves of Weariness",
+                "(Enchantment/Charm)",
+                "JO"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "FR4 The Magister",
+      "edition": "1e",
+      "printing": "1987"
+    },
+    "published-spell:adnd1-magister-spells:magic-user-1-spidereyes": {
+      "sections": [
+        {
+          "page": 12,
+          "text": "Spidereyes (Alteration)"
+        },
+        {
+          "page": 12,
+          "text": "Level: 1 Components: V,S,M Range: Special Casting Time: 1 segment Duration: 1 round/level Saving Throw: None Area of Effects: Special Explanation/Description: By means of this spell, a magic-user can temporarily see through the eyes of any living arachnid (material component of the spell), which the caster must touch. Small, harmless living spiders are usu-ally employed, the caster using them as spies to see things where the caster dare not go.\n\nMore rarely, this spell is cast on a giant spider (successful hit roll required"
+        },
+        {
+          "page": 13,
+          "text": "if the spider is hostile and not sur-prised) to see through its eyes while battling it, so that its opponents can take advantage of striking from where it cannot see.\n\nThis spell does not give the caster any control over the arachnid nor even direct mental contact with it, merely a mystical linkage with its eyes.\n\nMost spiders have eight eyes—simple eyes whose vision is readily under-standable to most intelligent races, not compound eyes. The sight afforded by the spell has the effectiveness (range and possible ultra- or infravision) of the spider, and unlimited range as long as the spell duration lasts—limited, of course, by how far the spider travels. (The caster cannot continue to see through the spider’s eyes if either arachnid or caster move to another plane of existence, including the astral or ethereal.)\n\nUsually this spell is used to try to spy out a cavern, hall, or other guarded area before the caster or companions enter or attack it—but often, frustrat-ingly, the chosen spider refuses to co-operate and look where the caster wants it to, unless controlled or influ-enced by additional spells. Certain mag-ical barriers sever the link between spellcaster and spider."
+        },
+        {
+          "page": 28,
+          "title": "The Spells of the Forgotten Realms",
+          "table": {
+            "headers": [
+              "Level",
+              "Spell Name",
+              "School",
+              "Book"
+            ],
+            "rows": [
+              [
+                "1",
+                "Spidereyes",
+                "(Alteration)",
+                "LOL"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "FR4 The Magister",
+      "edition": "1e",
+      "printing": "1987"
+    },
+    "published-spell:adnd1-magister-spells:magic-user-3-ghost-pipes": {
+      "sections": [
+        {
+          "page": 13,
+          "text": "Ghost Pipes"
+        },
+        {
+          "page": 13,
+          "text": "(Alteration-Illusion/Phantasm) Level: 3 Components: V,S Range: Touch Casting Time: 1 round Duration: Permanent Saving Throw: None Area of Effect: One instrument\n\nExplanation/Description: By means of this spell, the magic-user causes any one musical instrument, which must be non-magical in nature, and whole and unbroken, to play by itself. The instru-ment need not be one the spellcaster knows how to play; he or she merely hums or whistles a short tune (i.e. one complete in 9 segments or less) after the initial casting, while touching the instrument. When the instrument is"
+        },
+        {
+          "page": 13,
+          "text": "released, it glows with a faint, amber faerie fire- like radiance, levitates in the position in which it was released, not moving about but not falling to the ground, and plays the tune, parts of the instrument (e.g. strings) moving as if it were actually being played by an invisi-ble being. When touched, the instru-ment instantly stops playing and falls to the ground, its radiance winking out. This spell was devised as a court enter-tainment by Vangerdahast, Royal Magi-cian of Suzail.\n\nNo known way has yet been devised to trigger it with other spells or barri-ers, to serve as a warning. Various magi-cal means used to cause temporary silence mute the music normally with-out stopping the playing of an enspelled instrument."
+        },
+        {
+          "page": 28,
+          "title": "The Spells of the Forgotten Realms",
+          "table": {
+            "headers": [
+              "Level",
+              "Spell Name",
+              "School",
+              "Book"
+            ],
+            "rows": [
+              [
+                "3",
+                "Ghost Pipes",
+                "(Alteration-Illusion/Phantasm)",
+                "LOL"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "FR4 The Magister",
+      "edition": "1e",
+      "printing": "1987"
+    },
+    "published-spell:adnd1-magister-spells:magic-user-3-hover": {
+      "sections": [
+        {
+          "page": 13,
+          "text": "Hover (Alteration)"
+        },
+        {
+          "page": 13,
+          "text": "Level: 3 Components: V,S Range: 1\"/level Casting Time: 3 segments Duration: 4 rounds Saving Throw: Special Area of Effect: One creature Explanation/Description: By means of this spell, a magic-user can instantly arrest the movement of a falling, jump-ing, or flying creature within spell range (including the caster him- or her-self), stopping all movement for a short time.\n\nThis allows the hovering being to launch missile weapons, cast spells (the lack of mobility is an absolutely stable fix), read scrolls, open locks, shout instructions, catch ropes or thrown items, and the like. The spell affects only one creature, of the caster’s choice—and thus the magic can readily serve to separate a being riding an aer-ial steed from the (unaffected) mount.\n\nWilling or not, target creatures visu-alized or seen and concentrated upon by the caster of this spell are affected for 1 round. (Thus, a fleeing monster could be halted to receive a round’s- worth of spells or missile weapons.) On the next round, the creature (even if willing) receives a saving throw versus"
+        },
+        {
+          "page": 13,
+          "text": "spell; if successfully made, movement begins again, magically slowed for 1 round to feather fall (q.v.) rate, and thereafter continues normally.\n\nIf the save fails, hovering continues as long as the caster concentrates on it. However, the target gets a saving throw every round it is held, whether willing or not. No powers can affect these sav-ing throws or the initial stoppage (even a dispel magic cast on itself by the affected creature), but creatures able to become astral or ethereal or plane shift may escape the spell in this way. Crea-tures wearing a ring of free action are halted for one round by a hover spell, but are thereafter free to move normal-ly without being slowed in any way."
+        },
+        {
+          "page": 28,
+          "title": "The Spells of the Forgotten Realms",
+          "table": {
+            "headers": [
+              "Level",
+              "Spell Name",
+              "School",
+              "Book"
+            ],
+            "rows": [
+              [
+                "3",
+                "Hover",
+                "(Alteration)",
+                "LOL"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "FR4 The Magister",
+      "edition": "1e",
+      "printing": "1987"
+    },
+    "published-spell:adnd1-magister-spells:magic-user-2-blacklight": {
+      "sections": [
+        {
+          "page": 14,
+          "text": "Blacklight (Alteration)"
+        },
+        {
+          "page": 14,
+          "text": "Level: 2 Components: V,S,M Range: 1\"/level Casting Time: 2 segments Duration: 1 round/level Saving Throws: Neg Area of Effect: 20' radius globe Explanation/Description: By means of this spell, an illusionist creates a station-ary, temporary area of darkness. The darkness is total and impenetrable, foil-ing even infravision and ultravision.\n\nNormal and magical light is negated unless light or continual light magics, or a dispel magic, is used to destroy the area of blacklight. This spell is different from the usual magical darkness in that the caster (only) can see normally in the area of effect, seeing the spell effect only as a faint, smoky grey or blue haze. Thus the illusionist can move, attack, cast spells, and the like normally.\n\nCreatures within the area of effect are adversely affected in combat by the darkness, although a blindfighting pro-ficiency aids against this. Creatures in the area of effect of blacklight are allowed a saving throw versus spell (at\n\n-3) for each round in which they remain in the blacklit area; if success-ful, they can see as well as the illusionist\n\n14"
+        },
+        {
+          "page": 14,
+          "text": "who cast the spell can, for that round only (i.e. a saving throw must be made each round; if made one round and then failed the next, a creature’s blind-ness will return). The caster of a black-light can end it at will, although continual concentration is not neces-sary to maintain its existence, and the illusionist may cast other spells after the blacklight is created, without destroying it. (Note that spells that depend upon victims seeing the spell effect will not work if the victims are blinded by the blacklight.) The material components of this spell are a piece of coal and an eyeball (from any creature; it may be dried and preserved)."
+        },
+        {
+          "page": 28,
+          "title": "The Spells of the Forgotten Realms",
+          "table": {
+            "headers": [
+              "Level",
+              "Spell Name",
+              "School",
+              "Book"
+            ],
+            "rows": [
+              [
+                "2",
+                "Blacklight",
+                "(Alteration)",
+                "SICMP"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "FR4 The Magister",
+      "edition": "1e",
+      "printing": "1987"
+    },
+    "published-spell:adnd1-magister-spells:magic-user-2-plague": {
+      "sections": [
+        {
+          "page": 14,
+          "text": "Plague (Illusion/Phantasm)"
+        },
+        {
+          "page": 14,
+          "text": "Level: 2 Components: V,S,M Range: Touch Casting Time: 2 segments Duration: 100 turns/level Saving Throws: Neg. Area of Effect: Creature touched Explanation/Description: This spell allows an illusionist to cast a special type of spectral force requiring no con-tinued concentration, on any one crea-ture. The illusion created involves smell, texture of skin, appearance, and the like, in a simulation of the symp-toms of any severe contagious disease the caster has closely seen examples of before. If the caster has never observed such a disease, he or she can invent and visualize symptoms, but they are 30% likely to be seen as false and magically created. Otherwise, such an illusion is only 6% likely to be detected. The vic-tim suffers no damage (and indeed, may not be aware that the illusion exists, as the victim cannot see the illusion, but only his or her real form), but may well be slain or driven away by others ere the spell expires. Cure disease and simi-lar magics have no effect on the plague illusion, but dispel magic or dispel illu-sion have the usual chances, i.e. 50% base chance adjusted by 2% down-ward, or 5% upward, for each level of experience lesser/greater of the caster of the dispel compared to the illusionist"
+        },
+        {
+          "page": 15,
+          "text": "who cast the plague of nullifying this magic. The material components of this spell are a scrap of human skin (from any source, of a size at least as large as a gold piece) and a pinch of soot or char-coal or black mold or fungus growth."
+        },
+        {
+          "page": 28,
+          "title": "The Spells of the Forgotten Realms",
+          "table": {
+            "headers": [
+              "Level",
+              "Spell Name",
+              "School",
+              "Book"
+            ],
+            "rows": [
+              [
+                "2",
+                "Plague",
+                "(Illusion/Phantasm)",
+                "SICMP"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "FR4 The Magister",
+      "edition": "1e",
+      "printing": "1987"
+    },
+    "published-spell:adnd1-magister-spells:magic-user-3-mailed-might": {
+      "sections": [
+        {
+          "page": 15,
+          "text": "Mailed Might (Evocation)"
+        },
+        {
+          "page": 15,
+          "text": "Level: 3 Components: V,S,M Range: Touch (or self) Casting Time: 3 segments Duration: 1 round/level Saving Throw: None Area of Effect: Creature touched Explanation/Description: By means of this spell, an illusionist protects him- or herself or another touched creature with temporary, illusory armor. The armor has no weight, nor does it encumber its wearer or in any way affect movement or the drawing of weapons or rearrangement of clothing “under” the armor. To the wearer, it is “not there”—invisible and undetectable, making no metallic sounds when struck or moving, and so on. To others, it appears as translucent, ghostly armor, visible in outline but non-reflective and soundless. It protects the wearer as if it were real plate mail (i.e. AC3), but is immune to rust monster attacks, and does not conduct electrical discharges. It cannot be disbelieved by opponents, and lasts for the spell duration regard-less of how much damage it absorbs (it absorbs 3 hp of damage per attack directed at the wearer). This improved phantom armor does not hamper\n\nspellcasting or the exercise of any class abilities, confers a +1 bonus against all attacks protected against by magic armor, and completely covers the pro-tected creature, who may be of any size (e.g. a horse or mule), fitting perfectly. The armor wearer looks as if it were shadowed by far larger, more powerful armored creatures who stand behind it and move with it. Creatures of 2-7 intel-ligence (“Semi-” and “Low”) who observe this effect will flee in fear of the strange and powerful armored creature they face; more intelligent creatures are disconcerted and may"
+        },
+        {
+          "page": 15,
+          "text": "respect the potential powers of the pro-tected being more than they otherwise would. The material component of this spell is a small fragment of real armor: plate or metal mail-weave."
+        },
+        {
+          "page": 28,
+          "title": "The Spells of the Forgotten Realms",
+          "table": {
+            "headers": [
+              "Level",
+              "Spell Name",
+              "School",
+              "Book"
+            ],
+            "rows": [
+              [
+                "3",
+                "Mailed Might",
+                "(Evocation)",
+                "SICMP"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "FR4 The Magister",
+      "edition": "1e",
+      "printing": "1987"
+    },
+    "published-spell:adnd1-magister-spells:magic-user-6-turnshadow": {
+      "sections": [
+        {
+          "page": 15,
+          "text": "Turnshadow (Abjuration)"
+        },
+        {
+          "page": 15,
+          "text": "Level: 6 Components: V,S Range: 6\" Casting Time: 1 segment Duration: 1 round/level Saving Throw: None Area of Effect: 4\"x4\" Explanation/Description: This spell allows an illusionist to turn shadow monsters, demi-shadow monsters, shades, and shadows (either those con-jured up and controlled by means of a summon shadow spell, or encountered undead) and cause them to flee away from the caster and/or companions in a chosen direction at 10\" per turn or to attack a single target creature of the caster’s choice. Thus, a shade of a dra-gonne created by one illusionist and directed at another illusionist could be turned against the first illusionist (who would lose control of the dragonne, including any ability to dispel it without a separate spell)."
+        },
+        {
+          "page": 29,
+          "title": "The Spells of the Forgotten Realms",
+          "table": {
+            "headers": [
+              "Level",
+              "Spell Name",
+              "School",
+              "Book"
+            ],
+            "rows": [
+              [
+                "6",
+                "Turnshadow",
+                "(Abjuration)",
+                "SICMP"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "FR4 The Magister",
+      "edition": "1e",
+      "printing": "1987"
+    },
+    "published-spell:adnd1-magister-spells:magic-user-6-power-word-silence": {
+      "sections": [
+        {
+          "page": 15,
+          "text": "Power Word: Silence"
+        },
+        {
+          "page": 15,
+          "text": "(Alteration) Level: 6 Components: V Range: 1\"/level Casting Time: 1 segment Duration: 2 rounds Saving Throw: None Area of Effect: Special Explanation/Description: This spell enables a magic-user to magically silence one creature and an area extending all about that creature to a distance of 1 foot. The silence occurs instantly upon the utterance of the power word, ruining any spellcasting in progress, and continuing in the round following the round in which the power word was uttered. The silence foils spellcasting, the utterance of any word of activation or command words, normal speech or shouted alarms,"
+        },
+        {
+          "page": 15,
+          "text": "banging noises, and blocks all sound, effectively deafening the target.\n\nThe target can of course move, breathe, or even ring a gong or operate a magical noisemaker (including such items as a horn of Valhalla or blasting and a chime of opening) without any effect except the expenditure of charges, if applicable. Dispel magic or dispel silence will not affect the silence created by a power word; a limited wish or more pow-erful spell is required."
+        },
+        {
+          "page": 29,
+          "title": "The Spells of the Forgotten Realms",
+          "table": {
+            "headers": [
+              "Level",
+              "Spell Name",
+              "School",
+              "Book"
+            ],
+            "rows": [
+              [
+                "6",
+                "Power Word: Silence",
+                "(Alteration)",
+                "SICMP"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "FR4 The Magister",
+      "edition": "1e",
+      "printing": "1987"
+    },
+    "published-spell:adnd1-magister-spells:magic-user-7-khelben-s-warding-whip": {
+      "sections": [
+        {
+          "page": 15,
+          "text": "Khelben’s Warding Whip"
+        },
+        {
+          "page": 15,
+          "text": "(Abjuration/Evocation) Level: 7 Components: V,S,M Range: 1\"/level Casting Time: 7 segments Duration: 1 round/level Saving Throw: None Area of Effect: Special Explanation/Description: Developed specifically as a counter to the various\n\nBigby’s Hand spells, this magic enables a caster to combat magical attacks which take the form of pushing, striking, or crushing forces. It creates a whip-like, flexible lash of invisible force directed by one of the caster’s hands, which when directed against magical forces has the following effects:\n\nl All cantrips that cause loss of bal-ance or affect physical person: pres-ence of whip confers immunity on\n\nwhip - wielder.\n\nl Push: presence of whip confers immunity on whip - wielder.\n\nl Shield: touch of whip instantly dis-sipates shield; whip unaffected\n\nl Tenser’s Floating Disc: touch of whip has 40% chance (per strike; 1 per round) of destroying disc; whip unaf-fected\n\nl Bigby’s Interposing Hand: touch of whip instantly destroys hand; 20% chance of whip being destroyed too.\n\nl Bigby’s Forceful Hand: each strike of whip on hand (one per round) has a 90% chance of destroying the hand and a 30% chance of destroying the whip.\n\nl Bibgby’s Grasping Hand same as above, except the chances are 80% and 40%."
+        },
+        {
+          "page": 16,
+          "text": "l Bigby’s Clenched Fist same as above, except the chances are 70% and 50%.\n\nl Bigby’s Crushing Hand same as above, except the chances are 65% and 60%. The caster need not concentrate on the whip to maintain its existence, but can cast only verbal-only spells to avoid destroying it before the spell expira-tion. No hit roll is required to strike or parry with the whip, but the caster can-not also wield physical weapons with-out causing the whip to dissipate. The material components of this spell are a piece of wire and a pinch of powdered"
+        },
+        {
+          "page": 16,
+          "text": "electrum.\n\nThe whip has no effect on the effects of such spells as gust of wind, levitate,\n\nhold person, slow, fumble, repulsion, reverse gravity, trip, and various non-moving magical barriers, from wall of force up to prismatic sphere, and can-not itself be used as a weapon—it sim-ply and harmlessly passes through living objects as though they did not exist. It may be used to parry the physi-cal attacks of normal and magical weap-ons, including telekinesed missiles and other weapon-like spell effects (such as spiritual hammer, flame blade and Mor-denkainen’s sword) and of magical"
+        },
+        {
+          "page": 16,
+          "text": "items (such as a shillelagh or ring of the ram), with a base 60% chance of suc-cess, plus 2% per level of the caster of the whip. Thus a 14th level magic user, the lowest level able to use 7th level spells, will have an 88% chance of par-rying, whether the attack be a +1 dag-ger or a flame blade, with a maximum chance (regardless of level) of 96%. The\n\nwhip can parry only one attack in a round, so it can foil only single-missile magic missile attacks, and remove only one point of damage (per round) from blade barrier attacks."
+        },
+        {
+          "page": 29,
+          "title": "The Spells of the Forgotten Realms",
+          "table": {
+            "headers": [
+              "Level",
+              "Spell Name",
+              "School",
+              "Book"
+            ],
+            "rows": [
+              [
+                "7",
+                "Khelben’s Warding Whip",
+                "(Abjuration/Evocation)",
+                "SICMP"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "FR4 The Magister",
+      "edition": "1e",
+      "printing": "1987"
+    },
+    "published-spell:adnd1-magister-spells:magic-user-3-missile-mastery": {
+      "sections": [
+        {
+          "page": 17,
+          "text": "Missile Mastery (Alteration)"
+        },
+        {
+          "page": 17,
+          "text": "Level: 3 Components: V,S Range: 1\"/level Casting Time: 3 segments Duration: 3 rounds Saving Throws: Special Area of Effect: One missile\n\nExplanation/Description: This spell allows its caster to change the flight of a single missile (per round) in mid-air, hurling it back at its sender or at any other creature. Such a missile strikes as though wielded by the caster of the mastery directly, as a proficient weap-on, at +4 to hit, and does its normal damage. They may in turn be readily deflected by magical means (such as shield or gust of wind).\n\nMagical missiles only gain a saving throw vs. spell (that of their caster or sender), aided by any pluses they have. Magic missiles (the spell or wand) are negated (dissipated into nothingness) by any attempts to use mastery upon them—but only one of the multiple mis-siles created by this spell when it is employed by a mage of respectable level will be deflected by use of mastery. Further spellcasting is impos-sible while a magic-user is using mas-tery; it can, however, be ended instantly by the cessation of the mage’s concentration. Concentration is not broken by physical attacks on the magic-user, who can freely engage in physical combat without wasting the second and third rounds of mastery.\n\nThe only benefit this spell gains a mage trapped in a blade barrier is a +1 to the initial saving throw representing the magic-user’s chance to escape the forming blades. The mastery must have already been in effect, however; if the"
+        },
+        {
+          "page": 17,
+          "text": "time is taken to cast it, the blade barrier will have fully formed—no saving throw is then allowable, and there are far too many blades moving about for mastery to be of any use against them."
+        },
+        {
+          "page": 28,
+          "title": "The Spells of the Forgotten Realms",
+          "table": {
+            "headers": [
+              "Level",
+              "Spell Name",
+              "School",
+              "Book"
+            ],
+            "rows": [
+              [
+                "3",
+                "Missile Mastery",
+                "(Alteration)",
+                "TS"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "FR4 The Magister",
+      "edition": "1e",
+      "printing": "1987"
+    },
+    "published-spell:adnd1-magister-spells:magic-user-3-night-scar": {
+      "sections": [
+        {
+          "page": 17,
+          "text": "Night Scar (Illusion/Phantasm)"
+        },
+        {
+          "page": 17,
+          "table": {
+            "rows": [
+              [
+                "Level: 3",
+                "Components: S"
+              ],
+              [
+                "Range: 3\"",
+                "Casting Time: 3 segments"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 17,
+          "text": "Duration: 10 turns/level Saving Throw: Neg. Area of Effect: One creature or object Explanation/Description: This magic is brought about by will and gesture only; it creates an invisible, unique mark (the night scar) on a creature or object. The target is entitled to a saving throw ver-sus spell to avoid the mark, but unless the target is a creature who both observes and recognizes the gestures of casting, the target will be unaware that any spell has been attempted. This mark is visible only to the caster and those creature(s) who touch the caster during the casting of the scar (up to sev-en M-sized creatures could conceivably do so). The scar will not be revealed by true seeing or the like because it is not really there, nor can another creature be enabled to see it by having the caster (or another who can see it) describe it to them. The scar fades at the spell expira-tion, and can be removed by dispel magic or remove curse. It does not radi-ate magic, and cannot be thus detected. The scar shows through clothing, dis-guises, etc., and to those who can see it, appears to glow slightly—thus, a marked person can be readily distin-guished in a crowd if one is within vis-ual range. This spell is primarily used to trace thieves or murderers who escape from the scene of a crime but live or remain in the area (so that they can be apprehended later)."
+        },
+        {
+          "page": 28,
+          "title": "The Spells of the Forgotten Realms",
+          "table": {
+            "headers": [
+              "Level",
+              "Spell Name",
+              "School",
+              "Book"
+            ],
+            "rows": [
+              [
+                "3",
+                "Night Scar",
+                "(Illusion/Phantasm)",
+                "TS"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "FR4 The Magister",
+      "edition": "1e",
+      "printing": "1987"
+    },
+    "published-spell:adnd1-magister-spells:magic-user-3-backlash": {
+      "sections": [
+        {
+          "page": 17,
+          "text": "Backlash (Enchantment/Charm)"
+        },
+        {
+          "page": 17,
+          "text": "Level: 3 Components: V,S Range: Touch Casting Time: 4 segments Duration: Special Saving Throw: Neg. Area of Effect: One creature"
+        },
+        {
+          "page": 18,
+          "text": "Explanation/Description: By means of this spell, a magic-user can affect another spellcasting being. (This spell will not work on creatures who have spell-like natural powers.) The magic is lost and wasted if cast on a non-spellcaster. The backlash leaves only a faint magical trace, and can only be removed by a remove curse or stronger spell, not by a dispel magic. It does not take effect until the victim employs an offensive spell that fails (regardless of distance or time removed from the placing of the backlash). A backlash will occur when a victim’s target is unaffect-ed by making its saving throw, when the victim has spellcasting interrupted or ruined, or when an offensive spell is incorrectly used on a target that is immune to it. The backlash causes the spell to work (even if the casting was botched) with full effects upon the cast-er of the offensive spell, who is allowed no saving throws or immunities in this case."
+        },
+        {
+          "page": 18,
+          "text": "The backlash only works once, although any number of backlash spells may be placed on a single spellcaster; only one will take effect at a time."
+        },
+        {
+          "page": 28,
+          "title": "The Spells of the Forgotten Realms",
+          "table": {
+            "headers": [
+              "Level",
+              "Spell Name",
+              "School",
+              "Book"
+            ],
+            "rows": [
+              [
+                "4",
+                "Backlash",
+                "(Enchantment/Charm)",
+                "TS"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": true,
+      "sourceNote": "The description gives level 3. The printed spell table gives level 4.",
+      "book": "FR4 The Magister",
+      "edition": "1e",
+      "printing": "1987"
+    },
+    "published-spell:adnd1-magister-spells:magic-user-5-ironguard": {
+      "sections": [
+        {
+          "page": 18,
+          "text": "Ironguard"
+        },
+        {
+          "page": 18,
+          "text": "(Abjuration/Alteration) Level: 5 Components: V,S,M Range: 0 Casting Time: 5 segments Duration: 1 round/level Saving Throw: None Explanation/Description: By means of this spell, the caster confers immunity from any normal metallic weapons upon him or herself or any other crea-ture the caster touches during the cast-ing. Such weapons pass through the protected person as though he or she were a phantasm, and not solid flesh. Such contact does no harm whatsoever, and the protected person can pass through iron bars, gates, and other metallic objects. The protected person"
+        },
+        {
+          "page": 18,
+          "text": "cannot grasp or pick up metallic objects, either, and thus cannot open most locks, carry metal chests, or even put on or take off a metal helm, or wield most weapons. Note that the protected person still suffers damage from heat (hot metal) and flame (flaming blades), poison on metal spikes, and so on.\n\nMagical weapons do damage accord-ing to their pluses (i.e. a +2 long sword will do a protected being 2 points of damage per strike). Metal bars and gates that carry any sort of dweomer cannot be passed through by means of this spell, and spells and magical items that use metal in their attacks (e.g.\n\nblade barrier) but do not have pluses will do half damage if they cannot be avoided by the protected being. Such protected beings can clearly see (and smell, if hot or smeared with poison or tar) metal objects.\n\nThe material components for this spell are a handful of iron filings and a drop of aqua regia."
+        },
+        {
+          "page": 29,
+          "title": "The Spells of the Forgotten Realms",
+          "table": {
+            "headers": [
+              "Level",
+              "Spell Name",
+              "School",
+              "Book"
+            ],
+            "rows": [
+              [
+                "5",
+                "Ironguard",
+                "(Abjuration/Alteration)",
+                "TS"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "FR4 The Magister",
+      "edition": "1e",
+      "printing": "1987"
+    },
+    "published-spell:adnd1-magister-spells:magic-user-2-circle-dance": {
+      "sections": [
+        {
+          "page": 19,
+          "text": "Circle Dance (Divination)"
+        },
+        {
+          "page": 19,
+          "text": "Reversible"
+        },
+        {
+          "page": 19,
+          "table": {
+            "rows": [
+              [
+                "Level: 2",
+                "Components: V,S,M"
+              ],
+              [
+                "Range: 0",
+                "Casting Time: 2 rounds"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 19,
+          "text": "Duration: 1 round Saving Throw: None Area of Effect: The magic-user Explanation/Description: This spell enables the caster to learn something of another creature. A gem or gems of not less than 1,000 gp total value are pow-dered prior to spellcasting. The caster sprinkles this powder in a circle of at least ten feet in diameter on any solid surface (even if temporary), and dances an intricate, weaving pattern within it while concentrating on the target crea-ture and singing a repetitive rhyme (e.g."
+        },
+        {
+          "page": 19,
+          "text": "“Reveal to me/For I would see”, et cetera) which names the individual creature concentrated upon.\n\nThis naming need not be accurate; it is only a focussing aid to the caster, and nicknames and descriptions can be used. If successful, at the end of the dance the caster receives mental images and impressions of the target creature’s gen-eral direction from the caster—if on another plane, that is clear, but which plane, and any details of the current sur-roundings and state of the target, remains entirely a mystery.\n\nIf the target creature is on the same plane as the caster, a confused impres-sion of how distant the target is, and something of the target’s current sur-roundings and mental (i.e. dead, asleep, unconscious, spellcasting, alert, happy, sad, etc.) and physical state may be apparent. The base chance of success of 4% per level of caster, plus: +25% if the target is fairly well known to the caster,\n\n+40% if the target is intimately known to the caster, +10% if the target is upset or excited, +15% if the target is currently using magical items or is spellcasting, +5% if the target is close to the caster (i.e. within a radius of 1 mile per level of the caster).\n\nDMs must determine how much a cir-cle dance reveals by the percentile total of the caster; 100% should give a clear mental picture of the target’s surround-ings and precise distance and direction of such whereabouts. Note that this is not an ESP spell, nor does it allow hear-ing or spellcasting at a target (it is not seeing the target for the purposes of casting a magic missile, but may well aid in teleportation).\n\nThe reverse of the spell, circle charm, involves the same material compo-nents, but a reversed dance, and has the effect of hiding the caster (only) and objects on his or her person from all locate object, ESP, know alignment, and other spells that locate and divine the thoughts of other creatures, including\n\ncircle dance. Wizard eye, sending and the like are not affected by a circle\n\ndance, nor does it provide a mental bar-rier or protective aid."
+        },
+        {
+          "page": 28,
+          "title": "The Spells of the Forgotten Realms",
+          "table": {
+            "headers": [
+              "Level",
+              "Spell Name",
+              "School",
+              "Book"
+            ],
+            "rows": [
+              [
+                "2",
+                "Circle Dance",
+                "(Divination)",
+                "SW"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "FR4 The Magister",
+      "edition": "1e",
+      "printing": "1987"
+    },
+    "published-spell:adnd1-magister-spells:magic-user-2-skyhook": {
+      "sections": [
+        {
+          "page": 20,
+          "text": "Skyhook (Evocation)"
+        },
+        {
+          "page": 20,
+          "table": {
+            "rows": [
+              [
+                "Level: 2",
+                "Components: V,S,M"
+              ],
+              [
+                "Range: 6\"",
+                "Casting Time: 2 segments"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 20,
+          "text": "Duration: 3 turns + 1 turn/level Saving Throw: None Area of Effect: Special Explanation/Description: With this spell, the magic-user creates a solid hook of force, invisible to all but the caster, at a desired location. The hook need not be attached to anything, and indeed is usually created in midair over a pit or chasm, but remains absolutely immobile. Creatures can hang onto it, ropes be tied to or hooked over it, and so on. It supports up to 666,666 gold pieces weight.\n\nIf the weight limit is exceeded, the skyhook instantly vanishes. Otherwise, it lasts until the spell expires, fading out of the caster’s view as a warning in the final two rounds of its existence. It is too small to be stood upon (e.g. to climb further, or cast spells or fire missile weapons from), but its hook is large enough to permit thick cables and many grasping hands to find purchase. A skyhook, once created, can never move. Ropes, etc., secured to it appear to creatures other than the caster to be tied to nothing. The skyhook is solid enough to harm creatures flying into it or striking it, cannot itself be physically harmed, and, aside from limited wish and more powerful magics of the same sort, can only be affected by a disinte-grate spell which usually destroys a\n\nskyhook instantly (the skyhook saves as if it were its own caster). A dispel magic can only so affect it if the skyhook fails a saving throw equal to its caster’s save vs. spell plus 4.\n\nThe caster of a skyhook can will it out of existence in 1 segment, but need not concentrate upon it to maintain its existence. The material component of this spell is a miniature metal fishhook."
+        },
+        {
+          "page": 28,
+          "title": "The Spells of the Forgotten Realms",
+          "table": {
+            "headers": [
+              "Level",
+              "Spell Name",
+              "School",
+              "Book"
+            ],
+            "rows": [
+              [
+                "2",
+                "Skyhook",
+                "(Evocation)",
+                "SW"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "FR4 The Magister",
+      "edition": "1e",
+      "printing": "1987"
+    },
+    "published-spell:adnd1-magister-spells:magic-user-4-firebrand": {
+      "sections": [
+        {
+          "page": 20,
+          "text": "Firebrand (Evocation)"
+        },
+        {
+          "page": 20,
+          "text": "Reversible Level: 4 Components: V,S,M Range: Touch Casting Time: 4 segments"
+        },
+        {
+          "page": 20,
+          "text": "Duration: 2 rounds plus 1 round/level Saving Throw: None Area of Effect: Special Explanation/Description: By means of this spell, which involves a pinch of sul-phur and a spark of normal flame, the caster creates everburning flame that blazes until the spell duration expires without consuming the object or loca-tion it is cast upon. Instead, the confla-gration sucks air into itself and somehow feeds upon the aether and the spell energy for its burning.\n\nThe spell must be cast on an object or particular physical spot, and cannot be subsequently transferred to another. It can be ended at any time by deliberate will of the caster, but does not require continued concentration on the caster’s part for its existence. The maximum spread of flames created by means of a firebrand is a volume the size of the caster’s fist, times the caster’s level.\n\nThis spell is usually used to make a sword into a flaming-blade weapon. The spell renders it magical for hit pur-poses, and adds normal fiery damage and chances of causing further com-bustion, but does not make any weapon a flametongue or give it any magical pluses. It can also be used to create a torch (cast upon a stick or pole) that remains alight underwater and despite gusts of wind and the like.\n\nThe spell can also give a caster or fel-low creature touched by the caster a non-painful, non-injurious flaming hand or limb, equal in effect to a normal torch or lamp, able to readily burn hair, paper, cobwebs, cloth, and other flam-mables, and able to deal to others not protected by the spell 2-7 points of dam-age per contact (2-5 for a blow, 4-7 for a firm grip upon an unarmored area). Note that although this latter applica-tion of the spell can be visually impres-sive, care must be taken or damage results due to the flamehand thus cre-ated touching its owner’s own hair, clothing, or flammable oil (which, if ignited, will burn any part of the crea-ture it touches, including the flaming areas). Note that more than one hand or foot can be so affected by a single spell,"
+        },
+        {
+          "page": 20,
+          "text": "if the caster is of high enough level (a surface area of 6 square inches per level is affected by such a spell) and these are placed together (e.g. clasped hands) when the spell is cast upon them. Non-living matter used as a spell focus and then separated into smaller pieces (e.g. a flaming stick broken, or a flaming blade shattered) does not become many smaller fires; only one fragment retains the magical effect, and the others do not. Note also that the bearer of such everlasting flame is in no way immune to the effects (heat, flame, smoke) of other fires.\n\nThe reverse, quenchtouch, requires a drop of water as an additional material component, and is cast upon a limb or object in identical manner to firebrand, having identical duration and area of effect properties. The effect created is painless, shimmering black flames that give off no heat nor cold, and do no damage. Whenever they come into con-tact with flame of any sort, however, that flame is instantly and utterly quenched. Any heat in excess of its sur-roundings is drained as well. Normal fires may be extinguished in this way, as can minute meteors and delayed blast fireballs ere they go off, by someone adroit enough to touch or grasp them. Permanent or long-lasting magical (e.g. flametongue swords, fire traps, walls of fire) or natural (e.g. red dragon breath, Type VI demon flames) sources of fire are instantly quenched and prevented from re-igniting or being set off for 1-4 rounds, determined randomly for each instance. Fires of great extent are quenched in a 4\" radius globe per touch of black anti-flame and real flame. Fiery explosions within 4\" of quenchtouch darkflames neutralize and destroy the darkflames, but them-selves dwindle into nothingness in a scattering of sparks, doing 1-4 hit points of damage only to any creatures who are within 4\" of the darkflames (saves versus the explosions—e.g. fireball— still limit such injury to half damage if successfully made by such creatures)."
+        },
+        {
+          "page": 28,
+          "title": "The Spells of the Forgotten Realms",
+          "table": {
+            "headers": [
+              "Level",
+              "Spell Name",
+              "School",
+              "Book"
+            ],
+            "rows": [
+              [
+                "4",
+                "Firebrand",
+                "(Evocation)",
+                "SW"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "FR4 The Magister",
+      "edition": "1e",
+      "printing": "1987"
+    },
+    "published-spell:adnd1-magister-spells:magic-user-5-shandaril-s-tracer": {
+      "sections": [
+        {
+          "page": 21,
+          "text": "Shandaril’s Tracer"
+        },
+        {
+          "page": 21,
+          "text": "(Divination)"
+        },
+        {
+          "page": 21,
+          "table": {
+            "rows": [
+              [
+                "Level: 5",
+                "Components: V,S,M"
+              ],
+              [
+                "Range: 0",
+                "Casting Time: 1 round"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 21,
+          "text": "Duration: Permanent Saving Throw: None Area of Effect: 1 object of up to 1 foot cubic volume Explanation/Description: By means of this spell, a magic-user places a normally-invisible rune on a single, non-living, solid object (typically a chest, book, wand, or gem). Unless dis-pelled, or destroyed when the object it guards is destroyed (both occurrences its caster is immediately aware of), it is permanent. Whenever the protected object is concentrated upon, the spell provides the caster with an awareness of the direction and distance between caster and object—even if on another plane—and whether the object is being"
+        },
+        {
+          "page": 21,
+          "text": "handled or used by another creature or creatures.\n\nCreatures coming into contact with the object are only hazily revealed to the caster of the tracer, who can learn of each its alignment, race, and pres-ence or absence of magical ability—but not a creature’s name, description, or level.\n\nThis precise fix on the location of the object provides the caster with a focus for teleportation or sending other crea-tures to the traced object. Various magi-cal means can reveal the presence of a\n\ntracer, but the caster of the tracer is always aware of their being used, and can act accordingly to prevent him- or herself from being traced in turn, if desired.\n\nShandaril always promptly sends two invisible stalkers off after anyone with magic ability who handles the tome, with instructions to disable, disarm,"
+        },
+        {
+          "page": 21,
+          "text": "strip and render unconscious without slaying or mentally damaging any such being, and then bring tome, being’s belongings, and being to her. She then sends the tome elsewhere by means of magic or servant creatures to where another may find it, and sets to work to wrest what magical knowledge she can out of the unfortunate being ere slaying it.\n\nIf the two stalkers are defeated, Shan-daril sends more powerful creatures. She takes great interest in who has her Workbook, but she also takes care to conceal herself from magical tracing, and does not herself come after the book and risk an ambush or facing a much-superior foe on its own home ground. Shandaril is thought to be a\n\n19th level CE archmage, and the posses-sor of many magical items. She is known to wear two magical rings and bear a wand and a staff at all times."
+        },
+        {
+          "page": 29,
+          "title": "The Spells of the Forgotten Realms",
+          "table": {
+            "headers": [
+              "Level",
+              "Spell Name",
+              "School",
+              "Book"
+            ],
+            "rows": [
+              [
+                "5",
+                "Shandaril’s Tracer",
+                "(Divination)",
+                "SW"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "FR4 The Magister",
+      "edition": "1e",
+      "printing": "1987"
+    },
+    "published-spell:adnd1-magister-spells:magic-user-2-ray-of-ondovir": {
+      "sections": [
+        {
+          "page": 22,
+          "text": "Ray of Ondovir"
+        },
+        {
+          "page": 22,
+          "text": "(Enchantment/Charm)"
+        },
+        {
+          "page": 22,
+          "table": {
+            "rows": [
+              [
+                "Level: 2",
+                "Components: V,S"
+              ],
+              [
+                "Range: 8\"",
+                "Casting Time: 2 segments"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 22,
+          "text": "Duration: 1 round Saving Throw: Neg. Area of Effect: One creature Explanation/Description: By means of this magic, the caster creates a ray of glowing light leaping from his or her fingertips to one target creature. This beam fades out at 8\" distant and has no effect beyond that; if the target crea-ture is beyond range, and no other creature intercepts the ray ere a round passed, the magic has no effect and is lost. But if one living creature is touch-ed by the ray (if several touch it, only the first to do so is affected, regardless of the caster’s wishes), the ray of\n\nOndovir takes effect. A saving throw versus spell at -3 is allowed to any creature so touched by the ray; if failed, the victim attempts to exactly repeat the actions it took in the preceding round. Any attacks and spellcasting begun in the round in which the victim was struck by the ray are ruined. The victim moves about in exactly the same way as he or she did on the previous round, although such actions are not in exactly the same spot as in the previous round if the victim made any move-ments during the second round, prior to the ray’s strike. Such movements are carried out even if they lead into obsta-cles or over cliffs or into chasms. If the target spent the previous round ready-ing weapons, it spends this round doing so too; if it fought with weapons, it duplicates its movements (thus a mobile opponent can easily avoid the victim’s attacks, and strike the victim with rela-tive ease; consider the victim to be -4 on AC). If a spell was cast on the pre-vious round, the victim again attempts to cast the spell, but if a second identical spell has not been memorized by the victim, no spell effect occurs. When this round of helpless repetition is com-plete, the victim is instantly released from all control."
+        },
+        {
+          "page": 28,
+          "title": "The Spells of the Forgotten Realms",
+          "table": {
+            "headers": [
+              "Level",
+              "Spell Name",
+              "School",
+              "Book"
+            ],
+            "rows": [
+              [
+                "2",
+                "Ray of Ondovir",
+                "(Enchantment/Charm)",
+                "TOR"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "FR4 The Magister",
+      "edition": "1e",
+      "printing": "1987"
+    },
+    "published-spell:adnd1-magister-spells:magic-user-3-icelance": {
+      "sections": [
+        {
+          "page": 22,
+          "text": "Icelance (Alteration)"
+        },
+        {
+          "page": 22,
+          "text": "Level: 3 Components: V,S,M Range: 1\" per level Casting Time: 3 segments Duration: Special Saving Throws: None Area of Effect: Special Explanation/Description: This spell only works if ice is present (i.e. in cold or arc-tic condition, or on the round following the release of an ice storm spell). Using a piece of ice and a drop of his or her own spittle, the caster causes scattered pieces of ice, augmented if necessary by water, snow, or even moisture from the air, to form a solid lance of ice. The lance, a slender, pointed cylinder 12 feet in length, forms in mid-air in front of the caster, floating horizontally, with-in the round of casting. It is vulnerable to physical and magical attack in the six segments in which it is forming; in the seventh it flies with blinding speed at a target pointed to by the caster, up to 1\" distant per level of the caster. If it strikes nothing ere reaching its maxi-mum range, it falls apart harmlessly in midair into a cloud of water droplets. The target (which must be a single crea-ture) or any creature that intercepts the lance’s straight path to the target creature suffers the lance’s effects. An icelance strikes as if it were its own caster striking, at +4 to hit, and is for striking purposes (not damage) consid-ered a +4 magical weapon.\n\nAny creature struck is stunned for one round and thrown to the ground violently if they are protected by a wall of force, shield, or similar magic (the lance is not a “normal missile”). Unpro-tected structures suffer 1 point of structural damage. Smaller objects are affected as if by a “crushing blow.” An unprotected creature suffers 5-30 points of damage. An icelance is never deflected to strike something to one side; it shatters completely upon strik-ing any solid object. This spell creates only one lance, and it can only strike once, without delay. If the spell is attempted without ice present, it is wasted; no spell effect occurs."
+        },
+        {
+          "page": 28,
+          "title": "The Spells of the Forgotten Realms",
+          "table": {
+            "headers": [
+              "Level",
+              "Spell Name",
+              "School",
+              "Book"
+            ],
+            "rows": [
+              [
+                "3",
+                "Icelance",
+                "(Alteration)",
+                "TOR"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "FR4 The Magister",
+      "edition": "1e",
+      "printing": "1987"
+    },
+    "published-spell:adnd1-magister-spells:magic-user-5-xult-s-magical-doom": {
+      "sections": [
+        {
+          "page": 23,
+          "text": "Xult’s Magical Doom"
+        },
+        {
+          "page": 23,
+          "text": "(Alteration) Level: 5 Components: V,S,M Range: Touch Casting Time: 5 segments Duration: Special Saving Throw: Neg. Area of Effect: 1\" radius Explanation/Description: By means of a caterpillar cocoon and a pinch of dust, and the tracing of runes during the casting, a magic-user seals a certain object with Xult’s magical doom. The runes are traced with one fingertip over the pages of a book, or a map, and are visible only to a detect magic (they may be harmlessly removed by dispel magic). They prevent unauthorized perusal of the guarded object. Only the caster or someone who is (by chance or deliberately) named in or on the materi-al viewed, or who utters the secret word of deactivation (determined dur-ing casting) when touching the guarded object, can safely examine the object without suffering the doom."
+        },
+        {
+          "page": 23,
+          "text": "The doom affects all creatures within a 1\" radius when it is activated (the acti-vator saves vs. spell at -3; other beings within that radius save at -1). The doom is a specialized polymorph other spell that works instantly upon crea-tures within its radius who fail their saving throws. Affected beings suffer a system shock roll during their transfor-mations.\n\nTransformation is permanent, and is always into the form of a bat, frog, toad, or snake (determine randomly). The intelligence of affected beings is not altered, so if the transformed victims can activate magical items or communi-cate with others so as to bring about their release (another system shock survival roll applies), they are free to do so.\n\nThe doom lasts only for one activa-tion if cast by a magic-user of 11th level or less. A mage of 12th to 23rd level may if he or she desires make the doom last for up to four activations. Mages of higher levels can elect to have their dooms last for one additional activation"
+        },
+        {
+          "page": 23,
+          "text": "per level above 24th. Note that the pas-sage of time has no effect on a doom unless the object it guards is destroyed, and that a single activation can affect more than one creature.\n\nTransformed creatures affected by this spell typically go insane if of over 7 intelligence, as follows: if of 8-12 intelli-gence, insanity after 6 months: if of 13-\n\n16 intelligence, insanity after 8 months; if of 17 intelligence, insanity after 12 months; if of 18 intelligence, insanity after 24 months; if of greater intelli-gence, there is a 13% chance (not cumu-lative) per year of insanity occurring. Such insanity is one of the following forms (from the DUNGEON MASTER’S GUIDE; roll 1d4 to determine which, for each creature): 1) homicidal mania,\n\n2) hebephrenia, 3) suicidal mania, 4) catatonia."
+        },
+        {
+          "page": 29,
+          "title": "The Spells of the Forgotten Realms",
+          "table": {
+            "headers": [
+              "Level",
+              "Spell Name",
+              "School",
+              "Book"
+            ],
+            "rows": [
+              [
+                "5",
+                "Xult’s Magical Doom",
+                "(Alteration)",
+                "TOR"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "FR4 The Magister",
+      "edition": "1e",
+      "printing": "1987"
+    },
+    "published-spell:adnd1-magister-spells:magic-user-4-wall-of-sand": {
+      "sections": [
+        {
+          "page": 24,
+          "text": "Wall of Sand (Evocation)"
+        },
+        {
+          "page": 24,
+          "text": "Level: 4 Components: V,S,M Range: ½\" level Casting Time: 4 segments Duration: 1 round/level Saving Throw: None Area of Effect: Special Explanation/Description: This spell cre-ates a wall of swirling, opaque sand, 1' thick per level of the caster, 12' high, and 4' long per level of the caster. It must be cast so that it rests on a solid surface, and must remain in contact with that surface, although the caster may move it about. The sand is thick and choking; insects cannot fly through it, but will be battered to death, their wings crushed. All creatures save those with infravision will be rendered blind for as long as they are within the wall’s confines, and are -2 to hit and -3 on AC on the round after they emerge from the wall, as they try to draw breath, clear their eyes, ears, mouths, and noses of sand, and so on.\n\nThe sand will extinguish any open flame, and renders breathing difficult. Any creature that needs to breathe will lose 1 hp per round spent within a wall of sand, after an initial round of expo-sure in which no damage occurs.\n\nSpellcasting and speech are both impossible within a wall of sand, and normal vision and tracking also cannot occur. Opponents fighting within a wall of sand are at -4 to hit unless they pos-sess infravision, which reduces their penalty to -2. Creatures possessing infravision can see dimly within the sand (though they must keep clearing sand from their eyes) but cannot see through the sand to areas outside the wall. The sand does not slow move-ment, not is it solid enough to support weight or resist passage. The sand van-ishes at spell expiration. A caster can"
+        },
+        {
+          "page": 24,
+          "text": "move a wall of sand about, shifting it 1\" per round in which such movement is concentrated upon (in other rounds, the caster can take part in such activi-ties as normal combat and/or spellcast-ing without the wall ceasing to exist), so as to block different areas or keep opponents within it. A wall of sand can fit into a smaller space than its dimen-sions allow, simply by collapsing into itself (i.e. the same sand fits into a smaller space). Once so collapsed, it can never expand into its larger dimensions again. The compressed form does no greater damage to creatures within it.\n\nThe caster of such a wall can dispel it at will. The material component for this spell is a handful of sand. Note that elec-trical discharges of any sort (including\n\nlightning bolts) are conducted through-out a wall of sand, free of all its effects, by providing a protected area around the caster. No such spells, short of a lim-ited wish, will permit a continuous hole in such a wall. The tunnel created by a passwall spell, for instance, is clear on the round following casting, begins to collapse on the following round (con-ducting electricity and obscuring vision, but not preventing speech or spellcasting, or causing hp damage or combat penalties), and is gone com-pletely, obliterated by the shifting sands, by the third round."
+        },
+        {
+          "page": 29,
+          "title": "The Spells of the Forgotten Realms",
+          "table": {
+            "headers": [
+              "Level",
+              "Spell Name",
+              "School",
+              "Book"
+            ],
+            "rows": [
+              [
+                "4",
+                "Wall of Sand",
+                "(Evocation)",
+                "UM"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "FR4 The Magister",
+      "edition": "1e",
+      "printing": "1987"
+    },
+    "published-spell:adnd1-magister-spells:magic-user-7-nezram-s-ruby-ray": {
+      "sections": [
+        {
+          "page": 24,
+          "text": "Nezram's Ruby Ray"
+        },
+        {
+          "page": 24,
+          "text": "(Alteration) Level: 7 Components: V,S,M Range: 1\"/level Casting Time: 7 segments Duration: 1 segment/level Saving Throw: None Area of Effect: Special Explanation/Description: The material component for this spell is a ruby of not less than 1,000 gp value, which is con-sumed in the casting, and causes a red ray of force to lash out from the caster’s pointing finger; where it touches, webs (a la the spell or magical item function) and viscid globs melt away, locks (nor-mal and magical) open, triggering any traps attached thereto, knots untie, and"
+        },
+        {
+          "page": 25,
+          "text": "chains and straps loosen and fall away.\n\nA ruby ray will destroy wizard locks, holds on portals, and permanently break holes in forcecages, shields, and\n\nwalls of force (although it does not cause such effects to be totally destroyed.) The ray may be ended at will by the caster. It can affect only one creature (see below) or device per seg-ment. It will destroy any magic jar upon contact.\n\nIf a ruby ray touches any creature (or the direct shape or prison of a con-cealed creature) that has been magi-cally transformed (e.g. turned to stone, polymorphed, affected by Tenser’s\n\ntransformation, et cetera) or concealed (e.g. by a statue spell, an illusion, or invisibility), the ray restores the crea-ture to its original form. If a creature has been altered several times, it is changed back to its original form. Such transformations are empowered by the ray’s magic with such delicacy that a system shock survival roll is never required. Such transformations are involuntary (no saving throw), taking one entire round to complete after the touch of the ray. During that time, the creature being changed back can only think and use psionics. It is physically helpless—it cannot voluntarily move, speak, attack, or cast spells or exercise spell-like powers. Such creatures are in no way under the control of the caster of the ray. Beings who are astral or ethereal, or in another dimensional space through the use of blink, rope trick, or a portable hole or similar magi-cal item, cannot be reached by a ruby ray. The ray cannot penetrate anti-magic shells or stronger magical barri-ers (e.g. prismatic sphere) and cannot penetrate solid matter (with the excep-tions already noted). Thus, it cannot reach imprisoned creatures. A ray will be destroyed if its caster begins to cast another spell, teleports or dimension doors or passes into another plane, or is rendered unconscious or feeble-minded."
+        },
+        {
+          "page": 29,
+          "title": "The Spells of the Forgotten Realms",
+          "table": {
+            "headers": [
+              "Level",
+              "Spell Name",
+              "School",
+              "Book"
+            ],
+            "rows": [
+              [
+                "7",
+                "Nezram’s Ruby Ray",
+                "(Alteration)",
+                "UM"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "FR4 The Magister",
+      "edition": "1e",
+      "printing": "1987"
+    },
+    "published-spell:adnd1-magister-spells:magic-user-7-spelltrap": {
+      "sections": [
+        {
+          "page": 25,
+          "text": "Spelltrap"
+        },
+        {
+          "page": 25,
+          "text": "(Abjuration/Alteration) Level: 7 Components: V,S,M Range: Special Casting Time: 7 segments Duration: 1 round/level Saving Throw: None Area of Effect: Special Explanation/Description: When this spell is cast, the magic-user causes an oval, glowing ball of silvery hue to form in the air over (1' to 2' above) his or her head. It floats there silently until the spell expires, and need not be further concentrated upon to maintain its exist-ence. Any spell, spell-like power, or magical item effect that is cast directly upon the magic-user (as opposed to area-effect magics) will be attracted to, and utterly absorbed by, this floating spelltrap. This includes magic missiles and other never-missing spells. Except by visual observation, the caster of the spelltrap will not know the precise nature (and level) of any spells absorbed by the trap, but will always feel the absorption of each and every spell absorbed by the trap. The trap can only absorb spells of the sixth level and lower, and spell-like abilities of like or lesser power. During any round in which the caster is awake, alert, and not engaged in spellcasting, he or she may mentally direct the spelltrap to unleash one spell upon a target, who must be within 1\" per level of the cast-er.\n\nThe spelltrap unleashes the spell exactly as it was cast (except for the new choice of target and the above-mentioned range) and with normal effects.\n\nOnly one spell per round can be so unleashed from a spelltrap. At the expiration of a spelltrap, its energies (including any stored spells) dissipate harmlessly and are lost. But if a spelltrap is ever overloaded, it will explode with deadly effect, in a burst of pure energy that deals 6-24 points of blast damage to all within 2\", and stuns all survivors for 1-2 rounds thereafter. (All items within this radius must save vs. fireball; no creatures’ saving throws are allowed to"
+        },
+        {
+          "page": 25,
+          "text": "lessen or escape damage.) A spelltrap can only hold spell energy in spell levels equal to twice the number of experience levels of the caster, at any one time. Thus, a seventeenth-level wizard’s spelltrap could hold a maximum of thirty-four spell levels during any round, and would explode if thirty-five or more were taken in. A spelltrap can absorb any number of spells during a single round—if a party hurls a variety of spells and item effects at it, all will be tracelessly absorbed until the maximum capacity is exceeded. Even a mage who realizes the danger from overloading can unleash only one spell per round from the trap, and will never be aware what is being released until the effects begin. (Released magics could well aid opponents.) Such releases are at random once the controlling magic-user wills the\n\ntrap to let something out, never first in, first out or any similar pattern. A caster cannot will a spelltrap out of existence, nor escape it by teleporting or employ-ing protective barriers; the spelltrap will always accompany him or her. There is one curious anomaly to spelltrap absorption; the casting of a dispel magic on a trap will always cause the trap to— by itself, and in addition to any unleash-ings d i r e c t e d b y the trap’s wielder—unleash one spell at random directly at the caster of the dispel magic. (This is the only case in which a spelltrap will release more than one spell in a given round; if the caster wills it to release a spell, both spells will be cast out of the trap.) If no spells have been absorbed by the spelltrap, nothing will be unleashed, but in both cases the spelltrap will absorb the dispel magic and itself remain in existence.\n\nMissile attacks upon a spelltrap have no effect; direct physical attacks drain a spelltrap of one spell, at random (unleashed directly upon the attacker in addition to any unleashings ordered by the trap-wielder). The material com-ponents of this spell are a diamond or diamond fragment of not less than 2,000 gp value and a moonstone of any size, both consumed in the casting."
+        },
+        {
+          "page": 29,
+          "title": "The Spells of the Forgotten Realms",
+          "table": {
+            "headers": [
+              "Level",
+              "Spell Name",
+              "School",
+              "Book"
+            ],
+            "rows": [
+              [
+                "7",
+                "Spelltrap",
+                "(Abjuration/Alteration)",
+                "UM"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "FR4 The Magister",
+      "edition": "1e",
+      "printing": "1987"
+    },
+    "published-spell:adnd1-magister-spells:magic-user-9-spellstrike": {
+      "sections": [
+        {
+          "page": 26,
+          "text": "Spellstrike (Alteration)"
+        },
+        {
+          "page": 26,
+          "text": "Level: 9 Components: V Range: 1\"/level Casting Time: 1 segment Duration: Permanent Saving Throw: None Area of Effect: Special Explanation/Description: This rare and potent magic enables the magic-user to instantly negate, and cancel all effects of, any one spell. The spell may only be one that took effect in the previous round, or that is being cast in the same round as the spellstrike is uttered.\n\nThe precise nature of the spell need not be known to the caster of the spell-strike, but a particular spell must be willed to not be—i.e. “whatever spell\n\nthat being is casting” or “the spell that made X turn purple last round”, not “any spell that affected X last round.”\n\nSpellstrike does not cause a spell to be reflected back on anyone, but merely to cease to exist, and dissipate harmlessly. Spell-like powers are affected by this spell, but magic item and artifact powers are not. Permanency is affected by a spellstrike, but contingency (and spells tied to it), alter reality, limited\n\nwish, and wish are not."
+        }
+      ],
+      "incomplete": false,
+      "book": "FR4 The Magister",
+      "edition": "1e",
+      "printing": "1987"
+    },
+    "published-spell:adnd1-magister-spells:magic-user-2-dire-charm": {
+      "sections": [
+        {
+          "page": 26,
+          "text": "Dire Charm"
+        },
+        {
+          "page": 26,
+          "text": "(Enchantment/Charm)"
+        },
+        {
+          "page": 26,
+          "table": {
+            "rows": [
+              [
+                "Level: 2",
+                "Components: V,S"
+              ],
+              [
+                "Range: 12\"",
+                "Casting Time: 1 segment"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 26,
+          "text": "Duration: 1-4 rounds plus 1 round/level Saving Throw: Neg. Area of Effect: One person Explanation/Description: By means of this magic, the caster charms one per-son (“person” is defined as for the charm person spell) to enjoy killing, and to indiscriminately attack friend or foe nearby. The target creature is allowed an initial saving throw, but if this is failed the victim instantly attacks all liv-ing creatures visible to him or her, seek-ing to slay, until the spell expires (the\n\n1-4 extra rounds beyond the levels of the magic-user are determined ran-domly and secretly by the DM). The caster is the sole exception to this mur-derous behavior; the charmed creature never harms or menaces the caster, and always attacks beings approaching the caster over other creatures. Such a ber-serker is not under the direct control of the caster, and gains no special physical endurance, strength, or other abilities by means of this spell."
+        },
+        {
+          "page": 28,
+          "title": "The Spells of the Forgotten Realms",
+          "table": {
+            "headers": [
+              "Level",
+              "Spell Name",
+              "School",
+              "Book"
+            ],
+            "rows": [
+              [
+                "2",
+                "Dire Charm",
+                "(Enchantment/Charm)",
+                "VMIE"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "FR4 The Magister",
+      "edition": "1e",
+      "printing": "1987"
+    },
+    "published-spell:adnd1-magister-spells:magic-user-7-vipergout": {
+      "sections": [
+        {
+          "page": 26,
+          "text": "Vipergout"
+        },
+        {
+          "page": 26,
+          "text": "(Conjuration/Summoning)"
+        },
+        {
+          "page": 26,
+          "table": {
+            "rows": [
+              [
+                "Level: 7",
+                "Components: V,S,M"
+              ],
+              [
+                "Range: 0",
+                "Casting Time: 7 segments"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 26,
+          "text": "Duration: 5 rounds plus 1 round/level Saving Throw: None Area of Effect: Special Explanation/Description: By means of this magic, the casting of which involves a piece of snakeskin (or a por-tion of a dead snake) which is con-\n\nsumed by the magic, the caster instantly teleports snakes to his or her location. These living snakes appear in the caster’s mouth, and are vomited forth. They do not choke or otherwise harm the caster, and never attack him or her. Until the spell expires, they serve the caster, fighting to the death. The snakes are normal- and not giant-sized varieties, and may be both venom-ous and constrictors. One snake appears for every three levels of the"
+        },
+        {
+          "page": 27,
+          "text": "caster (rounding down); a maximum of six serpents can issue from a caster’s mouth in any one round. Until they have all issued forth, speech, spellcast-ing, or pronunciation of magical item activation words on the caster’s part is impossible. The caster can breathe nor-mally, can swallow without affecting the arrival of the snakes, and can freely engage in movement and combat.\n\nSummoned snakes range in armor class from 9 to 6, move 12\" to 16\" per round, have up to 2+2 hit dice, and attack by biting for 1-2 damage (plus, if venomous, poison of Insinuative Types A, B, or C) and/or constricting for 2-5 points of damage per round. While the spell lasts, the caster’s control of the snakes cannot be broken by any means except slaving the caster or the snakes — dispel magic and charm magics do not end or overcome the caster’s control of the reptiles. Controlled snakes attack or not as the caster wills, switch targets if desired, constrict with-out harming (or biting), use their coils and jaws to gnaw ropes or turn keys, carry wands to the caster or move oth-er small objects about, and engage in other non-combat activities.\n\nHowever, a vipergout does not enable a caster to empower a snake with spe-cial powers, increased dexterity or intelligence, or force a snake to attack itself."
+        },
+        {
+          "page": 29,
+          "title": "The Spells of the Forgotten Realms",
+          "table": {
+            "headers": [
+              "Level",
+              "Spell Name",
+              "School",
+              "Book"
+            ],
+            "rows": [
+              [
+                "7",
+                "Vipergout",
+                "(Conjuration, Summoning)",
+                "VMIE"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "FR4 The Magister",
+      "edition": "1e",
+      "printing": "1987"
+    },
+    "published-spell:adnd1-magister-spells:magic-user-7-the-simbul-s-synostodweomer": {
+      "sections": [
+        {
+          "page": 27,
+          "text": "The Simbul's Synostodweomer"
+        },
+        {
+          "page": 27,
+          "text": "(Alteration/Necromantic)"
+        },
+        {
+          "page": 27,
+          "table": {
+            "rows": [
+              [
+                "Level: 7",
+                "Components: V,S"
+              ],
+              [
+                "Range: 0",
+                "Casting Time: 7 segments"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 27,
+          "text": "Duration: Special Saving Throws: None Area of Effect: Special Explanation/Description: Similar to a power possessed only by the most pow-erful of the mysterious incantatrices (see description), this spell allows the caster to use the magical energy of any spell already memorized by the caster to heal the caster or another being.\n\nThis second spell must be cast in the round following the casting of the syn-ostodweomer; even if this subsequent casting is incomplete or interrupted, the synostodweomer works. The sec-ond spell is lost from the caster’s mind, and any material components are con-sumed in the normal manner—but rather than taking effect, the spell’s energy is channeled into the caster, who can absorb its energy as healing or pass it on by direct touch to another (single) being. Only if there is excess energy can the caster choose to heal both self and another being—the other being is completely healed, and the\n\nremaining energy heals the caster (excess energy being lost). Such healing occurs in the round following the infu-sion of spell energy. If the caster has"
+        },
+        {
+          "page": 27,
+          "text": "extra energy but is unable to touch another injured creature during this time, the extra energy is lost. A spell used to heal by this means yields energy enough to heal 2 hp of damage per level of the spell. Once the synostodweomer is cast, whatever spell the caster casts on the following rounds is used to heal, regardless of the caster’s subsequent wishes or the level of the spell unleashed. If no spell is cast on the fol-lowing round, the magic is lost and no healing occurs. Spells from scrolls and spell-like magical items effects, as well as spells cast by beings other than the caster of the synostodweomer, cannot be used for such healing."
+        },
+        {
+          "page": 29,
+          "title": "The Spells of the Forgotten Realms",
+          "table": {
+            "headers": [
+              "Level",
+              "Spell Name",
+              "School",
+              "Book"
+            ],
+            "rows": [
+              [
+                "7",
+                "The Simbul’s Synostodweomer",
+                "(Alteration/Necromantic)",
+                "VMIE"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "FR4 The Magister",
+      "edition": "1e",
+      "printing": "1987"
+    }
+  }
+}

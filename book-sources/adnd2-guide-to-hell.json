@@ -1,0 +1,64 @@
+{
+  "bookId": "adnd2-guide-to-hell",
+  "entries": {
+    "published-magic:extra:adnd2-guide-to-hell:agrippa": {
+      "sections": [
+        {
+          "page": 24,
+          "text": "An agrippa is a blasphemous tome that purports to hold within it the secret of summoning devils and other evil spirits. It is usually at least 5 feet tall, and has pages made of human skin. Said to hold the heat and fury of hellfire in its pages, an agrippa is a potent magical item that can cause madness and death.\n\nThe secret of the agrippa is that a devil lies bound within it. This devil seeks a mortal of lawful evil alignment to become its keeper. Any character of different alignment who even touches the agrippa takes 2d12 points of damage from searing fire (half if a saving throw vs. spell is made). If the offender is a spellcaster, he must make an additional save vs. spell or become feebleminded (as per the 5th-level wizard spell).\n\nShould a spellcaster of lawful evil alignment touch the book, the bound devil will take the opportunity to offer its services. The devil offers spells of summoning and, more important, the true names of many important devils in Hell. When examined, the book is found to contain an enormous list of names, but most of them are incorrect or out of date. Nonetheless, many wizards succumb to this temptation and bring the agrippa home with them. Due to the power of the book, an agrippa is usually kept suspended from the ceiling in chains.\n\nIt is up to the DM to determine how many real true names are listed in an agrippa, but 2-5 (1d4+1) is a reasonable number. These names are buried among hundreds of others, however, making their detection difficult."
+        },
+        {
+          "page": 25,
+          "text": "A wizard who simply picks one at random has a 1% chance of picking an authentic true name. Agrippas also usually contain versions of such spells as cacofiend, spirit wrack, and true name.\n\nAn agrippa becomes strangely attached to its keeper. Should he or she ever die, the agrippa has a 50% chance of lashing out at the friends or loved ones of the deceased. Any appropriate target within 5 miles of the agrippa must save vs. spell or be affected by cause disease or bestow curse (the 3rd-level cleric spells). The DM chooses which spell affects which victim, as well as the potency of the disease."
+        }
+      ],
+      "book": "Guide to Hell",
+      "edition": "2e",
+      "printing": "1999"
+    },
+    "published-magic:extra:adnd2-guide-to-hell:amulet-of-faith": {
+      "sections": [
+        {
+          "page": 25,
+          "text": "Amulets of faith are found among the followers of crusading deities such as St. Cuthbert. They are made of sapphire, usually in the shape of the god’s holy symbol. These items are never given to those not of the church.\n\nThe wearer of an amulet of faith gains a +2 bonus to all saving throws vs. spells and spell-like abilities used by devils. The amulet also provides immunity to possession by a mezzikim (see Chapter 7)."
+        }
+      ],
+      "book": "Guide to Hell",
+      "edition": "2e",
+      "printing": "1999"
+    },
+    "published-magic:extra:adnd2-guide-to-hell:axe-of-biting": {
+      "sections": [
+        {
+          "page": 25,
+          "text": "An axe of biting is a diabolic weapon forged in Hell. A few of these weapons have made their way to the Prime Material Plane, either as war booty or gifts for agents of the infernal.\n\nThese axes are made from the bones of creatures from the Lower Planes. Each axe is carved from a single piece of bone, engraved with dark runes, and soaked in blood. The axe head bristles with razor-sharp teeth, which chew through the armor and flesh of opponents with ease. A weapon of evil, an axe of biting cannot be wielded by those of neutral or good alignment.\n\nThe axe of biting is a battle axe +3 that inflicts 1d8+1/1d10+1 damage. If it hits an opponent using a shield of any kind, the shield must make a saving throw of 15 or be destroyed by the axe’s chewing teeth. Magical shields receive their plus as a bonus to the saving throw."
+        }
+      ],
+      "book": "Guide to Hell",
+      "edition": "2e",
+      "printing": "1999"
+    },
+    "published-magic:extra:adnd2-guide-to-hell:crossbow-of-devil-slaying": {
+      "sections": [
+        {
+          "page": 25,
+          "text": "This specially enchanted crossbow is +1 to hit and inflicts +4 damage vs. devils. Bolts fired from the crossbow can hit any devil, regardless of how impervious they are to other magical weapons."
+        }
+      ],
+      "book": "Guide to Hell",
+      "edition": "2e",
+      "printing": "1999"
+    },
+    "published-magic:extra:adnd2-guide-to-hell:scourge-of-delight": {
+      "sections": [
+        {
+          "page": 25,
+          "text": "The scourge of delight is a wicked weapon used by the forces of Hell. Made of the cured skin of tanar’ri slain in the Blood War, it is a whip with as many as a dozen tails, each embedded with hooked barbs that tear the flesh. The scourge provides a +2 bonus to hit and to damage, but its true power is more subtle. When a target is hit with the scourge of delight, he must save vs. spell to resist its effects. If the save is failed, the victim suddenly feels invigorated, despite his horrific wounds. From then on, the victim derives pleasure from each wound inflicted on him and actively seeks to receive more wounds (from any weapon, not just the scourge). Players of characters hit by the scourge must tell the DM their characters’ current hit points, and from this point forward the DM keeps track of them in secret. The victim never has any idea how wounded he is until he dies, and death is a sweet release. Healing spells of any kind (including potions) are horribly painful, and the victim will not submit to them if he has any choice. The magic of the scourge lasts until the victim receives a remove curse."
+        }
+      ],
+      "book": "Guide to Hell",
+      "edition": "2e",
+      "printing": "1999"
+    }
+  }
+}

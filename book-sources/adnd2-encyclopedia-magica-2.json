@@ -1,0 +1,17 @@
+{
+  "bookId": "adnd2-encyclopedia-magica-2",
+  "entries": {
+    "published-magic:extra:adnd2-encyclopedia-magica-2:dust-of-revealing": {
+      "sections": [
+        {
+          "page": 422,
+          "text": "of Revealing\nXP Value: 1,000\nGP Value: 4,000\nDRAGON Magazine 126\nThis special dust is commonly found in one or\nmore eggshell grenades, the price is one such\npowder-filled grenade. When released into the\nair, the dust magically expands to fill a 30-foot,\nradial area. Everything in this area that is dis-\nguised is revealed for what it truly is.\nShapechangers (such as lycanthropes and\nhengeyokai) are forced into their natural forms,\nall magical and mundane disguises are removed,\nand spells such as face and apparition are nulli-\nfied. Unlike dust of appearance, dust of revealing\ndoes not reveal invisible, astral, ethereal, or out-\nof-phase creatures."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume II",
+      "edition": "2e",
+      "printing": "1995"
+    }
+  }
+}

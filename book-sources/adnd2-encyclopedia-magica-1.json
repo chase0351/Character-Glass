@@ -1,0 +1,17 @@
+{
+  "bookId": "adnd2-encyclopedia-magica-1",
+  "entries": {
+    "published-magic:extra:adnd2-encyclopedia-magica-1:abacus-of-calculation": {
+      "sections": [
+        {
+          "page": 25,
+          "text": "Abacus of Calculation\nXP Value: 1,200\nGP Value: 12,000\nDRAGON Magazine 73\nThis device is a simple wooden frame, about 8 by\n10 inches. Several heavy wires are strung across\nthe frame, parallel to one another. On each wire\nare 10 wooden balls. When mathematical formu-\nlas involving numbers (adding, subtracting, mul-\ntipingly, dividing and simple operations) are\nspoken near the object, the balls shift about and\nthe answer is spoken aloud by a disembodied\nvoice."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "bookId": "odnd-wintercon-tsojconth",
+  "entries": {
+    "published-magic:extra:odnd-wintercon-tsojconth:daouds-wondrous-lanthorn": {
+      "sections": [
+        {
+          "page": 8,
+          "pageLabel": "PDF leaf 8 (unpaginated)",
+          "text": "THE LANTHORN: This artifact has many powers. When its jeweled faces are raised it sheds a golden light which causes those basking in the glow to feel a sense of well-being. It never burns out. Three of its sides can be shuttered, and the fourth has four prisms which can be slipped across the crystal lens in order to gain certain effects:"
+        },
+        {
+          "page": 8,
+          "pageLabel": "PDF leaf 8 (unpaginated)",
+          "table": {
+            "headers": [],
+            "rows": [
+              [
+                "Saphire",
+                "beam causes FEAR as wand"
+              ],
+              [
+                "Emerald",
+                "HASTE spell"
+              ],
+              [
+                "Topaz",
+                "SLOW spell"
+              ],
+              [
+                "Ruby",
+                "HOLD spell"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 8,
+          "pageLabel": "PDF leaf 8 (unpaginated)",
+          "text": "The colored beams from the lanthorn reach out in a narrow ray for a maximum of 30'. Up to 15' there is no saving throw, but beyond that there is a save vs. magic for all effects. It takes 1 melee turn to put a prism in place or change from one to another. In a confused situation, there is a 25% chance that the wrong lens will slip into place. If all are put in place, a blinding beam of light will go forth 60' — save vs. magic or blind for 2-12 melee rounds. The colored lens can also be placed on the 4 faces of the lanthorn, and if it is then spun, all within a 20' radius, save the holder of the artifact, become confused for as long as the lanthorn is spun.\n\nWhile the lanthorn burns continually, each time the colored lenses are uses, the lanthorn must be replenished or the user runs the risk of having it react in an unexpected manner. Daoud's lamp can be used so as to employ each of the colored prisms twice or all at once for a period of 1 turn, twice before this danger occurs. After 2 usages, a small compartment in the bottom of the device must be filled with crushed gems (1,000 GP each of saphires, emeralds, topazes, and rubies, or 6,000 GP worth of miscellaneous gems). If this is not done, there is a 25% chance that the beam desired will fail to be magical. If all are used at once, there is a 10% chance of complete failure and a 10% chance that the user will also be affected by the magic, i.e. confused or blinded. It is also rumored that possession of this item will cause the owner to become reclusive and suspicious, fearing that others desire to possess the lanthorn. Its value is between 101,000 and 200,000 GP if offered for sale."
+        }
+      ],
+      "book": "The Lost Caverns of Tsojconth",
+      "edition": "OD&D",
+      "printing": "1976 WinterCon V tournament"
+    }
+  }
+}

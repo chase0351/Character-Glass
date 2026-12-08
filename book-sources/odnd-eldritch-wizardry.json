@@ -1,0 +1,1914 @@
+{
+  "bookId": "odnd-eldritch-wizardry",
+  "entries": {
+    "published-magic:od-d:supplement-iii-eldritch-wizardry:0": {
+      "sections": [
+        {
+          "page": 40,
+          "text": "THE INVULNERABLE\nCOAT OF ARN\nThis relic of a bygone age is a shining coat of chainmail. It covers the chest and abdomen and\nwill fit any humanoid-type regardless of size. It renders the areas protected completely\ninvulnerable to physical attacks, protects the wearer from spells like +5 armor, from fire like a\nring of fire resistance and from the effects of acid, cold and disease totally. It also has two powers\nfrom TABLE I. one from TABLE IV, and one from TABLE III.\nSuggested powers:  Actual powers:\nTABLE I:  IJ,  IP\nTABLE III:  III D\nTABLE IV:  IV G",
+          "title": "THE INVULNERABLE COAT OF ARN"
+        },
+        {
+          "page": 51,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IJ",
+                "Invisibility."
+              ],
+              [
+                "IP",
+                "Move at double speed."
+              ]
+            ]
+          },
+          "title": "TABLE I"
+        },
+        {
+          "page": 52,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IIID",
+                "User becomes 2 inches shorter each time artifact is used."
+              ]
+            ]
+          },
+          "title": "TABLE III"
+        },
+        {
+          "page": 53,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IVG",
+                "User has a poison touch. Any human he touches must make a saving throw against poison."
+              ]
+            ]
+          },
+          "title": "TABLE IV"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "9th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-iii-eldritch-wizardry:1": {
+      "sections": [
+        {
+          "page": 41,
+          "text": "THE MACE OF CUTHBERT\nThe Mace of Cuthbert is a very holy relic of the times of St. Cuthbert. Usable only by good\nclerics, its power is largely unknown (+5 to hit and damage!) and it is hard to use. It has Two\npowers from TABLE I, two from TABLE II, and one from TABLE IV.\nSuggested powers:  Actual powers:\nTABLE I:  JIA, IX\nTABLE II:  IIM, IIV\nTABLE IV:  IVI",
+          "title": "THE MACE OF CUTHBERT"
+        },
+        {
+          "page": 51,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IX",
+                "Fire resistance."
+              ]
+            ]
+          },
+          "title": "TABLE I"
+        },
+        {
+          "page": 51,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IIM",
+                "Dispel magic four times per day."
+              ],
+              [
+                "IIV",
+                "Death spell twice per day."
+              ]
+            ]
+          },
+          "title": "TABLE II"
+        },
+        {
+          "page": 53,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IVI",
+                "This artifact (which appears as some type of weapon) has no power whatever until it is used to kill a certain, predetermined type of monster (example: a vampire). Once this type is killed with the relic, the relic immediately regains all of its powers. However, whenever another certain, predetermined type of monster is sighted (example: a troll), the artifact compels the user to attack and slay the monster, and when this is com- pleted, the artifact loses all of its powers until another monster of the same type as fir- st mentioned (i.e.: the vampire) is killed."
+              ]
+            ]
+          },
+          "title": "TABLE IV"
+        }
+      ],
+      "incomplete": true,
+      "sourceNote": "Printed suggested powers with no matching code in the named table: JIA under Table I.",
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "9th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-iii-eldritch-wizardry:2": {
+      "sections": [
+        {
+          "page": 41,
+          "text": "THE SWORD OF KAS\nAnother item connected with the legend of the lich Vecna is the Sword of Kas, his onetime\nbodyguard. This sword is said to have a thin, grey blade of some metallic substance. Its powers\nare only dimly hinted at by legend, but Kas was said to be the mightiest swordsman of his age.\nThe Sword has +3 bonus, +5 vs. undead, demons and godlings, and an Intelligence of 18 and\nego of 18. It also has one extraordinary power that is normally available to swords. It is evil, and\nif possible, it will control any fighter who picks it up and turn him evil. Additionally, it has One\npower from TABLE I, two from TABLE II, and one from TABLE IV and one from TABLE V.\nThis sword will, of course, attempt to dominate its owner.\nSuggested powers:  Actual powers:\nTABLE I:  IR\nTABLE II:  IIS, IIG\nTABLE IV: IVA\nTABLE V:  VM\nPlus the normal die rolls for powers of swords.",
+          "title": "THE SWORD OF KAS"
+        },
+        {
+          "page": 51,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IR",
+                "Water breathing."
+              ]
+            ]
+          },
+          "title": "TABLE I"
+        },
+        {
+          "page": 51,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IIG",
+                "Serious wound of double effect twice a day."
+              ],
+              [
+                "IIS",
+                "User may become ethereal twice per day."
+              ]
+            ]
+          },
+          "title": "TABLE II"
+        },
+        {
+          "page": 52,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IVA",
+                "As long as user has artifact/relic on his person, he acts as a magic drainer. ANY magic directed at him will have no effect, he can use no magic himself, and any magic item which touches any part of his body will permanently lose its magical ability."
+              ]
+            ]
+          },
+          "title": "TABLE IV"
+        },
+        {
+          "page": 53,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "VM",
+                "User may restore one lost level (as in Restoration Spell) once per week (perhaps one drained from a nearby friendly player character . . .)"
+              ]
+            ]
+          },
+          "title": "TABLE V"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "9th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-iii-eldritch-wizardry:3": {
+      "sections": [
+        {
+          "page": 41,
+          "text": "THE AXE OF THE DWARVISH LORDS\nThis axe was forged from the heart of a volcano by a dwarvish king long forgotten. It passed\nfrom father to son until it disappeared in battle over a thousand years ago. Since then it has been\nrumored to have appeared in various places around the world. The axe has all of the fighting\nqualities of a sword of sharpness. In addition it confers on its user all of the natural abilities of\ndwarves, i.e., infravisions. the ability to detect sloping passages, traps and new construction.\nAfter prolonged use it tends to make its user resemble a dwarf; he becomes shorter, stockier and\ngrows a profuse beard. Also it has One power from TABLE II. one from TABLE III, one from\nTABLE IV, and one from TABLE V.\nSuggested powers:  Actual powers:\nTABLE II:  IIO\nTABLE III: IIIC\nTABLE IV: IVK\nTABLE V:  VC",
+          "title": "THE AXE OF THE DWARVISH LORDS"
+        },
+        {
+          "page": 51,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IIO",
+                "Teleport twice per day."
+              ]
+            ]
+          },
+          "title": "TABLE II"
+        },
+        {
+          "page": 52,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IIIC",
+                "User sustains double damage when attacked while using artifact/relic."
+              ]
+            ]
+          },
+          "title": "TABLE III"
+        },
+        {
+          "page": 53,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IVK",
+                "Each day that the owner of this relic wishes to make use of its powers, he must first sacrifice a human being to the relic (possible a player-character!). The relic will then function normally for 24 hours. After that another sacrifice must be made or the relic will cease to function."
+              ]
+            ]
+          },
+          "title": "TABLE IV"
+        },
+        {
+          "page": 53,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "VC",
+                "User granted one wish per week."
+              ]
+            ]
+          },
+          "title": "TABLE V"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "9th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-iii-eldritch-wizardry:4": {
+      "sections": [
+        {
+          "page": 42,
+          "text": "THE WAND OF ORCUS\nThe Wand of Orcus is a rod of obsidian topped by a skull. When used by any other than Orcus\nhimself, the wand has a 50% chance of annihilating any creature, except types such as Princes,\nHigh Devils, Saints, Godlings, etc., merely by touch, but subjects the user to one of the effects\nfrom TABLE III each time this is tried. In addition, the wand confers on its user three powers for\nTABLE I.\nSuggested Powers:  Actual powers:\nTABLE I:  IP, IU, IW\nTABLE III: IIG",
+          "title": "THE WAND OF ORCUS"
+        },
+        {
+          "page": 51,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IP",
+                "Move at double speed."
+              ],
+              [
+                "IU",
+                "Cure light wounds once per day."
+              ],
+              [
+                "IW",
+                "Speak with animals."
+              ]
+            ]
+          },
+          "title": "TABLE I"
+        }
+      ],
+      "incomplete": true,
+      "sourceNote": "Printed suggested powers with no matching code in the named table: I, IIG under Table III.",
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "9th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-iii-eldritch-wizardry:5": {
+      "sections": [
+        {
+          "page": 42,
+          "text": "THE ROD OF SEVEN PARTS\nThe seven parts of this rod are scattered in various places around the world. When the first part\n(the smallest) is found, it appears as a small wand, but it does nothing and has no powers. It will,\nhowever, lead its user in the direction of the second part of the rod, if the user wishes to try to\nfind it. If and when the second part of the rod is found, it must be connected to the first part\nuntil the third part is found. If the parts are not found in order, the out-of-order parts will\nrandomly teleport away from the user. From then on, until the last part is found and assembled,\nthe user may not let go of the rod (unless, of course, he dies). The first two parts of the rod, when\nassembled, have the effect of one power from TABLE III (a mild one), and leads the user to the\nthird part. When found and assembled, the third part stops the second part from having any\nfurther effect, gives the user one of the powers from TABLE I, and leads the user to the fourth\npart. The addition of each new piece gives the rod only the power of the new piece. The fourth\npiece gives the rod one power from TABLE IV, and leads the user to the fifth piece. The fifth\npiece has a power from TABLE II and leads the user to the sixth piece. The sixth piece has a\npower from TABLE III (a very strong one) and leads the user to the seventh piece. The seventh\nhas one power from TABLE V. Once the assembly process has begun, the rod cannot be\ndisassembled by the user, but once it is completely assembled, there is a 5% chance each time it\nis used that all the pieces will separate and must be assembled in the proper order (and with the\neffect of each piece) again.\nSuggested Powers;  Actual Powers:\nPART 2 -\nTABLE III: IIII\nPART 3 -\nTABLE I:  IP\nPART 4 —\nTABLE IV: IVH\nPART 5-\nTABLE II:  UN\nPART 6 —\nTABLE:  IIIC\nPART 7 —\nTABLE:  VJ",
+          "title": "THE ROD OF SEVEN PARTS"
+        },
+        {
+          "page": 51,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IP",
+                "Move at double speed."
+              ]
+            ]
+          },
+          "title": "TABLE I"
+        },
+        {
+          "page": 52,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IIIC",
+                "User sustains double damage when attacked while using artifact/relic."
+              ],
+              [
+                "IIII",
+                "User attacks anyone within 20 feet."
+              ]
+            ]
+          },
+          "title": "TABLE III"
+        },
+        {
+          "page": 53,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IVH",
+                "User cannot touch or be touched by any type of metal, it simply passes through him with no effect."
+              ]
+            ]
+          },
+          "title": "TABLE IV"
+        },
+        {
+          "page": 53,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "VJ",
+                "All of user's abilities are raised to scores of 18 ((00) for strength), as long as user owns the relic."
+              ]
+            ]
+          },
+          "title": "TABLE V"
+        }
+      ],
+      "incomplete": true,
+      "sourceNote": "Printed suggested powers with no matching code in the named table: UN under Table II.",
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "9th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-iii-eldritch-wizardry:6": {
+      "sections": [
+        {
+          "page": 43,
+          "text": "THE CODEX OF THE INFINITE\nPLANES\nLong ago the wizard-cleric who ruled the Isles of Woe lost in the Lake of Unknown Depths used\nthis work to gain knowledge of great power. It is told that this arcane wisdom is what eventually\nwrought the downfall of the mage-priest and caused the waters to swallow his domain. In any\nevent, the Codex of the Infinite Planes somehow survived the cataclysm, for the Wizard Tzoonk,\nbefore his disappearance recorded the following:\n\"... and thereupon the voice belled forth in tones of hollow iron and spoke of the Coming of the\nCity of the Gods. Such future events interested me not, no I gave the command: 'Answer in th ..\n.' (here the fragment becomes entirely illegible) . . . so knowing both the secret and the spell\nwhich would unlock the Way to this horde of the Demon Prince Nql . . . (another break in the\nwriting unfortunately occurs here). . . gathered the nine as required and proceeded forth. With\nme in addition were the dyoph servants necessary to transport the Code, for I would not leave it\nbehind on even so perilous a journey as this.\" (Here the entire fragment ends.)\nFrom this, and vague rumors, it would seem that the Codex is of unusually large size for even so\nmagical a tome as it is, and that it is difficult to transport. To open the book is to court instant\ndeath and total annihilation, for it is 99% certain to destroy those who dare to seek instant\nmastery of its contents. If any person under 10th level dare to even touch its cover it will slay him\njust as surely. The Codex has three powers from TABLE I, one from TABLE II, one from\nTABLE HI, one from TABLE IV and two from TABLE V.\nSuggested powers:  Actual powers:\nTABLE I:  IM. IZ, IG\nTABLE II:  MR\nTABLE III:  IIIM\nTABLE IV:  IVK\nTABLE V:  VF, VG",
+          "title": "THE CODEX OF THE INFINITE PLANES"
+        },
+        {
+          "page": 51,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IG",
+                "Read magix."
+              ],
+              [
+                "IM",
+                "Clairvoyance."
+              ],
+              [
+                "IZ",
+                "Speak with plants."
+              ]
+            ]
+          },
+          "title": "TABLE I"
+        },
+        {
+          "page": 52,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IIIM",
+                "After a set number of uses, the user of this relic is transformed into either a very minor demon or a very minor godling. He is thenceforth at the complete beck and call of a certain major demon/godling, and may as well start a new character."
+              ]
+            ]
+          },
+          "title": "TABLE III"
+        },
+        {
+          "page": 53,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IVK",
+                "Each day that the owner of this relic wishes to make use of its powers, he must first sacrifice a human being to the relic (possible a player-character!). The relic will then function normally for 24 hours. After that another sacrifice must be made or the relic will cease to function."
+              ]
+            ]
+          },
+          "title": "TABLE IV"
+        },
+        {
+          "page": 53,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "VF",
+                "User may raise dead fully once per day."
+              ],
+              [
+                "VG",
+                "User becomes super charismatic. Any creature of same alignment who can com- municate with user will willingly serve user (without compensation) for 1-6 turns. Af- ter that time the enchantment wears off and they will no longer serve in any case and may become hostile."
+              ]
+            ]
+          },
+          "title": "TABLE V"
+        }
+      ],
+      "incomplete": true,
+      "sourceNote": "Printed suggested powers with no matching code in the named table: MR under Table II.",
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "9th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-iii-eldritch-wizardry:7": {
+      "sections": [
+        {
+          "page": 43,
+          "text": "THE HAND OF VECNA\nThe Hand of Vecna appears to be a dried, shriveled and blackened hand, such as could have\nbeen caused by having been burned. The hand (and it is also rumored in dark passageways, an\neye) is the sole remains of an ancient lich who was so powerful that he was able to imbue his hand\nwith wondrous/horrible powers and to enable it to survive even after his long-undead body had\nteased to exist.\nIf the hand is pressed against the stump of an arm, the \"wearer\" is able to use its various powers,\nalthough he must determine them by trial and error. The hand causes the user to become totally\nevil, but even a \"detect evil\" spell will not reveal this. Once the hand is pressed to the stump of\nan arm. it affixes itself to the arm, and can only be removed under certain conditions. Until one\nof the \"primary powers\" (listed below) is used, the hand may be removed at will (of course, the\nuser is still minus his normal hand). With each use of a \"primary power,\" the chance of\nremoving the hand is reduced from 100% by 10%. After ten uses, the hand can never be\nremoved. Secondary powers may be used as often as desired, without the drastic effects of use of\nprimary powers. Each time a primary power is used successfully, the user is subject to one of the\npenalties listed in Table III of the ARTIFACTS & RELICS TABLES. NONE OF THE\nEFFECTS OF THE HAND MAY BE ALTERED IN ANY WAY. EVEN WISHES OR ACTS\nOF THE GODS ARE USELESS IN THIS REGARD.",
+          "title": "THE HAND OF VECNA"
+        },
+        {
+          "page": 44,
+          "text": "The secondary powers include one from TABLE IV and four from TABLE I.\nThe \"primary powers\" are used by extending the fingers of the hand in different combinations.\nUse about sixteen combinations (i.e.. clenched fist, index finger extended, all fingers extended,\netc.) and have about six do nothing. Use ten powers from TABLE II and one from TABLE V.\nAlso, the touch of the Hand of Vecna has the effect of one power from TABLE II.\nOnce again, nothing may alter the effect of the hand on the user!\nSuggested powers:  Actual powers:\nTABLE I:  IA  IO IL IV\nTABLE II:  IIB  IID IIJ IIK, IIO, IIR. IIT, II, IIV, IIX, IIY\nTABLE III:  IIIM\nTABLE IV: IVJ\nTABLE V:  VK"
+        },
+        {
+          "page": 51,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IA",
+                "Levitation."
+              ],
+              [
+                "IL",
+                "Fly."
+              ],
+              [
+                "IO",
+                "Infravision."
+              ],
+              [
+                "IV",
+                "Detect traps and secret doors."
+              ]
+            ]
+          },
+          "title": "TABLE I"
+        },
+        {
+          "page": 51,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IIB",
+                "Sleep (also affects up to one creature of any level). 3 times per day."
+              ],
+              [
+                "IID",
+                "Generate a double effect slow spell twice a day."
+              ],
+              [
+                "IIJ",
+                "Finger of Death with -4 on saving throw once per day."
+              ],
+              [
+                "IIK",
+                "Regenerate up to one half of all points lost in combat."
+              ],
+              [
+                "IIO",
+                "Teleport twice per day."
+              ],
+              [
+                "IIR",
+                "Monster summoning once per day."
+              ],
+              [
+                "IIT",
+                "X-Ray vision."
+              ],
+              [
+                "IIV",
+                "Death spell twice per day."
+              ]
+            ]
+          },
+          "title": "TABLE II"
+        },
+        {
+          "page": 52,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IIX",
+                "Touch turns opponent's bones to jelly — usable once per day."
+              ],
+              [
+                "IIY",
+                "Locates treasure as follows (select one): 1. silver, gold, etc. within 90' 2. gems within 60' 3. magic within 10'"
+              ]
+            ]
+          },
+          "title": "TABLE II"
+        },
+        {
+          "page": 52,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IIIM",
+                "After a set number of uses, the user of this relic is transformed into either a very minor demon or a very minor godling. He is thenceforth at the complete beck and call of a certain major demon/godling, and may as well start a new character."
+              ]
+            ]
+          },
+          "title": "TABLE III"
+        },
+        {
+          "page": 53,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IVJ",
+                "Use of this artifact/relic causes the user to eventually become ethereal every time he is under stress. Each time it is used, the user has a 2% chance (cumulative) of going ethereal when he is under stress; i.e., after 10 uses he has a 20% chance of becoming ethereal when he is under stress. Being under stress is defined as any situation where the user faces any monster, trap, place or person which the user is uncertain that he can conquer or solve. After 50 uses, the user will become ethereal every time that he is under stress. The ethereal state lasts until the stress is removed."
+              ]
+            ]
+          },
+          "title": "TABLE IV"
+        },
+        {
+          "page": 53,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "VK",
+                "User of this artifact will always receive a premonition of danger, just before the event occurs. It will not tell him what to expect, just that there is danger near."
+              ]
+            ]
+          },
+          "title": "TABLE V"
+        }
+      ],
+      "incomplete": true,
+      "sourceNote": "Printed suggested powers with no matching code in the named table: II under Table II.",
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "9th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-iii-eldritch-wizardry:8": {
+      "sections": [
+        {
+          "page": 44,
+          "text": "THE EYE OF VECNA\nIt is also said, but not in the hearing of strangers, that when the mighty lien, Vecna, finally met\nhis doom, that one of his eyes survived along with his hand. The eye may or may not have\noriginally belonged to Vecna, as it is said to glitter much in the same manner as the eye of a\nfeline. If the eye is pressed in the empty socket of a human's head, it grafts itself to the head of\nthe user and gives him remarkable powers!\nOnce placed, the eye cannot be removed, and it turns the user unalterably chaotic. The eye has\nthree \"secondary powers\" from TABLE I and one from TABLE II, which can be used with no\nadverse effect on the user. However, the eye has one \"primary power\" from TABLE V which,\nwhen used, causes the user to suffer the effects of one of the powers from TABLE III.\nTHE EFFECTS OF THE EYE ON THE USER MAY NOT BE ALTERED IN ANY MANNER,\nEVEN BY WISHES.\nSuggested powers:  Actual powers:\nTABLE I:  ID, IN, IR\nTABLE II:  IIL\nTABLE HI:  IIS\nTABLE V:  VC",
+          "title": "THE EYE OF VECNA"
+        },
+        {
+          "page": 51,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "ID",
+                "User immune to disease."
+              ],
+              [
+                "ID",
+                "User has no need to eat or drink."
+              ],
+              [
+                "IN",
+                "Clairaudience."
+              ],
+              [
+                "IR",
+                "Water breathing."
+              ]
+            ]
+          },
+          "title": "TABLE I"
+        },
+        {
+          "page": 51,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IIL",
+                "Paralization with -3 on saving throw three times a day."
+              ]
+            ]
+          },
+          "title": "TABLE II"
+        },
+        {
+          "page": 53,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "VC",
+                "User granted one wish per week."
+              ]
+            ]
+          },
+          "title": "TABLE V"
+        }
+      ],
+      "incomplete": true,
+      "sourceNote": "Printed suggested powers with no matching code in the named table: IIS under Table HI. The source prints more than one power row for ID.",
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "9th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-iii-eldritch-wizardry:9": {
+      "sections": [
+        {
+          "page": 44,
+          "text": "BABA YAGA'S HUT\nSomewhere there reportedly exists this relic of the greatest wizardress of all time. Baba Yaga.\nHer hut is a smallish-appearing hovel, about 10'-15' in diameter, and it stands on but two\nstrange stilts. The interior of this hut, however, is ten times the outer diameter, it is filled with\nrich furnishings and minor magical items, and its walls are equal to stone five feet thick.\nFurthermore, the stilts it stands upon are actually gigantic bird-like legs which can carry the hut\nover any sort of terrain — 36\"/turn in wet places. 24\"/turn on normal terrain. 12\"/turn through\nforests, over rough and rocky ground or up or down mountainous land. The legs of the hut are\nable to deliver mighty blows to any intruder rash enough to come near without invitation. Each\nmelee round the hut's legs are able to strike once, with a 30% hit probability, doing from 3-24\npoints of damage. The Hut also has one power from TABLE IV.\nSuggested powers:  Actual powers:\nTABLE IV:  IV H",
+          "title": "BABA YAGA'S HUT"
+        },
+        {
+          "page": 53,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IVH",
+                "User cannot touch or be touched by any type of metal, it simply passes through him with no effect."
+              ]
+            ]
+          },
+          "title": "TABLE IV"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "9th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-iii-eldritch-wizardry:10": {
+      "sections": [
+        {
+          "page": 45,
+          "text": "IRON FLASK OF TUERNY THE\nMERCILESS\nThis heavy metal urn is small enough to be carried easily despite its weight. It is closed with a\nturnip-shaped stopper covered with mighty runes, for it contains the Groaning Spirit. This is\neither a devil or demon of some small power, and it can be loosed and sent forth to perform evil\nerrands. The one who possesses this artifact must know the word of opening the stopper; the\nspell which commands the slave of the flask, and the word of closure which insures that the\ncreature cannot escape until called forth. This artifact has one power from TABLE V, one from\nTABLE IV. and two from TABLE II.\nSuggested powers:  Actual powers:\nTABLE II:  IIO, IIQ\nTABLE IV:  IVL\nTABLE V:  VK",
+          "title": "IRON FLASK OF TUERNY THE MERCILESS"
+        },
+        {
+          "page": 51,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IIO",
+                "Teleport twice per day."
+              ],
+              [
+                "IIQ",
+                "Stone-flesh twice per day."
+              ]
+            ]
+          },
+          "title": "TABLE II"
+        },
+        {
+          "page": 53,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IVL",
+                "The item destroys from 50% to 100% of the treasure of its owner by consuming it in order to sustain its own power."
+              ]
+            ]
+          },
+          "title": "TABLE IV"
+        },
+        {
+          "page": 53,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "VK",
+                "User of this artifact will always receive a premonition of danger, just before the event occurs. It will not tell him what to expect, just that there is danger near."
+              ]
+            ]
+          },
+          "title": "TABLE V"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "9th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-iii-eldritch-wizardry:11": {
+      "sections": [
+        {
+          "page": 45,
+          "text": "QUEEN EHLISSA'S MARVELOUS\nNIGHTINGALE\nThis bejewelled songbird seems to actually spring to life when its mechanism is activated. The\ncreature is held within a fine mesh of golden wires, much like the cage of a real bird, and when\nset in motion the nightingale opens its glittering wings, hops to the highest perch in the cage and\nperforms. It is rumored that the eyes of this artifact can shoot forth scintillating rays of brilliant\ncolor, each color having a different effect: its songs likewise are able to work magical wonders;\nand if the rays and songs are directed in combination highly powerful spells are supposedly\nwoven. It is known that the device throws forth a protective sphere, preventing detection or\nmagical (or psionic) intrusion in a 30' radius. Those within this sphere are reported to neither\nhunger nor thirst as long as they remain within. Queen Ehlissa bent all to her will with the enchantments of the device, and throughout her reign of several centuries the nightingale never\nescaped its confinement. The Nightingale has two powers from TABLE I, one from TABLE II,\none from TABLE III and one from TABLE V.\nSuggested powers:  Actual powers:\nTABLE I:  IK, IW\nTABLE II:  IID\nTABLE III:  IIIS\nTABLE V:  VM",
+          "title": "QUEEN EHLISSA'S MARVELOUS NIGHTINGALE"
+        },
+        {
+          "page": 51,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IK",
+                "Detect evil (or good if evil, or both if neutral)"
+              ],
+              [
+                "IW",
+                "Speak with animals."
+              ]
+            ]
+          },
+          "title": "TABLE I"
+        },
+        {
+          "page": 51,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IID",
+                "Generate a double effect slow spell twice a day."
+              ]
+            ]
+          },
+          "title": "TABLE II"
+        },
+        {
+          "page": 52,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IIIS",
+                "There is an increasing chance that the power confined in the object will break free, take over the wielder of the item by destroying this individual's soul, and then (masquerading as the person) kill all of the hirelings and associates of the person. The chance should range from 1% to 4%, cumulative, per use of the item."
+              ]
+            ]
+          },
+          "title": "TABLE III"
+        },
+        {
+          "page": 53,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "VM",
+                "User may restore one lost level (as in Restoration Spell) once per week (perhaps one drained from a nearby friendly player character . . .)"
+              ]
+            ]
+          },
+          "title": "TABLE V"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "9th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-iii-eldritch-wizardry:12": {
+      "sections": [
+        {
+          "page": 46,
+          "text": "THE MACHINE OF LUM THE MAD\nThis gigantic piece of intricate machinery is far too heavy and bulky to move by hand. It may be\nteleported or dimension doored, but other means of transportation will probably result in the\ndestruction of the machine's delicate workings. If the machine is dropped after a teleport, etc., it\nwill lose at least one function and. if it falls far enough, be destroyed. It is far too complex to be\nrepaired. The machine has 70 levers and 30 dials. It also has a type of booth large enough for\nfour people to stand inside. If a person or item is inside the booth, and a lever is pulled or a dial\nturned there may be an effect on the person or object inside. Of the 70 levers and 30 dials, 20 are\nno longer functioning due to the extreme age of the machine. The other items should have effects\ndrawn from the tables in this back of the section and from the creative mind of the DM.\nSuggested powers:\nTABLE I:  25 of the powers.\nTABLE II:  25 of the powers.\nTABLE III:  10 of the powers.\nTABLE IV:  10 of the powers.\nTABLE V:  10 of the powers.",
+          "title": "THE MACHINE OF LUM THE MAD"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "9th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-iii-eldritch-wizardry:13": {
+      "sections": [
+        {
+          "page": 46,
+          "text": "THE MIGHTY SERVANT OF LEUK-O\nThis relic of a visiting race of space travelers is a towering automaton of metal, crystal and some\nfibrous material of unknown origins. Given the proper commands it can perform as a fighting\nmachine, mode of transportation or method of magical attack. It is nine feet tall, six feet wide\nand four feet thick, which makes it readily apparent to any viewer and causes intelligent\ncreatures to make a saving throw for fear (the viewer gets a +2 on his die roll however). It is\nreportedly armor class -5 and can repair itself at 2 points per turn even while otherwise occupied.\nIt can withstand up to 50 hit points and is totally magic resistant. Heat, cold, acid and various\nother conditions have no effect on it, but lightning will do one point of damage per die that the\nbolt is worth. Weapons (even of magical nature) will only do one half of their normal damage to\nthe servant. It is very slow and moves only 3\" per turn and strikes but once per turn. It has only a\n15% chance to hit an opponent (only 5% if the opponent has a dexterity of 15 or more), but if it\nhits, the opponent will suffer 10-100 points of damage. The Servant also has two powers from\nTABLE I, one from TABLE II, one from TABLE III and one from TABLE IV. It will only obey\nthose who find the secret method to automate it, and it can only function for 24 hours, before it\nmust spend two hours recharging.\nSuggested powers:  Actual powers:\nTABLE I:  IA, IH\nTABLE II:  IIB\nTABLE III:  IIIN\nTABLE IV:  IVC",
+          "title": "THE MIGHTY SERVANT OF LEUK-O"
+        },
+        {
+          "page": 51,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IA",
+                "Levitation."
+              ],
+              [
+                "IH",
+                "Light."
+              ]
+            ]
+          },
+          "title": "TABLE I"
+        },
+        {
+          "page": 51,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IIB",
+                "Sleep (also affects up to one creature of any level). 3 times per day."
+              ]
+            ]
+          },
+          "title": "TABLE II"
+        },
+        {
+          "page": 52,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IIIN",
+                "This artifact compels the user to go on a HOLY QUEST. As soon as the user fulfills a quest, he is immediately sent on yet another quest."
+              ]
+            ]
+          },
+          "title": "TABLE III"
+        },
+        {
+          "page": 52,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IVC",
+                "User becomes permanently chaotic."
+              ]
+            ]
+          },
+          "title": "TABLE IV"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "9th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-iii-eldritch-wizardry:14": {
+      "sections": [
+        {
+          "page": 47,
+          "text": "THE JACINTH OF INESTIMABLE\nBEAUTY\nThis indescribably lovely gem is huge sized and exquisitely cut. It is rumored that it was once the\nproperty of the fabled Shah Cham' Ponee. Its glowing orange luster immediately causes all who\nview it to make a saving throw against a charm. It also is rumored to have other magical\nproperties of unusual nature. The jewel must be held forth in order for its powers to operate. It\nhas one TABLE IV power, two TABLE III powers, three TABLE II powers, and two TABLE I\npowers.\nSuggested Powers:  Actual powers:\nTABLE I:  IQ, IV\nTABLE II:  IIN, IIV, IIL\nTABLE III:  IIE, IIT\nTABLE IV:  IVB",
+          "title": "THE JACINTH OF INESTIMABLE BEAUTY"
+        },
+        {
+          "page": 51,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IQ",
+                "User protected against attacks as if wearing +1 armor."
+              ],
+              [
+                "IV",
+                "Detect traps and secret doors."
+              ]
+            ]
+          },
+          "title": "TABLE I"
+        },
+        {
+          "page": 51,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IIL",
+                "Paralization with -3 on saving throw three times a day."
+              ],
+              [
+                "IIN",
+                "Generate a 20 die lightning bolt once per day."
+              ],
+              [
+                "IIV",
+                "Death spell twice per day."
+              ]
+            ]
+          },
+          "title": "TABLE II"
+        },
+        {
+          "page": 52,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IVB",
+                "User becomes permanently lawful."
+              ]
+            ]
+          },
+          "title": "TABLE IV"
+        }
+      ],
+      "incomplete": true,
+      "sourceNote": "Printed suggested powers with no matching code in the named table: IIE under Table III, IIT under Table III.",
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "9th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-iii-eldritch-wizardry:15": {
+      "sections": [
+        {
+          "page": 47,
+          "text": "THE CRYSTAL OF THE EBON FLAME\nThis relic is a crystal-like substance slightly smaller than a human skull. It constantly emits rays\nof brilliant light, which when seen cause any viewer (except one who is touching the crystal) to\nmake a saving throw for fear, even friends of the user. If the saving throw is made, another check\nneed not be made for 15 minutes. The crystal has, in its center a small, darting ebon flame. If the\nflame is gazed upon, the powers of the crystal may be used. The Crystal of the Ebon Flame has\none power from TABLE V, one from TABLE IV. one from TABLE III, one from TABLE II. and\ntwo from TABLE I.\nSuggested powers:  Actual powers:\nTABLE I:  II, IQ\nTABLE II:  III\nTABLE III:  IIIF\nTABLE IV:  IIVH\nTABLE V:  VB",
+          "title": "THE CRYSTAL OF THE EBON FLAME"
+        },
+        {
+          "page": 51,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "II",
+                "Detect invisible objects."
+              ],
+              [
+                "IQ",
+                "User protected against attacks as if wearing +1 armor."
+              ]
+            ]
+          },
+          "title": "TABLE I"
+        },
+        {
+          "page": 51,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "III",
+                "Cold ray of 10 dice effect three times a day."
+              ]
+            ]
+          },
+          "title": "TABLE II"
+        },
+        {
+          "page": 52,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IIIF",
+                "As IIIB, but only 25% chance of loss."
+              ]
+            ]
+          },
+          "title": "TABLE III"
+        },
+        {
+          "page": 53,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "VB",
+                "Time stop once per day."
+              ]
+            ]
+          },
+          "title": "TABLE V"
+        }
+      ],
+      "incomplete": true,
+      "sourceNote": "Printed suggested powers with no matching code in the named table: IIVH under Table IV.",
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "9th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-iii-eldritch-wizardry:16": {
+      "sections": [
+        {
+          "page": 48,
+          "text": "REWARD'S MYSTICAL ORGAN\nWhat mighty and terrible enchantments are possible with this great relic?! This musical\ninstrument is related to be of huge size, consisting of 77 great and small pipes, and a console with\nmany black and white keys and 13 stops which cause the pipes to sound in different voices. The\nbellows is reportedly a conjured and chained air elemental. Even though time and neglect have\nsupposedly made several of the stops and a number of the keys unworkable, this magical organ\nmust still be able to perform the most powerful of conjurations and spell works. Care must be\ntaken, however, that the person using it does not set the wrong stops, thus changing his magic,\nfailing to properly bind what is summoned, or making the spell backfire upon himself. Proper\nmanipulation of the keys, both with regard to which are depressed at the same time and in\nregard to what order they are played in , must be carefully considered; otherwise, the alignment\nof the magic or the musician himself can be mistaken or changed.",
+          "title": "REWARD'S MYSTICAL ORGAN"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "9th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-iii-eldritch-wizardry:17": {
+      "sections": [
+        {
+          "page": 48,
+          "text": "HORN OF CHANGE\nThree blasts on this horn will cause a variety of things, at random. Each time the horn is used,\nroll a die to determine which table will be consulted, and then roll again to see which of the effects will take place. The horn appears the same as a horn of blasting. The horn may be used any\nnumber of times with the effect being determined separately each time.",
+          "title": "HORN OF CHANGE"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "9th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-iii-eldritch-wizardry:18": {
+      "sections": [
+        {
+          "page": 48,
+          "text": "THE RING OF GAX\nThis is a ring of platinum set with an unusual stone which cannot be identified even by a dwarf\nor jeweler. The stone has eight faces and can be turned so that any of the eight faces points\nforward. Each of these eight positions has a separate power, and can be used on command.\nHowever, the stone will frequently turn at random by itself, so it is necessary to try a random setting each time the ring is used. After that the user must know how many faces the stone must be\nturned to get to his desired setting. It is impossible to mark either the stone or the band in any\nway, so the first try each time the ring is used must be a random try and is rolled for by the\nreferee. The Ring of Gax has one power from TABLE V, one from TABLE IV, one from TABLE\nIII, two from TABLE II, and three from TABLE I.\nSuggested powers:  Actual powers:\nTABLE I.  IL, IS, IV\nTABLE II: IIP, IIW\nTABLE III: III\nTABLE IV: IVL\nTABLE IV: VH\nTABLE V:  VH",
+          "title": "THE RING OF GAX"
+        },
+        {
+          "page": 51,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IL",
+                "Fly."
+              ],
+              [
+                "IS",
+                "Wizard eye."
+              ],
+              [
+                "IV",
+                "Detect traps and secret doors."
+              ]
+            ]
+          },
+          "title": "TABLE I"
+        },
+        {
+          "page": 51,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IIP",
+                "Conjure one elemental, djinn., efreet, or invisible stalker once per day."
+              ],
+              [
+                "IIW",
+                "Power Word stun once per day."
+              ]
+            ]
+          },
+          "title": "TABLE II"
+        },
+        {
+          "page": 53,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IVL",
+                "The item destroys from 50% to 100% of the treasure of its owner by consuming it in order to sustain its own power."
+              ]
+            ]
+          },
+          "title": "TABLE IV"
+        },
+        {
+          "page": 53,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "VH",
+                "Finger of Death with no saving throw twice per day."
+              ]
+            ]
+          },
+          "title": "TABLE V"
+        }
+      ],
+      "incomplete": true,
+      "sourceNote": "Printed suggested powers with no matching code in the named table: III under Table III, VH under Table IV.",
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "9th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-iii-eldritch-wizardry:19": {
+      "sections": [
+        {
+          "page": 49,
+          "text": "THE CROWNS,\nORBS AND SCEPTRES\nThere are several sets of the Crown, Orb and Sceptre, one for each alignment. They are scattered\nacross the world and well hidden. Each item is only useful to one who is of the same alignment as\nthe item, others take 2-24 points of damage when touching it (or use an effect from TABLE III).\nEach item has two powers from TABLE I and one from TABLE II. If one owns two items of the\nsame alignment, the powers of both are useable, and, in addition, one power from TABLE V and\none from TABLE IV are gained. If all three of the same alignment are owned by the same\nperson, another power from TABLE V is added and one from TABLE III may be added\n(referee's option).\nIf the owner of one item finds another of the relics which is not of the same alignment, he takes\n2-24 points of damage and is subject to one of the effects of TABLE III upon touching the\nsecond item (this is dependent upon how radically opposed the alignments of the two items are).\nThe Crowns of the various alignments look very similar, as do the Orbs and Sceptres. Obviously\na Detect Evil (or good) Spell will have no effect on them.\nSuggested powers:  Actual powers:\nOrbs\nIH. IL\nIID\nSceptres\nIQ, IT\nIIP\nCrowns\nTABLE I: IB. IF\nTABLE II: IIH\nIf two items owned:\nTABLE IV: IVA\nTABLE V: VL\nIf all three owned:\nTABLE III: IIIT\nTABLE V: VA",
+          "title": "THE CROWNS, ORBS AND SCEPTRES"
+        },
+        {
+          "page": 51,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IB",
+                "ESP"
+              ],
+              [
+                "IF",
+                "Detect magic."
+              ]
+            ]
+          },
+          "title": "TABLE I"
+        },
+        {
+          "page": 51,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IIH",
+                "Shape change once per day."
+              ]
+            ]
+          },
+          "title": "TABLE II"
+        },
+        {
+          "page": 52,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IIIT",
+                "The item causes greed and desire in any person viewing it. There is a 10% cumulative chance that each time any person sees the item he will attack the owner, slay him, and take it for himself."
+              ]
+            ]
+          },
+          "title": "TABLE III"
+        },
+        {
+          "page": 52,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IVA",
+                "As long as user has artifact/relic on his person, he acts as a magic drainer. ANY magic directed at him will have no effect, he can use no magic himself, and any magic item which touches any part of his body will permanently lose its magical ability."
+              ]
+            ]
+          },
+          "title": "TABLE IV"
+        },
+        {
+          "page": 53,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "VA",
+                "User may summon a demon once per day. The demon will serve the user for 2-24 turns."
+              ],
+              [
+                "VL",
+                "Artifact will Legend Lore and Commune upon command by the user."
+              ]
+            ]
+          },
+          "title": "TABLE V"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "9th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-iii-eldritch-wizardry:20": {
+      "sections": [
+        {
+          "page": 49,
+          "text": "THE THRONE OF THE GODS\nThis massive gold-inlaid throne was crafted by an ancient race in honor of their gods. It is carved\ninto the heart of a mountain and cannot be moved, even magically because it is still a part of the\nmountain. Anyone seated on the throne will receive at least one item of magic, but can only be a\nrecipient once. Also, he who sits on the throne, can use and is subject to the powers of the throne.\nThe throne has four powers from TABLE I, five from TABLE II, one from TABLE III. and one\nfrom TABLE V.\nSuggested powers:  Actual powers:\nTABLE I:  IM, IT, IC, IC\nTABLE II: IIO, IIA, IIV, IIY, IIZ\nTABLE III IIIH\nTABLE V: VF",
+          "title": "THE THRONE OF THE GODS"
+        },
+        {
+          "page": 51,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IC",
+                "Speak with dead."
+              ],
+              [
+                "IM",
+                "Clairvoyance."
+              ],
+              [
+                "IT",
+                "Telekinesis."
+              ]
+            ]
+          },
+          "title": "TABLE I"
+        },
+        {
+          "page": 51,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IIA",
+                "Charm monster with -3 on saving throw twice a day."
+              ],
+              [
+                "IIO",
+                "Teleport twice per day."
+              ],
+              [
+                "IIV",
+                "Death spell twice per day."
+              ]
+            ]
+          },
+          "title": "TABLE II"
+        },
+        {
+          "page": 52,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IIY",
+                "Locates treasure as follows (select one): 1. silver, gold, etc. within 90' 2. gems within 60' 3. magic within 10'"
+              ],
+              [
+                "IIZ",
+                "Has the power of a Gem of Seeing when held by the owner."
+              ]
+            ]
+          },
+          "title": "TABLE II"
+        },
+        {
+          "page": 52,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IIIH",
+                "Relic gives off a gas which renders all within 30 feet unconscious for 2 hours (use saving throw for poison)."
+              ]
+            ]
+          },
+          "title": "TABLE III"
+        },
+        {
+          "page": 53,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "VF",
+                "User may raise dead fully once per day."
+              ]
+            ]
+          },
+          "title": "TABLE V"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "9th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-iii-eldritch-wizardry:21": {
+      "sections": [
+        {
+          "page": 50,
+          "text": "These crystalline artifacts are about the size of a human head and have the imprisoned essence\nof a dragon. The material from which the orb is made has a diamond hardness and any attempts\nused to discover whether the object has magical properties will always fail. There are five different orbs, as follows:\n1) The Orb of the Hatchling. This orb has two powers from TABLE I only. This orb, as all of\nthe others, has an intelligence, but this orb must obey any person who speaks the language of\ndragons.",
+          "title": "Orb of the Hatchling"
+        },
+        {
+          "page": 50,
+          "table": {
+            "headers": [
+              "Table",
+              "Suggested powers"
+            ],
+            "rows": [
+              [
+                "TABLE I:",
+                "IB, IE"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 51,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IB",
+                "ESP"
+              ]
+            ]
+          },
+          "title": "TABLE I"
+        }
+      ],
+      "incomplete": true,
+      "sourceNote": "Printed suggested powers absent from the power tables: IE.",
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "9th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-iii-eldritch-wizardry:22": {
+      "sections": [
+        {
+          "page": 50,
+          "text": "These crystalline artifacts are about the size of a human head and have the imprisoned essence\nof a dragon. The material from which the orb is made has a diamond hardness and any attempts\nused to discover whether the object has magical properties will always fail. There are five different orbs, as follows:\n2) The Orb of the Dragonette. This orb is as above, except that it has one power from TABLE I,\none from TABLE II and one from TABLE IV.",
+          "title": "Orb of the Dragonette"
+        },
+        {
+          "page": 50,
+          "table": {
+            "headers": [
+              "Table",
+              "Suggested powers"
+            ],
+            "rows": [
+              [
+                "TABLE I:",
+                "IK, IS"
+              ],
+              [
+                "TABLE II:",
+                "III"
+              ],
+              [
+                "TABLE IV:",
+                "IVF"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 51,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IK",
+                "Detect evil (or good if evil, or both if neutral)"
+              ],
+              [
+                "IS",
+                "Wizard eye."
+              ]
+            ]
+          },
+          "title": "TABLE I"
+        },
+        {
+          "page": 51,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "III",
+                "Cold ray of 10 dice effect three times a day."
+              ]
+            ]
+          },
+          "title": "TABLE II"
+        },
+        {
+          "page": 53,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IVF",
+                "User becomes fantastically strong but clumsy. Treat as a 18(00) strength, except that instead of receiving a +4 hit he receives a -5 to hit and is equally clumsy in casting spells, is prone to drop items, damage breakable ones with his incredible strength, etc."
+              ]
+            ]
+          },
+          "title": "TABLE IV"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "9th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-iii-eldritch-wizardry:23": {
+      "sections": [
+        {
+          "page": 50,
+          "text": "These crystalline artifacts are about the size of a human head and have the imprisoned essence\nof a dragon. The material from which the orb is made has a diamond hardness and any attempts\nused to discover whether the object has magical properties will always fail. There are five different orbs, as follows:\n3) The Orb of the Dragon. This orb is as the others, except that it has two powers from TABLE\nI, two from TABLE II and one from TABLE III.",
+          "title": "Orb of the Dragon"
+        },
+        {
+          "page": 50,
+          "table": {
+            "headers": [
+              "Table",
+              "Suggested powers"
+            ],
+            "rows": [
+              [
+                "TABLE I:",
+                "IT"
+              ],
+              [
+                "TABLE II:",
+                "IIV, IIY"
+              ],
+              [
+                "TABLE III:",
+                "IIP"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 51,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IT",
+                "Telekinesis."
+              ]
+            ]
+          },
+          "title": "TABLE I"
+        },
+        {
+          "page": 51,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IIV",
+                "Death spell twice per day."
+              ]
+            ]
+          },
+          "title": "TABLE II"
+        },
+        {
+          "page": 52,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IIY",
+                "Locates treasure as follows (select one): 1. silver, gold, etc. within 90' 2. gems within 60' 3. magic within 10'"
+              ]
+            ]
+          },
+          "title": "TABLE II"
+        }
+      ],
+      "incomplete": true,
+      "sourceNote": "Printed suggested powers with no matching code in the named table: IIP under Table III.",
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "9th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-iii-eldritch-wizardry:24": {
+      "sections": [
+        {
+          "page": 50,
+          "text": "These crystalline artifacts are about the size of a human head and have the imprisoned essence\nof a dragon. The material from which the orb is made has a diamond hardness and any attempts\nused to discover whether the object has magical properties will always fail. There are five different orbs, as follows:\n4) The Great Firedrake's Orb. This orb differs from the first two in that it has an intelligence\nand ego rating which are used in the same manner as a magic sword's ratings. The owner\nonly controls the orb if his Strength and Intelligence ratings combined (as modified for\nwounds) are greater than the Intelligence and Ego of the orb combined. The orb has an Intelligence of 12 and an Ego of 12. This orb has two powers from TABLE I, one from TABLE\nII, one from TABLE III and one from TABLE V. If the orb is able to control its user, it will\ntry to control or destroy those around it (through its user) as it is extremely evil.",
+          "title": "Great Firedrake's Orb"
+        },
+        {
+          "page": 50,
+          "table": {
+            "headers": [
+              "Table",
+              "Suggested powers"
+            ],
+            "rows": [
+              [
+                "TABLE I:",
+                "IX, IP"
+              ],
+              [
+                "TABLE II:",
+                "IIM"
+              ],
+              [
+                "TABLE III:",
+                "HA"
+              ],
+              [
+                "TABLE V:",
+                "VI"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 51,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IP",
+                "Move at double speed."
+              ],
+              [
+                "IX",
+                "Fire resistance."
+              ]
+            ]
+          },
+          "title": "TABLE I"
+        },
+        {
+          "page": 51,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IIM",
+                "Dispel magic four times per day."
+              ]
+            ]
+          },
+          "title": "TABLE II"
+        },
+        {
+          "page": 53,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "VI",
+                "Disintegrate three times per day."
+              ]
+            ]
+          },
+          "title": "TABLE V"
+        }
+      ],
+      "incomplete": true,
+      "sourceNote": "Printed suggested powers with no matching code in the named table: HA under Table III.",
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "9th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-iii-eldritch-wizardry:25": {
+      "sections": [
+        {
+          "page": 50,
+          "text": "These crystalline artifacts are about the size of a human head and have the imprisoned essence\nof a dragon. The material from which the orb is made has a diamond hardness and any attempts\nused to discover whether the object has magical properties will always fail. There are five different orbs, as follows:\n5) The Orb of the Eldest Worm. This orb acts as number 4, except that its Intelligence is 16 and\nits Ego is 16. It has two powers from TABLE I, two from TABLE II, one from TABLE III\nand one from TABLE V.",
+          "title": "Orb of the Eldest Worm"
+        },
+        {
+          "page": 50,
+          "table": {
+            "headers": [
+              "Table",
+              "Suggested powers"
+            ],
+            "rows": [
+              [
+                "TABLE I:",
+                "IY, IC"
+              ],
+              [
+                "TABLE II:",
+                "IIJ, IIA"
+              ],
+              [
+                "TABLE III:",
+                "IIIQ"
+              ],
+              [
+                "TABLE V:",
+                "VE"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 51,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IC",
+                "Speak with dead."
+              ],
+              [
+                "IY",
+                "Adds 1-3 points to one ability while using artifact."
+              ]
+            ]
+          },
+          "title": "TABLE I"
+        },
+        {
+          "page": 51,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IIA",
+                "Charm monster with -3 on saving throw twice a day."
+              ],
+              [
+                "IIJ",
+                "Finger of Death with -4 on saving throw once per day."
+              ]
+            ]
+          },
+          "title": "TABLE II"
+        },
+        {
+          "page": 52,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "IIIQ",
+                "Each time this artifact is used, there is a 10% chance that a part of the user's body will rot away and fall off. This effect is PERMANENT, and may not be reversed or restored. Start with each of the user's toes in turn, then go to his fingers, ears, nose, hands, feet, arms, legs and finally his head, in that order."
+              ]
+            ]
+          },
+          "title": "TABLE III"
+        },
+        {
+          "page": 53,
+          "table": {
+            "headers": [
+              "Code",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "VE",
+                "Power word \"Kill\" once per day."
+              ]
+            ]
+          },
+          "title": "TABLE V"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement III: Eldritch Wizardry",
+      "edition": "OD&D",
+      "printing": "9th printing, November 1979"
+    }
+  }
+}

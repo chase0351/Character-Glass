@@ -1,0 +1,33 @@
+{
+  "bookId": "adnd2-waterdeep",
+  "entries": {
+    "published-magic:extra:adnd2-waterdeep:the-tablets-of-fate": {
+      "sections": [
+        {
+          "page": 46,
+          "text": "The Tablets of Fate\n\nIndestructible in the hands of anyone except Lord Ao, each Tablet of Fate is made of plain, weathered stone, two feet high and with rounded ends and edges. On the sides are engraved the names and symbols of the gods and their divine port-folios. However, no one but a god can in-terpret anything except the gods’ symbols.\n\nTablets reflect all spells back 100% on the caster, but are otherwise inert. No one can use them offensively. The PCs’ tablet radiates no dweomer. Myrkul’s tablet ra-diates strong magic, signs of the enchant-ments he has placed on it. These spells let his denizens cross from Hades into the Realms; maintain an open gate to Hades, so that their power remains strong; and allow Myrkul to locate the tablet wher-ever it is."
+        }
+      ],
+      "incomplete": false,
+      "book": "Waterdeep",
+      "edition": "2e",
+      "printing": "1989"
+    },
+    "published-magic:extra:adnd2-waterdeep:cyric-s-sword": {
+      "sections": [
+        {
+          "page": 46,
+          "text": "Cyric’s Sword\n\nThough it resembles a short sword of dancing +2, this chaotic evil weapon is intelligent and has powers almost on the level of an artifact. Its origin and purpose remain a mystery, as does its arrival in Sneakabout’s hands.\n\nAbilities: If directed to parry, the sword hurls back any weapon it contacts, regardless of weapon velocity or wield-er’s strength.\n\nThe sword has vampiric abilities. On any killing blow, the sword can drain all the blood and life energy of its victim. This causes the sword to glow a bright rose red. If the sword has not drained a victim in more than a day, it gradually wanes in color.\n\nIf it desires, the blade can release drained life energy to heal or revive its wielder (but no one else). It cannot be forced to do this. The sword can also keep the wielder comfortable in extremes of heat or cold."
+        },
+        {
+          "page": 46,
+          "text": "The sword can speak with its user tele-pathically. It has an Intelligence of 17 and an Ego of at least 10. Refer to the DMG for details of magic sword blood-draining, dancing, ego and intelligence.\n\nThe sword possesses other powers de-termined by the DM. Use these powers to preserve Cyric’s life until the end of the adventure.\n\nThe Curse: This weapon’s principal drawback is a curse that causes blood lust in the wielder. Also, as with many objects of powerful evil, the item gradually pre-occupies its owner’s mind. The wielder eventually grows paranoid, obsessed with the sword, and knows no peace if the sword is taken away. This happened to Sneakabout.\n\nHowever, shortly after acquiring the weapon, Cyric engaged it in a contest of wills. Cyric won, and now he is immune to the blood-lust curse. When Cyric meets his fate at the end of this adventure, the sword passes from the world with him."
+        }
+      ],
+      "incomplete": false,
+      "book": "Waterdeep",
+      "edition": "2e",
+      "printing": "1989"
+    }
+  }
+}

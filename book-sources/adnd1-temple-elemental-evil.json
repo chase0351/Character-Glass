@@ -1,0 +1,555 @@
+{
+  "bookId": "adnd1-temple-elemental-evil",
+  "entries": {
+    "published-magic:extra:adnd1-temple-elemental-evil:gargoyle-cloak": {
+      "sections": [
+        {
+          "page": 126,
+          "text": "GARGOYLE CLOAK\n\nGP Sale Value: 6,000 XP Value: 1,000\n\nWhen donned, this garment polymorphs the user into a gargoyle, with effect as the polymorph self spell. No command word is used. Items carried are absorbed within the gargoyle form, unusable. Immunities, fly-ing ability, and all other gargoyle character-istics are bestowed. Armor Class is likewise altered, but is modified by the user's true Dexterity, magical effects, and protective devices worn or carried (but excluding mod-ifications from armor and shield).\n\nThe cloak's effects may be produced up to a maximum of three times per day. The polymorph occurs within 1 segment after\n\nthe cloak is donned, without the sparkling lights usually accompanying a polymorph. After the first full turn of use, there is a 10% chance per turn (cumulative) of the wearer being mentally changed into a gargoyle as well. If this occurs, the user either attacks or flies off (just as would a real gargoyle). Only a wish or death can then return the victim to normal form.\n\nThe cloak is easily damaged by any edged weapon, fire, and other hazards. If the wearer takes 20 or more points of damage from such attacks, consider the cloak destroyed. The cloak may be repaired magi-cally (via limited wish or similar enchant-ment) but not by normal means.\n\nAs a final note, other cloaks of poly-morphingmay be found. Each is designed to change the user into one specific creature. Each confers benefits and hazards in the manner given above—a full polymorph self (lacking only the spell's curative effects), with the given chance of permanent mental change as well."
+        }
+      ],
+      "incomplete": false,
+      "book": "T1–4 The Temple of Elemental Evil",
+      "edition": "1e",
+      "printing": "1985"
+    },
+    "published-magic:extra:adnd1-temple-elemental-evil:ichor-of-intoxication": {
+      "sections": [
+        {
+          "page": 126,
+          "text": "ICHOR OF INTOXICATION\n\nGP Sale Value: 900 XP Value: 500\n\nThis substance is a colorless syrup found in half- ounce vials. It can be mixed with a liq-uid, applied to food, or simply ingested straight. The ichor dries when exposed to air, hardening in 1 turn.\n\nWhen a vial of the fluid is consumed, the user becomes greatly intoxicated within 1 round (see effects below). If more is then consumed, the user becomes comatose from the excess. A half-vial produces mild intoxi-"
+        },
+        {
+          "page": 126,
+          "text": "cation, but lesser doses have little or no effect.\n\nOne vial of ichor can be used to treat one apple-sized foodstuff (about 10 square inches of area) or any beverage.\n\nEffects of intoxication are summarized below. Note that all modifiers are penalties except for those affecting NPC Bravery and Morale. Recovery from intoxication simply requires time, and (if a Comatose condition results) sleep. The times needed are 2-4 hours for Mild, 4-6 hours for Great, and 7- 10 hours for Comatose."
+        },
+        {
+          "page": 126,
+          "table": {
+            "rows": [
+              [
+                "",
+                "Mild",
+                "Great"
+              ],
+              [
+                "Strength",
+                "0",
+                "0"
+              ],
+              [
+                "Intelligence",
+                "-3",
+                "-6"
+              ],
+              [
+                "Wisdom",
+                "-4",
+                "-7"
+              ],
+              [
+                "Dexterity",
+                "-2",
+                "-5"
+              ],
+              [
+                "Constitution",
+                "0",
+                "0"
+              ],
+              [
+                "Charisma",
+                "-1",
+                "-4"
+              ],
+              [
+                "\"To hit\" rolls",
+                "-1",
+                "-5"
+              ],
+              [
+                "Saving throws",
+                "+ 1",
+                "+ 5"
+              ],
+              [
+                "Bravery*",
+                "+ 2",
+                "+ 4"
+              ],
+              [
+                "Morale*",
+                "+ 10% + 15%",
+                ""
+              ]
+            ]
+          }
+        },
+        {
+          "page": 126,
+          "text": "* NPCs only\n\nLOCKER"
+        }
+      ],
+      "incomplete": false,
+      "book": "T1–4 The Temple of Elemental Evil",
+      "edition": "1e",
+      "printing": "1985"
+    },
+    "published-magic:extra:adnd1-temple-elemental-evil:leomunds-labile-locker": {
+      "sections": [
+        {
+          "page": 126,
+          "text": "LEOMUND'S LABILE LOCKER\n\nGP Sale Value: 25,000 XP Value: 5,000\n\nThis copper-bound box is two feet wide and tall, and three feet long. Invisible runes are scribed upon its front; these reveal four command words. The first shrinks the box to a twelfth of normal size, with all contents likewise becoming minute. The weight of the shrunken chest, empty or filled, is 30 pounds. The second word causes the chest (if of normal size) to function as one upon which a Leomund's secret chest spell has been placed (but with no smaller replica necessary!). The third word causes the box to return to full size or normal place, as applicable. The fourth word causes growth to quadruple dimensions, with sides, top, and bottom of one foot thickness, huge cop-per bands, and a weight of 1,200 pounds."
+        }
+      ],
+      "incomplete": false,
+      "book": "T1–4 The Temple of Elemental Evil",
+      "edition": "1e",
+      "printing": "1985"
+    },
+    "published-magic:extra:adnd1-temple-elemental-evil:pouch-of-holding": {
+      "sections": [
+        {
+          "page": 126,
+          "text": "POUCH OF HOLDING\n\nGP Sale Value: 4,000 XP Value: 800 (per pouch)\n\nThese apparently normal leather or cloth pouches are found in groups of 3-6 (Id4 + 2) attached to a belt. Each pouch can hold 100 gp (or ten pounds weight) as if it were but 1 gp (or a tenth of a pound). However, noth-ing larger than 1 x 2 x 3 inches can fit into a pocket, and the maximum cubic volume"
+        },
+        {
+          "page": 126,
+          "text": "capacity for a pocket is 3 x 6 x 12 inches. (Thus, vials of holy water would easily fit, but a dagger or wand would not, in most cases.)"
+        }
+      ],
+      "incomplete": false,
+      "book": "T1–4 The Temple of Elemental Evil",
+      "edition": "1e",
+      "printing": "1985"
+    },
+    "published-magic:extra:adnd1-temple-elemental-evil:fragarach": {
+      "sections": [
+        {
+          "page": 126,
+          "text": "FRAGARACH\n\nGP Sale Value: 90,000 XP Value: 18,000 (plus scabbard value: 35,000 gp)\n\nThis hefty steel broadsword bears a mighty enchantment. It was originally fashioned for a demigod of elsewhen, and eventually passed into the WORLD OF GREYHAWK™ Setting. It served well for a short time, all too soon falling into the hands of the minions of Chaotic Evil. It has been in their grasp for a decade or more, resting in hiding in the Temple of Elemental Evil, guarded by the worst of elemental grues. Fragarach means 'The Answerer.\"\n\nThe sword is of Chaotic Good alignment. Any Lawful creature trying to grasp it takes 1-6 points of damage and falls senseless for 1-10 rounds. A Neutral creature holding it takes only 1-3 points and swoons for 1-4 rounds. In evil hands, Fragarach has no \"to hit\" bonus whatsoever; in Chaotic Neutral hands, it will strike but one opponent per round. The sword functions perfectly only for a Chaotic Good user. In such hands, its\n\n+ 4 bonus always operates, and it will strike"
+        }
+      ],
+      "incomplete": false,
+      "book": "T1–4 The Temple of Elemental Evil",
+      "edition": "1e",
+      "printing": "1985"
+    },
+    "published-magic:extra:adnd1-temple-elemental-evil:wand-of-a-wonder": {
+      "sections": [
+        {
+          "page": 126,
+          "text": "WAND OF A WONDER\n\nGP Sale Value: 10,000 XP Value: 6,000\n\nQuite similar to its cousin, the ever- popular\n\nwand of wonder, this item produces strange and unpredictable results for users of any class or type. The exact effect produced in any single use is determined by a random ldlOO roll, with reference to the following chart. The wand uses 1 charge per function. It may not be recharged. Allow saving throws wherever applicable, vs. wands unless the effect suggests another category. The wand performs at 6th level of experi-ence, as is normal for such devices, and all physical changes produced (growths, poly-morphs, etc.) are dispellable at normal chances."
+        },
+        {
+          "page": 127,
+          "text": "as many opponents unerringly as have struck at its possessor. Fragarach always hits all such targets, the + 4 pertaining to additional damage only. Note, however, that The Answerer always strikes last in a melee round. Against evil opponents, the bonus doubles (to + 8) whenever a natural 20 is rolled for \"to hit\" determination. The sword has a hilt of silver and gold wire, most cunningly wrought. Its guard and pommel are set with perfect emeralds (corundum)—7 gems, total value 65,000 gp. Its scabbard is likewise trimmed with pre-cious metal and decorated with many gems of green and golden hue, worth another 35,000 gp."
+        },
+        {
+          "page": 127,
+          "table": {
+            "rows": [
+              [
+                "01-02",
+                "Target loses all hair, fur, or feathers."
+              ],
+              [
+                "03-07",
+                "Pit 10' deep (any necessary width) opens under target's feet."
+              ],
+              [
+                "08-09",
+                "Target gains +1 bonus \"to hit\" for the next 3 rounds."
+              ],
+              [
+                "10-11",
+                "100 small bats appear, swarm around the wielder's head for one round, then flit away."
+              ],
+              [
+                "12-13",
+                "Target grows wings, arms, or tentacles."
+              ],
+              [
+                "14-15",
+                "Cage of heavy iron bars (10' * 10' x 10') surrounds the wielder."
+              ],
+              [
+                "16-17",
+                "Each piece of headgear within 20 feet (includ-ing helmets) changes to a skullcap topped by a bladed device, the blades turning in any breeze."
+              ],
+              [
+                "18-22",
+                "Target's color turns to hot pink."
+              ],
+              [
+                "23-25",
+                "All gold within 10 feet of the wielder turns to lead."
+              ],
+              [
+                "26-29",
+                "Target is covered with a thick layer of honey."
+              ],
+              [
+                "30-32",
+                "In each of the next 5 rounds, 2-8 sp shoot forth from each of the wielder's ears."
+              ],
+              [
+                "33-34",
+                "Target is garbed in a beautiful, well-tailored, embroidered silk coat (2,000 gp value, but magical and dispellable)."
+              ],
+              [
+                "35-39",
+                "Target is polymorphed into a giant rabbit (as the polymorph other spell; check for mental change)."
+              ],
+              [
+                "40-41",
+                "Target grows a large moustache in 1 round (possibly with goatee)."
+              ],
+              [
+                "42-43",
+                "Thousands of horseflies fill the area within 30 feet of the wielder, interfering with concen-tration and preventing spell casting and com-bat. They remain for 5-20 turns but will not leave the area except to follow honey."
+              ],
+              [
+                "44-48",
+                "Target is affected by Otto's irresistible dance for 3 rounds (no saving throw)."
+              ],
+              [
+                "49-52",
+                "Stream of acid shoots out to 10' range, inflicting 3-24 points of damage (as if dragon breath; save for half damage)."
+              ],
+              [
+                "53-55",
+                "Band instruments appear between the wielder and the target. They play loudly and march back and forth for 3-6 rounds, as if used by invisible musicians, then vanish. Anyone trying to interfere takes 2-12 points of damage and is hurled back 10 feet."
+              ],
+              [
+                "56-57",
+                "Tree grows under the wielder, lifting to the ceiling or 50' height, whichever is less."
+              ],
+              [
+                "58-62",
+                "One hundred dead and putrid fish rain down within 30' of the wielder."
+              ],
+              [
+                "63-68",
+                "Target glows for 5 rounds (as if double-inten-sity faerie (ire), but thereafter the wielder vanishes (invisible, not dispellable) for 2-5 rounds."
+              ],
+              [
+                "69-70",
+                "The sound of bells rings forth from the wand, drowning out all noise and speech for 2-5 rounds."
+              ],
+              [
+                "71-75",
+                "Dispel magic effect on everything within 20 feet of the wand, as if an 11th level caster."
+              ],
+              [
+                "76-77",
+                "Wielder is polymorphed into a mule-centaur."
+              ],
+              [
+                "78-84",
+                "Monster summoning IV spell effect, as if cast by the wand wielder."
+              ],
+              [
+                "85-86",
+                "Target gains 3-12 (3d4) hit points, which remain for 6 turns (not dispellable; damage taken is first removed from added hit points)."
+              ],
+              [
+                "87-90",
+                "Wielder floats 10 feet up (as if feather failed in reverse gravity), hovers for 3-6 rounds, then drops suddenly,"
+              ],
+              [
+                "91-95",
+                "Eight fiery spheres of different hues shoot forth at 1-segment intervals, striking the tar-get and seemingly causing great amounts of damage (actually only 1 point from each)."
+              ],
+              [
+                "96-99",
+                "All weapons held in hand within 30 feet turn into bunches of flowers."
+              ],
+              [
+                "00",
+                "Death ray at target (6 'maximum range)."
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "T1–4 The Temple of Elemental Evil",
+      "edition": "1e",
+      "printing": "1985"
+    },
+    "published-magic:extra:adnd1-temple-elemental-evil:lens-of-transformation": {
+      "sections": [
+        {
+          "page": 127,
+          "text": "LENS OF TRANSFORMATION\n\nArtifact GP Sale Value: 22,500\n\nThis device is a sheet of cloudy crystal, 7 feet broad and tall and 3 inches thick. It was created by Iuz, who placed it in the dungeon for his own evil purposes.\n\nThe crystal sheet appears cloudy from one side, but clear from the other. No detect spell works within 20 feet of it, except for detect magic, which reveals that a powerful dweomer is upon the crystal sheet, and (if the lens is activated) that a lesser magic affects the area within 20 feet of it.\n\nThe lens is activated whenever any life force (living or undead) approaches within 3 feet of the clear side. The cloudy side of the lens then begins to brighten, its radiance"
+        },
+        {
+          "page": 127,
+          "text": "producing a continual light effect within one round. Viewed from the cloudy side, the users (those on the clear side) appear as the purest opposites of their actual forms. A paladin would appear demonic or diabolic; a Chaotic Evil monster might appear as a paladin, or as a deva, planetar, or solar. Additional visual effects (flames and smoke, sky and fluffy clouds, etc.) are auto-matically produced as a background setting appropriate to the visual (false) form. Sub-tle feelings (fear, peace, etc.) are likewise projected to the viewers of the illusion, allowing no saving throw (though innate total immunity to ESP negates the emo-tional effects). The cloudy side of the lens quickly darkens when the user(s) back away from the clear side.\n\nThe lens will function as often as desired. It is protected by a powerful and permanent force field, and is impervious to harm by anything less than a godling. Even passwall and glassee are useless against its mighty dweomer. Once mounted, as it is herein, it cannot be removed by a power lesser than Iuz', except for a wish—and even that may cause the lens to shatter in the attempt (a 25% chance). A final dweomer lets Iuz know if the lens is destroyed, and who did it."
+        }
+      ],
+      "incomplete": false,
+      "book": "T1–4 The Temple of Elemental Evil",
+      "edition": "1e",
+      "printing": "1985"
+    },
+    "published-magic:extra:adnd1-temple-elemental-evil:orb-of-golden-death": {
+      "sections": [
+        {
+          "page": 127,
+          "text": "THE ORB OF GOLDEN DEATH\n\nArtifact GP Sale Value: 75,000\n\nThis item (a.k.a. Yellowskull, Goldenskull, or the Death Orb) is a powerful magic item created by Zuggtmoy and Iuz. Because of its nature and aura, no paladin will touch it willingly, nor will any Good cleric; they feel its immense innate Evil.\n\nThe Death Orb is a gold sphere three inches in diameter, shaped to resemble a human skull sans lower jaw. Atop the crown is a raised diadem with depressions, the latter designed to accept four large gems, one representing each element. The\n\nOrb has only limited powers without these gems. Its possessor can, at will, detect lie, know alignment, and poison (as the reverse of a neutralize poison spell).\n\nThe possessor learns directly from The Orb full details of usable powers, but no information about Charisma effects (explained below), potential powers (such as those gained by addition of gems), unfa-vorable effects, nor the Orb's following pro-tection ability. Neither Zuggtmoy nor Iuz can harm the possessor of Goldenskull, nor can either be the agent employing another to cause the user harm."
+        },
+        {
+          "page": 128,
+          "text": "If the possessor gazes upon the great throne in the Temple of Elemental Evil (upper level, area 3), he or she immediately knows how to operate it. The Throne can be caused to raise and lower itself, with the user, between the upper Temple works and dungeon level three (area 340).\n\nThe user's Charisma with respect to Cha-otic Evil creatures is raised to 20, or to -3 when angry. The corresponding effects apply, i.e. for Charisma 20, + 45% Reac-tion Adjustment, Maximum 25 Henchmen (all Chaotic Evil), 60% Loyalty Base, Awe Power affecting up to 2 Hit Dice or Levels; for Charisma -3, -50% Reaction Adjust-ment, Horror affecting up to 4 Hit Dice or Levels (again, only of Chaotic Evil crea-tures). Those affected by Awe or Horror art stunned into inaction by the mere sight of the possessor (no saving throw), and cannot initiate any action other than physical defense.\n\nIll Effects: No Good ever results from the employment of the Death Orb's powers, except on a very short-term or temporary basis. Thus, if evil can result from any use of the Orb, that occurs along with whatever was actually done. For example, an elemental conjured to fight against some evil creatures will do so, but in such a way as to allow them to harm the conjurer's associates to a maxi-mum extent. Also, each time the Awe Power is brought forth, the user actually loses 1 point of Charisma (but only with respect to those not Chaotic Evil).\n\nBoth Zuggtmoy and Iuz know the iden-tity and exact location of any person in pos-session of Yellowskull (their detection ability overpowering any and all protec-tions magical or mundane). The protection of the Death Orb notwithstanding, Zuggt-moy and/or Iuz can attempt to persuade or coerce the possessor to hand over the Orb"
+        },
+        {
+          "page": 128,
+          "text": "(though they cannot take it by force). How-ever, the possessor is forced to react to these Evil beings in a somewhat cooperative man-ner, the degree corresponding to Charisma loss (from the use of the Awe Power)—a 10% chance of persuasion existing for each point so lost. In play, if the character does not naturally cooperate, roll d% to check the correct current chance, and privately inform the player if persuasion has occurred.\n\nAny character who actually gives the Death Orb to either Zuggtmoy or Iuz becomes the hopeless thrall of the appropri-ate Evil being ever afterwards. (This perma-nently removes the character from PC play.)\n\nThe Elemental Power Gems The gems of the Orb, and additional powers they bestow, are as shown on the table.\n\nThe four gems of the correct size and shape to fit the diadem of the Orb are hid-den in the Elemental Nodes connected to the Temple of Elemental Evil.\n\nEach gem radiates a strong enchantment. When touched, a loose gem immediately transports all creatures within 50 feet to the corresponding Elemental Node. No saving throw applies, and the victims arrive in the center of the Node map (q.v.). The gem tra-vels with the victims. No other effect occurs, and no powers are bestowed. No effect occurs if a gem is touched while in its corresponding Node, but remember that the transport effect occurs elsewhere whenever the loose gem is touched. Repeat trips may thus occur before the possessor realizes that a container (ideally the Orb) must be used to prevent involuntary travel.\n\nWhen one of these gems is placed within its diadem mounting, the possessor gains the following abilities, and immediately realizes (and magically understands the process of) each of the effects.\n\n1. The noted spell power, usable once per week.\n\n2. Travel to and from the corresponding"
+        },
+        {
+          "page": 128,
+          "text": "Elemental Plane at will (as if by using the teleport without error spell, but with no chance of error).\n\n3. Comfortable existence in the corres-ponding element or Elemental Plane, taking no environmental damage.\n\n4. Conjure elemental once per week, sum-moning from the appropriate Plane; however, no mental control is needed as long as the Orb is held (producing an effect much like the druid spells). The elemental is of small size (8 HD) but max-imum hit points (64). (Note, however, that such summoning is NOT possible while on the same Elemental Plane.)\n\n5. Summon and control a demon of the type noted up to 3 times per day, but never more frequently than once per hour (6 turns).\n\nBefore the final assault on the Temple by the forces of Good, Zuggtmoy carefully hid the gems in their corresponding Elemental Nodes. She then entrusted the gemless Yel-lowskull to her priesthood, while she faced the onslaught of those whose magic then trapped her in her own stronghold.\n\nDestroying the Orb: The Death Orb can only be destroyed if all of its gems are properly inset. It must then be subjected to the following effects, in quick succession and in the proper order: a wind of 50 or more mph force; the strike of a maul made from a solid piece of granite; a very hot flame (1,000 degrees R); and immersion in very cold water (32 degrees F.). The procedure causes the Orb to shatter, which causes the Elemental Nodes and the Greater Temple (Dungeon Level Four, area\n\n417) to collapse, and the dungeon levels above as well. Zuggtmoy takes 111 points of physical damage, is unable to use any powers for four days, and cannot leave her own Abyssal Plane for 40 years. Iuz, having less invested in the Death Orb, merely loses the services of evil elemental creatures for four years."
+        },
+        {
+          "page": 128,
+          "table": {
+            "rows": [
+              [
+                "Air",
+                "Smoky quartz",
+                "Wind walk",
+                "Babau"
+              ],
+              [
+                "Earth",
+                "Carnelian",
+                "Earthquake",
+                "Type I"
+              ],
+              [
+                "Fire",
+                "Garnet",
+                "Flame strike",
+                "Type II"
+              ],
+              [
+                "Water",
+                "Aquamarine",
+                "Wall of ice",
+                "Type III"
+              ]
+            ],
+            "headers": [
+              "Element",
+              "Gem",
+              "Spell",
+              "Demon"
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "T1–4 The Temple of Elemental Evil",
+      "edition": "1e",
+      "printing": "1985"
+    },
+    "published-magic:extra:adnd1-temple-elemental-evil:rebutter": {
+      "sections": [
+        {
+          "page": 127,
+          "text": "OTHER SWORDS OF ANSWERING\n\nGP Sale Value: 50,000 XP Value: 10,000 (plus scabbard: 16,000 gp)\n\nWhen Fragarach first came to this world, it received immediate attention and quick renown; so much so, in fact, that six other swords like it were forged and enchanted. These are lesser weapons, of course, and their alignments vary. Each has a + 2 bonus (and cannot hit opponents struck only by\n\n+ 3 or better weapons). On a natural \"to hit\" roll of 1, no bonus applies; on a natural 20, like their predecessor, the bonus is dou-bled (to + 4). These lesser swords are identi-fied by the differing gems set in guard and pommel. They are reported to be amethyst, aquamarine, garnet, peridot, topaz, and tourmaline stones, with combined value of about 24,000 gp per weapon, 16,000 gp per scabbard. These weapons are named Rebut-ter, Scather, Replier, Retorter, Squelcher, and Back-Talker, in honor of Fragarach."
+        }
+      ],
+      "incomplete": false,
+      "book": "T1–4 The Temple of Elemental Evil",
+      "edition": "1e",
+      "printing": "1985"
+    },
+    "published-magic:extra:adnd1-temple-elemental-evil:scather": {
+      "sections": [
+        {
+          "page": 127,
+          "text": "OTHER SWORDS OF ANSWERING\n\nGP Sale Value: 50,000 XP Value: 10,000 (plus scabbard: 16,000 gp)\n\nWhen Fragarach first came to this world, it received immediate attention and quick renown; so much so, in fact, that six other swords like it were forged and enchanted. These are lesser weapons, of course, and their alignments vary. Each has a + 2 bonus (and cannot hit opponents struck only by\n\n+ 3 or better weapons). On a natural \"to hit\" roll of 1, no bonus applies; on a natural 20, like their predecessor, the bonus is dou-bled (to + 4). These lesser swords are identi-fied by the differing gems set in guard and pommel. They are reported to be amethyst, aquamarine, garnet, peridot, topaz, and tourmaline stones, with combined value of about 24,000 gp per weapon, 16,000 gp per scabbard. These weapons are named Rebut-ter, Scather, Replier, Retorter, Squelcher, and Back-Talker, in honor of Fragarach."
+        }
+      ],
+      "incomplete": false,
+      "book": "T1–4 The Temple of Elemental Evil",
+      "edition": "1e",
+      "printing": "1985"
+    },
+    "published-magic:extra:adnd1-temple-elemental-evil:replier": {
+      "sections": [
+        {
+          "page": 127,
+          "text": "OTHER SWORDS OF ANSWERING\n\nGP Sale Value: 50,000 XP Value: 10,000 (plus scabbard: 16,000 gp)\n\nWhen Fragarach first came to this world, it received immediate attention and quick renown; so much so, in fact, that six other swords like it were forged and enchanted. These are lesser weapons, of course, and their alignments vary. Each has a + 2 bonus (and cannot hit opponents struck only by\n\n+ 3 or better weapons). On a natural \"to hit\" roll of 1, no bonus applies; on a natural 20, like their predecessor, the bonus is dou-bled (to + 4). These lesser swords are identi-fied by the differing gems set in guard and pommel. They are reported to be amethyst, aquamarine, garnet, peridot, topaz, and tourmaline stones, with combined value of about 24,000 gp per weapon, 16,000 gp per scabbard. These weapons are named Rebut-ter, Scather, Replier, Retorter, Squelcher, and Back-Talker, in honor of Fragarach."
+        }
+      ],
+      "incomplete": false,
+      "book": "T1–4 The Temple of Elemental Evil",
+      "edition": "1e",
+      "printing": "1985"
+    },
+    "published-magic:extra:adnd1-temple-elemental-evil:retorter": {
+      "sections": [
+        {
+          "page": 127,
+          "text": "OTHER SWORDS OF ANSWERING\n\nGP Sale Value: 50,000 XP Value: 10,000 (plus scabbard: 16,000 gp)\n\nWhen Fragarach first came to this world, it received immediate attention and quick renown; so much so, in fact, that six other swords like it were forged and enchanted. These are lesser weapons, of course, and their alignments vary. Each has a + 2 bonus (and cannot hit opponents struck only by\n\n+ 3 or better weapons). On a natural \"to hit\" roll of 1, no bonus applies; on a natural 20, like their predecessor, the bonus is dou-bled (to + 4). These lesser swords are identi-fied by the differing gems set in guard and pommel. They are reported to be amethyst, aquamarine, garnet, peridot, topaz, and tourmaline stones, with combined value of about 24,000 gp per weapon, 16,000 gp per scabbard. These weapons are named Rebut-ter, Scather, Replier, Retorter, Squelcher, and Back-Talker, in honor of Fragarach."
+        }
+      ],
+      "incomplete": false,
+      "book": "T1–4 The Temple of Elemental Evil",
+      "edition": "1e",
+      "printing": "1985"
+    },
+    "published-magic:extra:adnd1-temple-elemental-evil:squelcher": {
+      "sections": [
+        {
+          "page": 127,
+          "text": "OTHER SWORDS OF ANSWERING\n\nGP Sale Value: 50,000 XP Value: 10,000 (plus scabbard: 16,000 gp)\n\nWhen Fragarach first came to this world, it received immediate attention and quick renown; so much so, in fact, that six other swords like it were forged and enchanted. These are lesser weapons, of course, and their alignments vary. Each has a + 2 bonus (and cannot hit opponents struck only by\n\n+ 3 or better weapons). On a natural \"to hit\" roll of 1, no bonus applies; on a natural 20, like their predecessor, the bonus is dou-bled (to + 4). These lesser swords are identi-fied by the differing gems set in guard and pommel. They are reported to be amethyst, aquamarine, garnet, peridot, topaz, and tourmaline stones, with combined value of about 24,000 gp per weapon, 16,000 gp per scabbard. These weapons are named Rebut-ter, Scather, Replier, Retorter, Squelcher, and Back-Talker, in honor of Fragarach."
+        }
+      ],
+      "incomplete": false,
+      "book": "T1–4 The Temple of Elemental Evil",
+      "edition": "1e",
+      "printing": "1985"
+    },
+    "published-magic:extra:adnd1-temple-elemental-evil:back-talker": {
+      "sections": [
+        {
+          "page": 127,
+          "text": "OTHER SWORDS OF ANSWERING\n\nGP Sale Value: 50,000 XP Value: 10,000 (plus scabbard: 16,000 gp)\n\nWhen Fragarach first came to this world, it received immediate attention and quick renown; so much so, in fact, that six other swords like it were forged and enchanted. These are lesser weapons, of course, and their alignments vary. Each has a + 2 bonus (and cannot hit opponents struck only by\n\n+ 3 or better weapons). On a natural \"to hit\" roll of 1, no bonus applies; on a natural 20, like their predecessor, the bonus is dou-bled (to + 4). These lesser swords are identi-fied by the differing gems set in guard and pommel. They are reported to be amethyst, aquamarine, garnet, peridot, topaz, and tourmaline stones, with combined value of about 24,000 gp per weapon, 16,000 gp per scabbard. These weapons are named Rebut-ter, Scather, Replier, Retorter, Squelcher, and Back-Talker, in honor of Fragarach."
+        }
+      ],
+      "incomplete": false,
+      "book": "T1–4 The Temple of Elemental Evil",
+      "edition": "1e",
+      "printing": "1985"
+    },
+    "published-magic:extra:adnd1-temple-elemental-evil:elemental-power-gem-air": {
+      "sections": [
+        {
+          "page": 128,
+          "text": "The Elemental Power Gems The gems of the Orb, and additional powers they bestow, are as shown on the table.\n\nThe four gems of the correct size and shape to fit the diadem of the Orb are hid-den in the Elemental Nodes connected to the Temple of Elemental Evil.\n\nEach gem radiates a strong enchantment. When touched, a loose gem immediately transports all creatures within 50 feet to the corresponding Elemental Node. No saving throw applies, and the victims arrive in the center of the Node map (q.v.). The gem tra-vels with the victims. No other effect occurs, and no powers are bestowed. No effect occurs if a gem is touched while in its corresponding Node, but remember that the transport effect occurs elsewhere whenever the loose gem is touched. Repeat trips may thus occur before the possessor realizes that a container (ideally the Orb) must be used to prevent involuntary travel."
+        },
+        {
+          "page": 128,
+          "table": {
+            "rows": [
+              [
+                "Air",
+                "Smoky quartz",
+                "Wind walk",
+                "Babau"
+              ]
+            ],
+            "headers": [
+              "Element",
+              "Gem",
+              "Spell",
+              "Demon"
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "T1–4 The Temple of Elemental Evil",
+      "edition": "1e",
+      "printing": "1985"
+    },
+    "published-magic:extra:adnd1-temple-elemental-evil:elemental-power-gem-earth": {
+      "sections": [
+        {
+          "page": 128,
+          "text": "The Elemental Power Gems The gems of the Orb, and additional powers they bestow, are as shown on the table.\n\nThe four gems of the correct size and shape to fit the diadem of the Orb are hid-den in the Elemental Nodes connected to the Temple of Elemental Evil.\n\nEach gem radiates a strong enchantment. When touched, a loose gem immediately transports all creatures within 50 feet to the corresponding Elemental Node. No saving throw applies, and the victims arrive in the center of the Node map (q.v.). The gem tra-vels with the victims. No other effect occurs, and no powers are bestowed. No effect occurs if a gem is touched while in its corresponding Node, but remember that the transport effect occurs elsewhere whenever the loose gem is touched. Repeat trips may thus occur before the possessor realizes that a container (ideally the Orb) must be used to prevent involuntary travel."
+        },
+        {
+          "page": 128,
+          "table": {
+            "rows": [
+              [
+                "Earth",
+                "Carnelian",
+                "Earthquake",
+                "Type I"
+              ]
+            ],
+            "headers": [
+              "Element",
+              "Gem",
+              "Spell",
+              "Demon"
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "T1–4 The Temple of Elemental Evil",
+      "edition": "1e",
+      "printing": "1985"
+    },
+    "published-magic:extra:adnd1-temple-elemental-evil:elemental-power-gem-fire": {
+      "sections": [
+        {
+          "page": 128,
+          "text": "The Elemental Power Gems The gems of the Orb, and additional powers they bestow, are as shown on the table.\n\nThe four gems of the correct size and shape to fit the diadem of the Orb are hid-den in the Elemental Nodes connected to the Temple of Elemental Evil.\n\nEach gem radiates a strong enchantment. When touched, a loose gem immediately transports all creatures within 50 feet to the corresponding Elemental Node. No saving throw applies, and the victims arrive in the center of the Node map (q.v.). The gem tra-vels with the victims. No other effect occurs, and no powers are bestowed. No effect occurs if a gem is touched while in its corresponding Node, but remember that the transport effect occurs elsewhere whenever the loose gem is touched. Repeat trips may thus occur before the possessor realizes that a container (ideally the Orb) must be used to prevent involuntary travel."
+        },
+        {
+          "page": 128,
+          "table": {
+            "rows": [
+              [
+                "Fire",
+                "Garnet",
+                "Flame strike",
+                "Type II"
+              ]
+            ],
+            "headers": [
+              "Element",
+              "Gem",
+              "Spell",
+              "Demon"
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "T1–4 The Temple of Elemental Evil",
+      "edition": "1e",
+      "printing": "1985"
+    },
+    "published-magic:extra:adnd1-temple-elemental-evil:elemental-power-gem-water": {
+      "sections": [
+        {
+          "page": 128,
+          "text": "The Elemental Power Gems The gems of the Orb, and additional powers they bestow, are as shown on the table.\n\nThe four gems of the correct size and shape to fit the diadem of the Orb are hid-den in the Elemental Nodes connected to the Temple of Elemental Evil.\n\nEach gem radiates a strong enchantment. When touched, a loose gem immediately transports all creatures within 50 feet to the corresponding Elemental Node. No saving throw applies, and the victims arrive in the center of the Node map (q.v.). The gem tra-vels with the victims. No other effect occurs, and no powers are bestowed. No effect occurs if a gem is touched while in its corresponding Node, but remember that the transport effect occurs elsewhere whenever the loose gem is touched. Repeat trips may thus occur before the possessor realizes that a container (ideally the Orb) must be used to prevent involuntary travel."
+        },
+        {
+          "page": 128,
+          "table": {
+            "rows": [
+              [
+                "Water",
+                "Aquamarine",
+                "Wall of ice",
+                "Type III"
+              ]
+            ],
+            "headers": [
+              "Element",
+              "Gem",
+              "Spell",
+              "Demon"
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "T1–4 The Temple of Elemental Evil",
+      "edition": "1e",
+      "printing": "1985"
+    }
+  }
+}

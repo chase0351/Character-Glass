@@ -1,0 +1,829 @@
+{
+  "bookId": "adnd1-oriental-adventures",
+  "entries": {
+    "published-magic:extra:adnd1-oriental-adventures:banner-of-protection": {
+      "sections": [
+        {
+          "page": 134,
+          "text": "Banner of Protection: This item appears to be a flag or banner that would be hoisted above a castle or palace. On it are written in red the char-acters for health, prosperity, and fame. To activate the banner, it must be affixed to the highest point on the building or compound it is to protect and the name of the building or compound must be boldly written on the ban-\n\nner. Once in place. the banner extends a magical field that blocks spells of 5th level or greater. The field extends to all buildings and grounds that form a single unit identified by the name written on it. Thus if placed on the main building of Matsu ma Castle, the field would protect all buildings that form the castle. However, the area of effect can never be greater than a 100-yard radius. The banner is only effective so long as it is flying in plain view. If it is cut down or removed, the protection is cancelled until the ban-ner is restored to its proper position."
+        },
+        {
+          "page": 133,
+          "table": {
+            "rows": [
+              [
+                "01-05",
+                "Banner of Protection"
+              ]
+            ]
+          },
+          "title": "Table 86: ORIENTAL MAGICAL ITEMS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Oriental Adventures",
+      "edition": "1e",
+      "printing": "1985"
+    },
+    "published-magic:extra:adnd1-oriental-adventures:bell-of-protection": {
+      "sections": [
+        {
+          "page": 134,
+          "text": "Bell of Protection: This magical item is a huge bell, like those com-monly found in temples. When suspended from a frame and rung so its tone carries clearly, the bell creates a fearsome barrier to spirit creatures. This barrier extends to the edges of the compound or group of buildings built and used for a single purpose (the grounds of a temple or a cluster of hermitages, for example). The maximum area that can be protected is a 50-yard radius. The barrier lasts for one turn. Lesser spirits cannot cross this barrier. Greater spirits must make a saving throw versus death (with a -4 to the die roll) to be able to cross the barrier, they suffer 4d1 O points of damage from the painful effort. Spirit creatures within the area of effect when the bell is struck suffer 3d10 points of damage from the painful noise. The bell has no effect on spirit folk."
+        },
+        {
+          "page": 133,
+          "table": {
+            "rows": [
+              [
+                "06-08",
+                "Bell of Protection"
+              ]
+            ]
+          },
+          "title": "Table 86: ORIENTAL MAGICAL ITEMS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Oriental Adventures",
+      "edition": "1e",
+      "printing": "1985"
+    },
+    "published-magic:extra:adnd1-oriental-adventures:bell-of-warning": {
+      "sections": [
+        {
+          "page": 134,
+          "text": "Bell of Warning: This small bell is about 6 inches long and 4 inches in diameter. When it is hung from a branch, rafter, etc., and the command word is spoken, the bell activates. While activated, the bell automatically peals if any invisible, ethereal, or astral creature comes within 30 feet of it. It likewise sounds for creatures attempting to move silently or hide in shadows within its radius. It continues to sound until the detected presence leaves the area or the bell is deactivated. Each activation of the bell requires one charge and lasts for 3d6 hours. When found the bell has 3d10 charges."
+        },
+        {
+          "page": 133,
+          "table": {
+            "rows": [
+              [
+                "09-11",
+                "Bell of Warning"
+              ]
+            ]
+          },
+          "title": "Table 86: ORIENTAL MAGICAL ITEMS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Oriental Adventures",
+      "edition": "1e",
+      "printing": "1985"
+    },
+    "published-magic:extra:adnd1-oriental-adventures:biwa-of-calm": {
+      "sections": [
+        {
+          "page": 134,
+          "text": "Biwa of Calm: The biwa is a stringed instrument similar to a lute. This biwa, like all magical instruments, is of exceptionally fine and tasteful con-struction. When played by a person proficient in its use, the clear and dul-cet tones of the instrument produce an air of dignified calm. This has the effect of a pacify spell to all listening within a 3\" radius. The effect lasts only so long as the instrument is played. Furthermore, the musician must roll against his proficiency each round of playing. If the die roll is a 1, his music is exceptionally poor and unharmonious, and the calming effect is immediately broken for the remainder of the encounter. The instrument cannot be used effectively again so long as there are hostile creatures present who previously heard the musician's musical butchery."
+        },
+        {
+          "page": 133,
+          "table": {
+            "rows": [
+              [
+                "12",
+                "Biwa of Calm"
+              ]
+            ]
+          },
+          "title": "Table 86: ORIENTAL MAGICAL ITEMS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Oriental Adventures",
+      "edition": "1e",
+      "printing": "1985"
+    },
+    "published-magic:extra:adnd1-oriental-adventures:biwa-of-charm": {
+      "sections": [
+        {
+          "page": 134,
+          "text": "Biwa of Charm: This instrument appears identical to other magical biwa. When played by a person proficient in the instrument, a proficiency die roll is made. If the roll is successful, the character can cast one sug-gestion spell that round. If the die roll is failed (but greater than 1 ), the music has no effect. If the die roll is a 1, the musician's playing is so poor that the instrument acts as a biwa of discord."
+        },
+        {
+          "page": 133,
+          "table": {
+            "rows": [
+              [
+                "13",
+                "Biwa of Charm"
+              ]
+            ]
+          },
+          "title": "Table 86: ORIENTAL MAGICAL ITEMS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Oriental Adventures",
+      "edition": "1e",
+      "printing": "1985"
+    },
+    "published-magic:extra:adnd1-oriental-adventures:biwa-of-discord": {
+      "sections": [
+        {
+          "page": 134,
+          "text": "Biwa of Discord: Identical to other magical biwa, this instrument emits painful and discordant tones when played, enraging all within 3\". Those enraged will attack the musician 50% of the time and the nearest target the other 50%. This frenzy lasts for 2-5 rounds. The player of this instru-\n\nment is not affected by the frenzy. The properties of the instrument cannot be detected until it is actually played in earnest - tuning and idly strum-ming the strings only create lucid, clear tones."
+        },
+        {
+          "page": 133,
+          "table": {
+            "rows": [
+              [
+                "14-15",
+                "Biwa of Discord"
+              ]
+            ]
+          },
+          "title": "Table 86: ORIENTAL MAGICAL ITEMS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Oriental Adventures",
+      "edition": "1e",
+      "printing": "1985"
+    },
+    "published-magic:extra:adnd1-oriental-adventures:charm-of-protection-from-disease": {
+      "sections": [
+        {
+          "page": 134,
+          "text": "Charm of Protection from Disease: This magical item is a long strip of yellow or red paper, inked with potent supplications to one of various dei-ties. When hung in a house or similar building, it exerts its magical influ-ence to protect the occupants of the building from disease. Characters are immune to any disease that might be transmitted or contracted while within the building protected by the charm. Plague will not touch a pro-tected building. The charm is effective so long as it is hung in place. Of course, it is easily destroyed by fire and other disasters."
+        },
+        {
+          "page": 133,
+          "table": {
+            "rows": [
+              [
+                "16-20",
+                "Charm of Protection from Disease"
+              ]
+            ]
+          },
+          "title": "Table 86: ORIENTAL MAGICAL ITEMS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Oriental Adventures",
+      "edition": "1e",
+      "printing": "1985"
+    },
+    "published-magic:extra:adnd1-oriental-adventures:charm-of-protection-from-fire": {
+      "sections": [
+        {
+          "page": 134,
+          "text": "Charm of Protection from Fire: This magical item, like the other charms, is a long strip of yellow or red paper. This charm is inked with potent threats against the fire deities. Pasted to the lintel of the door to a building, the charm helps protect the building from fire. If protected, the building has only a 500/o chance of catching fire. Furthermore, if a fire should break out, it burns slowly, causing half the normal amount of dam-age it would otherwise cause. The charm does not lessen the amount of damage characters might suffer from a fire-based attack within the build-ing, only from damage caused by the actual burning of the building. The charm itself is immune to fire."
+        },
+        {
+          "page": 133,
+          "table": {
+            "rows": [
+              [
+                "21-24",
+                "Charm of Protection from Fire"
+              ]
+            ]
+          },
+          "title": "Table 86: ORIENTAL MAGICAL ITEMS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Oriental Adventures",
+      "edition": "1e",
+      "printing": "1985"
+    },
+    "published-magic:extra:adnd1-oriental-adventures:charm-of-protection-from-spirits": {
+      "sections": [
+        {
+          "page": 134,
+          "text": "Charm of Protection from Spirits: This charm, on yellow or red paper, is inked with powerful threats against spirits. Any spirit attempting to enter the house must make a saving throw versus death to enter the building. If the saving throw is successful, the spirit is unaffected by the charm. If the saving throw is failed, the spirit cannot enter the building, although it can\n\nuse spells and missiles to attack those in the building. The charm must be pasted to the lintel of the door to be effective, however it cannot be touched by any type of spirit creature."
+        },
+        {
+          "page": 133,
+          "table": {
+            "rows": [
+              [
+                "25-27",
+                "Charm of Protection from Spirits"
+              ]
+            ]
+          },
+          "title": "Table 86: ORIENTAL MAGICAL ITEMS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Oriental Adventures",
+      "edition": "1e",
+      "printing": "1985"
+    },
+    "published-magic:extra:adnd1-oriental-adventures:charm-of-protection-from-theft": {
+      "sections": [
+        {
+          "page": 134,
+          "text": "Charm of Protection from Theft: This charm, on yellow or red paper, is written with supplications to various deities to protect the building from thievery. Any creature within the building who attempts to move silently, hide in shadows, or open locks has his chance of success reduced by 20%. To be effective, the charm must be pasted to the lintel of the door, clearly showing to all that the house is protected. Any person other than the owner of the building who attempts to remove the charm suffers 2d10 points of damage doing so."
+        },
+        {
+          "page": 133,
+          "table": {
+            "rows": [
+              [
+                "28-31",
+                "Charm of Protection from Theft"
+              ]
+            ]
+          },
+          "title": "Table 86: ORIENTAL MAGICAL ITEMS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Oriental Adventures",
+      "edition": "1e",
+      "printing": "1985"
+    },
+    "published-magic:extra:adnd1-oriental-adventures:diamond-mace": {
+      "sections": [
+        {
+          "page": 134,
+          "text": "Diamond Mace: This magical item is a small iron rod topped with a large diamond. It is too small to be used effectively as a weapon. Upon uttering the command word, a 12-dice lightning bolt discharges from the gem. Each use requires one charge and the diamond mace has 3d10 charges. When all charges are spent, the diamond can be sold. It is worth 1000 ch'ien."
+        },
+        {
+          "page": 133,
+          "table": {
+            "rows": [
+              [
+                "32",
+                "Diamond Mace"
+              ]
+            ]
+          },
+          "title": "Table 86: ORIENTAL MAGICAL ITEMS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Oriental Adventures",
+      "edition": "1e",
+      "printing": "1985"
+    },
+    "published-magic:extra:adnd1-oriental-adventures:drums-of-thunder": {
+      "sections": [
+        {
+          "page": 134,
+          "text": "Drums of Thunder: This magical item is a small pair of drums, adorned with tassels and a harness to fasten it to the waist. The drums have sev-eral uses requiring different numbers of charges. Only one use of the drums can be called on per round. When beat upon, they can cause the wearer to fly for one turn (one charge), cloud trapeze for one turn (three charges), act as drums of panic (as per the DMG, two charges), control weather (one charge), or cast a 20-dice lightning bolt (five charges). When found, the drums have 2d10 charges."
+        },
+        {
+          "page": 133,
+          "table": {
+            "rows": [
+              [
+                "33",
+                "Drums of Thunder"
+              ]
+            ]
+          },
+          "title": "Table 86: ORIENTAL MAGICAL ITEMS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Oriental Adventures",
+      "edition": "1e",
+      "printing": "1985"
+    },
+    "published-magic:extra:adnd1-oriental-adventures:eight-diagram-coins": {
+      "sections": [
+        {
+          "page": 134,
+          "text": "Eight Diagram Coins: These coins are actually copper discs, each engraved with a specific symbol. There are always eight in a set. When these coins are tossed and the command word spoken, the caster intui-tively learns of his or another's fate (as per the fate spell)."
+        },
+        {
+          "page": 133,
+          "table": {
+            "rows": [
+              [
+                "34-35",
+                "Eight Diagram Coins"
+              ]
+            ]
+          },
+          "title": "Table 86: ORIENTAL MAGICAL ITEMS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Oriental Adventures",
+      "edition": "1e",
+      "printing": "1985"
+    },
+    "published-magic:extra:adnd1-oriental-adventures:everproducing-rice-mortar": {
+      "sections": [
+        {
+          "page": 134,
+          "text": "Everproducing Rice Mortar: This magical item appears to be a normal rice mortar and mallet. There is an 80% chance the rice mortar is of the common type and a 200/o chance that it is extraordinary. In either case, the magic of the everproducing rice mortar is activated by turning the mallet in the mortar one direction and deactivated by turning it in the other direc-tion.\n\nOnce per day the common rice mortar can be activated to produce any type of food or drink for 1d100 people, as desired. The food spews from the mortar hot and fresh - rice, buns, sake, candies, tea, salt, etc. The food is normal in all respects. The extraordinary rice mortar has all the powers of the common rice mortar. In addition, it can also be used to grant 1 d4 wishes. Once all the wishes have been granted, the extraordinary rice mortar becomes a common version."
+        },
+        {
+          "page": 133,
+          "table": {
+            "rows": [
+              [
+                "36",
+                "Everproducing Rice Mortar"
+              ]
+            ]
+          },
+          "title": "Table 86: ORIENTAL MAGICAL ITEMS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Oriental Adventures",
+      "edition": "1e",
+      "printing": "1985"
+    },
+    "published-magic:extra:adnd1-oriental-adventures:gem-of-wishes": {
+      "sections": [
+        {
+          "page": 134,
+          "text": "Gem of Wishes: This large gem looks like any other fine gemstone. However, it reveals itself as a magical item if a detect magic is used. It has the power to grant 1-4 wishes. Once all wishes have been granted, the gem loses all magical properties. The gem itself has a value of 100-1000 ch'ien."
+        },
+        {
+          "page": 133,
+          "table": {
+            "rows": [
+              [
+                "37",
+                "Gem of Wishes"
+              ]
+            ]
+          },
+          "title": "Table 86: ORIENTAL MAGICAL ITEMS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Oriental Adventures",
+      "edition": "1e",
+      "printing": "1985"
+    },
+    "published-magic:extra:adnd1-oriental-adventures:gong-of-dispelling": {
+      "sections": [
+        {
+          "page": 134,
+          "text": "Gong of Dispelling: This magical item is a large gong, three feet in diameter. When hung from a frame and struck, the gong has the effects of a dispel evil and dispel magic on everything within a 3\" radius. The spells are equal in potency to those cast by a 15th-level spell caster. Each time the gong is sounded one charge is used. The gong has 1d100 initial charges."
+        },
+        {
+          "page": 133,
+          "table": {
+            "rows": [
+              [
+                "38-41",
+                "Gong of Dispelling"
+              ]
+            ]
+          },
+          "title": "Table 86: ORIENTAL MAGICAL ITEMS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Oriental Adventures",
+      "edition": "1e",
+      "printing": "1985"
+    },
+    "published-magic:extra:adnd1-oriental-adventures:mallet-of-luck": {
+      "sections": [
+        {
+          "page": 134,
+          "text": "Mallet of Luck: This item appears to be a common wooden mallet. Devised by a particularly warped imagination, the mallet bestows a bonus of _._ 2 on all to hit and saving throw rolls. This bonus lasts for six turns. However, it is necessary to strike the recipient forcibly with the mallet to bestow the bonus. The blow, unfortunately, causes 2d6 points of damage. Multiple blows do not have a cumulative effect, although the specified amount of damage is still done. Note that this item can be used in combat, if the wielder does not mind giving his opponent the bonus."
+        },
+        {
+          "page": 133,
+          "table": {
+            "rows": [
+              [
+                "42-44",
+                "Mallet of Luck"
+              ]
+            ]
+          },
+          "title": "Table 86: ORIENTAL MAGICAL ITEMS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Oriental Adventures",
+      "edition": "1e",
+      "printing": "1985"
+    },
+    "published-magic:extra:adnd1-oriental-adventures:minyan": {
+      "sections": [
+        {
+          "page": 134,
+          "text": "Minyan: This large (10- to 20-foot long) item is a portable shrine devoted to a particular deity. It is carried like a palanquin, (i.e. by poles supported by bearers), and requires 20 men to move it about. Many mon-asteries and temples have a minyan and they are often carried into battle by a squad of sohei. The minyan has the following powers:\n\nCause fear - The minyan forces any being of a different ethos from that represented by the minyan to make a successful saving throw ver-sus spell or flee in panic for one turn. This power has a radius of 3\" and is constantly in effect."
+        },
+        {
+          "page": 135,
+          "text": "Remove curse - Three times per day the minyan can be used to cast a remove curse as if cast by a 20th-level spell caster. Presence - When used on the battlefield, the sight of the minyan improves the morale of friendly sohei by 10%. Ancient curse - Once per month the minyan can be used to cast an ancient curse. Heal - Once per week the minyan can be used to cast a heal spell. As noted above, minyan are most commonly held by monasteries or temples and are placed in the charge of the abbot or a person designated by him. Since the power of the minyan is derived from the deity it repre-sents, it must be properly cared for to be effective. Appropriate offerings to the deity and incense must be placed daily before the minyan and serv-ices must be said by a shukenja of the same religion. Those charged with the care of the minyan and those who seek its aid must be of the proper ethos or alignment. On holy days of the deity, the minyan must be paraded through the streets and shown to the population, so that they may see and respect the deity represented. Should any of these duties be neglected, the minyan permanently loses all its power."
+        },
+        {
+          "page": 133,
+          "table": {
+            "rows": [
+              [
+                "45",
+                "Minyan (shukenja, sohei)"
+              ]
+            ]
+          },
+          "title": "Table 86: ORIENTAL MAGICAL ITEMS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Oriental Adventures",
+      "edition": "1e",
+      "printing": "1985"
+    },
+    "published-magic:extra:adnd1-oriental-adventures:mirror-of-curing": {
+      "sections": [
+        {
+          "page": 135,
+          "text": "Mirror of Curing: Looking like a normal mirror, this item has special therapeutic properties. When the command word is spoken, any creature viewing the mirror receives the benefit of a heal spell. This requires the use of one charge and the mirror has 2d4 charges. When all charges are spent, the mirror shatters."
+        },
+        {
+          "page": 133,
+          "table": {
+            "rows": [
+              [
+                "46-47",
+                "Mirror of Curing"
+              ]
+            ]
+          },
+          "title": "Table 86: ORIENTAL MAGICAL ITEMS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Oriental Adventures",
+      "edition": "1e",
+      "printing": "1985"
+    },
+    "published-magic:extra:adnd1-oriental-adventures:mirror-of-enlightenment": {
+      "sections": [
+        {
+          "page": 135,
+          "text": "Mirror of Enlightment. This looks like a normal round mirror. However, when the command word is spoken, the reflection of any creature in front of the mirror is surrounded by a colored aura only visible to the person who speaks the command word. This aura reveals the nature of the person reflected, acting as a detect evil/good, detect motivation, and know align-ment spell. Only one person can be reflected and studied per round."
+        },
+        {
+          "page": 133,
+          "table": {
+            "rows": [
+              [
+                "48",
+                "Mirror of Enlightenment"
+              ]
+            ]
+          },
+          "title": "Table 86: ORIENTAL MAGICAL ITEMS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Oriental Adventures",
+      "edition": "1e",
+      "printing": "1985"
+    },
+    "published-magic:extra:adnd1-oriental-adventures:mirror-of-fear": {
+      "sections": [
+        {
+          "page": 135,
+          "text": "Mirror of Fear: This looks identical to the mirror of enlightenment. Any creature looking into the mirror sees a hideous and distorted reflection of himself. The viewer must make a saving throw versus spell or flee in panic for 1d6 rounds. If the character is unable to flee, he collapses in a quiver-ing heap for the duration of the effect."
+        },
+        {
+          "page": 133,
+          "table": {
+            "rows": [
+              [
+                "49-51",
+                "Mirror of Fear"
+              ]
+            ]
+          },
+          "title": "Table 86: ORIENTAL MAGICAL ITEMS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Oriental Adventures",
+      "edition": "1e",
+      "printing": "1985"
+    },
+    "published-magic:extra:adnd1-oriental-adventures:mirror-of-spirit-seeing": {
+      "sections": [
+        {
+          "page": 135,
+          "text": "Mirror of Spirit Seeing: This round mirror (approximately one foot in diameter) looks like all other mirrors. However, all spirit creatures passing in front of it are revealed in it. The mirror penetrates invisibility, disguise, illusions, polymorphs, and shapechanges, revealing the true form of the creature. The power of the mirror is constantly in effect. This mirror is favored by prudent homeowners who often place it in a prominent position to observe a door or entry, hopefully to protect from the arrival of evil spir-its."
+        },
+        {
+          "page": 133,
+          "table": {
+            "rows": [
+              [
+                "52-53",
+                "Mirror of Spirit Seeing"
+              ]
+            ]
+          },
+          "title": "Table 86: ORIENTAL MAGICAL ITEMS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Oriental Adventures",
+      "edition": "1e",
+      "printing": "1985"
+    },
+    "published-magic:extra:adnd1-oriental-adventures:net-of-spirit-snaring": {
+      "sections": [
+        {
+          "page": 135,
+          "text": "Net of Spirit Snaring: This magical net looks like a common fishing net. When used on normal creatures the net has no more effect than a nor-mal net would. However, when cast upon a spirit creature, the net freezes the creature in place and prevents the use of any of its attacks or spell-like abilities. Furthermore, the spirit cannot remove the net itself. The creature is still able to converse and may bargain for its release."
+        },
+        {
+          "page": 133,
+          "table": {
+            "rows": [
+              [
+                "54-58",
+                "Net of Spirit Snaring (shukenja)"
+              ]
+            ]
+          },
+          "title": "Table 86: ORIENTAL MAGICAL ITEMS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Oriental Adventures",
+      "edition": "1e",
+      "printing": "1985"
+    },
+    "published-magic:extra:adnd1-oriental-adventures:noisome-spirit-chasers": {
+      "sections": [
+        {
+          "page": 135,
+          "text": "Noisome Spirit Chasers: These magical items come in strings of 100 and look like modern-day firecrackers. When lit and cast to the ground, the noisome spirit chasers magically explode with a loud bang. Spirits cannot tolerate this noise. Lesser spirits will automatically flee for 2-5 rounds. Greater spirits must make a saving throw versus spell to remain in the area, otherwise they will flee as described above. The explosions cause no damage nor do they affect any other type of creature."
+        },
+        {
+          "page": 133,
+          "table": {
+            "rows": [
+              [
+                "59-60",
+                "Noisome Spirit Chasers"
+              ]
+            ]
+          },
+          "title": "Table 86: ORIENTAL MAGICAL ITEMS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Oriental Adventures",
+      "edition": "1e",
+      "printing": "1985"
+    },
+    "published-magic:extra:adnd1-oriental-adventures:paper-of-forms": {
+      "sections": [
+        {
+          "page": 135,
+          "text": "Paper of Forms: This magical colored paper can be used by those with origami proficiency. To use, the character folds the paper into the desired shape, checking against his origami proficiency for success. If success-ful, he then blows on the paper and utters the command word. The paper then transforms into a life-sized version of the origami form, having all the normal properties of the object created. The paper can only be used to make normal creatures of animal intelligence, non-magical man-made objects, and natural objects. Thus a horse, house, or tree could be cre-ated, but not an oni, person, or magical item. The transformed paper of forms is indistinguishable from a normal object except that it radiates a faint dweomer of magic. The paper object is highly susceptible to fire. Nor-mal fires will ignite it 80% of the time and magical fires will always cause"
+        },
+        {
+          "page": 135,
+          "text": "the paper to catch fire. The paper remains in the transformed state until the character utters a second command word, causing it to revert back to its origami form that can be used again. Once the paper has been used to make a particular origami shape, it can henceforth only be used for that shape. If the origami shape is unfolded, the paper is ruined and cannot be used again. One sheet of paper is sufficient to make any object up to the size of a small house or junk. When found there are 1d4 sheets of paper."
+        },
+        {
+          "page": 133,
+          "table": {
+            "rows": [
+              [
+                "61-63",
+                "Paper of Forms"
+              ]
+            ]
+          },
+          "title": "Table 86: ORIENTAL MAGICAL ITEMS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Oriental Adventures",
+      "edition": "1e",
+      "printing": "1985"
+    },
+    "published-magic:extra:adnd1-oriental-adventures:pearl-of-protection-from-fire": {
+      "sections": [
+        {
+          "page": 135,
+          "text": "Pearl of Protection from Fire: This magical pearl. when carried. has all the properties of a ring of fire resistance as described in the DMG."
+        },
+        {
+          "page": 133,
+          "table": {
+            "rows": [
+              [
+                "64-70",
+                "Pearl of Protection from Fire"
+              ]
+            ]
+          },
+          "title": "Table 86: ORIENTAL MAGICAL ITEMS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Oriental Adventures",
+      "edition": "1e",
+      "printing": "1985"
+    },
+    "published-magic:extra:adnd1-oriental-adventures:pearl-of-the-ebbing-tide": {
+      "sections": [
+        {
+          "page": 135,
+          "text": "Pearl of the Ebbing Tide: This powerful magical pear! causes waters to recede. Holding the pearl in his hand, the character utters the com-\n\nmand word. Each round thereafter that the character concentrates on the pearl, all waters within 60 feet recede at the rate of five feet per round. Once the concentration is ended, the waters instantly rush back to their normal banks or depths."
+        },
+        {
+          "page": 133,
+          "table": {
+            "rows": [
+              [
+                "71",
+                "Pearl of the Ebbing Tide"
+              ]
+            ]
+          },
+          "title": "Table 86: ORIENTAL MAGICAL ITEMS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Oriental Adventures",
+      "edition": "1e",
+      "printing": "1985"
+    },
+    "published-magic:extra:adnd1-oriental-adventures:pearl-of-the-rising-tide": {
+      "sections": [
+        {
+          "page": 135,
+          "text": "Pearl of the Rising Tide: This pearl is identical to the pearl of the ebb-ing tide, except that instead of receding, the waters in the area of effect will rise at the rate of five feet per round."
+        },
+        {
+          "page": 133,
+          "table": {
+            "rows": [
+              [
+                "72",
+                "Pearl of the Rising Tide"
+              ]
+            ]
+          },
+          "title": "Table 86: ORIENTAL MAGICAL ITEMS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Oriental Adventures",
+      "edition": "1e",
+      "printing": "1985"
+    },
+    "published-magic:extra:adnd1-oriental-adventures:protection-from-spirits": {
+      "sections": [
+        {
+          "page": 135,
+          "text": "Scroll of Protection from Spirits: This scroll is identical to the other protection scrolls in that it can be used by any character. When read. the scroll casts a protection from spirits spell as if cast by a 12th-level shu-kenja."
+        },
+        {
+          "page": 133,
+          "table": {
+            "rows": [
+              [
+                "73-85",
+                "Scroll of Protection from Spirits"
+              ]
+            ]
+          },
+          "title": "Table 86: ORIENTAL MAGICAL ITEMS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Oriental Adventures",
+      "edition": "1e",
+      "printing": "1985"
+    },
+    "published-magic:extra:adnd1-oriental-adventures:seal-of-deception": {
+      "sections": [
+        {
+          "page": 135,
+          "text": "Seal of Deception: Name seals are an important part of official com-munications throughout Kara-Tur. No order or document is considered official without the personal seal of the writer of the document. Severe penalties are applied to government officials who lose their name seal, since this opens the door to forgery and other crimes. The sea/ of decep-tion is a magical seal that can reshape its stamp to match any seal the character has seen. To use the seal of deception, the character utters the command word and concentrates on the image of the seal he wishes to reproduce. If the character has a stamp of the seal at hand to concentrate on, there is a 50/o chance of error in the copy. If the character is concentrat-ing on the seal from memory, there is a 300/o the seal is incorrect in some way. While an incorrect seal can pass a cursory examination, it will be revealed as a forgery under careful checking."
+        },
+        {
+          "page": 133,
+          "table": {
+            "rows": [
+              [
+                "86-87",
+                "Seal of Deception (ninja, yakuza)"
+              ]
+            ]
+          },
+          "title": "Table 86: ORIENTAL MAGICAL ITEMS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Oriental Adventures",
+      "edition": "1e",
+      "printing": "1985"
+    },
+    "published-magic:extra:adnd1-oriental-adventures:seal-of-vigor": {
+      "sections": [
+        {
+          "page": 135,
+          "text": "Seal of Vigor: When found, this magical item appears as a blank name seal. To use, the character must inscribe the surface with his name. Once this is done, the magical properties of the seal are activated. Thereafter, the character heals at double the normal healing rate and cure spells have maximum effect when cast upon the character, provided in both cases the character is carrying the seal. If the inscribed seal should fall into the hands of another, the character named on the seal suffers all damage taken by the new owner until he is slain, the seal is destroyed, or he regains the seal."
+        },
+        {
+          "page": 133,
+          "table": {
+            "rows": [
+              [
+                "88-92",
+                "Seal of Vigor"
+              ]
+            ]
+          },
+          "title": "Table 86: ORIENTAL MAGICAL ITEMS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Oriental Adventures",
+      "edition": "1e",
+      "printing": "1985"
+    },
+    "published-magic:extra:adnd1-oriental-adventures:tablet-of-spirit-summoning": {
+      "sections": [
+        {
+          "page": 135,
+          "text": "Tablet of Spirit Summoning: This item is a small jade tabiet inscribed with characters. Upon uttering the command word, the character can cast a summon spirit spell as per the 9th-level wu jen spell. The tablet is usable once per week. With each use of the tablet, one inscribed character fades magically from the surface. When all the characters have faded. the tablet is a smooth piece of jade worth 10 ch'ien. The tablet has 2d6 characters inscribed on it when found."
+        },
+        {
+          "page": 133,
+          "table": {
+            "rows": [
+              [
+                "93-94",
+                "Tablet of Spirit Summoning (shukenja, wu jen)"
+              ]
+            ]
+          },
+          "title": "Table 86: ORIENTAL MAGICAL ITEMS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Oriental Adventures",
+      "edition": "1e",
+      "printing": "1985"
+    },
+    "published-magic:extra:adnd1-oriental-adventures:wheels-of-fire": {
+      "sections": [
+        {
+          "page": 135,
+          "text": "Wheels of Fire: These magical items are always found in pairs and look like large, ornately decorated chariot wheels. When mounted on a chariot and the command word spoken, they burst into magical flame. This flame does not hinder the movement of the chariot, nor does it harm the vehicle, animals, or occupants. However, all creatures within 30 feet of the chariot suffer 2d6 points of damage from the intense heat (unless immune to fire). Furthermore, the chariot leaves flaming tracks behind it wherever it goes. Saying the command word a second time causes the flames to disappear."
+        },
+        {
+          "page": 133,
+          "table": {
+            "rows": [
+              [
+                "95-96",
+                "Wheels of Fire"
+              ]
+            ]
+          },
+          "title": "Table 86: ORIENTAL MAGICAL ITEMS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Oriental Adventures",
+      "edition": "1e",
+      "printing": "1985"
+    },
+    "published-magic:extra:adnd1-oriental-adventures:wondrous-writing-set": {
+      "sections": [
+        {
+          "page": 135,
+          "text": "Wondrous Writing Set: This magical writing set comes in a lacquered box and contains a brush, inking stone, and inkwell with ink. When used for writing, the set improves the character's calligraphy proficiency by - 2. Furthermore, if the character has a sample of another person ·s handwrit-ing, he can create a perfect forgery of that person's handwriting. provided he makes a successful calligraphy proficiency roll. The inkwell contains enough ink to write 2-5 pages."
+        },
+        {
+          "page": 133,
+          "table": {
+            "rows": [
+              [
+                "97-100",
+                "Wondrous Writing Set"
+              ]
+            ]
+          },
+          "title": "Table 86: ORIENTAL MAGICAL ITEMS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Oriental Adventures",
+      "edition": "1e",
+      "printing": "1985"
+    }
+  }
+}

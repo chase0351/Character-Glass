@@ -1,0 +1,64 @@
+{
+  "bookId": "adnd1-the-gauntlet",
+  "entries": {
+    "published-magic:extra:adnd1-the-gauntlet:the-gauntlet": {
+      "sections": [
+        {
+          "page": 28,
+          "text": "The Gauntlet is made of tough black leather. It appears to have been made for a large human left hand but is actually capable of fitting any left hand. It has iron studs along the fingers and four rough grey-green gems set in the palm.\n\nThe Gauntlet has a personality and purpose which are treated in a similar (but not identical) way to those of unusual swords (seeDMG p167-8). It hasan intelligenceof 15andanegoof 18, and thus a personality of 33. Its alignment is neutral evil and it will attempt to dominate its bearer as soon as it is put on. If the victim succumbs, it will become a slave to the Gauntlet’s commands. The Gauntlet will not allow the use of any of its powers by a creature which it does not control. Any character of non-evil alignment who puts on the Gauntlet will suffer 1-8 hit points of damage each round that it is worn. The Gauntlet will only attempt to control a non-evil creature under exceptional circumstances, in which case it will leave it with one hit point.\n\nIf a player-character dons the Gauntlet and becomes dominated by it, the DM should immediately takecontrol of the character from the player and direct its actions according to the desires of the Gauntlet. Control of the character can only be restored to the player if the Gauntlet is removed. This removal requires the application of an exorcisespell. The level at which the magic of the Gauntlet was created should be taken as 20th for the purposes of the exorcise spell. Creatures wearing the Gauntlet who are not under its the control will be able to remove it without difficulty.\n\nThe original purpose of the Gauntlet was the destruction of the Keep at Adlerweg, but during the years that it lay dormant it became dissatisfied with this and planned to capture and control the Keep rather than destroy it.\n\nThe Gauntlet fears the Sentinel greatly since, if they are\n\nbrought together, it will be destroyed."
+        },
+        {
+          "page": 28,
+          "text": "There are two kinds of magical abilities which the Gauntlet can employ: those which are permanent and may be used at will, and those which may only be used at a limited rate. These powers are only available to a character who has been completely taken over by the personality of the Gauntlet.\n\nPermanent Powers\n\n1. The wearer will gain a number of hit dice or levels (as appropriate). The number gained will depend on the original level/hit dice of the wearer:"
+        },
+        {
+          "page": 28,
+          "text": "The wearer will gain all hit point, ‘to hit’, saving throw and magic resistance benefits of the acquired level, but no extra spell casting or special abilities.\n\n2. The wearer will regenerate 5 hit points of damage per\n\nround, even when reduced below zero.\n\n3. The wearer is protected by the equivalent of a permanent\n\nprotection from normal missiles spell.\n\n4. The wearer has a permanent shocking-grasp-like ability\n\nwhich adds 2-7 hit points of electrical damage to any hit scored with the hand wearing the Gauntlet. This damage does not apply if a weapon is used (characters attempting two attacks- ie Gauntlet on one hand, weapon in the other - should be dealt with as described in DMG p70).\n\n5. The wearer will have the equivalent of charisma 18 when\n\ndealing with creatures of evil alignment. This is due to the emanations of power from the Gauntlet and if it is destroyed, all creatures previously subject to its influence will be affected by the equivalent of a fear spell.\n\n6. The wearer is no more than an automaton under the\n\ncontrol of the Gauntlet, and is immune to charm, command, confusion, ESP, fear, feeblemind, forget, friends, geas, hold person, quest, scare, sleep and suggestion spells.\n\nLimited Use Powers\n\nThe Gauntlet may become the equivalent of a maul of the titans (duration five rounds) three times each day. It may automatically be wielded by its wearer (regardless of size or strength) but it can only be used for damaging structures and not as a weapon.\n\nThe wearer may cast a fear spell once per day (duration 6\n\nrounds).\n\nThe wearer may cast a know alignment spell three times per day."
+        },
+        {
+          "page": 29,
+          "text": "DESTRUCTION OF THE GAUNTLET\n\nAND THE SENTINEL\n\nThe Sentinel and Gauntlet are artifacts and may not be destroyed by normal means. However, if they touch one another they will both be instantly vaporized, leaving only the ring which was part of the Sentinel and the four gems from the palm of the Gauntlet.\n\nThe mutual annihilation of Sentinel and Gauntlet will be spectacular, producing a brilliant flash of light and a thunder-like crash - both harmless. The creature wearing the Gauntlet will be affected by the equivalent of a disintegrate spell (no saving throw). The Sentinel wearer will not be harmed."
+        },
+        {
+          "page": 28,
+          "table": {
+            "rows": [
+              [
+                "less than 1",
+                "5"
+              ],
+              [
+                "1-3",
+                "4"
+              ],
+              [
+                "4-6",
+                "3"
+              ],
+              [
+                "7-9",
+                "2"
+              ],
+              [
+                "10-12",
+                "1"
+              ],
+              [
+                "more than 12",
+                "0"
+              ]
+            ],
+            "headers": [
+              "Original level/hit dice",
+              "Levels/hit dice gained"
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "UK3 The Gauntlet",
+      "edition": "1e",
+      "printing": "1984"
+    }
+  }
+}

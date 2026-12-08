@@ -1,0 +1,2334 @@
+{
+  "bookId": "odnd-spells-greyhawk",
+  "entries": {
+    "published-spell:odnd-spells-greyhawk:magic-user-1-charm-person": {
+      "sections": [
+        {
+          "page": 21,
+          "text": "Charm Person: Intelligence allows the charmed person to eventually free itself from the charm. A check will be made on the following basis, and if a score equal to a save vs. magic is made the charm is broken. Charms do not affect the Undead."
+        },
+        {
+          "page": 21,
+          "table": {
+            "rows": [
+              [
+                "up to 6",
+                "month"
+              ],
+              [
+                "7–9",
+                "three weeks"
+              ],
+              [
+                "10–11",
+                "two weeks"
+              ],
+              [
+                "12–15",
+                "week"
+              ],
+              [
+                "16–17",
+                "two days"
+              ],
+              [
+                "18 and above",
+                "day"
+              ]
+            ],
+            "headers": [
+              "Intelligence",
+              "Check Every"
+            ]
+          }
+        },
+        {
+          "page": 20,
+          "title": "Spells Table · Level 1",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "7",
+                "Charm Person"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:magic-user-1-sleep": {
+      "sections": [
+        {
+          "page": 21,
+          "text": "Sleep: There is no saving throw against this spell. Remember that a Sleep Spell affects but a single creature with 4 or 4 + 1 hit dice, and creatures above 4 + 1 hit dice are unaffected. Sleep does not affect undead."
+        },
+        {
+          "page": 20,
+          "title": "Spells Table · Level 1",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "8",
+                "Sleep"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:magic-user-1-shield": {
+      "sections": [
+        {
+          "page": 21,
+          "text": "Shield: By means of this spell the user imposes a self-moving magical barrier between himself and his enemies. It provides the equivalent of class 2 armor vs. missiles and class 4 armor vs. other attacks. Duration: 2 turns."
+        },
+        {
+          "page": 20,
+          "title": "Spells Table · Level 1",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "9",
+                "*Shield"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:magic-user-1-magic-missile": {
+      "sections": [
+        {
+          "page": 22,
+          "text": "Magic Missile: This is a conjured missile equivalent to a magic arrow, and it does full damage (2–7 points) to any creature it strikes. For every ﬁve levels the magic-user has attained he may add an additional two missiles when employing this spell, so a 6th-level magic-user may cast three magic missiles at his target, an 11th-level magic-user casts ﬁve, and so on. Range 15”.\n\nDirect Magic: Range 6”. Duration: 2 turns."
+        },
+        {
+          "page": 20,
+          "title": "Spells Table · Level 1",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "10",
+                "*Magic Missile"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:magic-user-1-ventriloquism": {
+      "sections": [
+        {
+          "page": 22,
+          "text": "Ventriloquism: As the name implies, this spell allows the user to make the sound of his voice issue from someplace else, including such places as a statue, animal, etc. Range: 6”. Duration: 2 turns."
+        },
+        {
+          "page": 20,
+          "title": "Spells Table · Level 1",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "11",
+                "*Ventriloquism"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:magic-user-2-darkness-5-radius": {
+      "sections": [
+        {
+          "page": 22,
+          "text": "Darkness, 5’ Radius: A spell which causes total darkness within the indicated area making even infravision useless. It can be countered by either a Dispel Magic or a Light spell. Duration: 6 turns. Range 12”."
+        },
+        {
+          "page": 20,
+          "title": "Spells Table · Level 2",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "11",
+                "*Darkness, 5’ r."
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:magic-user-2-strength": {
+      "sections": [
+        {
+          "page": 22,
+          "text": "Strength: This spell increases a ﬁghter’s strength by from 2–8 points (roll dice after spell is cast). It will also increase a cleric’s strength by from 1–6 points and a thief’s by from 1–4. When a ﬁghter’s strength reaches 18 or higher due to this spell an additional determination of strength is to be made as already speciﬁed for strength of 18. Duration: 8 game hours."
+        },
+        {
+          "page": 20,
+          "title": "Spells Table · Level 2",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "12",
+                "*Strength"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:magic-user-2-web": {
+      "sections": [
+        {
+          "page": 22,
+          "text": "Web: This form of spell has already been explained in Book II (MONSTERS & TREASURE), page 35. Duration: 8 game hours. Range 3”."
+        },
+        {
+          "page": 20,
+          "title": "Spells Table · Level 2",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "13",
+                "*Web"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:magic-user-2-mirror-image": {
+      "sections": [
+        {
+          "page": 22,
+          "text": "Mirror Image: By means of this spell the user creates from 1–4 images of himself. These images are indistinguishable from the magic-user, and do exactly as he does. Any attack upon a mirror image dispels it, but it does not affect any others that might exist. Duration: 6 turns."
+        },
+        {
+          "page": 20,
+          "title": "Spells Table · Level 2",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "14",
+                "*Mirror Image"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:magic-user-2-magic-mouth": {
+      "sections": [
+        {
+          "page": 22,
+          "text": "Magic Mouth: A spell which resembles ventriloquism in that the sound issues from a chosen object, but there are differences. A mouth appears, or the mouth of the object moves in accordance with what is being said. The Magic Mouth can be ordered to speak upon certain conditions, i.e. if anyone comes within 10’ of it, if a neutral person comes within 10’, if Flubbit the Wizard comes within 10’, and so on. The spell lasts until the message is given. The message cannot exceed twenty-ﬁve words."
+        },
+        {
+          "page": 20,
+          "title": "Spells Table · Level 2",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "15",
+                "*Magic Mouth"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:magic-user-2-pyrotechnics": {
+      "sections": [
+        {
+          "page": 22,
+          "text": "Pyrotechnics: A multi-purpose spell which requires some form of ﬁre (torch, brazier, bonﬁre, etc.) to make it work. When employing this spell the Magic-User can create either a great display of ﬂashing, ﬁery lights and colors which resemble ﬁreworks; or he can cause a great amount of smoke which will cover an area of not less than 20 cubic feet. The overall effects of this spell depend on the size of the ﬁre used to cause them, and when the spell is used the ﬁre-source is extinguished. Duration: 6 turns. Range 24”."
+        },
+        {
+          "page": 20,
+          "title": "Spells Table · Level 2",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "16",
+                "*Pyrotechnics"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:magic-user-3-explosive-runes": {
+      "sections": [
+        {
+          "page": 22,
+          "text": "Explosive Runes: These runes when placed upon a parchment (book, scroll, map, etc.) safeguard it from unauthorized reading. If the reader is not the person who placed the runes upon the parchment they explode, destroying the  parchment, and deal 4–24 points of damage to the reader (no savings thrown). The runes may be removed by the magic-user whenever he desires, and a magic-user of two or more levels above the one who placed the runes"
+        },
+        {
+          "page": 23,
+          "text": "may attempt to remove them (50% chance of detecting them, 75% chance of successfully removing them)."
+        },
+        {
+          "page": 20,
+          "title": "Spells Table · Level 3",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "15",
+                "*Explosive Runes"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:magic-user-3-rope-trick": {
+      "sections": [
+        {
+          "page": 23,
+          "text": "Rope Trick: This spell enables the user to cause a length of rope (6’ to 24’) to stand upright by itself, and when he (and up to three others) climbs to its summit, dis-appears into another dimension. The rope is simply tossed into the air and climbed. If undisturbed the rope remains in place for the duration of the spell, but it can be removed, and if it is, the persons coming back from the other dimension will fall the distance they climbed to the top of the rope. Duration: 6 turns plus the level of the magic-user employing it."
+        },
+        {
+          "page": 20,
+          "title": "Spells Table · Level 3",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "16",
+                "* Rope Trick"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:magic-user-3-suggestion": {
+      "sections": [
+        {
+          "page": 23,
+          "text": "Suggestion: A spell which works on the principle of hypnosis. If the creature which it is thrown at fails to make its saving throw vs. magic it will carry out the suggestion, immediately or deferred according to the wish of the magic-user. Self-destruction is 99% unlikely, but carefully worded suggestions can, at the referee’s option, alter this probability. Suggestions must be simple and relatively short, i.e. a sentence or two. Duration: 1 game week."
+        },
+        {
+          "page": 20,
+          "title": "Spells Table · Level 3",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "17",
+                "*Suggestion"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:magic-user-3-monster-summoning-i": {
+      "sections": [
+        {
+          "page": 23,
+          "text": "Monster Summoning I: By employing this spell the magic-user calls to his aid a monster appearing on the MONSTER LEVEL TABLES, level 1, i.e. kobolds, goblins, skeletons, etc. If a relatively small monster is indicated by the die roll the referee will determine how many appear by rolling a six-sided die; otherwise from 1–3 appear. The monster or monsters so summoned will faithfully serve the magic-user until they depart when the spell ceases to function or until they are killed. Delay: 1 turn. Dura-tion: 6 melee turns. Range: 1”."
+        },
+        {
+          "page": 20,
+          "title": "Spells Table · Level 3",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "18",
+                "*Monster Summoning I"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:magic-user-4-charm-monster": {
+      "sections": [
+        {
+          "page": 23,
+          "text": "Charm Monster: The number of hit dice possessed by the charmed monster al-low it progressively greater possibilities of breaking free of the spell. A check must be made weekly."
+        },
+        {
+          "page": 23,
+          "table": {
+            "rows": [
+              [
+                "under 2",
+                "5%"
+              ],
+              [
+                "2 – 4",
+                "10%"
+              ],
+              [
+                "5 – 7",
+                "20%"
+              ],
+              [
+                "8 – 10",
+                "40%"
+              ],
+              [
+                "11 and up",
+                "80%"
+              ]
+            ],
+            "headers": [
+              "Hit Dice",
+              "Chance of Breaking Charm"
+            ]
+          }
+        },
+        {
+          "page": 20,
+          "title": "Spells Table · Level 4",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "7",
+                "Charm Monster"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:magic-user-4-ice-storm": {
+      "sections": [
+        {
+          "page": 23,
+          "text": "Ice Storm: When cast this spell creates a cubic storm area of 3” per side. Great hailstones descend causing 3–30 points of damage to those within its conﬁnes (saving throws are not possible). Duration: 1 turn. Range: 12”."
+        },
+        {
+          "page": 20,
+          "title": "Spells Table · Level 4",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "13",
+                "*Ice Storm"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:magic-user-4-fear": {
+      "sections": [
+        {
+          "page": 23,
+          "text": "Fear: This spell operates as if the user were employing a Fear Wand. All those not saving vs. fear react as follows: They immediately attempt to ﬂee, or get as far away from the user as possible, with a 50% chance that they will drop any weap-ons they had in hand when struck by the Fear spell. Duration: 6 turns (movement or melee as applicable). Range 24”."
+        },
+        {
+          "page": 20,
+          "title": "Spells Table · Level 4",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "14",
+                "*Fear"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:magic-user-4-monster-summoning-ii": {
+      "sections": [
+        {
+          "page": 23,
+          "text": "Monster Summoning II: This spell is identical to Monster Summoning I except that either 1 or 2 2nd-level monsters will appear."
+        },
+        {
+          "page": 20,
+          "title": "Spells Table · Level 4",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "15",
+                "*Monster Summoning II"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:magic-user-4-extension-i": {
+      "sections": [
+        {
+          "page": 23,
+          "text": "Extension I: A spell to increase the Duration of 1st- through 3rd-level spells by 50%. Range: as spell to be extended."
+        },
+        {
+          "page": 20,
+          "title": "Spells Table · Level 4",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "16",
+                "*Extension I"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:magic-user-5-monster-summoning-iii": {
+      "sections": [
+        {
+          "page": 25,
+          "text": "Monster Summoning III: Same as Monster Summoning II except that 1 or 2 3rd-level monsters appear."
+        },
+        {
+          "page": 20,
+          "title": "Spells Table · Level 5",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "15",
+                "*Monster Summoning III"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:magic-user-5-extension-ii": {
+      "sections": [
+        {
+          "page": 25,
+          "text": "Extension II: Same as Extension I except it also applies to 4th-level spells."
+        },
+        {
+          "page": 20,
+          "title": "Spells Table · Level 5",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "16",
+                "*Extension II"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:magic-user-6-legend-lore": {
+      "sections": [
+        {
+          "page": 25,
+          "text": "Legend Lore: By means of this spell the magic-user seeks to gain knowledge of some legendary item, place or person. (It is necessary for the referee to decide if the sought-after thing is in fact legendary in the scope of his campaign.) Such a spell requires great conjuration, so the time necessary can range from days to weeks (roll percentile dice, 01 = 1 day — 00 = 100 days). Often times the information gained through the spell will come in the form of a riddle or a poem."
+        },
+        {
+          "page": 20,
+          "title": "Spells Table · Level 6",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "13",
+                "*Legend Lore"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:magic-user-6-repulsion": {
+      "sections": [
+        {
+          "page": 25,
+          "text": "Repulsion: A spell which enables the user to cause objects or entities to move in a course opposite from their intended course towards him. Duration: 6 turns. Range: 12”."
+        },
+        {
+          "page": 20,
+          "title": "Spells Table · Level 6",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "14",
+                "*Repulsion"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:magic-user-6-monster-summoning-iv": {
+      "sections": [
+        {
+          "page": 25,
+          "text": "Monster Summoning IV: Same as Monster Summoning III except that but a single monster of the 4th Level appears.\n\n7th Level: (Spells with no saving throw unless otherwise indicated!)"
+        },
+        {
+          "page": 20,
+          "title": "Spells Table · Level 6",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "15",
+                "*Monster Summoning IV"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:magic-user-7-delayed-blast-fire-ball": {
+      "sections": [
+        {
+          "page": 25,
+          "text": "Delayed Blast Fire Ball: As the name implies, this spell is a Fire Ball which can be thrown and timed with regard to its blast. In all respects it acts as a normal Fire Ball, but the blast can be delayed up to 10 melee turns (or one movement turn)."
+        },
+        {
+          "page": 20,
+          "title": "Spells Table · Level 7",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "1",
+                "Delayed Blast Fire Ball"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:magic-user-7-reverse-gravity": {
+      "sections": [
+        {
+          "page": 25,
+          "text": "Reverse Gravity: This spell affects a cubic area of 3”, causing gravity within that area to reverse itself. Those within the area fall upwards with the force of a normal fall. (Note the consequences when the spell is negated.) Duration: 1 melee turn. Range 9”."
+        },
+        {
+          "page": 20,
+          "title": "Spells Table · Level 7",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "2",
+                "Reverse Gravity"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:magic-user-7-limited-wish": {
+      "sections": [
+        {
+          "page": 25,
+          "text": "Limited Wish: A spell which alters reality past, present, or future, but only within limited bounds. It cannot create or bring any form of treasure, for example, and only a portion of a wish might actually occur. (See Book II: MONSTERS & TREASURE, page 33, Three Wishes.)"
+        },
+        {
+          "page": 20,
+          "title": "Spells Table · Level 7",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "3",
+                "Limited Wish"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:magic-user-7-power-word-stun": {
+      "sections": [
+        {
+          "page": 25,
+          "text": "Power Word-Stun: When this word is spoken at any creature it will stun it for from 2–12 turns if the creature has up to 35 hit points. If the creature has between 36 and 70 hit points the stun lasts between 1–6 turns. It has no effect on creatures over 70 hit points. Range 12”."
+        },
+        {
+          "page": 20,
+          "title": "Spells Table · Level 7",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "4",
+                "Power Word-Stun"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:magic-user-7-phase-door": {
+      "sections": [
+        {
+          "page": 25,
+          "text": "Phase Door: A spell which causes an invisible door to open for the caster. This door is exactly similar to a Passwall except that it is invisible and only the magic-user who cast the spell can use the door. It lasts for seven uses and then vanishes. It may be dispelled with Dispel Magic only if such spells are cast by a combined level of magic which is not less than twice the level of the caster of the Phase Door. Range: 1”."
+        },
+        {
+          "page": 20,
+          "title": "Spells Table · Level 7",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "5",
+                "Phase Door"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:magic-user-7-charm-plants": {
+      "sections": [
+        {
+          "page": 25,
+          "text": "Charm Plants: This spell charms the equivalent of: 1 large oak, 6 medium sized bushes, 12 small shrubs, or 24 little plants. These charmed plants will do anything the caster demands as long as it is within their ability to comply. For example, com-bined with several Magic Mouth spells, the plants could act as a warning system. Duration: until dispelled. Range: 12”."
+        },
+        {
+          "page": 20,
+          "title": "Spells Table · Level 7",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "6",
+                "Charm Plants"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:magic-user-7-mass-invisibility": {
+      "sections": [
+        {
+          "page": 26,
+          "text": "Mass Invisibility: This spell is similar to Invisibility except that it affects as many as 6 dragon-sized objects or from 100–300 men and horses. Duration: until dis-pelled. Range: 24”."
+        },
+        {
+          "page": 20,
+          "title": "Spells Table · Level 7",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "7",
+                "Mass Invisibility"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:magic-user-7-simulacrum": {
+      "sections": [
+        {
+          "page": 26,
+          "text": "Simulacrum: A spell which creates the duplicate (form only) of any person the Magic-User desires to duplicate. In order to make a complete Simulacrum several other spells are necessary. If snow is not available the user must cause an Ice Storm from which to fashion the form. When the form is completed he must then use a spell to Animate it. Finally, a Limited Wish must be used to give the form a personality and knowledge similar to the real person which it imitates. In no event will the Simulacrum have the full abilities (knowledge, level, etc.) of what it imitates, but it will range from 30% to 60% of them. It is possible to detect a Simu-lacrum with a Detect Magic spell, close association, and so forth. If the real person confronts the Simulacrum the real person will be easily identiﬁable. If, however, the real person is dead, the Simulacrum will slowly gain the abilities of the former person (1%/week) until it reaches 90% similarity in all respects; beyond this it cannot go. At all times it remains the thing of its creator, and whatever its creator tells it to do it will comply."
+        },
+        {
+          "page": 20,
+          "title": "Spells Table · Level 7",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "8",
+                "Simulacrum"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:magic-user-7-monster-summoning-v": {
+      "sections": [
+        {
+          "page": 26,
+          "text": "Monster Summoning V: Same as Monster Summoning IV except with regard to a 5th-level monster appearing."
+        },
+        {
+          "page": 20,
+          "title": "Spells Table · Level 7",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "9",
+                "Monster Summoning V"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:magic-user-6-extension-iii": {
+      "sections": [
+        {
+          "page": 26,
+          "text": "Extension III: Same as Extension II except that it applies to 5th-level spells and increases Duration 100%."
+        },
+        {
+          "page": 20,
+          "title": "Spells Table · Level 6",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "16",
+                "*Extension III"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 67,
+          "title": "Corrections",
+          "text": "Extension III should be shown under 6th Level spells."
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:magic-user-8-mass-charm": {
+      "sections": [
+        {
+          "page": 26,
+          "text": "Mass Charm: A Charm (Person or Monster) which affects up to 30 levels, i.e. 30 level 1 creatures, 15 level 2 creatures, 10 level 3 creatures, and so on in any combination which is less than or equal to 30 levels. Saving throws are applicable, but the power of the spell causes the chance of saving to be –2. Range: 12”."
+        },
+        {
+          "page": 20,
+          "title": "Spells Table · Level 8",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "1",
+                "Mass Charm"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:magic-user-8-clone": {
+      "sections": [
+        {
+          "page": 26,
+          "text": "Clone: The process by which a small piece of living ﬂesh was taken and from it is grown an exact duplicate of the person from whom the ﬂesh was taken. The duplicate, or clone, produced is exactly as the person whom it duplicates at the time the ﬂesh was taken, i.e. 8th level, 9th level, or whatever, and it knows only what the original person knew at that time. If a clone is created while the person from whom it was grown is still in existence the clone will either attempt to do away with the original in order to assert its reality or both the original and the clone will become insane. The major usefulness of this spell is that it allows a clone to be made if the originator is destroyed, providing the ﬂesh and spell, along with proper instructions, are left behind."
+        },
+        {
+          "page": 20,
+          "title": "Spells Table · Level 8",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "2",
+                "Clone"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:magic-user-8-power-word-blind": {
+      "sections": [
+        {
+          "page": 26,
+          "text": "Power Word-Blind: A spell like the Stun except that its full effects work up to 40 hit points, and it does not affect creatures with over 80 hit points. Also, the effect lasts either from 2–8 days or from 1–4 days."
+        },
+        {
+          "page": 20,
+          "title": "Spells Table · Level 8",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "3",
+                "Power Word-Blind"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:magic-user-8-symbol": {
+      "sections": [
+        {
+          "page": 26,
+          "text": "Symbol: An inscribed rune which if passed over, touched, or read by a creature of a different alignment from (or of hostile intent to) the inscriber, the Symbol will take effect. The various runes and their powers are:"
+        },
+        {
+          "page": 27,
+          "table": {
+            "headers": [
+              "Symbol of",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "Fear",
+                "Unlimited — as Fear spell"
+              ],
+              [
+                "Discord",
+                "Unlimited — disharmony among all who pass"
+              ],
+              [
+                "Sleep",
+                "Unlimited — a double strength Sleep spell"
+              ],
+              [
+                "Stunning",
+                "150 level points as Power Word Stun"
+              ],
+              [
+                "Insanity",
+                "100 level points become insane and may be restored only by a Remove Curse"
+              ],
+              [
+                "Death",
+                "75 level points are killed"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 27,
+          "text": "A Symbol may be negated only by a magic-user not less than one level above the one who placed it."
+        },
+        {
+          "page": 20,
+          "title": "Spells Table · Level 8",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "4",
+                "Symbol"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:magic-user-8-permanent-spell": {
+      "sections": [
+        {
+          "page": 27,
+          "text": "Permanent Spell: By means of this spell certain other spells can be caused to function permanently rather than for a limited duration, i.e. Detect Magic, Read Magic, Levitate, Detect Evil, etc. It is of the utmost importance that the referee place strict limits on which spells may be made permanent as well as how many may be permanently placed on a creature or object. It is recommended that per-manence be limited to once per object and twice per creature, so a magic-user may cast one which affects his head (Read Magic for example) and one which af-fects his body (Haste or Fly or Water Breathing are examples). A Permanent Spell placed on a Wish would make the wish repeat itself endlessly once it was uttered, so don’t try to bend things! Dispel Magic which are at least twice the level of the caster of the Permanent Spell will negate it, so three Warlocks could negate the spell of a 12th-level Wizard (assuming he read it from a scroll, as he could not otherwise use such a spell)."
+        },
+        {
+          "page": 20,
+          "title": "Spells Table · Level 8",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "5",
+                "Permanent Spell"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:magic-user-8-mind-blank": {
+      "sections": [
+        {
+          "page": 27,
+          "text": "Mind Blank: By casting this spell on any person the magic-user prevents any form of detection by ESP, Clairvoyance, Clairaudience, Crystal Ball gazing (including any other form of scrying), Wishing Commune, or Contact Higher Plane. Duration: 1 game day. Range: 1”."
+        },
+        {
+          "page": 20,
+          "title": "Spells Table · Level 8",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "6",
+                "Mind Blank"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:magic-user-8-polymorph-any-object": {
+      "sections": [
+        {
+          "page": 27,
+          "text": "Polymorph Any Object: This spell allows the polymorphing of any object to any other shape, but its duration will be in direct relationship to the similarity of the object polymorphed to what it has been altered to become. Thus, there are three major classes—animal, vegetable, and mineral—and various similar forms—man-like, rock-like, many limbed, and so on—as well as similarities in relationships—bird is to feather, tree is to leaf, drop of water is to puddle, flame is to fire ball, etc. It is possible to change a wall of stone to sand, a mighty tree into a sapling, a feather into a bird, or an ape into a man; and such changes will be lasting. The farther from the above guidelines the polymorph becomes the less likely is its permanency. (It is the function of the referee to decide what limits to place on the use of this spell.) Size relationship, intelligence relation-ship, class relationship, form similarity, and basic relationship affect the spell’s duration; and a piece of rock changed to a man will last but a few turns. Poly-morphed objects will emanate an aura of magic. Basic duration: until dispelled. Range: 24”."
+        },
+        {
+          "page": 20,
+          "title": "Spells Table · Level 8",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "7",
+                "Polymorph Any Object"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:magic-user-8-monster-summoning-vi": {
+      "sections": [
+        {
+          "page": 27,
+          "text": "Monster Summoning VI: Same as Monster Summoning V except with regard to a 6th-level monster appearing."
+        },
+        {
+          "page": 20,
+          "title": "Spells Table · Level 8",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "8",
+                "Monster Summoning VI"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:magic-user-9-meteor-swarm": {
+      "sections": [
+        {
+          "page": 28,
+          "text": "Meteor Swarm: A blast of four Fire Balls (Jim!) thrown in whatever pattern the caster desires, each of 10–60 points of damage—or eight Fire Balls (Jim!) of one-half normal diameter and 5–30 points damage may likewise be thrown. Range: 24”."
+        },
+        {
+          "page": 20,
+          "title": "Spells Table · Level 9",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "1",
+                "Meteor Swarm"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:magic-user-9-shape-change": {
+      "sections": [
+        {
+          "page": 28,
+          "text": "Shape Change: A spell used by a magic-user upon himself which has the effect of a Polymorph Others spell, i.e. the user may wish to become a golden dragon and will have the latter’s abilities if he chooses to so change his shape to become. Furthermore, it may be altered at will—a magic-user changes to a roc and ﬂies off; he changes in ﬂight to a huge red dragon in order to attack an army beneath, is pursued by magic-users so changes to a stone and plummets into a lake wherein he alters shape and becomes a ﬁsh. Duration: 10 to 15 turns, plus a number of turns equal to the level of the magic-user."
+        },
+        {
+          "page": 20,
+          "title": "Spells Table · Level 9",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "2",
+                "Shape Change"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:magic-user-9-time-stop": {
+      "sections": [
+        {
+          "page": 28,
+          "text": "Time Stop: This spell “freezes” time in a 3” cubic area surrounding the magic-user. The user may move freely, but any other creatures within the area, or which subsequently enter it, will be stopped in time with regard to the magic-user. The magic-user casting the spell should not be aware of how long the spell will last. Duration: 2–5 melee turns."
+        },
+        {
+          "page": 20,
+          "title": "Spells Table · Level 9",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "3",
+                "Time Stop"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:magic-user-9-power-word-kill": {
+      "sections": [
+        {
+          "page": 28,
+          "text": "Power Word —Kill: A spell like the Blind except that it will kill instantaneously any creature up to 50 hit points."
+        },
+        {
+          "page": 20,
+          "title": "Spells Table · Level 9",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "4",
+                "Power Word-Kill"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:magic-user-9-gate": {
+      "sections": [
+        {
+          "page": 28,
+          "text": "Gate: Employment of this spell opens a cosmic portal and allows an ultra-pow-erful being (such as Odin, Crom, Set, Cthulhu, the Shining One, a demi-god, or whatever) to come to this plane. It is recommended that the user of this spell have a highly valid reason for summoning such aid. The name of the being desired must be called when the spell is cast. There is a 95% chance that the called being will come, 5% chance for some other being coming instead. There is also a 5% chance that whatever shows up will simply return immediately after observing the situation."
+        },
+        {
+          "page": 20,
+          "title": "Spells Table · Level 9",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "5",
+                "Gate"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:magic-user-9-wish": {
+      "sections": [
+        {
+          "page": 28,
+          "text": "Wish: The same spell as found in a Ring of Wishes (Book II, MONSTERS & TREASURE, page 33). Using a Wish Spell, however, requires so great a conjura-tion that the user will be unable to do anything further magically for from 2–8 days."
+        },
+        {
+          "page": 20,
+          "title": "Spells Table · Level 9",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "6",
+                "Wish"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:magic-user-9-astral-spell": {
+      "sections": [
+        {
+          "page": 28,
+          "text": "Astral Spell: A spell which allows the user to send his astral form, undetectable to all but others on the astral plane, from his body to other places. Note that a Power Word Blind would not prevent this spell and would not blind the astral form. The magic-user may employ spells while in his astral body, but there is a 5% chance per spell level that the spell will fail. In failing the spell there is also a 2% chance per spell level that he will then be forced to return to his body. Example: An 18th-level Wizard in astral form attempts to cast a 6th-level spell. There is a 30% chance that the spell will fail, and if it does fail there is a 12% chance that he will have to return to his body. If while the magic-user has left his body and is in the astral plane his body is moved beyond the spell range or destroyed, the magic-user’s astral form is immediately sent to gibber and shriek on the ﬂoor of the lowest hell. Duration: Subterranean — 12 turns; Outdoors — 8 game hours. Range: Subterranean — 24”; Outdoors — 100 miles/level from 18th upwards. Movement of Astral Body: Subterranean — 12”/turn; Outdoors — 100 miles per game hour/level from 18th upwards."
+        },
+        {
+          "page": 20,
+          "title": "Spells Table · Level 9",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "7",
+                "Astral Spell"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:magic-user-9-maze": {
+      "sections": [
+        {
+          "page": 28,
+          "text": "Maze: The use of this spell puts its victim in an extra-dimensional maze for from 2–8 melee turns. After the determined time has elapsed the creature will reappear at the spot where it was “mazed-out.” Creatures with intelligence of 12 or better will require one-half the number of turns to escape (1–4), while those with intel-ligence under 6 will require from double to triple the amount of time to escape. Range: 6”."
+        },
+        {
+          "page": 20,
+          "title": "Spells Table · Level 9",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "9",
+                "Maze"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:magic-user-9-prismatic-wall": {
+      "sections": [
+        {
+          "page": 29,
+          "text": "Prismatic Wall: When this spell is invoked a whirling, scintillating globe of multi-colors springs into existence around the magic-user. The sphere is 20’ in diameter. Any creature below eight hit dice which looks at the Prismatic Wall will be blinded for from 1–6 turns. The colors of the wall indicate its powers, and they must be de-stroyed in order to negate the spell:"
+        },
+        {
+          "page": 29,
+          "table": {
+            "headers": [
+              "Color & Order",
+              "To Negate",
+              "Use & Effect of the Color"
+            ],
+            "rows": [
+              [
+                "Red 1",
+                "Ice Storm",
+                "prevents magical missiles causes 12 points of damage when passed through"
+              ],
+              [
+                "Orange 2",
+                "Lightning",
+                "prevents non-magical missiles causes 24 points of damage when passed through"
+              ],
+              [
+                "Yellow 3",
+                "Magic Missile",
+                "prevents all breath weapons causes 48 points of damage when passed through"
+              ],
+              [
+                "Green 4",
+                "Passwall",
+                "Anti-location/detection save vs. poison when passed through or dead"
+              ],
+              [
+                "Blue 5",
+                "Disintegrate",
+                "anti-cleric spell shield save vs. stone when passed through or petriﬁed"
+              ],
+              [
+                "Indigo 6",
+                "Dispel Magic",
+                "general-purpose force ﬁeld save vs. cold (as wand) when passing through or crystallized, dead, and irrecoverable"
+              ],
+              [
+                "Violet 7",
+                "Continual Light",
+                "anti-magic shell of unusual type save vs. spell when passed through or permanently insane"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 29,
+          "text": "(Note: Referees may wish to change the order, negating spell, and/or use & effect of the various colors in order to make it more difﬁcult for their players to break through a Prismatic Wall.) The caster of the spell may pass through it without harm. This spell is one which applies itself well to permanency. Duration: 1 game hour."
+        },
+        {
+          "page": 20,
+          "title": "Spells Table · Level 9",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "8",
+                "Prismatic Wall"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:magic-user-9-monster-summoning-vii": {
+      "sections": [
+        {
+          "page": 29,
+          "text": "Monster Summoning VII: Same as Monster Summoning VI except that a 7th-level monster appears. 7th-level monsters are found only on referees’ special tables— those monsters the ref loves so well! Some suggested 7th-level monsters are:"
+        },
+        {
+          "page": 29,
+          "table": {
+            "rows": [
+              [
+                "Stone Golem",
+                "Iron Golem",
+                "Lich (20th-level Magic-User)"
+              ],
+              [
+                "Hell Hounds",
+                "Umber Hulk",
+                "15th-level Thief"
+              ],
+              [
+                "Displacer Beast Pack",
+                "",
+                "Hydra of 10 (Fire-Breathing) Heads"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 20,
+          "title": "Spells Table · Level 9",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "10",
+                "Monster Summoning VII"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:cleric-2-silence-15-radius": {
+      "sections": [
+        {
+          "page": 30,
+          "text": "Silence, 15’ Radius: This spell allows the user to either cast Silence upon himself and his party so as to move with no sound or to cast the spell upon some object or thing to silence it. Duration: 12 turns. Range: 18”."
+        },
+        {
+          "page": 21,
+          "title": "Spells Table · Level 2",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "5",
+                "*Silence, 15’ r."
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:cleric-2-snake-charm": {
+      "sections": [
+        {
+          "page": 30,
+          "text": "Snake Charm: This spell is of variable strength depending on the level of its user. For each level the user has attained, one level (1–6 hit points) of snakes may be charmed. Thus, a 6th-level Cleric could Snake Charm six normal snakes or a very large one, and at 12th level the Cleric would be exactly twice as effective. Duration: 7–12 melee turns or 2–5 turns. Range: 6”."
+        },
+        {
+          "page": 21,
+          "title": "Spells Table · Level 2",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "6",
+                "*Snake Charm"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:cleric-3-prayer": {
+      "sections": [
+        {
+          "page": 30,
+          "text": "Prayer: By means of this spell the Cleric lowers the saving throw of his oppo-nents. The prayer affects an area of 2” square. It lowers the saving throws of those within the area by 5% (1 point) plus 5% for every ten levels the Cleric has gained, i.e. an 11th-level Cleric lowers the saving throws by 10%, and at 21st level it would jump to 15%. Duration: turn of melee following the spell. Range: 3”."
+        },
+        {
+          "page": 21,
+          "title": "Spells Table · Level 3",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "5",
+                "*Prayer"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:cleric-3-speak-with-dead": {
+      "sections": [
+        {
+          "page": 30,
+          "text": "Speak With Dead: A spell which allows the user to converse with a dead body, the Cleric being able to ask three questions. Note that the length of time the creature has been dead will be a consideration. Up to 7th level Clerics can only converse with recent dead (within 1–4 days); up to 14th level Clerics can converse with crea-tures dead 1–4 months; above 20th level Clerics have no limitations as to time. (The referee will answer the three questions asked in any reasonable form he desires, riddles being recommended!)."
+        },
+        {
+          "page": 21,
+          "title": "Spells Table · Level 3",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "6",
+                "*Speak with Dead"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 67,
+          "text": "Speak With Dead: 15th–20th level clerics can converse with creatures dead up to 12 months.",
+          "title": "Corrections"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:cleric-6-animate-objects": {
+      "sections": [
+        {
+          "page": 30,
+          "text": "Animate Objects: A spell by which objects are animated for the purpose of attack/ defense. For example, stone statues may be animated, furniture may be animated,"
+        },
+        {
+          "page": 31,
+          "text": "and so forth. The heavier the object the slower will be its movement, but the more deadly will be its blows. An animated statue would move 3”/turn, attack only every other melee round, have an armor value of 1, and do double damage (2–16 points), striking as an 8th-level creature for purposes of hit determination, assuming the statue was at least man-sized. A chair would do small damage, but it would move rapidly on its four legs; a rug would trip and smother; a tapestry would blind and smother. One large object (approximately twice as big as a man), two man-sized objects, or several small objects can be animated. Duration: 6 turns. Range: 6”."
+        },
+        {
+          "page": 21,
+          "title": "Spells Table · Level 6",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "1",
+                "Animate Objects"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:cleric-6-find-the-path": {
+      "sections": [
+        {
+          "page": 31,
+          "text": "Find the Path: By means of this spell the fastest and safest way out of a trap, maze, or wilderness can be found. It will, for example, allow the user to free himself from a Maze spell in a single turn after employing the spell, and if a subsequent Maze was cast at him it would not have any effect. Duration: 6 turns plus the level of the Cleric, or 1 day outdoors."
+        },
+        {
+          "page": 21,
+          "title": "Spells Table · Level 6",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "2",
+                "Find The Path"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:cleric-6-blade-barrier": {
+      "sections": [
+        {
+          "page": 31,
+          "text": "Blade Barrier: When uttered this spell creates a barrier up to 3” in diameter, its whirling blades doing from 7–70 points of damage upon anyone or thing which attempts to pass through it. Duration: 12 turns. Range: 6”."
+        },
+        {
+          "page": 21,
+          "title": "Spells Table · Level 6",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "3",
+                "Blade Barrier"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:cleric-6-word-of-recall": {
+      "sections": [
+        {
+          "page": 31,
+          "text": "Word of Recall: Before this spell is used the Cleric must designate the sanctuary to which he will be recalled when the spell is uttered. The Recall acts similarly to a Teleportation spell, but there is no chance of failure, and it takes only the Cleric back, and only to his Sanctuary. Note that the Sanctuary may not be changed at will, but if circumstances force a change it can be allowed."
+        },
+        {
+          "page": 21,
+          "title": "Spells Table · Level 6",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "4",
+                "Word Of Recall"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:cleric-6-speak-with-monsters": {
+      "sections": [
+        {
+          "page": 31,
+          "text": "Speak With Monsters: This spell allows the user to speak with any monster, al-though whether or not the monster will desire to converse is another matter entirely. Duration: 3–12 questions."
+        },
+        {
+          "page": 21,
+          "title": "Spells Table · Level 6",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "5",
+                "Speak With Monsters"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:cleric-6-conjure-animals": {
+      "sections": [
+        {
+          "page": 31,
+          "text": "Conjure Animals: This spell allows the Cleric to conjure 1 large animal (ele-phant, hippo, rhino, etc.), 3 medium sized animals (lions, tigers, bears, etc.), or six small ones (wolves, wild dogs, lynx, etc.). The animals so brought will obey the Cleric. Duration: 10 turns. Range: 3”."
+        },
+        {
+          "page": 21,
+          "title": "Spells Table · Level 6",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "6",
+                "Conjure Animals"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:cleric-7-earthquake": {
+      "sections": [
+        {
+          "page": 31,
+          "text": "Earthquake: This spell allows the user to create a tremor of limited proportions. When spoken the spell will tumble a small dwelling (even of sturdy stone construc-tion), a wooden palisade, an earth rampart, a portion of a cliff, or whatever. Cracks and crevasses will appear in the earth, and 1 creature in 6 in the area affected will fall in (dice for all, 6’s indicating the fall). Earthquake area 6” × 6” plus 1” additional to both dimensions for every three levels over 17th the Cleric has attained, i.e. at 20th the area is 7” square, at 23rd it is 8” square, etc. Dura-tion: 1 turn."
+        },
+        {
+          "page": 21,
+          "title": "Spells Table · Level 7",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "1",
+                "Earthquake"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:cleric-7-aerial-servant": {
+      "sections": [
+        {
+          "page": 31,
+          "text": "Aerial Servant: This spell summons a creature somewhat like an Invisible Stalker, although it is more powerful. The Aerial Servant has but one purpose: to bring to the Cleric any creature or thing the Cleric desires. The Aerial Servant will not ﬁght, but it is very fast and strong, and it will attempt to simply take its object by force and carry it back to the Cleric. It can carry weight up to about 500 pounds. It moves at twice the speed of an Air Elemental. It will surprise on a 1–4. Only an 18 strength will allow any chance of escape—for every percent-age point allow a like chance of escape, so an 18/50% has a 50% chance for escape. If frustrated from its purpose the Aerial Servant becomes insane and will return to its sender, attacking and defending as a double-strength Invisible Stalker."
+        },
+        {
+          "page": 21,
+          "title": "Spells Table · Level 7",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "2",
+                "Aerial Servant"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:cleric-7-wind-walk": {
+      "sections": [
+        {
+          "page": 32,
+          "text": "Wind Walk: When uttered this spell causes the Cleric and his immediate sur-roundings to become insubstantial and cloud-like. In this form the Cleric can travel at great speed (48”/turn) and wherever he wills. He can transport one other person in this fashion, provided that person is in close proximity (touching) to the Cleric. Duration: until dispelled or 1 day maximum."
+        },
+        {
+          "page": 21,
+          "title": "Spells Table · Level 7",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "3",
+                "Wind Walk"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:cleric-7-holy-word": {
+      "sections": [
+        {
+          "page": 32,
+          "text": "Holy Word: The pronouncement of a Holy Word will affect creatures through the 12th level:\n\n9th–12th level = deafen 1–6 turns 5th–8th level = stun 2–20 turns under 5th level = kill Area affected: 4” × 4”, surrounds the Cleric speaking the word."
+        },
+        {
+          "page": 21,
+          "title": "Spells Table · Level 7",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "4",
+                "Holy Word"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 67,
+          "text": "Holy Word: Other effects of the spell are:",
+          "title": "Corrections"
+        },
+        {
+          "page": 67,
+          "table": {
+            "headers": [
+              "",
+              "Move is",
+              "Fight at",
+              "Can cast spell"
+            ],
+            "rows": [
+              [
+                "9th–12th level",
+                "normal",
+                "–2",
+                "50% chance"
+              ],
+              [
+                "5th–8th level",
+                "nil",
+                "cannot",
+                "nil"
+              ],
+              [
+                "under 5th level",
+                "—",
+                "—",
+                "—"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:cleric-7-astral-spell": {
+      "sections": [
+        {
+          "page": 32,
+          "text": "Astral Spell: Same as employed by Magic-Users, except chances for failure/ return are only 50% those of Magic-Users."
+        },
+        {
+          "page": 21,
+          "title": "Spells Table · Level 7",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "5",
+                "Astral Spell"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:cleric-7-symbol": {
+      "sections": [
+        {
+          "page": 32,
+          "text": "Symbol: Same as the spell employed by Magic-Users, except all spells which cause permanent harm to the creature affected are not possible to the Cleric."
+        },
+        {
+          "page": 21,
+          "title": "Spells Table · Level 7",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "6",
+                "Symbol"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 27,
+          "table": {
+            "headers": [
+              "Symbol of",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "Fear",
+                "Unlimited — as Fear spell"
+              ],
+              [
+                "Discord",
+                "Unlimited — disharmony among all who pass"
+              ],
+              [
+                "Sleep",
+                "Unlimited — a double strength Sleep spell"
+              ],
+              [
+                "Stunning",
+                "150 level points as Power Word Stun"
+              ],
+              [
+                "Insanity",
+                "100 level points become insane and may be restored only by a Remove Curse"
+              ],
+              [
+                "Death",
+                "75 level points are killed"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:cleric-7-part-water": {
+      "sections": [
+        {
+          "page": 32,
+          "text": "Part Water: Same spell as that for Magic-Users except that it is double strength, and for every level the Cleric gains above 17th he may add 50% of the base limits to the depth and duration, i.e. at 18th level the Cleric could Part Water 30’ deep for 18 turns, and at 19th level it would be 40’ and 24 turns."
+        },
+        {
+          "page": 21,
+          "title": "Spells Table · Level 7",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "7",
+                "Part Water"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:cleric-7-control-weather": {
+      "sections": [
+        {
+          "page": 32,
+          "text": "Control Weather: Same as Magic-Users’ spell."
+        },
+        {
+          "page": 21,
+          "title": "Spells Table · Level 7",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "8",
+                "Control Weather"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:cleric-7-raise-dead-fully": {
+      "sections": [
+        {
+          "page": 32,
+          "text": "Raise Dead Fully: This spell is simply a Raise Dead spell which also restores full strength to the person so raised, and no rest or recuperation is required thereafter. The reverse of this spell disallows a saving throw, automatically killing its target un-less the object is protected by a device to counter such spells."
+        },
+        {
+          "page": 21,
+          "title": "Spells Table · Level 7",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "9",
+                "Raise Dead Fully"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:cleric-7-restoration": {
+      "sections": [
+        {
+          "page": 32,
+          "text": "Restoration: When this spell is employed it will restore one full level of energy to any person whom has lost such a level to the “Undead.” It will not restore levels of energy lost in other manners, nor will it add levels not lost. The reverse of this spell causes an automatic loss of one energy level. The use of this spell will incapacitate the Cleric for 2–20 days, so non-player character Clerics cannot usually be hired to cast it. Note that its reverse will not cause any incapacitation."
+        },
+        {
+          "page": 21,
+          "title": "Spells Table · Level 7",
+          "table": {
+            "headers": [
+              "No.",
+              "Spell"
+            ],
+            "rows": [
+              [
+                "10",
+                "Restoration"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    },
+    "published-spell:odnd-spells-greyhawk:cleric-7-gate": {
+      "sections": [
+        {
+          "page": 67,
+          "title": "Corrections",
+          "text": "7th Level Cleric Spells should include: 11. Gate\n\n“Gate: Same as Magic-Users’ Gate Spell.”"
+        },
+        {
+          "page": 28,
+          "text": "Gate: Employment of this spell opens a cosmic portal and allows an ultra-pow-erful being (such as Odin, Crom, Set, Cthulhu, the Shining One, a demi-god, or whatever) to come to this plane. It is recommended that the user of this spell have a highly valid reason for summoning such aid. The name of the being desired must be called when the spell is cast. There is a 95% chance that the called being will come, 5% chance for some other being coming instead. There is also a 5% chance that whatever shows up will simply return immediately after observing the situation.",
+          "title": "Referenced Magic-User entry"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "Premium Edition"
+    }
+  }
+}

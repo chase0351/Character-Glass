@@ -1,0 +1,17 @@
+{
+  "bookId": "adnd2-encyclopedia-magica-3",
+  "entries": {
+    "published-magic:extra:adnd2-encyclopedia-magica-3:pillow-of-regeneration": {
+      "sections": [
+        {
+          "page": 838,
+          "text": "Pillow of Regeneration\nXP Value: 800\nGP Value: 4,000\nPOLYHEDRON Newszine 43\nUsually found mixed with bedclothes or on furni-\nture, this magical cushion doubles the rate at\nwhich hit points are regained and cuts by half the\ntime needed in rest to regain spells. Time must be\nspent actually reclining against the cushion."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume III",
+      "edition": "2e",
+      "printing": "1995"
+    }
+  }
+}

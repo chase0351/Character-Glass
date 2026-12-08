@@ -123,6 +123,22 @@ def load_catalog(index, version):
     return core | published_book_catalog.records(core, ADDITIONAL_SOURCES)
 
 
+def extract_source(book_id, book, document, record, context):
+    """Extract the same entry and citation for the reader and static export."""
+    if book_id in SOURCE_EXTRACTORS:
+        _, extract = SOURCE_EXTRACTORS[book_id]
+        result = extract(book_id, document, record, book.offset, context)
+    elif record["edition"] == "OD&D":
+        result = odnd_book_entries.extract(book_id, document, record, book.offset, context)
+    else:
+        result = adnd_book_entries.extract(book_id, document, record, book.offset, context)
+        result = adnd_book_tables.supplement(document, record, book.offset, context, result)
+        sections = result.get("sections", [])
+        if sections and all(section.get("table") for section in sections):
+            sections.extend(adnd_book_entries.general_sections(book_id, document, record, book.offset, context))
+    return {**result, **{key: record[key] for key in ("book", "edition", "printing")}}
+
+
 class LocalBookLibrary:
     def __init__(self, archive):
         self.archive = archive.resolve(strict=True)
@@ -151,18 +167,7 @@ class LocalBookLibrary:
                 context = {"records": [row for row in catalog.values() if row["readerBook"] == book_id]}
                 self.contexts[book_id] = version, context
             with PDF.open(path) as document:
-                if book_id in SOURCE_EXTRACTORS:
-                    _, extract = SOURCE_EXTRACTORS[book_id]
-                    result = extract(book_id, document, record, book.offset, context)
-                elif record["edition"] == "OD&D":
-                    result = odnd_book_entries.extract(book_id, document, record, book.offset, context)
-                else:
-                    result = adnd_book_entries.extract(book_id, document, record, book.offset, context)
-                    result = adnd_book_tables.supplement(document, record, book.offset, context, result)
-                    sections = result.get("sections", [])
-                    if sections and all(section.get("table") for section in sections):
-                        sections.extend(adnd_book_entries.general_sections(book_id, document, record, book.offset, context))
-        return {**result, **{key: record[key] for key in ("book", "edition", "printing")}}
+                return extract_source(book_id, book, document, record, context)
 
 
 def source_request(target):

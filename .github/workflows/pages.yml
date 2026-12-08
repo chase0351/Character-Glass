@@ -6,6 +6,7 @@ on:
     paths:
       - index.html
       - .nojekyll
+      - book-sources/**
   workflow_dispatch:
 
 permissions:
@@ -34,9 +35,10 @@ jobs:
         run: |
           test -s index.html
           test -f .nojekyll
-          mkdir -p _site
+          mkdir -p _site/book-sources
           cp index.html _site/index.html
           cp .nojekyll _site/.nojekyll
+          cp book-sources/*.json _site/book-sources/
 
       - name: Upload site
         uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4

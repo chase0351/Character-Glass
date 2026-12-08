@@ -1,0 +1,55 @@
+{
+  "bookId": "adnd2-spells-wizards-compendium-3",
+  "entries": {
+    "published-spell:adnd2-spells-wizards-compendium-3:wizard-5-mordenkainensinvoluntarywizardry": {
+      "sections": [
+        {
+          "page": 596,
+          "text": "Mordenkainen’s Involuntary Wizardry\n(Enchantment/Charm, Necromancy)\n(Mentalism)"
+        },
+        {
+          "page": 596,
+          "table": {
+            "rows": [
+              [
+                "Level:",
+                "5"
+              ],
+              [
+                "Range:",
+                "60 yds. + 10 yds./level"
+              ],
+              [
+                "Components:",
+                "V, S"
+              ],
+              [
+                "Casting Time:",
+                "5"
+              ],
+              [
+                "Duration:",
+                "Instantaneous"
+              ],
+              [
+                "Area of Effect:",
+                "1 spellcaster"
+              ],
+              [
+                "Saving Throw:",
+                "Special"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 596,
+          "text": "This spell forces a single, randomly-chosen wizard spell from the mind of another spellcaster. If the subject can’t cast wizard spells, then the involuntary wizardry is wasted. Otherwise, the subject receives a saving throw vs. spell with a −3 penalty; if this succeeds, the involuntary wizardry spell is wasted without effect. The involuntarily cast spell is centered on and takes full normal effect on the subject; if the spell would do no harm to the subject, then the subject suffers one point of damage per spell level (for instance, detect invisibility, a 2nd-level spell, inflicts two points of damage). The involuntarily cast spell is expended. The subject receives any saving throw normally allowed against that spell’s effect.\n\nWhile Mordenkainen’s involuntary wizardry spell itself has no material component, any component for the involuntarily cast spell is expended from the person of the subject. Likewise, any casting penalty (such as the temporary Constitution loss for an identify spell) is visited upon the subject.\n\nNotes: Rare or very rare spell. (Updated from DRAGON Magazine.)"
+        }
+      ],
+      "book": "Wizard’s Spell Compendium, Volume Three",
+      "edition": "2e",
+      "printing": "February 1998, first printing"
+    }
+  }
+}

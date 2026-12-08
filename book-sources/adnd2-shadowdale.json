@@ -1,0 +1,45 @@
+{
+  "bookId": "adnd2-shadowdale",
+  "entries": {
+    "published-magic:extra:adnd2-shadowdale:whip-of-frost-fire-and-fear": {
+      "sections": [
+        {
+          "page": 42,
+          "text": "Whip of Frost, Fire, and Fear: ep value: 10,000 gp value: 50,000\n\nThis wand is a powerful rechargeable item favored by evil clerics in the Realms. Nine four-foot-long flexible electrum tentacles are attached to a “rod”-size steel shaft. Whenever grasped and unsheathed, it is active: Any strikes on an opponent will drain it of charges and confer damage.\n\nRoll 1d10 to determine strike effects, if a successful hit occurs. On a result of 1,4, or 7, the target suffers (no save) a frost result, or “Lash of Cold,” of 3d6 damage. On a result of 2,5, or 8, fire burns the tar-get (no save) for 3d6 damage. On a roll of 3, 6, or 9, the victim suffers fear as a wand of fear (save negates). On a roll of 0, two tentacles (determine types randomly) strike a single target; both deal their usual damage."
+        }
+      ],
+      "incomplete": false,
+      "book": "Shadowdale",
+      "edition": "2e",
+      "printing": "1989"
+    },
+    "published-magic:extra:adnd2-shadowdale:blink-ring": {
+      "sections": [
+        {
+          "page": 42,
+          "text": "Blink Ring ep value: 7,000 gp value: 25,000\n\nThis normal-appearing brass ring has four functions, each usable once within any turn. It can cause the wearer to blink (as the 3rd level magic- user spell), become invisible (as the wizard invisi-\n\nbility spell), or create mirror images of the wearer (as the 2nd level spell, creat-ing 1 or 2 images, as the wearer desires). It can also function as a cloak of displacement, but this function will end if any other ring powers are acti-vated, and cannot be called into being again until a full turn has elapsed.\n\nBlink ring powers can only be newly activated every other round. There must be at least one round of inactivity between ceasing use of one power and activating such a ring again."
+        }
+      ],
+      "incomplete": false,
+      "book": "Shadowdale",
+      "edition": "2e",
+      "printing": "1989"
+    },
+    "published-magic:extra:adnd2-shadowdale:smokespear": {
+      "sections": [
+        {
+          "page": 42,
+          "text": "Smokespear ep value: 4,000 gp value: 20,000\n\nThis rare weapon appears as a brass or copper-plated spear, entirely of metal. It may be ornately worked, and"
+        },
+        {
+          "page": 42,
+          "text": "is most often encountered as ceremoni-al regalia. It does normal weapon dam-age, and when grasped and a command word spoken, its tip can produce a 3” radius, globular cloud of smoke (as in the smoke power of a pyrotechnics spell), lasting for 2-5 rounds. This power can be used as often as desired; it will continue regardless of whether the spear is released by its wielder or not, and will move with the weapon.\n\nOnce per turn, the butt end of a smo-kespear can, upon command, cause sleep in any one creature touched. Creatures immune to a sleep spell are immune to this effect; all other creatures receive a saving throw vs. spell to avoid sleep. A successful attack roll is required to touch and cause a creature to sleep.\n\nOnce in every seven-turn period, a smokespear, while grasped and ordered, can allow one being of M size or smaller to fly. Such flight is Maneuverability Class A, and must be continuous, lasting up to a maximum of 12 rounds."
+        }
+      ],
+      "incomplete": false,
+      "book": "Shadowdale",
+      "edition": "2e",
+      "printing": "1989"
+    }
+  }
+}

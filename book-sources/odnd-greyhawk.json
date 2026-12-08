@@ -1,0 +1,4250 @@
+{
+  "bookId": "odnd-greyhawk",
+  "entries": {
+    "published-magic:od-d:supplement-i-greyhawk:0": {
+      "sections": [
+        {
+          "page": 41,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "75",
+                "Sword +4"
+              ]
+            ]
+          },
+          "title": "SWORDS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:1": {
+      "sections": [
+        {
+          "page": 46,
+          "text": "Sword +2, Nine Steps Draining Ability: This Weapon appears to be a typical + 2\nsword, but it also drains energy in progressive steps from 1 to 9 on any hit of 20. Thus, on\nthe first time a 20 is scored it will drain 1 level, the next time it will drain 2, and so on until on the ninth 20 it will drain 9 levels! It thereafter reverts to a normal + 2 sword and\ncan never be made anything else.",
+          "title": "Sword +2, Nine Steps Draining Ability"
+        },
+        {
+          "page": 41,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "74",
+                "Sword +2, Nine Steps Draining Ability"
+              ]
+            ]
+          },
+          "title": "SWORDS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:2": {
+      "sections": [
+        {
+          "page": 46,
+          "text": "Holy Sword +5. As a Holy Sword this weapon will display its true worth only in the\nhands of a Paladin. Wielded by a Paladin it negates all spells (including wands and\nstaves and the like) in a radius of 1\", thus making the Paladin virtually magic-proof.",
+          "title": "Holy Sword +5"
+        },
+        {
+          "page": 41,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "76",
+                "Holy Sword, +5"
+              ]
+            ]
+          },
+          "title": "SWORDS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:3": {
+      "sections": [
+        {
+          "page": 46,
+          "text": "Sword of Cold: In addition to the bonus shown vs. creatures of fiery origin, the\nweapon scores triple damage whenever a 20 is rolled. It is able to dispell a Wall of Fire\nand gives its user the same protection as a Ring of Fire Resistance.",
+          "title": "Sword of Cold"
+        },
+        {
+          "page": 41,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "77-78",
+                "Sword, of Cold: +3 +5 vs. Fire Using/Dwelling Creatures"
+              ]
+            ]
+          },
+          "title": "SWORDS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:4": {
+      "sections": [
+        {
+          "page": 46,
+          "text": "Dragon Slaying Sword +2: Determine what type of Dragon this sword is meant to\nbe used against primarily (the +2 applies to all types, of course), and when it hits such a\ndragon it does 4-40 points of damage.",
+          "title": "Dragon Slaying Sword +2"
+        },
+        {
+          "page": 41,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "79-82",
+                "Dragon Slaying Sword + 2"
+              ]
+            ]
+          },
+          "title": "SWORDS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:5": {
+      "sections": [
+        {
+          "page": 46,
+          "text": "Sword +1. Cursed: Once grasped, this weapon will never willingly leave the holder's\nhand, and it will immediately force him to seek battle with as many monsters as possible.\nA Remove Curse or a Wish (Limited included) will remove the influence.",
+          "title": "Sword +1. Cursed"
+        },
+        {
+          "page": 41,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "83",
+                "Sword +1, Cursed"
+              ]
+            ]
+          },
+          "title": "SWORDS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:6": {
+      "sections": [
+        {
+          "page": 46,
+          "text": "Dancing Sword: The Dancing Sword is a truly marvelous weapon. It has a basic\nbonus of +3, and in addition after being used in melee for three rounds it will leave the\nhand and fight on its own. When the sword is so \"dancing\" it cannot be hit, and it fights\njust as if its owner were wielding it, i.e. if he is a 6th level fighter it will fight as a 6th level\nfighter. The sword will so \"dance\" for three more melee rounds, during which time its",
+          "title": "Dancing Sword"
+        },
+        {
+          "page": 47,
+          "text": "Owner can employ some other weapon or possibly step out of combat. After each three\nrounds of \"dancing\" it will return to its owner for three rounds."
+        },
+        {
+          "page": 41,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "98",
+                "Dancing Sword"
+              ]
+            ]
+          },
+          "title": "SWORDS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:7": {
+      "sections": [
+        {
+          "page": 47,
+          "text": "Sword of Sharpness: This is another Holy Sword, and although it has only a +1\nbonus hit probability any attack employing it which scores 20% (4 or better), over the\nrequired number, or a 19 or 20 in any event, indicates it has severed a limb or a neck —\nin cases of multiple possibilities assign probabilities and dice to see what the result is.\nLike the Holy Sword +5 it performs this function, as well as the function of anti-magic,\nonly in the hands of a Paladin.",
+          "title": "Sword of Sharpness"
+        },
+        {
+          "page": 41,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "99",
+                "Sword of Sharpness"
+              ]
+            ]
+          },
+          "title": "SWORDS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:8": {
+      "sections": [
+        {
+          "page": 47,
+          "text": "Vorpal Blade: The Vorpal Blade differs from a Sword of Sharpness in several ways:\n1) its bonus hit probability is +2;\n2) it needs only 10% over the required score to hit, or an 18 through 20 in any event\nto sever, and it will always sever the neck; and\n3) it will perform in the hands of any Lawful fighter, although it requires a Paladin\nin order to act in its anti-magic capacity.",
+          "title": "Vorpal Blade"
+        },
+        {
+          "page": 41,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "00",
+                "Vorpal Blade"
+              ]
+            ]
+          },
+          "title": "SWORDS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:9": {
+      "sections": [
+        {
+          "page": 47,
+          "text": "Armor/Shield +4: These items are magical in nature and made of mithral.",
+          "title": "Armor/Shield +4"
+        },
+        {
+          "page": 42,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "79-80",
+                "Shield +4"
+              ]
+            ]
+          },
+          "title": "ARMOR"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:10": {
+      "sections": [
+        {
+          "page": 47,
+          "text": "Armor/Shield +5: These items are magical in nature and made of a strange alloy\nknown as \"adamantite.\"",
+          "title": "Armor/Shield +5"
+        },
+        {
+          "page": 42,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "84-85",
+                "Shield +5"
+              ]
+            ]
+          },
+          "title": "ARMOR"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:11": {
+      "sections": [
+        {
+          "page": 47,
+          "text": "Shield of Missile Attraction -1: This item will appear to be a perfectly genuine +1 to\n+5 shield until missiles from true enemies are shot at its user in anger. It will attract\nsuch missiles and reduce the person's armor class by 5% (-1).",
+          "title": "Shield of Missile Attraction -1"
+        },
+        {
+          "page": 42,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "88-93",
+                "Shield of Missile Attraction -1"
+              ]
+            ]
+          },
+          "title": "ARMOR"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:12": {
+      "sections": [
+        {
+          "page": 47,
+          "text": "Armor/Shield +4: These items are magical in nature and made of mithral.",
+          "title": "Armor/Shield +4"
+        },
+        {
+          "page": 42,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "81-82",
+                "Armor + 4"
+              ]
+            ]
+          },
+          "title": "ARMOR"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:13": {
+      "sections": [
+        {
+          "page": 47,
+          "text": "Armor/Shield +5: These items are magical in nature and made of a strange alloy\nknown as \"adamantite.\"",
+          "title": "Armor/Shield +5"
+        },
+        {
+          "page": 42,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "86",
+                "Armor +5"
+              ]
+            ]
+          },
+          "title": "ARMOR"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:14": {
+      "sections": [
+        {
+          "page": 47,
+          "text": "Armor/Shield +4: These items are magical in nature and made of mithral.",
+          "title": "Armor/Shield +4"
+        },
+        {
+          "page": 42,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "83",
+                "Armor & Shield + 4"
+              ]
+            ]
+          },
+          "title": "ARMOR"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:15": {
+      "sections": [
+        {
+          "page": 47,
+          "text": "Armor/Shield +5: These items are magical in nature and made of a strange alloy\nknown as \"adamantite.\"",
+          "title": "Armor/Shield +5"
+        },
+        {
+          "page": 42,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "87",
+                "Armor & Shield +5"
+              ]
+            ]
+          },
+          "title": "ARMOR"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:16": {
+      "sections": [
+        {
+          "page": 47,
+          "text": "Armor of Vulnerability: Armor which seems to be genuine magic armor with a\nProtection factor of +1 to +4, but it is actually -1 to -4. The vulnerability of such armor\nwill not be revealed until an enemy strikes a blow in anger at its wearer.",
+          "title": "Armor of Vulnerability"
+        },
+        {
+          "page": 42,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "94-99",
+                "Armor of Vulnerability"
+              ]
+            ]
+          },
+          "title": "ARMOR"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:17": {
+      "sections": [
+        {
+          "page": 47,
+          "text": "Armor of Etherealness: The most magical of all forms of armor, this suit of plate\nallows the wearer to take either of two options: 1) he can wear it as normal +3 armor; or\n2) he can decide to become ethereal. In the latter case he can move through solid objects\nand is subject to attack only by those creatures which are able to also become out of\nPhase and spells such as Phase Door will negate the etherealness of the armor. Attacks\nwhile ethereal are not possible. The armor can be made ethereal a total of 49 times, and\nthen it becomes merely +3 armor. It can never be either recharged or restored.",
+          "title": "Armor of Etherealness"
+        },
+        {
+          "page": 42,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "00",
+                "Armor of Etherealness"
+              ]
+            ]
+          },
+          "title": "ARMOR"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:18": {
+      "sections": [
+        {
+          "page": 47,
+          "text": "Arrows of Slaying: Special magical arrows which are specifically enchanted to slay\nMonsters with a single hit. The referee may distinguish them by basic types if he wishes,\no f they may each slay any monster. Basic types would be: Giant Class, Undead Class,\nFlying Monsters, Other Monsters, Enchanted Monsters (Invisible Stalkers, Elementals,\nGolems, Aerial Servants, and so on).",
+          "title": "Arrows of Slaying"
+        },
+        {
+          "page": 41,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "31",
+                "Arrow of Slaying"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS WEAPONS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:19": {
+      "sections": [
+        {
+          "page": 47,
+          "text": "Crossbow of Speed: When employing this weapon the user can get his missile shot\naway from the crossbow despite surprise. It otherwise allows +3 on inative dice. It fires\nas quickly as a bow, for it cocks itself.",
+          "title": "Crossbow of Speed"
+        },
+        {
+          "page": 41,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "58-59",
+                "Crossbow of Speed"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS WEAPONS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:20": {
+      "sections": [
+        {
+          "page": 47,
+          "text": "Crossbow of Distance: A magical weapon which has double the range of a normal\nlight crossbow, thus short range is 12\".",
+          "title": "Crossbow of Distance"
+        },
+        {
+          "page": 41,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "60-61",
+                "Crossbow of Distance"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS WEAPONS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:21": {
+      "sections": [
+        {
+          "page": 47,
+          "text": "Mace of Disruption: A mace which appears to be nothing more than a +1 mace,\nbut when it strikes any Undead creature it will disrupt its molecular structure unless the",
+          "title": "Mace of Disruption"
+        },
+        {
+          "page": 48,
+          "text": "creature is able to save on the Clerics versus Undead Monsters as if attacked by a\nPatriarch, i.e. a Vampire must roll 7 or better, a Spector must roll 9 or better, a Mummy\nmust roll 11 or better, and all other Undead are automatically disrupted."
+        },
+        {
+          "page": 41,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "81",
+                "Mace of Disruption"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS WEAPONS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:22": {
+      "sections": [
+        {
+          "page": 48,
+          "text": "Cursed Spear of Backbiting: This weapon appears to be a +1, +2 or +3 magic\nspear until it is used in anger in melee against an enemy. At that time if it is thrown it\nwill curve and strike at its thrower's back; if thrust it will curl in an arc and stab at its\nuser.",
+          "title": "Cursed Spear of Backbiting"
+        },
+        {
+          "page": 41,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "98-00",
+                "Cursed Spear of Backbiting"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS WEAPONS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:23": {
+      "sections": [
+        {
+          "page": 48,
+          "text": "Extra-Healing: A Healing potion which cures 3-18 points of damage.",
+          "title": "Extra-Healing"
+        },
+        {
+          "page": 42,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "43-45",
+                "Extra-healing"
+              ]
+            ]
+          },
+          "title": "POTIONS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:24": {
+      "sections": [
+        {
+          "page": 48,
+          "text": "Oil of Slipperiness: Rather than being used as a potion, this must be rubbed over\nthe body. When so anointed a person will not be subject to webs, strands, tied knots,\nhugs and the like. The oil takes 24 hours to wear off, or it can be removed with wine at\nwill.",
+          "title": "Oil of Slipperiness"
+        },
+        {
+          "page": 42,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "46-49",
+                "Oil of Slipperiness"
+              ]
+            ]
+          },
+          "title": "POTIONS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:25": {
+      "sections": [
+        {
+          "page": 48,
+          "text": "Super-Heroism: A potion which resembles Heroism except that it increases lst-3rd\nlevel fighters by 4 levels, 4th-7th level fighters by 3 levels, and 8th-11th level fighters by 2\nlevels.",
+          "title": "Super-Heroism"
+        },
+        {
+          "page": 42,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "95-97",
+                "Super-heroism (F)"
+              ]
+            ]
+          },
+          "title": "POTIONS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:26": {
+      "sections": [
+        {
+          "page": 48,
+          "text": "Oil of Etherealness: When anointed with this substance the user is able to go\nthrough solid substances at will as if wore Armor of Etherealness. Note that when so\nanointed the user is not able to handle normal objects as his hands simply pass through\nthem.",
+          "title": "Oil of Etherealness"
+        },
+        {
+          "page": 42,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "98-00",
+                "Oil of Etherealness"
+              ]
+            ]
+          },
+          "title": "POTIONS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:27": {
+      "sections": [
+        {
+          "page": 42,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "36",
+                "Protection, +3"
+              ]
+            ]
+          },
+          "title": "RINGS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:28": {
+      "sections": [
+        {
+          "page": 42,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "71-72",
+                "Protection, +2, 5' radius"
+              ]
+            ]
+          },
+          "title": "RINGS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:29": {
+      "sections": [
+        {
+          "page": 42,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "61-65",
+                "Water Walking"
+              ]
+            ]
+          },
+          "title": "RINGS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:30": {
+      "sections": [
+        {
+          "page": 42,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "73-74",
+                "Regeneration"
+              ]
+            ]
+          },
+          "title": "RINGS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:31": {
+      "sections": [
+        {
+          "page": 42,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "96-97",
+                "Spell Turning"
+              ]
+            ]
+          },
+          "title": "RINGS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:32": {
+      "sections": [
+        {
+          "page": 42,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "98-99",
+                "Spell Storing"
+              ]
+            ]
+          },
+          "title": "RINGS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:33": {
+      "sections": [
+        {
+          "page": 42,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "00",
+                "Many Wishes"
+              ]
+            ]
+          },
+          "title": "RINGS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:34": {
+      "sections": [
+        {
+          "page": 48,
+          "text": "Shooting Stars: This ring functions only during the hours of darkness when the\nwearer is under the open sky. It will cast Light spells for a distance of 24\", throw a fireball of 12 points damage, or hurl a solid missile of 12 points damage.",
+          "title": "Shooting Stars"
+        },
+        {
+          "page": 42,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "77-78",
+                "Shooting Stars"
+              ]
+            ]
+          },
+          "title": "RINGS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:35": {
+      "sections": [
+        {
+          "page": 48,
+          "text": "Contrariness: When this ring is put on it cannot be removed without a spell to",
+          "title": "Contrariness"
+        },
+        {
+          "page": 42,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "83-95",
+                "Contrariness"
+              ]
+            ]
+          },
+          "title": "RINGS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:36": {
+      "sections": [
+        {
+          "page": 48,
+          "text": "Staff of Striking: (Correction) The staff does require the use of an energy charge\neach time it is used, and this also applies to the striking functions of Staves of Power and\nWizardry.",
+          "title": "Staff of Striking"
+        },
+        {
+          "page": 43,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "72-75",
+                "Staff of Striking (C, M)"
+              ]
+            ]
+          },
+          "title": "WANDS, STAVES, AND RODS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:37": {
+      "sections": [
+        {
+          "page": 48,
+          "text": "Rod of Cancellation: A staff-like device which functions but once. It is wielded as if\nit were a Staff of Striking, and if it scores a hit on any magic item it causes the item\nstruck to lose all of its magical properties permanently.",
+          "title": "Rod of Cancellation"
+        },
+        {
+          "page": 43,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "80-89",
+                "Rod of Cancellation (All)"
+              ]
+            ]
+          },
+          "title": "WANDS, STAVES, AND RODS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:38": {
+      "sections": [
+        {
+          "page": 48,
+          "text": "Rod of Beguiling: By using this item all enemies in a radius of 20' are beguiled into\nbelieving that its owner is their most trusted friend or respected mentor. Beguilement\nlasts from 4 to 16 turns.",
+          "title": "Rod of Beguiling"
+        },
+        {
+          "page": 43,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "90-91",
+                "Rod of Beguiling (M, T)"
+              ]
+            ]
+          },
+          "title": "WANDS, STAVES, AND RODS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:39": {
+      "sections": [
+        {
+          "page": 48,
+          "text": "Rod of Absorption: This instrument allows its owner to employ it in a manner so as\nto absorb hostile spells directed at him. The rod then allows its user to redirect a similar\nor different spell back at the enemy who originated the spell. Thus, if the rod absorbed a\n5th level spell its user could redirect any spell up to 5th level, so long as he knew the spell\nto be redirected. The Rod of Absorption will absorb up to 100 spell levels either as 100",
+          "title": "Rod of Absorption"
+        },
+        {
+          "page": 49,
+          "text": "1st level spells. 50 2nd level spells, and so on. Once the rod has absorbed 100 spell levels\nit will no longer so function, although it will continue to discharge spells until all spell\nlevels formerly absorbed are used up. It cannot be recharged or reused thereafter."
+        },
+        {
+          "page": 43,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "92-93",
+                "Rod of Absorption (M)"
+              ]
+            ]
+          },
+          "title": "WANDS, STAVES, AND RODS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:40": {
+      "sections": [
+        {
+          "page": 49,
+          "text": "Rod of Lordly Might: Although this weapon appears to be some form of Staff or\nRod for magical employment, it is a fighter's arm. When being carried it is a mere 4' in\nlength, but by merely pressing a catch a 2' blade (glaive-guisarme) springs forth from its\nend; pushing the catch a second time extends the rod to 15'. When the blade is out the\nhandle can also be shortened to 1' or 2'. A second catch causes the rod to extend up to\n50' in length, while three inch long projections sprout from its sides at intervals proper\nfor climbing, and the spike of the blade fastens it securely even in granite, so an excellent\nmode of ascent is provided. The Rod of Lordly Might also has highly magical properties.\nAt a word of command it acts as a Flaming Sword, overall length 3½'; at another command it becomes the equal of a +2 axe, overall length 2½'; and when it is extended to 6'\nor greater length it will function as a +3 spear. Furthermore, in any of these capacities it\nwill have the following effect upon enemies: All threatened by it must save vs.\nparalization, or be paralized; and if they do save they must make a second saving throw\nvs. fear, or else run away. If both saves are made they need not check again during the\nencounter.",
+          "title": "Rod of Lordly Might"
+        },
+        {
+          "page": 43,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "94-98",
+                "Rod of Lordly Might (F)"
+              ]
+            ]
+          },
+          "title": "WANDS, STAVES, AND RODS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:41": {
+      "sections": [
+        {
+          "page": 49,
+          "text": "Rod of Rulership: When employed this device allows its user to command a\nmultitude of creatures, regardless of their intelligence or size. The number of creatures\nwhich it will influence is variable, ranging from 200 to 500 levels, i.e. from 400 to 1,000\nKobolds, 200 to 500 Orcs, 100 to 250 Gnolls, or even a single creature of 200 or more\ndice! Its power extends in a radius of 10'. It lasts 10 turns. It has 10 charges only and\ncannot be recharged.",
+          "title": "Rod of Rulership"
+        },
+        {
+          "page": 43,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "99",
+                "Rod of Rulership (All)"
+              ]
+            ]
+          },
+          "title": "WANDS, STAVES, AND RODS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:42": {
+      "sections": [
+        {
+          "page": 49,
+          "text": "Rod of Resurrection: A rod which allows its user to resurrect just as if he were a\nthoughts to any creatures behind doors or walls within its range. It functions as an ESP\nMedallion on a roll of 6, as well as when it is tried for the first time.\nMISCELLANEOUS MAGIC",
+          "title": "Rod of Resurrection"
+        },
+        {
+          "page": 43,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "00",
+                "Rod of Resurrection (C)"
+              ]
+            ]
+          },
+          "title": "WANDS, STAVES, AND RODS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:43": {
+      "sections": [
+        {
+          "page": 49,
+          "text": "Crystal Hypnosis Ball: A trick device indistinguishable from a desirable Crystal\nBall. It will hypnotise its user and leave him in such a state from 3-24 turns, unless there\nis also a Magic Mouth spell placed upon the item. In the latter case the user of the item\nwill carry out the instructions given by the Magic Mouth immediately, conforming to the\nlimits given for a Suggestion spell.",
+          "title": "Crystal Hypnosis Ball"
+        },
+        {
+          "page": 43,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "13-15",
+                "Crystal Hypnosis Ball"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table I"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:44": {
+      "sections": [
+        {
+          "page": 49,
+          "text": "Medallion of Thought Projection: This item is indistinguishable from an ESP\nMedallion. It operates in the reverse of the latter, however, projecting the wearer's\nthoughts to any creatures behind doors or walls within its range. I functions as an ESP\nMedallion on a roll of 6, as well as when it is tried for the first time.",
+          "title": "Medallion of Thought Projection"
+        },
+        {
+          "page": 43,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "26-30",
+                "Medallion of Thought Projection"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table I"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:45": {
+      "sections": [
+        {
+          "page": 49,
+          "text": "Amulet of Inescapable Location: This item is indistinguishable from an Amulet vs.\nCrystal Balls and ESP. It is the reverse of the latter, however, and its wearer located with\nease.",
+          "title": "Amulet of Inescapable Location"
+        },
+        {
+          "page": 43,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "34-35",
+                "Amulet of Inescapable Locating (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table I"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:46": {
+      "sections": [
+        {
+          "page": 49,
+          "text": "Scarab of Enraging Enemies: This device causes all enemies within a 6' radius of its\nwearer to become completely enraged when it is uncovered. There is a 50% chance that\nthey will simply attack the nearest creature to them, friend or foe. The effects of this\ndevice lasts for 6 turns. Enraged enemies will never check morale and will fight until\ndead. It contains 24 charges.",
+          "title": "Scarab of Enraging Enemies"
+        },
+        {
+          "page": 43,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "41-42",
+                "Scarab of Enraging Enemies (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table I"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:47": {
+      "sections": [
+        {
+          "page": 49,
+          "text": "Scarab of Insanity Similar to the Scarab of Enraging Enemies, this device causes all\ncreatures within a 3\" radius to fall into total insanity for 12 turns when the scarab is",
+          "title": "Scarab of Insanity"
+        },
+        {
+          "page": 51,
+          "text": "displayed. All creatures with 10 or more hit dice have a 25% chance of resisting insanity.\nThe device contains 12 charges."
+        },
+        {
+          "page": 43,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "43-45",
+                "Scarab of Insanity (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table I"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:48": {
+      "sections": [
+        {
+          "page": 51,
+          "text": "Scarab of Death: A scarab which appears to be any of the other types, but when it is\nheld in the hand for a full turn, or when it is placed in a pack, a bag, or some other place\nnear a person's body it turns to a horrible burrowing monster which digs directly to the\nperson's heart and kills him.",
+          "title": "Scarab of Death"
+        },
+        {
+          "page": 43,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "46-47",
+                "Scarab of Death"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table I"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:49": {
+      "sections": [
+        {
+          "page": 51,
+          "text": "Bag of Tricks: When looked into this bag seems empty, but when a player reaches\ninside he may pull out any one of the hollowing beasts. However, he may pull out no\nother until the one has been killed in combat. The animal pulled out will fight for the\nowner of the bag, and when it is killed it disappears back into the bag, and the very same\nanimal may be pulled forth again:",
+          "title": "Bag of Tricks"
+        },
+        {
+          "page": 51,
+          "table": {
+            "headers": [
+              "Die Roll",
+              "Animal",
+              "Armor Class",
+              "Damage Caused",
+              "Hit Dice"
+            ],
+            "rows": [
+              [
+                "1",
+                "Bear",
+                "5",
+                "1-3/1 -3/2-8 + hug",
+                "6"
+              ],
+              [
+                "2",
+                "Lion",
+                "6",
+                "1-4/1-4/1-10",
+                "5"
+              ],
+              [
+                "3",
+                "Bull",
+                "6",
+                "1-6/1-6",
+                "4"
+              ],
+              [
+                "4",
+                "Ram",
+                "7",
+                "2-8",
+                "3"
+              ],
+              [
+                "5",
+                "Wolf",
+                "7",
+                "1-6",
+                "2"
+              ],
+              [
+                "6",
+                "Jackal",
+                "8",
+                "1-2",
+                "½"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 43,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "50-51",
+                "Bag of Tricks (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table I"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:50": {
+      "sections": [
+        {
+          "page": 51,
+          "text": "Bean Bag: Another apparently empty bag, but when reaching inside its owner will\nfind a number of beans. These must be taken to a patch of soil and planted. There is an\n80% chance that all but 1 will bring monsters or various curses, a 90% chance that only 2\nare beneficial, and only on a roll of 00 will 3 be beneficial. Maximum number of beans is\noptional, but 6 is recommended. The referee must decide on what treasures and monsters/curses will be gained when the beans are planted, as space does not permit us to list\nthe many possibilities here.",
+          "title": "Bean Bag"
+        },
+        {
+          "page": 43,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "52-55",
+                "Bean Bag (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table I"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:51": {
+      "sections": [
+        {
+          "page": 51,
+          "text": "Bag of Transmuting: A bag which appears to be a Bag of Holding, but it turns\nprecious metals to lead. It will hold as much as a bag of holding, but after being loaded\nit will burst asunder in about 10 turns.",
+          "title": "Bag of Transmuting"
+        },
+        {
+          "page": 43,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "56-58",
+                "Bag of Transmuting (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table I"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:52": {
+      "sections": [
+        {
+          "page": 51,
+          "text": "Bag of Devouring: An empty bag which is actually the extension of an ultradimensional monster. Anything placed inside which is devoured in 7-12 turns. Its\ncapacity is the same as a Bag of Holding, and it emanates an aura of magic.",
+          "title": "Bag of Devouring"
+        },
+        {
+          "page": 43,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "59-61",
+                "Bag of Devouring (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table I"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:53": {
+      "sections": [
+        {
+          "page": 51,
+          "text": "Censor of Summoning Hostile Air Elementals: The user of this item conjures an Air\nElemental which immediately attacks him.",
+          "title": "Censor of Summoning Hostile Air Elementals"
+        },
+        {
+          "page": 43,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "64-67",
+                "Censor Summoning Hostile Air Elementals"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table I"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:54": {
+      "sections": [
+        {
+          "page": 51,
+          "text": "Luckstone: A stone resembling a Stone Controlling Earth Elementals which, when\ncarried on his person, adds to its owners luck from 5% to 20%; so when any rolls for\ntreasure, either determination or division, are made he will gain any more favorable\nresult if it is possible by adding from 5% to 20% to his roll. The most favorable will\nalways be gained.",
+          "title": "Luckstone"
+        },
+        {
+          "page": 43,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "70-71",
+                "Luckstone (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table I"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:55": {
+      "sections": [
+        {
+          "page": 51,
+          "text": "Loadstone: A stone which appears to be a Luckstone until the owner is being pursued by hostile enemies/monsters. In the case of such pursuit the Loadstone slows his\nmovement by 50%.",
+          "title": "Loadstone"
+        },
+        {
+          "page": 43,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "72-75",
+                "Loadstone (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table I"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:56": {
+      "sections": [
+        {
+          "page": 51,
+          "text": "Brazier of Sleep Smoke: Indistinguishable from its cousin which commands Fire\nElementals, this device emits a smoke which causes all in a 1\" radius to sleep until a",
+          "title": "Brazier of Sleep Smoke"
+        },
+        {
+          "page": 43,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "78-80",
+                "Brazier of Sleep Smoke"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table I"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:57": {
+      "sections": [
+        {
+          "page": 52,
+          "text": "Bowl of Watery Death: This item is exactly like a Bowl Commanding Water\nElementals, but when it is used to try and summon an Elemental its user is shrunk to the\nsize of a snail and plunged into the watery container. Drowning will occur in 2-5 turns\nunless a Growth/Animal spell is cast at the shrunken Magic-user or a Growth potion is\npoured into the bowl.",
+          "title": "Bowl of Watery Death"
+        },
+        {
+          "page": 43,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "83-85",
+                "Bowl of Watery Death"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table I"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:58": {
+      "sections": [
+        {
+          "page": 52,
+          "text": "Boots of Dancing: These boots appear to be any of the others listed before them,\nand they will continue to so function until their wearer is in a situation where an enemy is\nin pursuit with intent to kill or some similar situation. When this happens the boots\ncause the feet of the wearer to dance a jig, soft shoe, tap, and an occasional Shuffle off\nto Buffalo. Naturally, he is then unable to flee or otherwise escape.",
+          "title": "Boots of Dancing"
+        },
+        {
+          "page": 44,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "99-00",
+                "Boots of Dancing (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table I"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:59": {
+      "sections": [
+        {
+          "page": 52,
+          "text": "Flask of Curses: This container looks just like the bottles, jugs, decanters, and\nbreakers. When it is opened some form of a curse is loosed—the list of curses for scrolls\nis recommended as a good start for a list of possible curses.",
+          "title": "Flask of Curses"
+        },
+        {
+          "page": 44,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "03-08",
+                "Flask of Curses (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table II"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:60": {
+      "sections": [
+        {
+          "page": 52,
+          "text": "Jug of Alchemy: A container which when opened will pour forth a stream of\nwhatever liquid is desired. Possible liquids are: water, wine, oil, acid, poison. Only one\nsort of liquid may be poured each day, and such liquid may be poured only seven times\nper day. Each pouring expells approximately 10 gallons of water, 5 gallons of wine, 2\ngallons of oil, one gallon of acid, and one quart of poison.",
+          "title": "Jug of Alchemy"
+        },
+        {
+          "page": 44,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "09-10",
+                "Jug of Alchemy (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table II"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:61": {
+      "sections": [
+        {
+          "page": 52,
+          "text": "Decanter of Endless Water: When the stopper of this container is removed a stream\nof water gushes forth, and it will continue to send out a stream of water until the stopper\nis replaced or the entire area is completely filled with water. Approximate output is 10\ngallons per turn.",
+          "title": "Decanter of Endless Water"
+        },
+        {
+          "page": 44,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "11-15",
+                "Decanter of Endless Water (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table II"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:62": {
+      "sections": [
+        {
+          "page": 52,
+          "text": "Beaker of Plentiful Potions: This container contains from 2-5 possible types of\npotions, and upon command it will fill itself with the desired potion if it is possible (the\nreferee must determine which potions the container can hold). It will pour forth its\npotions once per week, but it is possible, for example, that it could contain 5 of the same\nsort of potion!",
+          "title": "Beaker of Plentiful Potions"
+        },
+        {
+          "page": 44,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "16-17",
+                "Beaker of Plentiful Potions (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table II"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:63": {
+      "sections": [
+        {
+          "page": 52,
+          "text": "Animated Broom: A broom which exactly resembles a Broom of Flying, but when\nsuch an attempt is made the broom will attack the user, beating him severely about the\nhead and shoulders with the bald-headed end of itself. Only destruction of the broom\nwill make such abuse cease.",
+          "title": "Animated Broom"
+        },
+        {
+          "page": 44,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "24-29",
+                "Animated Broom (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table II"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:64": {
+      "sections": [
+        {
+          "page": 52,
+          "text": "Helm of Brilliance: When placed upon the head this helm becomes crown-like, set\nwith many fiery-colored gems of 50,000 gold piece value if the item is immediately sold.\nOtherwise it will provide the following benefits to its wearer: It acts as a double value\nRing of Fire Resistance. It creates a Wall of Fire around its wearer upon command.\nFighters wearing it may command any sword they hold to flame, thus gaining the\nbenefits of a Flaming Sword in addition to any other magical properties which the sword\nmight possess. Magic-Users wearing it add +1 to each die of Fire Ball spells cast by\nthem. Clerics are empowered to cast double the number of Light and/or Continual Light\nspells they would normally have as well as cause inflammable objects within 3\" of them\nto be set ablaze. The Helm of Brilliance adds +2 to all bargaining dice when dealing\nwith fire-using or dwelling creatures, and conversely it causes all cold-using or dwelling\ncreatures to become very hostile to its wearer.",
+          "title": "Helm of Brilliance"
+        },
+        {
+          "page": 44,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "40-41",
+                "Helm of Brilliance (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table II"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:65": {
+      "sections": [
+        {
+          "page": 52,
+          "text": "Rug of Smothering: A carpet which exactly resembles a Flying Carpet, but when an\nattempt to use it is made the item rolls itself around all seated upon it. It will smother",
+          "title": "Rug of Smothering"
+        },
+        {
+          "page": 53,
+          "text": "and kill them in 2-5 turns unless a spell to Animate objects is cast upon it."
+        },
+        {
+          "page": 44,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "50-55",
+                "Rug of Smothering (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table II"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:66": {
+      "sections": [
+        {
+          "page": 53,
+          "text": "Drums of Deafness: Drums which seem to every test to be Drums of Panic until\nbeaten. When so beaten they will deafen the user as well as those within a 6\" radius, and\nthis deafness will last until Remove Curse spell is cast upon them.",
+          "title": "Drums of Deafness"
+        },
+        {
+          "page": 44,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "58-60",
+                "Drums of Deafness (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table II"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:67": {
+      "sections": [
+        {
+          "page": 53,
+          "text": "Horn of Collapsing: An instrument which seems to be a Horn of Blasting, but when\nit is winded it will cause the ceiling immediately above the user to collapse upon him,\ncausing from 6-60 points of damage. If blown in the open it causes a rain of rocks to fall\nfrom the sky upon its user, and from 5-30 of such missiles will shower down, doing from\n1-3 points damage each.",
+          "title": "Horn of Collapsing"
+        },
+        {
+          "page": 44,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "63-65",
+                "Horn of Collapsing (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table II"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:68": {
+      "sections": [
+        {
+          "page": 53,
+          "text": "Horn of Valhalla: The various types of this horn summon fighters from Valhalla to\nfight for the owner of the horn until they are dead or ordered by him to return. All are\nusable but once per week. Each type summons a progressively stronger type of fighters:",
+          "title": "Horn of Valhalla"
+        },
+        {
+          "page": 53,
+          "text": "Silver—summons 2-8 Berserk Warriors"
+        },
+        {
+          "page": 44,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "66-70",
+                "Horn of Valhalla, Silver (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table II"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:69": {
+      "sections": [
+        {
+          "page": 53,
+          "text": "Horn of Valhalla: The various types of this horn summon fighters from Valhalla to\nfight for the owner of the horn until they are dead or ordered by him to return. All are\nusable but once per week. Each type summons a progressively stronger type of fighters:",
+          "title": "Horn of Valhalla"
+        },
+        {
+          "page": 53,
+          "text": "Bronze—summons 2-8 Berserk Swordsmen"
+        },
+        {
+          "page": 44,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "71-73",
+                "Horn of Valhalla, Bronze (F, C)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table II"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:70": {
+      "sections": [
+        {
+          "page": 53,
+          "text": "Horn of Valhalla: The various types of this horn summon fighters from Valhalla to\nfight for the owner of the horn until they are dead or ordered by him to return. All are\nusable but once per week. Each type summons a progressively stronger type of fighters:",
+          "title": "Horn of Valhalla"
+        },
+        {
+          "page": 53,
+          "text": "Iron —summons 2-8 Berserk Heroes"
+        },
+        {
+          "page": 44,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "74-75",
+                "Horn of Valhalla, Iron (F)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table II"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:71": {
+      "sections": [
+        {
+          "page": 53,
+          "text": "Horn of Bubbles: This device exactly resembles a Horn of Valhalla, but when it is\nsounded it will bring forth a cloud of bubbles which surround its holder, completely obscuring his vision for 4-12 turns.",
+          "title": "Horn of Bubbles"
+        },
+        {
+          "page": 44,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "76-80",
+                "Horn of Bubbles"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table II"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:72": {
+      "sections": [
+        {
+          "page": 53,
+          "text": "Gauntlets of Fumbling: These gauntlets appear to be of any of the other types listed\nuntil they are used in a situation where an enemy is attacking, a hostile monster is in\npursuit, or life and death is at stake. At this time their true nature manifests itself,\ncausing their wearer to fumble, drop things, lose from 2-5 points of dexterity, and so on.\nThey cannot thereafter be removed with a spell to Remove Curse.",
+          "title": "Gauntlets of Fumbling"
+        },
+        {
+          "page": 44,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "91-93",
+                "Gauntlets of Fumbling (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table II"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:73": {
+      "sections": [
+        {
+          "page": 53,
+          "text": "Gauntlets of Swimming and Climbing: These gauntlets allow the wearer to swim as\na Merman and climb as would a 9th level Thief.",
+          "title": "Gauntlets of Swimming and Climbing"
+        },
+        {
+          "page": 44,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "85-87",
+                "Gauntlets of Swimming and Climbing (F, C, T)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table II"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:74": {
+      "sections": [
+        {
+          "page": 53,
+          "text": "Gauntlets of Dexterity: When worn these add +2 to the dexterity rating.",
+          "title": "Gauntlets of Dexterity"
+        },
+        {
+          "page": 44,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "88-90",
+                "Gauntlets of Dexterity (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table II"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:75": {
+      "sections": [
+        {
+          "page": 53,
+          "text": "Girdle of Femininity/Masculinity: Although this item appears to be a Girdle of\nGiant Strength, as soon as it is worn it changes the sex of its wearer. It can be removed\nonly with a Wish.",
+          "title": "Girdle of Femininity/Masculinity"
+        },
+        {
+          "page": 44,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "95-96",
+                "Girdle of Femininity/Masculinity (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table II"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:76": {
+      "sections": [
+        {
+          "page": 53,
+          "text": "Necklace of Missiles: This appears to be a normal piece of rather low-value jewelry,\nhut when it is placed around the neck its wearer can detach the pendant beads and hurl\nthem as Fire Balls. The necklace can contain either 5, 7, or 9 missiles. The 5 will be 1\nFire Ball of 9 dice, 2 of 7 dice, and 2 of 5 dice. If it has 7 missiles they are of the following\nstrengths: 1 of 10 dice Fire Ball, 2 of 8 dice. 2 of 6 dice, and 2 of 4 dice. If it contains 9\nmissiles they are: 1 of 11 dice, 2 of 9 dice. 2 of 7 dice, 2 of 5 dice, and 2 of 3 dice.",
+          "title": "Necklace of Missiles"
+        },
+        {
+          "page": 44,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "97-98",
+                "Necklace of Missiles (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table II"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:77": {
+      "sections": [
+        {
+          "page": 53,
+          "text": "Necklace of Strangulation: A device which is identical to a Necklace of Missiles, but\nwhen placed about the neck will strangle and kill its wearer in 2-5 turns, it requires a\nLimited Wish or Wish to remove it.",
+          "title": "Necklace of Strangulation"
+        },
+        {
+          "page": 44,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "99-00",
+                "Necklace of Strangulation (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table II"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:78": {
+      "sections": [
+        {
+          "page": 53,
+          "text": "Poisonous Cloak: A cloak indistinguishable from others which are magical. When\nit is put on it immediately kills its wearer by poison. No saving throw is possible.",
+          "title": "Poisonous Cloak"
+        },
+        {
+          "page": 44,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "21-25",
+                "Poisonous Cloak (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table III"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:79": {
+      "sections": [
+        {
+          "page": 53,
+          "text": "Mirror of Mental Prowess: This skrying device has Clairaudience, Clairvoyance,\nESP. It will answer one question per week regarding any image summoned to its surface.",
+          "title": "Mirror of Mental Prowess"
+        },
+        {
+          "page": 44,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "26-29",
+                "Mirror Of Mental Prowess (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table III"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:80": {
+      "sections": [
+        {
+          "page": 53,
+          "text": "Mirror of Opposition: When a person views himself in this mirror an exact\nduplicate will spring forth from the mirror that is the viewer's opposite, and it will immediately attack him.",
+          "title": "Mirror of Opposition"
+        },
+        {
+          "page": 44,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "31-35",
+                "Mirror of Opposition (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table III"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:81": {
+      "sections": [
+        {
+          "page": 54,
+          "text": "Trident of Warning: A trident which allows its possessor to know the location,\ndepth, type and number of hostile or hungry sea creatures. Range 24\".",
+          "title": "Trident of Warning"
+        },
+        {
+          "page": 45,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "36-37",
+                "Trident of Warning (F,C,T)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table III"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:82": {
+      "sections": [
+        {
+          "page": 54,
+          "text": "Trident of Commanding Water Creatures: This device functions in the same manner as a Staff of Commanding, but it functions only with regard to water-dwellers\nwithin a 6\" radius of its user. It functions for 12 turns each time it is used, and it has 24\ncharges. It may not be recharged.",
+          "title": "Trident of Commanding Water Creatures"
+        },
+        {
+          "page": 45,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "38-39",
+                "Trident of Commanding Water Creatures (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table III"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:83": {
+      "sections": [
+        {
+          "page": 54,
+          "text": "Trident of Submission: When any creature is struck with this weapon it must save\nvs. magic or surrender to the wielder of the Trident. Submission lasts from 3-12 turns.",
+          "title": "Trident of Submission"
+        },
+        {
+          "page": 45,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "40-41",
+                "Trident of Submission (F)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table III"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:84": {
+      "sections": [
+        {
+          "page": 54,
+          "text": "Trident of Yearning: When this trident is picked up its holder immediately conceives an unquenchable longing to immerse himself in as great a depth of water as\npossible. He cannot loose his hold from the trident without a Dispell Magic spell. The\nitem cannot be recognized until gripped firmly.",
+          "title": "Trident of Yearning"
+        },
+        {
+          "page": 45,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "42-45",
+                "Trident of Yearning (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table III"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:85": {
+      "sections": [
+        {
+          "page": 54,
+          "text": "Eyes of Charming: When these cusps are placed over the eyes their user Charms as\nif he were a Vampire.",
+          "title": "Eyes of Charming"
+        },
+        {
+          "page": 45,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "46-50",
+                "Eyes of Charming (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table III"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:86": {
+      "sections": [
+        {
+          "page": 54,
+          "text": "Eyes of Petrification: When the user of these lenses, incidentally indistinguishable\nfrom Eyes of Charming, puts them on he is immediately turned to stone.",
+          "title": "Eyes of Petrification"
+        },
+        {
+          "page": 45,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "51-55",
+                "Eyes of Petrification (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table III"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:87": {
+      "sections": [
+        {
+          "page": 54,
+          "text": "Gem of Brightness: If looked into this stone reduces the looker's hit probabilities by\n20% (1-4) permanently. A Cure Serious Wound spell will remove this blindness. A\nDarkness spell will negate the gem's effectiveness for 1-4 turns, and a Continual",
+          "title": "Gem of Brightness"
+        },
+        {
+          "page": 45,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "56-57",
+                "Gem of Brightness (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table III"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:88": {
+      "sections": [
+        {
+          "page": 45,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "62-65",
+                "Jewel of Attacks upon the Owner (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table III"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:89": {
+      "sections": [
+        {
+          "page": 54,
+          "text": "Bracers of Defense: Magical wrist guards which endow their wearer with the various\narmor classes listed. They do not add to the capabilities of a person wearing any form of\narmor, but they do work in combination with Rings of Protection and the like.",
+          "title": "Bracers of Defense"
+        },
+        {
+          "page": 45,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "66-70",
+                "Bracers of Defense, Armor Class 6 (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table III"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:90": {
+      "sections": [
+        {
+          "page": 54,
+          "text": "Bracers of Defense: Magical wrist guards which endow their wearer with the various\narmor classes listed. They do not add to the capabilities of a person wearing any form of\narmor, but they do work in combination with Rings of Protection and the like.",
+          "title": "Bracers of Defense"
+        },
+        {
+          "page": 45,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "71-75",
+                "Bracers of Defense, Armor Class 4 (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table III"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:91": {
+      "sections": [
+        {
+          "page": 54,
+          "text": "Bracers of Defense: Magical wrist guards which endow their wearer with the various\narmor classes listed. They do not add to the capabilities of a person wearing any form of\narmor, but they do work in combination with Rings of Protection and the like.",
+          "title": "Bracers of Defense"
+        },
+        {
+          "page": 45,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "76-80",
+                "Bracers of Defense, Armor Class 2 (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table III"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:92": {
+      "sections": [
+        {
+          "page": 54,
+          "text": "Bracers of Defenselessness: These wrist guards exactly resemble the above, but\nwhen an enemy attacks in anger they immediately lower their wearer's armor class to 12.",
+          "title": "Bracers of Defenselessness"
+        },
+        {
+          "page": 45,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "81-85",
+                "Bracers of Defenselessness, Armor Class 12 (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table III"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:93": {
+      "sections": [
+        {
+          "page": 54,
+          "text": "Rope of Entanglement: A magical rope which will entwine itself around from 2-8\nman-sized opponents (reduce or expand accordingly for other sizes of opponents). It can\nbe hit only on a 20, and it can take 20 damage points before it is destroyed.",
+          "title": "Rope of Entanglement"
+        },
+        {
+          "page": 45,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "86-87",
+                "Rope of Entanglement (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table III"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:94": {
+      "sections": [
+        {
+          "page": 54,
+          "text": "Rope of Climbing: A rope of very thin but very strong material which will climb in\nany direction upon command and fasten itself or unfasten itself upon command. It is 50'\nlong.",
+          "title": "Rope of Climbing"
+        },
+        {
+          "page": 45,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "88-89",
+                "Rope of Climbing (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table III"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:95": {
+      "sections": [
+        {
+          "page": 54,
+          "text": "Rope of Constriction: A rope which resembles exactly either of the two ropes above,\nbut when commanded to perform it lashes itself firmly about its user, as well as from 1-5\nothers nearby, and will crush the life out of all of them in 2-5 turns unless a Dispell\nMagic spell is cast.",
+          "title": "Rope of Constriction"
+        },
+        {
+          "page": 45,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "90-91",
+                "Rope of Constriction (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table III"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:96": {
+      "sections": [
+        {
+          "page": 54,
+          "text": "Dust of Appearance: This dust comes in a bag containing a quantity sufficient for\n25 usages. When thrown into the air it will cause any invisible or displaced or out of\nphase or astrally projected figure to become totally and completely visible for 12 turns.\nIts range is within a 1\" radius of its user.",
+          "title": "Dust of Appearance"
+        },
+        {
+          "page": 45,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "92-93",
+                "Dust of Appearance (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table III"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:97": {
+      "sections": [
+        {
+          "page": 54,
+          "text": "Disappearance Dust: When this powder is sprinkled it will cause all objects within\nrange of its effects to become totally invisible for from 5-30 turns. This invisibility is un-",
+          "title": "Disappearance Dust"
+        },
+        {
+          "page": 55,
+          "text": "detectable by means which detect normal kinds of invisibility. There are sufficient pinches of dust in a bag of this item for 25 usages. Its range is a radius of 1\" from its user."
+        },
+        {
+          "page": 45,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "94-95",
+                "Disappearance Dust (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table III"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:98": {
+      "sections": [
+        {
+          "page": 55,
+          "text": "Dust of Sneezing and Choking: Dust which appears to be either of the two sorts\nlisted above, but when it is dispersed it will cause all within a radius of 1\" to sneeze and\nchoke; unless they save vs. poison they will die.",
+          "title": "Dust of Sneezing and Choking"
+        },
+        {
+          "page": 45,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "96-97",
+                "Dust of Sneezing and Choking (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table III"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:99": {
+      "sections": [
+        {
+          "page": 55,
+          "text": "Talisman of Lawfulness: This small silver device will cause any Patriarch to have\nthe ability to sink an Evil High Priest to the center of the earth forever. It contains 7 such\ncharges. It may never be recharged. If an evil Cleric touches it, it will deliver from 5-50\npoints of damage, and any other persons who touch a Talisman of Lawfulness, other\nthan Lawful Clerics, take from 5-30 points of damage.",
+          "title": "Talisman of Lawfulness"
+        },
+        {
+          "page": 45,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "98",
+                "Talisman of Lawfulness (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table III"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:100": {
+      "sections": [
+        {
+          "page": 55,
+          "text": "Talisman of Chaos Supreme: A device which looks exactly like a Talisman of\nLawfulness but functions in exactly the opposite manner and has a total of 6 charges.",
+          "title": "Talisman of Chaos Supreme"
+        },
+        {
+          "page": 45,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "99",
+                "Talisman of Chaos Supreme (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table III"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:101": {
+      "sections": [
+        {
+          "page": 55,
+          "text": "Talisman of the Sphere: A black, metallic device which adds 20% to the possibility\nof controlling a Sphere of Annihilation. If touched by a non-Magic-User it delivers from\n3-30 points of damage.",
+          "title": "Talisman of the Sphere"
+        },
+        {
+          "page": 45,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "00",
+                "Talisman of the Sphere"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table III"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:102": {
+      "sections": [
+        {
+          "page": 55,
+          "text": "Javelins of Lightning: Javelins which when thrown create a bolt of lightning of 20\npoints damage. Range is 9\", and the stroke of lightning is ½\" wide by 3\" long.",
+          "title": "Javelins of Lightning"
+        },
+        {
+          "page": 45,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "01-15",
+                "2-5 Javelins of Lightning (F)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table IV"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:103": {
+      "sections": [
+        {
+          "page": 55,
+          "text": "Arrow of Direction: This magical device is usable but 7 times per week. To employ\nit the user merely states what sort of direction is desired, i.e. the nearest way out of the\ndungeons, the nearest way down, the closest cave, or whatever. The arrow is then tossed\ninto the air, and when it comes down it points the way. It will continue to so point for 7\nturns.",
+          "title": "Arrow of Direction"
+        },
+        {
+          "page": 45,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "16-20",
+                "Arrow of Direction (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table IV"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:104": {
+      "sections": [
+        {
+          "page": 55,
+          "text": "Saw of Mighty Cutting: A magical saw which will cut through a normal-sized tree in\nbut 6 turns. Consider a normal tree to be approximately eighteen inches in diameter.",
+          "title": "Saw of Mighty Cutting"
+        },
+        {
+          "page": 45,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "21-25",
+                "Saw of Mighty Cutting (F)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table IV"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:105": {
+      "sections": [
+        {
+          "page": 55,
+          "text": "Mattock of the Titans: A great mallet which drives great piles into the ground with\nbut a single blow. It will sunder a standard portal (8' high, 4' wide, 2\" thick) with one\nswing. It is too massive to be used in combat by any except Giants, Titans, and the like.",
+          "title": "Mattock of the Titans"
+        },
+        {
+          "page": 45,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "26-30",
+                "Mattock of the Titans (F)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table IV"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:106": {
+      "sections": [
+        {
+          "page": 55,
+          "text": "Spade of Colossal Excavation: This shovel will excavate a hole one cubic yard in size\nin but one turn.",
+          "title": "Spade of Colossal Excavation"
+        },
+        {
+          "page": 45,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "31-35",
+                "Spade of Colossal Excavation (F)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table IV"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:107": {
+      "sections": [
+        {
+          "page": 55,
+          "text": "Wings of Flying: These wings may be attached to the back so as to enable their user\nto fly as if he were a Gargoyle. After using the wings for one hour the person must rest\nfor a like period of time, however, or he will be overcome with weakness.",
+          "title": "Wings of Flying"
+        },
+        {
+          "page": 45,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "36-40",
+                "Wings of Flying (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table IV"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:108": {
+      "sections": [
+        {
+          "page": 55,
+          "text": "Cube of Force: The device which projects this force cube is a small carnelian cube,\nabout one inch per side. Three times per day the cube may be pressed so as to cause it to\nemanate the force field about its possessor. It will enclose an area of 64 cubic feet (8' x 8'\nx 8'). It moves at a maximum of 6\" per turn. Nothing can pass through the force cube,\nand only the following will bring it down:\nFlaming oil or fire in mass  Disintegrate\nFire Balls  Pass Wall\nLightning  Time Stop\nPhase Door  4 Blasts from a Horn of Blasting\nThe user of the cube may lower the force field at any time he wishes.",
+          "title": "Cube of Force"
+        },
+        {
+          "page": 45,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "41-42",
+                "Cube of Force (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table IV"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:109": {
+      "sections": [
+        {
+          "page": 55,
+          "text": "Portable Hole: This is a cloth-like piece of very magical material of generally discshape. It is approximately 6' in diameter when spread out fully. It creates an extradimensional hole 10' deep. The hole can be picked up from the inside or outside, thus\neither \"pulling it in after you\" or folding it and storing it like a scarf. There is no oxygen",
+          "title": "Portable Hole"
+        },
+        {
+          "page": 56,
+          "text": "in the extra-dimensional space, so living things can remain in the hole only a short time\nwhen it is closed."
+        },
+        {
+          "page": 45,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "43-45",
+                "Portable Hole (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table IV"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:110": {
+      "sections": [
+        {
+          "page": 56,
+          "text": "Horseshoes of Speed: When attached to a horse these horseshoes double its\nmovement speed.",
+          "title": "Horseshoes of Speed"
+        },
+        {
+          "page": 45,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "46-50",
+                "Horseshoes of Speed (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table IV"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:111": {
+      "sections": [
+        {
+          "page": 56,
+          "text": "Sphere of Annihilation: An absolutely black globe of nothingness, 2' in diameter.\nAnything which somes in contact with it is completely and irrevocably destroyed, wishes\nnot withstanding. Control of this item is based on both intelligence and level of Magic-\nUse. Base probabilities are shown below by level of Magic-Use, and for every factor of intelligence over 12 add 2%.",
+          "title": "Sphere of Annihilation"
+        },
+        {
+          "page": 56,
+          "table": {
+            "headers": [
+              "Level of Magic-Use",
+              "Probability of Control/Turn"
+            ],
+            "rows": [
+              [
+                "under 8th",
+                "25%"
+              ],
+              [
+                "8th",
+                "30%"
+              ],
+              [
+                "9th",
+                "35%"
+              ],
+              [
+                "10th-llth",
+                "45%"
+              ],
+              [
+                "12th-13th",
+                "55%"
+              ],
+              [
+                "14th-16th",
+                "65%"
+              ],
+              [
+                "17th",
+                "70%"
+              ],
+              [
+                "above 17th",
+                "75%"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 56,
+          "text": "The sphere moves 3\"/turn. When it is not controlled during any turn it moves directly towards the person attempting to control it. If two or more persons attempt to control the sphere the probability of either controlling it is reduced 10%. and it will move\ntowards the weaker of the two parties. Always check the stronger for control first."
+        },
+        {
+          "page": 45,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "51",
+                "Sphere of Annihilation"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table IV"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:112": {
+      "sections": [
+        {
+          "page": 56,
+          "text": "Chime of Opening: A small chime which causes any locked, stuck, held or otherwise\nheld door or portal to open. It is silver and jewel encrusted, and if not used it maybe sold\nfor 30.000 gold pieces.",
+          "title": "Chime of Opening"
+        },
+        {
+          "page": 45,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "52-58",
+                "Chime of Opening (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table IV"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:113": {
+      "sections": [
+        {
+          "page": 56,
+          "text": "Pipes of the Sewers: Small wooden pipes which when played summon from 10-60\ngiant rats in from 1-4 turns. There is a 95% chance of the obeying the piper unless he\nis distracted from his tune. For each turn of distraction chance for obedience drops 15%.",
+          "title": "Pipes of the Sewers"
+        },
+        {
+          "page": 45,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "59-63",
+                "Pipes of the Sewers (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table IV"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:114": {
+      "sections": [
+        {
+          "page": 56,
+          "text": "Lyre of Building: When this instrument is strummed it will negate the effects of a\nHorn of Blasting for 6 turns. When played to build treat it as if 100 men had labored for\na week. In its first capacity it is playable once per day; in its second it is usable twice per\nweek.",
+          "title": "Lyre of Building"
+        },
+        {
+          "page": 45,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "64-65",
+                "Lyre of Building (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table IV"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:115": {
+      "sections": [
+        {
+          "page": 56,
+          "text": "Ebony fly is a tiny figurine of a fly which upon command grows to gigantic size. A\nman may ride upon its back and travel at the speed of a Dragon (24\"/turn). It will shrink\nback to tiny size upon command also. The fly has an armor class of 5 and 4 hit dice. If it\nis killed it is destroyed. Usable once per week for up to one day's time.",
+          "title": "Ebony fly"
+        },
+        {
+          "page": 45,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "66-70",
+                "Figurines of Wondrous Power, Ebony Fly (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table IV"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:116": {
+      "sections": [
+        {
+          "page": 57,
+          "text": "Onyx Dog is a small statuette that has the combined power of a Hell Hound's\nsensing ability and a Robe of Eyes. When performing alive and in this capacity it will not\nstop until it has found what the wielder of the statuette wants. It will perform this duty\n12 times and then revert to a normal statuette without magical powers. It killed (treat as\na regular wolf for attack/defense 2-8 hit points) all magical properties are lost forever.",
+          "title": "Onyx Dog"
+        },
+        {
+          "page": 45,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "71-73",
+                "Figurines of Wondrous Power, Onyx Dog (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table IV"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:117": {
+      "sections": [
+        {
+          "page": 56,
+          "text": "Marble Elephant is a statuette about the size of a person's hand. Upon command it\nwill grow to the size of the largest elephant (10' tall and over 6 tons weight) and transport\nthe owner and others, or serve as a war elephant or fighter in general, for up to one\nweek's time. Armor class is 4, and its hit dice are 8. If killed the figurine is destroyed. It\nshrinks upon command also. It can be used once per month.",
+          "title": "Marble Elephant"
+        },
+        {
+          "page": 45,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "74-75",
+                "Figurines of Wondrous Power, Marble Elephant (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table IV"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:118": {
+      "sections": [
+        {
+          "page": 56,
+          "text": "2 Golden Lions are small figurines which when tossed into a melee become real\nlions and fight for their possessor until slain. In the latter event they return to their\noriginal state as figurines and may be picked up as such. They are usable once per week.",
+          "title": "2 Golden Lions"
+        },
+        {
+          "page": 45,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "76-80",
+                "Figurines of Wondrous Power, 2 Golden Lions (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table IV"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:119": {
+      "sections": [
+        {
+          "page": 57,
+          "text": "3 Ivory Goats are separate carvings, each with a different purpose. The correct one\nmust be grasped in order to have it do the desired thing. After use the statuette reverts to\na non-magical figurine. THE GOAT OF FLEEING grows to a large animal which\ntravels at 48\"/turn even with two riders upon its back. It will travel until it reaches the\nhaven named or for one full day. THE GOAT OF FIGHTING grows to a bull-sized\nanimal with an armor class of 2 and 10 hit dice. It gets 4 attacks/turn: 2 for each horn\nwhich are capable of 2-16 points of damage each, and 2 for each front hoof which are\ncapable of from 1-8 points of damage each. If it charges into battle an additional 5-20\npoints of damage are given to whatever creature it impacts against, horn damage is\nadded, and hoof attacks are ignored that round. THE GOAT OF SLAYING becomes a\nhorse equivalent to a Paladin's mount, while the former horns of the statuette become a\nlance which delivers double damage upon whatever it strikes and a sword which delivers\nquadruple damage, when a monster is confronted. If either the possessor of the figurine\nor the monster is slain, the magical weapons and the horse resume goat-like shape and\nall magical properties are forever lost.",
+          "title": "3 Ivory Goats"
+        },
+        {
+          "page": 45,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "81-84",
+                "Figurines of Wondrous Power, 3 Ivory Goats (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table IV"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:120": {
+      "sections": [
+        {
+          "page": 57,
+          "text": "Wizard's Robe: When garbed in this robe a Wizard has a 95% chance of success\nwhen casting the following spells: Charm, Hold. Polymorph. There is a 60% chance the\nrobe will be white (Lawful), a 30% chance it will be gray, and a 10% chance it will be\nChaotic (black).",
+          "title": "Wizard's Robe"
+        },
+        {
+          "page": 45,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "85-88",
+                "Wizard's Robe"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table IV"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:121": {
+      "sections": [
+        {
+          "page": 57,
+          "text": "Robe of Blending: This garment is an almost perfect camouflage device, for the\nwearer matches his surroundings when garbed in the robe. Thus, if in a rocky area he\nresembles a rock, among Orcs the Orcs believe him to be one of their number, and so on,\neven to having a correct odor. Creatures above the 10th level, or with 11 hit dice or that\nequivalent, have a 10% chance/level or die above 10 of detecting a Robe of Blending,\nand rechecks must be made every 6 turns if the wearer lingers within the area of such\ncreatures. Friendly members of the wearer's party, if any, can detect him without difficulty.",
+          "title": "Robe of Blending"
+        },
+        {
+          "page": 45,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "89-94",
+                "Robe of Blending (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table IV"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:122": {
+      "sections": [
+        {
+          "page": 57,
+          "text": "Robe of Eyes: Invisibility, Disappearance Dust, or even a Robe of Blending are\nuseless against any Magic-User cloaked with this garment. He views 24' in all directions\nas if Appearance Dust covered wherever his eyes alighted. The hundreds of eyes which\nadorn the robe make detection unavoidable. He can track enemies to their hiding places\nif they have passed the spot within one day's time. Ambush and surprise is not possible\nwhen a Robe of Eyes is worn, for its wearer easily detects hidden enemies.",
+          "title": "Robe of Eyes"
+        },
+        {
+          "page": 45,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "95-98",
+                "Robe of Eyes"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table IV"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:123": {
+      "sections": [
+        {
+          "page": 57,
+          "text": "Robe of Powerlessness: A garment which resembles any one of the other robes listed\nabove, but when it is slipped on the wearer becomes weak, stupid and foolish. Any spells\nknown are forgotten. It requires a Remove Curse to be able to shed (his robe.",
+          "title": "Robe of Powerlessness"
+        },
+        {
+          "page": 45,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "99-00",
+                "Robe of Powerlessness (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table IV"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:124": {
+      "sections": [
+        {
+          "page": 57,
+          "text": "Manual of Puissant Skill at Arms: This set of instructions in the arts of fighting is\nsuch that any Fighting Man who reads it will go up one level immediately after completing such a reading. If a Cleric or Thief reads it he will incur neither gain nor harm,\nbut if a Magic-User peruses even a small section he will lose 10,000 experience points as\nit is so opposed to his discipline.",
+          "title": "Manual of Puissant Skill at Arms"
+        },
+        {
+          "page": 46,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "01-05",
+                "Manual of Puissant Skill at Arms (F)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table V"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:125": {
+      "sections": [
+        {
+          "page": 58,
+          "text": "Manual of Gainful Exercise: Any person who reads this treatise will immediately\nacquire another point in their strength rating.",
+          "title": "Manual of Gainful Exercise"
+        },
+        {
+          "page": 46,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "06-10",
+                "Manual of Gainful Exercise (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table V"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:126": {
+      "sections": [
+        {
+          "page": 58,
+          "text": "Manual of Bodily Health: Any person who reads this work will immediately gain\nanother point in their constitution score.",
+          "title": "Manual of Bodily Health"
+        },
+        {
+          "page": 46,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "11-15",
+                "Manual of Bodily Health (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table V"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:127": {
+      "sections": [
+        {
+          "page": 58,
+          "text": "Manual of Stealthy Pilfering: A guide to thievery so learned that any Thief who\nscans its pages will immediately acquire another level of ability. A Fighting Man or\nMagic-User who handles it will merely lose 2,000 and 5,000 experience points respectively. A Cleric who glances inside its pages loses 7,000 experience points and suffers\nfrom 5-30 points of damage.",
+          "title": "Manual of Stealthy Pilfering"
+        },
+        {
+          "page": 46,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "16-20",
+                "Manual of Stealthy Pilfering (T)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table V"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:128": {
+      "sections": [
+        {
+          "page": 58,
+          "text": "Manual of Golems: A study which explains how to build a Golem. There is a 60%\nchance it will tell how to construct a Flesh Golem, 30% that it will be for the construction\nof a Stone Golem, and but 10% it will instruct the Magic-User on the forming of an Iron\nGolem. Any Fighting Man or Thief who handles the Manual of Golem will take from 5-\n30 points of damage. A Cleric will lose one level of experience if he handles this work. It\ntakes from 1 -3 months to build the Golem, and the cost is 1,000 gold pieces per hit point.",
+          "title": "Manual of Golems"
+        },
+        {
+          "page": 46,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "21-25",
+                "Manual of Golems"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table V"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:129": {
+      "sections": [
+        {
+          "page": 58,
+          "text": "Manual of Quickness of Action: Perusing the pages of this work cause any reader to\nimmediately gain one point in his dexterity score.",
+          "title": "Manual of Quickness of Action"
+        },
+        {
+          "page": 46,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "26-30",
+                "Manual of Quickness of Action (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table V"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:130": {
+      "sections": [
+        {
+          "page": 58,
+          "text": "Book of Exalted Deeds: Any Lawful Cleric who reads this epistle will immediately go up one experience level. A Neutral Cleric will suffer the loss of one level of\nexperience. A Chaotic Cleric will lose two levels, and there is also a 50% chance that he\nwill repent of his evil ways and forevermore become Lawful. If a Thief reads it he will\ntake 4-40 points of damage. Fighting Men suffer no damage when handling it and cannot understand its contents. Magic-Users who read it suffers 5-20 points of damage and\nthe loss of 10,000 experience points.",
+          "title": "Book of Exalted Deeds"
+        },
+        {
+          "page": 46,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "31-35",
+                "Book of Exalted Deeds (C)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table V"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:131": {
+      "sections": [
+        {
+          "page": 58,
+          "text": "Book of Vile Darkness: The reverse of the Book of Exalted Deeds, except that a\nLawful Cleric will be driven permanently insane if he reads it, and a Neutral Cleric\nstands a 50% chance of becoming permanently Chaotic. Thieves who read this unspeakable text have a like chance of becoming permanently Chaotic, and they take 2-20\npoints of damage in any event. Lawful Fighting Men who handle it take 5-30 points of\ndamage, and Paladins must have a Remove Curse and Dispell Evil and Bless spells read\nover them within 24 hours or else they lose their Paladinhood forever.",
+          "title": "Book of Vile Darkness"
+        },
+        {
+          "page": 46,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "36-40",
+                "Book of Vile Darkness (C)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table V"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:132": {
+      "sections": [
+        {
+          "page": 58,
+          "text": "Book of Infinite Spells: Any non-Magic-User takes 5-20 points of damage when\ninitially handling this work, but thereafter may handle it unharmed. It has 24 pages, at\nleast 6 of which are blank. From 3-18 spells can be contained therein. These spells can\nbe either Magical (70%) or Clerical (30%). They can be of any level. When a page with a\nspell upon it is turned to the possessor of the work is able to cast as many of these spells\nas he wishes — providing that the spell is one which he could otherwise use, i.e. Magic-\nUsers cannot use a Cleric spell and the reverse holds true. If the page is turned it can\nnever be turned back. Each time a spell is used from this book there is a 10% (noncumulative) that the page will turn of its own accord. Of course, wind, accidental\nturning, and the like can cause the pages to turn also. The possessor need not have the\nbook with him to benefit from this magic.",
+          "title": "Book of Infinite Spells"
+        },
+        {
+          "page": 46,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "41-45",
+                "Book of Infinite Spells (M,C,T)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table V"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:133": {
+      "sections": [
+        {
+          "page": 58,
+          "text": "Libram of Silver Magic: A monograph on good magic which causes Lawful Magic-\nUsers to gain a full level of experience immediately upon studying it. Neutral Magic-\nUsers take the risk of becoming permanently Lawful if they should page through it (50%\nchance). Chaotic Magic-Users lose one experience level and take 3-30 points of damage\nfrom its study. Any others who touch it take 2-20 damage points.",
+          "title": "Libram of Silver Magic"
+        },
+        {
+          "page": 46,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "46-50",
+                "Libram of Silver Magic"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table V"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:134": {
+      "sections": [
+        {
+          "page": 59,
+          "text": "Libram of Gainful Conjurations: Neutral Magic-Users gain a full level of experience from reading this work. Both Lawful and Chaotic Magic-Users who glance\nthrough it take 5-20 damage points.",
+          "title": "Libram of Gainful Conjurations"
+        },
+        {
+          "page": 46,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "51-55",
+                "Libram of Gainful Conjurations"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table V"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:135": {
+      "sections": [
+        {
+          "page": 59,
+          "text": "Libram of Ineffable Damnation: The reverse of the Libram of Silver Magic.",
+          "title": "Libram of Ineffable Damnation"
+        },
+        {
+          "page": 46,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "56-60",
+                "Libram of Ineffable Damnation"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table V"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:136": {
+      "sections": [
+        {
+          "page": 59,
+          "text": "Tome of Understanding: Any person who carefully follows the instructions contained in this tome immediately gains 1 point in his Wisdom score.",
+          "title": "Tome of Understanding"
+        },
+        {
+          "page": 46,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "61-65",
+                "Tome of Understanding (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table V"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:137": {
+      "sections": [
+        {
+          "page": 59,
+          "text": "Tome of Clear Thought: Any person who peruses the contents of this work immediately gains 1 point in his intelligence score.",
+          "title": "Tome of Clear Thought"
+        },
+        {
+          "page": 46,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "66-70",
+                "Tome of Clear Thought (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table V"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:138": {
+      "sections": [
+        {
+          "page": 59,
+          "text": "Tome of Leadership and Influence: Any individual reading the pages of this study\nimmediately accrues the addition of 1 point in his charisma score.\nNOTE: All Manuals, Books, Librams, and Tomes listed above are indistinguishable from one another until opened. Their covers are blank and impeneratable by either Commune or Contact Higher Plane spells, although a wish will\nreveal its general contents, and a second Wish would reveal its exact nature. After being\nread by one individual the work vanishes completely, unless the reader gained no benefit\nfrom the contents. In the latter case he cannot rid himself of the item and must hide it\naway and guard it against use by someone who could gain from it.",
+          "title": "Tome of Leadership and Influence"
+        },
+        {
+          "page": 46,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "71-75",
+                "Tome of Leadership and Influence (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table V"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    },
+    "published-magic:od-d:supplement-i-greyhawk:139": {
+      "sections": [
+        {
+          "page": 59,
+          "text": "Deck of Many Things: This device is a pack of 18 parchment cards, 4 each of four\nkinds and 2 jokers. Each of the four in each kind is different. One-half bring beneficial\nthings, and one-half cause hurtful things. The person possessing such a deck may select\ncards from it four times (or more if jokers are drawn), and whatever is revealed by the\ncard selected takes place. The cards are:",
+          "title": "Deck of Many Things"
+        },
+        {
+          "page": 59,
+          "table": {
+            "headers": [
+              "Card",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "A of Hearts",
+                "Immediately gain 50,000 experience points;"
+              ],
+              [
+                "K of Hearts",
+                "Gain Misc. Magic item from the Table of your choice"
+              ],
+              [
+                "0 of Hearts",
+                "Gain 1 -3 wishes to be taken when you like"
+              ],
+              [
+                "J of Hearts",
+                "Help from a Superhero with +3 armor, shield, and sword for one hour when you call for him"
+              ],
+              [
+                "A of Diamonds",
+                "Immediately gain map to richest treasure on any dungeon level"
+              ],
+              [
+                "K of Diamonds",
+                "Gain 5-30 pieces of jewelry immediately"
+              ],
+              [
+                "Q of Diamonds",
+                "Gain Scroll of 7 Spells, no 1st level spells on it"
+              ],
+              [
+                "J of Diamonds",
+                "Add 1 point to any ability score you wish, i.e. strength, intelligence, wisdom, dexterity, etc."
+              ],
+              [
+                "A of Spades",
+                "Lose one experience level immediately"
+              ],
+              [
+                "K of Spades",
+                "Lord with +4 armor, shield, and sword attacks you*"
+              ],
+              [
+                "0 of Spades",
+                "Immediate death, no saving throw-"
+              ],
+              [
+                "J of Spades",
+                "Monster from 5th level Underworld Monster Table attacks by surprise"
+              ],
+              [
+                "A of Clubs",
+                "Change alignment immediately"
+              ],
+              [
+                "K of Clubs",
+                "Lose your most prized magic item immediately"
+              ],
+              [
+                "Q of Clubs",
+                "Turn to stone, no saving throw"
+              ],
+              [
+                "J of Clubs",
+                "Lose 1 point from your Prime Requisite"
+              ],
+              [
+                "JOKER",
+                "Gain 25,000 experience points immediately or select two additional cards"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 59,
+          "text": "*all magic items disappear when attacker is defeated"
+        },
+        {
+          "page": 60,
+          "text": "After each draw the card is returned to the pack and it is shuffled again before\nanother draw is made. All four draws need not be made, but the moment the possessor\nof the deck states he has no intention of ever drawing further cards, or after the\nmaximum number or draws in any event, it disappears. Note: The referee may make up\nhis own deck using the guidelines above."
+        },
+        {
+          "page": 46,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "76-00",
+                "Deck of Many Things (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table V"
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement I: Greyhawk",
+      "edition": "OD&D",
+      "printing": "12th printing, November 1979"
+    }
+  }
+}

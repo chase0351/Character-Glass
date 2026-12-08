@@ -1,0 +1,101 @@
+{
+  "bookId": "odnd-spells-gods-demi-gods-heroes",
+  "entries": {
+    "published-spell:odnd-spells-gods-demi-gods-heroes:summon": {
+      "sections": [
+        {
+          "page": 44,
+          "text": "Summon:\n\nThis spell summons any God or Hero if their respective names are known. Duration: 1 melee round."
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement IV: Gods, Demi-Gods & Heroes",
+      "edition": "OD&D",
+      "printing": "1976"
+    },
+    "published-spell:odnd-spells-gods-demi-gods-heroes:enchant-boats": {
+      "sections": [
+        {
+          "page": 44,
+          "text": "Enchant Boats:\n\nOne who has this spell may enchant boats to go faster, carry heavier loads, etc. (See separate ex-planations of magical boats in this section). One boat may have one magical trait added to it per month."
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement IV: Gods, Demi-Gods & Heroes",
+      "edition": "OD&D",
+      "printing": "1976"
+    },
+    "published-spell:odnd-spells-gods-demi-gods-heroes:heal-iron-wounds": {
+      "sections": [
+        {
+          "page": 44,
+          "text": "Heal Iron Wounds:\n\nSee Salve of Healing."
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement IV: Gods, Demi-Gods & Heroes",
+      "edition": "OD&D",
+      "printing": "1976"
+    },
+    "published-spell:odnd-spells-gods-demi-gods-heroes:reverse-magic": {
+      "sections": [
+        {
+          "page": 44,
+          "text": "Reverse Magic:\n\nWhen thrown, this spell will reverse the effects of an intended harmful spell, reversing that spell upon its caster. Range: 1\". Duration: 3 melee rounds."
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement IV: Gods, Demi-Gods & Heroes",
+      "edition": "OD&D",
+      "printing": "1976"
+    },
+    "published-spell:odnd-spells-gods-demi-gods-heroes:forlorn-incistment": {
+      "sections": [
+        {
+          "page": 44,
+          "text": "Forlorn Incistment:\n\nThis spell sinks the intended deep below the ground to be recalled later if so required. It does not otherwise harm the recipient, but escape from the cyst is not possible without outside aid.\n\nRange: 12\". Duration: 1 melee round."
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement IV: Gods, Demi-Gods & Heroes",
+      "edition": "OD&D",
+      "printing": "1976"
+    },
+    "published-spell:odnd-spells-gods-demi-gods-heroes:noose-of-flesh-7": {
+      "sections": [
+        {
+          "page": 59,
+          "text": "SPELL: NOOSE OF FLESH\n\nSpell forms a ring of solid flesh around the area desired and then absorbs all flesh in that area in-to self, leaving all non-flesh materials alone. It can cover a 30 foot area as a 7th level spell, a 90 foot area as an 8th level spell, and a 120 foot area as a 9th level spell. The spell can also be a powder and any flyer can cover an area of 200 square yards."
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement IV: Gods, Demi-Gods & Heroes",
+      "edition": "OD&D",
+      "printing": "1976"
+    },
+    "published-spell:odnd-spells-gods-demi-gods-heroes:noose-of-flesh-8": {
+      "sections": [
+        {
+          "page": 59,
+          "text": "SPELL: NOOSE OF FLESH\n\nSpell forms a ring of solid flesh around the area desired and then absorbs all flesh in that area in-to self, leaving all non-flesh materials alone. It can cover a 30 foot area as a 7th level spell, a 90 foot area as an 8th level spell, and a 120 foot area as a 9th level spell. The spell can also be a powder and any flyer can cover an area of 200 square yards."
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement IV: Gods, Demi-Gods & Heroes",
+      "edition": "OD&D",
+      "printing": "1976"
+    },
+    "published-spell:odnd-spells-gods-demi-gods-heroes:noose-of-flesh-9": {
+      "sections": [
+        {
+          "page": 59,
+          "text": "SPELL: NOOSE OF FLESH\n\nSpell forms a ring of solid flesh around the area desired and then absorbs all flesh in that area in-to self, leaving all non-flesh materials alone. It can cover a 30 foot area as a 7th level spell, a 90 foot area as an 8th level spell, and a 120 foot area as a 9th level spell. The spell can also be a powder and any flyer can cover an area of 200 square yards."
+        }
+      ],
+      "incomplete": false,
+      "book": "Supplement IV: Gods, Demi-Gods & Heroes",
+      "edition": "OD&D",
+      "printing": "1976"
+    }
+  }
+}

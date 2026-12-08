@@ -1,0 +1,3909 @@
+{
+  "bookId": "odnd-monsters-treasure",
+  "entries": {
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:0": {
+      "sections": [
+        {
+          "page": 30,
+          "text": "SWORDS, DAMAGE BONUSES: The swords all receive bonuses as far as the\nprobability of hitting an opponent is concerned, but some also gain a damage\nbonus when they do hit. These swords are those with a +2 or +3 against specific\ncreatures, but not those with a general bonus of +2 or +3.",
+          "title": "SWORDS, DAMAGE BONUSES"
+        },
+        {
+          "page": 23,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "01-35",
+                "Sword +1"
+              ]
+            ]
+          },
+          "title": "SWORD"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:1": {
+      "sections": [
+        {
+          "page": 30,
+          "text": "SWORDS, DAMAGE BONUSES: The swords all receive bonuses as far as the\nprobability of hitting an opponent is concerned, but some also gain a damage\nbonus when they do hit. These swords are those with a +2 or +3 against specific\ncreatures, but not those with a general bonus of +2 or +3.",
+          "title": "SWORDS, DAMAGE BONUSES"
+        },
+        {
+          "page": 23,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "36-40",
+                "Sword +1 , +2 vs Lycanthropes"
+              ]
+            ]
+          },
+          "title": "SWORD"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:2": {
+      "sections": [
+        {
+          "page": 30,
+          "text": "SWORDS, DAMAGE BONUSES: The swords all receive bonuses as far as the\nprobability of hitting an opponent is concerned, but some also gain a damage\nbonus when they do hit. These swords are those with a +2 or +3 against specific\ncreatures, but not those with a general bonus of +2 or +3.",
+          "title": "SWORDS, DAMAGE BONUSES"
+        },
+        {
+          "page": 23,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "41-45",
+                "Sword +1, +2 vs. Magic-Users and Enchanted Monsters"
+              ]
+            ]
+          },
+          "title": "SWORD"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:3": {
+      "sections": [
+        {
+          "page": 30,
+          "text": "SWORDS, DAMAGE BONUSES: The swords all receive bonuses as far as the\nprobability of hitting an opponent is concerned, but some also gain a damage\nbonus when they do hit. These swords are those with a +2 or +3 against specific\ncreatures, but not those with a general bonus of +2 or +3.",
+          "title": "SWORDS, DAMAGE BONUSES"
+        },
+        {
+          "page": 23,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "46-50",
+                "Sword +1 , Locating Objects Ability"
+              ]
+            ]
+          },
+          "title": "SWORD"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:4": {
+      "sections": [
+        {
+          "page": 30,
+          "text": "SWORDS, DAMAGE BONUSES: The swords all receive bonuses as far as the\nprobability of hitting an opponent is concerned, but some also gain a damage\nbonus when they do hit. These swords are those with a +2 or +3 against specific\ncreatures, but not those with a general bonus of +2 or +3.",
+          "title": "SWORDS, DAMAGE BONUSES"
+        },
+        {
+          "page": 23,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "51-60",
+                "Sword +1 , +3 vs. Trolls (Clerics)"
+              ]
+            ]
+          },
+          "title": "SWORD"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:5": {
+      "sections": [
+        {
+          "page": 30,
+          "text": "SWORDS, DAMAGE BONUSES: The swords all receive bonuses as far as the\nprobability of hitting an opponent is concerned, but some also gain a damage\nbonus when they do hit. These swords are those with a +2 or +3 against specific\ncreatures, but not those with a general bonus of +2 or +3.",
+          "title": "SWORDS, DAMAGE BONUSES"
+        },
+        {
+          "page": 23,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "61-65",
+                "Sword, Flaming: +1 +2 vs. Trolls (Pegasi, Hippogriffs, + Rocs) +3 vs. Undead (Treants)"
+              ]
+            ]
+          },
+          "title": "SWORD"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:6": {
+      "sections": [
+        {
+          "page": 30,
+          "text": "SWORDS, DAMAGE BONUSES: The swords all receive bonuses as far as the\nprobability of hitting an opponent is concerned, but some also gain a damage\nbonus when they do hit. These swords are those with a +2 or +3 against specific\ncreatures, but not those with a general bonus of +2 or +3.",
+          "title": "SWORDS, DAMAGE BONUSES"
+        },
+        {
+          "page": 23,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "66-70",
+                "Sword +1 , Wishes Included (2-8 Wishes)"
+              ]
+            ]
+          },
+          "title": "SWORD"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:7": {
+      "sections": [
+        {
+          "page": 30,
+          "text": "SWORDS, DAMAGE BONUSES: The swords all receive bonuses as far as the\nprobability of hitting an opponent is concerned, but some also gain a damage\nbonus when they do hit. These swords are those with a +2 or +3 against specific\ncreatures, but not those with a general bonus of +2 or +3.",
+          "title": "SWORDS, DAMAGE BONUSES"
+        },
+        {
+          "page": 23,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "71-75",
+                "Sword +1 , +3 vs. Dragons"
+              ]
+            ]
+          },
+          "title": "SWORD"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:8": {
+      "sections": [
+        {
+          "page": 30,
+          "text": "SWORDS, DAMAGE BONUSES: The swords all receive bonuses as far as the\nprobability of hitting an opponent is concerned, but some also gain a damage\nbonus when they do hit. These swords are those with a +2 or +3 against specific\ncreatures, but not those with a general bonus of +2 or +3.",
+          "title": "SWORDS, DAMAGE BONUSES"
+        },
+        {
+          "page": 23,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "76-78",
+                "Sword +2"
+              ]
+            ]
+          },
+          "title": "SWORD"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:9": {
+      "sections": [
+        {
+          "page": 30,
+          "text": "SWORDS, DAMAGE BONUSES: The swords all receive bonuses as far as the\nprobability of hitting an opponent is concerned, but some also gain a damage\nbonus when they do hit. These swords are those with a +2 or +3 against specific\ncreatures, but not those with a general bonus of +2 or +3.",
+          "title": "SWORDS, DAMAGE BONUSES"
+        },
+        {
+          "page": 23,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "79-80",
+                "Sword +2, Charm Person Ability"
+              ]
+            ]
+          },
+          "title": "SWORD"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:10": {
+      "sections": [
+        {
+          "page": 30,
+          "text": "SWORDS, DAMAGE BONUSES: The swords all receive bonuses as far as the\nprobability of hitting an opponent is concerned, but some also gain a damage\nbonus when they do hit. These swords are those with a +2 or +3 against specific\ncreatures, but not those with a general bonus of +2 or +3.",
+          "title": "SWORDS, DAMAGE BONUSES"
+        },
+        {
+          "page": 23,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "81-82",
+                "Sword +3"
+              ]
+            ]
+          },
+          "title": "SWORD"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:11": {
+      "sections": [
+        {
+          "page": 30,
+          "text": "SWORDS, DAMAGE BONUSES: The swords all receive bonuses as far as the\nprobability of hitting an opponent is concerned, but some also gain a damage\nbonus when they do hit. These swords are those with a +2 or +3 against specific\ncreatures, but not those with a general bonus of +2 or +3.",
+          "title": "SWORDS, DAMAGE BONUSES"
+        },
+        {
+          "page": 23,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "83",
+                "Sword, One Life Energy Draining Ability"
+              ]
+            ]
+          },
+          "title": "SWORD"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:12": {
+      "sections": [
+        {
+          "page": 30,
+          "text": "SWORDS, DAMAGE BONUSES: The swords all receive bonuses as far as the\nprobability of hitting an opponent is concerned, but some also gain a damage\nbonus when they do hit. These swords are those with a +2 or +3 against specific\ncreatures, but not those with a general bonus of +2 or +3.",
+          "title": "SWORDS, DAMAGE BONUSES"
+        },
+        {
+          "page": 23,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "84-00",
+                "Sword -2 (Cursed Sword)"
+              ]
+            ]
+          },
+          "title": "SWORD"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:13": {
+      "sections": [
+        {
+          "page": 31,
+          "text": "ARMOR: Armor proper subtracts its bonus from the hit dice of the opponents\nof its wearer. If the shield's bonus is greater than that of the armor there is a onethird chance that the blow will be caught by the shield, thus giving the additional\nsubtraction.",
+          "title": "ARMOR"
+        },
+        {
+          "page": 24,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "01-30",
+                "Shield +1"
+              ]
+            ]
+          },
+          "title": "ARMOR"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:14": {
+      "sections": [
+        {
+          "page": 31,
+          "text": "ARMOR: Armor proper subtracts its bonus from the hit dice of the opponents\nof its wearer. If the shield's bonus is greater than that of the armor there is a onethird chance that the blow will be caught by the shield, thus giving the additional\nsubtraction.",
+          "title": "ARMOR"
+        },
+        {
+          "page": 24,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "76-83",
+                "Shield +2"
+              ]
+            ]
+          },
+          "title": "ARMOR"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:15": {
+      "sections": [
+        {
+          "page": 31,
+          "text": "ARMOR: Armor proper subtracts its bonus from the hit dice of the opponents\nof its wearer. If the shield's bonus is greater than that of the armor there is a onethird chance that the blow will be caught by the shield, thus giving the additional\nsubtraction.",
+          "title": "ARMOR"
+        },
+        {
+          "page": 24,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "98-00",
+                "Shield +3"
+              ]
+            ]
+          },
+          "title": "ARMOR"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:16": {
+      "sections": [
+        {
+          "page": 31,
+          "text": "ARMOR: Armor proper subtracts its bonus from the hit dice of the opponents\nof its wearer. If the shield's bonus is greater than that of the armor there is a onethird chance that the blow will be caught by the shield, thus giving the additional\nsubtraction.",
+          "title": "ARMOR"
+        },
+        {
+          "page": 24,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "31-60",
+                "Armor +1"
+              ]
+            ]
+          },
+          "title": "ARMOR"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:17": {
+      "sections": [
+        {
+          "page": 31,
+          "text": "ARMOR: Armor proper subtracts its bonus from the hit dice of the opponents\nof its wearer. If the shield's bonus is greater than that of the armor there is a onethird chance that the blow will be caught by the shield, thus giving the additional\nsubtraction.",
+          "title": "ARMOR"
+        },
+        {
+          "page": 24,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "84-90",
+                "Armor +2"
+              ]
+            ]
+          },
+          "title": "ARMOR"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:18": {
+      "sections": [
+        {
+          "page": 31,
+          "text": "ARMOR: Armor proper subtracts its bonus from the hit dice of the opponents\nof its wearer. If the shield's bonus is greater than that of the armor there is a onethird chance that the blow will be caught by the shield, thus giving the additional\nsubtraction.",
+          "title": "ARMOR"
+        },
+        {
+          "page": 24,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "61-75",
+                "Armor & Shield +1"
+              ]
+            ]
+          },
+          "title": "ARMOR"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:19": {
+      "sections": [
+        {
+          "page": 31,
+          "text": "ARMOR: Armor proper subtracts its bonus from the hit dice of the opponents\nof its wearer. If the shield's bonus is greater than that of the armor there is a onethird chance that the blow will be caught by the shield, thus giving the additional\nsubtraction.",
+          "title": "ARMOR"
+        },
+        {
+          "page": 24,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "91-97",
+                "Armor & Shield +2"
+              ]
+            ]
+          },
+          "title": "ARMOR"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:20": {
+      "sections": [
+        {
+          "page": 31,
+          "text": "Magic Arrows have a +1 chance of hitting their target and do additional damage\nto their target unless specified otherwise due to the type of monster being shot.\nThus, a Magic Arrow normally does from 2-7 points of damage when it hits."
+        },
+        {
+          "page": 24,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "01-25",
+                "10 Magic Arrows"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS WEAPONS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:21": {
+      "sections": [
+        {
+          "page": 31,
+          "text": "Magic Arrows have a +1 chance of hitting their target and do additional damage\nto their target unless specified otherwise due to the type of monster being shot.\nThus, a Magic Arrow normally does from 2-7 points of damage when it hits."
+        },
+        {
+          "page": 24,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "26-40",
+                "3 - 30 Magic Arrows"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS WEAPONS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:22": {
+      "sections": [
+        {
+          "page": 31,
+          "text": "MISCELLANEOUS WEAPONS: Those with bonuses of +1, +2 or +3 gain a bonus\nof equal merit on damage scored, except as noted below.",
+          "title": "MISCELLANEOUS WEAPONS"
+        },
+        {
+          "page": 24,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "41-55",
+                "Dagger +1 vs. Man-Sized Opponents, +2 vs. Goblins and Kobolds"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS WEAPONS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:23": {
+      "sections": [
+        {
+          "page": 31,
+          "text": "MISCELLANEOUS WEAPONS: Those with bonuses of +1, +2 or +3 gain a bonus\nof equal merit on damage scored, except as noted below.",
+          "title": "MISCELLANEOUS WEAPONS"
+        },
+        {
+          "page": 24,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "56-60",
+                "Dagger +2 vs. Man-Sized Opponents, +3 vs. Orcs, Goblins and Kobolds"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS WEAPONS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:24": {
+      "sections": [
+        {
+          "page": 31,
+          "text": "Magic Bows give all arrows a +1 for hit probability, but they confer no damage\nbonus. A Magic Arrow shot from a Magic Bow has a +2 chance of hitting."
+        },
+        {
+          "page": 24,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "61-65",
+                "Magic Bow"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS WEAPONS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:25": {
+      "sections": [
+        {
+          "page": 31,
+          "text": "Axes can be utilized as a hand weapon or thrown 3\" with the +1 bonus. Treat all\ntargets as at medium range, i.e. there is neither short nor long range for this\nweapon."
+        },
+        {
+          "page": 24,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "66-70",
+                "Axe +1"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS WEAPONS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:26": {
+      "sections": [
+        {
+          "page": 31,
+          "text": "MISCELLANEOUS WEAPONS: Those with bonuses of +1, +2 or +3 gain a bonus\nof equal merit on damage scored, except as noted below.",
+          "title": "MISCELLANEOUS WEAPONS"
+        },
+        {
+          "page": 24,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "71-80",
+                "Mace +2"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS WEAPONS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:27": {
+      "sections": [
+        {
+          "page": 31,
+          "text": "War Hammers of +1 and +2 can be hurled in the same manner as Axes. The Hammer +3 has double range (6\") only if being used by a Dwarf, and the same is true\nregarding its automatic return. Any other user of a +3 Hammer will throw it as if\nit were a +1 or +2 weapon as far as range is concerned, and it will not fly back to\nthem. When used by a Dwarf it does two dice of damage, and when striking a\nGiant gains a damage bonus of +3 (5-15 damage points when a hit is scored).\nOtherwise it gains no damage bonus when striking, for it already does from 2-12\npoints of damage."
+        },
+        {
+          "page": 24,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "81-85",
+                "War Hammer +1"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS WEAPONS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:28": {
+      "sections": [
+        {
+          "page": 31,
+          "text": "War Hammers of +1 and +2 can be hurled in the same manner as Axes. The Hammer +3 has double range (6\") only if being used by a Dwarf, and the same is true\nregarding its automatic return. Any other user of a +3 Hammer will throw it as if\nit were a +1 or +2 weapon as far as range is concerned, and it will not fly back to\nthem. When used by a Dwarf it does two dice of damage, and when striking a\nGiant gains a damage bonus of +3 (5-15 damage points when a hit is scored).\nOtherwise it gains no damage bonus when striking, for it already does from 2-12\npoints of damage."
+        },
+        {
+          "page": 24,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "86-89",
+                "War Hammer +2"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS WEAPONS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:29": {
+      "sections": [
+        {
+          "page": 31,
+          "text": "War Hammers of +1 and +2 can be hurled in the same manner as Axes. The Hammer +3 has double range (6\") only if being used by a Dwarf, and the same is true\nregarding its automatic return. Any other user of a +3 Hammer will throw it as if\nit were a +1 or +2 weapon as far as range is concerned, and it will not fly back to\nthem. When used by a Dwarf it does two dice of damage, and when striking a\nGiant gains a damage bonus of +3 (5-15 damage points when a hit is scored).\nOtherwise it gains no damage bonus when striking, for it already does from 2-12\npoints of damage."
+        },
+        {
+          "page": 24,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "90",
+                "War Hammer +3, 6\" Throwing Range with Return"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS WEAPONS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:30": {
+      "sections": [
+        {
+          "page": 31,
+          "text": "Spears like Axes and Hammers can be hurled and receive a damage bonus of from\n1 to 3 points. Additionally, if something impales itself upon the spear damage\nwill be double or even treble if the force is sufficient."
+        },
+        {
+          "page": 24,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "91-96",
+                "Spear +1"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS WEAPONS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:31": {
+      "sections": [
+        {
+          "page": 31,
+          "text": "Spears like Axes and Hammers can be hurled and receive a damage bonus of from\n1 to 3 points. Additionally, if something impales itself upon the spear damage\nwill be double or even treble if the force is sufficient."
+        },
+        {
+          "page": 24,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "97-99",
+                "Spear +2"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS WEAPONS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:32": {
+      "sections": [
+        {
+          "page": 31,
+          "text": "Spears like Axes and Hammers can be hurled and receive a damage bonus of from\n1 to 3 points. Additionally, if something impales itself upon the spear damage\nwill be double or even treble if the force is sufficient."
+        },
+        {
+          "page": 24,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "00",
+                "Spear +3"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS WEAPONS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:33": {
+      "sections": [
+        {
+          "page": 31,
+          "text": "Growth: Will cause anyone to reach 30 feet in height if all is quaffed, and other\ngrowth is proportionate, depending on how much is drunk.",
+          "title": "Growth"
+        },
+        {
+          "page": 24,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "01-04",
+                "Growth"
+              ]
+            ]
+          },
+          "title": "POTIONS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:34": {
+      "sections": [
+        {
+          "page": 31,
+          "text": "Diminuation: Size will shrink to one-half foot if the full potion is drunk.",
+          "title": "Diminuation"
+        },
+        {
+          "page": 24,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "05-08",
+                "Diminuation"
+              ]
+            ]
+          },
+          "title": "POTIONS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:35": {
+      "sections": [
+        {
+          "page": 31,
+          "text": "Giant Strength: Gives the recipient full Giant prowess, including two dice of\ndamage when he scores a hit.",
+          "title": "Giant Strength"
+        },
+        {
+          "page": 24,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "09-12",
+                "Giant Strength"
+              ]
+            ]
+          },
+          "title": "POTIONS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:36": {
+      "sections": [
+        {
+          "page": 31,
+          "text": "POTIONS: All potions come in a quantity sufficient to perform whatever their\nend is, although a small sample can be taken without effecting the whole. For\nthose with limited effect the time will be six turns plus the number of pips rolled\non a six-sided die. Some potions will not be detailed here as they duplicate magic\nalready explained or are self-explanatory.",
+          "title": "POTIONS"
+        },
+        {
+          "page": 24,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "13-16",
+                "Invisibility"
+              ]
+            ]
+          },
+          "title": "POTIONS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:37": {
+      "sections": [
+        {
+          "page": 31,
+          "text": "Gaseous Form: The user retains cohesion over his new gaseous body, and he may\npenetrate any place which isn't air-tight. Of course, his arms, armor, and so on\nwill remain behind.",
+          "title": "Gaseous Form"
+        },
+        {
+          "page": 24,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "17-20",
+                "Gaseous Form"
+              ]
+            ]
+          },
+          "title": "POTIONS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:38": {
+      "sections": [
+        {
+          "page": 31,
+          "text": "POTIONS: All potions come in a quantity sufficient to perform whatever their\nend is, although a small sample can be taken without effecting the whole. For\nthose with limited effect the time will be six turns plus the number of pips rolled\non a six-sided die. Some potions will not be detailed here as they duplicate magic\nalready explained or are self-explanatory.",
+          "title": "POTIONS"
+        },
+        {
+          "page": 24,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "21-24",
+                "Polymorph (Self)"
+              ]
+            ]
+          },
+          "title": "POTIONS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:39": {
+      "sections": [
+        {
+          "page": 31,
+          "text": "Speed: This potion doubles the normal speed attainable by the user, thus allowing an encumbered man to move at 6\"/turn, a plate armored man to move at 12\"\nand so on.",
+          "title": "Speed"
+        },
+        {
+          "page": 24,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "25-28",
+                "Speed"
+              ]
+            ]
+          },
+          "title": "POTIONS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:40": {
+      "sections": [
+        {
+          "page": 31,
+          "text": "POTIONS: All potions come in a quantity sufficient to perform whatever their\nend is, although a small sample can be taken without effecting the whole. For\nthose with limited effect the time will be six turns plus the number of pips rolled\non a six-sided die. Some potions will not be detailed here as they duplicate magic\nalready explained or are self-explanatory.",
+          "title": "POTIONS"
+        },
+        {
+          "page": 24,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "29-32",
+                "Levitation"
+              ]
+            ]
+          },
+          "title": "POTIONS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:41": {
+      "sections": [
+        {
+          "page": 31,
+          "text": "POTIONS: All potions come in a quantity sufficient to perform whatever their\nend is, although a small sample can be taken without effecting the whole. For\nthose with limited effect the time will be six turns plus the number of pips rolled\non a six-sided die. Some potions will not be detailed here as they duplicate magic\nalready explained or are self-explanatory.",
+          "title": "POTIONS"
+        },
+        {
+          "page": 24,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "33-36",
+                "Flying"
+              ]
+            ]
+          },
+          "title": "POTIONS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:42": {
+      "sections": [
+        {
+          "page": 31,
+          "text": "POTIONS: All potions come in a quantity sufficient to perform whatever their\nend is, although a small sample can be taken without effecting the whole. For\nthose with limited effect the time will be six turns plus the number of pips rolled\non a six-sided die. Some potions will not be detailed here as they duplicate magic\nalready explained or are self-explanatory.",
+          "title": "POTIONS"
+        },
+        {
+          "page": 24,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "37-38",
+                "ESP"
+              ]
+            ]
+          },
+          "title": "POTIONS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:43": {
+      "sections": [
+        {
+          "page": 31,
+          "text": "Delusion: Makes the user believe the Potion is whatever he desires, and each Potion looks like some other type of Potion.",
+          "title": "Delusion"
+        },
+        {
+          "page": 24,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "39-40",
+                "Delusion"
+              ]
+            ]
+          },
+          "title": "POTIONS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:44": {
+      "sections": [
+        {
+          "page": 31,
+          "text": "Healing: A Healing potion repairs one six-sided die, plus one, (2-7) points of\ndamage, just like a Light Wound spell.",
+          "title": "Healing"
+        },
+        {
+          "page": 24,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "41-44",
+                "Healing"
+              ]
+            ]
+          },
+          "title": "POTIONS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:45": {
+      "sections": [
+        {
+          "page": 32,
+          "text": "Longevity: Reduces 10 game-years from the game-age of the character drinking\nit. (Note this will counter the effect of aging caused by a Staff of Withering, q.v.)",
+          "title": "Longevity"
+        },
+        {
+          "page": 24,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "45-48",
+                "Longevity"
+              ]
+            ]
+          },
+          "title": "POTIONS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:46": {
+      "sections": [
+        {
+          "page": 31,
+          "text": "POTIONS: All potions come in a quantity sufficient to perform whatever their\nend is, although a small sample can be taken without effecting the whole. For\nthose with limited effect the time will be six turns plus the number of pips rolled\non a six-sided die. Some potions will not be detailed here as they duplicate magic\nalready explained or are self-explanatory.",
+          "title": "POTIONS"
+        },
+        {
+          "page": 24,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "49-52",
+                "Clairvoyance"
+              ]
+            ]
+          },
+          "title": "POTIONS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:47": {
+      "sections": [
+        {
+          "page": 31,
+          "text": "POTIONS: All potions come in a quantity sufficient to perform whatever their\nend is, although a small sample can be taken without effecting the whole. For\nthose with limited effect the time will be six turns plus the number of pips rolled\non a six-sided die. Some potions will not be detailed here as they duplicate magic\nalready explained or are self-explanatory.",
+          "title": "POTIONS"
+        },
+        {
+          "page": 24,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "53-55",
+                "Clairaudience"
+              ]
+            ]
+          },
+          "title": "POTIONS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:48": {
+      "sections": [
+        {
+          "page": 32,
+          "text": "Animal Control: One turn after the potion is consumed the party so doing can\ncontrol from 3-18 small animals, 2-16 medium-sized animals, and from 1-6 large\nones.",
+          "title": "Animal Control"
+        },
+        {
+          "page": 24,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "56-60",
+                "Animal Control"
+              ]
+            ]
+          },
+          "title": "POTIONS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:49": {
+      "sections": [
+        {
+          "page": 32,
+          "text": "Undead Control: As with Animal Control, but the potion affects from 2-8 under\n4 Hit Dice, and from 1-4 Undead with 4 or more Hit Dice.",
+          "title": "Undead Control"
+        },
+        {
+          "page": 24,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "61-64",
+                "Undead Control"
+              ]
+            ]
+          },
+          "title": "POTIONS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:50": {
+      "sections": [
+        {
+          "page": 32,
+          "text": "Plant Control: This allows the inbiber to control plants, including fungoid types,\nfrom 1-6 in number or in 1\" x 1\" area where ground covering plants are considered. The control extends for 6\" in any direction.",
+          "title": "Plant Control"
+        },
+        {
+          "page": 24,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "65-68",
+                "Plant Control"
+              ]
+            ]
+          },
+          "title": "POTIONS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:51": {
+      "sections": [
+        {
+          "page": 32,
+          "text": "Human Control: This potion has the same general effect as a Charm Person spell,\nbut it can effect from 1-12 persons with 3 or fewer Hit Dice, 2-8 with 4-6 Hit\nDice, 1-4 with 7-9 Hit Dice, and 1 with 10 or more Hit Dice. Saving throws are\napplicable.",
+          "title": "Human Control"
+        },
+        {
+          "page": 24,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "69-72",
+                "Human Control"
+              ]
+            ]
+          },
+          "title": "POTIONS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:52": {
+      "sections": [
+        {
+          "page": 32,
+          "text": "Giant Control: A Charm Monster spell which can effect from 1-4 Giants. The\nGiants are allowed saving throws.",
+          "title": "Giant Control"
+        },
+        {
+          "page": 24,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "73-76",
+                "Giant Control"
+              ]
+            ]
+          },
+          "title": "POTIONS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:53": {
+      "sections": [
+        {
+          "page": 32,
+          "text": "Dragon Control: As Giant Control, but will effect from 1-3.",
+          "title": "Dragon Control"
+        },
+        {
+          "page": 24,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "77-80",
+                "Dragon Control*"
+              ]
+            ]
+          },
+          "title": "POTIONS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:54": {
+      "sections": [
+        {
+          "page": 31,
+          "text": "POTIONS: All potions come in a quantity sufficient to perform whatever their\nend is, although a small sample can be taken without effecting the whole. For\nthose with limited effect the time will be six turns plus the number of pips rolled\non a six-sided die. Some potions will not be detailed here as they duplicate magic\nalready explained or are self-explanatory.",
+          "title": "POTIONS"
+        },
+        {
+          "page": 24,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "81-84",
+                "Poison**"
+              ]
+            ]
+          },
+          "title": "POTIONS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:55": {
+      "sections": [
+        {
+          "page": 32,
+          "text": "Invulnerability: This potion adds +2 to defensive capabilities and saving throws.\nHowever, more than one dose of this potion during any one week will have a reverse effect.",
+          "title": "Invulnerability"
+        },
+        {
+          "page": 24,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "85-88",
+                "Invulnerability"
+              ]
+            ]
+          },
+          "title": "POTIONS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:56": {
+      "sections": [
+        {
+          "page": 32,
+          "text": "Fire Resistance: Normal fires will not have any effect on a person who has gained\nFire Resistance through drinking this potion. The Wall of Fire spell will not effect\nsuch a person. It gives a +2 for saving throws against Fire Balls and Dragon Fire,\nand it takes -1 away from damage caused by these and from Balrog immolation.",
+          "title": "Fire Resistance"
+        },
+        {
+          "page": 24,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "89-92",
+                "Fire Resistance"
+              ]
+            ]
+          },
+          "title": "POTIONS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:57": {
+      "sections": [
+        {
+          "page": 32,
+          "text": "Treasure Finding: A potion which allows the imbiber to be able to locate the\ndirection and distance of treasure, treasure being a considerable body of precious\nmetal (5,000 or more pieces of copper, silver or gold) or 50 or more gems. It is\neffective up to 36\" regardless of intervening substances.\nHeroism: A dual action potion which makes a normal man act like a hero in all\nrespects, including morale and combat. The potion will cause fighters of 5th - 7th\nlevel to increase two levels, and 8th - 10th level to increase by one level of ability.",
+          "title": "Treasure Finding"
+        },
+        {
+          "page": 24,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "93-96",
+                "Treasure Finding"
+              ]
+            ]
+          },
+          "title": "POTIONS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:58": {
+      "sections": [
+        {
+          "page": 31,
+          "text": "POTIONS: All potions come in a quantity sufficient to perform whatever their\nend is, although a small sample can be taken without effecting the whole. For\nthose with limited effect the time will be six turns plus the number of pips rolled\non a six-sided die. Some potions will not be detailed here as they duplicate magic\nalready explained or are self-explanatory.",
+          "title": "POTIONS"
+        },
+        {
+          "page": 24,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "97-00",
+                "Heroism"
+              ]
+            ]
+          },
+          "title": "POTIONS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:59": {
+      "sections": [
+        {
+          "page": 32,
+          "text": "SCROLLS: All Scrolls are spells for Magic-Users, and regardless of the level of\nthe spell they can be used by any Magic-User capable of reading them. All \"Protection\" spells can be used by any character who is able to read. Scroll spells are\nof the 6th level unless necessarily higher, in which case they are of the minimum\nlevel necessary to generate such a spell. After reading a spell from a scroll the\nwriting disappears, so the spell is usable one time only!\nTo determine what spells are on a scroll of 1-7 spells simply roll one six-sided die\nfor each spell thereon, the number rolled being the level of the spell. Thereafter\nsimply count the total number of spells for the level in question and roll dice accordingly to find which of the possibilities it is.",
+          "title": "SCROLLS"
+        },
+        {
+          "page": 24,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "01-20",
+                "1 Spell"
+              ]
+            ]
+          },
+          "title": "SCROLLS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:60": {
+      "sections": [
+        {
+          "page": 32,
+          "text": "SCROLLS: All Scrolls are spells for Magic-Users, and regardless of the level of\nthe spell they can be used by any Magic-User capable of reading them. All \"Protection\" spells can be used by any character who is able to read. Scroll spells are\nof the 6th level unless necessarily higher, in which case they are of the minimum\nlevel necessary to generate such a spell. After reading a spell from a scroll the\nwriting disappears, so the spell is usable one time only!\nTo determine what spells are on a scroll of 1-7 spells simply roll one six-sided die\nfor each spell thereon, the number rolled being the level of the spell. Thereafter\nsimply count the total number of spells for the level in question and roll dice accordingly to find which of the possibilities it is.",
+          "title": "SCROLLS"
+        },
+        {
+          "page": 24,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "21-35",
+                "2 Spells"
+              ]
+            ]
+          },
+          "title": "SCROLLS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:61": {
+      "sections": [
+        {
+          "page": 32,
+          "text": "SCROLLS: All Scrolls are spells for Magic-Users, and regardless of the level of\nthe spell they can be used by any Magic-User capable of reading them. All \"Protection\" spells can be used by any character who is able to read. Scroll spells are\nof the 6th level unless necessarily higher, in which case they are of the minimum\nlevel necessary to generate such a spell. After reading a spell from a scroll the\nwriting disappears, so the spell is usable one time only!\nTo determine what spells are on a scroll of 1-7 spells simply roll one six-sided die\nfor each spell thereon, the number rolled being the level of the spell. Thereafter\nsimply count the total number of spells for the level in question and roll dice accordingly to find which of the possibilities it is.",
+          "title": "SCROLLS"
+        },
+        {
+          "page": 24,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "36-45",
+                "3 Spells"
+              ]
+            ]
+          },
+          "title": "SCROLLS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:62": {
+      "sections": [
+        {
+          "page": 32,
+          "text": "SCROLLS: All Scrolls are spells for Magic-Users, and regardless of the level of\nthe spell they can be used by any Magic-User capable of reading them. All \"Protection\" spells can be used by any character who is able to read. Scroll spells are\nof the 6th level unless necessarily higher, in which case they are of the minimum\nlevel necessary to generate such a spell. After reading a spell from a scroll the\nwriting disappears, so the spell is usable one time only!\nTo determine what spells are on a scroll of 1-7 spells simply roll one six-sided die\nfor each spell thereon, the number rolled being the level of the spell. Thereafter\nsimply count the total number of spells for the level in question and roll dice accordingly to find which of the possibilities it is.",
+          "title": "SCROLLS"
+        },
+        {
+          "page": 24,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "46-50",
+                "7 Spells"
+              ]
+            ]
+          },
+          "title": "SCROLLS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:63": {
+      "sections": [
+        {
+          "page": 25,
+          "text": "*The referee must take extreme care in handling all Scrolls with an eye towards\nduping the players when a Curse Scroll is found. The curse takes effect immediately upon reading the Scroll; therefore having non-Curse Scrolls disappear\non occasion if not identified will help to force reading of Curse Scrolls. To determine the type of curse use the table below:",
+          "title": "Curse Scroll"
+        },
+        {
+          "page": 25,
+          "table": {
+            "headers": [
+              "Die Roll",
+              "Curse: (Range 3\" diameter)"
+            ],
+            "rows": [
+              [
+                "1 or 2",
+                "Any monster of the referee's choice"
+              ],
+              [
+                "3 or 4",
+                "Disease, fatal in 3 turns unless healed"
+              ],
+              [
+                "5 or 6",
+                "Polymorph to insect of referee's choice"
+              ],
+              [
+                "7",
+                "Transportation 1,000 miles, random direction"
+              ],
+              [
+                "8",
+                "Transportation to another planet"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 24,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "51-60",
+                "1 Curse*"
+              ]
+            ]
+          },
+          "title": "SCROLLS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:64": {
+      "sections": [
+        {
+          "page": 32,
+          "text": "Protection: Lycanthropes: The spell will protect the person and those around\nhim in a 1\" radius from 2-12 Lycanthropes. Spell duration is 6 turns.",
+          "title": "Protection: Lycanthropes"
+        },
+        {
+          "page": 24,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "61-70",
+                "Protection: Lycanthropes"
+              ]
+            ]
+          },
+          "title": "SCROLLS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:65": {
+      "sections": [
+        {
+          "page": 32,
+          "text": "Protection: Undead: As with Protection: Lycanthropes, but it effects the Undead\naccording to their Hit Dice:",
+          "title": "Protection: Undead"
+        },
+        {
+          "page": 33,
+          "table": {
+            "headers": [
+              "Hit Dice",
+              "Affected"
+            ],
+            "rows": [
+              [
+                "1 - 3 Hit Dice",
+                "2 - 24 effected"
+              ],
+              [
+                "4- 5 Hit Dice",
+                "2 - 1 2 effected"
+              ],
+              [
+                "6 or more Hit Dice:",
+                "1 - 6 effected"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 33,
+          "text": "Spell duration is 6 turns."
+        },
+        {
+          "page": 24,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "71-80",
+                "Protection: Undead"
+              ]
+            ]
+          },
+          "title": "SCROLLS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:66": {
+      "sections": [
+        {
+          "page": 33,
+          "text": "Protection: Elementals: As with Protection: Lycanthropes, but it protects from\nbut 1 Elemental. Spell duration is 4 turns.",
+          "title": "Protection: Elementals"
+        },
+        {
+          "page": 24,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "81-90",
+                "Protection: Elementals"
+              ]
+            ]
+          },
+          "title": "SCROLLS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:67": {
+      "sections": [
+        {
+          "page": 33,
+          "text": "Protection: Magic: A super Anti-Magic spell which extends in a 1\" radius around\nthe user and prevents all magical functions, in or out, for 8 turns. The circle is\nmobile, i.e. it will move with the user.",
+          "title": "Protection: Magic"
+        },
+        {
+          "page": 24,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "91-00",
+                "Protection: Magic"
+              ]
+            ]
+          },
+          "title": "SCROLLS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:68": {
+      "sections": [
+        {
+          "page": 33,
+          "text": "RINGS: A ring must be worn to be employed, and only one ring may be worn on\neach hand if the ring is to be operable by the wearer. (The referee should be careful to enforce this in order to maintain some balance in the game.) Rings are usable\nby any type of character. Those rings which are not specifically noted below\nfunction as would a like spell or potion but on an unlimited basis regarding\nduration.",
+          "title": "RINGS"
+        },
+        {
+          "page": 25,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "01-09",
+                "Invisibility"
+              ]
+            ]
+          },
+          "title": "RINGS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:69": {
+      "sections": [
+        {
+          "page": 33,
+          "text": "Mammal Control: The ring allows the wearer to control from 3-18 small mammals\nor from 1-8 large mammals. This does not consider any creatures listed on the\nMonster Reference Table. Control is complete, even to having the controlled mammals attack the others with it which are not controlled. Range is 6\".\nWeakness: Once on the hand this ring cannot be removed without the application\nof a Remove Curse spell from a Cleric. The ring immediately begins to drain\nenergy from the wearer, making him weaker at a rate of 10%/turn until a maximum of 50% is attained. This weakness is reflected in both attack and defense\ncapabilities.",
+          "title": "Mammal Control"
+        },
+        {
+          "page": 25,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "10-15",
+                "Mammal Control"
+              ]
+            ]
+          },
+          "title": "RINGS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:70": {
+      "sections": [
+        {
+          "page": 32,
+          "text": "Human Control: This potion has the same general effect as a Charm Person spell,\nbut it can effect from 1-12 persons with 3 or fewer Hit Dice, 2-8 with 4-6 Hit\nDice, 1-4 with 7-9 Hit Dice, and 1 with 10 or more Hit Dice. Saving throws are\napplicable.",
+          "title": "Human Control"
+        },
+        {
+          "page": 25,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "16-21",
+                "Human Control"
+              ]
+            ]
+          },
+          "title": "RINGS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:71": {
+      "sections": [
+        {
+          "page": 33,
+          "text": "RINGS: A ring must be worn to be employed, and only one ring may be worn on\neach hand if the ring is to be operable by the wearer. (The referee should be careful to enforce this in order to maintain some balance in the game.) Rings are usable\nby any type of character. Those rings which are not specifically noted below\nfunction as would a like spell or potion but on an unlimited basis regarding\nduration.",
+          "title": "RINGS"
+        },
+        {
+          "page": 25,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "22-30",
+                "Weakness"
+              ]
+            ]
+          },
+          "title": "RINGS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:72": {
+      "sections": [
+        {
+          "page": 33,
+          "text": "Protection: A ring which serves as +1 armor would, giving this bonus to defensive\ncapabilities and to saving throws.",
+          "title": "Protection"
+        },
+        {
+          "page": 25,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "31-39",
+                "Protection"
+              ]
+            ]
+          },
+          "title": "RINGS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:73": {
+      "sections": [
+        {
+          "page": 33,
+          "text": "Three Wishes: As with any wishes, the wishes granted by the ring must be of\nlimited power in order to maintain balance in the game. This requires the utmost\ndiscretion on the part of the referee. Typically, greedy characters will request\nmore wishes, for example, as one of their wishes. The referee should then put\nthat character into an endless closed time loop, moving him back to the time he\nfirst obtained the wish ring. Again, a wish for some powerful item could be fulfilled without benefit to the one wishing (\"I wish for a Mirror of Life Trapping!\",\nand the referee then places the character inside one which is all his own!). Wishes\nthat unfortunate adventures had never happened should be granted. Clues can be\ngiven when wishes for powerful items or great treasure are made.",
+          "title": "Three Wishes"
+        },
+        {
+          "page": 25,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "40-49",
+                "Three Wishes"
+              ]
+            ]
+          },
+          "title": "RINGS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:74": {
+      "sections": [
+        {
+          "page": 33,
+          "text": "Delusion: A ring which makes the wearer see whatever he desires, i.e. a bummer\nthrown in to fool players.",
+          "title": "Delusion"
+        },
+        {
+          "page": 25,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "50-60",
+                "Delusion"
+              ]
+            ]
+          },
+          "title": "RINGS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:75": {
+      "sections": [
+        {
+          "page": 33,
+          "text": "RINGS: A ring must be worn to be employed, and only one ring may be worn on\neach hand if the ring is to be operable by the wearer. (The referee should be careful to enforce this in order to maintain some balance in the game.) Rings are usable\nby any type of character. Those rings which are not specifically noted below\nfunction as would a like spell or potion but on an unlimited basis regarding\nduration.",
+          "title": "RINGS"
+        },
+        {
+          "page": 25,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "61-70",
+                "Water Walking"
+              ]
+            ]
+          },
+          "title": "RINGS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:76": {
+      "sections": [
+        {
+          "page": 32,
+          "text": "Fire Resistance: Normal fires will not have any effect on a person who has gained\nFire Resistance through drinking this potion. The Wall of Fire spell will not effect\nsuch a person. It gives a +2 for saving throws against Fire Balls and Dragon Fire,\nand it takes -1 away from damage caused by these and from Balrog immolation.",
+          "title": "Fire Resistance"
+        },
+        {
+          "page": 25,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "71-80",
+                "Fire Resistance"
+              ]
+            ]
+          },
+          "title": "RINGS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:77": {
+      "sections": [
+        {
+          "page": 33,
+          "text": "Protection: A ring which serves as +1 armor would, giving this bonus to defensive\ncapabilities and to saving throws.",
+          "title": "Protection"
+        },
+        {
+          "page": 25,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "81-85",
+                "Protection, 5' r."
+              ]
+            ]
+          },
+          "title": "RINGS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:78": {
+      "sections": [
+        {
+          "page": 33,
+          "text": "Regeneration: The wearer will recover damage at the rate of 1 point/turn. Even if\nhe is killed he will regenerate and live again unless treated as a troll and destroyed\nas explained thereunder.",
+          "title": "Regeneration"
+        },
+        {
+          "page": 25,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "86-90",
+                "Regeneration"
+              ]
+            ]
+          },
+          "title": "RINGS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:79": {
+      "sections": [
+        {
+          "page": 33,
+          "text": "Djinn Summoning: The Djinni \"Servant of the Ring\" is a permanent servant of\nthe wearer. The Djinni appears immediately when called.",
+          "title": "Djinn Summoning"
+        },
+        {
+          "page": 25,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "91-92",
+                "Djinn Summoning"
+              ]
+            ]
+          },
+          "title": "RINGS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:80": {
+      "sections": [
+        {
+          "page": 33,
+          "text": "Telekenesis: Bestows upon the wearer Telekenetic ability equal to that of a 10th\nlevel Magic-User.",
+          "title": "Telekenesis"
+        },
+        {
+          "page": 25,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "93-94",
+                "Telekenisis"
+              ]
+            ]
+          },
+          "title": "RINGS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:81": {
+      "sections": [
+        {
+          "page": 34,
+          "text": "X-Ray Vision: The wearer of this ring can see through up to ten feet of rock (or\n6\" of iron) for a total distance of 3\" beyond. Lead prevents its functioning, as will\ngold. The user will note hidden doors and traps when X-Raying areas they are in.\nA 1\" x 1\" section can be viewed during 1 turn.",
+          "title": "X-Ray Vision"
+        },
+        {
+          "page": 25,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "95-96",
+                "X-Ray Vision"
+              ]
+            ]
+          },
+          "title": "RINGS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:82": {
+      "sections": [
+        {
+          "page": 34,
+          "text": "Spell Turning: The spells turned by this ring include those of Dragons and Clerics,\nbut excludes the \"Finger of Death\" used by Clerics. Any spell aimed directly at\nthe wearer of the ring will be partially turned. Roll percentile dice. The number\ngenerated is the percentage of the spell which returns to affect the character\ncasting the spell; the remainder is the part of the spell which affects the wearer\nof the ring. Note the ring does not function against Wands or Staves, only against\nspoken spells aimed at the ring wearer.",
+          "title": "Spell Turning"
+        },
+        {
+          "page": 25,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "97-98",
+                "Spell Turning"
+              ]
+            ]
+          },
+          "title": "RINGS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:83": {
+      "sections": [
+        {
+          "page": 34,
+          "text": "Spell Storing: A ring containing from 1-6 spells of from the 1st through the 6th\nlevels. Upon placing it on a finger and thinking of spells, the wearer will know\ntelepathically what spells are housed within the ring. This ring is usable by any\ntype of character, but the spells within it are restorable only by a Magic-User or a\nCleric. There is a 20% chance the ring has Clerical spells, and if it is Clerical, there\nis a 50% chance the spells therein are Chaotic in nature.",
+          "title": "Spell Storing"
+        },
+        {
+          "page": 25,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "99",
+                "Spell Storing"
+              ]
+            ]
+          },
+          "title": "RINGS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:84": {
+      "sections": [
+        {
+          "page": 33,
+          "text": "Three Wishes: As with any wishes, the wishes granted by the ring must be of\nlimited power in order to maintain balance in the game. This requires the utmost\ndiscretion on the part of the referee. Typically, greedy characters will request\nmore wishes, for example, as one of their wishes. The referee should then put\nthat character into an endless closed time loop, moving him back to the time he\nfirst obtained the wish ring. Again, a wish for some powerful item could be fulfilled without benefit to the one wishing (\"I wish for a Mirror of Life Trapping!\",\nand the referee then places the character inside one which is all his own!). Wishes\nthat unfortunate adventures had never happened should be granted. Clues can be\ngiven when wishes for powerful items or great treasure are made.",
+          "title": "Three Wishes"
+        },
+        {
+          "page": 25,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "00",
+                "Many Wishes (4-24)"
+              ]
+            ]
+          },
+          "title": "RINGS"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:85": {
+      "sections": [
+        {
+          "page": 34,
+          "text": "Metal Detection: When grasped the wand points towards any large body of metal\n(equal to say 1,000 pieces of gold). The reaction from the Wand will also tell\nroughly what form of metal, precious or common such as iron, steel, lead, etc.\nRange is a 2\" radius.",
+          "title": "Metal Detection"
+        },
+        {
+          "page": 25,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "01-15",
+                "Metal Detection"
+              ]
+            ]
+          },
+          "title": "WANDS AND STAVES"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:86": {
+      "sections": [
+        {
+          "page": 34,
+          "text": "Enemy Detection: Reveals hidden or invisible enemies within a radius of 6\", providing the enemies are aware of the Wand user's (or his associates) presence, for it\nis mental eminations which trigger the detection device.",
+          "title": "Enemy Detection"
+        },
+        {
+          "page": 25,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "16-20",
+                "Enemy Detection"
+              ]
+            ]
+          },
+          "title": "WANDS AND STAVES"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:87": {
+      "sections": [
+        {
+          "page": 34,
+          "text": "Magic Detection: When grasped and employed the Wand will reveal the operation\nof any form of magic within a 2\" radius. By selectively concentrating on quadrants the wielder will be able to ascertain some general details of the magic used.",
+          "title": "Magic Detection"
+        },
+        {
+          "page": 25,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "21-25",
+                "Magic Detection"
+              ]
+            ]
+          },
+          "title": "WANDS AND STAVES"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:88": {
+      "sections": [
+        {
+          "page": 34,
+          "text": "Secret Doors and Traps Detection: When held the Wand will give warning of\neither thing when it is brought within 2\" of it.",
+          "title": "Secret Doors and Traps Detection"
+        },
+        {
+          "page": 25,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "26-30",
+                "Secret Doors & Traps Detection"
+              ]
+            ]
+          },
+          "title": "WANDS AND STAVES"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:89": {
+      "sections": [
+        {
+          "page": 34,
+          "text": "Illusion: This Wand creates an illusion similar to that of a Phantasmal Force spell,\nbut the Wand wielder can move while employing the Wand to create the Illusion.",
+          "title": "Illusion"
+        },
+        {
+          "page": 25,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "31-35",
+                "Illusion"
+              ]
+            ]
+          },
+          "title": "WANDS AND STAVES"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:90": {
+      "sections": [
+        {
+          "page": 34,
+          "text": "Fear: The Wand effects all creatures within a cone-shaped area eminating from it\n6\" outwards to a base 3\" wide. All within it must make their saving throw as\nagainst magic or be panicked and flee.",
+          "title": "Fear"
+        },
+        {
+          "page": 25,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "36-40",
+                "Fear"
+              ]
+            ]
+          },
+          "title": "WANDS AND STAVES"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:91": {
+      "sections": [
+        {
+          "page": 34,
+          "text": "Cold: An icy projection of the same dimensions as a Fear Wand. Creatures take\nhalf damage if their saving throw is made.",
+          "title": "Cold"
+        },
+        {
+          "page": 25,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "41-45",
+                "Cold"
+              ]
+            ]
+          },
+          "title": "WANDS AND STAVES"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:92": {
+      "sections": [
+        {
+          "page": 34,
+          "text": "Paralization: A paralization ray of the same dimensions as a Fear Wand. Creatures\ntake half damage if their saving throw is made.",
+          "title": "Paralization"
+        },
+        {
+          "page": 25,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "46-50",
+                "Paralization"
+              ]
+            ]
+          },
+          "title": "WANDS AND STAVES"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:93": {
+      "sections": [
+        {
+          "page": 34,
+          "text": "Fire Balls: A Wand which projects a Fire Ball exactly like the spell of that name.",
+          "title": "Fire Balls"
+        },
+        {
+          "page": 25,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "51-55",
+                "Fire Balls"
+              ]
+            ]
+          },
+          "title": "WANDS AND STAVES"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:94": {
+      "sections": [
+        {
+          "page": 34,
+          "text": "Lightning Bolts: A Wand which projects Lightning Bolts like the spell of the\nsame name.",
+          "title": "Lightning Bolts"
+        },
+        {
+          "page": 25,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "56-60",
+                "Lightning Bolts"
+              ]
+            ]
+          },
+          "title": "WANDS AND STAVES"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:95": {
+      "sections": [
+        {
+          "page": 35,
+          "text": "Polymorph: A Wand which projects a Polymorph spell, either \"Others\" or \"Self\"\nexactly as the appropriate spell.",
+          "title": "Polymorph"
+        },
+        {
+          "page": 25,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "61-65",
+                "Polymorph"
+              ]
+            ]
+          },
+          "title": "WANDS AND STAVES"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:96": {
+      "sections": [
+        {
+          "page": 35,
+          "text": "Negation: By means of this Wand the effects of other Wands or Staves, other\nthan actually striking with the latter, are nullified. Of course as Staves are basically 8th level, the Wand will negate only three-quarters (six dice) of a Staff's effects. It can be employed against only one Wand or Staff at a time, and the one\nit is being used against must be stated.",
+          "title": "Negation"
+        },
+        {
+          "page": 25,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "66-70",
+                "Negation"
+              ]
+            ]
+          },
+          "title": "WANDS AND STAVES"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:97": {
+      "sections": [
+        {
+          "page": 35,
+          "text": "Staff of Healing: A Clerical Staff which acts as a spell to Cure Light Wounds\n(2-7 points of damage restored). It can be employed to numerous persons during\na day, but only to once per day to any one person.",
+          "title": "Staff of Healing"
+        },
+        {
+          "page": 25,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "71-80",
+                "Staff of Healing*"
+              ]
+            ]
+          },
+          "title": "WANDS AND STAVES"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:98": {
+      "sections": [
+        {
+          "page": 35,
+          "text": "Staff of Commanding: This Staff combines Animal, Plant Control, and Human\nControl.",
+          "title": "Staff of Commanding"
+        },
+        {
+          "page": 25,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "81-85",
+                "Staff of Commanding**"
+              ]
+            ]
+          },
+          "title": "WANDS AND STAVES"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:99": {
+      "sections": [
+        {
+          "page": 35,
+          "text": "Snake Staff: A Clerical Staff which gives a +1 chance of hitting, and adds +1 to\ndamage scored (thus scoring 2-7 points). In addition, if the Cleric orders if the\nStaff will twine itself about an opponent it hits, rendering him helpless if mansized, or preventing counter-attack otherwise, for 1-4 turns. Thereafter it will\ncrawl back to the Cleric who possesses it.",
+          "title": "Snake Staff"
+        },
+        {
+          "page": 25,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "86-90",
+                "Snake Staff*"
+              ]
+            ]
+          },
+          "title": "WANDS AND STAVES"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:100": {
+      "sections": [
+        {
+          "page": 35,
+          "text": "Staff of Striking: This Staff does not add to hit probability, but due to the energy\nwithin it, it scores two dice of damage when a hit is made.",
+          "title": "Staff of Striking"
+        },
+        {
+          "page": 25,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "91-95",
+                "Staff of Striking**"
+              ]
+            ]
+          },
+          "title": "WANDS AND STAVES"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:101": {
+      "sections": [
+        {
+          "page": 35,
+          "text": "Staff of Withering: A Staff which adds nothing to hit probability, but when a hit\nis scored it scores one die of damage and ages the creature struck by ten years.\n(This is not to say it matures it, but rather it shortens the life span by ten years.)\nA man struck four times thusly will be doddering, an animal dead of old age, and\nso on. It will have no aging effect upon Undead, and creatures with very long life\nspans will also be little harmed.",
+          "title": "Staff of Withering"
+        },
+        {
+          "page": 25,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "96-97",
+                "Staff of Withering*"
+              ]
+            ]
+          },
+          "title": "WANDS AND STAVES"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:102": {
+      "sections": [
+        {
+          "page": 35,
+          "text": "Staff of Power: A Staff combining the following powers (Wand, Staff or Spell):\nCold  Striking\nFire Balls  Continual Light\nLightning Bolts  Telekenesis\nIf the user wishes he may make a \"Final Strike\" with the Staff, breaking it and\nreleasing all power within (8 x number of charges remaining). This power is distributed as hit points to all creatures within a 3\" radius.",
+          "title": "Staff of Power"
+        },
+        {
+          "page": 25,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "98-99",
+                "Staff of Power***"
+              ]
+            ]
+          },
+          "title": "WANDS AND STAVES"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:103": {
+      "sections": [
+        {
+          "page": 35,
+          "text": "Staff of Wizardry: A Staff with the capabilities of a Staff of Power, plus several\nadditional features. It gives +1 on hit probabilities. The Staff also has these other\npowers:\nParalization  Passwall\nInvisibility  Whirlwind (as Djinni)\nWall of Fire  Webs (see below)\nElementals (roll four-sided die to determine how many and which kind)\nWebs are great sticky masses of strands which are difficult to sever but subject to\nflame. The Staff will generate sufficient webs to cover a 1\" x 1\" x 2\" area in any\nturn. Giants and similarly powerful creatures can break through them in two\nturns, and lesser creatures will take proportionately longer. A Flaming Sword will\nslash through them in one turn. The Staff of Wizardry has a \"Final Strike\" just\nas the Staff of Power.",
+          "title": "Staff of Wizardry"
+        },
+        {
+          "page": 36,
+          "text": "MISCELLANEOUS MAGIC"
+        },
+        {
+          "page": 25,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "00",
+                "Staff of Wizardry***"
+              ]
+            ]
+          },
+          "title": "WANDS AND STAVES"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:104": {
+      "sections": [
+        {
+          "page": 36,
+          "text": "Crystal Balls: Generally successful operation of these devices will be less likely\nover great distances, when the subject is not exactly known, when spells are used\nto prevent such operation, when lead interposes between the viewer and the subject, and so on. Only three attempts per day can be made under the above circumstances, without driving the Magic-User mad. Long use of a Crystal Ball during any day requires that the Magic-User rest and recuperate the next day. Spells\ncannot be sent through a Crystal Ball, but the operator may, for instance, put an\ninfra-vision spell upon himself and then look into the device and see in the dark.",
+          "title": "Crystal Balls"
+        },
+        {
+          "page": 25,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "01-04",
+                "Crystal Ball"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:105": {
+      "sections": [
+        {
+          "page": 36,
+          "text": "Crystal Balls: Generally successful operation of these devices will be less likely\nover great distances, when the subject is not exactly known, when spells are used\nto prevent such operation, when lead interposes between the viewer and the subject, and so on. Only three attempts per day can be made under the above circumstances, without driving the Magic-User mad. Long use of a Crystal Ball during any day requires that the Magic-User rest and recuperate the next day. Spells\ncannot be sent through a Crystal Ball, but the operator may, for instance, put an\ninfra-vision spell upon himself and then look into the device and see in the dark.",
+          "title": "Crystal Balls"
+        },
+        {
+          "page": 25,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "05-06",
+                "Crystal Ball with Clairaudience"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:106": {
+      "sections": [
+        {
+          "page": 36,
+          "text": "Crystal Balls: Generally successful operation of these devices will be less likely\nover great distances, when the subject is not exactly known, when spells are used\nto prevent such operation, when lead interposes between the viewer and the subject, and so on. Only three attempts per day can be made under the above circumstances, without driving the Magic-User mad. Long use of a Crystal Ball during any day requires that the Magic-User rest and recuperate the next day. Spells\ncannot be sent through a Crystal Ball, but the operator may, for instance, put an\ninfra-vision spell upon himself and then look into the device and see in the dark.",
+          "title": "Crystal Balls"
+        },
+        {
+          "page": 25,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "07",
+                "Crystal Ball with ESP"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:107": {
+      "sections": [
+        {
+          "page": 36,
+          "text": "Medallions of ESP: These devices are usable by all classes of characters, even\nDwarves, but the device malfunctions on a roll of 6, so whenever in use roll a sixsided die to check it.",
+          "title": "Medallions of ESP"
+        },
+        {
+          "page": 25,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "08-12",
+                "Medallion of ESP, 3\" Range*"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:108": {
+      "sections": [
+        {
+          "page": 36,
+          "text": "Medallions of ESP: These devices are usable by all classes of characters, even\nDwarves, but the device malfunctions on a roll of 6, so whenever in use roll a sixsided die to check it.",
+          "title": "Medallions of ESP"
+        },
+        {
+          "page": 25,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "13-15",
+                "Medallion of ESP, 9\" Range*"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:109": {
+      "sections": [
+        {
+          "page": 25,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "16-18",
+                "Amulet vs. Crystal Balls and ESP*"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:110": {
+      "sections": [
+        {
+          "page": 36,
+          "text": "Scarab of Protection from Evil High Priests: The small scarab acts as a charm\nwhich absorbs the \"Finger of Death\" from Evil High Priests for up to a dozen\ntimes before it disintegrates.",
+          "title": "Scarab of Protection from Evil High Priests"
+        },
+        {
+          "page": 25,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "19-24",
+                "Scarab of Protection from Evil High Priests*"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:111": {
+      "sections": [
+        {
+          "page": 36,
+          "text": "Elemental Control Items: These four devices call up the Elemental indicated. Only the owner of the item may use it. All are rather bulky and require one turn to\nset up or store away if they are carried with an expedition. They will summon\nthe Elemental in but one turn. No spell is required. Elemental strength is 12 Hit\nDice.",
+          "title": "Elemental Control Items"
+        },
+        {
+          "page": 25,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "30",
+                "Censor Controlling Air Elementals"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:112": {
+      "sections": [
+        {
+          "page": 36,
+          "text": "Elemental Control Items: These four devices call up the Elemental indicated. Only the owner of the item may use it. All are rather bulky and require one turn to\nset up or store away if they are carried with an expedition. They will summon\nthe Elemental in but one turn. No spell is required. Elemental strength is 12 Hit\nDice.",
+          "title": "Elemental Control Items"
+        },
+        {
+          "page": 25,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "31",
+                "Stone Controlling Earth Elementals"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:113": {
+      "sections": [
+        {
+          "page": 36,
+          "text": "Elemental Control Items: These four devices call up the Elemental indicated. Only the owner of the item may use it. All are rather bulky and require one turn to\nset up or store away if they are carried with an expedition. They will summon\nthe Elemental in but one turn. No spell is required. Elemental strength is 12 Hit\nDice.",
+          "title": "Elemental Control Items"
+        },
+        {
+          "page": 26,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "32",
+                "Brazier Commanding Fire Elementals"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:114": {
+      "sections": [
+        {
+          "page": 36,
+          "text": "Elemental Control Items: These four devices call up the Elemental indicated. Only the owner of the item may use it. All are rather bulky and require one turn to\nset up or store away if they are carried with an expedition. They will summon\nthe Elemental in but one turn. No spell is required. Elemental strength is 12 Hit\nDice.",
+          "title": "Elemental Control Items"
+        },
+        {
+          "page": 26,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "33",
+                "Bowl Commanding Water Elementals"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:115": {
+      "sections": [
+        {
+          "page": 36,
+          "text": "Efreet Bottle: The Efreet will serve only the finder of the bottle, and he will\nserve but for a thousand and one days.",
+          "title": "Efreet Bottle"
+        },
+        {
+          "page": 26,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "34-35",
+                "Efreet Bottle*"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:116": {
+      "sections": [
+        {
+          "page": 36,
+          "text": "Displacer Cloak: This device warps light waves to make the wearer appear to be\nup to 1\" away from where he is actually standing. It makes it 10% harder to hit\nits wearer, whether by smiting or Wand (add +2 to defense and saving throws).",
+          "title": "Displacer Cloak"
+        },
+        {
+          "page": 26,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "36-38",
+                "Displacer Cloak*"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:117": {
+      "sections": [
+        {
+          "page": 37,
+          "text": "Elven Cloak and Boots: Wearing the Cloak makes a person next to invisible, while\nthe Boots allow for totally silent movement.",
+          "title": "Elven Cloak and Boots"
+        },
+        {
+          "page": 26,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "39-47",
+                "Elven Cloak and Boots*"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:118": {
+      "sections": [
+        {
+          "page": 37,
+          "text": "Boots of Speed: Allow the wearer to travel at the speed of a Light Horse for up\nto one full day, but he must then rest one day.",
+          "title": "Boots of Speed"
+        },
+        {
+          "page": 26,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "48-52",
+                "Boots of Speed*"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:119": {
+      "sections": [
+        {
+          "page": 37,
+          "text": "Boots of Levitation: Work as a Levitation spell but with no time limit as to duration of effect.",
+          "title": "Boots of Levitation"
+        },
+        {
+          "page": 26,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "53-57",
+                "Boots of Levitation*"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:120": {
+      "sections": [
+        {
+          "page": 37,
+          "text": "Boots of Traveling and Leaping: These boots increase the endurance of the wearer, making him tireless as far as walking is concerned. Thus speed is increased outdoors by 1 hex/day when walking. Below they allow leaps of up to 1\" vertically\nand 3\" horizontally.",
+          "title": "Boots of Traveling and Leaping"
+        },
+        {
+          "page": 26,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "58-62",
+                "Boots of Traveling and Leaping*"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:121": {
+      "sections": [
+        {
+          "page": 37,
+          "text": "Broom of Flying: This device allows the owner to fly at Dragon speed (24\"/turn).\nThe user must know the \"Word of Command\" to make it function. The Broom\nof Flying will come up to 24\" when its owner summons it with the command\nword. It will carry two persons but its speed is reduced by one-quarter.",
+          "title": "Broom of Flying"
+        },
+        {
+          "page": 26,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "63-67",
+                "Broom of Flying"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:122": {
+      "sections": [
+        {
+          "page": 37,
+          "text": "Helm of Reading Magic and Languages: Wearing this helm allows the person to\nread any language or magical writing. It does not protect in the same way as\nMagic Armor, so if it is worn in combat any hit upon its wearer should be given a\n10% of striking the helm and smashing it.",
+          "title": "Helm of Reading Magic and Languages"
+        },
+        {
+          "page": 26,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "68-72",
+                "Helm of Reading -Magic and Languages*"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:123": {
+      "sections": [
+        {
+          "page": 37,
+          "text": "Helm of Telepathy: This allows the wearer to read the thoughts of any creature\nwithin 9\". If his Intelligence rating is greater than that of human or humanoid\ncreatures within the range of the helm the wearer may attempt to control their\nmind with suggestions implanted telepathically. Such suggestions will have a +2\neffect in their likelihood of being carried out (see Vol. Ill for random actions of\nmonsters). For characters in the game roll percentile dice adding 10% to the\nhelm's wearer, and if the character fails to beat this score he will follow the suggestion. (The referee must use judgement here, for a suggestion to kill oneself\nwould not be likely to be carried out in any event.) Treat as non-protective helm\nif worn into melee.",
+          "title": "Helm of Telepathy"
+        },
+        {
+          "page": 26,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "73-75",
+                "Helm of Telepathy*"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:124": {
+      "sections": [
+        {
+          "page": 37,
+          "text": "Helm of Teleportation: The Magic-User employing this helm must have a Teleportation spell in order to take advantage of this device. Having but one such\nspell the Magic-User can Teleport himself endlessly about the universe, but if he\nteleports some other person or object the helm does not function and the spell\nproper is used. Thus the helm is good only to transport the Magic-User himself.\nTreat as a non-protective helm if worn into combat.",
+          "title": "Helm of Teleportation"
+        },
+        {
+          "page": 26,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "76",
+                "Helm of Teleportation"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:125": {
+      "sections": [
+        {
+          "page": 37,
+          "text": "Helm of Chaos (Law): The wearer of such a helm reverses alignment (or becomes\nChaotic or Lawful if formerly Neutral). It can only be removed with the application of a spell to Dispell Magic; of course the person wearing it will make every\neffort to avoid removal of the helm!",
+          "title": "Helm of Chaos (Law)"
+        },
+        {
+          "page": 26,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "77-87",
+                "Helm of Chaos (Law)*"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:126": {
+      "sections": [
+        {
+          "page": 37,
+          "text": "Flying Carpet: This device carries up to 3 persons at a speed of 18\"/turn, while\none occupant will allow it to move at 30\"/turn. It otherwise behaves in all respects like a Broom of Flying.",
+          "title": "Flying Carpet"
+        },
+        {
+          "page": 26,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "88",
+                "Flying Carpet*"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:127": {
+      "sections": [
+        {
+          "page": 37,
+          "text": "Drums of Panic: The beating of these kettle drums will cause men and fantastic\ncreatures who fail to make their morale throw to flee in rout (for morale throw\nuse saving throw vs. magic). Animals with fewer than 5 Hit Dice will automatically flee, as will those non-carnivorous animals with more than that number. They\nmay be struck while moving provided they are mounted upon some form of carriage or steed. They will not effect the area immediately around them (1\" radius).",
+          "title": "Drums of Panic"
+        },
+        {
+          "page": 26,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "89",
+                "Drums of Panic, 24\" Range*"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:128": {
+      "sections": [
+        {
+          "page": 38,
+          "text": "Horn of Blasting: A horn whose sounding has the effect of a double bombard (see\nVol. Ill and CHAINMAIL) on non-living materials such as walls, gates, etc. Creatures which are in its path will sustain two dice of damage and deafened for one\nturn if not killed. The path of sound is a cone radiating 10\" from the horn and\nending in a 2\" base.",
+          "title": "Horn of Blasting"
+        },
+        {
+          "page": 26,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "90",
+                "Horn of Blasting, 10\" Range*"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:129": {
+      "sections": [
+        {
+          "page": 38,
+          "text": "Gauntlets of Ogre Power: These gauntlets give the wearer the ability to strike as\nan Ogre and generally give his hands and arms the strength of an ogre. They do\nnot necessarily increase hit probability however.",
+          "title": "Gauntlets of Ogre Power"
+        },
+        {
+          "page": 26,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "91-97",
+                "Gauntlets of Ogre Power*"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:130": {
+      "sections": [
+        {
+          "page": 38,
+          "text": "Girdle of Giant Strength: Wearing this device bestows the strength and hit probability (if greater than the wearer's own) of Hill Giant.",
+          "title": "Girdle of Giant Strength"
+        },
+        {
+          "page": 26,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "98-99",
+                "Girdle of Giant Strength*"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:131": {
+      "sections": [
+        {
+          "page": 38,
+          "text": "Mirror of Life Trapping: A mirror of about the size of a buckler, which traps the\nlife-force of any human (including Elves, Dwarves and Gnomes) who looks into it.\nThe person so trapped then remains within the mirror until released by being\ncalled forth by the Magic-User possessing the mirror or by breaking of the mirror\n(which releases all trapped therein). The corporeal body of trapped persons disappears/appears upon trapping/release. Undead can be trapped. Trapped persons\nare held in separate areas of the mirror. They can be conversed with without releasing them. Undead are powerless within the mirror. A Mirror of Life Trapping\nwill hold up to 20 lives. If it is openly displayed there is a 90% chance an unsuspecting creature will look full within it and be trapped. There is only a 10%\nchance a knowing person will be unable to avoid looking into it. The Magic-User\ncannot do anything else while operating the mirror, but the mirror can be set up\nto operate untended, such as on a wall. Range is about 1\".",
+          "title": "Mirror of Life Trapping"
+        },
+        {
+          "page": 26,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "00",
+                "Mirror of Life Trapping *Usable by all classes"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    },
+    "published-magic:bag:odd": {
+      "sections": [
+        {
+          "page": 36,
+          "text": "Bag of Holding: A sack-sized magical bag which will contain 10,000 Gold Pieces\nas if they were only 300. Objects up to 10' length and 5' width and 3' height may\nbe stuffed into the bag, but the weight equivalent, regardless of the weight of the\nobject, then becomes 600.",
+          "title": "Bag of Holding"
+        },
+        {
+          "page": 25,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "25-29",
+                "Bag of Holding*"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC"
+        }
+      ],
+      "incomplete": false,
+      "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+      "edition": "OD&D",
+      "printing": "1974"
+    }
+  }
+}

@@ -1,0 +1,2061 @@
+{
+  "bookId": "adnd2-spells-netheril",
+  "entries": {
+    "published-spell:adnd2-spells-netheril:karsussavatar-10-0-44175": {
+      "sections": [
+        {
+          "page": 10,
+          "text": "Karsus's Avatar (Invocation/Evocation, Enchantment/Charm, Alteration)\n\nLevel: 12 Field: Mentalism\n\nRange: Unlimited Components: V, S, M Duration: Unlimited Casting Time: 6 hours Area of Effect: One god Saving Throw: Special\n\nKarsus spent well over a decade researching this spell. It was so complex that he had to use a stone-filled gizzard of a gold dragon and part of the epidermis of the pituitary gland of the tarrasque just to enchant one of the material components of the spell.\n\nThis spell allowed the caster to become a god of his choosing, replacing a current god with himself the moment the spell was completed. Whether the gods received a saving throw, were aware of its casting, and other factors were unknown.\n\nThe notes regarding the spell’s essence were nowhere to be found. It’s believed Mystra, the reincarnated form of Mystryl, snatched the spell information from the ruins of Karsus’s enclave and sent it on an eternal journey to the ends of the universe."
+        }
+      ],
+      "incomplete": false,
+      "book": "Netheril: Encyclopedia Arcana",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-netheril:lefebersweavemythal-10-1-19239": {
+      "sections": [
+        {
+          "page": 10,
+          "text": "Lefeber's Weave Mythal\n\n(Invocation/Evocation) Level: 10 Field: Inventive/Mentalism Components: V, M Range: Touch"
+        },
+        {
+          "page": 10,
+          "table": {
+            "rows": [
+              [
+                "sphere/lvl",
+                ""
+              ]
+            ],
+            "headers": [
+              "Duration: Permanent Area of Effect: 300’ radius",
+              "Casting Time: 3 days Saving Throw: None"
+            ]
+          }
+        },
+        {
+          "page": 10,
+          "text": "This spell created a spherical force of magic\n\nthat required an activation of some sort to\n\nallow entry. All living creatures, undead creatures, animated objects, and the\n\nlike unfamiliar with the activation\n\nkey were unable to penetrate the\n\nperimeter of the spell.\n\nLefeber included a number of activation formulae for his new Mythal, and the archwizards who\n\nadopted this protection used some of his ideas or created their own The method used to penetrate a\n\nmythal included: somatic movement, word, or phrase activator; proper align-ment or motivation; riding a specific kind\n\nof mount; humming a few bars of a song; or an item with a magical imprint of some sort.\n\nWhen creating a mythal, the size of the spherical pro-tection was based on the level of the spellcaster—this was the maximum size of the sphere. The size, however, could be smaller if the arcanist desired. Once cast, the arcanist lost one level of experience, but was able to attach one additional spell or effect for every five levels of the caster (rounded down) to the mythal sphere. For instance, a lightning bolt could be attached to the mythal to attack anyone who neglected to use the activation key to gain entry, and this lightning bolt would strike as many targets as the arcanist had levels when the mythal was created."
+        }
+      ],
+      "incomplete": false,
+      "book": "Netheril: Encyclopedia Arcana",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-netheril:mavinscreatevolcano-10-1-62655": {
+      "sections": [
+        {
+          "page": 10,
+          "text": "Mavin's Create Volcano\n\n(Conjuration/Summoning) Level: 10 Field: Inventive Range: One mile/level Components: V, M Duration: One year Casting Time: 1 day Area of Effect: Special Saving Throw: None"
+        },
+        {
+          "page": 11,
+          "text": "This spell was never cast in Netheril, but every arcanist that looked at its formula was convinced that it would do as promised: create a volcano. Numerous ideas were brought forward to rid Netheril of the threat of orcs, goblins, and other undesirable crea-tures, but the threat to other ground-dwelling creatures (includ-ing the dwarves, elves, and other groundling cities) was too great.\n\nAccording to spell notes, the casting of the spell would pro-duce a minor earthquake in the effect’s area. Within a week, ash and steam would be seen pouring through the earth. Within a month, a complete, erupting volcano would be present.\n\nThe material components for this spell included a mantle of sewn diamonds that acted as double-strength ring of fire resti-tance, a helm of brilliance, and a mythallar, which was placed at the site of the volcano."
+        }
+      ],
+      "incomplete": false,
+      "book": "Netheril: Encyclopedia Arcana",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-netheril:mavinsearthfast-11-0-20073": {
+      "sections": [
+        {
+          "page": 11,
+          "text": "Mavin's Earthfast\n\n(Alteration) Level: 10 Field: Variation/Inventive Range: one mile/level Components: V, M Duration: one year/level Casting Time: 9 Area of Effect: 1 mile/level Saving Throw: None\n\nThis spell was initially created to allow further mining of areas that were too dangerous to work otherwise. By casting the earth-fast spell, large areas of underground tunnels became impervious to cave-ins and other similar catastrophes, the magic supporting the ceiling so that additional mining could continue.\n\nThe spell was also used for other purposes, since it also dras-tically halted the weathering of city streets and buildings. Many cities sought out archwizards who would cast the earthfast spell to preserve important areas of their community.\n\nThe material components for this spell were a stone of con-trolling earth elementals, six chardalyns (each of which was imbued with a transmute mud to rock spell), and an earth ele-mental. All of the components were consumed during casting."
+        }
+      ],
+      "incomplete": false,
+      "book": "Netheril: Encyclopedia Arcana",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-netheril:mavinsworldweave-11-0-44409": {
+      "sections": [
+        {
+          "page": 11,
+          "text": "Mavin's Worldweave\n\n(Conjuration/Summoning, Necromancy, Alteration) Level: 11 Field: Inventive Range: Sight Components: V, M Duration: Permanent Casting Time: 10 Area of Effect: one mile/lvl Saving Throw: None\n\nThe worldweave allowed an archwizard to change the weather patterns of a large parcel of land until dispelled. Throughout Netheril’s existence, this spell was used hundreds of times to stay the effects of the polar ice in its northern borders. This gave Netheril’s land a temperate climate instead of one more suited for its placement on the globe—a subarctic clime.\n\nWith cast, the archwizard was able to change the climate of an area by one grade—either up or down. Refer to the table below to determine the grade changes possible. It was possible to change the climate more than one step, but multiple layers of Mavin’s worldweave were required."
+        },
+        {
+          "page": 11,
+          "table": {
+            "rows": [
+              [
+                "Arctic",
+                "4",
+                "3",
+                "2"
+              ],
+              [
+                "Subarctic",
+                "3",
+                "2",
+                "1"
+              ],
+              [
+                "Temperate",
+                "2",
+                "1",
+                "—"
+              ],
+              [
+                "Subtropic",
+                "1",
+                "—",
+                "1"
+              ]
+            ],
+            "headers": [
+              "",
+              "Tropic",
+              "",
+              "Subtropic Temperate Subarctic"
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Netheril: Encyclopedia Arcana",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-netheril:proctivsbreachcrystalsphere-11-1-3249": {
+      "sections": [
+        {
+          "page": 11,
+          "text": "Proctiv's Breach Crystal Sphere\n\n(Alteration) Level: 11 Field: Variation Range: Touch Components: V, M Duration: Permanent Casting Time: 1 turn Area of Effect: One sphere Saving Throw: None\n\nThis spell allowed the caster to permanently close a crystal sphere to all traffic (if the reverse of the spell was used), though teleport spells would function. Casting the spell in its normal form superseded any previous seal cast on it, and traffic through the sphere was once again possible. (Any sphere sealed by this spell before the fall of Netheril was closed and cannot be entered except through the use of teleport spells).\n\nThe sealing of a sphere prevented spelljamming vessels from entering its space. Only through planar travel, teleportation magic, or other mystical means could one gain entry to a crystal sphere sealed by this spell.\n\nThe material component for this spell was a 100-ton spelljam-ming vessel that contained a major helm, which was consumed at the utterance of the spell."
+        }
+      ],
+      "incomplete": false,
+      "book": "Netheril: Encyclopedia Arcana",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-netheril:proctivsmovemountain-11-1-28953": {
+      "sections": [
+        {
+          "page": 11,
+          "text": "Proctiv's Move Mountain\n\n(Alteration) Level: 10 Field: Variation Range: Sight Components: V, M Duration: Permanent Casting Time: 2 hours Area of Effect: Mountain Saving Throw: None\n\nThis spell was vital in the construction of enclaves. Without this spell, there was no simple way for severed mountains to be turned over and set afloat above the landscape.\n\nWhen this spell was cast, the archwizard simply viewed the mountain he wanted to affect and the mountain was severed from the earth, leaving a flat mesa behind. The mountain was then\n\nturned over so the flat side was up, and the move mountain spell allowed this new structure to levitate. Once this was accom-plished, the archwizard could begin constructing a city upon its smooth surface.\n\nThe material components for this spell were a mythallar (which needed to be placed in the new city within two weeks), a magical device that allowed flying or levitation, and a crystal ball."
+        }
+      ],
+      "incomplete": false,
+      "book": "Netheril: Encyclopedia Arcana",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-netheril:tolodineskillingwind-11-1-53313": {
+      "sections": [
+        {
+          "page": 11,
+          "text": "Tolodine's Killing Wind\n\n(Conjuration/Summoning) Level: 10 Field: Inventive Range: 100 yd/lvl Components: V Duration: 1 hr/lvl Casting Time: 1 round Area of Effect: 100 yd/lvl Saving Throw: Special\n\nTolodine’s killing wind was designed to kill large numbers of creatures, and it worked well. When cast, billowing vapors moved away from the caster at an incredible rate of speed, overtaking anything within the area of effect unless magical means were used to escape.\n\n1 Creatures caught within the cloud were entitled to a single sav- —\n\ning throw versus spells to resist being killed by the spell."
+        },
+        {
+          "page": 11,
+          "table": {
+            "rows": [
+              [
+                "1",
+                "Creatures made a saving throw with a modifier based on the cast-"
+              ],
+              [
+                "2",
+                "er’s sacrifice."
+              ]
+            ]
+          }
+        },
+        {
+          "page": 12,
+          "text": "The casting of this spell automatically drained two life-levels from the caster (though for purposes of area of effect, range, and duration, the caster’s original level was used). In addition, the caster could opt to sacrifice more life energy, imposing a -1 penalty to all saving throws for every two levels so sacrificed (up to a maximum of -10). The one side effect to this, however, was that there was a 5% chance per level drained voluntarily that the caster’s essence would be pulled into the Negative Energy plane forever.\n\nIf pulled into the Negative Material Plane, one of two things occurred. If the caster was alive, the essence was consumed and the caster killed. The spellcaster was lost forever and couldn’t be resurrected or brought back to life in any way. If the spellcaster was undead, the essence continued to exist but it was trapped in the Negative Material Plane."
+        }
+      ],
+      "incomplete": false,
+      "book": "Netheril: Encyclopedia Arcana",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-netheril:valdicksspheresail-12-0-20802": {
+      "sections": [
+        {
+          "page": 12,
+          "text": "Valdick's Spheresail\n\n(Conjuration/Summoning) Level: 10 Field: Inventive Range: Touch Components: V Duration: Permanent Casting Time: 9 Area of Effect: One watercraft Saving Throw: None"
+        },
+        {
+          "page": 12,
+          "text": "The archwizard Valdick loved to travel—not through the planes, but through the Prime Material plane. Travel between crystal spheres was his favorite, but he didn’t like the amount of time required to traverse these long distances, therefore he created the spheresail spell.\n\nUnlike spelljamming helms, which converted magical energy into motive force, the spheresail gained its power from one of two sources, depending upon where it was being used.\n\nWithin a crystal sphere, the spell dipped directly into the magical forces of the goddess Mystryl and converted this raw power into motion, giving the spelljamming craft great spell (a maximum Movement Rate of 20 near planets or double-spelljamming speed in the intervening space between celestial bodies). This allowed the user to go from one planet to another quickly or from one city to another at lightning speed.\n\nOutside a crystal sphere, the spheresail spell focused on the grav-itational energies of the destination sphere, pulling itself along these lines, gaining speed. By using this spell, a spelljamming vessel could traverse the distance in half the time ordinary spelljamming crafts were able to move.\n\nCast upon a vessel designed specifically for spelljamming or on any watercraft, the spell was permanent until dispelled by an arcan-ist of equal or greater level. The effects of the spheresail could be turned off and activated at will as many times daily as needed."
+        }
+      ],
+      "incomplete": false,
+      "book": "Netheril: Encyclopedia Arcana",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-netheril:detectliving-13-0-16876": {
+      "sections": [
+        {
+          "page": 13,
+          "text": "Detect Living\n\n(Divination, Necromancy)"
+        },
+        {
+          "page": 13,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Jergal"
+              ],
+              [
+                "Range:",
+                "0"
+              ],
+              [
+                "Components:",
+                "V, S"
+              ],
+              [
+                "Duration:",
+                "1 round/level"
+              ],
+              [
+                "Casting Time:",
+                "1 round"
+              ],
+              [
+                "Area of Effect:",
+                "60-foot-radius sphere, centered on caster"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 13,
+          "text": "Saving Throw: None\n\nThis spell discovered emanations of life, making all living things within the area of effect glow with an easily discernible aura vis-ible only to the caster. Intelligence was the main quality upon which the spell focused, because more intelligent creatures glowed more brightly. This spell could detect life that was invisi-ble, concealed, disguised (even trapped within solid objects or magical forms), or astral or ethereal, but didn’t reveal the state of the life. This spell gave no hint of the nature, thoughts, or incli-nation (for example, hostile or friendly) of the life detected.\n\nThe spell didn’t allow direct mental contact, and did not detect beings magically shielded from divination-type magic (such as those using an amulet of proof against detection and location), psionically shielded creatures, or the wills of scryers who were not present (such as arcanists using wizard eyes or crystal balls). Beings hidden in an extradimensional space were consid-ered to not be present.\n\nThis spell was developed by the Scriveners of Doom who understood that mortals often fled from eternal rest, too blinded by fear and ignorance to realize that a priest was trying to help them. The spell also served as a defense against living adversaries who might try to ambush spellcasters before their appointed times."
+        }
+      ],
+      "incomplete": false,
+      "book": "Netheril: Encyclopedia Arcana",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-netheril:precipitation-13-0-54028": {
+      "sections": [
+        {
+          "page": 13,
+          "text": "Precipitation\n\n(Alteration)"
+        },
+        {
+          "page": 13,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Elemental Water"
+              ],
+              [
+                "Range:",
+                "10 yards/level"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 13,
+          "text": "Components: V, S, M Duration: 1 round Casting Time: 4 Area of Effect: 30-foot-diameter cylinder up to 60 feet high Saving Throw: None\n\nThis spell precipitated a light rain out of the air, drizzling on everything in the area of effect. Small flames (candles) were extinguished. Small fires (torches and campfires) guttered and"
+        },
+        {
+          "page": 13,
+          "text": "smoked for a round after the drizzling stopped. Bonfires and most magical fires were unaffected. Large magical fire effects (fireball, wall of fire, flame strike) cast into the area during the rain were reduced in the damage they inflicted by 2 points per die and cre-ated a warm fog that obscured vision in an area 60 feet in diame-ter. This lasted 1d4+1 rounds, half that in a breeze, and but one round in a strong wind.\n\nThe precipitation spell had doubled effect in humid climates, caused only slight dampness in arid climates, produced light sleet at temperatures near freezing, and created snow if the tempera-ture was below freezing.\n\nThe material component for this spell was the priest’s holy symbol."
+        }
+      ],
+      "incomplete": false,
+      "book": "Netheril: Encyclopedia Arcana",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-netheril:amaunatorsuncertainty-13-1-21196": {
+      "sections": [
+        {
+          "page": 13,
+          "text": "Amaunator's Uncertainty\n\n(Enchantment/Charm)"
+        },
+        {
+          "page": 13,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Amaunator"
+              ],
+              [
+                "Range:",
+                "30 yards"
+              ],
+              [
+                "Components:",
+                "V, M"
+              ],
+              [
+                "Duration:",
+                "1 round/level"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 13,
+          "text": "Casting Time: 1 Area of Effect: 40-foot sphere Saving Throw: Neg.\n\nCreatures affected by this spell paused in uncertainty before exe-cuting their intended actions. In a combat situation, this equated to an Initiative penalty equal to one-third the spellcaster’s level (rounded down). This reaction penalty began the round after the spell was cast. In a noncombative situation, the victim paused one-third of a round (about 20 seconds) per level of the caster before executing an action.\n\nThe spell affected 2d4 plus one-half the caster’s level in Hit Dice or levels of creatures within the area of effect. All possible victims were allowed a saving throw vs. spell to completely negate the effects. If affected victims left the area of effect, they still suffered the spell’s effects until the spell expired.\n\nThe material component of the spell was a fragment of a tur-tle’s shell."
+        }
+      ],
+      "incomplete": false,
+      "book": "Netheril: Encyclopedia Arcana",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-netheril:determinefinalrest-13-1-49540": {
+      "sections": [
+        {
+          "page": 13,
+          "text": "Determine Final Rest\n\n(Divination)"
+        },
+        {
+          "page": 13,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Jergal"
+              ],
+              [
+                "Range:",
+                "10 yards"
+              ],
+              [
+                "Components:",
+                "V, S"
+              ],
+              [
+                "Duration:",
+                "1turn"
+              ],
+              [
+                "Casting Time:",
+                "1 round"
+              ],
+              [
+                "Area of Effect:",
+                "1 creature"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 13,
+          "text": "Saving Throw: Neg.\n\nThis spell was similar to know alignment in that it enabled the priest to read the aura of a creature. However, this particular strain of magic was used to quickly determine the Outer Plane and its level to which the examined individual should be con-signed after death. Note that those spells and objects that pre-vented a know alignment spell from functioning also inhibited a determine final rest spell from functioning."
+        }
+      ],
+      "incomplete": false,
+      "book": "Netheril: Encyclopedia Arcana",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-netheril:favorofthegoddess-14-0-3293": {
+      "sections": [
+        {
+          "page": 14,
+          "text": "Favor of the Goddess\n\n(Alteration, Invocation/Evocation)"
+        },
+        {
+          "page": 14,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Jannath"
+              ],
+              [
+                "Range:",
+                "Touch"
+              ],
+              [
+                "Components:",
+                "V, S"
+              ],
+              [
+                "Duration:",
+                "Permanent"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 14,
+          "text": "Casting Time: 5 Area of Effect: Two plants, vegetables, or pieces of fruit/level Saving Throw: None\n\nThis spell conferred instant fertility to plants or doubled the yield of already-mature, growing plants. For example, picked fruits in a basket swelled to twice their former size when this spell was cast on them. Tainted, diseased, spoiled, or poisoned plants were rendered wholesome by this spell, but plants naturally harmful to humans were not made safe. Affected plants seemed to glow with life and goodness, and their dramatic increase in volume could break open containers if the chosen produce had strength enough. For instance, cucumbers would burst open a crate or barrel, but tomatoes would explode before such containers gave way. This spell could only affect a plant, vegetable, or piece of fruit once. Further castings were ineffective."
+        }
+      ],
+      "incomplete": false,
+      "book": "Netheril: Encyclopedia Arcana",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-netheril:handfang-14-0-30389": {
+      "sections": [
+        {
+          "page": 14,
+          "text": "H a n d f a n g\n\n(Alteration, Necromancy)"
+        },
+        {
+          "page": 14,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Moander"
+              ],
+              [
+                "Range:",
+                "0"
+              ],
+              [
+                "Components:",
+                "V, S"
+              ],
+              [
+                "Duration:",
+                "1 round/level"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 14,
+          "text": "Casting Time: 5 Area of Effect: The caster’s palm Saving Throw: Special\n\nThis spell created a fanged, biting mouth in the palm of the cast-er’s hand. It could readily be concealed by curling the hand into a fist or by placing the palm of the hand against something. Its bite was under the control of the caster; it didn’t automatically snap at anything it touched. The caster could only deliver the hand’s attack by slapping his palm against a target, requiring a success-ful normal attack roll; it could bite once per round.\n\nThe bite of a handfang inflicted 1 point of damage and forced the victim to make two saving throws, one vs. paralyzation and the next vs. spell. If the saving throw vs. paralyzation failed, the victim was paralyzed for 1d3 rounds; if it succeeded, this effect was negated. If the saving throw vs. spell failed, the mouths sali-va corroded the victim, inflicting 3d4 points of additional damage. If this saving throw succeeded, this damage was reduced to 1d6 points.\n\nThese twin saving throws were made against every bite of a handfang; saving successfully against one attack didn’t mean that the victim was immune to these effects. Paralyzed victims who were not actively protected by compatriots or somehow moved beyond the reach of the spell’s caster were automatically suc-cessfully attacked by the handfang on subsequent rounds while they were paralyzed if the spellcaster targeted them."
+        }
+      ],
+      "incomplete": false,
+      "book": "Netheril: Encyclopedia Arcana",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-netheril:tychestouch-14-1-3173": {
+      "sections": [
+        {
+          "page": 14,
+          "text": "Tyche's Touch\n\n(Abjuration)"
+        },
+        {
+          "page": 14,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Tyche"
+              ],
+              [
+                "Range:",
+                "Touch"
+              ],
+              [
+                "Components:",
+                "V, S"
+              ],
+              [
+                "Duration:",
+                "Special"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 14,
+          "text": "Casting Time: 5 Area of Effect: One living creature Saving Throw: None\n\nThis spell conferred a protection or a curse upon a single living recipient creature that couldn’t be ended by dispel magic or other magical effects. It lasted until the death of the recipient creature or until its power was exhausted by use. The positive and negative forms of the Tyche’s touch spell automatically can-celed each other out if cast on the same creature, regardless of how many saving throws the first spell to be cast had affected.\n\nA priest of Tyche had to physically touch the spell recipient with a bare hand to cast this spell, requiring a successful attack roll if the recipient was in battle or unwilling. Tyche’s touch con-ferred a set of bonuses or penalties upon the saving throws of the recipient it affected; whether the spell’s target was given bonuses or penalties was determined by the casting priest.\n\nThe first saving throw made by the recipient after the spell was successfully cast was made at a +4 bonus or -4 penalty, even if it took place later in the same round as the spell took effect. The second saving throw after the spell took effect was at a +3 bonus or -3 penalty, the next at a +2 bonus or -2 penalty, and the fol-lowing one at a +1 bonus or -1 penalty. After the four affected saving throws occurred, the magic was exhausted.\n\nOnly one Tyche’s touch could be in effect upon a victim at any one time. Additional castings of the same type of Tyche’s touch had no effect while one Tyche’s touch was still in effect. Castings of the opposite forms on the same being canceled each other out, as mentioned above. In addition, Tyche didn’t allow her touch to be imposed upon to the same creature more than once in any day unless there were exceptional circumstances affecting members of her own faith. Any attempt to cast Tyche’s touch more than once a day on a nonworshipper of Tyche automatically failed; multiple castings of Tyche’s touch on her own faithful are allowed only at the DM’s discretion.\n\nThe material component of this spell was the priest’s holy sym-bol."
+        }
+      ],
+      "incomplete": false,
+      "book": "Netheril: Encyclopedia Arcana",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-netheril:windlash-14-1-53573": {
+      "sections": [
+        {
+          "page": 14,
+          "text": "Wind Lash\n\n(Alteration, Evocation)"
+        },
+        {
+          "page": 14,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Kozah"
+              ],
+              [
+                "Range:",
+                "5 yards/level"
+              ],
+              [
+                "Components:",
+                "V, S"
+              ],
+              [
+                "Duration:",
+                "1 round/level"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 14,
+          "text": "Casting Time: 5 Area of Effect: One being\n\nSaving Throw: ½\n\nThis spell created an invisible, weightless whip of hard-edged air extending from a limb of the caster. With this construct, the cast-er could strike with his normal THAC0 at one chosen opponent, dealing 2 points of damage per level per successful attack. In any round in which the wind lash successfully struck, all target spell-casting that had a casting time of more than 1 was ruined, and the"
+        },
+        {
+          "page": 15,
+          "text": "target had to make a successful saving throw vs. paralyzation or be hurled to the ground, taking an additional 1 point of damage and forcing all fragile items carried to make a saving throw vs. fall.\n\nThe caster could switch targets at will, but switching targets consumed a round, during which time no one could be attacked by the wind lash. The nature of the wind lash was such that only the chosen target was struck. Other beings were aware of the spell because it emitted snarling wind noises and sometimes blew away small, light objects such as cap-feathers and parchments that were not securely gripped (but they suffered no damage). If the spellcaster cast another spell while this spell was still in effect, the wind lash dissipated immediately. A wind lash- wield-er could employ magical items simultaneously with a lash if they could be wielded with one hand."
+        }
+      ],
+      "incomplete": false,
+      "book": "Netheril: Encyclopedia Arcana",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-netheril:armorofdarkness-15-0-22410": {
+      "sections": [
+        {
+          "page": 15,
+          "text": "Armor of Darkness\n\n(Alteration)"
+        },
+        {
+          "page": 15,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Shar"
+              ],
+              [
+                "Range:",
+                "Touch"
+              ],
+              [
+                "Components:",
+                "V, S"
+              ],
+              [
+                "Duration:",
+                "1 round/level"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 15,
+          "text": "Casting Time: 6 Area of Effect: The caster or 1 touched creature Saving Throw: None\n\nThis spell created a flickering, impressive-seeming shroud of magical darkness around the caster or a single touched recipient creature. The aura could, if the caster desired, conceal the wear-er’s features. In any case, it improved the wearer’s Armor Class by 1 point for every four experience levels of the caster (rounded down). It also lessened all nonmagical damage suffered by the wearer by 1d4 points per round. (This reduction changed to 2d4 points if the caster was of 12th level or greater.)\n\nThe wearer of armor of darkness could see through the armor as if it did not exist and was also afforded 60-foot-range infravi-sion by the spell. All beings within armor of darkness were immune to hypnotic magic and other effects that depended on vision and received a +2 bonus on saving throws vs. enchant-ment/charm school spells, charm sphere spells, and psionics of similar effect. Undead creatures wearing armor of darkness were immune to turning and dispelling attempts caused by things that they must see—the blow of a mace of disruption, for instance, would still destroy one if it failed its saving throw vs. the disrup-tive effect."
+        }
+      ],
+      "incomplete": false,
+      "book": "Netheril: Encyclopedia Arcana",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-netheril:cloudburst-15-0-56850": {
+      "sections": [
+        {
+          "page": 15,
+          "text": "Cloudburst\n\n(Invocation/Evocation)"
+        },
+        {
+          "page": 15,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Elemental Water"
+              ],
+              [
+                "Range:",
+                "10 yards/level"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 15,
+          "text": "Components: Y S, M Duration: 1 round Casting Time: 6 Area of Effect: 30-foot-diameter cylinder up to 60 feet high Saving Throw: None\n\nThis spell precipitated a rush of water out of the air, instantly drenching everything in the area of effect. Normal fires were extinguished. Permanent magical fires went out, but reignited in"
+        },
+        {
+          "page": 15,
+          "text": "1d2 rounds. (Weapons relit in one round.) Fire-based spells of 1st or 2nd level were negated immediately.\n\nFire-based spells of 3rd level or higher were also negated, but created a steam cloud with a 120-foot diameter. Those within the steam cloud were scalded for 1d3 points of damage per round. Cold-based creatures suffered double this damage. The steam cloud lasted 1d4+1 rounds, half that in a breeze, and but one round in a strong wind.\n\nThe cloudburst spell had doubled effect in humid climates, caused a heavy dampness in arid climates, produced slush and sleet at temperatures near freezing, and created up to 10 inches\n\nof snow if the temperature was below freezing.\n\nThe material component for this spell was the priest’s holy symbol."
+        }
+      ],
+      "incomplete": false,
+      "book": "Netheril: Encyclopedia Arcana",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-netheril:moonblade-15-1-20538": {
+      "sections": [
+        {
+          "page": 15,
+          "text": "Moon Blade\n\n(Alteration, Evocation)"
+        },
+        {
+          "page": 15,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Selûne"
+              ],
+              [
+                "Range:",
+                "0"
+              ],
+              [
+                "Components:",
+                "V, S"
+              ],
+              [
+                "Duration:",
+                "1 round/level"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 15,
+          "text": "Casting Time: 6 Area of Effect: One swordlike magical construct Saving Throw: None\n\nThis spell brought into being a silent, weightless swordlike con-struct made of moonlight that extended four feet straight out from the caster’s hand. It couldn’t be dropped, transferred to the grasp of another being, or broken. To strike, it had to be wielded as a weapon. The caster’s normal THAC0 applied, but a moon blade was considered a +4 magical weapon for the purpose of what kinds of beings it was able to hit. Its strike drained vitality or life force, causing no visible wounds, but inflicting 1d12+4 points of damage. Undead were visibly wounded by a moon blade; their substance boiled away from its touch, and they suf-fered 2d12+4 points of damage per blow.\n\nA successful moon blade strike temporarily scrambled magic. On the round after being hit, victims couldn’t cast spells or call on any spell-like abilities. The functioning of existing spell condi-tions was suspended for that round, and magical items wielded by the victim didn’t function for that round.\n\nA moon blade vanished if its caster was slain or cast any other spell except those that had only verbal components. This spell had no connection with the enchanted items known as moon-blades borne and made by some elves."
+        }
+      ],
+      "incomplete": false,
+      "book": "Netheril: Encyclopedia Arcana",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-netheril:phantomplow-15-1-55650": {
+      "sections": [
+        {
+          "page": 15,
+          "text": "Phantom Plow\n\n(Invocation/Evocation)"
+        },
+        {
+          "page": 15,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Jannath"
+              ],
+              [
+                "Range:",
+                "10 yards/level"
+              ],
+              [
+                "Components:",
+                "V, S"
+              ],
+              [
+                "Duration:",
+                "Permanent"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 15,
+          "text": "Casting Time: 6\n\nArea of Effect: Special Saving Throw: Special\n\nThis spell turned aside the earth in a deep furrow in a straight line as indicated by the caster that extended from next to the caster’s feet (or beneath the caster, if the caster was not touching the ground) to a distance of 20 feet per level. The furrow stopped if it"
+        },
+        {
+          "page": 16,
+          "text": "encountered consecrated ground, and it didn’t form at all if the intended path lied entirely within consecrated ground. It caused all earth bearing an active or latent dweomer that it touched to glow with a brilliant crimson faerie fire for 1d4+1 rounds.\n\nIf used as a weapon, it spilled all creatures standing on the ground in which the furrow opened into an unavoidable fall and inflicted 1d4 points of damage. A successful saving throw vs. spell resulted in their taking only half damage. Affected creatures had to make successful saving throws vs. fall for all glass or crys-tal items they wore or carried or the items broke. Creatures buried, burrowing, or in phase in the earth suffered 4d4 points of damage from the contact of a phantom plow and received no sav-ing throw to mitigate this effect. If a furrow was directed against a wall, it stopped, but it struck the wall as a ram. (Refer to Table 52: Structural Saving Throws in the DUNGEON MASTER Guide.)"
+        }
+      ],
+      "incomplete": false,
+      "book": "Netheril: Encyclopedia Arcana",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-netheril:speedrot-16-0-21517": {
+      "sections": [
+        {
+          "page": 16,
+          "text": "Speed Rot\n\n(Abjuration)"
+        },
+        {
+          "page": 16,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Moander"
+              ],
+              [
+                "Range:",
+                "Touch"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 16,
+          "text": "Components: V, S, M Duration: Instantaneous Casting Time: 6 Area of Effect: Special Saving Throw: None\n\nThis spell was the opposite of the 3rd-level priest spell slow rot. Speed rot caused fruits, vegetables, and grains to immediately\n\nripen and then rot into a putrid slime. It had no effect upon meat of any kind. Plants and plant-based creatures within the area of effect suffered 1d6 points of damage per level of the caster to a maximum of 10d6 points of damage.\n\nThe caster could affect as much as 100 cubic feet of plant mate-rial per level. Thus, even a low-level Minion of Moander could effectively ruin a farmer’s stored grain or rot all the fruit on the trees in his orchard.\n\nThe material component of this spell was a bit of mold."
+        }
+      ],
+      "incomplete": false,
+      "book": "Netheril: Encyclopedia Arcana",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-netheril:starflight-16-0-46693": {
+      "sections": [
+        {
+          "page": 16,
+          "text": "Starflight*\n\n(Alteration)"
+        },
+        {
+          "page": 16,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Mystryl"
+              ],
+              [
+                "Range:",
+                "10 yards"
+              ],
+              [
+                "Components:",
+                "V, S"
+              ],
+              [
+                "Duration:",
+                "Special"
+              ],
+              [
+                "Casting Time:",
+                "2 turns"
+              ],
+              [
+                "Area of Effect:",
+                "One to three worshipers of Mystryl"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 16,
+          "text": "Saving Throw: None\n\nThis cooperative spell required at least two Mystrylan priests casting the spell simultaneously. For every two additional Mystrylan clergy members (of any class) who participated in the ceremony, another Mystrylan worshiper could be affected, to a maximum of three worshipers. Other participating clergy had to either cast starflight or donate three spell levels of magical ener-gy to the spell. Clergy who donated energy lost three winds from memory as if they had been cast.\n\nThis spell bestows on its recipient the capability of magical flight. It empowered a worshiper of Mystryl to move vertically and horizontally at MV 24 (A), and at MV 12 (A) if ascending and MV 36 (B) if diving sharply. The spell recipient could swoop and"
+        },
+        {
+          "page": 16,
+          "text": "rise with a mere thought and could carry up to his own body weight along in flight. It lasted as long as stars were visible in the sky, normally ending with sunrise, but it sometimes terminated earlier because of a storm or heavy fog."
+        }
+      ],
+      "incomplete": false,
+      "book": "Netheril: Encyclopedia Arcana",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-netheril:stormshield-16-1-9253": {
+      "sections": [
+        {
+          "page": 16,
+          "text": "Storm Shield\n\n(Abjuration)"
+        },
+        {
+          "page": 16,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Kozah"
+              ],
+              [
+                "Range:",
+                "10 yards/level"
+              ],
+              [
+                "Components:",
+                "V, S"
+              ],
+              [
+                "Duration:",
+                "6 rounds+ 1d4 rounds"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 16,
+          "text": "Casting Time: 6 Area of Effect: Special Saving Throw: None\n\nThis spell created a floating, weightless, mobile barrier of solid air that blocked all damage from winds, lightning, normal mis-siles, and heat or cold. A storm shield attracted all electrical dis-charges within 30 feet and absorbed them so that no harm was done to nearby beings. It automatically neutralized any extreme of heat (including tire), or cold (including ice), that it came into contact with, but did so only once for each extreme. A storm shield neutralized a second encounter or round of contact with either extreme heat or cold, but as it did so, the storm shield itself dissipated, ending the spell.\n\nA storm shield was always about 6 inches thick and occupied a square, flat area of 10 square feet/level, stopping where it encountered solid obstacles. It could be fitted into a narrow pas-sage or opening, so as to seal it entirely or be made to fold in on itself if the caster so willed to make a smaller barrier that could be moved about in narrow confines without becoming stuck. The caster could move the shield by force of will at MV 12 (B) and turn or tilt it as desired, until he engaged in other spellcasting, whereupon control over the shield was lost, and it remained sta-tionary until the spell expired.\n\nA storm shield was effective from all sides, but it only deflect-ed normal missiles; a sword or other weapon could be thrust through it with no effect on either the shield or the attack."
+        }
+      ],
+      "incomplete": false,
+      "book": "Netheril: Encyclopedia Arcana",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-netheril:whipofshar-16-1-47989": {
+      "sections": [
+        {
+          "page": 16,
+          "text": "Whip of Shar (Invocation/Evocation)"
+        },
+        {
+          "page": 16,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Shar"
+              ],
+              [
+                "Range:",
+                "0"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 16,
+          "text": "Components: V, S, M Duration: 1 round/level Casting Time: 6 Area of Effect: 5-foot-long, flexible beam of force Saving Throw: Special\n\nThis spell created a flickering black beam of force 1 inch in thick-ness surrounded by a purple halo. It was wielded by the caster, whom it couldn’t harm. If the caster successfully struck with the whip in combat, the struck creature suffered 2d4 points of dam-age. Undead were affected as if by a turning attempt by a priest of three levels higher than the whip-caster.\n\nLiving creatures struck by a whip of Shar also had to make a successful saving throw vs. spell or be unable to attack on the fol-lowing round because they were writhing in pain and unable to control their actions. Writhing victims incurred no Armor Class penalties but had to make successful Dexterity ability checks to"
+        },
+        {
+          "page": 17,
+          "text": "avoid dropping all held and wielded items (one check per item). Victims struck in successive rounds were less prone to falling vic-tim to this facet of the whip’s attacks due to a numbness pro-duced from repeated exposure. Hits in successive rounds caused the second saving throw to be at a +1 bonus, the third saving throw to be at a +2 bonus, and so on. A whip of Shar had no effect on even the most fragile of nonliving objects and couldn’t be used to bind, constrict, or entangle. It was considered a magi-cal weapon for purposes of which creatures it could strike.\n\nThe material components of this spell were three sharp-edged pieces of black obsidian or glass and a long, black hair from any evil creature."
+        }
+      ],
+      "incomplete": false,
+      "book": "Netheril: Encyclopedia Arcana",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-netheril:advancedsunshine-17-1-19977": {
+      "sections": [
+        {
+          "page": 17,
+          "text": "Advanced Sunshine\n\n(Alteration)"
+        },
+        {
+          "page": 17,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Amaunator"
+              ],
+              [
+                "Range:",
+                "5 yards/level"
+              ],
+              [
+                "Components:",
+                "V, M"
+              ],
+              [
+                "Duration:",
+                "Special"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 17,
+          "text": "Casting Time: 7 Area of Effect: 15 feet/level Saving Throw: Special\n\nThis spell was a multi-use incantation that could be cast in one of three forms. Unfortunately, the casting of this spell borrowed the sunshine for the day it was cast (or the next day if cast at night) to render these effects. This spell was very unpopular among farmers and ranchers, who saw it as a miscarriage of divine intervention.\n\n• Light: Advanced sunshine could be used to borrow sunlight from later in the day (or the next day if at night) to create light now. This was useful in caverns or at night. This form of the spell was treated as a light spell lasting one turn per level of the caster, but it shortens the day’s sunshine by one minute per level.\n\n• Fireball: A piece of the sun’s energy could be converted into a fireball as though cast by an arcanist of the casting priest’s level. This lowered the temperature within a 90-mile radius by 1 degree Fahrenheit for a tenday each time it was cast. This aspect of the spell couldn’t be cast at night or during cloudy days.\n\n•  Illumination: This version of advanced sunshine could be used to borrow sunlight from later in the day (or the next day if at night) to cast continual light at double the range and effect for the caster’s level. This shortened the day’s sunshine by one hour."
+        }
+      ],
+      "incomplete": false,
+      "book": "Netheril: Encyclopedia Arcana",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-netheril:bloodmantle-17-1-59721": {
+      "sections": [
+        {
+          "page": 17,
+          "text": "Blood Mantle\n\n(Alteration, Necromancy)"
+        },
+        {
+          "page": 17,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Targus"
+              ],
+              [
+                "Range:",
+                "0"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 17,
+          "text": "Components: V, S, M Duration: 5 rounds/level Casting Time: 7 Area of Effect: The spellcaster Saving Throw: None"
+        },
+        {
+          "page": 18,
+          "text": "This spell enshrouded the casting priest in a cloak of swirling, blood-red droplets. This magical mantle seemed to shimmer and swirl, even if there was no wind present, and moved to interpose itself between any attacker and the priest. Any weapon used to strike the priest seemed to impact an iron wall as the magical droplets momentarily coagulated to form a bulwark against the imminent attack.\n\nWhile protected by a blood mantle, the spellcaster had a +3 Armor Class bonus, and a +3 bonus to saving throws against fire and cold (magical and nonmagical). A blood mantle was particu-larly conductive to electrical attacks, however, and bearers of blood mantles received a -3 penalty to their saving throws vs. lightning and electricity while protected by this spell.\n\nIn addition, the casting priest could remove the blood mantle and hurl it up to 10 feet away to form a 10-foot-square curtain of droplets. Once it reached its desired position and configuration (mentally selected by the spellcaster as the blood mantle was hurled), the curtain was immovable until the spell expired. In this form, the blood mantle acted as a wall of iron identical in effect to the barrier created by the 5th-level arcanist spell wall of iron (except that it was impervious to the attacks of rust monsters and similar corrosion attacks, much smaller in area of effect, and of limited duration).\n\nThe material components of this spell were a ruby or other red gemstone of at least 25 gp value and the priest’s holy symbol."
+        }
+      ],
+      "incomplete": false,
+      "book": "Netheril: Encyclopedia Arcana",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-netheril:bloodrage-18-0-32361": {
+      "sections": [
+        {
+          "page": 18,
+          "text": "Blood Rage\n\n(Enchantment/Charm)"
+        },
+        {
+          "page": 18,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Targus"
+              ],
+              [
+                "Range:",
+                "10 feet/level"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 18,
+          "text": "Components: V,S, M Duration: Special Casting Time: 8 Area of Effect: One creature Saving Throw: Neg.\n\nThis spell imbued a living, sentient, warm-blooded being with the battle rage and bloodlust of a berserker. Unwilling targets of a blood rage were unaffected by the spell if they made a suc-cessful saving throw vs. spell. (Willing targets could, of course, choose to automatically fail their saving throws.) Target that failed their saving throws made all attacks in a mad frenzy with no thought to tactics, personal risk, or the consequences of any action.\n\nWhile in a blood rage, beings received a +1 bonus to their attack rolls, a +3 bonus to their damage rolls, and 5 phantom hit points (which were subtracted first when damage was suf-fered). In addition, while in a blood rage, targets of the spell pos-sessed phenomenal resistance to pain and some forms of magic. They were immune to the arcanist spells charm person, friends, hypnotism, sleep, irritation, ray of enfeeblement, scare, geas, and similar incantations. They were immune to the clerical spells command, charm person or mammal, enthrall, cloak of bravery, symbol, and similar magics. They received a +4 bonus to their saving throws against the arcanist spells blindness,\n\nTasha’s uncontrollable hideous laughter, hold person, charm monster, and confusion, and the clerical spells hold person and hold animal. The emotion spell had no effect upon them unless the fear result was chosen, and in that case, if beings affected by blood rage successfully made a saving throw vs. spell, they were unaffected by emotion, but if they failed the saving throw,"
+        },
+        {
+          "page": 18,
+          "text": "the blood rage spell immediately ended. The effects of a finger of death spell, whether the saving throw was successful or not, were delayed until the blood rage ended.\n\nEntering a blood rage had numerous disadvantages as well: Beings affected by the spell had no real sense of how much damage they had received (the DM keeps track of a character’s hit points, not the player); they couldn’t make ranged weapon attacks; and they couldn’t take cover from ranged missile fire. Spells such as bless, cure light wounds, aid, cure serious wounds, cure critical wounds, heal, regenerate (and wither) were delayed from taking effect until after the blood rage ended. The taunt spell was automatically successful on beings affected by blood rage. And finally, at the spell’s conclusion, beings affected by it automatically suffered from complete exhaustion—an effect identical to that of a ray of enfeeblement spell.\n\nUnlike a true berserker, targets of a blood rage spell had no ability to tell friend from foe. While under this spell’s effects, creatures frenetically attempted to shed the blood of any being they encountered, moving from one opponent to the next based on proximity and noticeability. (For example, the target of a blood rage spell would ignore a pixie 5 feet away in lieu of attacking an ogre 10 feet away, but if the ogre was 50 feet away, the pixie would be attacked first.) Aside from the situations mentioned above, a blood rage spell ended when a being affect-ed by the spell went three continuous rounds without a warm-blooded creature within 50 yards to attack.\n\nThe 5 hit points gained when the blood rage began, if not lost already, were immediately lost upon the end of the spell. Blood rage had no effect on berserk berserkers, enraged dwarf bat-tleragers, or other blood-crazed beings who had already entered a state similar to that created by this spell.\n\nThe material components for this spell were a drop of fiery-hot pepper sauce and the priest’s holy symbol."
+        }
+      ],
+      "incomplete": false,
+      "book": "Netheril: Encyclopedia Arcana",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-netheril:creatureofdarkness-18-1-42057": {
+      "sections": [
+        {
+          "page": 18,
+          "text": "Creature of Darkness\n\n(Alteration, Illusion/Phantasm)"
+        },
+        {
+          "page": 18,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Shar"
+              ],
+              [
+                "Range:",
+                "10 yards/level"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 18,
+          "text": "Components: V, S, M Duration: 1 round/level Casting Time: 7 Area of Effect: Special Saving Throw: None\n\nThis spell created a mobile, upright, vaguely human-shaped, bipedal field of magical darkness that quenched magical light and continual light on contact without itself being affected. This shadow person could be controlled from afar, floating at MV 12, and sent into areas where the caster couldn’t go. The caster then perceived the shadow person’s surroundings dimly, as if seeing through eyes the person didn’t in fact possess. (This vision was not good enough to read by, see expressions, or rec-ognize the features of a being.)\n\nThis unintelligent aura of magical gloom couldn’t be used to carry solid objects or convey magical effects requiring that a target be touched (though rumors held that the most powerful Sharran priests employed an improved version of this spell that could do both those things). The shadow person could be used to lure, to warn (pointing to beings, objects, or even markings on a map), or for concealment."
+        },
+        {
+          "page": 19,
+          "text": "If a living being walked within the creature of darkness, its magic expanded it to completely cloak the creature and so con-ceal its identity. Such a cloaked being could see as if the gloom of the creature did not exist. Living beings could attack or freely pass into, out of, and through a creature of darkness without dis-pelling it. If a creature of darkness was worn in this manner by its creator, the caster could use the magic of the creature to levitate for up to four consecutive rounds (rising up to 20 feet per round) or as a feather fall. Either such usage ended the spell.\n\nThe material components of a creature of darkness were a bit of black or gray fur or down from any flying creature, a pinch of soot, and a strand of spider web."
+        }
+      ],
+      "incomplete": false,
+      "book": "Netheril: Encyclopedia Arcana",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-netheril:darkbolt-19-0-18241": {
+      "sections": [
+        {
+          "page": 19,
+          "text": "Darkbolt (Invocation/Evocation)"
+        },
+        {
+          "page": 19,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Shar"
+              ],
+              [
+                "Range:",
+                "5 yards/level"
+              ],
+              [
+                "Components:",
+                "S"
+              ],
+              [
+                "Duration:",
+                "1 round/level"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 19,
+          "text": "Casting Time: 7 Area of Effect: 1 creature Saving Throw: Special\n\nThis spell unleashed a 4-inch beam of darkness in a straight line from the caster’s hand. The beam ended whenever it struck a creature within range. One darkbolt could be hurled per round until the spell expired or the caster worked another spell. A dark-bolt inflicted no damage to nonliving things, but chilled living creatures for 2d4 points of damage and acted as a one-round hold spell on undead creatures. (A successful saving throw vs. para-lyzation negated this effect on undead.) Struck victims were also afflicted with magical silence lasting 1d4 rounds. If a struck crea-ture succeeded at a saving throw vs. spell, it was not silenced, but suffered only the damage."
+        }
+      ],
+      "incomplete": false,
+      "book": "Netheril: Encyclopedia Arcana",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-netheril:feat-19-0-43561": {
+      "sections": [
+        {
+          "page": 19,
+          "text": "Feat (Alteration)"
+        },
+        {
+          "page": 19,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Tyche"
+              ],
+              [
+                "Range:",
+                "Touch"
+              ],
+              [
+                "Components:",
+                "V, S"
+              ],
+              [
+                "Duration:",
+                "Special"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 19,
+          "text": "Casting Time: 7 Area of Effect: One touched creature Saving Throw: None\n\nThis spell allowed the caster or another touched recipient to suc-cessfully carry out one extremely difficult action or single-step task—in other words, any necessary ability checks and those pro-ficiency checks that didn’t involve protracted activity (such as say, constructing a suit of armor) automatically succeed. The magic did not perform the activity for the being and didn’t protect the creature from any risk or damage associated with the task, but merely guaranteed that the specified thing to be done would be accomplished. Even if the spell recipient died in the attempt, his body would complete the action. Typical feats included swinging or leaping through a small window or opening, catching a small thrown object, falling into a stream or hole or other particular location, firing an arrow through a keyhole, and such. The act had to be performed on the round following the casting of the feat for the magic to work; otherwise, the magic was wasted and lost."
+        }
+      ],
+      "incomplete": false,
+      "book": "Netheril: Encyclopedia Arcana",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-netheril:magefire-19-1-3313": {
+      "sections": [
+        {
+          "page": 19,
+          "text": "Magefire*\n\n(Abjuration, Necromancy)"
+        },
+        {
+          "page": 19,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Mystryl"
+              ],
+              [
+                "Range:",
+                "10 yards"
+              ],
+              [
+                "Components:",
+                "V, S"
+              ],
+              [
+                "Duration:",
+                "Permanent"
+              ],
+              [
+                "Casting Time:",
+                "Two turns, plus one turn per additional effect desired"
+              ],
+              [
+                "Area of Effect:",
+                "One worshiper of Mystryl"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 19,
+          "text": "Saving Throw: None\n\nThis cooperative spell required at least two Mystrylan priests cast-ing the spell simultaneously. For every additional Mystrylan clergy member (of any class) who participated in the ceremony, another restorative benefit could be empowered. Other participating clergy could either cast magefire or donate four winds to the spell.\n\nWith only two casters, this spell worked as a neutralize poi-son, cure disease, and a remove curse. For each additional clergy that participated, another benefit was added and the ceremony took another turn to complete. Benefits always took effect at the combined level of all the spell’s participants. The additional ben-efits were, in order: cure blindness or deafness, heal, regenerate, and dispel magic. Additional participants past this point enabled any effect to be repeated (if a dispel magic failed, for instance) or allowed a special fell condition to be healed or dispelled, at the DM’s discretion."
+        }
+      ],
+      "incomplete": false,
+      "book": "Netheril: Encyclopedia Arcana",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-netheril:mindprobe-19-1-34633": {
+      "sections": [
+        {
+          "page": 19,
+          "text": "Mind Probe\n\n(Divination, Necromancy)"
+        },
+        {
+          "page": 19,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Jergal"
+              ],
+              [
+                "Range:",
+                "Touch"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 19,
+          "text": "Components: V, S, M Duration: 2d4 rounds Casting Time: 7 Area of Effect: 1 creature Saving Throw: Neg.\n\nThis spell combined the effect of a the 3rd-level arcanist spell paralyze with the 2nd-level arcanist spell ESP. Upon casting this\n\nspell, the priest gained the ability to attack a single sentient being with the effects of this spell. The priest made a successful attack in order to strike an opponent and deliver the spell effects. The priest could delay the attack indefinitely, but if he attempted to cast any other spell before employing this spell, the previously cast but unused mind probe was immediately lost.\n\nWhen the priest touched a sentient being, the target had to make a successful saving throw vs. spells to avoid the spell’s effects. If the saving throw was successful, the spell ended immediately with no effects. If the saving throw failed, howev-er, the target was paralyzed for 2d4 rounds. Creatures that were immune to paralysis, as well as undead and unliving creatures such as golems, couldn’t be affected by this spell. Nonintelligent creatures were similarly immune.\n\nWhile a being was paralyzed by the effects of this spell, the priest could probe every corner of its mind. This aspect of the spell was blocked by magical or psionic defenses. The only types of information the priest could determine were: the professed faith of the victim, how true the victim was to their professed faith, how well the victim had used his natural strengths and dealt with his weaknesses over the course of life, the accomplishments"
+        },
+        {
+          "page": 20,
+          "text": "of which the victim was most proud, and the failures of which the victim was most ashamed. One such nugget of information was learned by the priest per round that the paralysis was in effect.\n\nThe spell was ended immediately if the priest cast another spell or ceased, voluntarily or involuntarily, to concentrate on probing the mind of the spell’s target. The casting of this spell was such a violation of a being’s sense of self that most victims tar-geted by this spell built up a strong hatred for the casting priest during the spell’s duration.\n\nThe material components of this spell were the priest’s holy symbol and a piece of cooked fish, which was swallowed by the spellcaster."
+        }
+      ],
+      "incomplete": false,
+      "book": "Netheril: Encyclopedia Arcana",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-netheril:misfire-20-0-57613": {
+      "sections": [
+        {
+          "page": 20,
+          "text": "Misfire\n\n(Enchantment/Charm, Necromancy)"
+        },
+        {
+          "page": 20,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Tyche"
+              ],
+              [
+                "Range:",
+                "5 yards/level"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 20,
+          "text": "Components: S Duration: 1 day/level Casting Time: 7 Area of Effect: One creature Saving Throw: None\n\nThe victim of a misfire couldn’t hit any chosen target with any thrown, fired, slung, or otherwise projected missile weapon for"
+        },
+        {
+          "page": 20,
+          "text": "the spell duration, though unintended targets were sometimes struck by the victim’s use of such weapons. A remove curse, dis-pel magic, or bless spell cast upon the recipient disrupted this\n\nmagic and ended the spell."
+        }
+      ],
+      "incomplete": false,
+      "book": "Netheril: Encyclopedia Arcana",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-netheril:mystrylananyspell-20-1-48901": {
+      "sections": [
+        {
+          "page": 20,
+          "text": "Mystrylan Anyspell\n\n(Alteration)"
+        },
+        {
+          "page": 20,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Mystryl"
+              ],
+              [
+                "Range:",
+                "0"
+              ],
+              [
+                "Components:",
+                "V, S"
+              ],
+              [
+                "Duration:",
+                "Special"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 20,
+          "text": "Casting Time: 7 Area of Effect: The caster Saving Throw: None\n\nThis spell allowed the caster to read and then later cast any arcanist spell of 1st through 5th level. Such a spell was readable via a read magic ability conferred with the casting of anyspell, but only one spell could be read and cast for each casting of anyspell. Merely reading the titles of spells on scrolls or in spell books to find a desired spell didn’t exhaust the magic of the anyspell; an entire spell had to be read. Once anyspell was cast and an arcanist spell was read, the arcanist spell was retained in the priest’s mind until the priest cast it. Such arcanist spells were cast as if by an arcanist of the same level as the casting priest,"
+        },
+        {
+          "page": 21,
+          "text": "except that the user of an anyspell needed no material compo-nents to work the arcanist spell, and a priest of Mystryl had to reread an arcanist spell each time he desired to cast it; the spell did not become permanently known to the priest.\n\nWhile the priest had the arcanist spell in mind, he couldn’t regain the four winds that it cost him to cast the spell. Note that in order to make effective use of this spell, the priest had to bor-row the spell book of an arcanist friend or use an arcanist scroll. (Priests of Mystryl were not otherwise able to use arcanist scrolls.) Using a scroll in this fashion used up the spell read from the scroll."
+        }
+      ],
+      "incomplete": false,
+      "book": "Netheril: Encyclopedia Arcana",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-netheril:plantlance-21-0-16589": {
+      "sections": [
+        {
+          "page": 21,
+          "text": "Plant Lance\n\n(Alteration)"
+        },
+        {
+          "page": 21,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Jannath"
+              ],
+              [
+                "Range:",
+                "5 yards/level"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 21,
+          "text": "Components: V, S, M Duration: 4 rounds Casting Time: 7 Area of Effect: Special Saving Throw: None\n\nThis spell transformed one plant per level of the caster into an animated, flying spear that flew to attack as the caster directed. The plants transformed could be of any sort, from clumps of moss or lichen to towering trees, but they had to be alive for the spell to work. They were consumed by the spell. The spears could operate only within spell range and flew at MV 27 (A).\n\nWhen the flying spears reached their target, they struck at THAC0 8 for 3d4 points of damage each. They withered and van-ished whenever either their target died or the spell expired, depending on which option was elected by the spellcaster at the time of casting. Otherwise, they moved with and struck at their target once per round for the duration of the spell without any attention from the caster, who was free to work other magic or engage in other activities without affecting the plant lances. The spears remained categorized as living plants until they withered at the end of the spell’s duration and so could be affected by magic that worked on plants. They counted as +1 magical weapons for purposes of striking creatures that could only be damaged by magical weapons.\n\nThe material components of the spell were the plants. Note that if insufficient plants were growing within range, the caster couldn’t generate the maximum number of spears that the spell afforded."
+        }
+      ],
+      "incomplete": false,
+      "book": "Netheril: Encyclopedia Arcana",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-netheril:wallofmoonlight-21-0-55421": {
+      "sections": [
+        {
+          "page": 21,
+          "text": "Wall of Moonlight (Alteration, Evocation)"
+        },
+        {
+          "page": 21,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Selûne"
+              ],
+              [
+                "Range:",
+                "5 yards/level"
+              ],
+              [
+                "Components:",
+                "V, S"
+              ],
+              [
+                "Duration:",
+                "1 round/level"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 21,
+          "text": "Casting Time: 7 Area of Effect: A 6-inch-thick vertical plane with a surface\n\narea of five square feet/level per side Saving Throw: None\n\nThis magic created a shimmering tapestry of swirling, pearl-white force. A wall of moonlight was intangible, need not be anchored to anything, and could readily be passed through. It could be"
+        },
+        {
+          "page": 21,
+          "text": "made smaller than the caster’s limits if surroundings confined it or the caster wished to leave an opening beside it, but it couldn’t be dismissed prematurely. The false moonlight of the wall was bright enough to read by and to clearly illuminate its surround-ings within 20 feet in all directions. Beings employing infravision couldn’t see clearly through it, though they could sometimes, if the situation allowed, shield their eyes and see past it.\n\nA wall of moonlight had the following effects on creatures and items coming into contact with it or passing through it: Undead creatures suffered 4d12 points of damage. Creatures of evil align-ment plus any being who was carrying a holy symbol consecrat-ed to the goddesses Shar suffered 2d10 points of damage. Magical items glowed with a sudden red faerie fire for 1d4+1 rounds; this couldn’t be banished before its duration ended, even if the wield-er could normally control the radiance of the item. Magical potions had to make a successful item saving throw vs. magical fire or explode, inflicting 3d4 points of damage upon beings with-in 10 feet or 1d4+8 points of damage to any being carrying them if they were carried in a glass, crystal, or ceramic flask. (If they were carried in some other manner and failed their saving throw, the Dungeon Master must adjudicate the appropriate proportion-ate effects.) Finally, magical darkness of any sort was banished and couldn’t be evoked or continue to exist within 40 feet of any part of a wall of moonlight.\n\nIf a creature passed through the wall more than once, or paused in its midst for more than one round, the being suffered this damage for each contact with the wall or round of continu-ous contact with it."
+        }
+      ],
+      "incomplete": false,
+      "book": "Netheril: Encyclopedia Arcana",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-netheril:whirlwindofsteel-21-1-35141": {
+      "sections": [
+        {
+          "page": 21,
+          "text": "Whirlwind of Steel\n\n(Conjuration/Summoning, Evocation)"
+        },
+        {
+          "page": 21,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Targus"
+              ],
+              [
+                "Range:",
+                "5 yards/level"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 21,
+          "text": "Components: V, S, M Duration: 1 round/level Casting Time: 8 Area of Effect: Special Saving Throw: ½\n\nThis spell created five phantom arms wielding scimitars. Both limbs and weapons were magical constructs and not actual, tan-gible things. The floating, flying limbs hacked silently at targets until dispelled, warded away by magical barriers, willed out of existence by the caster, or by the spell expiring. They struck twice per round at THAC0 8. Each scimitar inflicted 1d8 points of slashing and piercing damage but was considered a +2 enchanted weapon for purposes of determining what it can hit.\n\nWhen whirlwind of steel was cast, the caster irrevocably chose one of two missions for the scimitars: They either remained within a stationary 10-foot cube whose center must be visible to the caster at the time of casting and attacked all crea-tures entering that area, or they attacked a single target creature, moving to accompany that creature at MV Fl 18 (B), and reverted to the first type of mission if the target was slain or teleported away. (The stationary 10-foot cube in this case was either cen-tered five feet above where the target fell dead or five feet above the floor at the spot from which the target teleported.)\n\nAll creatures were allowed saving throws for half damage against every scimitar strike from a whirlwind of steel. The cast-er always successfully made such saving throws if he was hit by a scimitar. The caster was not immune to the scimitars’ attacks."
+        },
+        {
+          "page": 22,
+          "text": "The material component for a whirlwind of steel was a frag-ment of a metallic bladed weapon."
+        }
+      ],
+      "incomplete": false,
+      "book": "Netheril: Encyclopedia Arcana",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-netheril:illumination-22-0-9457": {
+      "sections": [
+        {
+          "page": 22,
+          "text": "Illumination\n\n(Alteration, Divination)"
+        },
+        {
+          "page": 22,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Amaunator"
+              ],
+              [
+                "Range:",
+                "0"
+              ],
+              [
+                "Components:",
+                "V, M"
+              ],
+              [
+                "Duration:",
+                "Special"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 22,
+          "text": "Casting Time: 8 Area of Effect: The caster Saving Throw: None\n\nBy means of an illumination spell, the priest in effect altered the flow of time with regard to himself. While the spell was in effect, the caster was enveloped in a golden radiance and was immune to all attacks except those caused by cold-, darkness-, or shadow-based spells, spell-like abilities, magical items, or breath weapons. While but one round of time passed for those not affect-ed by the spell, the priest was able to spend two rounds, plus one round per level (to a maximum 1 turn total), in contact with his deity. Thus, a 5th-level priest could seek illumination for seven rounds while one round passed for all others. The priest could request information in the form of questions that could be answered by a simple “yes” or “no.” The priest was allowed one such question per phantom round. Optionally, the DM can give a single short answer of five words or less rather than answering “yes” or “no.” The answers given were correct within the limits of the entity’s knowledge. (“I don’t know” was a legitimate answer.) The spell would, at best, provide information to aid character decisions, and the deity contacted structured its answers to fur-\n\nther its own purposes.\n\nWhile affected by the illumination spell, rather than ask a question during a round, the caster could request that the power contacted bestow a cure light wounds, cure blindness or deaf-ness, cure disease, prayer, or free action spell upon him. The casting of any of these spells other than cure light wounds, which could be granted up to four times, ended the spell, and no further questions were answered by the deity contacted. The caster couldn’t cast spells on others while affected by an illuminate spell, nor could he move, become invisible, or engage in any other action other than those described above.\n\nThe material components of this spell were the priest’s holy symbol and holy water."
+        }
+      ],
+      "incomplete": false,
+      "book": "Netheril: Encyclopedia Arcana",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-netheril:misfortune-22-0-57001": {
+      "sections": [
+        {
+          "page": 22,
+          "text": "Misfortune\n\n(Enchantment/Charm, Necromancy)"
+        },
+        {
+          "page": 22,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Tyche"
+              ],
+              [
+                "Range:",
+                "Touch"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 22,
+          "text": "Components: S Duration: 1 round/level Casting Time: 5 Area of Effect: One living creature Saving Throw: None This spell caused the recipient to receive a -3 penalty on all sav-ing throws, ability checks, initiative checks, proficiency checks, attack rolls, and damage rolls and a -15% penalty to all thieving skill checks for the spell duration. A priest of Tyche had to phys-"
+        },
+        {
+          "page": 22,
+          "text": "ically touch the recipient with a bare hand to cast this spell, requiring a successful attack roll if the recipient was in battle or not unaware or immobilized. A remove curse or dispel magic ended the spell prematurely, and its caster could also banish a misfortune by silent act of will."
+        }
+      ],
+      "incomplete": false,
+      "book": "Netheril: Encyclopedia Arcana",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-netheril:moonpath-22-1-10777": {
+      "sections": [
+        {
+          "page": 22,
+          "text": "Moon Path\n\n(Alteration, Evocation)"
+        },
+        {
+          "page": 22,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Selûne"
+              ],
+              [
+                "Range:",
+                "5 yards/level"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 22,
+          "text": "Components: V, S, M Duration: Special Casting Time: 8 Area of Effect: A variable-width, glowing white stair or bridge of translucent force a maximum of 15 feet/level long Saving Throw: None\n\nThis spell enabled its caster to create a stair or bridge from one known, visualized spot to another. The effect was a winding rib-bon of glowing white translucent force like a glass strip that was from 3 to 20 feet wide as the caster decides (and able to vary in width over its length if the caster desires). It was a maximum of\n\n15 feet per level of the caster long, though the caster could make it shorter if space was constricted. It could climb or descend and stuck to its endpoints unshakably, even if these endpoints were actually empty air above known ground features.\n\nBeings walking on a moon path were protected as follows: They couldn’t be drained of abilities or experience levels (life force), they couldn’t be harmed by normal missiles, they were immune to all enchantment/charm spells (although they could sense enough of a spell effect to identify it for what it does), and they couldn’t fall over or off the moon path, no matter what force struck it or them.\n\nA moon path needed no supports, couldn’t be shattered or moved by any known force, and was stable enough to cast spells from. It vanished if struck by a successful dispel magic, if the caster willed it to, or if it had been completely traversed by as many beings as the caster had experience levels. Otherwise, it persisted for 1 turn/level of the caster. Beings on a moon path that expired or vanished were subject to normal falling damage when they struck whatever hard surface was below. A magical barrier of the 6th or greater spell level stopped a forming moon path or truncated an existing one where the two met, but the caster couldn’t choose to banish only a part of his moon path in a simi-lar manner. Loss of one part of a moon path had no effect on remaining parts, even if the loss cut the path in two.\n\nThe material component of this spell was a handful of pow-dered moonstone."
+        }
+      ],
+      "incomplete": false,
+      "book": "Netheril: Encyclopedia Arcana",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-netheril:moonweb-22-1-60505": {
+      "sections": [
+        {
+          "page": 22,
+          "text": "Moonweb (Abjuration, Alteration)"
+        },
+        {
+          "page": 22,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Selûne"
+              ],
+              [
+                "Range:",
+                "Touch"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 22,
+          "text": "Components: V, S, M Duration: 2 turns/level Casting Time: 8 Area of Effect: One touched creature or opening with a surface area of up to 1 square foot per level. Saving Throw: None"
+        },
+        {
+          "page": 23,
+          "text": "This spell created a web of glowing, shimmering strands of sil-very light. It affected one touched creature or opening (for example, a doorway or window) with a surface area of up to one square foot per level. This moonweb couldn’t be seen through except by priests of Selûne, the goddess herself, and the beings in its protected area, but it did not foil magical means of detect-ing or locating beings and objects.\n\nAny being, weapon, or spell that struck a moonweb was forced, violently and immediately, back to its source. This included beings trying to circumvent such a barrier by means of dimen-sion door or teleportation magics (which were drained and ruined by the moonweb). Weapon attacks directed at or through a moonweb rebounded for full damage on their wielders.\n\nBefore rebounding, magical weapons did a moonweb 1 point of damage for each point of attack bonus (each “plus”) pos-sessed. A moonweb could be destroyed by inflicting 1 point of such magical melee damage per level of its caster upon it or by the application of a successful dispel magic.\n\nMoonwebs repelled globes of invulnerability and other mag-ical barriers, but any contact between a moonweb and an antimagic shell or any prismatic magic instantly destroyed both spell effects in a spectacular burst of harmless blue sparks and crawling purple lightning bolts.\n\nIf the caster of a moonweb was on the same plane of exis-tence as the moonweb whenever any being or object destroyed it or tried to pass it, the caster gained a clear, vivid mental image of the offending object or being.\n\nThe material components of this spell were a piece of gray or silver hair from any source and a drop of holy water."
+        }
+      ],
+      "incomplete": false,
+      "book": "Netheril: Encyclopedia Arcana",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-netheril:risingrot-23-0-36437": {
+      "sections": [
+        {
+          "page": 23,
+          "text": "Rising Rot\n\n(Evocation, Necromancy)"
+        },
+        {
+          "page": 23,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Moander"
+              ],
+              [
+                "Range:",
+                "10 yards/level"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 23,
+          "text": "Components: V, S, M Duration: Special Casting Time: 8 Area of Effect: One creature Saving Throw: Special\n\nThis spell generated a glowing brown or green beam of light that stabbed out from the caster to unerringly strike a chosen target creature, who had to be visible to the caster and within range when spellcasting began. The beam faded from existence the moment the victim had been struck, and the caster didn’t need to concentrate on the spell’s effects past this point. The beam infected the victim with a mold that sucked moisture and nutri-ents from living flesh, causing it to shrivel and turn brown. The target had to make a saving throw vs. spell. Success meant only\n\n1d8 points of damage was inflicted by the mold, but failure indi-cated that the victim suffered 2d8+2 points of damage. On every\n\nround thereafter the victim had to make another saving throw vs. spell. The same spell damage (1d8 points or 2d8+2 points) continued until the victim had successfully saved twice. The second successful saving throw ended the spell. Cure disease ended this spell instantly, as did any magic that killed molds or prevented damage done by them.\n\nRising rot had no effect on undead creatures, incorporeal beings, or creatures lacking body tissue (such as elementals). The material component of this spell was a handful of mold spores from any source and of any type."
+        }
+      ],
+      "incomplete": false,
+      "book": "Netheril: Encyclopedia Arcana",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-netheril:seedofmoander-23-1-2669": {
+      "sections": [
+        {
+          "page": 23,
+          "text": "Seed of Moander\n\n(Alteration)"
+        },
+        {
+          "page": 23,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Moander"
+              ],
+              [
+                "Range:",
+                "Special"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 23,
+          "text": "Components: V, S, M"
+        },
+        {
+          "page": 23,
+          "table": {
+            "rows": [
+              [
+                "Duration:",
+                "Permanent"
+              ],
+              [
+                "Casting Time:",
+                "1 turn"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 23,
+          "text": "Area of Effect: Special Saving Throw: Special\n\nThis spell was developed by priests of Moander as a method of enslaving sentient beings to the will of Moander. The spell itself resulted in the creation of a seed of Moander which could then transform a victim into a servant of Moander.\n\nTo create a seed of Moander, a priest wrapped an emerald frag-ment in a ball of rotting plant material. The resulting spherical proto-seed was soaked in unholy water for 24 hours and then cursed (the reverse of the bless spell) in the name of Moander. The priest then cast seed of Moander while touching the proto-seed, transforming the sphere into a green, spine-covered burr about the size and shape of a horse chestnut burr. The seed was sticky, and the spines ended in tiny hooks.\n\nA seed of Moander attached itself to the skin of any living, sentient creature it came into contact with who was not already a Minion of Moander. The seed burst on the round following its attachment and released a 3-foot-diameter cloud of spores. Seeds could be thrown (range was 10/20/30); however, they didn’t break open unless they struck living beings. (Treat such seed that missed their targets as grenadelike missiles and consult the Scatter Diagram in the DMG for where they land.) Any living, sentient creature within the area of effect of the spores (who was not already a Minion of Moander) had to make a saving throw vs. spell. If it failed the saving throw, the spores were inhaled and began transforming the host. If it succeed-ed, the spores were not inhaled, and the transformational effects of the seed of Moander were negated. Unburst seeds of Moander burst when they contacted living flesh. They were destroyed by being drenched in holy water and blessed (as the spell).\n\nIf a victim was not treated, the spores grew, making the creature into a puppet of Moander (one of Moander’s mind-controlled ser-vants) in 4d4 days and also turned his entrails into a festering mass of rotting, mold-encrusted tendrils that eventually (in 5d6+30 days, unless delayed by the application of slow rot spells) reduced their host to a dried-out husk, killing him. Externally the host appeared unchanged until death except for the faint odor of pollen and a small flowered vine wrapped around one ear. A victim who shared body fluids with another creature—as little as a kiss was suffi-cient—could transfer the spores of a seed of Moander to that crea-ture, spreading the Darkbringer’s influence. (The potential new host received a saving throw vs. spell at a +2 bonus for each instance of exposure to avoid infestation.)\n\nOnly if Moander was completely absent from the Realms (in other words, all of the god’s avatars and manifestations in the Realms were destroyed) was the original host able to express its free will after it would have normally become a mind-controlled being. However, without the stabilizing effect of Moander’s power, the body decayed at an accelerated rate once the initial 4d4-day period was passed and became a rotting mass of plant material in a tenday.\n\nIf a victim infested with the spores of a seed of Moander drank holy water within 1 hour of the spores affecting it, the spores dis-solved and the victim was cured. If holy water was consumed with-in 2 days of the spores’ entry, their growth was slowed to half rate"
+        },
+        {
+          "page": 24,
+          "text": "(in other words, the possession and rotting took twice as long). A cure disease or heal spell used within 30 days of initial corruption by the spores stopped the possession and the corruption process, allowing the victim to live and slowly heal inwardly. Cold magic that dealt the infested body more than 20 points of damage also slew the spores’, allowing the victim to slowly recover. Typically, victims cured by cure disease, heal, or cold damage who did not receive a (second) heal, a restoration, or a regeneration spell had their Strength and Constitution reduced to half for 20+1d12 days. At the end of that time, they slipped into a coma, lost 4d4 hit points, and a day later, if they survived the damage, awoke fully cured.\n\nA newly created puppet of Moander retained all of its previous abilities and skills, but all of its thoughts were known to Moander and it was under the complete control of the Rotting God. In addi-tion, the newly created minion could sprout one or two 10-foot-long tentacles at will from any orifice or directly through its skin. Each tendril (AC 2; 12 hp each; 2d8 points of bludgeoning/constricting damage per successful attack) could attack once per round until destroyed. If a tendril was destroyed, the minion could sprout another tentacle the following round. If both tendrils hit a small or man-size creature in the same round, the victim was entangled (as the spell of that name) until he was released or escaped.\n\nThe material components of this spell were an emerald frag-ment (base value 100 gp) and Moander’s holy symbol."
+        }
+      ],
+      "incomplete": false,
+      "book": "Netheril: Encyclopedia Arcana",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-netheril:seeketernalrest-24-0-31398": {
+      "sections": [
+        {
+          "page": 24,
+          "text": "Seek Eternal Rest (Alteration)"
+        },
+        {
+          "page": 24,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Jergal"
+              ],
+              [
+                "Range:",
+                "0"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 24,
+          "text": "Components: V, S, M Duration: 5 rounds or one attempt to turn undead Casting Time: 8 Area of Effect: The caster Saving Throw: None\n\nBy means of this spell, priests could augment their next attempt to turn undead. While empowered by the effects of this spell, if a priest successfully turned undead on his next attempt, all turned undead were irrevocably dispelled (unless of divine or semidi-vine status). For example, if after casting seek eternal rest a 5th level priest attempted to turn a ghast and rolled an 18, the ghast would be immediately destroyed.\n\nPriests empowered by the effects of this spell who would auto-matically dispel a certain type of undead affect twice the normal number of undead. For example, if an 8th-level priest attempted to turn a host of skeletons, he would automatically dispel 4d6+4d4 skeletons. If the priest did not attempt to turn undead within five rounds of casting seek eternal rest, the spell ended and was lost.\n\nThe material component for this spell was the priest’s holy symbol."
+        }
+      ],
+      "incomplete": false,
+      "book": "Netheril: Encyclopedia Arcana",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-netheril:spirittrapofthedarkbringer-24-0-61705": {
+      "sections": [
+        {
+          "page": 24,
+          "text": "Spirit Trap of the Darkbringer (Abjuration)"
+        },
+        {
+          "page": 24,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Moander"
+              ],
+              [
+                "Range:",
+                "0"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 24,
+          "text": "Components: V, S, M"
+        },
+        {
+          "page": 24,
+          "table": {
+            "rows": [
+              [
+                "Duration:",
+                "Special"
+              ],
+              [
+                "Casting Time:",
+                "1 hour"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 24,
+          "text": "Area of Effect: One living creature Saving Throw: Neg."
+        },
+        {
+          "page": 25,
+          "text": "This spell created an innocuous-appearing false walnut. Once the spell was cast to create it, it could be activated at will by any pos-sessed Minion of Moander by clenching it in a special way. When activated, the round nut radiated a sphere of darkness that expanded to the size of a pumpkin to encompass the bearer’s hand and forearm in an inky black ball in a single round. In the following round, the sphere then shimmered like hot tar and emit-ted a vinelike tendril of glassy black up to 20 feet in length that touched the target being.\n\nIf the target failed a saving throw vs. spell with a -4 penalty, it was enveloped in darkness and transformed into a silhouette. The silhouette then constricted and squeezed into a tiny, black, mar-ble-size sphere that was pulled by the tendril into the Minion’s hand. The darkness then dissipated, leaving a clear, crystal wal-nut in the Minion’s hand surrounding the marble-size black sphere that was the imprisoned being. Victims who succeeded at their saving throw vs. spell were unaffected by the vinelike ten-dril, and the spell dissipated immediately.\n\nThe clear spirit prison lasted for one day per level of the spell-caster. When the crystal nut was shattered or when the spell dura-tion expired, the marble-size sphere of darkness reformed into the shape of the imprisoned creature and then the darkness dis-sipated, leaving the victim unharmed.\n\nThe material component of this spell was a black sapphire with greenish-yellow highlights of at least 5,000 gp value which was transformed into the false walnut."
+        }
+      ],
+      "incomplete": false,
+      "book": "Netheril: Encyclopedia Arcana",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-netheril:stormcone-25-0-33265": {
+      "sections": [
+        {
+          "page": 25,
+          "text": "Storm Cone\n\n(Alteration, Evocation)"
+        },
+        {
+          "page": 25,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Kozah"
+              ],
+              [
+                "Range:",
+                "5 yards/level"
+              ],
+              [
+                "Components:",
+                "V, S"
+              ],
+              [
+                "Duration:",
+                "4 rounds+1 round/3 levels above 9th"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 25,
+          "text": "Casting Time: 8 Area of Effect: 60-foot-long cone, 20 in diameter at its mouth Saving Throw: Special\n\nThis spell created a whirling vortex of wind in a 60-foot-long cone shape that flared from its apex close to the caster to a mouth 20 feet in diameter. The caster could move the storm cone up, down, or sideways 10 feet in each round of its existence. The storm cone lasted for 4 rounds plus 1 round for every three whole levels of experience the caster had above 9th level (5 rounds at 12th level, 6 at 15th level, etc.). A storm cone whirled about all beings it touched, buffeting them with invisible “stones” of solid air contained within the storm cone, and stabbed them with tiny lightning bolts that arced about con-tinuously within the vortex. The whirling and buffeting effect forced touched beings to make saving throws vs. fall and crushing blow for all worn or carried items and inflicted on all creatures 5d4 points of damage. The lightning bolts struck creatures touched by the storm cone for an additional 2d4 points of damage and forced affected beings to make saving throws vs. lightning for all worn or carried items unless they were protected against electrical dam-age. Both buffeting damage and lightning damage were suffered in each round of contact with the storm cone.\n\nA successful saving throw vs. spell halved the physical damage (rounded down); there was no save against the lightning. Beings caught within a storm cone couldn’t cast spells or launch attacks and could only fight free of the storm cone by making successful Strength and Dexterity ability checks on the same round."
+        }
+      ],
+      "incomplete": false,
+      "book": "Netheril: Encyclopedia Arcana",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-netheril:conjurewaterelemental-25-1-5401": {
+      "sections": [
+        {
+          "page": 25,
+          "text": "Conjure Water Elemental\n\n(Conjuration/Summoning) Reversible"
+        },
+        {
+          "page": 25,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Elemental Water, Summoning"
+              ],
+              [
+                "Range:",
+                "80 yards"
+              ],
+              [
+                "Components:",
+                "V, S"
+              ],
+              [
+                "Duration:",
+                "1 turn/level"
+              ],
+              [
+                "Casting Time:",
+                "6 rounds"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 25,
+          "text": "Area of Effect: Special Saving Throw: None\n\nA caster who performed this spell opened a special gate to the Elemental Plane of Water and summoned a water elemental to do his bidding. It was 65% likely that a 12-Hit Die elemental appeared, 20% likely that a 16-Hit Die elemental appeared, 9% likely that 1d3+3 varrdigs appeared, 4% likely that a marid appeared, and 2% likely that a huge water elemental of 21 to 24 Hit Dice (20+1d4) appeared. The caster needed but to command the creature summoned, and it did as he desired, for the ele-mental regarded the caster as a friend to be obeyed and would-n’t turn on him. The elemental remained until destroyed, dis-pelled, sent away by a dismissal or holy word spell (see the 6th-level priest spell conjure fire elemental), or the spell duration expired.\n\nThe material component for this spell was the priest’s holy symbol."
+        }
+      ],
+      "incomplete": false,
+      "book": "Netheril: Encyclopedia Arcana",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-netheril:luckbolt-25-1-35785": {
+      "sections": [
+        {
+          "page": 25,
+          "text": "Luckbolt (Conjuration/Summoning, Evocation)"
+        },
+        {
+          "page": 25,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Combat, Protection"
+              ],
+              [
+                "Range:",
+                "10 yards/level"
+              ],
+              [
+                "Components:",
+                "V, S"
+              ],
+              [
+                "Duration:",
+                "4 rounds"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 25,
+          "text": "Casting Time: 9 Area of Effect: One being Saving Throw: None\n\nThis spell could be used by the caster directly or fired at a chosen creature as a silvery-blue bolt that never missed and could follow around corners, through teleports and the like, and so on to any location on the same plane. If the recipient being was not the caster, the recipient had to be viewed by the caster, either direct-ly or through some means of scrying, as the luckbolt was cast. If a priest cast luckbolt on himself or herself, it surrounded the priest with a silvery-blue aura for 1 round. In addition, luckbolt affected the spell recipient as follows:\n\nOn the round after contact, the affected being automatically struck for maximum damage plus 1d10 points in all attacks it launched that successfully hit, and the spell recipient was suc-cessful in all ability checks, proficiency checks that could be completed in a round, and saving throws.\n\nOn the second round, the affected being received a +6 bonus on all attack rolls and dealt maximum damage plus 1d8 points. The spell recipient also received a +4 bonus to all saving throws, proficiency checks that could be completed in a round, and ability checks.\n\nOn the third round, the affected being received a +3 bonus on all attack rolls, a 1d6 bonus on all damage done, and received a +2 bonus to all saving throws, proficiency checks that could be completed in a round, and ability checks."
+        },
+        {
+          "page": 26,
+          "text": "On the fourth round, the affected being received a +2 bonus on all attack rolls, a 1d4 bonus on all damage done, and a +1 bonus to all saving throws, proficiency checks that could be completed in a round, and ability checks.\n\nIt was considered a sin for a priest of Tyche to use a luckbolt as a personal aid when companions—particularly other wor-shipers of Tyche—were in greater danger."
+        }
+      ],
+      "incomplete": false,
+      "book": "Netheril: Encyclopedia Arcana",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-netheril:rootsoftheassassin-26-0-13217": {
+      "sections": [
+        {
+          "page": 26,
+          "text": "Roots of the Assassin (Conjuration)"
+        },
+        {
+          "page": 26,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Moander"
+              ],
+              [
+                "Range:",
+                "10 yards"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 26,
+          "text": "Components: V, S, M"
+        },
+        {
+          "page": 26,
+          "table": {
+            "rows": [
+              [
+                "Duration:",
+                "1 turn"
+              ],
+              [
+                "Casting Time:",
+                "2 rounds"
+              ],
+              [
+                "Area of Effect:",
+                "5 square yards/level"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 26,
+          "text": "Saving Throw: None\n\nThis dark and evil spell created long, slimy, black roots of foul look and manner. These plant things grew from any surface the spell was cast on with astonishing speed and attempted to strangle the poor person (or people) who triggered the spell; they wrapped themselves around the neck of their victim. These roots attacked collectively as a priest of the same level as the caster.\n\nThe caster of this spell chose exactly what condition triggered it. The condition could be of any complexity—for example “Kill only Tallfellow halflings wearing magical black leather armor with a red rose painted on their left shoulders.” However, the spell couldn’t know the name or alignment of a being, nor could it be set off by undead or plantlike creatures. The most common way to use this spell was to cast it at a mandatory passage point of the intended target (for example, the bed of a king).\n\nThis spell created 1d100 tiny roots per square yard, any of which was sufficient to strangle a human-sized opponent. Each of them could project itself up to five yards in order to attack. Potential victims thus had to fight several hundred roots originat-ing from several square yards of surface. When called forth by being activated, the roots made no more noise than a leaf falling from a tree, so only individuals with an exceptional sense of hear-ing could deny the roots their -4 bonus to surprise rolls.\n\nEntrapped victims could hold their breath a number of rounds equal to one-third of their Constitution score. Beyond that time they had to make a Constitution ability check every round with a -2 cumulative penalty or perish. Characters with the Swimming proficiency gained an additional round before they began making Constitution ability checks. Characters with the Endurance profi-ciency could hold their breath a number of rounds equal to two-thirds their Constitution score and then make Constitution ability checks with no penalty the first round and accrue only a cumula-tive -1 penalty per round after the first check.\n\nVictims ensnared by this spell could attempt to sever the roots that strangled them. The mass of roots was AC 6, but only slash-ing (Type S) weapons had any effect against the roots. If trapped victims used any weapon larger than a dagger, they suffered a -3 penalty to their attack rolls against the roots. Slashing weapons severed five times their damage roll in roots, and area-of-effect damaging spells also destroyed that many roots. A total of 2d100 roots and tendrils held a victim. If all of them were destroyed and a victim succeeded at a Strength ability check, then he was able to escape the spell’s area of effect."
+        },
+        {
+          "page": 27,
+          "text": "Characters attacking from outside the initial area of effect didn’t suffer any penalty when attacking the roots. However, they were also in danger since the roots could turn in response to their attacks and attack these characters as long as they were within a 5-yard range of the initial area of effect. The material component of this spell was a rotting leaf or a rot-ting piece of wood and the holy symbol of the caster."
+        }
+      ],
+      "incomplete": false,
+      "book": "Netheril: Encyclopedia Arcana",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-netheril:sunscepter-27-0-12845": {
+      "sections": [
+        {
+          "page": 27,
+          "text": "Sun Scepter\n\n(Enchantment/Charm, Conjuration/Summoning)"
+        },
+        {
+          "page": 27,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Amaunator"
+              ],
+              [
+                "Range:",
+                "Touch"
+              ],
+              [
+                "Components:",
+                "V, M"
+              ],
+              [
+                "Duration:",
+                "1 turn"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 27,
+          "text": "Casting Time: 9 Area of Effect: Special\n\nSaving Throw: Special\n\nThe casting of this spell borrowed an hour of daytime from the day it was cast (or the next day if cast at night) to render its effects. Sun scepter temporarily enchanted a solid gold scepter or mace that the caster touched into a magical item of some potency. When sun scepter was cast, the golden scepter glowed with the same bright-ness and illumination as a continual light spell. The individual hold-ing the scepter when the spell was cast could immediately command the obedience and fealty of creatures within 120 feet of his location when the spell was completed. From 200 to 500 Hit Dice (or levels of experience) could be ruled, but creatures with 15 or greater Intelligence and 12 or more Hit Dice/ levels were entitled to a saving throw vs. spell. If they succeeded, this power was negated for them.\n\nRuled creatures obeyed the wielder of the sun scepter as if he were their absolute sovereign. Still, if the wielder gave a com-mand that was absolutely contrary to the nature of the creatures commanded, the rulership power was broken.\n\nWhile the rulership power was only effective upon creatures within 120 feet of the sun scepter wielder when the spell was cast, the sun scepter could also be wielded as a magical weapon that inflicted 1d8+3 points of damage until the spell expired, Against golems, the sun scepter inflicted 2d8+6 points of damage. If a natural 20 was rolled on the attack roll, the sun scepter com-pletely destroyed the golem but was itself destroyed in the process. Against creatures of the Outer Planes, the sun scepter inflicted 1d8+3 points of damage. If the attack roll was a natural 20, the scepter caused triple damage, but the spell was also imme-diately ended (though the golden scepter was not destroyed).\n\nThe material component of this spell was a solid gold scepter or mace worth at least 2,500 gp. It was not consumed in the cast-ing of the spell except under the conditions described above."
+        }
+      ],
+      "incomplete": false,
+      "book": "Netheril: Encyclopedia Arcana",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-netheril:tentacleofwithering-27-0-59093": {
+      "sections": [
+        {
+          "page": 27,
+          "text": "Tentacle of Withering\n\n(Alteration, Necromancy)"
+        },
+        {
+          "page": 27,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Moander"
+              ],
+              [
+                "Range:",
+                "0"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 27,
+          "text": "Components: V, S, M"
+        },
+        {
+          "page": 27,
+          "table": {
+            "rows": [
+              [
+                "Duration:",
+                "6 rounds"
+              ],
+              [
+                "Casting Time:",
+                "1 round"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 27,
+          "text": "Area of Effect: Special Saving Throw: None"
+        },
+        {
+          "page": 27,
+          "text": "This spell transformed one of the caster’s arms into a wriggling, eel-like gray tentacle, which was rubbery, flexible, could readily adhere to surfaces or grip things (and release them whenever desired) and was retractable and extensible from the length of the original arm 36 feet long. The tentacle could grasp or manipulate objects (at a -2 penalty from the caster’s normal Dexterity), wield weapons (at a -2 penalty to attack rolls), con-strict for 1d8 points of damage plus 1 point per level of the cast-\n\ner in a round, or enact its withering power (if the caster wills it to), sucking life energy from a living body it was touching.\n\nTo wither, the tentacle had to make a successful attack roll at the caster’s THAC0 with a +4 bonus. A successful withering attack inflicted 1d8 points of damage plus 1 point per level of the caster and the loss of sensory or motive use of the struck body part for one round with no saving throw. (Determine which body part was struck through random dice roll between possible targets.) If the head was struck, a round of blindness and deafness inescapably resulted. If a leg was struck, that leg couldn’t move for one round. A struck arm couldn’t move or hold things and dropped anything already in its grasp. The tentacle could repeatedly affect a victim, inflicting another 1d8 points of life-draining damage plus 1 point per level of the caster each round and disabling a new limb or the same limb—if it could maintain contact with the being.\n\nThe caster could end this spell early at any time by silent act of will, causing the tentacle to melt slowly away. While the tentacle was disappearing, the caster didn’t have any use of the tentacle/limb for one round. While the tentacle was in existence, the caster couldn’t engage in other spellcasting and could have limited mobility or was hampered in some activities.\n\nThe material components of this spell were a fragment of bone or small complete bone and a piece of rubber or eel flesh."
+        }
+      ],
+      "incomplete": false,
+      "book": "Netheril: Encyclopedia Arcana",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-netheril:conjureairelemental-27-1-39101": {
+      "sections": [
+        {
+          "page": 27,
+          "text": "7th Level Conjure Air Elemental\n\n(Conjuration/Summoning) Reversible"
+        },
+        {
+          "page": 27,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Elemental Air, Summoning"
+              ],
+              [
+                "Range:",
+                "40 yards"
+              ],
+              [
+                "Components:",
+                "V, S"
+              ],
+              [
+                "Duration:",
+                "1 turn/level"
+              ],
+              [
+                "Casting Time:",
+                "1 turn"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 27,
+          "text": "Area of Effect: Special\n\nSaving Throw: None\n\nA caster who performed this spell summoned an air elemental to do his bidding. The elemental was 60% likely to have 12 Hit Dice, 35% likely to have 16 Hit Dice, and 5% likely to have 21 to 24 Hit Dice (20+1d4). Furthermore, the caster needed but to command it, and it did as he desired, for the elemental regarded the caster as a friend to be obeyed. The elemental remained until destroyed, dispelled, sent away by a dismissal or holy word spell (see the 6th-level priest spell conjure fire elemental), or the spell duration expired."
+        }
+      ],
+      "incomplete": false,
+      "book": "Netheril: Encyclopedia Arcana",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-netheril:gateofdoom-27-1-61301": {
+      "sections": [
+        {
+          "page": 27,
+          "text": "Gate of Doom (Conjuration/Summoning)"
+        },
+        {
+          "page": 27,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Jergal"
+              ],
+              [
+                "Range:",
+                "10 yards"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 27,
+          "text": "Components: V, S, M"
+        },
+        {
+          "page": 27,
+          "table": {
+            "rows": [
+              [
+                "Duration:",
+                "1 round/level"
+              ],
+              [
+                "Casting Time:",
+                "1 round"
+              ],
+              [
+                "Area of Effect:",
+                "10 square feet/level"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 27,
+          "text": "Saving Throw: None"
+        },
+        {
+          "page": 28,
+          "text": "This spell created a wall of negative energy that was actually a portal to the Negative Energy Plane. A gate of doom appeared as a shimmering curtain of lightless black. Any mortal creature who touched a gate of doom suffered 2d6 points of damage and per-manently lost one level or Hit Die per round of contact. Beings foolish enough to pass through this curtain were instantly trans-ported to the Negative Energy Plane, almost certainly causing their deaths. The portal was a one-way door, and no parallel opening back to the Prime Material existed on its other side.\n\nThe spellcaster could cast this spell in any loosely rectangular configuration equal to 10 square feet in surface area per level of experience of the priest casting the spell. Once cast, the location of the gate of doom was fixed and couldn’t be moved by the priest or anyone else until the effect faded. This spell couldn’t be cast on any living creature. Attempting to do so caused the gate of doom to appear nearby in a random location.\n\nThe spell negative plane protection provided complete immu-nity to this spell while it was in effect, including preventing an individual from passing into the Negative Energy Plane, All undead creatures except mummies (or any other type of undead tied to the Positive Energy Plane) could ignore this spell’s effects as well.\n\nLevel-draining undead, energy drain spells, and enervation spells cast within 100 yards of a gate of doom always operated at twice their maximum effect.\n\nThe material components of this spell were a small piece of a burial shroud and the priest’s holy symbol."
+        }
+      ],
+      "incomplete": false,
+      "book": "Netheril: Encyclopedia Arcana",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-netheril:spellward-28-1-3040": {
+      "sections": [
+        {
+          "page": 28,
+          "text": "Spell Ward\n\n(Abjuration)"
+        },
+        {
+          "page": 28,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Mystryl"
+              ],
+              [
+                "Range:",
+                "Touch"
+              ],
+              [
+                "Components:",
+                "V, S"
+              ],
+              [
+                "Duration:",
+                "1 round/level"
+              ],
+              [
+                "Casting Time:",
+                "1 round"
+              ],
+              [
+                "Area of Effect:",
+                "One being"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 28,
+          "text": "Saving Throw: None\n\nThis powerful magic conferred upon the caster or a single living touched spell recipient complete personal immunity to one specific, named arcanist spell of each level (for example, Volhm’s bolt, not just any lightning spell), which had to be determined during casting. In addition, a spell ward afforded protection against any one form of damage of both natural and magical origins (typical forms were cold, electricity, fire, acid, rot, heat, life-energy drain, and poison). However, a spell ward couldn’t prevent the contraction of any disease.\n\nCasters who used this spell on themselves could—at an immedi-ate cost of 1d6 points of damage to themselves—transfer the pro-tection of the ward to another being through touch. (Unaware or unwilling recipients required a successful attack versus AC 10 to touch.) Such a transfer didn’t affect the duration of the ward; only the remaining time of protection was gained. No second transfer could be made, and a being who was not the spells caster couldn’t transfer a spell ward to anyone. Spell ward didn’t work on automa-tons (such as golems) or undead creatures."
+        }
+      ],
+      "incomplete": false,
+      "book": "Netheril: Encyclopedia Arcana",
+      "edition": "2e",
+      "printing": "1996"
+    }
+  }
+}

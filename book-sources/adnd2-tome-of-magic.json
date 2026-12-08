@@ -1,0 +1,3485 @@
+{
+  "bookId": "adnd2-tome-of-magic",
+  "entries": {
+    "published-magic:extra:adnd2-tome-of-magic:aroma-of-dreams": {
+      "sections": [
+        {
+          "page": 125,
+          "text": "Aroma of Dreams: All creatures who come with-in 5' of the wearer of this oil are put to sleep. Po-tential victims are allowed a saving throw vs. spell. If successful, the victim suffers no effect and may remain near the wearer without need of further saving throws. If the roll is failed, the creature slumps to the ground, the victim of a magical slumber that lasts ld4 + 4 rounds.\n\nWhen an application of the oil is worn, the scent is potent for 3d4 rounds. After this time, the perfume evaporates and another dose must be applied if the wearer wishes to renew the effect."
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "1-4",
+                "Aroma of Dreams",
+                "300"
+              ]
+            ]
+          },
+          "title": "Table 4"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:curdled-death": {
+      "sections": [
+        {
+          "page": 125,
+          "text": "Curdled Death: Perhaps the most powerful of all aromatic oils, the smell of curdled death has the ability to slay all living creatures of 3 or fewer Hit Dice or experience levels who come within 5' of the wearer. Magical, undead, and extraplanar creatures are immune to this oil, as are all crea-tures of 4 or more Hit Dice or experience levels.\n\nUpon smelling the oil, potential victims are al-lowed a saving throw vs. spell. If successful, a creature suffers no effect and may remain near the wearer without need of further saving throws. Those who fail the save drop dead in their tracks.\n\nWhen a dose is worn, it remains potent enough to kill creatures for Id3 rounds. After this time, the fragrance evaporates and another dose must be applied if the wearer wishes to renew the ef-fect."
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "5-6",
+                "Curdled Death",
+                "750"
+              ]
+            ]
+          },
+          "title": "Table 4"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:murdock-s-insect-ward": {
+      "sections": [
+        {
+          "page": 125,
+          "text": "Murdock's Insect Ward: This fragrance is a boon to travelers, since it repels insectoid creatures (both normal and monstrous) that come within 5"
+        },
+        {
+          "page": 125,
+          "text": "feet of the wearer of this fragrance. Insectoid monsters with Intelligence scores of 5 or more are allowed a saving throw vs. spell. If successful, they suffer no effects and may remain near the wearer without need of further saving throws. If the save is failed, the creature cannot approach within 5 feet of the wearer. (Note that this still may be close enough to cause harm.) One dose is effective for Id3 + 1 hours."
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "7-12",
+                "Murdock's Insect Ward",
+                "200"
+              ]
+            ]
+          },
+          "title": "Table 4"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:starella-s-aphrodisiac": {
+      "sections": [
+        {
+          "page": 125,
+          "text": "Starella's Aphrodisiac: Any creature of a similar race and opposite sex who approaches within 5 feet of the wearer becomes thoroughly enamored with the wearer as if under the effect of a power-ful charm. Potential victims are allowed a saving throw vs. spell. If the roll is successful, the victim suffers no effects and may remain near the wearer without need of further saving throws.\n\nIf the save is failed, the creature is charmed as long as he or she remains within 5' of the wearer (as long as the aphrodisiac is still potent) plus 2d4 turns outside that area. An affected creature re-gards the wearer as a trusted friend, ally, and ro-mantic interest to be heeded and protected. The charmed individual does not behave as if he were a mindless automaton, but any word or action of the wearer is viewed in the most favorable way. This attitude does not extend to others, and it is possible for the person so enamored to be over-come by jealousy, viewing all others (especially other victims) as potential rivals.\n\nWhen a dose of Starella's aphrodisiac is worn, it remains potent for 3d4 turns. After this time, the perfume evaporates and another dose must be applied if the wearer wishes to renew the effect."
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "18-20",
+                "Starella's Aphrodisiac",
+                "250"
+              ]
+            ]
+          },
+          "title": "Table 4"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:potion-of-elemental-control": {
+      "sections": [
+        {
+          "page": 125,
+          "text": "Potion of Elemental Control: When this potion is consumed, the imbiber can influence one or two elementals in a manner similar to a charm mon-ster spell. The elementals must be within 60 feet of the imbiber and are allowed a saving throw vs. petrification to avoid the effect. If only one ele-mental is influenced, it is subject to a —4 penalty on its save. If two are influenced, their saving throws gain a + 2 bonus because the effect of the potion is weakened.\n\nIf either elemental is controlled by another wiz-ard, it gains a +2 bonus to its saving throw. Note that if the elemental was summoned by the 5th-level conjure elemental spell, the summoner has a 50% chance of dispelling the creature. Control lasts for 5d6 rounds."
+        },
+        {
+          "page": 127,
+          "text": "The type of elemental subject to a particular potion is randomly determined."
+        },
+        {
+          "page": 127,
+          "table": {
+            "rows": [
+              [
+                "1",
+                "Air"
+              ],
+              [
+                "2",
+                "Earth"
+              ],
+              [
+                "3",
+                "Fire"
+              ],
+              [
+                "4",
+                "Water"
+              ]
+            ],
+            "headers": [
+              "D4 Roll",
+              "Elemental Type"
+            ]
+          }
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "16-17",
+                "Potion of Elemental Control",
+                "600"
+              ]
+            ]
+          },
+          "title": "Table 4"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:oil-of-elemental-plane-invulnerability": {
+      "sections": [
+        {
+          "page": 127,
+          "text": "Oil of Elemental Plane Invulnerability: These precious oils provide total invulnerability against the elemental forces on one inner plane, as well as offering the same protection as the oil of elemen-tal invulnerability. Any character covered in the oil suffers no ill effects from the harsh environ-ments of the elemental, para-elemental, and quasi-elemental planes. Attacks by elemental creatures are effective, but with a - 1 penalty per die of damage.\n\nA flask of oil contains enough oil to coat one man-sized creature six times or six individuals once. An application is effective for 24 hours.\n\nThe protection the oil offers is determined ran-domly with two die rolls. First, Id4 is rolled to select a table below: 1 = Table A, 2 = Table B, 3 = Table C, 4 = Table D. Second, Id4 is rolled on that table."
+        },
+        {
+          "page": 127,
+          "table": {
+            "headers": [
+              "D4 Roll",
+              "Plane"
+            ],
+            "rows": [
+              [
+                "1",
+                "Air"
+              ],
+              [
+                "2",
+                "Water"
+              ],
+              [
+                "3",
+                "Earth"
+              ],
+              [
+                "4",
+                "Fire"
+              ]
+            ]
+          },
+          "title": "Table A"
+        },
+        {
+          "page": 127,
+          "table": {
+            "headers": [
+              "D4 Roll",
+              "Plane"
+            ],
+            "rows": [
+              [
+                "1",
+                "Smoke"
+              ],
+              [
+                "2",
+                "Ice"
+              ],
+              [
+                "3",
+                "Ooze"
+              ],
+              [
+                "4",
+                "Magma"
+              ]
+            ]
+          },
+          "title": "Table B"
+        },
+        {
+          "page": 127,
+          "table": {
+            "headers": [
+              "D4 Roll",
+              "Plane"
+            ],
+            "rows": [
+              [
+                "1",
+                "Lightning"
+              ],
+              [
+                "2",
+                "Steam"
+              ],
+              [
+                "3",
+                "Radiance"
+              ],
+              [
+                "4",
+                "Minerals"
+              ]
+            ]
+          },
+          "title": "Table C"
+        },
+        {
+          "page": 127,
+          "table": {
+            "headers": [
+              "D4 Roll",
+              "Plane"
+            ],
+            "rows": [
+              [
+                "1",
+                "Vacuum"
+              ],
+              [
+                "2",
+                "Salt"
+              ],
+              [
+                "3",
+                "Ash"
+              ],
+              [
+                "4",
+                "Dust"
+              ]
+            ]
+          },
+          "title": "Table D"
+        },
+        {
+          "page": 127,
+          "text": "Anyone covered in the oil can see, breathe, and move in the respective plane without difficulty. Just as a character can move through flames or water without difficulty when covered in the proper oil, a character doused in the oil of earth can pass through the stone of the elemental plane of Earth as if it were air."
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "13",
+                "Oils of Elemental Plane Invulnerability",
+                "5,000"
+              ]
+            ]
+          },
+          "title": "Table 4"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:oil-of-preservation": {
+      "sections": [
+        {
+          "page": 127,
+          "text": "Oil of Preservation: Any nonliving, non-magical object may be coated with a layer of oil of preser-vation. If every surface of the object is covered, it will suffer no ill effects from the passage of time. Thus, wood will not rot, metal will not rust, and masonry will not crumble. The oil provides pro-"
+        },
+        {
+          "page": 127,
+          "text": "tection from both natural and magical aging.\n\nOne flask of oil of preservation will protect 1 cubic foot of surface area. The effects of the oil wear off after one century, at which time normal aging resumes."
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "14-15",
+                "Oil of Preservation",
+                "750"
+              ]
+            ]
+          },
+          "title": "Table 4"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:powder-of-the-black-veil": {
+      "sections": [
+        {
+          "page": 127,
+          "text": "Powder of the Black Veil: This sooty, black pow-der causes temporary magical blindness to all those in the area of effect. If a creature's saving throw is successful, he suffers no effects. If the roll fails, the creature is blinded and suffers a — 4 penalty to attack rolls, a - 4 penalty to Armor Class, and a +2 penalty to initiative rolls. Blind-ness persists each round until the victim succeeds at a saving throw vs. spell, at which time the ef-fect is instantly negated. An entire packet or blow tube must be used for each application."
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "6-7",
+                "Powder of the Black Veil",
+                "1,000"
+              ]
+            ]
+          },
+          "title": "Table 11"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:powder-of-coagulation": {
+      "sections": [
+        {
+          "page": 127,
+          "text": "Powder of Coagulation: When placed on an open wound, a pinch of this yellow powder stops all bleeding and heals Id6 hit points of damage. Each pouch or packet contains 4d4 pinches. A blow tube contains one use, but stops bleeding and heals Id4 hit points for all creatures in the area of effect."
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "8-9",
+                "Powder of Coagulation",
+                "500"
+              ]
+            ]
+          },
+          "title": "Table 11"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:powder-of-the-hero-s-heart": {
+      "sections": [
+        {
+          "page": 127,
+          "text": "Powder of the Hero's Heart: When used, this dull red powder instills bravery in all creatures within the area of effect (both friends and enemies). It grants such creatures a morale bonus of + 2 and negates the effects of magical fear. The effect lasts for 5d4 rounds. An entire packet, pouch, or blow tube must be used for each application."
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "10-11",
+                "Powder of the Hero's Heart",
+                "750"
+              ]
+            ]
+          },
+          "title": "Table 11"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:powder-of-magic-detection": {
+      "sections": [
+        {
+          "page": 127,
+          "text": "Powder of Magic Detection: Under close inspec-tion, this ordinary-looking powder can be seen"
+        },
+        {
+          "page": 128,
+          "text": "for what it truly is—an extremely fine powder of minute, crystalline granules. When this powder contacts a magical object, the crystals spark and flash with a rainbow of colors. This effect does not reveal the nature or intensity of the enchantment—only that the item is magical.\n\nA small pinch of powder is needed for each use, no matter how large or small the object. Each packet contains ldlO + 10 pinches. Powder that is placed on a nonmagical item yields no ef-fect and cannot be reused."
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "12-13",
+                "Powder of Magic Detection",
+                "1,000"
+              ]
+            ]
+          },
+          "title": "Table 11"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:ring-of-affliction": {
+      "sections": [
+        {
+          "page": 128,
+          "text": "Ring of Affliction: When an identify spell is used on this cursed ring, it will appear to be a ring of resistance. The ring will function as such until the wearer makes a saving throw to any school in op-position to the school represented by the ring. The school of magic represented can be deter-mined by rolling Id8 on the table below."
+        },
+        {
+          "page": 128,
+          "table": {
+            "rows": [
+              [
+                "1",
+                "Abjuration"
+              ],
+              [
+                "2",
+                "Alteration"
+              ],
+              [
+                "3",
+                "Conjuration/Summoning"
+              ],
+              [
+                "4",
+                "Enchantment /Charm"
+              ],
+              [
+                "5",
+                "Illusion/Phantasm"
+              ],
+              [
+                "6",
+                "Invocation/Evocation"
+              ],
+              [
+                "7",
+                "Lesser/Greater Divination"
+              ],
+              [
+                "8",
+                "Necromancy"
+              ]
+            ],
+            "headers": [
+              "",
+              "D8 Roll Represented School"
+            ]
+          }
+        },
+        {
+          "page": 128,
+          "text": "The first time the wearer of a ring of affliction makes a saving throw against any school in op-position to the school of the ring worn, the ring of affliction's true properties are revealed. The ring causes the wearer to suffer a —2 penalty on all saving throws vs. spells of the ring's opposing school or schools. Once this power is activated, the beneficial effects of the ring no longer oper-ate. Once the curse has been activated, the wear-er can remove the ring only through a remove curse spell."
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "1-3",
+                "Affliction",
+                "—"
+              ]
+            ]
+          },
+          "title": "Table 5"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:ring-of-armoring": {
+      "sections": [
+        {
+          "page": 128,
+          "text": "Ring of Armoring: A wizard wearing this ring gains an additional +1 bonus to any AC bonus he receives from casting a spell upon himself. Thus, an armor spell grants the wizard AC 5 in-stead of AC 6, and a shield spell grants the wizard AC 1 versus hand-hurled missiles instead of AC\n\n2. Restrictions that apply to a spell (for example, armor does not affect a character already wear-ing armor) are in no way altered through use of this ring."
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "4-6",
+                "Armoring (W)",
+                "2,000"
+              ]
+            ]
+          },
+          "title": "Table 5"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:ring-of-bureaucratic-wizardry": {
+      "sections": [
+        {
+          "page": 128,
+          "text": "Ring of Bureaucratic Wizardry: This cursed ring is indistinguishable from a ring of wizardry, but has one important difference. When a wizard casts any spell while wearing the ring, a sheaf of papers and a quill pen suddenly appear in his hand. The papers are forms that must be filled out in triplicate explaining the effects of the spell, why the wizard wishes to cast it, whether it is for business or pleasure, and so on. The forms must be filled out before the effects of the spell will oc-cur. The higher the level of the spell cast, the more complicated the forms become. Filling out the forms requires one round per level of spell.\n\nAs soon as the papers are filled out, the forms and the pen disappear and the spell effects occur as the spellcaster desired.\n\nThe ring cannot be removed willingly. Remove curse or a similar spell must be cast upon the wearer in order to remove the ring."
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "7-8",
+                "Bureaucratic Wizardry (W)",
+                "—"
+              ]
+            ]
+          },
+          "title": "Table 5"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:ring-of-elemental-metamorphosis": {
+      "sections": [
+        {
+          "page": 128,
+          "text": "Ring of Elemental Metamorphosis: There are four types of these rings, each corresponding to one of the four elements. When one of these rings is discovered, the type is determined randomly."
+        },
+        {
+          "page": 128,
+          "table": {
+            "headers": [
+              "D4 Roll",
+              "Element"
+            ],
+            "rows": [
+              [
+                "1",
+                "Air"
+              ],
+              [
+                "2",
+                "Earth"
+              ],
+              [
+                "3",
+                "Fire"
+              ],
+              [
+                "4",
+                "Water"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 128,
+          "text": "Each of these rings has the power to poly-morph the wearer into an elemental of the appro-priate type. When the transformation occurs, the subject's equipment is absorbed into his new form. The affected character retains his mental abilities, but cannot cast spells.\n\nCharacters who are not accustomed to the new form suffer a —2 penalty on attack rolls until they successfully strike an opponent in two con-secutive combat rounds. After this occurs, it is assumed they have mastered their new shape.\n\nThe polymorphed character acquires the form and physical abilities of the appropriate elemen-tal. This includes Armor Class (but the character is subject to attacks by weapons of less than +2 enchantment), movement rates, and attack rou-tines (including special attacks). Hit points and saving throws are identical to those for the char-acter's natural form.\n\nAdditionally, the character is immune to dam-age from exposure to the element he has become, and may move and breathe freely within the nat-ural element. Thus, a character metamorphosed into a fire elemental could swim in a pool of non-"
+        },
+        {
+          "page": 129,
+          "text": "magical lava without risk of injury, but the same character could be damaged by magical fire, such as that from a fireball spell.\n\nThe ring may be used once per day for Id4 + 1 turns, at which time the character reverts to his normal form. The wearer can end the metamor-phosis at any time. When returning to his own form, the wearer regains Idl2 hit points.\n\nIf a successful dispel magic spell is cast upon the subject at any time while he is transformed, he is forced back into his normal form and must succeed at a system shock roll or die. The wearer returns to his own form when slain or when the effect is dispelled, but no hit points are restored in these cases."
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "9-11",
+                "Elemental Metamorphosis",
+                "3,000"
+              ]
+            ]
+          },
+          "title": "Table 5"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:ring-of-fortitude": {
+      "sections": [
+        {
+          "page": 129,
+          "text": "Ring of Fortitude: When worn, the ring of forti-tude grants the wearer a bonus of +4 to one ran-domly selected ability score (roll Idl2: 1-6 = Dexterity, 7-11 = Wisdom, 12 = Constitu-tion) for the purposes of spell resolution only. It does not affect ability checks or other aspects of ability scores, except those as a direct result of spells or spell-like abilities.\n\nFor example, a character with a natural Consti-tution of 14 would have an enhanced score of 18 while wearing such a ring. He does not gain any extra hit points from wearing it, but his system shock for resolving the polymorph other spell is increased to 99%. With the Constitution-enhancing ring, the bonuses even apply to the raise dead and resurrection spells. All effects are lost when the wearer removes the ring."
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "12-14",
+                "Fortitude",
+                "1,000"
+              ]
+            ]
+          },
+          "title": "Table 5"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:ring-of-randomness": {
+      "sections": [
+        {
+          "page": 129,
+          "text": "Ring of Randomness: When an identify spell is cast on this cursed clerical ring, it radiates the au-ra of a beneficial ring to disguise its nature. The DM should roll ldlOO to determine the ring's power."
+        },
+        {
+          "page": 129,
+          "table": {
+            "headers": [
+              "D100 Roll",
+              "Power"
+            ],
+            "rows": [
+              [
+                "01-25",
+                "protection from evil"
+              ],
+              [
+                "26-40",
+                "continual light"
+              ],
+              [
+                "41-60",
+                "bless"
+              ],
+              [
+                "61-70",
+                "cure light wounds"
+              ],
+              [
+                "71-80",
+                "remove fear"
+              ],
+              [
+                "81-90",
+                "heat metal"
+              ],
+              [
+                "91-100",
+                "cure blindness or deafness"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 129,
+          "text": "A ring can be used three times per day at the 12th level of ability. Each ring functions normally half the time, providing the indicated power. However, the ring's curse causes the reverse of the desired effect to manifest 50% of the time. The DM should roll secretly each time the ring is used"
+        },
+        {
+          "page": 129,
+          "text": "to determine whether the result is the desired ef-fect or the reversed effect. Thus, a person casting continual light has a 50% chance of getting either light or darkness.\n\nIf the ring is used to cure blindness or deafness, a reversed result yields a special curse. Since cause blindness has no effect on a blind character, the ring further distorts the spell effect by shifting to cause deafness. Thus, a priest attempting to cast cure blindness whose ring indicated a re-versed result would cause his victim to become deaf.\n\nIn addition, the priest runs the risk of his spells reversing every time he uses a reversible spell (even those cast normally).\n\nThe ring can be removed only with a success-fully cast dispel magic spell."
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "15-17",
+                "Randomness (P)",
+                "—"
+              ]
+            ]
+          },
+          "title": "Table 5"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:ring-of-resistance": {
+      "sections": [
+        {
+          "page": 129,
+          "text": "Ring of Resistance: This ring grants a wizard a saving throw bonus identical to the bonus gained by a specialist in a particular school of magic. The magical school affected is randomly deter-mined on the table below by rolling Id8."
+        },
+        {
+          "page": 129,
+          "table": {
+            "rows": [
+              [
+                "1",
+                "Abjuration"
+              ],
+              [
+                "2",
+                "Alteration"
+              ],
+              [
+                "3",
+                "Conjuration/Summoning"
+              ],
+              [
+                "4",
+                "Enchantment/Charm"
+              ],
+              [
+                "5",
+                "Illusion/Phantasm"
+              ],
+              [
+                "6",
+                "Invocation/Evocation"
+              ],
+              [
+                "7",
+                "Lesser/Greater Divination"
+              ],
+              [
+                "8",
+                "Necromancy"
+              ]
+            ],
+            "headers": [
+              "",
+              "D8 Roll Affected School"
+            ]
+          }
+        },
+        {
+          "page": 129,
+          "text": "When required to save against a spell from that school, the wearer gains a +1 bonus to his saving throw. When the wearer casts a spell from that school, his opponent suffers a —1 modifier to all saving throws. This ring does not allow a wizard to cast spells from a school in opposition to his own.\n\nThese modifiers are cumulative with all others, including those in effect for specialization."
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "18-20",
+                "Resistance (W)",
+                "1,000"
+              ]
+            ]
+          },
+          "title": "Table 5"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:rod-of-distortion": {
+      "sections": [
+        {
+          "page": 130,
+          "text": "Rod of Distortion: This unpredictable device is capable of affecting the operation of all rods, staves, and wands within a 20-foot radius for a single round. The wielder rolls ld20. On a roll of 1-15, the rod of distortion does not influence oth-er items. On a roll of 16-19, it acts as a wand of negation and rods, staves, and wands within 20 feet simply do not function during that round (but are otherwise unaffected). On a roll of 20, the rod of distortion completely disrupts the functioning of rods, staves, and wands. This dis-tortion results in the backfiring of these devices, causing maximum damage to their users if the item is used during that round (e.g., a wand of lightning will fire a backward-directed bolt strik-ing its user, a rod of cancellation will affect one random magical item possessed by its owner, and so on). Items used by the wielder of the rod are unaffected.\n\nThis rod cannot be recharged."
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "1-4",
+                "Rod of Distortion",
+                "5,000"
+              ]
+            ]
+          },
+          "title": "Table 6"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:staff-of-the-elements": {
+      "sections": [
+        {
+          "page": 130,
+          "text": "Staff of the Elements: This powerful item appears to be a staff +2. If it is grasped by an elemental-ist, however, its true powers become evident.\n\nA staff of the elements is charged by the life-force of an elemental trapped within it. The staff has charges equal to the number of Hit Dice of the elemental multiplied by 2. Thus, a staff holding a 12 HD elemental has 24 charges. Every time two charges are expended, the elemental loses one Hit Die. When all charges are used, the elemental dies and the staff becomes dormant.\n\nIf a dormant staff is used to successfully strike an elemental, the creature must immediately at-tempt a saving throw vs. rods, staves, and wands. If the save is failed, the elemental is ab-sorbed into the staff, thereby recharging the de-vice. If the roll is successful, the creature avoids the effect, but suffers normal damage from the strike of the magical staff (Id6 +2).\n\nIt is possible to absorb an elemental only if the staff is dormant. Only one elemental may be held in the staff at one time.\n\nThe staff holds the following powers that do not drain charges; each may be used once per day even if the staff does not hold an elemental:\n\n• affect normal fires\n\n• detect elementals within a 100' radius\n\n• fool's gold\n\n• metamorphose liquids*\n\n• wall of fog"
+        },
+        {
+          "page": 130,
+          "text": "An occupied staff has the following powers de-pending upon the type of elemental trapped with-in. For example, if a fire elemental is held in the staff, only those powers related to fire are availa-ble. Each requires the expenditure of one charge per use:\n\nstinking cloud\n\nAir:\n\nwind wall"
+        },
+        {
+          "page": 130,
+          "table": {
+            "rows": [
+              [
+                "Earth:",
+                "dig Maximilian's stony grasp*"
+              ],
+              [
+                "Fire:",
+                "fireball pyrotechnics"
+              ],
+              [
+                "Water:",
+                "water breathing watery double*"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 130,
+          "text": "The following powers drain two charges per use:"
+        },
+        {
+          "page": 130,
+          "table": {
+            "rows": [
+              [
+                "Air:",
+                "• cloudkill • solid fog"
+              ],
+              [
+                "Earth:",
+                "• passwall • transmute rock to mud"
+              ],
+              [
+                "Fire:",
+                "• fire shield • wall of fire"
+              ],
+              [
+                "Water:",
+                "• airy water • wall of ice"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 130,
+          "text": "The most powerful abilities of the staff drain four charges per use:"
+        },
+        {
+          "page": 130,
+          "table": {
+            "rows": [
+              [
+                "Air:",
+                "• airboat* • suffocate*"
+              ],
+              [
+                "Earth:",
+                "• crystalbrittle • stone to flesh (reversible)"
+              ],
+              [
+                "Fire:",
+                "• Forest's fiery constrictor* • Malec-Keth's flame fist*"
+              ],
+              [
+                "Water:",
+                "• Abi-Dalzim's horrid wilting* • transmute water to dust"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 130,
+          "text": "The powers of a staff of the elements may be used only by an elementalist. Note that elementalists are restricted against the use of spells and magical items of the element that di-rectly opposes their element of specialty. Thus, an elementalist specializing in water cannot use the staff's powers if it contains a fire elemental.\n\nUsing a staff of the elements can be dangerous. Each time a power is used that requires the ex-penditure of one or more charges, there is a 5% chance that the trapped elemental bursts forth, destroying the staff in the process. A successful dispel magic spell cast on the staff automatically releases the creature. An escaped elemental will certainly seek revenge against its tormenter.\n\nPowers marked with an asterisk (*) are new spells found in this book."
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "5-6",
+                "Staff of the Elements (W)",
+                "10,000"
+              ]
+            ]
+          },
+          "title": "Table 6"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:wand-of-corridors": {
+      "sections": [
+        {
+          "page": 131,
+          "text": "Wand of Corridors: This wand allows its user to clear short corridors through the plane of elemen-tal Earth and the quasi-elemental plane of Miner-als. It does not function on any other plane, although it radiates magic. It is especially useful on the plane of minerals since travelers need not contact the sharp edges of the minerals.\n\nOne charge clears a 10'x 10'x 50' path. The corridor is completed in 1 turn. The wand has no effect on animals or living creatures. Thus, if the wand clears a path through a space occupied by an earth elemental, the creature is unharmed, but is alerted to persons in the corridor. The wand can be recharged."
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "7-12",
+                "Wand of Corridors",
+                "4,000"
+              ]
+            ]
+          },
+          "title": "Table 6"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:wand-of-element-transmogrification": {
+      "sections": [
+        {
+          "page": 131,
+          "text": "Wand of Element Transmogrification: This wand changes a quantity of one element into an equal amount of another element (water into fire, earth into air, etc.). The element to be affected must be within 60 feet of the wielder, who merely points the wand at the element and speaks the command word. For every 10 cubic feet (or portion thereof) transformed, one charge is drained from the wand.\n\nThe transmogrification is permanent unless a successful dispel magic is cast on the element.\n\nElements created by this wand have special characteristics. Fire requires no fuel to burn. Wa-ter never evaporates. Air is absolutely pure, but unless contained, the air mingles with the atmos-phere and is lost forever. Earth can appear as soil, sand, clay, or stone, at the wielder's option. It is not possible to create treasure such as valuable metals or gemstones with this wand.\n\nThis wand has no effect upon creatures of any kind, except those from the Elemental planes. By changing such creatures into their element of op-position (fire into water, air into earth, etc.), the creature is totally obliterated. Thus, transmuting a water elemental into fire disintegrates it.\n\nA creature attacked by the wand is allowed a saving throw vs. rods, staves, and wands. If the save is failed, the elemental is destroyed. If the save is successful, the creature is not obliterated outright, but suffers 6d6 points of damage and re-tains its true form.\n\nIn attacking an elemental, the number of Hit Dice of the elemental determines the number of charges used: 1 charge for an 8 HD elemental, 2 charges for a 12 HD elemental, and 3 charges for a 16 HD elemental. It is not possible to use this wand to change an elemental into another type of elemental."
+        },
+        {
+          "page": 131,
+          "text": "The wand may be used once per round. It may be recharged."
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "13-14",
+                "Wand of Element Transmogrification",
+                "2,000"
+              ]
+            ]
+          },
+          "title": "Table 6"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:wand-of-misplaced-objects": {
+      "sections": [
+        {
+          "page": 131,
+          "text": "Wand of Misplaced Objects: This wand emits a multitude of golden orbs that rush toward a tar-get creature. The orbs surround the victim and swirl around him wildly for 1 round. During this time the victim is confused and can take no action.\n\nAt the end of the round, the orbs vanish and the victim is free to act. He discovers, however, that all objects on his person have been moved. Some items are inconveniently located, while others are nowhere to be seen. A warrior might find his magical ring on one of his toes, his sword in his pants, his gold pieces in the sheath of his sword, and his breastplate on his head. The more possessions a victim owns, the more confused the situation becomes. The DM is encouraged to be devious.\n\nBecause of the chaotic placement of items, the victim suffers several penalties. Movement is re-duced by half. Armor class of characters wearing armor is reduced by 2, since pieces are not worn properly. Attack rolls made by the victim are made at a — 2 penalty. These penalties are elimi-nated if the victim devotes 2-5 rounds (Id4 +1) to rearranging his gear.\n\nA character requiring an item carried in a back-pack, pouch, pocket, or other container must spend 2-12 (2d6) rounds searching for the item. This penalty is canceled if 3 turns are spent un-packing and repacking all gear.\n\nThe DM must define the locations of objects any time a character reaches for them or if they impair motion or sight. When deciding locations of objects, the DM should state the obvious ef-fects of impaired sight and movement immedi-ately, such as boots worn on hands or a cloak over the face.\n\nItems held within a bag of holding, Heward's handy haversack, or other magical containers are unaffected. However, the containers themselves are subject to relocation.\n\nThe wand uses one charge per attack. It may be recharged."
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "15-17",
+                "Wand of Misplaced Objects",
+                "2,000"
+              ]
+            ]
+          },
+          "title": "Table 6"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:wand-of-prime-material-pocket": {
+      "sections": [
+        {
+          "page": 131,
+          "text": "Wand of Prime Material Pocket: This wand al-lows a spherical pocket to be created in any plane. The conditions within the pocket are simi-lar to the environment of the wielder's Prime Ma-terial plane. The pocket typically contains ground, air, and a controlled temperature. The lower third of the sphere is usually occupied by land and water, while the upper portion of the"
+        },
+        {
+          "page": 132,
+          "text": "sphere is usually occupied by atmosphere.\n\nThe surface of the pocket is semipermeable, al-lowing creatures to exit and enter the sphere, but keeps the elemental conditions of the pocket completely separate from the elemental plane.\n\nOne charge creates a sphere 10' in diameter. If the wielder wishes, multiple charges can be used to create larger spheres. Thus, a 3O'-diameter sphere could be created using three charges.\n\nThe conditions inside the pocket are of the wielder's choosing, although they must be similar to an area that naturally exists on the Prime Ma-terial plane. The pocket cannot contain buildings or man-made items.\n\nThe pocket lasts ld6+6 hours on any plane other than the plane of Fire, on which the pocket will last Id6 hours. The wielder may choose to use the wand before the pocket dissipates to ex-tend the life of the existing pocket. The pocket can be destroyed through the use of a dispel mag-ic spell. The wand is not rechargeable."
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "18-20",
+                "Wand of Prime Material Pocket",
+                "5,000"
+              ]
+            ]
+          },
+          "title": "Table 6"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:air-spores": {
+      "sections": [
+        {
+          "page": 132,
+          "text": "Air Spores: Rumors indicate that the famed wiz-ard Mordom created these odd, pollenlike spores. Only a few mages know how to make them today. Air spores that still exist are usually sequestered as specimens of study in the labs of powerful wizards.\n\nWhen air spores are ingested by a creature, the spores work their way into the creature's lungs. There they grow, reproduce, and die. While liv-ing out their lives, they create oxygen that the host body can use to breathe when deprived of oxygen from the environment. The spore colony can live for 2d4 days.\n\nIn a normal environment, the spores hinder the character's normal respiration, causing all Con-stitution checks to be made with a —4 penalty. Fortunately, 12 hours of breathing in a normal environment for each day the spores were used will clear the lungs of the colony."
+        },
+        {
+          "page": 124,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "1",
+                "Air Spores",
+                "500"
+              ]
+            ]
+          },
+          "title": "Table 13"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:amulet-of-extension": {
+      "sections": [
+        {
+          "page": 132,
+          "text": "Amulet of Extension: When desired by the cast-er, this amulet can be used to increase the dura-tion of 1st- and 2nd-level spells by 50%, and the duration of 3rd- and 4th-level spells by 25%. Fractions of one-half and above are rounded up (e.g., a spell with duration of 1 round extended to IV2 rounds is rounded to 2 rounds). Fractions less than one-half are rounded down (e.g., a spell with 1 round duration extended to IV4 rounds is rounded down to 1 round and thus gains no benefit from the amulet)."
+        },
+        {
+          "page": 132,
+          "text": "The amulet has no effect on spells with instan-taneous or permanent durations. A maximum of ldlO +4 spell levels can be affected by the amulet each day. Each amulet has its own individual lim-it, secretly determined when it is found. If this limit is exceeded on any given day, the amulet shatters and is destroyed permanently."
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "1-2",
+                "Amulet of Extension (W)",
+                "1,000"
+              ]
+            ]
+          },
+          "title": "Table 8"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:amulet-of-far-reaching": {
+      "sections": [
+        {
+          "page": 132,
+          "text": "Amulet of Far Reaching: When willed by the caster, this amulet increases the range of lst-level spells by 30%, 2nd-level spells by 20%, and 3rd-and 4th-level spells by 10%. Fractions of one-half and greater are rounded up; all others are round-ed down.\n\nThe amulet affects only range and does not al-ter a spell's area of effect. The amulet cannot af-fect spells with ranges of 0 or touch.\n\nA maximum of ldlO + 4 spell levels can be af-fected by the amulet each day. Each amulet has its own individual limit, secretly determined when it is found."
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "3-4",
+                "Amulet of Far Reaching (W)",
+                "1,000"
+              ]
+            ]
+          },
+          "title": "Table 8"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:amulet-of-leadership": {
+      "sections": [
+        {
+          "page": 132,
+          "text": "Amulet of Leadership: This pendant or brooch bestows a character of any level the ability of a 9th-level fighter to attract men-at-arms. The am-ulet does not attract additional men-at-arms to a fighter who has already gained his followers.\n\nA fighter normally gains troops at 9th level be-cause his name is so well known that he attracts the loyalty of other warriors. The amulet works in much the same way. When a stranger meets a character wearing the amulet, the stranger per-ceives the character to be a leader who is destined for greatness, regardless of the character's class. Just as the reputation of a 9th-level fighter spreads, so the reputation of the person wearing the amulet spreads. Roll on Table 16 of the Play-ers Handbook to determine the followers.\n\nIf the amulet is lost or destroyed, the followers immediately lose faith in their leader. They grad-ually depart or desert. Once this occurs, the char-acter's reputation is sullied such that he can never benefit from the amulet again. A fighter can, however, gain followers normally upon reaching 9th level."
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "5-6",
+                "Amulet of Leadership",
+                "5,000"
+              ]
+            ]
+          },
+          "title": "Table 8"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:amulet-of-magic-resistance": {
+      "sections": [
+        {
+          "page": 132,
+          "text": "Amulet of Magic Resistance: This powerful amu-let grants the wearer a degree of magic resistance ranging from 5% to 30%. The level of magic re-sistance is determined when the amulet is found by rolling Id6 and multiplying the result by 5. Any time the amulet is worn and a spell is cast at the wearer, the wearer is allowed a percentile roll to avoid the full effects of the spell.\n\nOnly 50% of all such amulets confer magic re-"
+        },
+        {
+          "page": 133,
+          "text": "sistance against all spells. The remaining 50% ex-tend magic resistance only to spells of 1st through 6th levels. Such amulets have no effect on spells more powerful than these. The DM should se-cretly determine this information when the ring is discovered.\n\nAll such amulets, regardless of the degree of re-sistance conferred, are delicate magical struc-tures. If the wearer rolls for magic resistance at any time and the roll is 95-00, this fragile item has been disrupted and the amulet shatters into use-less scrap."
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "7",
+                "Amulet of Magic Resistance",
+                "5,000"
+              ]
+            ]
+          },
+          "title": "Table 8"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:amulet-of-metaspell-influence": {
+      "sections": [
+        {
+          "page": 133,
+          "text": "Amulet of Metaspell Influence: This amulet does not appear to have any magical function (al-though it radiates magic if detected) until it is worn by someone using one of the dilation, far-reaching, or extension spells. When such a spell is cast, the amulet adds 50% to the functional effect of the spell. For example, if extension I is used to increase the duration of a 3rd-level spell by 50%, the wearer of this amulet can add one-half (50%) to that effect size, raising it to a 75% extension effect."
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "8",
+                "Amulet of Metaspell Influence (W)",
+                "3,000"
+              ]
+            ]
+          },
+          "title": "Table 8"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:amulet-of-perpetual-youth": {
+      "sections": [
+        {
+          "page": 133,
+          "text": "Amulet of Perpetual Youth: This amulet glows continuously with a faint, blue light. The wearer has temporary immunity to the effects of both natural and magical aging; the amulet grows old-er instead of the wearer. As the amulet ages, it gradually becomes dimmer. The amulet can ab-sorb 5-30 (5d6) years of aging, at which time its light dims completely, its magic is negated, and the wearer resumes aging at his normal rate."
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "9-10",
+                "Amulet of Perpetual Youth",
+                "2,000"
+              ]
+            ]
+          },
+          "title": "Table 8"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:bag-of-bones": {
+      "sections": [
+        {
+          "page": 133,
+          "text": "Bag of Bones: This item, usable only by priests, is a small, ordinary-looking leather pouch that contains a number of tiny bones. When these bones are scattered over a 40 by 20 yard area and the word of command is spoken, a unit of skeletons immediately springs from the ground. This unit comprises eight BATTLESYSTEM™ rules figures of skeletons (80 skeletons) armed with swords. (The statistics for this unit are: AD 6, AR 8, Hits 1, ML n/a, MV 12\". Hits from piercing and slashing weapons are reduced by half.)\n\nThe unit unconditionally obeys the combat or-ders of the priest, never checking morale. The unit fights until totally destroyed or until the sun sets (at which time the remaining skeletons crum-ble into dust). Two out of three (1-66 on ldlOO) of these bags are \"one-shot\" magical items: once the bones are used, they are gone forever. One out of three (67-100 on ldlOO) bags magically replen-"
+        },
+        {
+          "page": 133,
+          "text": "ishes itself every sunset if the bones have been used.\n\nA bag of bones will work only on a battlefield in the full heat of battle. (For the purposes of this definition, a \"battlefield\" is a place where units are in conflict and where at least 100 individuals per side are involved.) The unit will never split up, and will obey no orders other than to enter combat.\n\nCertain war deities may frown upon the use of undead or conjured troops, believing them to be unworthy and cowardly. Priests worshipping these deities may suffer divine consequences if they choose to use a bag of bones."
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "1-3",
+                "Bag of Bones (P)",
+                "3,000"
+              ]
+            ]
+          },
+          "title": "Table 10"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:bell-s-palette-of-identity": {
+      "sections": [
+        {
+          "page": 133,
+          "text": "Bell's Palette of Identity: This device offers pro-tection against polymorph spells and other magi-cal effects that change a person's physical appearance.\n\nThe item is an artist's palette covered with bright, mystical paints. To use the item, a person must paint a self-portrait. The painting does not need to be created with any expertise, but the painter must believe that the portrait is accurate.\n\nAny time a character carries his self-portrait on his person, the portrait suffers the effects of un-successful saving throws for him when mass-morph, polymorph other, polymorph any object, or seeming spells are cast on him. The portrait al-so suffers the effects if a character steps in front of a mirror of simple order.\n\nThe character's saving throw is made normally. If successful, the spell simply fails. If the saving throw is unsuccessful, the portrait is altered, re-flecting the effect of the spell, but the character is unharmed. Once the portrait suffers these effects, it no longer can offer protection for the person it represents.\n\nA person on the plane of Hades carrying a pic-ture made from Bell's palette of identity is pro-tected from the effects of fading on this plane. It is the picture that slowly fades to grey while the person retains all of his color. After two weeks in Hades, a character makes a saving throw against being trapped in Hades. If the saving throw is un-successful, the portrait becomes useless to the person who painted it.\n\nThere is always a risk that some denizen of Hades will discover a baneful use for a discarded painting. Travelers are wise not to leave such per-sonal effects behind on this plane.\n\nA single Bell's palette of identity can be used to paint 2-5 portraits."
+        },
+        {
+          "page": 124,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "2",
+                "Bell's Palette of Identity",
+                "1,000"
+              ]
+            ]
+          },
+          "title": "Table 13"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:bracers-of-brandishing": {
+      "sections": [
+        {
+          "page": 134,
+          "text": "Bracers of Brandishing: These unpredictable and bewildering items appear similar to other magical bracers, but their magic is revealed only when the character wearing them uses a charged rod, staff, or wand. When a charge is expended from such an item, the bracers of brandishing alter the charge expenditure and the local balance of magi-cal forces in a chaotic manner. The drain on the charged rod, staff, or wand is actually in the range of 5 charges to - 4 (i.e., the item is re-charged). The number of charges used is ldlO — 5 (with negative results indicating that charges are restored). If an item is reduced below zero charges by a drain, it crumbles into dust immedi-ately.\n\nItems that are not normally rechargeable can be recharged through the chaotic operation of these items except for the rod of absorption."
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "1-4",
+                "Bracers of Brandishing",
+                "3,000"
+              ]
+            ]
+          },
+          "title": "Table 9"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:brooch-of-number-numbing": {
+      "sections": [
+        {
+          "page": 134,
+          "text": "Brooch of Number Numbing: This silver or gold-en brooch (15% are set with jewels) is used to fas-ten a cloak or a cape. It magically clouds the mind of anyone conversing with the wearer of the brooch, with the confusion applying only to numbers.\n\nThe brooch must be in plain sight to have any effect. Anyone conversing with someone wearing the brooch is allowed a saving throw vs. spell to avoid the effects.\n\nIf the save is failed, the victim falls under the brooch's special enchantment. The victim forgets the relative value of numbers. He cannot remem-ber if five is greater than three or if tens are smaller than hundreds. Further, the victim does not recognize his inability to remember the val-ues of numbers. While under the influence of the brooch, the victim thinks that all numbers are pretty much the same. He will accept any claim pertaining to numbers and accept almost any fi-nancial deal set before him.\n\nThe victim remembers the relative values of coins (that gold pieces are worth more than silver pieces), but not their exact conversions. Thus, the victim is unable to remember whether two sil-ver pieces or 100 silver pieces are equal to one gold piece.\n\nThe enchantment lasts only as long as the wearer is present and for 2d6 rounds thereafter. Once the effect wears off, the victim regains his normal understanding of numbers. Furthermore, he remembers exactly what he did and said while under the influence of the brooch, although he may not be aware of the cause."
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "11",
+                "Brooch of Number Numbing",
+                "4,000"
+              ]
+            ]
+          },
+          "title": "Table 8"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:candle-of-propitiousness": {
+      "sections": [
+        {
+          "page": 134,
+          "text": "Candle of Propitiousness: This candle enhances attacks against a particular enemy within a de-fined area. The user lights the candle while speak-ing the exact name of a single foe. If the exact name is not known, the user must precisely iden-tify the foe; saying, \"the evil warrior\" isn't precise enough, but stating, \"the evil warrior who rules the village of Fair Meadows and carries a golden shield\" is sufficient.\n\nAll characters who remain within a 50-foot-radius of the lighted candle receive a + 2 bonus to all attack rolls made against the stated foe, re-gardless of whether the foe is within 50 feet of the candle. Characters who venture outside the area of effect lose the bonus. When the stated foe is within the area of effect, he suffers a —1 penalty to all his attack rolls.\n\nThere can be no interposing surfaces such as walls or doors between the candle of propitious-ness and characters whom it affects. The stated foe is not allowed a saving throw to resist the ef-fects of the candle.\n\nThe candle of propitiousness burns for up to one hour. If it is moved after it has been lit, its magic is immediately and permanently negated. Likewise, if its flame is extinguished, its magic immediately ends. Any magical or natural force capable of extinguishing a normal flame, such as a gust of wind or a splash of water, can extinguish a candle of propitiousness.\n\nA candle of propitiousness can be lit and used only once."
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "1-3",
+                "Candle of Propitiousness",
+                "750"
+              ]
+            ]
+          },
+          "title": "Table 11"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:claw-of-magic-stealing": {
+      "sections": [
+        {
+          "page": 134,
+          "text": "Claw of Magic Stealing: This peculiar item is usu-ally fashioned in the form of a miniature silver hand or claw. An attempt to identify it will sug-gest that it is an item capable of casting the 2nd-level wizard spell spectral hand three times per day. The claw can indeed do this, but this is only its secondary function.\n\nThe claw's real purpose is to steal spells from other spellcasters. If the victim of the spectral hand spell is a wizard, he must make a saving throw ver-sus spell. Failure to make this save means that a randomly selected spell is drained from his mem-ory and its energy is transferred to the claw's own-er. The owner of the claw may then use this magical energy to \"power\" a memorized spell of his own, provided it is of the same or lower level. Such a spell may be cast without being lost from the mind of the wizard possessing the claw.\n\nThe claw of magic stealing does not store magi-cal energy in any way; either the owner of the claw uses the energy to \"power\" a spell on the next round, or the energy dissipates and is lost."
+        },
+        {
+          "page": 124,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "3",
+                "Claw of Magic Stealing (W)",
+                "3,500"
+              ]
+            ]
+          },
+          "title": "Table 13"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:contracts-of-nepthas": {
+      "sections": [
+        {
+          "page": 135,
+          "text": "Contracts of Nepthas: These magical contracts are written in black ink on golden-brown vellum. The contracts are usually found in ivory tubes, each tube containing Id6 contracts. The con-tracts are blank and can be filled in by the user. The contracts will radiate magic if detected, but carry no overt signs of their special nature.\n\nThe contract of Nepthas automatically places an enchantment upon any persons who sign it in order to insure that both parties hold to the agreement. Anyone who has signed a contract of Nepthas and breaks the contract is struck deaf, blind, and dumb. The effects of the punishment last until they are removed with a remove curse.\n\nA person who is both deaf and blind suffers a — 8 penalty to his attack rolls and his opponents gain a +8 bonus to their attack rolls. He loses all bonuses for Dexterity and suffers —2 penalties to saving throws versus spells, petrification/ polymorph, and rod, staff, or wand.\n\nA contract involves two parties agreeing on a set of conditions. The conditions are usually very specific, but if they are not, they might be pervert-ed in the same way that a wish spell might be mis-interpreted. If a group of adventurers signs a contract with a king stating that they will slay a dragon in the Northern Hills by the eve of the new moon, slaying any dragon will fulfill the contract, although the king may have had a specific dragon in mind. If the king agrees to pay the adventurers upon the completion of the task, the king had bet-ter have the money when the party returns.\n\nContracts signed by persons under the influ-ence of charm and similar spells are null and void. A forged contract is also void. If any per-son who signs a contract dies before its comple-tion, that person's obligation is ended. Note, however, that if a group of adventurers signs a contract and one of their members dies, the survi-vors are still bound to the contract.\n\nA deadline for both parties' responsibilities must be stated in the contract in order for it to be activated."
+        },
+        {
+          "page": 124,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "4",
+                "Contracts of Nepthas",
+                "1,000"
+              ]
+            ]
+          },
+          "title": "Table 13"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:crucible-of-melting": {
+      "sections": [
+        {
+          "page": 135,
+          "text": "Crucible of Melting: A crucible is a small bowl, usually made of fired clay or porcelain, used for heating substances to extreme temperatures. The bowl is usually placed on a furnace. The crucible of melting, however, requires no furnace. It melts any metals placed within it when the command word is spoken. It takes one turn to bring the cru-cible to a sufficient temperature to melt metals placed within it. It has no effect on substances other than metals.\n\nThe average crucible of melting can hold up to"
+        },
+        {
+          "page": 135,
+          "text": "one cubic foot of material. Note that magical items are allowed an item saving throw vs. magical fire to avoid destruction. Crucibles of melting are most often found (when found at all) in the labora-tories of wizards, particularly enchanters who spe-cialize in the construction of magical devices.\n\nWhenever a crucible of melting is used, there is a 5% chance of a mishap resulting in an explosion that inflicts 3dlO points of damage to all creatures within 10 feet. A save vs. rod, staff, or wand is allowed, with success indicating half damage. The crucible is allowed an item saving throw vs. disintegration. If it fails, it is destroyed; other-wise, it is unharmed and may be used again.\n\nHalf of all crucibles remain hot for 3 turns. The rest remain hot until a command word is spoken to cancel the heat."
+        },
+        {
+          "page": 124,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "1",
+                "Crucible of Melting (W)",
+                "1,000"
+              ]
+            ]
+          },
+          "title": "Table 12"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:crystal-parrot": {
+      "sections": [
+        {
+          "page": 135,
+          "text": "Crystal Parrot: This is a 12-inch-high statue of a parrot made of clear crystal that is useful in the detection of trespassers. The crystal parrot is typ-ically placed high on a bookcase, shelf, or a simi-lar location that gives the parrot an unobstructed view of the area it is to oversee.\n\nTo activate the parrot, the user speaks the com-mand word, causing a soft red glow to appear be-hind the parrot's eyes. Unless the crystal parrot is destroyed, it remains active for 30 days. The user may also choose to deactivate it with a second com-mand word, at which time the red glow in its eyes disappears. Once deactivated, it cannot be acti-vated again until 30 additional days have passed.\n\nThe active crystal parrot \"sees\" everything in a 180-degree arc in front of it, to a distance of 50 feet. The crystal parrot can see no better than a normal parrot; that is, its vision can be obscured by normal or magical darkness, or by physical barriers.\n\nThe user must instruct the parrot as to what types of intruders it is to observe. The user may be specific (\"Watch for a 7-foot human male with a bald head and a red coat\") or general (\"Watch for all humanoid and animal intruders\").\n\nAt the time an intruder enters the parrot's field of vision, the user will hear a telepathic report about all intruders matching the description. The telepathic reports will be general in nature, sel-dom more than brief phrases (\"Man with red coat enters\" or \"Two rats enter\"). If the user was not specific as to what types of intruders to watch for, the crystal parrot will report only the number and type of intruders (such as \"one woman en-ters\" or \"a dozen ores enter\"). The crystal parrot will not report the actions of intruders, merely their presence; it tells the user when the intruders enter and leave, but nothing else."
+        },
+        {
+          "page": 136,
+          "text": "The telepathic reports can be transmitted over an unlimited distance, but cannot be communi-cated into other planes of existence. The telepa-thy is one-way; the user cannot communicate with the crystal parrot.\n\nThe crystal parrot has AC 3. It shatters and be-comes permanently useless if it suffers 12 points of damage. The user is instantly aware of the par-rot's destruction."
+        },
+        {
+          "page": 124,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "5",
+                "Crystal Parrot",
+                "1,500"
+              ]
+            ]
+          },
+          "title": "Table 13"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:dimensional-mine": {
+      "sections": [
+        {
+          "page": 136,
+          "text": "Dimensional Mine: This nasty device can take the form of any small item, but most often ap-pears as a small figure carved of jet or other black stone, similar to a figurine of wondrous power. As soon as the mine is taken into an extradimen-sional space, such as that created by a rope trick, extradimensional pocket, or a bag of holding, it ruptures that space. Everything in the space, in-cluding the mine itself, is spewed into the Astral plane and is lost unless someone can retrieve it. If the extradimensional space was created by a magical item, such as a bag of holding, that item is destroyed."
+        },
+        {
+          "page": 124,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "6",
+                "Dimensional Mine",
+                "—"
+              ]
+            ]
+          },
+          "title": "Table 13"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:disintegration-chamber": {
+      "sections": [
+        {
+          "page": 136,
+          "text": "Disintegration Chamber: These frightful devices range in size from a 1' x 1' x 1' box to a 10' X 10' x 10' room. They are always made of iron, with the interior walls covered with mir-rored tiles. They are used to cause matter to van-ish, as per the 6th-level disintegrate spell.\n\nThe amount of material to be affected is limited only by the size of the chamber. Each use drains the device of one charge. Disintegration cham-bers generally have 81-100 charges (ld20 + 80) and may be recharged.\n\nThe material to be obliterated is placed inside the chamber, the door is closed, and the activa-tion button is depressed. The interior of the chamber and its doomed contents then begin to glow with a sickly green light, and the material vanishes, leaving only fine dust. Creatures and objects that successfully save vs. spell are not af-fected, but must attempt another saving throw every time the chamber is reactivated.\n\nThe size of any given chamber can be deter-mined from the table below."
+        },
+        {
+          "page": 136,
+          "table": {
+            "headers": [
+              "D6 Roll",
+              "Size"
+            ],
+            "rows": [
+              [
+                "1",
+                "1'cube"
+              ],
+              [
+                "2",
+                "2'X 2'X 3'box"
+              ],
+              [
+                "3",
+                "3'x 3'x 6'box"
+              ],
+              [
+                "4",
+                "3'x 5'x 6'box"
+              ],
+              [
+                "5",
+                "5'x 5'x 10'box"
+              ],
+              [
+                "6",
+                "10' x 10' x 10' box"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 136,
+          "text": "In the larger sizes, these devices are most often installed permanently and cannot be carried away as part of treasure, unless arrangements are made to transport a small room or shack."
+        },
+        {
+          "page": 124,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "7",
+                "Disintegration Chamber",
+                "5,000"
+              ]
+            ]
+          },
+          "title": "Table 13"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:dust-of-mind-dulling": {
+      "sections": [
+        {
+          "page": 136,
+          "text": "Dust of Mind Dulling: This harmless-looking dust is the bane of spellcasters. One pinch of this dust can be flung up to 30 feet from the user and will scatter to fill a 5-foot-radius sphere.\n\nAll spellcasters within the area must make a saving throw versus spell or find their minds dulled and their wits slowed. All casting times less than 1 round are increased by 2 as the wiz-ards hesitate, trying to remember the procedures. Spells which normally require 1 round to cast now require 1 full round plus a casting time of 5 on the following round; spells which normally have a casting time of 2 rounds or longer now re-quire 50% longer than normal to cast. The dust persists in the area for 1 turn unless somehow re-moved (e.g., a gust of wind spell). Those affected by the dust are impaired in their spellcasting for Id4 +1 turns thereafter."
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "4-5",
+                "Dust of Mind Dulling",
+                "1,000"
+              ]
+            ]
+          },
+          "title": "Table 11"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:elemental-compass": {
+      "sections": [
+        {
+          "page": 136,
+          "text": "Elemental Compass: This device aids travelers seeking the elemental planes of Fire, Air, Water, or Earth. The compass, a small urn carved of stone and containing hollow pockets, works only in the Ethereal plane, an inner plane, or the Prime Material plane.\n\nTo make the compass work, a representative sample of material from the plane sought must be placed in the urn and the lid sealed. Thus, to find the elemental plane of Fire, a small, burning fire must be place in the urn. Once sealed, the fire will burn until the lid is opened (just as water will not evaporate from the urn as long as the lid is sealed).\n\nWhen used on an inner plane or the Ethereal plane, the urn glows yellow when the characters are heading in the direction of a portal of the ele-mental plane they seek. On an inner plane, the compass leads to the para- or quasi-elemental planar border that exists between planes. In the Ethereal plane, the urn leads to the Ethereal cur-tain of the desired plane. There are no range re-strictions on the inner or Ethereal planes.\n\nOn the Prime Material plane, the compass glows when the characters are headed for elemen-tal vortices of the correct element, provided the vortex is within range. The range on the Prime Material plane is 300 miles."
+        },
+        {
+          "page": 124,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "8",
+                "Elemental Compass",
+                "10,000"
+              ]
+            ]
+          },
+          "title": "Table 13"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:everbountiful-soup-kettle": {
+      "sections": [
+        {
+          "page": 137,
+          "text": "Everbountiful Soup Kettle: When this two-gallon metal kettle is filled with water, the liquid is transformed into steaming, nutritious vegetable soup. One full kettle is sufficient to provide a sin-gle meal for up to six normal appetites. No ingre-dients are required for the soup, nor is heat necessary. Any nonmagical, nonpoisonous liquid can be used in place of water. The everbountiful soup kettle can be used once per day."
+        },
+        {
+          "page": 124,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "2-3",
+                "Everbountiful Soup Kettle",
+                "1,000"
+              ]
+            ]
+          },
+          "title": "Table 12"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:flatbox": {
+      "sections": [
+        {
+          "page": 137,
+          "text": "Flatbox: A practical example of hypergeometry and hypermathematics, the flatbox appears to be a wooden box about 3' long, 2' wide, and two inches deep. It weighs eight pounds. The top of the box is a hinged lid.\n\nWhen the lid is opened, the interior of the box is filled with impenetrable darkness. This dark-ness cannot be dispelled by any form of magic; it is a characteristic of the hypergeometrical topog-raphy of the box.\n\nAlthough from the outside the flatbox appears to be only two inches deep, it actually has the in-ternal volume of a box six feet deep. (Thus, it has a volume of 36 cubic feet.) The maximum weight that can be loaded into a flatbox is 500 pounds. No matter how much of its volume is filled, the flatbox still weighs only eight pounds.\n\nSince the inside of the box is completely dark, the only way to retrieve a specific item is to feel around within the box. Finding an object this way takes Id4 rounds.\n\nThere is a significant danger associated with the flatbox. If it is taken into an extradimensional space (such as within a portable hole), if it is tele-ported, gated, or transported via dimensional folding or any analogous method, or if it ever suffers 15 hit points of damage, the flatbox ex-plodes violently. This explosion destroys all con-tents of the box and inflicts 4dlO hit points of damage on any creature within 20 feet (save vs. spell for half damage)."
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "4-8",
+                "Flatbox",
+                "5,000"
+              ]
+            ]
+          },
+          "title": "Table 10"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:forge-of-metal-protection": {
+      "sections": [
+        {
+          "page": 137,
+          "text": "Forge of Metal Protection: The first of these heavy (1,000 lb.) forges was created an unknown number of centuries ago. Because of the specific magical properties involved, it is believed that a wizard, assisted by a number of dwarves (all of whom were interested in planar research), con-structed the device. Although the secret of the construction has since spread, the forge is an ex-tremely rare magical item.\n\nThe forge is a furnace made up of enchanted rocks held together with a network of steel rods. When metal armor and weapons are placed with-in the furnace and heated to glowing red, the ar-"
+        },
+        {
+          "page": 137,
+          "text": "mor becomes immune to the effects of heat on the inner planes. All metal items tempered in this manner suffer no ill effects from heat on any of the inner planes, but suffer the effects of heat nor-mally on the Prime Material plane.\n\nThe effect of the magical protection lasts 12 to 30 days (2dl0 + 10). Magical armor or weapons that are placed in the forge take on the protection from heat, but temporarily lose their other magi-cal properties. Thus, a sword +2 placed in the forge will not melt on the plane of Fire, but it ceases to functions as a sword +2 until the en-chantment wears off. A weapon with an ego re-tains its ego, but loses all of its other magical properties."
+        },
+        {
+          "page": 124,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "4",
+                "Forge of Metal Protection",
+                "10,000"
+              ]
+            ]
+          },
+          "title": "Table 12"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:fur-of-warmth": {
+      "sections": [
+        {
+          "page": 137,
+          "text": "Fur of Warmth: These large, white furs (5' by 8') are reportedly taken from the skins of creatures native to the para-elemental plane of Ice. A per-son wearing the fur still feels cold in a cold envi-ronment (such as the para-elemental plane of ice), but does not suffer damage from exposure.\n\nAnyone wrapped in the fur is immune to the natural effects of cold, including the environ-ments of the inner planes. Anyone wearing the fur takes half-damage from coldbased attacks. The wearer need not be covered completely by the fur to receive the enchanted protection; the fur must simply be draped over him like a cape. If the fur is cut into more than one piece, it loses its magical property.\n\nIf the fur is worn in pleasant or hot weather, it affects the wearer as any other large fur would."
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "5-8",
+                "Fur of Warmth",
+                "5,000"
+              ]
+            ]
+          },
+          "title": "Table 9"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:gem-of-retaliation": {
+      "sections": [
+        {
+          "page": 137,
+          "text": "Gem of Retaliation: The holder of this gem gains a special protection against Evocation spells di-rected at him. The owner of the gem gains a +4 bonus to any saving throw made against such a spell, and also acquires a base save of 18 (but not the +4 bonus) against any Evocation spell which normally does not allow a saving throw (such as ice storm). All standard modifiers (ring of protec-tion, Dexterity, etc.) apply.\n\nAdditionally, if the saving throw is successful, the incoming spell is converted into outgoing magic missiles. The number of missiles is equal to one-half the level of the spell negated, rounding fractions up. The magic missiles then streak back to strike the person or creature who cast the spell at the owner of the gem. Maximum range for this strike is 160 yards.\n\nSpell-like effects created from magical items are not affected by the gem of retaliation (thus, a wand of magic missiles will function normally against someone using this gem)."
+        },
+        {
+          "page": 138,
+          "text": "An individual holding a gem of retaliation who comes under attack by an area spell {fireball, ice storm, etc.) gains the advantages as described above. Other persons in the area of effect suffer all effects normally. Even if the gem's owner saves successfully, the area-effect Evocation is not transformed into magic missiles as described pre-viously."
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "12",
+                "Gem of Retaliation",
+                "2,000"
+              ]
+            ]
+          },
+          "title": "Table 8"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:glass-of-preserved-words": {
+      "sections": [
+        {
+          "page": 138,
+          "text": "Glass of Preserved Words: This magical magnify-ing glass has a band of silver around the lens and an ivory handle. The glass has the ability to make illegible written words readable. Words that were carved into stone but worn away through time, inked letters blurred due to moisture, messages clouded by magic, and magical and normal writ-ings all become clear when read through the glass.\n\nThe actual words remain illegible; they are not altered in any way. Only a character looking at them through the glass can read them clearly.\n\nThe glass does not protect the reader from any harmful effects as a result of a cursed scroll or trapped writings, nor does it make cryptically worded or coded messages understandable."
+        },
+        {
+          "page": 124,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "5",
+                "Glass of Preserved Words",
+                "2,000"
+              ]
+            ]
+          },
+          "title": "Table 12"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:globe-of-purification": {
+      "sections": [
+        {
+          "page": 138,
+          "text": "Globe of Purification: These enchanted glass spheres, 6 inches in diameter, contain the swirling blue-grey essence of a cloud of purification spell. When the globe is broken, the cloud billows forth, acting exactly as if the spell had been cast by a 12th-level priest. These devices are often given to a city's sanitation crews, who descend upon the streets and sewers during the wee hours of the morning."
+        },
+        {
+          "page": 124,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "9",
+                "Globe of Purification (P)",
+                "500"
+              ]
+            ]
+          },
+          "title": "Table 13"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:globe-of-serenity": {
+      "sections": [
+        {
+          "page": 138,
+          "text": "Globe of Serenity: These glass orbs look very much like crystal balls. However, a globe of se-renity emits a continuous, inaudible tone that af-fects all living creatures within 50 feet who fail a saving throw vs. spell. While in the area of effect, affected creatures feel the utmost serenity and self-control. Strong emotions such as joy, love, and hatred are totally subdued.\n\nCreatures affected by the globe gain a + 3 sav-ing throw bonus to resist spells and special at-tacks that affect emotions (such as charm, fear, or emotion). At the same time, they suffer a —2 to all Intelligence checks, the spark of insight also repressed.\n\nThe globe also affects morale, raising the spir-its of some while quelling the fires of fanaticism in others. All affected creatures have morale of 10, regardless of their training or skill. If a morale check is called for and failed, the affected crea-"
+        },
+        {
+          "page": 138,
+          "text": "ture does not rout or flee, but stays in place, tak-ing no action until rallied.\n\nGlobes of serenity are best suited for lawful communities where open displays of emotion are frowned upon. Although crime and violence would be greatly reduced in these communities, citizens would also lack a sense of spirit. The peo-ple would go about their daily routines like emo-tionless automatons."
+        },
+        {
+          "page": 124,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "10",
+                "Globe of Serenity (P)",
+                "500"
+              ]
+            ]
+          },
+          "title": "Table 13"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:horn-of-valor": {
+      "sections": [
+        {
+          "page": 138,
+          "text": "Horn of Valor: This golden horn is indistinguish-able from any other magical horn until it is sounded. When sounded, each unit hearing it who is allied with or loyal to the character sound-ing the horn gains the following benefits. First, the unit gains a +2 bonus to its morale for Id4 BATTLESYSTEM™ rules turns. Second, any routed friendly unit who hears it immediately makes a rally check with a bonus of 2 to its mo-rale (for that check only). (This check is made when the horn is sounded—during the magic phase—rather than in the rally phase. If this addi-tional check is failed, the unit is entitled to a sec-ond check in the rally phase, as normal.)\n\nEnemy units who hear the horn are also affect-ed: they suffer a —1 penalty to morale for Id2 BATTLESYSTEM rules turns.\n\nUnder normal conditions, the sound of the horn can be heard at a range of 24\" . Unusual con-ditions, such as a raging storm, can decrease this range, but the horn can always be heard at a range of 9\" (unless the character blowing the horn is within an area of magical silence, of course).\n\nThe horn of valor can be sounded only once per BATTLESYSTEM Rules turn, and no more than three times in any 12 hour period. If blown a fourth time within this period, it becomes totally nonmagical for Id6 days, and any effects remain-ing from earlier soundings immediately termi-nate. Effects from multiple soundings are not cumulative. (Instantaneous effects such as the au-tomatic rally check for friendly units take place each time the horn is sounded.)"
+        },
+        {
+          "page": 124,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "6",
+                "Horn of Valor",
+                "5,000"
+              ]
+            ]
+          },
+          "title": "Table 12"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:hourglass-of-fire-and-ice": {
+      "sections": [
+        {
+          "page": 138,
+          "text": "Hourglass of Fire and Ice: This small, wooden-framed hourglass looks quite ordinary, but radi-ates invocation/evocation magic if detected. Half these hourglasses contain red sand and half con-tain blue sand.\n\nAn hourglass containing red sand in the lower portion enables a spellcaster to cast fire-based spells with increased potency: +1 per die of dam-age. Further, victims suffer a - 1 penalty to all saves against such spells, and even saving throws"
+        },
+        {
+          "page": 139,
+          "text": "against illusions of fire are made at —1.\n\nWhen the hourglass is tilted, the red sand flows slowly through the aperture, turning blue as it does so. The hourglass takes 6 turns to fill with blue sand. When the hourglass has filled with blue sand, all cold-based spells cast by the owner of the houglass have +1 per die of damage. Vic-tims also suffer a —1 penalty to saving throws against cold-based spells, including saves against illusions of cold.\n\nThe hourglass may be inverted to re-create the red sand, with a corresponding flip in the effects after 6 turns.\n\nThe hourglass may be inverted up to three times per day. However, with every inversion of the hourglass there is a 1% chance that it will break, spilling its sands and losing its magic for-ever."
+        },
+        {
+          "page": 124,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "7",
+                "Hourglass of Fire and Ice (W)",
+                "2,000"
+              ]
+            ]
+          },
+          "title": "Table 12"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:jar-of-preserving": {
+      "sections": [
+        {
+          "page": 139,
+          "text": "Jar of Preserving: This piece of magical glassware is able to hold up to one cubic foot of material. The round jar is equipped with a glass lid that screws into place.\n\nAny animal or vegetable matter placed in a jar of preserving enters a form of suspended anima-tion. A rosebud never wilts, for example, and a small animal never ages and does not require food, water, or air. Spell components placed in the jar never lose potency."
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "9-13",
+                "Jar of Preserving",
+                "500"
+              ]
+            ]
+          },
+          "title": "Table 10"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:law-s-banner": {
+      "sections": [
+        {
+          "page": 139,
+          "text": "Law's Banner This blazing red standard has the magical ability to raise the morale of troops when held at the front of a lawful army. The banner in-spires any soldier in the army who is within a quarter-mile of the banner and can see the flag. Troops inspired in this manner receive a +2 modi-fier to their base morale as per BATTLESYSTEM™ rules. In order for an army to be considered lawful, at least 90% of the troops must be of lawful align-ment and no more than 1% can be chaotic.\n\nIf the banner falls, the effects are lost immedi-ately. If the banner is raised within 1 turn, the ef-fect returns. If the banner is not raised within 1 turn, the inspired troops become filled with dread, feeling that the battle has clearly gone against their cause. The same troops now suffer a\n\n— 2 morale penalty for the duration of the battle. The standard may be raised any number of times, but will improve or impair morale only once per day."
+        },
+        {
+          "page": 124,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "11",
+                "Law's Banner (Wr)",
+                "5,000"
+              ]
+            ]
+          },
+          "title": "Table 13"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:lens-of-speed-reading": {
+      "sections": [
+        {
+          "page": 139,
+          "text": "Lens of Speed Reading: While looking through this lens, the user can read any book, document, or other written material at three times his nor-mal speed with full comprehension. When used"
+        },
+        {
+          "page": 139,
+          "text": "in conjunction with read magic, the lens of speed reading enables the user to quickly scan scrolls and magical tomes to learn their contents, but it has no effect on the time required to cast spells. The lens will not decipher codes, improve illegi-ble writing, or allow magic to be read without the proper spells."
+        },
+        {
+          "page": 124,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "8",
+                "Lens of Speed Reading",
+                "500"
+              ]
+            ]
+          },
+          "title": "Table 12"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:liquid-road": {
+      "sections": [
+        {
+          "page": 139,
+          "text": "Liquid Road: When sprinkled on water, swamp-land, quicksand, or a similar surface, liquid road causes the terrain to harden to the density of granite, enabling easy passage. Liquid road is al-so effective in negating the effects of spells such as transmute rock to mud. The liquid road stays hard for one hour, after which the terrain returns to its original state. One flask of liquid road can harden a 5' x 5' surface (for example, a path 25' long and 1' wide)."
+        },
+        {
+          "page": 124,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "12",
+                "Liquid Road",
+                "500"
+              ]
+            ]
+          },
+          "title": "Table 13"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:lorloveim-s-obsidian-mortar-and-pestle": {
+      "sections": [
+        {
+          "page": 139,
+          "text": "Lorloveim's Obsidian Mortar and Pestle: This magical tool allows the wielder to grind even the hardest materials into a fine powder. Rocks, metals, and even gemstones of all types may be ground to dust in as little as Id4 rounds.\n\nMagical items pounded beneath the pestle are allowed a saving throw vs. disintegration. If the save is successful, the enchanted item cannot be destroyed in this fashion. If the saving throw fails, the item is reduced to nonmagical powder.\n\nThe obsidian mortar is commonly used by wiz-ards in the preparation of spell components and ingredients for magical items. Neither the mortar nor the pestle is effective without the other."
+        },
+        {
+          "page": 124,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "9-10",
+                "Lorloveim's Obsidian Mortar and Pestle",
+                "500"
+              ]
+            ]
+          },
+          "title": "Table 12"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:manual-of-dogmatic-methods": {
+      "sections": [
+        {
+          "page": 139,
+          "text": "Manual of Dogmatic Methods: This silver-bound book, studded with jewels, appears to be a tome of considerable value. The book is actually cursed, although this is not immediately obvious.\n\nThe manual has the power to provide advice on any action that its owner might consider tak-ing. The owner need only open to any page in the book, and there before him will be a list of actions, most of them ritualistic in nature, to in-sure the success of any project he undertakes.\n\nThe first time the book is used, the owner is suddenly struck with the idea that he now owns a source of information that can give him valuable advice on any matter. It becomes a guide for his whole life. He will not share the book or let any-one take it away from him. If anyone tries to re-move it, he will fight to keep the book."
+        },
+        {
+          "page": 140,
+          "text": "Following the first use of the book, the owner cannot do anything without first checking the book. The information in the manual is com-pletely worthless, but the owner of the book does not realize this. The pages in the manual change constantly, offering its owner an obscure (and usually ridiculous) ritual to perform before doing anything. Thus, if a character is about to go into battle, he might check the book and find several exercises he should undertake to loosen his mus-cles. If he is going to speak to a duke, he might find instructions for the color of his clothing ac-cording to the day of the year and the time of day of the meeting. If he is going to pray to his god for a spell, he might find six pages of cleansing rituals that should be performed first.\n\nThe manual's instructions are almost never harmful, but they might delay the owner's actions at a crucial moment.\n\nWhenever a character is in a situation that re-quires hasty action (for example, he is attacked), the book will delay its owner by Id8 rounds. If the owner is preparing for a lengthy activity (a long trip, for example), he will be busy for Id4 days getting ready for the event. The DM should be creative in detailing the tasks the owner must perform before he can comfortably commit him-self to his goal.\n\nThe compulsion to follow the manual's instruc-tions can be ended with a remove curse spell. Fol-lowing this, the next person to open the book becomes its new owner. If an owner should die, the book becomes the property of the next person to open its cover.\n\nIf possible, the DM should hint that the charac-ter is actually gaining bonuses for using the book, while allowing the other characters in the group to figure out the effects for themselves."
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "1-7",
+                "Manual of Dogmatic Methods",
+                "—"
+              ]
+            ]
+          },
+          "title": "Table 7"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:medallion-of-spell-exchange": {
+      "sections": [
+        {
+          "page": 140,
+          "text": "Medallion of Spell Exchange: This medallion al-lows the spellcaster to exchange one memorized spell of up to 6th level for others of lower levels, rather in the manner of Mordenkainen's lucubra-tion. The wizard loses the sacrificed spell and re-calls one or more spells from those he had memorized and cast within the past 24 hours. The total levels of these spells must be one less in sum than the spell sacrificed. For example, by sacrific-ing a 5th-level spell, a wizard could recall one lst-and one 3rd-level spell, two 2nd-level spells, four lst-level spells, and so on. The medallion can function only once per day. The wizard must have available any spell components required for exchanged spells."
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "13-14",
+                "Medallion of Spell Exchange (W)",
+                "3,000"
+              ]
+            ]
+          },
+          "title": "Table 8"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:mirror-of-retention": {
+      "sections": [
+        {
+          "page": 140,
+          "text": "Mirror of Retention: This appears to be an ordi-nary round silver mirror, about 12 inches in di-ameter. When the mirror of retention is hung in a 50 foot x 50 foot or smaller room and the com-mand word is spoken, the mirror records all events occurring in the room for 24 hours. Dur-ing this time, the mirror of retention appears to be a normal mirror.\n\nWhen the command word is spoken again, the mirror replays all the events it recorded. The events appear as a series of silent images in the surface of the mirror. By rotating the mirror clockwise, the images can be accelerated, appear-ing as much as 10 times as fast as they occurred. Rotating the mirror counter-clockwise causes the images to appear in reverse. If the mirror is held parallel to the floor, the image freezes. Thus, by rotating the mirror and freezing the images, the user can scan for events, review previously viewed images, or freeze selected images for clos-er study.\n\nWhen the command word is spoken a third time, the mirror of retention is cleared of all im-ages and is ready to record new images for an-other 24 hours."
+        },
+        {
+          "page": 124,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "11",
+                "Mirror of Retention",
+                "1,200"
+              ]
+            ]
+          },
+          "title": "Table 12"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:mirror-of-simple-order": {
+      "sections": [
+        {
+          "page": 140,
+          "text": "Mirror of Simple Order: When a character steps in front of this mirror, he sees a strangely distort-ed image of himself. The reflection moves as he does, but the face reflected in the mirror is the im-age of an ordinary face. There are eyes, a mouth, and a nose, but all lack character. Although the figure moves as the character does, it is shorter or taller than he is, adjusted in whatever direction approaches the average height of the character's race. Any clothing worn by the character is al-tered as well. Bright colors will be muted, appear-ing to be shades of grey. Any ornamental work on armor, weapons, or clothing will be gone.\n\nIf the character stands in front of the mirror for more than two rounds, he is instantly poly-morphed into the image in the mirror. The poly-morphed character must succeed on a system shock roll to survive the change.\n\nLike the polymorph other spell, there is a chance that the subject's personality and mentality change into that of the new form. In this case, each of his ability scores becomes 11 and his hit points be-come the average for his Hit Dice at his level. He retains his level and class, but is not as exceptional as he might have been. He is bland and boring. The character's alignment changes to lawful neu-tral, and he becomes interested in little else other than setting order to the world. He passionlessly travels to wipe out chaos wherever he finds it."
+        },
+        {
+          "page": 141,
+          "text": "All effects of the mirror can be removed through a dispel magic spell. Until the effects are removed, however, the character is unaware that any change has occured."
+        },
+        {
+          "page": 124,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "12",
+                "Mirror of Simple Order",
+                "—"
+              ]
+            ]
+          },
+          "title": "Table 12"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:mist-tent": {
+      "sections": [
+        {
+          "page": 141,
+          "text": "Mist Tent: A mist tent is contained in a small glass flask. Removing the stopper causes a stream of white mist to pour from the flask. One round lat-er, the mist shapes itself into the form of a 10' x 12' tent with a single, open flap in the front. The stopper must be replaced in the flask as soon as the mist tent takes shape, or the tent will dissi-pate as described below.\n\nThe mist tent has the density of a cloud when un-occupied. When one or more characters enter the mist tent, the flap can be closed; from the inside, the flap has the density of canvas. From the inside, the walls and ceiling of the mist tent appear as opaque white mist, and the floor is transparent. Despite its appearance, the entire mist tent has the density of canvas once the flap is closed. When the flap is closed, the following effects occur:\n\n• The mist tent and all occupants and items in-side become invisible to all creatures outside the tent. A detect invisibility spell cast by a creature outside the tent reveals the mist tent.\n\n• The mist tent rises 10 feet off the ground; it continues to hover in place as long as the flap re-mains closed. The transparent floor allows occu-pants of the tent to clearly see the surrounding area. The floor of the mist tent can support 1,000 pounds without rupturing.\n\nIf the flap is opened, the mist tent's walls, floor, and ceiling instantly become visible to outsiders, appearing as a thin, white mist. Additionally, the mist tent slowly descends, landing gently on the ground. If the stopper is removed from the flask, the tent dissipates, returning to the flask in a stream of white mist; if the bottle is not stoppered immediately, the mist will pour from the flask to form the mist tent again.\n\nThe mist tent is unharmed by all types of fire, but does not offer such protection to its occu-pants. The tent is susceptible to other forms of damage. It provides no more protection to its oc-cupants than a normal canvas tent.\n\nThe mist tent has AC 10. If the mist tent sus-tains 10 points of damage, it dissipates in a shower of light and is permanently negated. If this occurs while the mist tent is hovering, all oc-cupants plummet to the ground. If the mist tent sustains less than 10 points of damage, it can be returned to its flask, then re-released; all damage will be repaired."
+        },
+        {
+          "page": 124,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "13",
+                "Mist Tent",
+                "2,000"
+              ]
+            ]
+          },
+          "title": "Table 13"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:mordom-s-cauldron-of-air": {
+      "sections": [
+        {
+          "page": 141,
+          "text": "Mordom's Cauldron of Air: Mordom's cauldron of air is a round pot about two feet in diameter, weighing 60 pounds. There are two handles on either side of the pot and a compartment built like a small shelf under the cauldron. The com-partment can be filled with wood or coal to heat the cauldron.\n\nAlthough the device is heavy and bulky, the cauldron is valuable for characters planning an expedition to a place with little or no air. The cauldron functions as an air generator. To operate the device, the cauldron is filled with water and a fire is lit in the compartment. When the water boils, vapor is released. The air from the vapor creates a bubble of breathable air 10 feet in radius centered on the cauldron.\n\nThe water must not be allowed to spill out of the cauldron and the fire must be kept burning. As long as these conditions are met, the cauldron will provide air continuously.\n\nThe air produced is the same temperature as the surrounding environment. The device needs a minimum of one gallon of water per hour."
+        },
+        {
+          "page": 124,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "13",
+                "Mordom's Cauldron of Air",
+                "3,000"
+              ]
+            ]
+          },
+          "title": "Table 12"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:mouse-cart": {
+      "sections": [
+        {
+          "page": 141,
+          "text": "Mouse Cart: A mouse cart resembles a miniature wooden cart with two wooden wheels and a tiny leather harness. When a normal mouse is secured in the harness, the cart expands to the size of a normal cart (roughly 5 square feet). The mouse retains its normal size, but becomes enchanted, acquiring the ability to pull the cart plus 250 pounds of cargo at a movement rate of 12.\n\nAs long as the mouse remains in the harness, it is compelled to obey all oral commands from the person who put him in the harness. The mouse will run forward, stop, turn, and obey all similar commands; it will not attack or take any action that a mouse is normally incapable of perform-ing. No other creature attached to the mouse cart will activate the device's magical properties. A character or other creature polymorphed or otherwise transformed into a mouse can activate the cart's magic."
+        },
+        {
+          "page": 124,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "14",
+                "Mouse Cart",
+                "3,500"
+              ]
+            ]
+          },
+          "title": "Table 13"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:necklace-of-memory-enhancement": {
+      "sections": [
+        {
+          "page": 141,
+          "text": "Necklace of Memory Enhancement: The wearer of this brass necklace receives two benefits.\n\n• The wearer is immune to all memory loss, from both natural and magical causes (such as a forget spell). The necklace has no effect on a wiz-ard's spell memorization.\n\n• The wearer can recall with absolute clarity any sight or conversation he experienced or any book he read within the previous seven days. Memories prior to seven days ago are recalled with only normal clarity. The necklace affects"
+        },
+        {
+          "page": 142,
+          "text": "only events that occurred while the necklace was worn by the user."
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "15-16",
+                "Necklace of Memory Enhancement",
+                "1,000"
+              ]
+            ]
+          },
+          "title": "Table 8"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:nefradina-s-identifier": {
+      "sections": [
+        {
+          "page": 142,
+          "text": "Nefradina's Identifier: This highly valued item is a magical test kit used to identify potions, pow-ders, and other alchemical substances. It consists of a wooden box (typically measuring l ' x i ' x 3') containing an assortment of vials, flasks, and beakers in small, padded compartments. Also in\n\nthe box is a copy of a text called Nefradina's Co-dex. This book instructs the owner on how to use the test kit.\n\nWhen the owner wishes to identify a potion, powder, oil, perfume, or similar liquid or powdered magical item, he looks up the substance's character-istics (odor, color, consistency, and so on) in the co-dex and follows the directions given to create a test mixture by combining a number of ingredients found in the kit. He then adds a drop of the test mixture to the substance he wishes to identify. The resulting effects (changes in color, sparks, smoke, bizarre odors, small explosions, and so forth) are looked up in the codex and the substance is identi-fied through a process of elimination.\n\nThe DM secretly rolls ldlOO to determine the actual results: 01-20: The test kit is missing a vital chemical and can never identify that particular substance. 21-50: The user comes to a false conclusion and believes the substance to be something it is not (DM's choice). 51-100: The user successfully identifies the sub-stance.\n\nThe DM should modify the roll by + 2% per level of experience of the character using the test kit.\n\nThe time required to perform a single test is Id4 +1 turns. A typical kit may be used ldlO + 40 times before it becomes useless."
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "14-15",
+                "Nefradina's Identifier (W)",
+                "1,000"
+              ]
+            ]
+          },
+          "title": "Table 10"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:philosopher-s-egg": {
+      "sections": [
+        {
+          "page": 142,
+          "text": "Philosopher's Egg: This item is an enchanted re-tort: a long-necked piece of glassware in which substances are distilled. It is a highly prized addi-tion to a wizard's laboratory, for it has two very important uses.\n\nThe first use of the philosopher's egg is in the creation of any magical or mundane fluid. The time required to create such a fluid is cut in half through use of the philosopher's egg.\n\nThe egg's second use is as a required compo-nent for creating the substance that turns lead in-to gold—the legendary philosopher's stone. Thus, it is sometimes said by wizards that \"the stone hatches from the egg.\""
+        },
+        {
+          "page": 124,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "14",
+                "Philosopher's Egg (W)",
+                "1,000"
+              ]
+            ]
+          },
+          "title": "Table 12"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:pick-of-earth-parting": {
+      "sections": [
+        {
+          "page": 142,
+          "text": "Pick of Earth Parting: This enchanted pick allows its wielder to cut through elemental earth quickly. The wielder of the pick must have strength of 17 or better. By repeatedly swinging the pick at ele-mental earth, the wielder can carve out a 10' x 10' x 60' tunnel per round. The pick's magi-cal properties create a smooth, clean surface re-gardless of the mining skill of the user. All rubble from the excavation magically disappears, leav-ing a clear passage."
+        },
+        {
+          "page": 124,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "15",
+                "Pick of Earth Parting",
+                "5,000"
+              ]
+            ]
+          },
+          "title": "Table 12"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:portable-canoe": {
+      "sections": [
+        {
+          "page": 142,
+          "text": "Portable Canoe: This ordinary, canvas-covered canoe is capable of comfortably holding two pas-sengers. The canoe includes two wooden pad-dles. The portable canoe can be folded into a 6-inch-square packet, about an inch thick, weigh-ing just under a pound. With the exception of the paddles, the portable canoe must be emptied of all other objects before it can be folded. Folding the canoe requires 5 rounds; unfolding requires 2 rounds."
+        },
+        {
+          "page": 124,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "15",
+                "Portable Canoe",
+                "2,000"
+              ]
+            ]
+          },
+          "title": "Table 13"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:prism-of-light-splitting": {
+      "sections": [
+        {
+          "page": 142,
+          "text": "Prism of Light Splitting: This useful device re-fracts light into the three primary colors of light—red, blue, and green. The user can choose the color of light that is emitted by the prism.\n\nWhen creating a magical fluid or powder, the wizard casts the enchant an item spell. Following this, the wizard may use the prism of light split-ting to shine a blue, red, or green beam of light on the mixture. The light must shine on the sub-stance for one full day. At the end of this time, the material gains an additional magical property, depending upon the color of the beam employed.\n\nRed: The potion, powder, or aromatic oil is\n\nstronger than normal; targets of its effects suffer a - 2 saving throw penalty. Blue: The duration of the magical potion, pow-\n\nder, or fragrance's effect is doubled. Green: The amount of liquid or powder is dou-\n\nbled; the wizard now has enough for two potions, powders, or aromatic oils."
+        },
+        {
+          "page": 124,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "16",
+                "Prism of Light Splitting",
+                "1,500"
+              ]
+            ]
+          },
+          "title": "Table 13"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:puchezma-s-powder-of-edible-objects": {
+      "sections": [
+        {
+          "page": 142,
+          "text": "Puchezma's Powder of Edible Objects: An invet-erate traveler who was notoriously cheap, Pu-chezma could never bring himself to spend money on decent provisions or hire a quality chef for his long wilderness excursions. In his efforts to create a seasoning that would make the bland dishes of his second-rate cooks more palatable, Puchezma stumbled on a formula for the powder of edible objects.\n\nThis powder, which resembles normal salt, causes any normally indigestible material to be-"
+        },
+        {
+          "page": 143,
+          "text": "come edible, nutritious food. The material must be nonliving and nonmagical, and must be in a form the consumer can swallow; for instance, dirt and cotton cloth are acceptable (the diner could chew up and swallow these materials), but large stones and planks of hard wood are not (these objects would have to be broken up into small pieces before they could be swallowed). All poisonous and otherwise harmful properties (such as sharp edges) are negated by the powder. One pinch of powder of edible objects is suffi-cient to treat one cubic foot of material. The powder is normally found in small bags contain-ing 10 to 100 pinches."
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "14-15",
+                "Puchezma's Powder of Edible Objects",
+                "1,000"
+              ]
+            ]
+          },
+          "title": "Table 11"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:quill-of-law": {
+      "sections": [
+        {
+          "page": 143,
+          "text": "Quill of Law: This magical pen is used by despots and good rulers alike to ensure that their laws and proclamations are obeyed. Anyone reading a posted proclamation or law that was written with the pen must obey the law, regardless of whether it is a good law.\n\nThis effect applies only to persons who actu-ally see the written message. If a person knows about the law but has not read a notice written with the quill, he still has the option to obey or break the law. Once he has read it, however, he must obey it.\n\nThe magical effect is limited in that only the three most recent laws written with the quill maintain this power. Laws written prior to the most recent three can still be the law, but citizens are not compelled to obey them.\n\nCreatures with 15 or greater Intelligence and 12 or more Hit Dice or levels are entitled to a saving throw vs. spell when viewing the proclamation. If the saving throw is successful, the effect is ne-gated and the person is left to his own moral deci-sions."
+        },
+        {
+          "page": 124,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "17",
+                "Quill of Law",
+                "7,000"
+              ]
+            ]
+          },
+          "title": "Table 13"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:reglar-s-gloves-of-freedom": {
+      "sections": [
+        {
+          "page": 143,
+          "text": "Reglar's Gloves of Freedom: These gloves appear to be thick, leather, combat gloves. Silvered pearls are sewn along the stitching.\n\nA character under the influence of a charm spell or similar enchantment can be freed of the enchantment by shaking hands with the wearer of the gloves. This item frees only characters who are enchanted against their will. Those who have willingly submitted to a charm (such as a quest) are not affected by the gloves. The former victim retains all memories of his enchantment.\n\nThe gloves do not protect or release the wearer from such spells."
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "9-12",
+                "Reglar's Gloves of Freedom",
+                "3,000"
+              ]
+            ]
+          },
+          "title": "Table 9"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:robe-of-repetition": {
+      "sections": [
+        {
+          "page": 143,
+          "text": "Robe of Repetition: This ordinary-looking robe radiates strong alteration magic if magic is detect-"
+        },
+        {
+          "page": 143,
+          "text": "ed. The wearer of this robe acquires a unique and powerful augmentation to his magic. After cast-ing a spell, there is a percentage chance that a mnemonic/harmonic effect occurs so that the magical energies liberated in spellcasting are am-plified and retained briefly. The wizard is then able to cast the same spell a second time. This must be done on the succeeding round or the bo-nus spell is lost.\n\nOnce the spell has been cast a second time, the energy is completely liberated. There is no possi-bility of a third casting. In all cases, the spell is lost from the wizard's memory until the wizard memorizes it again.\n\nThe chance of a spell being available for a sec-ond casting varies according to spell level:"
+        },
+        {
+          "page": 143,
+          "table": {
+            "rows": [
+              [
+                "1st Level",
+                "50%"
+              ],
+              [
+                "2nd Level",
+                "40%"
+              ],
+              [
+                "3rd Level",
+                "30%"
+              ],
+              [
+                "4th Level",
+                "20%"
+              ],
+              [
+                "5th Level",
+                "10%"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 143,
+          "text": "Energy from spells of 6th level and above are not retained within the robe's magical weave. Furthermore, a maximum of 24 spell levels per day can be reused with the benefit of this robe. If the wizard opts not to use a spell which is made available for a second use, this counts toward the maximum limit.\n\nIf a wizard removes the robe, spells cast while the robe is off do not count toward the spell limit. For example, if a wizard casts 15 spell levels that count against the robe's daily limit and he then removes the robe, subsequent spells do not count against the robe's limit. If the wizard then puts on the robe during the same day and casts more spells, the robe retains the 15 spell levels that counted against it and all spells cast subsequently also count against the robe.\n\nOnly one wizard may use the robe's magic in a single day; if a second wizard puts on the robe, it does not function."
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "13-16",
+                "Robe of Repetition (P,W)",
+                "6,000"
+              ]
+            ]
+          },
+          "title": "Table 9"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:saddle-of-flying": {
+      "sections": [
+        {
+          "page": 143,
+          "text": "Saddle of Flying: This saddle resembles a normal leather saddle with a small, silver buckle near the pommel. When the saddle is secured to a horse or any other nonmagical mount and the silver buck-le is fastened, the mount sprouts wings and ac-quires the ability to fly at its normal movement rate (Maneuverability Class D). The flying mount can carry its normal encumbrance.\n\nThe saddle of flying functions for only one hour per day. When the silver buckle is unfas-tened or the duration expires, the wings disap-"
+        },
+        {
+          "page": 144,
+          "text": "pear and all flying ability is immediately lost, re-gardless of whether the mount is airborne or on the ground."
+        },
+        {
+          "page": 124,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "18",
+                "Saddle of Flying",
+                "4,000"
+              ]
+            ]
+          },
+          "title": "Table 13"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:salves-of-far-seeing": {
+      "sections": [
+        {
+          "page": 144,
+          "text": "Salves of Far Seeing: These salves allow a char-acter who puts a drop of the salve into each of his eyes to see as well as he would on a brightly lit day on his Prime Material plane. The proper salve also serves as a protection against blind-ness on planes where protection is necessary. Several types of salves exist for the different ele-mental, para-elemental, and quasi-elemental planes. The salves have no effect on normal or magical blindness.\n\nThe salves are found in small metal containers made of precious metals. A container contains 4dl2 drops of salve. One drop in each eye be-stows the magical property for one day. A drop must be placed in every usable eye for the magic to work.\n\nA different salve exists for each of the planes where such a salve is required, and each has a dis-tinct look and feel. The following table lists the planes that limit sight and the color and texture of each respective salve. The salves function only on their respective planes."
+        },
+        {
+          "page": 144,
+          "table": {
+            "rows": [
+              [
+                "Water",
+                "Blue",
+                "Smooth"
+              ],
+              [
+                "Earth",
+                "Black",
+                "Grainy, Thick"
+              ],
+              [
+                "Positive",
+                "White",
+                "Opaque Liquid"
+              ],
+              [
+                "Negative",
+                "Clear",
+                "Liquid"
+              ],
+              [
+                "Smoke",
+                "Ashen",
+                "Liquid"
+              ],
+              [
+                "Ice",
+                "Bluish-white",
+                "Thick"
+              ],
+              [
+                "Ooze",
+                "Gray",
+                "Rubbery"
+              ],
+              [
+                "Magma",
+                "Copper",
+                "Thick"
+              ],
+              [
+                "Steam",
+                "Gray",
+                "Liquid"
+              ],
+              [
+                "Salt",
+                "White",
+                "Grainy"
+              ],
+              [
+                "Radiance",
+                "Golden",
+                "Smooth"
+              ],
+              [
+                "Ash",
+                "Gray",
+                "Grainy"
+              ],
+              [
+                "Minerals",
+                "Silver",
+                "Grainy"
+              ],
+              [
+                "Dust",
+                "Black",
+                "Dry"
+              ]
+            ],
+            "headers": [
+              "Plane",
+              "Color",
+              "Texture"
+            ]
+          }
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "16-19",
+                "Salves of Far Seeing",
+                "1,000"
+              ]
+            ]
+          },
+          "title": "Table 11"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:scarab-of-uncertainty": {
+      "sections": [
+        {
+          "page": 144,
+          "text": "Scarab of Uncertainty: This scarab has a specific and potentially powerful effect. If the wearer is within range of a monster summoning or similar spell (invisible stalker, conjure animals, etc.) when cast by another creature or character, the summoned creatures make a saving throw versus spell the instant they appear. If the summoned creatures fail this saving throw, they mistakenly believe that the wearer of the scarab is the indi-vidual who summoned them and will then serve the scarab wearer as best they can, rather than the caster of the spell."
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "17-18",
+                "Scarab of Uncertainty",
+                "1,000"
+              ]
+            ]
+          },
+          "title": "Table 8"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:school-cap": {
+      "sections": [
+        {
+          "page": 144,
+          "text": "School Cap: The wearer of this cap gains a +2 bonus to saving throws against spells of one par-ticular school of magic. In addition, specialists of the designated school do not inflict a - 1 penalty on a wearer's saving throws against their special-ist spells. The nature of the school cap is deter-mined using a Id8 roll."
+        },
+        {
+          "page": 144,
+          "table": {
+            "rows": [
+              [
+                "1",
+                "Abjuration"
+              ],
+              [
+                "2",
+                "Conjuration/Summoning"
+              ],
+              [
+                "3",
+                "Greater Divination"
+              ],
+              [
+                "4",
+                "Enchantment /Charm"
+              ],
+              [
+                "5",
+                "Illusion"
+              ],
+              [
+                "6",
+                "Invocation/Evocation"
+              ],
+              [
+                "7",
+                "Necromancy"
+              ],
+              [
+                "8",
+                "Alteration"
+              ]
+            ],
+            "headers": [
+              "",
+              "D8 Roll Affected School"
+            ]
+          }
+        },
+        {
+          "page": 144,
+          "text": "Of these caps, 10% are mixed blessings since they have a cursed side-effect: The wearer suffers a - 1 penalty to saving throws against spells of the opposition school(s). The curse takes effect the first time the wearer is subjected to a spell from the opposition school(s). Once the curse has been engaged, the cap cannot be removed except through a remove curse spell."
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "17-20",
+                "School Cap (W)",
+                "2,000"
+              ]
+            ]
+          },
+          "title": "Table 9"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:skie-s-locks-and-bolts": {
+      "sections": [
+        {
+          "page": 144,
+          "text": "Skie's Locks and Bolts: This device looks like a small, ornate lock with a tiny silver key. When the key is turned clockwise, all doors, windows and other portals within 50 feet of the item slam shut and become wizard locked. For purposes of opening them, the wizard locks are the equiva-lent of those cast by a 12th-level wizard. The ef-fect lasts until the key is twisted counterclockwise or the device is transported more than 50 feet away.\n\nSkie's locks and bolts are sometimes found in the homes of wealthy merchants and secretive wizards."
+        },
+        {
+          "page": 124,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "16-17",
+                "Skie's Locks and Bolts",
+                "1,000"
+              ]
+            ]
+          },
+          "title": "Table 12"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:talisman-of-memorization": {
+      "sections": [
+        {
+          "page": 144,
+          "text": "Talisman of Memorization: This talisman allows a wizard to memorize spells in half the normal time (i.e., 5 minutes per spell level). Half of these amulets (1-5 on ldlO) affect memorization of spells only of levels 1-5. The remaining half affect memorization of spells of levels 1-8. Spells of 9th level are never affected by this talisman."
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "19-20",
+                "Talisman of Memorization (W)",
+                "1,000"
+              ]
+            ]
+          },
+          "title": "Table 8"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:tapestry-of-disease-warding": {
+      "sections": [
+        {
+          "page": 145,
+          "text": "Tapestry of Disease Warding: This is a 3-foot-square cotton tapestry bearing the image of a rainbow. When hung in a house or other building (10,000 square feet or less), it protects the occu-pants from nonmagical diseases. It has no effect on persons already suffering from diseases, but protects healthy characters from contracting con-tagious diseases ranging from common colds to deadly plagues. The tapestry offers no protection against any disease caused by magic or of a magi-cal nature.\n\nThe tapestry of disease warding is subject to rips, fire, and other damage that could be sus-tained by a normal tapestry, although it is al-lowed a saving throw. Its magic is permanent only as long as it remains intact. The tapestry may be moved to a new location, but has no ef-fect outdoors."
+        },
+        {
+          "page": 124,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "18-19",
+                "Tapestry of Disease Warding",
+                "2,000"
+              ]
+            ]
+          },
+          "title": "Table 12"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:teleportation-chamber": {
+      "sections": [
+        {
+          "page": 145,
+          "text": "Teleportation Chamber: These devices are used to teleport matter (as per the 5th-level teleport spell) and vary in size from a 1' x l' x l' box to a 10' X10' x 10' room. They are usually made of ornate wood, but can be fashioned of stone or metal. In any case, the interior walls are always covered with mirrored tiles much like disintegra-tion chambers. A small, green sphere is fastened to the outside of the chamber near the door, and another sphere is positioned on an inside wall.\n\nTo activate the device, a creature must touch one of the spheres while concentrating on a men-tal image of the destination. The chance of error is exactly the same as that described in the Play-er's Handbook for casting the 5th-level teleport spell, with one exception. If the contents of the chamber are being sent to another teleportation chamber, the chance of a mishap is 0 %.\n\nThe number of people or objects that may be teleported is limited only by the size of the cham-ber. The size of any given chamber can be deter-mined from the table below."
+        },
+        {
+          "page": 145,
+          "table": {
+            "headers": [
+              "D6 Roll",
+              "Chamber Size"
+            ],
+            "rows": [
+              [
+                "1",
+                "1'cube"
+              ],
+              [
+                "2",
+                "2'x 2'x 3'box"
+              ],
+              [
+                "3",
+                "3'x 3'x 6'box"
+              ],
+              [
+                "4",
+                "3'x 5'x 6'box"
+              ],
+              [
+                "5",
+                "5'x 5'x 10'box"
+              ],
+              [
+                "6",
+                "10' x 10' x 10' box"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 145,
+          "text": "All travelers and materials in the chamber ar-rive at the same destination, which is determined by the activator. Distance is not a factor, but in-terplanar travel is not possible by means of this magical machine. Each use drains the device of"
+        },
+        {
+          "page": 145,
+          "text": "one charge. Teleportation chambers generally have between 81-100 charges (ld20 + 80) and may be recharged."
+        },
+        {
+          "page": 124,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "19",
+                "Teleportation Chamber",
+                "10,000"
+              ]
+            ]
+          },
+          "title": "Table 13"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:tenser-s-portmanteau-of-frugality": {
+      "sections": [
+        {
+          "page": 145,
+          "text": "Tenser's Portmanteau of Frugality: This moder-ately large, black leather traveling case contains a bewildering number of small instruments— tweezers, measuring beakers, small ceramic jars, and the like. It can be used to extract the greatest possible benefit from certain single-use magical items by partly diluting or admixing them. All potions, oils, dusts, incenses, glues, solvents, and Nolzur's marvelous pigments can be affected by\n\nTenser's portmanteau.\n\nFor every two potions, applications of dust, or similar substances that are treated by the port-manteau, a third active dose or use can be ex-tracted. Any such item may be affected only once by the power of the portmanteau. Single doses (a single potion, etc.) do not provide sufficient mag-ic for treatment by the portmanteau.\n\nThe process of extracting the magic is not a simple task. The work takes 2d6 hours to com-plete. At the end of this time, the wizard must make an Intelligence check. If successful, the third dose is created. If failed, the third dose fails and only enough remains of the original materi-als for a single dose of the magical substance.\n\nIf Alamir's fundamental breakdown is cast dur-ing the process, the wizard gains a + 2 to his Intel-ligence check. In this situation, the spell does not consume the magical items on which it is cast.\n\nEach use of the portmanteau consumes some of the special agents required for the process. When discovered, the case holds enough materials to at-tempt 4dlO duplications."
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "16",
+                "Tenser's Portmanteau of Frugality (W)",
+                "6,000"
+              ]
+            ]
+          },
+          "title": "Table 10"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:thought-bottle": {
+      "sections": [
+        {
+          "page": 145,
+          "text": "Thought Bottle: This item usually takes the form of a metal flask similar in appearance to an efreeti bottle. Bottle and stopper are usually engraved with intricate runes. The bottle can be used to store and protect important memories and thoughts, and is often used by powerful charac-ters as a way of managing their (potentially clut-tered) memories.\n\nTo use the bottle, a character concentrates on the thought or memory to be stored. He then un-corks the bottle and speaks the word of com-mand. The thought or memory is then transferred from the character's brain into the bottle. All details of the thought or memory are held within the bottle. The caster remembers the general nature of the thought (\"Oh, that was my thought on the design of an efreeti-powered steam engine\") but need not worry about forget-"
+        },
+        {
+          "page": 146,
+          "text": "ting specific details, since these are trapped in the thought bottle.\n\nTo retrieve a thought, a character uncorks the bottle and speaks another word of command. The thought or memory is then transferred di-rectly into the user's brain.\n\nThought bottles are sometimes used to protect vital information. A messenger carrying vital plans through enemy territory where there is a significant chance of capture and subsequent in-terrogation might carry all sensitive plans in one or more bottles. The messenger does not know the contents or the command word and therefore cannot reveal the contents of the bottles. Like-wise, a spy could gain secret information, trans-fer it to a thought bottle, then use forget or modify memory to wipe this information from his mind. After this, regardless of the methods used, the spy is incapable of revealing the sensi-tive information.\n\nThought bottles axe sometimes used as \"mem-ory archives,\" where characters can save memo-ries that are \"cluttering up\" their minds. (This would be more of a problem for long-lived races such as elves, since the sheer volume of memories recorded over several centuries could be over-whelming.)\n\nThought bottles will function (in both storage and retrieval) for any intelligent creature.\n\nWhen discovered, 75% of all thought bottles can hold only a single thought or memory. The remaining 25% have a capacity of 2d4 separate thoughts or memories. There is a separate word of command for each \"thought slot.\""
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "17-20",
+                "Thought Bottle",
+                "1,000"
+              ]
+            ]
+          },
+          "title": "Table 10"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:time-bomb": {
+      "sections": [
+        {
+          "page": 146,
+          "text": "Time Bomb: A time bomb resembles a small hourglass without sand. To set the bomb, the user removes one base from the hourglass and fills one end with an amount of sand of the user's choice (ranging from one minute's worth of sand to one hour's worth). When the hourglass is set on a flat surface so that the sand begins to trickle from one end to the other, the time bomb is activated.\n\nWhen all the sand has trickled to the bottom of the hourglass, it explodes in a ball of flame equal to a fireball spell cast at 5th level, delivering 5d6 points of damage and filling a 20-foot radius. Vic-tims within this area who make a successful sav-ing throw vs. spell suffer only half damage.\n\nIf an activated time bomb is shattered, tipped over, or otherwise disturbed before it detonates, its magic is permanently negated; it cannot be re-activated. From that time on, however, it can be used as a normal hourglass."
+        },
+        {
+          "page": 124,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "20",
+                "Time Bomb ^",
+                "1,000"
+              ]
+            ]
+          },
+          "title": "Table 13"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:tome-of-mystical-equations": {
+      "sections": [
+        {
+          "page": 146,
+          "text": "Tome of Mystical Equations: This book is indis-tinguishable from other magical tomes. It con-tains charts and equations relating to several of the spells belonging to the sphere of Numbers. It can be used as the material component for the spells personal reading, telethaumaturgy, and ad-dition. If it is used in this manner, the casting time for the spell is halved, and any saving throw that the subject of the spell might be entitled to suffers a —2 penalty."
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "8-16",
+                "Tome of Mystical Equations (P)",
+                "1,000"
+              ]
+            ]
+          },
+          "title": "Table 7"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:trimia-s-catalogue-of-outer-plane-artifacts": {
+      "sections": [
+        {
+          "page": 146,
+          "text": "Trimia's Catalogue of Outer Plane Artifacts: This magical device is a large book bound in heavy wooden covers that do not reveal the title or na-ture of the work. Upon opening to the first page, the owner finds the title of the book along with a table of contents listing the various outer planes.\n\nUpon opening the book to the desired page, the owner finds either a blank page (25 % chance) or a description of a magical device (75% chance) that provides transportation to that particular plane. Along with the description of the device is a price ranging from 1,000 to 20,000 gp (ld2OX 1,000). If the appropriate sum is laid on the open book and a vanish spell is subsequently cast on the coins, the transport device shown ap-pears in place of the cash. The page then immedi-ately goes blank and the catalogue disappears, teleported to a random location on the Prime Ma-terial plane.\n\nThe transport device can deliver characters to the outer planes and can return them to their point of departure on the Prime Material plane. Each transport device brings a person or persons to the upper layer of an outer plane. The point of arrival in the plane is left to the DM and usually changes each time the device is used.\n\nEach device has a command word which is al-ways the name of the plane associated with the device. Unless otherwise noted, anyone touching the device or touching the person who holds the device is transported to the upper plane of the outer plane named.\n\nEach transport device can be used once per day. With each use, there is a 5 % chance the de-vice will malfunction, sending the characters to the desired plane, but with the device itself disap-pearing. Nirvana: The device used to transport to the plane of Nirvana is a small pocket watch, a de-vice of unspeakable rarity. The watch keeps per-fect time according to the yearly cycle of the sun and never needs winding. The watch is solid gold and has two long, thin gold chains that run through a metal loop at the top of the watch."
+        },
+        {
+          "page": 147,
+          "text": "Arcadia: Arcadia's transportation device is a palm-sized metal sculpture representing the out-lines of geometrical shapes. The largest shape is a six-sided cubic cage made of 12 silver rods. With-in this cube is a four-sided pyramid, also made of silver rods. Inside the pyramid is a circle of silver. Seven Heavens: A featureless sphere of gold is used to travel to the Seven Heavens. The sphere is three inches in diameter and would appear to be nothing more than a valuable bauble if not for the golden glow it always radiates. The glow has the properties of a continual light spell. Twin Paradises: This device appears to be a fea-tureless cube of silver measuring three inches on a side. If it is carefully examined, four small, nearly invisible buttons will be visible. If the four buttons are pressed in the correct order, the cube splits in half. (The correct order can be de-termined through the use of legend lore and sim-ilar spells.) The device will teleport to the Twin Paradises when half the cube is held in each hand and the command word is spoken. The travelers arrive in Dothion, considered the top-most plane. The two halves of the cube must be reassembled before it can once again be used to teleport. Elysium: The device used to reach this plane is a sturdy currach, a primitive vessel made from thick hide stretched over a wood-and-wicker frame. This device functions as a normal ship, with a seaworthiness rating of 95%. If anyone touches the ship's mast and speaks the word Ely-sium, the boat, its passengers and crew, and all cargo are transported to the Oceanus River in the plane of Amoria. Happy Hunting Grounds: A leaf sculpted of gold is the device used to arrive in the Happy Hunting Grounds. The leaf is about two inches long and is wrought in fine detail.\n\nOlympus: The device used to reach the plane of Olympus is a silver chariot. The chariot can com-fortably hold four passengers and their gear or eight passengers without equipment. A team of four horses must be attached to the chariot; when the chariot is in motion and the command word is spoken, the horses, chariot, passengers, and gear are transported to Olympus. The chariot arrives in the plane in motion. Gladsheim: The device used to reach Gladsheim is a prism approximately three inches in length. To operate the device, the prism must be used outdoors to create a rainbow on the ground. When the command word is spoken, the rainbow grows out of the ground and rises up into the sky. The rainbow lasts for 1 turn. Anyone who steps"
+        },
+        {
+          "page": 147,
+          "text": "onto the rainbow is whisked up the colored path and into the plane of Asgard. Limbo: Limbo is reached through the use of a magical mirror. When a person stands before the mirror, he sees his own image reflected normally. The reflected world behind him, however, is in utter chaos—the bricks from the wall behind him float in the air, flames drift across the room, gold and silver pieces break apart and wander aim-lessly. If the command word is spoken as a char-acter looks into the mirror, he is transported to any of the planes of Limbo. The mirror does not travel to Limbo. Another means of returning to the Prime Material plane must be found. Pandemonium: This device is a jar perpetually filled with black pitch. When the pitch is spread on a stone wall and the command word spoken, a portal forms in the wall, leading to a cavern in Pandesmos. The pitch evaporates after 5 rounds and magically reappears in the jar. Abyss: Pazunia, the uppermost layer of the innu-merable layers of the Abyss, can be reached through the use of a circular black cloth that looks like a portable hole. The cloth is three feet in diameter and can be folded to fit inside a pock-et. When the cloth is spread on the ground and the command word is spoken, the cloth becomes a pit that leads to the plane. The cloth exists as a pit for 1 turn, then returns to its state as a piece of cloth. It does not follow travelers to the Abyss.\n\nTarterus: This device is a necklace of dull, reddish pearls. A character who wears the necklace and speaks the command word will be transported (along with anyone touching him) to Othrys, the topmost layer of the plane. Hades: The device used to reach Hades is an iron keelboat. When any character on the boat speaks the command word, the keelboat and all it pas-sengers are transported to the river Styx in Oinos, the uppermost layer of Hades. Gehenna: Characters who wish to travel to Ge-henna must gather in a small, enclosed room with this magical urn of silver and bronze. A flame must be lit within the urn using materials that cause a great deal of smoke. When the room is so choked with smoke that breathing is almost im-possible, the command word may be spoken. This transports everyone and everything in the room, including the urn, to Khala, the uppermost layer of Gehenna. Nine Hells: The Nine Hells can be reached by us-ing special pieces of blood-red coal. When one of these coals is lit or dropped into a flame, a ball of fire flares out from the coal. It does no damage, but transports all creatures and objects within 20"
+        },
+        {
+          "page": 148,
+          "text": "feet to Avernus. No command word is needed for the effect to take place. Acheron: The device used to reach Aceheron is a\n\ntwo-inch cube of black onyx. The cube always appears as a puzzle inside a black sack. The puz-zle is made up of 43 small pieces, which must be fit together to form the cube. When complete, the command word must be spoken.\n\nSolving the puzzle require an Intelligence check at half a creature's Intelligence score. Each at-tempt to solve the puzzle requires Id6 turns. Once the cube has been used to teleport, it falls to pieces. The pieces all reappear in the sack, wher-ever it might be. To use the device again, the piec-es must be reassembled."
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "17-20",
+                "Trimia's Catalogue of Outer Plane Artifacts (W)",
+                "12,000"
+              ]
+            ]
+          },
+          "title": "Table 7"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:warp-marble": {
+      "sections": [
+        {
+          "page": 148,
+          "text": "Warp Marble: This item is a small (1/2-inch diam-eter) sphere of fine crystal, often appearing with a rich blue or aquamarine hue. Each marble has three words of command associated with it.\n\nThe first command triggers the marble to cre-ate an extradimensional space large enough to contain a single large-sized creature. When this word is spoken, the closest creature to the marble is instantly transported to and imprisoned within this space. Similar to the seclusion spell, the in-habitant of this space can see and hear events in the \"real world,\" but can do nothing to affect any-thing outside the prison. Spellcasting and use of psionics are impossible while within the prison. If the prison is already occupied, this first word of command will have no effect.\n\nThe second command word releases the occu-pant of the extradimensional space. The occu-pant is immediately returned to the \"real world,\" appearing within three feet of the marble (wher-ever it might be). Note that this word of release can be spoken and will be effective from within the prison. Thus, the possessor of the marble can use it as a sanctuary to escape from harm.\n\nThe third word of command sets the marble as a trap. After this word is spoken, the first crea-ture of large size or smaller to touch the marble is immediately imprisoned within the extradimen-sional space. If the first creature to touch the mar-ble is larger than size L, the magic is not triggered; if a size L or smaller creature subsequently touch-es the item, the magic takes effect.\n\nOnce one creature has been imprisoned, other creatures can touch the marble with no adverse effects. A creature trapped in this method can be freed only through the use of the word of release from outside the marble.\n\nA marble trapped in this manner can be thrown at another creature in an attempt to trap"
+        },
+        {
+          "page": 148,
+          "text": "the creature. If an attack roll is successful, the tar-get creature is allowed a saving throw versus spell. Success indicates that the creature suffers no effect. Failure indicates that the creature is trapped in the warp marble.\n\nIf a marble is taken into an extradimensional space (such as within a portable hole), if it is tele-ported, gated, or transported via dimensional folding or any analogous method, or if it is shift-ed to another plane of existence, any occupant of the extradimensional space is immediately ex-pelled into the Astral plane."
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "20",
+                "Warp Marble",
+                "5,000"
+              ]
+            ]
+          },
+          "title": "Table 11"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    },
+    "published-magic:extra:adnd2-tome-of-magic:zwann-s-watering-can": {
+      "sections": [
+        {
+          "page": 148,
+          "text": "Zwann's Watering Can: Invented by the noted botanist Salerno Zwann, this otherwise ordinary watering can is activated when the user fills it with two gallons of water and lets it stand undis-turbed for 30 days. At the end of that period, the user may sprinkle the water from Zwann's water-ing can over a patch of tilled soil no larger than a 25-foot square. Seeds subsequently planted in this treated soil grow normally, but are perma-nently immune to disease, drought (the plants never need to be watered again), insects, bad weather (such as hailstorms and early frost) and all other forms of nonmagical trauma. The plants can be harvested normally by the planter.\n\nWater from Zwann's watering can has no effect on already maturing plants. It cannot revive withered, diseased, or insect-infested plants.\n\nThe patch of soil retains its effectiveness for one year, after which time it must be watered again for the effect to be renewed."
+        },
+        {
+          "page": 124,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "20",
+                "Zwann's Watering Can (P)",
+                "1,000"
+              ]
+            ]
+          },
+          "title": "Table 12"
+        }
+      ],
+      "incomplete": false,
+      "book": "Tome of Magic",
+      "edition": "2e",
+      "printing": "1991"
+    }
+  }
+}

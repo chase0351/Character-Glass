@@ -1,0 +1,123 @@
+{
+  "bookId": "adnd2-scarlet-brotherhood",
+  "entries": {
+    "published-magic:extra:adnd2-scarlet-brotherhood:staff-of-suel-law": {
+      "sections": [
+        {
+          "page": 86,
+          "text": "Made of deklo wood that has been bleached bone-white, the staff is carved with circle around a skull, with the space inside the circle inlaid with red enamel. The staves of Suel law are symbols of law within the lands of the Scarlet Brotherhood, and are carried by the shokal of the police branch of the Office of Order; the shokal use the staves of Suel law to solve difficult crimes. The staff has the following powers that each use one charge:"
+        },
+        {
+          "page": 86,
+          "table": {
+            "headers": [],
+            "rows": [
+              [
+                "command"
+              ],
+              [
+                "comprehend languages"
+              ],
+              [
+                "death recall"
+              ],
+              [
+                "detect poison"
+              ],
+              [
+                "ESP"
+              ],
+              [
+                "friends"
+              ],
+              [
+                "hypnotism"
+              ],
+              [
+                "knock"
+              ],
+              [
+                "locate object (wizard version)"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 86,
+          "text": "The following powers cost 2 charges per use:"
+        },
+        {
+          "page": 86,
+          "table": {
+            "headers": [],
+            "rows": [
+              [
+                "detect lie"
+              ],
+              [
+                "speak with dead"
+              ],
+              [
+                "suggestion"
+              ],
+              [
+                "tongues"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 86,
+          "text": "The staff may be recharged."
+        }
+      ],
+      "book": "The Scarlet Brotherhood",
+      "edition": "2e",
+      "printing": "1999"
+    },
+    "published-magic:extra:adnd2-scarlet-brotherhood:cloak-of-the-couatl": {
+      "sections": [
+        {
+          "page": 86,
+          "text": "This item is a short cloak made of couatl feathers. When activated, the wings spread out and allow the wearer to fly at a rate of 18 for up to two hours per day. The wearer may also become invisible at will (as per the ring), but any time spent invisible counts against the available time for flying, so the wearer may fly invisibly for up to one hour. This item is normally only found in Hepmonaland and the Amedio."
+        }
+      ],
+      "book": "The Scarlet Brotherhood",
+      "edition": "2e",
+      "printing": "1999"
+    },
+    "published-magic:extra:adnd2-scarlet-brotherhood:weeping-hexagram": {
+      "sections": [
+        {
+          "page": 86,
+          "text": "This minor artifact was discovered by the Scarlet Brotherhood in 6091 SD in a cavern near the Ziggurat of Black. It was a ten-foot-diameter ring of black iron inset with a bowed hexagram; it seeped blood when exposed to sunlight. Believed to be tied in some way to the mysterious god Tharizdun, the Brotherhood began exploring and cataloging its magical abilities, which included the ability to create darkness, animate the dead, attack minds with phantoms and summon creatures from other planes. It was broken in 6096 SD when a party of outworlders led by a paladin of Hieroneous infiltrated Hesuel Ilshar and discovered the location of the hexagram. The paladin's holy sword broke the hexagram into three pieces when the two made contact, but the Brotherhood was able to intervene before the artifact was completely destroyed. Now they study the pieces and their fragmented powers, and seek a way to repair the item."
+        }
+      ],
+      "book": "The Scarlet Brotherhood",
+      "edition": "2e",
+      "printing": "1999"
+    },
+    "published-magic:extra:adnd2-scarlet-brotherhood:black-opal-of-syrul": {
+      "sections": [
+        {
+          "page": 86,
+          "text": "Unearthed from Maznoth in 6027 SD, the uncut gem that was to become the black opal of Syrul was purchased by Syrul's church and invested with the magical power of the goddess of lies and deceit. Anyone who carries the opal is protected by an undetectable lie spell, may use its friends ability twice a day and may make a suggestion once per day. The power of this item makes all targets of these effects save at —2 to resist them. It also grants +2 protection to the bearer as a ring of protection."
+        }
+      ],
+      "book": "The Scarlet Brotherhood",
+      "edition": "2e",
+      "printing": "1999"
+    },
+    "published-magic:extra:adnd2-scarlet-brotherhood:amulet-of-the-batrachian": {
+      "sections": [
+        {
+          "page": 86,
+          "text": "Given to elite followers of Wastri, an amulet of the batrachian is a crude frog-like shape made of ancient gold worn on a chain of similar material. The wearer of such an item gets +4 on all saves vs. poisons from amphibians, may jump once per day, can speak with animals (amphibians only) once per day and may control up to 10 HD of amphibians with Int 7 or less, as a potion of animal control. Wastri becomes very angry if his amulets fall into the hands of anyone but his followers, so he may even send his subjects to reclaim them."
+        }
+      ],
+      "book": "The Scarlet Brotherhood",
+      "edition": "2e",
+      "printing": "1999"
+    }
+  }
+}
