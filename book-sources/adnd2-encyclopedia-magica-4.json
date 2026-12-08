@@ -743,6 +743,482 @@
       "book": "Encyclopedia Magica, Volume IV",
       "edition": "2e",
       "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-4:zither-of-speed": {
+      "sections": [
+        {
+          "page": 1334,
+          "title": "Zither of Speed",
+          "text": "XP Value: 1,000\nGP Value: 7,500\nThe Complete Bard’s Handbook\n\nThis zither appears to be a normal musical instrument. However, if it is played in a rapid tempo and the musician says, “allegretto,” all allies within 30 feet are affected as if under the influence of a haste spell.\n\nIf the zither is played slowly and “adagio” is spoken, all foes within 30 feet are affected as if under a slow spell (no saving throw). The effects last as long as the bard concentrates upon the music or until he plays the zither at a moderate tempo and says, “Andante.” If the bard moves, defends, suffers damage, rolls for a saving throw, or performs any other action, concentration is broken.\n\nA zither of speed functions only once per day. Furthermore, for every successive day in a row that its magic is used, there is a 10% cumulative chance that one of its strings breaks, rendering it useless unless it can be repaired."
+        },
+        {
+          "page": 1586,
+          "title": "Table O: Musical Instruments",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "596–600",
+                "Zither of Speed"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume IV",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-4:zither-of-zombie-control": {
+      "sections": [
+        {
+          "page": 1334,
+          "title": "of Zombie Control",
+          "text": "XP Value: 7,000\nGP Value: 25,000\nThe Book of Marvelous Magic\n\nThis musical instrument is shaped like a flat box with strings attached. When strummed and the command word spoken, all zombies within 60 feet hear and obey the user to the best of their abilities. However, if the zombies leave the area of effect, they are released from the enchantment and can no longer be affected by it. This item may be used three times per day."
+        },
+        {
+          "page": 1586,
+          "title": "Table O: Musical Instruments",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "601–605",
+                "Zither of Zombie Control"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume IV",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-4:zither-of-zombie-protection": {
+      "sections": [
+        {
+          "page": 1334,
+          "title": "of Zombie Protection",
+          "text": "XP Value: 2,000\nGP Value: 10,000\nThe Book of Marvelous Magic\n\nThis item appears and may function as a zither of zombie control, but there is a 50% chance per use that it will malfunction. If so, the zombies are enraged and attack the user with a +4 bonus to all attack rolls; they inflict maximum damage (8) per hit. Furthermore, they are magically protected. If the zombies are turned by a priest, each may make a saving throw vs. spell; if the throw is successful, the turn fails and the priest can no longer affect the creatures. Once the zombies are enraged, they retain the bonuses and protection, regardless of distance from the zither, until the user is slain."
+        },
+        {
+          "page": 1586,
+          "title": "Table O: Musical Instruments",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "606–610",
+                "Zither of Zombie Protection"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume IV",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-4:stylus-of-scribing": {
+      "sections": [
+        {
+          "page": 1335,
+          "title": "Stylus of Scribing",
+          "text": "XP Value: 25\nGP Value: 100\nThe Ruins of Undermountain\n\nThis wand of black stone animates itself when commanded, and is able to write three words in Thorass. The activator must utter a command word marked on the wand (typical word: “Kathlas”) while touching the stylus. The next three words spoken by the activator will be graven deeply and clearly on any nonmagical, nonliving surface mentally selected by the caster that is on the same plane.\n\nIf no surface is chosen by the activator, the DM should choose a nearby stone surface at random. If the stylus is moved (physically carried) between words, it can be made to do its work on two or three surfaces rather than one. Upon writing the third word, it vanishes forever. Note that the stylus cannot distinguish between the user’s unintentional speech and desired words—but the activator can, by force of will, alter spellings.\n\nIf the activator does not speak three words before abandoning the stylus, it retains some magical power. If touched by a another being and its command word uttered, it writes that being’s next words, but the stylus won’t write more words than it has words remaining—the second user of this item may only get one word inscribed before the item disappears. If no being speaks the command word, and the original activator never utters another word on the same plane as the stylus, a stylus will hover above the location of its last writing until physically moved elsewhere. The stylus of scribing is often used by adventurers to leave messages for others on dungeon walls."
+        },
+        {
+          "page": 1585,
+          "title": "Table N: Household Items",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "872–873",
+                "Stylus of Scribing"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume IV",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-4:sundial-of-direction": {
+      "sections": [
+        {
+          "page": 1335,
+          "title": "of Direction",
+          "text": "XP Value: 500\nGP Value: 4,500\nDRAGON Magazine Issue 73\n\nThis looks like a wooden sundial without numerals, about 4 inches in diameter. Close examination will reveal that there are 16 marks rather than 12. When the command word is spoken, the “fin” or “hand” of the dial points due north. It does not work underground."
+        },
+        {
+          "page": 1585,
+          "title": "Table N: Household Items",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "874–875",
+                "of Direction"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume IV",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-4:sundial-of-timekeeping": {
+      "sections": [
+        {
+          "page": 1335,
+          "title": "of Timekeeping",
+          "text": "XP Value: 800\nGP Value: 4,000\nThe Book of Marvelous Magic\n\nThis large item consists of a stone pedestal and table with an iron finlike attachment atop it, and is similar to an ordinary sundial. However, the fin always casts a shadow on the dial as if it were in bright sunlight. It functions only on the Prime Material Plane but keeps perfect time even on cloudy days or if taken indoors, or underground. It need not be aligned with the position of the sun, as would a normal sundial; it works upside down, sideways, or when rotated. Its magic can be dispelled, though with difficulty (treat as 36th-level magic)."
+        },
+        {
+          "page": 1585,
+          "title": "Table N: Household Items",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "876–877",
+                "of Timekeeping"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume IV",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-4:sweatsuit": {
+      "sections": [
+        {
+          "page": 1335,
+          "title": "Sweatsuit",
+          "text": "XP Value: 5,000\nGP Value: 25,000\nDRAGON Magazine 72\n\nThis magical suit +5, if worn constantly for longer than one day, allows the wearer to cast the equivalent of a stinking cloud spell up to three times a day after that. A nonjock who attacks a jock attired in such a magical sweatsuit can choose to try to tear either the shirt or pants from the jock’s body instead of attempting a normal attack in combat. Once a sweatsuit has been “activated,” burning is the only way to get rid of the stinking cloud property of the suit; not even soap of scrubbing will do any good. The sweatsuit also acts as a cloak of protection."
+        },
+        {
+          "page": 1589,
+          "title": "Table Q: Humorous Items",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "919–938",
+                "Sweatsuit"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume IV",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-4:aasimon-sword": {
+      "sections": [
+        {
+          "page": 1336,
+          "title": "Aasimon",
+          "text": "XP Value: 3,500\nGP Value: 35,000\nOuter Planes MC Appendix\n\nEach solar fights with a mighty sword that only it can wield. The weapon acts as a sword +5 and has all the properties of a sword of dancing and a vorpal sword. A solar can attack with its sword four times per melee round, and does a base of 2d10 points of damage per hit."
+        },
+        {
+          "page": 1593,
+          "title": "Table S3: Special Magic Weapons",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "586",
+                "Aasimon"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume IV",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-4:abhorrence-of-shape-changers": {
+      "sections": [
+        {
+          "page": 1336,
+          "title": "Abhorrence of Shape Changers",
+          "text": "XP Value: 700\nGP Value: 3,500\nDUNGEON MASTER Guide\n\nThis sword gives an additional +2 bonus against shapechangers and werecreatures—those able to assume the form of another creature (such as a vampire or a druid), or any creature under the influence of a polymorph or shape change spell."
+        },
+        {
+          "page": 1593,
+          "title": "Table S3: Special Magic Weapons",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "587",
+                "of Abhorrence of Shape Changers"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume IV",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-4:adjatha-the-drinker": {
+      "sections": [
+        {
+          "page": 1336,
+          "title": "Adjatha, the Drinker",
+          "text": "XP Value: 7,000\nGP Value: 35,000\nDRAGON Magazine 74\n\nAdjatha is a sword +2 of fine blue steel, hilted with a steel, single quillon and a plain, spherical, polished knob pommel. Set in the heart of the tang, where the quillons meet, just above the fine chain-wrapped grip, is a large (1-inch-diameter), cabochon-cut black sapphire (worth 6,000 gp). There are no markings or runes on the blade, and it does not shed any radiance.\n\nHowever, when this sword touches any magical item (not including scrolls), Adjatha siphons off magical energy, causing the item to glow, shedding a pale green-white radiance, until the item is drained of dweomer or the sword and the item are separated.\n\nThe Drinker can never permanently drain an artifact, but it can steal the magic of lesser items."
+        },
+        {
+          "page": 1337,
+          "text": "In all cases, the touch of Adjatha causes one power or effect (per round of contact) of the item to be nullified for 1–4 turns after contact. If the item has limited charges or operates but once, sufficient contact with Adjatha can drain it entirely of magic. The blade absorbs the dweomer into itself in a peculiar way, retaining magical energy to protect itself and its bearer.\n\nAdjatha gains 2 hit points per charge drained or round of contact (many lesser items of magic are drained after 13 or so rounds of contact). It has 9 points of Strength, and may add any magically drained points to its own, without (known) limit. Any attack on Adjatha or its bearer must exhaust the phantom hit points before they can harm the physical entities of blade or bearer. When reduced to its original 9 hit points, Adjatha cannot absorb further damage for its bearer, and is itself vulnerable. Anyone grasping the grip of Adjatha receives its hit point protection; there is room for a maximum of two bare human hands to grasp the hilt at one time.\n\nAdjatha, it must be noted, cannot repeatedly drain the vitality of the same item; after two contacts with any single item, the Drinker cannot drain any more from it—but note also that a contact, if uninterrupted, can continue for up to one turn before any bearer must withdraw or risk the onset of feeblemindedness due to a magical backlash (10% chance each round beyond one turn of continuous contact). Drained hit points gained by Adjatha do not cure existing damage to the user, but merely absorb all further attacks until exhausted.\n\nAdjatha cannot drain or negate spells cast at it or its bearer, and confers no special magic resistance except immunity to psionic domination, charm spells, and similar direct mind-control spells. That immunity does not extend to sleep, suggestion, ESP, and the like.\n\nThe Drinker is first known to have existed more than 400 years ago, in the reign of Kurskos Ironhand; it was the sword of that monarch’s herald and chief counselor, Amrok of the Dwarves. Kurskos slew Amrok in a night of revelry after a Shieldmeet, and took Adjatha the Drinker (and the enmity of the dwarves) as his own. Amrok was of almost human stature, and it has often been said Adjatha is of human and not dwarven manufacture, for it is of the full size and heft for a strong, long-armed, human swordsman.\n\nThe stories of its creation are many and colorful—most are doubtless as fanciful as the tale told by Thyri of Amn, who stole Adjatha from the palace vaults in the sack of Aumreayum on the death of Kurskos. Thyri held that Adjatha was given to his grandfather by the gods, and made any of the family who wielded it invulnerable in battle.\n\nThyri was easily, almost contemptuously, slain by the first man who challenged him, a merchant from Calimshan. That merchant, whose name is lost, was slain while in a caravan soon after by a mischievous kenku. In like manner, the Drinker has often changed hands over the years, usually remaining with any one owner for only a short time. Elminster saw Adjatha 40 winters ago at the court of Nesker of Mulmaster, when the sorcerer-king was studying it to increase his own arts. It disappeared before Nesker’s death and came to light briefly in reports of fighting in the Shaar, apparently being wielded by one of the nomad chieftains. The sword was stolen from him, and despite sending agents far afield, he was unable to recover it. The present whereabouts of the blade are unknown."
+        },
+        {
+          "page": 1593,
+          "title": "Table S3: Special Magic Weapons",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "588",
+                "Adjatha the Drinker"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume IV",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-4:albruin": {
+      "sections": [
+        {
+          "page": 1337,
+          "title": "Albruin",
+          "text": "XP Value: 5,000\nGP Value: 25,000\nDRAGON Magazine 74\n\nAlbruin is a sword made from an alloy that combines steel, electrum, and silver, demonstrably as effective as silver against undead and other creatures who suffer particular effects from contact with that metal. It is +1 on attack rolls and +3 on damage. It sheds an eerie blue radiance (up to 10-foot radius) when drawn from its scabbard. It is of chaotic neutral alignment (Intelligence 17, Ego 13), communicates by speech (Common, Elf, Drow, Thieves’ Cant), and can read languages and magical writing.\n\nAlbruin’s bearer can, at will, activate the sword’s power to detect invisible objects in a 10-foot radius, maintaining it by concentration. Albruin can also neutralize poison once every three days, and heal its bearer once every 12 days. These powers are evoked at the will of the bearer, or by the sword if the bearer is unconscious and Albruin deems it advantageous to activate either power by itself. Physical contact between Albruin and the flesh of the bearer is necessary for the powers to work.\n\nAlbruin is believed to be the creation of the long-dead smith Surdee, who was famous in his day for thecraftsmanship of the work that came out of the forges of icebound Glister, where he worked ore fresh from the mines above the city, on the edge of the glacier. The blade itself evades questions about its origins; there are no markings or definite touches of workmanship that identify Albruin as the work of anyone in particular.\n\nAlbruin was held for decades in the royal house of Cormyr, kept as a family treasure, but seldom (due to its alignment) borne by the kings of that land. It was stolen from the palace at Suzail some 90 winters ago by the thief Nyparr (“Nipe”), a"
+        },
+        {
+          "page": 1339,
+          "text": "halfling who was soon arrested at Wheloon by soldiers of Cormyr and slain while attempting to escape. Nipe did not have the blade when he was seized, and did not reveal its whereabouts. It was rumored among the thieves of that place that he had sold it to a “gray trader” (a “fence”) by the name of Blusken Shtult, who had a merchant barge on the Wyvernwater, and that Blusken had sailed from Wheloon up to a port on the northern shore of the Wyvernwater and delivered the blade to a waiting buyer.\n\nThe blade’s whereabouts were uncertain for some 24 winters, until a lady of high birth in Selgaunt, one Shamur, found the blade left behind in her bedchamber by a visitor fleeing the city guard. He never returned, and Shamur sold it when she married. It was bought by an adventurer visiting the city of Selgaunt on matters of trade (gold for mercenaries), and wielded thereafter in several minor skirmishes about the Eastingreach before its owner died in an ambush. His slayer, the adventurer-prince Thaum of Telflamm, used Albruin to help him take the lands of Impiltur forcibly from his father and found his own kingdom. Thaum eventually died by magic (a wizard hired by his father Kuskur, who was unable to regain control of the lost lands), and Albruin was acquired by one of Thaum’s warriors, who fled the dead king’s keep and took the blade back westward into the Dalelands.\n\nThis warrior, one Adjuz by name, perished at the hands of brigands on a northern road, and Albruin disappeared from view—but not before Adjuz had sought out a sage in Shadowdale to learn the blade’s true nature and powers.\n\nAfter the death of Adjuz, the trail of the sword is hidden for some eight winters, but it is known to have been in the hands of the mercenary general Malakar on his visit to Zhentil Keep in the spring of the ninth year following, and was identified again by the sage Murail of Sarbreen when a mercenary warrior sought him out to learn the blade’s properties in that city some six winters beyond that time. From then until now, the whereabouts of Albruin are unknown, but Elminster is careful to remind us that its plain appearance and its ability to control many of its bearers would contribute to its anonymity."
+        },
+        {
+          "page": 1593,
+          "title": "Table S3: Special Magic Weapons",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "589",
+                "Albruin"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume IV",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-4:amatsu-mikaboshis-sword": {
+      "sections": [
+        {
+          "page": 1339,
+          "title": "Amatsu-Mikaboshi’s",
+          "text": "XP Value: 3,000\nGP Value: 30,000\nLegends & Lore\n\nAnybody hit by the avatar’s sword blade suffers an additional 1d10 points of poison damage each round until the poison is neutralized."
+        },
+        {
+          "page": 1593,
+          "title": "Table S3: Special Magic Weapons",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "590",
+                "Amatsu-Mikaboshi’s"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume IV",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-4:anduvar": {
+      "sections": [
+        {
+          "page": 1339,
+          "title": "Anduvar",
+          "text": "XP Value: 700\nGP Value: 3,500\nDRAGON MOUNTAIN® Campaign Set\n\nThis sword +3 is intelligent. To activate the dormant weapon, one needs only to speak its name, which is etched in elven runes along the blade. Its alignment is chaotic good, and it communicates through empathy. Its only power is to detect evil 10′ radius."
+        },
+        {
+          "page": 1593,
+          "title": "Table S3: Special Magic Weapons",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "591",
+                "Anduvar"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume IV",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-4:angurvadal": {
+      "sections": [
+        {
+          "page": 1339,
+          "title": "Angurvadal",
+          "text": "XP Value: 4,000\nGP Value: 8,000\nDUNGEONS & DRAGONS Master Set\n\nAngurvadal, also known as the Stream of Anguish, was owned by the hero of “Frithiof’s Saga,” a 13th- Century Scandinavian work. This sword +4 allows the user to cast one water elemental spell (1st through 5th level) per day."
+        },
+        {
+          "page": 1593,
+          "title": "Table S3: Special Magic Weapons",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "592",
+                "Angurvadal"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume IV",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-4:annacon": {
+      "sections": [
+        {
+          "page": 1339,
+          "title": "Annacon",
+          "text": "XP Value: 2,000\nGP Value: 8,000\nDRAGON Magazine 92\n\nFalrik Moondance is a rather eccentric elf. While quite bright and a good-natured sort, he is also rather impulsive. His appearance is youthful, but he gives the impression that he is much older and wiser than he seems at first glance. Fairly suspicious, almost to the point of paranoia, he panics easily. Often he does things that seem quite clever (in a twisted sort of way) but are bound to be misinterpreted by others at the moment he acts. His impulsiveness and shortsightedness do not make his deeds logical in a conventional (that is, lawful) sense, but he is very cunning and has an intuitive grasp of the “smartest thing to do” in most situations.\n\nFalrik does not like being a fugitive, but he likes the idea of being unjustly executed for his rash acts even less. He has certain knowledge about Annacon which might help save him, but he doesn’t think that the local villagers will believe him. He is stubborn as well as cautious and suspicious, so it will prove difficult to get him to believe that a pardon is not a trap.\n\nBasically a peaceable sort, Falrik avoids combat as much as possible. He will not attempt to physically harm anyone who is not attacking him, preferring to harass, confuse, and frustrate them into leaving him alone. The DM should carefully consider what spells he and the sword have available when deciding Falrik’s tactics. Charming characters with the sword, for instance, is one possibility, as is going invisible and hiding if in danger of being discovered.\n\nFalrik Moondance is a lawful good, 3rd-level elf fighter with silvery hair and gold-colored eyes. He stands 5′ 4″ tall and weighs 104 lbs.; he is 263 years old. His statistics are: Str 15, Int 17,"
+        },
+        {
+          "page": 1340,
+          "text": "Wis 7, Dex 17, Con 15, Cha 14, hp 18. He has AC 2 from armor, Dexterity, and magical bonuses, has a +1 to hit and damage in combat, and has a +2 bonus with missiles. Falrik speaks Common, Elf, Orc, Hobgoblin, Gnoll, Halfling, and Pixie. He carries three spells at all times: hold portal, ventriloquism, and invisibility. His current possessions include: Annacon, a bow +1; a chainmail suit; a ring of protection +1; a quiver with 20 arrows (4 of them with silver arrowheads); a pack with his rations, water, spellbook, and tinderbox; and his prize, a wand of illusion with 12 charges.\n\nAnnacon is a sword +2 with charm person ability. It has an Intelligence of 8 and an Ego of 6 (total Will Power: 14), and possesses two primary powers: it can detect lies spoken within 10 feet of the person holding it, and it detects elves within a 10-foot radius. Annacon is of lawful good alignment and as such damages wielders who are not lawful good, causing 1d6 points of damage per round of contact.\n\nUnfortunately, both abilities cause the sword blade to glow with the same blue color, shining as brightly as a light spell, and therein lies the problem—Falrik, knowing from tales told among the elves in the region about the latter ability of the weapon, realized that the sword would glow in his presence because he is an elf. He feared that the people who knew of the sword’s detect lies ability would assume he was always lying. The duration of the sword’s blue glow varies from a mere three seconds (in the case of the detect lie power) to potentially infinite (for as long as an elf remains in detection range).\n\nThe elven legends about Annacon say it was forged by a dwarf weaponsmith and a human wizard ally about three centuries ago. At that time, the elves and dwarves of this region were fighting a war against each other over the damage that dwarven surface mines were doing to local forests and wildlife. The battles were settled long ago, though some slight hostility between the two races still exists."
+        },
+        {
+          "page": 1593,
+          "title": "Table S3: Special Magic Weapons",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "593",
+                "Annacon"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume IV",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-4:ansanther": {
+      "sections": [
+        {
+          "page": 1340,
+          "title": "Ansanther",
+          "text": "XP Value: 4,000\nGP Value: 20,000\nTreasures of GREYHAWK\n\nAnsanther, a holy avenger, has an alignment of lawful good, an Intelligence of 14, and an Ego of 18. She has the ability to speak common. Her primary abilities allow her to detect evil, and locate objects. Her special purpose is to slay Xenous Zenpor with the special purpose power of disintegration. (Xenous Zenpor is an evil wizard who, years ago, slew Ansanther’s last adventuring group, and she lost her wielder.)\n\nAnsanther wants an owner of “most pure of heart” to carry and wield her. She will use her new powers to the best of her ability when wielded by a lawful good individual. She will make her presence and desires known to the first person who picks up the sword."
+        },
+        {
+          "page": 1593,
+          "title": "Table S3: Special Magic Weapons",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "594",
+                "Ansanther"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume IV",
+      "edition": "2e",
+      "printing": "1995"
     }
   }
 }

@@ -382,6 +382,535 @@
       "book": "Priest’s Spell Compendium, Volume Two",
       "edition": "2e",
       "printing": "1999"
+    },
+    "published-spell:adnd2-spells-priest-compendium-2:priest-4-ghost-knight": {
+      "sections": [
+        {
+          "page": 299,
+          "text": "Ghost Knight\n(Conjuration/Summoning, Illusion/Phantasm)"
+        },
+        {
+          "page": 299,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Summoning"
+              ],
+              [
+                "Level:",
+                "4"
+              ],
+              [
+                "Range:",
+                "30 yds."
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Casting Time:",
+                "7"
+              ],
+              [
+                "Duration:",
+                "2 rds./level"
+              ],
+              [
+                "Area of Effect:",
+                "Special"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 299,
+          "text": "This spell brings into being the silent, floating apparition of a fully armored human. The features of this knight are completely concealed by its closed helm. Its body armor is an ornate coat-of-plates. A ghost knight can’t speak or unleash magic, but it can move about and gesture as its caster wills it, and it can carry a single nonliving item (such as a sword, a scroll, a rope, or the like). The carried"
+        },
+        {
+          "page": 300,
+          "text": "item can bear an enchantment and can be something harmful that can be dropped on foes from above or activated from afar by the caster or another being.\n\nA ghost knight always walks about (at MV 12), but it can walk on empty air at any visible altitude or in the ground or in walls so that only a part of it appears above or outside the surface. A carried item can’t pass into or through such things, and is left behind if the caster directs the knight to enter or pass through solid objects.\n\nThe caster must be able to see the ghost knight in order to direct it at least once during each round of its existence or it simply stops until visual contact is reacquired. A ghost knight has no corporeal existence. It carries things by means of magical force. It cannot snatch things, stop someone from taking what it is carrying, or be struck or harmed in any way. Contact with a dispel magic spell and certain magical barriers, instantly destroys a ghost knight, causing it to wink out.)\n\nA ghost knight can launch apparent attacks (with illusory weapons). These cause a momentary chilling sensation in any living creatures struck by the knight—such attacks inflict no damage. The ghost knight can carry a real weapon just as it might any other object, but can wield it in battle only by dropping it from above (attempts to do this use the caster’s THAC0 with a −3 penalty).\n\nThe priest casting this spell can elect to make more than one ghost knight appear. One for each level of the caster above 5th can be created, to a maximum of 20 knights. Each ghost knight can carry one item, and their movement can be coordinated: one knight can pass its item to another (who is empty-handed), and separate items can be held so as to work together (shields overlapping to form a wall, for example).\n\nA ghost knight can counterfeit the gestures of spellcasting or aim a real magical item, but it cannot cast spells, pass on magical effects by its touch, or otherwise interact with unleashed magic.\n\nThe material component is a piece of metal armor of any size. This can be fragmentary, rusted, or damaged, but must have been worn into a battle in which at least one being died.\n\nNotes: Granted by the god Kelemvor, Judge of the Damned, of the FORGOTTEN REALMS setting."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume Two",
+      "edition": "2e",
+      "printing": "1999"
+    },
+    "published-spell:adnd2-spells-priest-compendium-2:priest-2-ghost-pipes": {
+      "sections": [
+        {
+          "page": 300,
+          "text": "Ghost Pipes\n(Alteration, Illusion/Phantasm)"
+        },
+        {
+          "page": 300,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Charm"
+              ],
+              [
+                "Level:",
+                "2"
+              ],
+              [
+                "Range:",
+                "Touch"
+              ],
+              [
+                "Components:",
+                "V, S"
+              ],
+              [
+                "Casting Time:",
+                "1 rd."
+              ],
+              [
+                "Duration:",
+                "Permanent"
+              ],
+              [
+                "Area of Effect:",
+                "10-ft./level radius"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 300,
+          "text": "When this spell is cast, the caster can cause any one nonmagical musical instrument to play itself. The instrument must be whole and in playing condition. It need not be an instrument that the caster can play, but he or she must be able to softly whistle or hum the desired tune. This tune can be no more than one minute long.\n\nUpon releasing the instrument, it glows as if limned with faerie fire and levitates at the level it was released. The various parts of the instrument (keys, valves, strings, and so on) move under the control of the magic. Upon reaching the end of the song, the instrument repeats the tune over and over until stopped.\n\nThe ghost pipes stop playing when any living creature touches the instrument. The radiance fades and the instrument slowly settles to the ground.\n\nNotes: Granted by Finder Wyvernspur of the FORGOTTEN REALMS setting. (Some sources list this as a 3rd-level spell—it is 2nd level.)"
+        },
+        {
+          "page": 301,
+          "text": "Realmslore\n\nThis spell is the priest version of the ghost pipes spell from the Libram of Lathintel. That spell was originally created by Vangerdahast of Suzail, currently royal magician to King Azoun IV. It was made available through the Council of Mages. Royal scuttlebutt claims firmly that the august and puissant Vangerdahast is deeply embarrassed by this early attempt at spell research and would have banned it completely except that His Majesty enjoys the spell as a novelty. The throne room is often filled with an orchestra of levitating, glowing instruments.\n\nFinder Wyvernspur learned the spell some time ago and taught it to his bardic followers because of its occasional usefulness and to gently needle Vangerdahast. He has granted this parallel version to his priesthood."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume Two",
+      "edition": "2e",
+      "printing": "1999"
+    },
+    "published-spell:adnd2-spells-priest-compendium-2:priest-4-giant-insect": {
+      "sections": [
+        {
+          "page": 301,
+          "text": "Giant Insect\n(Alteration)\nReversible"
+        },
+        {
+          "page": 301,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Animal"
+              ],
+              [
+                "Level:",
+                "4"
+              ],
+              [
+                "Range:",
+                "20 yds."
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Casting Time:",
+                "7"
+              ],
+              [
+                "Duration:",
+                "2 rds./level"
+              ],
+              [
+                "Area of Effect:",
+                "1 to 6 insects"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 301,
+          "text": "By means of this spell, the priest can turn one or more normal-sized insects into larger forms resembling the giant insects described in the MONSTROUS MANUAL™ tome. Only one type of insect can be altered at one time (that is, a single casting cannot affect both an ant and a fly), and all insects affected must be grown to the same size. The number of insects and the size to which they can be grown depend upon the priest’s level (see table)."
+        },
+        {
+          "page": 301,
+          "table": {
+            "headers": [
+              "Priest’s Level",
+              "Insect Hit Dice",
+              "Maximum Total HD"
+            ],
+            "rows": [
+              [
+                "7–9",
+                "3",
+                "9"
+              ],
+              [
+                "10–12",
+                "4",
+                "12"
+              ],
+              [
+                "13+",
+                "6",
+                "15"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 301,
+          "text": "For example, an 8th-level priest can grow three insects to 3 Hit Dice, four insects to 2 Hit Dice, or nine insects to 1 Hit Die. Insects of 3 Hit Dice or more can carry a rider of human size (assume that such can carry 80 pounds per Hit Die).\n\nIf the casting is interrupted for any reason, or if the insects are currently subject to any other magical effect (including this one), the insects die and the spell is ruined. The DM decides how many normal insects of what type are available; this is often a greater limitation on the spell than the limits above.\n\nIf the insect created by this spell matches an existing monster description, use the description. Otherwise, unless the DM creates a special description, the giant form has an Armor Class of between 8 and 4, one attack, and inflicts 1d4 points of damage per Hit Die.\n\nFor example, a 14th-level priest uses the giant insect spell to enlarge one beetle (all that is available) to 6 HD size. The DM decides the beetle has AC 5 and bites once per round for 6d4 points of damage.\n\nThe spell works only on actual insects. Arachnids, crustaceans, and other types of small creatures are not affected. Any giant insects created by this spell do not attempt to harm the priest, but the priest’s control of such creatures is limited to simple commands (“attack,” “defend,” “guard,” and so forth). Orders to attack a certain creature when it appears or to guard against a particular occurrence are too complex. Unless commanded to do otherwise, the giant insects attempt to attack whoever or whatever is near them.\n\nThe reverse of the spell, shrink insect, reduces any giant insect to normal insect size. The number of Hit Dice affected by the priest is subtracted from the number of Hit Dice of the insects, and any insect reduced to 0 Hit Dice has been shrunk. Partial shrinking is ignored; an insect is either shrunk or unaffected. Thus, a 9th-level priest attacked by giant ants could shrink three warrior ants or four worker ants to normal insect size with no saving throw. This spell has no effect on intelligent insectlike creatures.\n\nThe material component for both versions of the spell is the priest’s holy symbol.\n\nNotes: Common for druids (PHB)."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume Two",
+      "edition": "2e",
+      "printing": "1999"
+    },
+    "published-spell:adnd2-spells-priest-compendium-2:priest-3-giant-spider-drow": {
+      "sections": [
+        {
+          "page": 301,
+          "text": "Giant Spider — Drow\n(Alteration)"
+        },
+        {
+          "page": 301,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Animal"
+              ],
+              [
+                "Level:",
+                "3"
+              ],
+              [
+                "Range:",
+                "20 yds."
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Casting Time:",
+                "2 per arachnid"
+              ],
+              [
+                "Duration:",
+                "3 rds. + 1 rd./level"
+              ],
+              [
+                "Area of Effect:",
+                "1 arachnid/level"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 302,
+          "text": "This spell enables a priest to turn one or more normal-sized arachnids into giant spiders (see the “Spider” entry in the MONSTROUS MANUAL tome). Only arachnids are changed: insects, crustaceans, and other similar small creatures are unaffected.\n\nUnlike normal giant spiders, the bite of the spiders created by this spell is not a fatal poison: instead, those failing the poison save are stunned (no attacks or deliberate activities) for one round, and slowed for the rest of the spell duration.\n\nEven if a spider is normally poisonous, or the arachnid is a non-spider of some sort, the spell transforms it into a giant spider as described above. The giant spiders are unable to spin webs, but can readily navigate in existing webs (even the sticky strands of web or spellweb spells).\n\nIf spellcasting is interrupted for any reason, or the spiders used already bear a magical dweomer (for example, they are other creatures polymorphed into spiders), the spell is ruined. They are freed from arachnid form by the attempt to use them in a giant spider spell, and the would-be caster is stunned (unable to think or act coherently) for 1 round.\n\nThe material components are the priest’s holy symbol and the arachnids to be transformed. They must be alive and relatively unharmed, and their numbers limit the number of giant spiders a high-level priest can create.\n\nNotes: Granted by the gods of the drow."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume Two",
+      "edition": "2e",
+      "printing": "1999"
+    },
+    "published-spell:adnd2-spells-priest-compendium-2:priest-5-giantsize-halfling": {
+      "sections": [
+        {
+          "page": 302,
+          "text": "Giantsize — Halfling\n(Alteration)"
+        },
+        {
+          "page": 302,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Combat"
+              ],
+              [
+                "Level:",
+                "5"
+              ],
+              [
+                "Range:",
+                "Touch"
+              ],
+              [
+                "Components:",
+                "V, S"
+              ],
+              [
+                "Casting Time:",
+                "3"
+              ],
+              [
+                "Duration:",
+                "9 rds. + 1 rds./level above 9th"
+              ],
+              [
+                "Area of Effect:",
+                "1 halfling"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 302,
+          "text": "This spell makes a halfling grow to the size of hill giant and appear exactly like a hill giant; however, the halfling’s Armor Class does not change. Everything the halfling wears and carries (equipment) grows proportionately. A short sword, for example, grows to the size of a bastard sword (which a giant can wield for full effect in one hand). The halfling is not disoriented by the change and can function as if the body was of normal size. The halfling’s Strength becomes 19 for the duration of the spell. Only true seeing reveals the true race of the affected halfling. A caster using the spell personally can end it and return to normal size and form at will; otherwise, the spell lasts for the full duration.\n\nNotes: Granted by the halfling god Arvoreen the Defender. (Updated from DRAGON Magazine.)"
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume Two",
+      "edition": "2e",
+      "printing": "1999"
+    },
+    "published-spell:adnd2-spells-priest-compendium-2:priest-2-gift-of-speech": {
+      "sections": [
+        {
+          "page": 302,
+          "text": "Gift of Speech\n(Enchantment/Charm)"
+        },
+        {
+          "page": 302,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Animal"
+              ],
+              [
+                "Level:",
+                "2"
+              ],
+              [
+                "Range:",
+                "10 yds./level"
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Casting Time:",
+                "5"
+              ],
+              [
+                "Duration:",
+                "1 turn/level"
+              ],
+              [
+                "Area of Effect:",
+                "1 animal"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 302,
+          "text": "The gift of speech spell grants a normal animal (or a giant version of a normal animal) the ability to speak any one of the languages the caster knows, whichever the caster chooses, along with the ability to understand words and simple concepts expressed in that language. The affected animal’s reactions do not change, nor does its Intelligence increase. The spell has no effect if cast on a creature with an Intelligence score of less than 1.\n\nThe material component is the priest’s holy symbol.\n\nNotes: Common for druids; otherwise, rare."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume Two",
+      "edition": "2e",
+      "printing": "1999"
+    },
+    "published-spell:adnd2-spells-priest-compendium-2:priest-7-glass-storm": {
+      "sections": [
+        {
+          "page": 302,
+          "text": "Glass Storm\n(Evocation, Summoning)"
+        },
+        {
+          "page": 302,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Elemental Earth or Silt"
+              ],
+              [
+                "Level:",
+                "7"
+              ],
+              [
+                "Range:",
+                "0"
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Casting Time:",
+                "1 turn"
+              ],
+              [
+                "Duration:",
+                "1 rd./level"
+              ],
+              [
+                "Area of Effect:",
+                "30 ft. radius"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 302,
+          "text": "This powerful version of the glass spray spell not only lifts and separates tiny crystal shards from sand or silt, it creates a terrible wind to propel them. The particles whip about the storm’s area leaving a circular 5-foot “eye” where the caster and companions can stand unharmed.\n\nMissile combat is impossible in the spell’s area of effect. Everyone inside the area is blinded and distracted. The storm is very rough on leather armor, flesh, and other soft targets. Any equipment composed of such material must make a"
+        },
+        {
+          "page": 303,
+          "text": "saving throw vs. normal fire or become useless. Living and undead creatures take 2d8 points of damage per round until they leave the path of the storm. A character escaping from the area is likely to be facing a randomly determined direction upon emerging from the storm (the DM determines this).\n\nNotes: Uncommon for priests from the DARK SUN setting; otherwise, very rare."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume Two",
+      "edition": "2e",
+      "printing": "1999"
+    },
+    "published-spell:adnd2-spells-priest-compendium-2:priest-2-gloom-sahuagin": {
+      "sections": [
+        {
+          "page": 303,
+          "text": "Gloom — Sahuagin\n(Alteration)"
+        },
+        {
+          "page": 303,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Combat"
+              ],
+              [
+                "Level:",
+                "2"
+              ],
+              [
+                "Range:",
+                "Touch"
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Casting Time:",
+                "4"
+              ],
+              [
+                "Duration:",
+                "2 rds. + 1 rd./level"
+              ],
+              [
+                "Area of Effect:",
+                "20-ft. radius"
+              ],
+              [
+                "Saving Throw:",
+                "Special"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 303,
+          "text": "Gloom is essentially an underwater version of the obscurement spell, adapted for sahuagin preferences. The spell clouds the water in a 40-foot-diameter globe centered on the spell’s recipient, which can be a creature, object, or point in space. Unwilling creatures receive a saving throw vs. spell to negate the effect. Placing the spell on a mobile creature or object creates a mobile effect.\n\nWithin the globe of cloudy water, visibility falls to 2d4 feet for most creatures. Sahuagin, however, can see twice as far (4d4 feet). All light sources—including magical sources such as continual light—dim within the area of effect. A light source’s radius remains unaffected, but the light becomes highly diffused, equaling the brightness of a half moon. (A light or continual light spell cast on a creature’s eyes, however, still blinds the creature if it fails its saving throw). Within the globe, all saving throws vs. light-based attacks receive a +2 bonus (this negates the sahuagin’s racial penalty against light attacks). If the attack does not allow a saving throw, creatures within the globe still resist the effect on a roll of 18 or higher on 1d20; any magical saving throw adjustments still apply to the roll. Above water, this spell creates a cloud of acrid smoke. The spell’s duration halves above the surface (round fractions down), and even a slight breeze disperses it in a single round.\n\nNotes: Restricted to sahuagin; uncommon."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume Two",
+      "edition": "2e",
+      "printing": "1999"
+    },
+    "published-spell:adnd2-spells-priest-compendium-2:priest-4-gloomcloud": {
+      "sections": [
+        {
+          "page": 303,
+          "text": "Gloomcloud\n(Conjuration/Summoning)"
+        },
+        {
+          "page": 303,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Charm"
+              ],
+              [
+                "Level:",
+                "4"
+              ],
+              [
+                "Range:",
+                "10 yds."
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Casting Time:",
+                "4"
+              ],
+              [
+                "Duration:",
+                "2 rds. + 1 rd./level"
+              ],
+              [
+                "Area of Effect:",
+                "1 creature"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 303,
+          "text": "Usually reserved as punishment for transgressions, this spell causes a drizzling gray cloud to form over the head of a single creature. The cloud appears 4 feet above the creature’s head and moves with it. The cloud is unaffected by wind or fire. The creature feels despair as if affected by the 4th-level wizard spell emotion unless it makes a successful saving throw vs. spell at a −2 penalty. No benefit can be gained from the gloomcloud’s drizzle; thirst is not quenched and fire is not put out by it.\n\nThe enchantment can be canceled by dispel magic. However, the creature is too dispirited to cast dispel magic on itself.\n\nThose viewing the affected creature might also be affected by the dismal sight—causing them to laugh, take pity, or simply distrust the wet individual (causing a −3 penalty to reaction rolls).\n\nThe material component is a drop of dirty water.\n\nNotes: Very rare spell. (Updated from the POLYHEDRON® Newszine.)"
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume Two",
+      "edition": "2e",
+      "printing": "1999"
     }
   }
 }

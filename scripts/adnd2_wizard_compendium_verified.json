@@ -1453,6 +1453,652 @@
           "text": "(Alteration)\n(Shadow)\n\nLevel: 2\nRange: Touch\nComponents: V, S, M\nCasting Time: 2\nDuration: 1 turn/level\nArea of Effect: 1 creature\nSaving Throw: None\n\nThis spell mutes sounds made by a creature’s equipment or movement, giving an 80% chance to move silently regardless of equipment carried, terrain, or other factors. It does not hinder normal communication or spellcasting in any way. It provides no protection against alarms or noisy traps triggered by the affected creature. (For this purpose, a “nightingale floor” is considered a trap.)\n\nThe chance for silent movement is not cumulative with other magic, natural abilities, or special devices; only the highest chance applies. Thus, the spell is useless to a thief with a 90% chance for silent movement, or to an individual wearing boots of elvenkind.\n\nThe material component is a small piece of soft leather.\n\nNotes: Rare spell. (Updated from POLYHEDRON Newszine.)"
         }
       ]
+    },
+    {
+      "name": "Stealweb",
+      "key": "wizard-5-stealweb",
+      "type": "Wizard",
+      "level": 5,
+      "page": 878,
+      "endPage": 879,
+      "sections": [
+        {
+          "page": 878,
+          "title": "Stealweb",
+          "text": "(Alteration, Evocation)\n\nLevel: 5\nRange: 0\nComponents: V, S, M\nCasting Time: 5\nDuration: 1 activation/level\nArea of Effect: Special\nSaving Throw: ½\n\nThis spell is cast on an archway, portal, doorframe, window, or other solidly defined opening—though this can be as crude as the space between two standing stones or boulders. Like a magic mouth spell, it waits, radiating only a faint dweomer until its specific trigger conditions are met, and then lashing out. (Its usual trigger condition is “when any nongood-aligned wizard passes through.”)\n\nA bright web of glowing white force-lines appears, washes over the affected victim (a creature passing through the opening), and then vanishes. The creature suffers 4d4 points of damage from a"
+        },
+        {
+          "page": 879,
+          "text": "blast of raw spell energy (save vs. spell for half damage). However, a creature affected by a stealweb is forever immune to that particular stealweb, nor does the web activate at the being’s repeat passage, though its conditions are otherwise unchanged.\n\nA stealweb activates whenever its conditions are met, and activates once per level of its caster. It is destroyed by destruction of its opening or by a successful dispel magic spell.\n\nThe caster of a stealweb cannot be harmed by her own spell, even if she meets the conditions for its activation as stated during casting.\n\nThe material components are a piece of phosphorous, a flint, and a scrap of cobweb.\n\nThe name of this spell comes from an earlier variant (now lost) from ancient Netheril that stole spells from the minds of those who activated it. The current spell is most often used to protect wizards’ strongholds.\n\nNotes: Rare in the FORGOTTEN REALMS setting; virtually unknown elsewhere."
+        }
+      ]
+    },
+    {
+      "name": "Steam Blast",
+      "key": "wizard-3-steamblast",
+      "type": "Wizard",
+      "level": 3,
+      "page": 879,
+      "endPage": 879,
+      "sections": [
+        {
+          "page": 879,
+          "title": "Steam Blast",
+          "text": "(Evocation)\n(Water)\n\nLevel: 3\nRange: 0\nComponents: V, S, M\nCasting Time: 3\nDuration: 3 to 5 rds.\nArea of Effect: Special\nSaving Throw: ½\n\nThe steam blast spell creates a billowing cloud of scalding water vapor. The blast forms a cone 40 feet long and 10 feet wide at its terminus. The vapor surges forward from the open arms of the caster and fills the entire area of effect instantly. It remains for 1 round per two levels of the caster (round up), to a maximum of 5 rounds.\n\nCreatures composed of mist or fog (crimson deaths, crystalmists, vampiric mists, etc.) are immune to the spell. Otherwise, the scalding vapors immediately inflict 1d6 points of damage per level of the caster, to a maximum of 10d6 (save vs. spell for half damage). Elemental creatures based on water or air take only half damage (save for one-quarter).\n\nIn addition, air-breathing creatures must save vs. breath weapon or pass out for 3d4 rounds from choking, taking one additional point of drowning damage per round until revived or removed from the area of effect. Those who successfully save are blinded for as long as they remain in the vapor and for 1d2+1 rounds after leaving it.\n\nThe steam also causes heat and water damage to exposed items. Items carried by a creature making a successful saving throw are unaffected; otherwise, a saving throw vs. normal fire determines if they are ruined.\n\nUnderwater, the steam dissipates immediately after inflicting its first damage.\n\nThe material components of this spell are two tea leaves and a pinch of wet, powdered sulphur or a drop of mist dragon spittle.\n\nNotes: Very rare spell. (Updated from DRAGON Magazine.)"
+        }
+      ]
+    },
+    {
+      "name": "Steam Breath",
+      "key": "wizard-3-steambreath",
+      "type": "Wizard",
+      "level": 3,
+      "page": 879,
+      "endPage": 879,
+      "sections": [
+        {
+          "page": 879,
+          "title": "Steam Breath",
+          "text": "(Evocation)\n\nLevel: 3\nRange: 0\nComponents: V, S, M\nCasting Time: 1 rd.\nDuration: Instantaneous\nArea of Effect: 30-ft. long × 20 ft. wide cone\nSaving Throw: ½\n\nThe wu jen expels a powerful breath of superheated steam that billows forth from the caster’s mouth, instantly filling a cone 30 feet long and 20 feet wide at the far end with scalding clouds of mist.\n\nThe steam inflicts 1d6 points of damage per level of the caster, to a maximum of 10d6. A saving throw vs. breath weapon is allowed for half damage. Creatures from the Elemental Plane of Water take half damage (save for none). Creatures from the Elemental Plane of Fire take one additional point of damage for every die of damage.\n\nFurther, normal fires in the area of effect are extinguished and magical fires are 50% likely to be extinguished, although those that can be rekindled are not permanently affected. The steam clouds dissipate instantly once the spell is cast.\n\nThe material component for this spell is a glowing piece of charcoal doused with water.\n\nNotes: Common in oriental settings; otherwise, very rare."
+        }
+      ]
+    },
+    {
+      "name": "Steeldance",
+      "key": "wizard-3-steeldance",
+      "type": "Wizard",
+      "level": 3,
+      "page": 880,
+      "endPage": 880,
+      "sections": [
+        {
+          "page": 880,
+          "title": "Steeldance",
+          "text": "(Evocation)\n(Artifice)\n\nLevel: 3\nRange: 10 ft./level\nComponents: V, S, M\nCasting Time: 3\nDuration: 2 rds.\nArea of Effect: 60-ft.-radius sphere\nSaving Throw: None\n\nThis spell causes four whirling long swords or scimitars to appear out of thin air and fly about inside the area of effect at MV 18 (A), striking at foes for two rounds before vanishing again. Each blade strikes with a THAC0 of 6 and inflicts 6 points of damage per successful attack. For determining what they can hit, the swords are considered +4 magical weapons, but they give no bonuses to THAC0 and damage. Each blade is AC −3 and has 12 hit points. If a foe hits a blade for more than that amount of damage in a single attack during its brief existence, it winks out immediately. The blades are subject to spell damage if magic is used against them.\n\nEach blade strikes at a target chosen by the caster, but the spell’s area of effect is stationary. If the target or targets flee out of the spell’s reach, the blades cannot follow.\n\nThe steeldance spell requires four bladed weapons of any size, from as long as the caster’s forearm to tiny replicas. Knives or daggers are commonly used. The blades are not consumed and can be reused.\n\nNotes: Rare in the FORGOTTEN REALMS setting; virtually unknown elsewhere."
+        }
+      ]
+    },
+    {
+      "name": "Stench of Death",
+      "key": "wizard-3-stenchofdeath",
+      "type": "Wizard",
+      "level": 3,
+      "page": 880,
+      "endPage": 880,
+      "sections": [
+        {
+          "page": 880,
+          "title": "Stench of Death",
+          "text": "(Necromancy)\n\nLevel: 3\nRange: 30 yds.\nComponents: V, S, M\nCasting Time: 1 rd.\nDuration: 1 hr.\nArea of Effect: 50-ft. radius\nSaving Throw: Neg.\n\nThis spell allows the wu jen to fill the area of effect with a smell so foul as to cause complete disorientation among those caught within it. A successful saving throw vs. paralyzation allows a creature to remain within the stench, unaffected. Those who fail their rolls are overcome by the smell, double over, and remain unable to cast spells or fight. However, they can flee the area of effect. Once outside of the stench, an affected creature requires a round of breathing fresh air before resuming normal activities. As the effect is strictly magical, no wind will blow it away, but it can be dispelled.\n\nThe material component of this spell is a rotted body organ.\n\nNotes: Common in oriental settings; otherwise, very rare."
+        }
+      ]
+    },
+    {
+      "name": "Still Water",
+      "key": "wizard-1-stillwater",
+      "type": "Wizard",
+      "level": 1,
+      "page": 880,
+      "endPage": 881,
+      "sections": [
+        {
+          "page": 880,
+          "title": "Still Water",
+          "text": "(Alteration)\nReversible\n\nLevel: 1\nRange: 10 yds./level\nComponents: V, S, M\nCasting Time: 1 rd.\nDuration: 5 rds./level\nArea of Effect: 100 sq. ft./level\nSaving Throw: Special\n\nThis spell allows the wu jen to calm even the most turbulent waters except those of tsunami force, rendering them placid and still for the duration of the spell. Upon casting the spell, all water in the area of effect becomes calm and settled stormy oceans become smooth, raging rapids subside, flood waters flow calmly.\n\nThe spell changes the rate of flow of the water and the force with which it moves to a gentle flow. Thus, the whirlpools and turbulence of rapids become a gentle stream easily negotiated. The spell does not alter the amount of water passing through the area, only the force it carries.\n\nIf cast on a water elemental or other creature from the Elemental Plane of Water (or a creature of watery substance), the creature is allowed a saving throw vs. spell. If the save is successful, the spell has no effect. If the saving throw is failed, the creature becomes incapable of directly hostile actions, although it can still cause harm indirectly. If such a becalmed creature is attacked, the spell effect is instantly negated.\n\nThe material component for this spell is a tiny flask of whale oil."
+        },
+        {
+          "page": 881,
+          "text": "The reverse of this spell, turbulence, increases the choppiness of water. Still water becomes white-capped and choppy, white-capped waves become strong waves capable of capsizing canoes and small boats. Stormy ocean water becomes huge mounting waves capable of swamping small ships. If it is cast on water elementals or similar creatures, they become hostile and belligerent.\n\nThe material component required is a small ornamental fan.\n\nNotes: Common in oriental settings; otherwise, very rare."
+        }
+      ]
+    },
+    {
+      "name": "Stinking Cloud",
+      "key": "wizard-2-stinkingcloud",
+      "type": "Wizard",
+      "level": 2,
+      "page": 881,
+      "endPage": 881,
+      "sections": [
+        {
+          "page": 881,
+          "title": "Stinking Cloud",
+          "text": "(Evocation)\n(Air, Alchemy)\n\nLevel: 2\nRange: 30 yds.\nComponents: V, S, M\nCasting Time: 2\nDuration: 1 rd./level\nArea of Effect: 20-ft. cube\nSaving Throw: Special\n\nWhen a stinking cloud is cast, the wizard creates a billowing mass of nauseous vapors up to 30 yards away from his position. Any creature caught within the cloud must roll a successful saving throw vs. poison or be reeling and unable to attack because of nausea for 1d4+1 rounds after leaving the cloud. Those who make successful saving throws can leave the cloud without suffering any ill effects, although those remaining in the cloud must continue to save each round. These poisonous effects can be slowed or neutralized by appropriate magic. The cloud duration is halved in a moderate breeze (8–18 m.p.h.) and is dispersed in one round by a stronger breeze.\n\nThe material component of the spell is a rotten egg or several skunk cabbage leaves.\n\nNotes: Common spell (PHB)."
+        },
+        {
+          "page": 881,
+          "text": "If made permanent, the stinking cloud remains where it is created and is generally not disturbed by minor effects. If dispersed by a strong breeze, gust of wind spell, or even winds of hurricane force, the vapors return one round after the wind passes."
+        }
+      ]
+    },
+    {
+      "name": "Stone Barrier — Galeb Duhr",
+      "key": "wizard-6-stonebarriergalebduhr",
+      "type": "Wizard",
+      "level": 6,
+      "page": 881,
+      "endPage": 881,
+      "sections": [
+        {
+          "page": 881,
+          "title": "Stone Barrier — Galeb Duhr",
+          "text": "(Evocation)\n\nLevel: 6\nRange: 30 yds.\nComponents: S\nCasting Time: 6\nDuration: 13 rds.\nArea of Effect: Special\nSaving Throw: Special\n\nUpon casting this spell, the galeb duhr creates a wall of flying stones that whirls around a fixed point. The plane of rotation of the wall can be horizontal, vertical, or in between. Any creature attempting to pass this barrier takes 8d8 points of damage, plus 1 point for each Hit Die the galeb duhr possesses. Creatures in the area of the barrier when it is created are allowed a saving throw vs. spell; if successful, the stones are avoided, no damage is taken by the creature, and it escapes the area of the barrier by the shortest possible route. The wall lasts 13 rounds. The galeb duhr can make the wall as small as 5 feet square to as large as 60 feet square.\n\nThis spell is 5% likely to be known by a galeb duhr for each 500 years of age over a base age of 2,000 years\n\nNotes: Restricted to galeb duhr; rare. (Updated from DRAGON Magazine.)"
+        }
+      ]
+    },
+    {
+      "name": "Stone Drill",
+      "key": "wizard-5-stonedrill",
+      "type": "Wizard",
+      "level": 5,
+      "page": 881,
+      "endPage": 882,
+      "sections": [
+        {
+          "page": 881,
+          "title": "Stone Drill",
+          "text": "(Invocation/Evocation)\n(Earth)\n\nLevel: 5\nRange: 30 yds.\nComponents: V, S, M\nCasting Time: 4\nDuration: 1 rd./level\nArea of Effect: 5 ft.-diam. cylindrical tunnel\nSaving Throw: Special\n\nThe stone drill spell is a form of the dig spell that allows the caster to bore tunnels through both hard and soft rock. It cannot move earth, sand, mud, or softer materials, which will collapse. The spell drills through stone at a rate of 1 foot per round, removing about 20 cubic feet of material per round. The removed material is crushed into fine gravel as well.\n\nTunnels: Tunneling is possible with stone drill as long as there is enough space available for the removed material to pile up (other spells or hired help are needed to clean up the debris). The chance for a tunnel to collapse is 10%, checked"
+        },
+        {
+          "page": 882,
+          "text": "for each 5-foot section unless the area is supported or braced.\n\nPits: A tunnel can be drilled vertically, but a pit, similar to one made by the dig spell, has a 5% chance per 5-foot section of collapsing in on itself. The spell is not fast enough to dig pits in front of creatures moving toward the caster. However, creatures within 10 feet of the drilling area will be pelted by gravel and stones cast out by the stone drill, taking 2d4 points of damage. A saving throw vs. spell is allowed for half damage. Creatures of earth and rock are unaffected.\n\nIf used in combat against creatures of earth and rock, the caster must attack with the spell for two consecutive rounds before inflicting damage, due to the slow speed of the drilling. The spell inflicts 5d6 points of damage on creatures of earth and rock. A successful saving throw vs. spell reduces this damage by half.\n\nThe material components are a twisted bar of iron or steel and 500 gp worth of diamond chips. These are expended in the casting.\n\nNotes: Rare for Earth mages; otherwise, very rare. (Updated from DRAGON Magazine.)"
+        }
+      ]
+    },
+    {
+      "name": "Stone Hull",
+      "key": "wizard-3-stonehull",
+      "type": "Wizard",
+      "level": 3,
+      "page": 882,
+      "endPage": 882,
+      "sections": [
+        {
+          "page": 882,
+          "title": "Stone Hull",
+          "text": "(Alteration)\n(Province: Sea)\n\nLevel: 3\nRange: 10 yds. + 10 yds./level\nComponents: V, S, M\nCasting Time: 3\nDuration: 1 turn + 1 turn/level\nArea of Effect: 1 vessel up to 150 ft. long\nSaving Throw: None\n\nThe stone hull spell reinforces a ship’s hull with a magical aura, helping it withstand monster attacks, hidden shoals and reefs, and ramming attacks by other ships. It also counters the effects of spells such as warp wood and turn wood, but not fire. The seaworthiness of the craft under these conditions improves by 20% (see Table 77 in Chapter 14 of the DMG). The ship gains no improvement for situations other than those listed. For example, in storms or on extended voyages, the ship has its original seaworthiness.\n\nHowever, the moment stone hull is cast, the ship’s base movement per hour is halved, before any other modifiers are applied. The same is true of its emergency movement. In addition, the protected hull radiates a dweomer of alteration magic. The caster can dispel stone hull at will, if within range of the ship.\n\nThe material component of this spell is a bit of pumice (a volcanic rock light enough to float on water). The pumice is consumed in the casting of the spell.\n\nNotes: Common for spellcasters from an arabian setting; otherwise, very rare"
+        },
+        {
+          "page": 126,
+          "title": "Table 77: SHIP TYPES",
+          "source": {
+            "book": "Dungeon Master Guide",
+            "edition": "2e",
+            "printing": "3rd printing, November 1992"
+          },
+          "table": {
+            "headers": [
+              "Ship",
+              "Base Move/Hour",
+              "Emergency Move",
+              "Seaworthiness"
+            ],
+            "rows": [
+              [
+                "Caravel",
+                "4",
+                "5",
+                "70%"
+              ],
+              [
+                "Coaster",
+                "3",
+                "4",
+                "50%"
+              ],
+              [
+                "Cog",
+                "3",
+                "4",
+                "65%"
+              ],
+              [
+                "Curragh",
+                "2/3",
+                "10",
+                "55%"
+              ],
+              [
+                "Drakkar",
+                "2/4",
+                "12",
+                "50%"
+              ],
+              [
+                "Dromond",
+                "2/9",
+                "12",
+                "40%"
+              ],
+              [
+                "Galleon",
+                "3",
+                "6",
+                "75%"
+              ],
+              [
+                "Great galley",
+                "3/6",
+                "11",
+                "45%"
+              ],
+              [
+                "Knarr",
+                "4/2",
+                "12",
+                "65%"
+              ],
+              [
+                "Longship",
+                "5/2",
+                "13",
+                "60%"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Stone Shape",
+      "key": "wizard-5-stoneshape",
+      "type": "Wizard",
+      "level": 5,
+      "page": 882,
+      "endPage": 882,
+      "sections": [
+        {
+          "page": 882,
+          "title": "Stone Shape",
+          "text": "(Alteration)\n(Earth)\n\nLevel: 5\nRange: Touch\nComponents: V, S, M\nCasting Time: 1 rd.\nDuration: Permanent\nArea of Effect: 1 cu. ft./level\nSaving Throw: None\n\nBy means of this spell, the wizard can form an existing piece of stone into a shape that suits his purposes. For example, the wizard can make a stone weapon, a special trapdoor, or an idol, etc. This spell can also enable the spellcaster to reshape a stone door to escape imprisonment, providing the volume of stone involved is within the limits of the area of effect. While the caster can thus create stone doors and coffers, the fineness of detail is not great. If the construction involves small moving parts, there is a 30% chance they do not function.\n\nThe material component of this spell is soft clay that must be worked into roughly the desired shape of the stone object and then touched to the stone when the spell is uttered.\n\nNotes: Common spell (PHB)."
+        }
+      ]
+    },
+    {
+      "name": "Stone Sleep",
+      "key": "wizard-2-stonesleep",
+      "type": "Wizard",
+      "level": 2,
+      "page": 882,
+      "endPage": 883,
+      "sections": [
+        {
+          "page": 882,
+          "title": "Stone Sleep",
+          "text": "(Enchantment/Charm)\n(Earth)\n\nLevel: 2\nRange: 30 yds.\nComponents: V, S, M\nCasting Time: 2\nDuration: 2d4 + 1 rds.\nArea of Effect: 1 creature\nSaving Throw: Neg.\n\nWhen this spell is cast, the wizard forces one creature made of earth and stone (or any from the"
+        },
+        {
+          "page": 883,
+          "text": "Elemental Plane of Earth), into a state of dormancy. The caster uses a tuning fork to create a deep, resonating tone over which he speaks the verbal components. Once the spell has taken effect, the creature simply stops in its tracks, moving and attacking no further. The creature is still aware of everything around it, but has been momentarily soothed by the tone of the tuning fork. The caster can move at only half normal movement while concentrating and must keep the tuning fork pointed toward the affected creature. Any attack against the creature breaks the spell instantly.\n\nThis spell affects such creatures as earth elementals, clay and stone golems, galeb duhr, mud men, sandlings, and xorn. The DM may rule that other creatures related to the earth or having power over it (such as basilisks, stone giants, medusae, and rust monsters) are affected as well.\n\nThe spell requires a platinum tuning fork of at least 500 gp value and of the finest craftsmanship, and a smooth stone on which to strike it. These can be reused.\n\nNotes: Rare for Earth mages; otherwise, very rare. (Updated from DRAGON Magazine.)"
+        }
+      ]
+    },
+    {
+      "name": "Stone to Flesh",
+      "key": "wizard-6-stonetoflesh",
+      "type": "Wizard",
+      "level": 6,
+      "page": 883,
+      "endPage": 883,
+      "sections": [
+        {
+          "page": 883,
+          "title": "Stone to Flesh",
+          "text": "(Alteration)\n(Alchemy, Earth)\nReversible\n\nLevel: 6\nRange: 10 yds./level\nComponents: V, S, M\nCasting Time: 6\nDuration: Instantaneous\nArea of Effect: 1 creature\nSaving Throw: Special\n\nThe stone to flesh spell turns any sort of stone into flesh. If the recipient stone object was formerly living, this spell restores life (and goods), although the survival of the creature is subject to the usual system shock survival roll. Any formerly living creature, regardless of size, can be thus returned to flesh. Ordinary stone can be turned to flesh in a volume of nine cubic feet per experience level of the spellcaster. Such flesh is inert, lacking a vital life force, unless a life force or magical energy is available (for example, this spell would turn a stone golem into a flesh golem, but an ordinary statue would become a body). If cast upon stone, the wizard can create a cylinder of fleshy material from one to three feet in diameter and up to 10 feet long, allowing a passage to be made.\n\nThe material components are a pinch of earth and a drop of blood.\n\nThe reverse, flesh to stone, turns flesh of any sort to stone. All possessions on the person of the creature likewise turn to stone. The intended subject of the spell receives a saving throw vs. spell to avoid the effect. If a statue created by this spell is subjected to breakage or weathering, the being (if ever returned to his original, fleshy state) will have similar damage, deformities, etc. The DM may allow such damage to be repaired by various high-level clerical spells, such as regenerate.\n\nThe material components of the spell are lime, water, and earth.\n\nNotes: Common spell (PHB)."
+        }
+      ]
+    },
+    {
+      "name": "Stoneflight — Pluma",
+      "key": "wizard-1-stoneflightpluma",
+      "type": "Wizard",
+      "level": 1,
+      "page": 883,
+      "endPage": 883,
+      "sections": [
+        {
+          "page": 883,
+          "title": "Stoneflight — Pluma",
+          "text": "(Alteration)\n\nLevel: 1\nRange: 30 yds.\nComponents: V, S, M\nCasting Time: 1–6 rds.\nDuration: 3 turns/level\nArea of Effect: 3 slingers/level\nSaving Throw: None\n\nThis spell benefits slingers, allowing them to cast their missiles to double normal range, and to inflict an extra hit point of damage per hit. Three slingers per caster level, up to a maximum of 30 slingers can be affected.\n\nThe material component is a tiny ball of dried bird guano.\n\nNotes: Restricted to practitioners of pluma magic (the Maztica setting); common."
+        }
+      ]
+    },
+    {
+      "name": "Stoneiron",
+      "key": "wizard-3-stoneiron",
+      "type": "Wizard",
+      "level": 3,
+      "page": 884,
+      "endPage": 884,
+      "sections": [
+        {
+          "page": 884,
+          "title": "Stoneiron",
+          "text": "(Enchantment)\n\nLevel: 3\nRange: Touch\nComponents: V, S, M\nCasting Time: 1\nDuration: 5 rds./level\nArea of Effect: Weapon(s) touched\nSaving Throw: None\n\nThis weaker version of the enchanted weapon spell causes stone weapons (flint, obsidian, etc.) to attack and damage as common steel weapons, eliminating all penalties and chances of breakage. One large or two small weapons are affected by a single casting. Missiles affected by this spell lose its effect as soon as the missile strikes its target.\n\nThe only way to make the spell permanent is to use enchant an item and permanency spells as well; repeated castings do not improve the weapon’s abilities any further.\n\nThe material component is a small chunk of stone, of the same type as the weapon to be enchanted.\n\nNotes: Uncommon for spellcasters from the DARK SUN setting, rare for Savage mages; otherwise, very rare. (Updated from DRAGON Magazine.)"
+        }
+      ]
+    },
+    {
+      "name": "Stoneskin",
+      "key": "wizard-4-stoneskin",
+      "type": "Wizard",
+      "level": 4,
+      "page": 884,
+      "endPage": 884,
+      "sections": [
+        {
+          "page": 884,
+          "title": "Stoneskin",
+          "text": "(Alteration)\n(Earth)\n\nLevel: 4\nRange: Touch\nComponents: V, S, M\nCasting Time: 1\nDuration: Special (24 hr. maximum)\nArea of Effect: 1 creature\nSaving Throw: None\n\nWhen this spell is cast, the affected creature gains a virtual immunity to any attack by cut, blow, projectile, or the like. Even a sword of sharpness cannot affect a creature protected by stoneskin, nor can a rock hurled by a giant, a snake’s strike, etc. However, magical attacks from such spells as fireball, magic missile, lightning bolt, and so forth have their normal effects. The spell’s effects are not cumulative with multiple castings.\n\nThe spell blocks 1d4 attacks plus one attack per two levels of experience the caster has achieved. This limit applies regardless of attack rolls and regardless of whether the attack was physical or magical. For example, a stoneskin spell cast by a 9th-level wizard would protect against from five to eight attacks. An attacking griffon would reduce the protection by three each round; four magic missiles would count as four attacks in addition to inflicting their normal damage. If not ended by attacks, the stoneskin spell lasts for 24 hours.\n\nThe material components of the spell are granite and diamond dust sprinkled on the recipient’s skin.\n\nNotes: Common spell (PHB)."
+        }
+      ]
+    },
+    {
+      "name": "Storm",
+      "key": "wizard-8-storm",
+      "type": "Wizard",
+      "level": 8,
+      "page": 884,
+      "endPage": 885,
+      "sections": [
+        {
+          "page": 884,
+          "title": "Storm",
+          "text": "(Alteration)\n\nLevel: 8\nRange: 10 miles\nComponents: V, S, M\nCasting Time: 1 turn\nDuration: 1 hr./level\nArea of Effect: 2-mile radius\nSaving Throw: Special\n\nBy casting this spell, the wizard causes a horrendous thunderstorm to break in any vicinity he so chooses. After the casting of the spell, it takes one turn for the clouds to gather, regardless of the current weather conditions. Another turn after this, the storm breaks, rain pounds down, and lightning bolts strike all over the area of effect at random. The caster must concentrate for the entire duration; any disturbance during this time negates the storm, causing the rain to cease and the clouds to disperse in one turn.\n\nThe rains fall at the rate of ½-inch per hour. The wizard can direct one lightning bolt every five rounds, at the cost of shortening the spell’s duration by one hour each. The caster can direct only as many lightning bolts (directed bolts are treated as the 3rd-level spell, lightning bolt) as he has levels minus two. Thus, a 20th-level wizard can direct a total of eighteen bolts, shortening the spell’s duration"
+        },
+        {
+          "page": 885,
+          "text": "to only two hours (at one bolt every five rounds, it would take a minimum of one and a half hours to direct all eighteen lightning bolts.)\n\nA bolt cannot be directed by the wizard if doing so would negate the hour of duration in which the attempt is made. For instance, if a 16th-level wizard cast a storm spell and let it rage for fifteen hours without directing any bolts, he could not direct one in the last hour of the spell as that bolt would negate the hour of the spell that was already taking place. These bolts cause 6d6 points of damage (save vs. spell for half damage) and strike in a 5-foot diameter column.\n\nThis spell can be cast through a crystal ball.\n\nThe material component of this spell is a used (previously stricken) lightning rod, which the caster hurls at the sky to cause the clouds to gather. The rod flies straight up into the clouds, where it is consumed in a brilliant lightning flash.\n\nNotes: Common for Storm mages, uncommon for Weather mages; otherwise, very rare. Believed to be in The Blue Book of Othyisar Du’Morde, Vol. 3. (Updated from DRAGON Magazine.)"
+        }
+      ]
+    },
+    {
+      "name": "Storm’s Frozen Moment",
+      "key": "wizard-1-stormsfrozenmoment",
+      "type": "Wizard",
+      "level": 1,
+      "page": 885,
+      "endPage": 885,
+      "sections": [
+        {
+          "page": 885,
+          "title": "Storm’s Frozen Moment",
+          "text": "(Alteration)\n\nLevel: 1\nRange: 10 ft./level\nComponents: V, S\nCasting Time: 1\nDuration: 1 rd.\nArea of Effect: 1 being\nSaving Throw: Special\n\nThis spell enables the caster to temporarily interrupt the movement of a being through the air, including a fall, jump—including magical jumps—and natural or magical flying. If the spell recipient is unwilling, a saving throw vs. spell applies; but if the caster is able to touch the being as the spell is cast, the saving throw is made at a −5 penalty.\n\nStorm’s frozen moment causes the recipient to halt and hover in midair for one round. During this time, the being is held stable, so that a quick spell can be cast, a knot can be tied, a lock opened, or other complex but swift task performed. This spell is often used to allow falling beings to tie a rope around a projection. The magic temporarily removes the need for a winged creature to beat its wings, but does not affect fly spells in any way; the magics coexist, neither one affecting the duration or performance of the other.\n\nA frozen moment cannot coexist with a featherfall spell. It negates any existing featherfall magics, and prevents such spells or magical item abilities from functioning on the same being the frozen moment was cast upon for one turn after the frozen moment ends, unless a dispel magic is cast on the being to remove this prohibition. In other words, a non-flying being who receives frozen moment falls after the spell ends unless restrained by a rope, handhold, or other means; and takes normal falling damage, even if already protected by a featherfall.\n\nNotes: Restricted to the Seven Sisters, their apprentices, and select Harpers; uncommon or rare."
+        }
+      ]
+    },
+    {
+      "name": "Storm’s Spell Thrust",
+      "key": "wizard-5-stormsspellthrust",
+      "type": "Wizard",
+      "level": 5,
+      "page": 885,
+      "endPage": 885,
+      "sections": [
+        {
+          "page": 885,
+          "title": "Storm’s Spell Thrust",
+          "text": "(Enchantment/Charm)\n\nLevel: 5\nRange: 0\nComponents: V, S, M\nCasting Time: 5\nDuration: 2 rds.\nArea of Effect: Special\nSaving Throw: None\n\nThis spell causes up to two hostile spell manifestations (one per round of its existence) to rebound back instantly at their source. Thus, a lightning bolt would leap back whence it came, the blast of an expanding fireball would be directed back at its source in a long jet of flame, and so on. Each spell rebounds toward its source, up to 10 yards per level of the spell thrust caster. Creatures at a rebounded spell’s source are allowed whatever saving throws the returned spell normally allows.\n\nIf multiple spell manifestations occur in a round, the spellcaster chooses which one is thrust back at its source. The caster of the spell thrust need not be able to see the source of a spell to rebound it.\n\nSome spells, by their nature, cannot be made to rebound; Storm’s spell thrust has no effect on them. A spell thrust has no visible manifestation to warn enemy spellcasters that it is operating.\n\nThe material component is a small, curved piece of polished metal or glass.\n\nNotes: Restricted to the Seven Sisters, their apprentices, and select Harpers; rare or very rare."
+        }
+      ]
+    },
+    {
+      "name": "Storm’s Swordfire",
+      "key": "wizard-3-stormsswordfire",
+      "type": "Wizard",
+      "level": 3,
+      "page": 886,
+      "endPage": 886,
+      "sections": [
+        {
+          "page": 886,
+          "title": "Storm’s Swordfire",
+          "text": "(Alteration, Evocation)\n\nLevel: 3\nRange: 0\nComponents: V, S, M\nCasting Time: 3\nDuration: 1 rd./level\nArea of Effect: 1 weapon\nSaving Throw: None\n\nThis spell causes any one metal bladed weapon touched by the caster during spellcasting to erupt in flames. These magical flames persist for the spell duration, racing up and down the blade without harming it or affecting its temper. A weapon exhibiting swordfire is considered a +2 magical weapon for purposes of what beings it can hit, but does not gain any attack bonuses or damage bonuses.\n\nThe flames inflict an additional 2d4 points of damage atop the physical damage normally done by the weapon to any creature struck. If a creature struck is undead, it suffers an additional 1d12 points of damage on top of the flame damage. The flames also ignite all flammables (such as paper, cloth, and oils), and force item saving throws vs. magical fire on all objects touched by them.\n\nThe caster can by act of will alone cause her own swordfire to instantly die, but once it is gone, it cannot be recalled. Another swordfire spell is needed to evoke the effect again.\n\nThe material components are a lodestone or magnetized piece of metal and a lump of saltpeter as large as the caster’s mouth. The weapon is not consumed by the magic, but the lodestone and the saltpeter are.\n\nNotes: Restricted to the Seven Sisters, their apprentices, and select Harpers; uncommon or rare."
+        }
+      ]
+    },
+    {
+      "name": "Strahd’s Baneful Attractor",
+      "key": "wizard-2-strahdsbanefulattractor",
+      "type": "Wizard",
+      "level": 2,
+      "page": 886,
+      "endPage": 886,
+      "sections": [
+        {
+          "page": 886,
+          "title": "Strahd’s Baneful Attractor",
+          "text": "(Evocation)\nReversible\n\nLevel: 2\nRange: 60 yds.\nComponents: V, S, M\nCasting Time: 2\nDuration: 2 rds./level\nArea of Effect: 1 creature, 15-ft. radius\nSaving Throw: Neg.\n\nThis spell is the reverse of Hornung’s baneful deflector. Of course, the vampire Count chose to name it after himself rather than credit the upstart Hornung. It can be cast upon any creature within 60 yards. A successful saving throw vs. spell negates the spell’s effect. Otherwise, the spell forms a hemispherical shell identical in form to the shell of Hornung’s baneful deflector. Instead of deflecting spells directed at the target, however, it attracts them. Any spell targeted at an individual within 15 feet of a creature afflicted by Strahd’s baneful attractor are redirected to the afflicted creature. Area-effect and touch spells are not affected. If the redirection causes the spell to exceed its range, then it travels the full distance and fizzles out at the edge of its range.\n\nThe material component is a few bits of broken glass.\n\nNotes: Common in the RAVENLOFT setting; very rare elsewhere. This spell can be researched only on the Demiplane of Dread."
+        }
+      ]
+    },
+    {
+      "name": "Strahd’s Frightful Joining",
+      "key": "wizard-7-strahdsfrightfuljoining",
+      "type": "Wizard",
+      "level": 7,
+      "page": 886,
+      "endPage": 887,
+      "sections": [
+        {
+          "page": 886,
+          "title": "Strahd’s Frightful Joining",
+          "text": "(Necromancy)\nReversible\n\nLevel: 7\nRange: Touch\nComponents: V, S\nCasting Time: 7\nDuration: 2 rds./level\nArea of Effect: Creature touched\nSaving Throw: Neg. and special\n\nThis spell is the reverse of Bloodstone’s frightful joining. The original spell enables the caster to merge his mind with the body of an undead creature. This spell enables an undead creature, such as a vampire or lich, to merge its mind with the body of a living person. Since Strand Von Zarovich is a vampire, this variation is much more useful to him than Bloodstone’s original spell.\n\nThe target of the spell must be a living, intelligent humanoid. A target creature that is not a human or demihuman (such as a goblin, ogre, or werewolf) receives a +2 bonus to its saving throw. If the saving throw vs. spell succeeds, the undead wizard is forced back into its original body. No system shock roll is necessary. If the target creature’s saving throw fails, the undead wizard joins its mind to the creature’s body.\n\nWhile in the creature’s body, the caster can use all of the creature’s special abilities except memorized spells. Meanwhile, the wizard’s undead body remains lifeless and is vulnerable to attack. Once in the body, the wizard can travel"
+        },
+        {
+          "page": 887,
+          "text": "any distance, so long as the wizard remains in the same domain as his or her true body.\n\nOnce in the body, the undead caster fills the target creature’s mind with ghastly thoughts. At the beginning of each hour during the joining, the target creature must roll a madness check. Failure means that the undead caster’s mind overcomes that of its victim. No further checks are necessary and the undead wizard can remain in control of its mortal victim effortlessly for the duration of the spell. A successful madness check means that the undead wizard must make a successful saving throw vs. death magic to remain in the body. A successful saving throw means the mental battle goes on. Failure means the undead wizard’s mind is cast from the body and the victim regains control. However, a creature that successfully ejects the undead wizard from its body must still roll a horror check.\n\nOne interesting side effect of Strahd’s frightful joining is that while in the mortal body, the caster can do things that he cannot do in his own undead body. For example, a vampiric caster can walk in the sunlight and see his reflection in a mirror. For Strahd, this spell can have very potent ramifications. Of course, the victim is likely to be a raving lunatic when the darklord is through with him, but Strahd cares little about that.\n\nNotes: Common in the RAVENLOFT setting; very rare elsewhere. This spell can be researched only on the Demiplane of Dread."
+        }
+      ]
+    },
+    {
+      "name": "Strahd’s Malefic Meld",
+      "key": "wizard-5-strahdsmaleficmeld",
+      "type": "Wizard",
+      "level": 5,
+      "page": 887,
+      "endPage": 888,
+      "sections": [
+        {
+          "page": 887,
+          "title": "Strahd’s Malefic Meld",
+          "text": "(Necromancy)\n\nLevel: 5\nRange: Touch\nComponents: V, S, M\nCasting Time: 5\nDuration: Permanent\nArea of Effect: Creatures melded\nSaving Throw: None\n\nThis spell enables the necromancer to create an undead, golemlike monster composed of up to three dead bodies. These parts can be from any selection of dead animals, humanoids, or monsters, as long as they span no more than two size categories. For example, a dog and an elf could be melded since one is size S and the other size M. However, a house cat and an elf could not be melded since the cat is size T, more than one size category different from the elf. Similarly, a dog, an elf and an ogre could not be melded since they are sizes S, M, and L, respectively. None of the creatures melded together can have more than 5 Hit Dice.\n\nThe advantage of the meld is that the caster can use various attributes from whichever of the original creatures used them best, though the monster will always have animal Intelligence. Most attributes are associated with a particular piece of the creature’s body, which must be used in the meld. At least one attribute must be taken from each creature in the meld. The created monster will always loyally serve its creator.\n\nThe created monster inherits four attributes from the original creatures: Hit Dice, Armor Class, movement rate, and attacks. The monster’s Hit Dice determines its THAC0, saving throws, and resistance to turning undead attempts. The caster cam derive the monster’s movement rates from multiple creatures, so long as only one movement rate per creature per medium is selected: running, swimming, flying, burrowing, etc.\n\nThe caster must choose the number of attacks per round from a single creature, but can give the creation attack forms from any or all of the creatures in the meld. The creature can have more attack forms that it has attacks per round. Of course, the appropriate body part for the attack form must exist in the meld. Most physical attacks can be retained, including poison, paralysis, web spinning, and breath weapons.\n\nMagical or mental powers do not survive the transition into undeath. This includes gaze attacks, spellcasting, magic resistance, immunity to nonmagical weapons, spell-like abilities, a lycanthrope’s cursed bite, etc. However, for each creature in the meld that has a magical or mental power, the undead creation gets one special undead power. These powers are cumulative and granted in order.\n\n• +1 or better magical weapon needed to hit;\n• Life energy drain (1 level) by touch; and\n• 10% magic resistance.\n\nThe caster must assign the level drain to a single attack form, such as the claws of a claw/claw/bite sequence. Notice that only a meld of three creatures that all had magical or mental powers creates a monster with magic resistance. Among player character classes, only spellcasters and psionicists qualify as having special powers for this purpose. Other classes that can cast spells at higher levels, such as ranger or bard, do not qualify.\n\nOne of Strahd’s favorite melds is a werewolf,"
+        },
+        {
+          "page": 888,
+          "text": "a large spider, and a gargoyle. This foul creature uses the gargoyle’s flying movement and the spider’s ground movement. (Although a werewolf is faster than the spider, he can only pick the legs of one of them, and therefore cannot have web movement if he uses the lycanthrope’s legs.) The Hit Dice are drawn from the werewolf, which has 4+3 Hit Dice. The Armor Class of 5 is taken from the gargoyle, as is the number of attacks (4). The creature gets the werewolf’s bite and the spider’s poison and web-spinning ability.\n\nBecause both the gargoyle and the werewolf had magical abilities, the melded creature has the first two undead abilities: +1 or better magical weapon needed to hit and a life-level-draining horn attack. Visually, the abomination has a spider’s legs, a werewolf’s body and head, and a gargoyle’s wings and arms. In the summary below, its attacks are claw/claw/bite/horn.\n\nThe material component for this spell is a pinch powdered doppleganger bone. Casting this spell is cause for a Ravenloft powers check.\n\nNotes: Common in the RAVENLOFT setting; very rare elsewhere. This spell can be researched only on the Demiplane of Dread."
+        },
+        {
+          "page": 888,
+          "text": "Werewolf/Spider/Gargoyle Meld: AL CE; AC 5; MV 6, Fl 15 (C), Wb 15; THAC0 15; #AT 4; Dmg 1d3/1d3/2d4/1d4; SA poison bite, webs, level drain horn; SD + 1 or better magical weapon to hit; SZ M; ML special; XP 3,000."
+        }
+      ]
+    },
+    {
+      "name": "Strength",
+      "key": "wizard-2-strength",
+      "type": "Wizard",
+      "level": 2,
+      "page": 888,
+      "endPage": 888,
+      "sections": [
+        {
+          "page": 888,
+          "title": "Strength",
+          "text": "(Alteration)\n\nLevel: 2\nRange: Touch\nComponents: V, S, M\nCasting Time: 1 turn\nDuration: 1 hr./level\nArea of Effect: Person touched\nSaving Throw: None\n\nApplication of this spell increases the Strength of the character by a number of points—or tenths of points after 18 Strength is attained (only if the character is a warrior). Benefits of the strength spell last for the duration of the magic. The amount of added Strength depends upon the spell recipient’s group and is subject to all restrictions on Strength due to race and class. Multi-class characters use the best die."
+        },
+        {
+          "page": 888,
+          "table": {
+            "headers": [
+              "Class",
+              "Strength Gain"
+            ],
+            "rows": [
+              [
+                "Priest",
+                "1d6 points"
+              ],
+              [
+                "Rogue",
+                "1d6 points"
+              ],
+              [
+                "Warrior",
+                "1d8 points"
+              ],
+              [
+                "Wizard",
+                "1d4 points"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 888,
+          "text": "If a warrior has an 18 Strength already, from 10% to 80% is added to his extraordinary Strength roll. The spell cannot confer a Strength of 19 or more, nor is it cumulative with other magic that adds to Strength. Beings without Strength scores (kobolds, lizard men, etc.) receive a +1 to attack and damage rolls.\n\nThe material component of this spell is a few hairs, or a pinch of dung, from a particularly strong animal—ape, bear, ox, etc.\n\nNotes: Common spell (PHB)."
+        }
+      ]
+    },
+    {
+      "name": "Strengthen Water Creature",
+      "key": "wizard-4-strengthenwatercreature",
+      "type": "Wizard",
+      "level": 4,
+      "page": 888,
+      "endPage": 889,
+      "sections": [
+        {
+          "page": 888,
+          "title": "Strengthen Water Creature",
+          "text": "(Alteration)\n(Province: Sea)\nReversible\n\nLevel: 4\nRange: 10 yds./level\nComponents: V, S, M\nCasting Time: 4\nDuration: 1d4 rds. + 1 rd./level\nArea of Effect: 1 creature + 1 creature/level\nSaving Throw: Neg.\n\nThis spell physically enhances creatures that live in or breathe while in water, as well as those from the Elemental Plane of Water. Examples include water weirds, water elementals, sea monoliths, fish, ocean-going mammals such as whales and dolphins, and native ocean races including locathah and sahuagin.\n\nThe spell has no effect on beings that breathe underwater by artificial or magical means. Nor does it affect those who merely use water-based spells, including wizards and priests.\n\nBecause most effects of this spell are beneficial, many recipients waive their saving throw. All recipients gain a +1 bonus to attack and damage rolls. If the damage inflicted by a creature is measured by a number of dice, then +1 is added to each die before any other modification is made. Nonoffensive statistics are boosted, too. Creatures from the Elemental Plane of Water"
+        },
+        {
+          "page": 889,
+          "text": "immediately gain 1 hit point per Hit Die. Any damage suffered by these creatures is subtracted from the bonus hit points first.\n\nIn addition, creatures that ordinarily need water to survive can survive without it for the duration of this spell. When the spell ends, however, their need for water immediately returns. A thin, bluish sheen coats the bodies of all recipients, radiating strong alteration magic. Otherwise, no visual change occurs.\n\nThe reverse of this spell is weaken water creature. Instead of a +1 bonus to attack and damage rolls, targets suffer a −1 penalty. Creatures from the Elemental Plane of Water lose 1 hit point from each Hit Die they have, reduced immediately. The same bluish sheen coats the recipients, radiating a strong aura of alteration magic. A successful saving throw negates the effects of this spell.\n\nThe material component of both spells is a glass of water. The caster throws it toward the target creatures to provide Strength, and pours it on the ground to cause weakness.\n\nNotes: Common for spellcasters from an arabian setting; otherwise, very rare."
+        }
+      ]
+    },
+    {
+      "name": "Succor",
+      "key": "wizard-9-succor",
+      "type": "Wizard",
+      "level": 9,
+      "page": 889,
+      "endPage": 889,
+      "sections": [
+        {
+          "page": 889,
+          "title": "Succor",
+          "text": "(Alteration, Enchantment)\n(Artifice)\nReversible\n\nLevel: 9\nRange: Touch\nComponents: V, S, M\nCasting Time: 1 to 4 days\nDuration: Special\nArea of Effect: 1 individual\nSaving Throw: None\n\nBy casting this spell, the wizard creates a powerful magic in some specially prepared object—a statuette, a jeweled rod, a gem, etc. This object radiates magic, for it contains the power to instantaneously transport its possessor to the abode of the wizard who created it.\n\nOnce the item is enchanted, the wizard must give it willingly to an individual, at the same time informing him of a command word to be spoken when the item is to be used. To make use of the item, the recipient must speak the command word at the same time that he or she rends or breaks the item. When this is done, the individual and all items worn and carried are instantly transported to the abode of the wizard. No other creatures can be affected.\n\nThe reversed application of the spell transports the wizard to the immediate vicinity of the possessor of the spelled item, when it is broken and the command word said. The wizard will have a general idea of the location and situation of the item possessor, but has no choice whether or not to go (making this a rare casting indeed!).\n\nThe material components used include gemstones totaling not less than 5,000 gp value; whether it is a faceted gem or not is immaterial. The components can be enchanted only once per month (usually on a night of a clear, full moon). At that time, the object is set for the type of succor and its final destination (either the location of the spellcasting or an area well known to the wizard).\n\nNotes: Common spell (PHB)."
+        }
+      ]
+    },
+    {
+      "name": "Suffocate",
+      "key": "wizard-7-suffocate",
+      "type": "Wizard",
+      "level": 7,
+      "page": 890,
+      "endPage": 890,
+      "sections": [
+        {
+          "page": 890,
+          "title": "Suffocate",
+          "text": "(Alteration, Necromancy)\n(Air)\n\nLevel: 7\nRange: 30 yds.\nComponents: V, S, M\nCasting Time: 7\nDuration: 1 rd./level\nArea of Effect: 10-ft.-radius circle\nSaving Throw: Neg.\n\nThe suffocate spell draws the breath out of all creatures within the area of effect that fail a saving throw vs. spell. Their breath is placed within a small silk bag held by the caster.\n\nEach round, a victim of this spell must attempt a Constitution check. If failed, the creature suffers 2d4 points of damage. If successful, the subject has taken in enough air to reduce the damage to 1d4. (A creature without a Constitution score makes a saving throw vs. paralyzation instead.)\n\nAs they struggle and gasp for air, affected creatures move and attack at half their normal rates, have a −4 Armor Class penalty, an attack penalty of −4, and lose all Dexterity combat bonuses.\n\nEffects of this spell continue each round regardless of whether the victims remain in the original area of effect. The damage accumulates until the spell expires, the silk bag is opened, or a successful dispel magic spell is cast upon the bag. The penalties to combat remain in effect for 1d3 rounds after the spell ends.\n\nThe spell requires a small silk bag studded with black opals worth no less than 5,000 gp total. The bag is not destroyed during casting, but becomes useless for future castings if a successful dispel magic spell is used on it.\n\nNotes: Uncommon spell (ToM)."
+        }
+      ]
+    },
+    {
+      "name": "Suggestion",
+      "key": "wizard-3-suggestion",
+      "type": "Wizard",
+      "level": 3,
+      "page": 890,
+      "endPage": 890,
+      "sections": [
+        {
+          "page": 890,
+          "title": "Suggestion",
+          "text": "(Enchantment/Charm)\n(Mentalism, Song)\n\nLevel: 3\nRange: 30 yds.\nComponents: V, M\nCasting Time: 3\nDuration: 1 hr. + 1 hr./level\nArea of Effect: 1 creature\nSaving Throw: Neg.\n\nWhen this spell is cast by the wizard, he or she influences the actions of the chosen recipient by the utterance of a few words—phrases or a sentence or two—suggesting a course of action desirable to the spellcaster. The creature to be influenced must, of course, be able to understand the wizard’s suggestion—it must be spoken in a language that the spell recipient understands.\n\nThe suggestion must be worded in such a manner as to make the action sound reasonable; asking the creature to stab itself, throw itself onto a spear, immolate itself, or do some other obviously harmful act automatically negates the effect of the spell. However, a suggestion that a pool of acid was actually pure water and that a quick dip would be refreshing is another matter. Urging a red dragon to stop attacking the wizard’s party so that the dragon and party could jointly loot a rich treasure elsewhere is likewise a reasonable use of the spell’s power.\n\nThe course of action of a suggestion can continue in effect for a considerable duration, such as in the case of the red dragon mentioned above. Conditions that will trigger a special action can also be specified; if the condition is not met before the spell expires, then the action will not be performed. If the subject successfully rolls its saving throw, the spell has no effect. Note that a very reasonable suggestion causes the saving throw to be made with a penalty (such as −1, −2, etc.) at the discretion of the Dungeon Master. Undead are not subject to suggestion.\n\nThe material components of this spell are a snake’s tongue and either a bit of honeycomb or a drop of sweet oil.\n\nNotes: Common spell (PHB)."
+        }
+      ]
+    },
+    {
+      "name": "Summon Cats",
+      "key": "wizard-2-summoncats",
+      "type": "Wizard",
+      "level": 2,
+      "page": 890,
+      "endPage": 891,
+      "sections": [
+        {
+          "page": 890,
+          "title": "Summon Cats",
+          "text": "(Conjuration/Summoning)\n\nLevel: 2\nRange: Special\nComponents: V, S, M\nCasting Time: 2\nDuration: Instantaneous\nArea of Effect: 30 ft. radius\nSaving Throw: None\n\nThis spell teleports the two largest cats within 20 miles to fight for the caster. Normal, giant-sized, and magical cats can be affected, but not feline crossbreeds (for example, an elven cat might appear, but a manticore would not). Only living cats are affected, and the caster has no control over what cats appear.\n\nThe cats protect or fight for the wizard for up to one round per caster level. They are not controlled by the wizard, but generally cooperate"
+        },
+        {
+          "page": 891,
+          "text": "(though cooperation may not extend to the caster’s allies).\n\nAt the end of the duration, the cats either leave or cease to cooperate. If slain, they are dead.\n\nThe material component is a cat’s whisker, freely given.\n\nNotes: Known to the wizard Delsenora, of the Crystalmist Mountains in the WORLD OF GREYHAWK setting. (Updated from POLYHEDRON Newszine.)"
+        }
+      ]
+    },
+    {
+      "name": "Summon Cosmic Storm",
+      "key": "wizard-9-summoncosmicstorm",
+      "type": "Wizard",
+      "level": 9,
+      "page": 891,
+      "endPage": 891,
+      "sections": [
+        {
+          "page": 891,
+          "title": "Summon Cosmic Storm",
+          "text": "(Evocation)\n\nLevel: 9\nRange: Special\nComponents: V, S, M\nCasting Time: 9\nDuration: Special\nArea of Effect: Special\nSaving Throw: None\n\nThis spell calls into existence that strange phenomenon known as the “cosmic storm.” Some sages theorize that the cosmic storm is actually one end of a “wormhole” in space, and anything sucked in at one end is ejected through the other somewhere (or even somewhen) else.\n\nIt can only be cast in wildspace, more than 100 miles from the nearest planet-sized object. The storm appears in 1–10 turns, at a distance of 1–20 hexes (500 ft./hex) from the spellcaster’s current position, in a random direction. Once it has been summoned, the storm cannot be controlled by the caster or by anyone else.\n\nEach turn, the storm moves 1–6 hexes in a random direction. At the beginning of each turn, before they make their own movement, all ships within 20 hexes of the storm are moved 4 hexes directly toward it. This movement does not change the ships’ headings. Any ship that manages to move more than 20 hexes away from the storm is free of its influence. Any ship that enters the same hex as the storm has been engulfed by it.\n\nThe cosmic storm is a gateway to other parts of the space-time continuum; any ship absorbed by the storm can be deposited anywhere in the universe. The storm remains in existence until the distance between it and the spellcaster exceeds 20 hexes, or until the spellcaster is absorbed by the storm.\n\nThe material components for the spell are a piece of lodestone and a piece of mithral, both of which are consumed in the casting.\n\nNotes: Common for spellcasters from a spelljamming culture; otherwise, very rare."
+        }
+      ]
+    },
+    {
+      "name": "Summon Darsson",
+      "key": "wizard-5-summondarsson",
+      "type": "Wizard",
+      "level": 5,
+      "page": 891,
+      "endPage": 892,
+      "sections": [
+        {
+          "page": 891,
+          "title": "Summon Darsson",
+          "text": "(Summoning)\n\nLevel: 5\nRange: 10 yds.\nComponents: V, S, M\nCasting Time: 5\nDuration: Special\nArea of Effect: Darsson (only)\nSaving Throw: Neg.\n\nWhen summon Darsson is cast, it opens a line of communication with that mage, waking him if need be (though the spell is ineffective if cast when Darsson is unconscious). An image of Darsson’s head appears before the person who cast the spell; Darsson can see, hear, and speak through the image.\n\nSpells cannot be cast through the image in either direction. The image provides enough information for psionic contact to work, but normal range modifiers still apply; Darsson is not considered to be within line-of-sight, even though his image is.\n\nIf the caster is one of Darsson’s friends or utters a code word known to Darsson and identifying the caster as a friend of a friend, Darsson forgoes the saving throw he would normally receive against the spell and allows himself to be summoned to the caster.\n\nIf Darsson does not know the caster of the spell and no code is mentioned, the caster has a short time (up to 10 seconds) to explain himself or herself. If the caster is slow, Darsson prompts the person to explain the reason for casting the spell. If the explanation is reasonable, or if a good reward is offered, or if for some other reason Darsson feels he should go to the caster’s aid, he forgoes the saving throw. In certain cases, he might go simply to see how the caster came into possession of the spell and to mete out punishment if such is deserved.\n\nIf Darsson does not wish to be summoned for any reason, he receives a saving throw vs. spell. Since he is a 16th-level mage, he needs roll only a 6 or better on 1d20 to succeed (possibly altered by items in his possession).\n\nIf Darsson fails his saving throw, or if he willingly forgoes his saving throw, he instantly arrives within 10 yards of the caster of the spell. He has some choice about where he arrives and, having seen the scene through his image, chooses a place that appears advantageous for him. If he is not on friendly terms with the caster of the spell, Darsson can choose to arrive in"
+        },
+        {
+          "page": 892,
+          "text": "a place that gives him a distinct advantage.\n\nDarsson arrives with whatever equipment and clothing he has on at the time, as well as whatever he can grab in the few seconds between notification and transportation. This has on occasion led to some embarrassing situations, such as the time a friend summoned Darsson from a bath to help him against a mind flayer. Fortunately, Darsson is never too far from his magical items, and he is never without spells.\n\nIf he is summoned into a dire situation, Darsson should be able to defend himself. If frivolously or maliciously summoned by someone with no right to use the spell, Darsson is more than capable of causing enough damage to inspire more politeness in the future—if the offender lives.\n\nThis rather unusual spell was created by Darsson to allow his friends to summon him, presumably in times of great need. Few wizards would do such a thing because it impinges upon their time, and because it is potentially dangerous—partly because an astute study of the spell will reveal the wizard’s true name, possibly giving another great power over the wizard.\n\nStill, because of the many upheavals in his life, Darsson cares deeply for his friends and created this spell so that he might be able to help them in times of need. He has placed the spell on scrolls for a select few, and it is recorded in Darsson’s Notes as well as a few of Darsson’s other spellbooks and notebooks.\n\nSince Darsson has many friends who are not wizards, he created the summon Darsson spell so that it can be placed onto a scroll that can be activated by non-mages. If summon Darsson is placed on a scroll by a wizard capable of casting it (such as Darsson himself, as is usually the case), it can be activated by any person capable of reading.\n\nNotes: Very rare spell from the FORGOTTEN REALMS setting. Known to be in Darsson’s Notes."
+        },
+        {
+          "page": 892,
+          "text": "Darsson Spellmaker: AC 5; MV 12; W16; hp 41; THAC0 15; #AT1; Dmg by weapon; SA spells; AL N; S 10, D 15, C 16, I 18, W 16, Ch 11. Weapons: Dagger, sling, staff.\n\nMagic: Cloak of protection +5, ring of magic detection, ring of fire resistance, wand of fire, wand of paralyzation, and possibly other magic.\n\nA quiet researcher in his late 40s, Darsson has blue eyes and black hair graying at the temples. Instead of robes, he wears a dark cloak, white shirt, black vest, gray trousers. He prefers enchantments, rarely uses necromancy, and never uses illusions. He despises most Halruan things and people."
+        }
+      ]
+    },
+    {
+      "name": "Summon Deadly Smog",
+      "key": "wizard-5-summondeadlysmog",
+      "type": "Wizard",
+      "level": 5,
+      "page": 892,
+      "endPage": 892,
+      "sections": [
+        {
+          "page": 892,
+          "title": "Summon Deadly Smog",
+          "text": "(Summoning)\n\nLevel: 5\nRange: 10 ft./level\nComponents: V, S\nCasting Time: 3 turns\nDuration: Instantaneous\nArea of Effect: Summons one creature\nSaving Throw: None\n\nThis spell summons one creature known as a “deadly smog” from the Negative Material Plane. The caster can cause the creature to appear at any location within the specified spell range. The deadly smog then is trapped within the Prime Material Plane until it is killed, gated back by some other force, or forced back by powerful wizards. This spell drains the caster of one-half his total hit points; the spell cannot be cast again until rest sufficient to restore all hit points lost has been completed; potions and spells do not suffice in this case.\n\nNotes: Very rare spell."
+        },
+        {
+          "page": 892,
+          "text": "Deadly Smog: AC 0; MV 9; HD 10+; THAC0 10; #AT Special; Dmg 1d6; SD +1or better weapons to hit, takes magical bonus damage only; SW if frozen can be shattered and damaged by normal weapons; AL N; Int 1; SZ L; ML 16; XP 2,000. Appearing as a noncorporeal 10-foot cloud of mist with a slight musty smell, the creature can exude up to 50 tentacles to a distance of 15 feet in search of warm-blooded prey. Regardless of the number of tentacles attacking, up to four per individual, a creature struck takes only 1d6 points of damage. For every 6 points of damage it inflicts, the smog gains 1 hit point permanently. For every 8 points gained, it gains a Hit Die (though THAC0 does not change). Attacks that displace or destroy fog will affect this creature as well. The creature drifts at ground level."
+        }
+      ]
     }
   ]
 }

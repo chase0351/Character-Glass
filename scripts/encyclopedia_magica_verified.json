@@ -714,6 +714,27 @@
             ]
           },
           "title": "Polearm"
+        },
+        {
+          "page": 1592,
+          "title": "Table S3: Special Magic Weapons",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "491",
+                "Baphomet’s Bardiche"
+              ]
+            ]
+          },
+          "source": {
+            "book": "Encyclopedia Magica, Volume IV",
+            "edition": "2e",
+            "printing": "1995"
+          }
         }
       ],
       "type": "weapons"
@@ -744,6 +765,27 @@
             ]
           },
           "title": "Polearm"
+        },
+        {
+          "page": 1592,
+          "title": "Table S3: Special Magic Weapons",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "492",
+                "Belial’s Military Fork"
+              ]
+            ]
+          },
+          "source": {
+            "book": "Encyclopedia Magica, Volume IV",
+            "edition": "2e",
+            "printing": "1995"
+          }
         }
       ],
       "type": "weapons"
@@ -774,6 +816,27 @@
             ]
           },
           "title": "Polearm"
+        },
+        {
+          "page": 1592,
+          "title": "Table S3: Special Magic Weapons",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "493",
+                "Blessed Trident"
+              ]
+            ]
+          },
+          "source": {
+            "book": "Encyclopedia Magica, Volume IV",
+            "edition": "2e",
+            "printing": "1995"
+          }
         }
       ],
       "type": "weapons"
@@ -804,6 +867,27 @@
             ]
           },
           "title": "Polearm"
+        },
+        {
+          "page": 1592,
+          "title": "Table S3: Special Magic Weapons",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "494–495",
+                "of Commanding Water Creatures"
+              ]
+            ]
+          },
+          "source": {
+            "book": "Encyclopedia Magica, Volume IV",
+            "edition": "2e",
+            "printing": "1995"
+          }
         }
       ],
       "type": "weapons"
@@ -834,6 +918,27 @@
             ]
           },
           "title": "Polearm"
+        },
+        {
+          "page": 1592,
+          "title": "Table S3: Special Magic Weapons",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "496",
+                "Fisher’s Trident of Fish Command"
+              ]
+            ]
+          },
+          "source": {
+            "book": "Encyclopedia Magica, Volume IV",
+            "edition": "2e",
+            "printing": "1995"
+          }
         }
       ],
       "type": "weapons"
@@ -848,6 +953,27 @@
           "page": 841,
           "text": "XP Value: —\nGP Value: 1,000\nThe Book of Marvelous Magic\n\nThis copper-colored fork is identical to a fork of travel but when commanded to function, it attacks the user. It hits every round, inflicting 1 point of damage each time, regardless of Armor Class, immunities, or other defenses. It can only be stopped by a remove curse spell, but is treated as AC 0 for the attempt at touching it. This remedy causes the fork to disappear.",
           "title": "Fork of Jabbing"
+        },
+        {
+          "page": 1592,
+          "title": "Table S3: Special Magic Weapons",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "497",
+                "Fork of Jabbing"
+              ]
+            ]
+          },
+          "source": {
+            "book": "Encyclopedia Magica, Volume IV",
+            "edition": "2e",
+            "printing": "1995"
+          }
         }
       ],
       "type": "weapons"
@@ -862,6 +988,27 @@
           "page": 841,
           "text": "XP Value: 2,000\nGP Value: 10,000\nThe Book of Marvelous Magic\n\nThis copper fork may be placed at any intersection, and it will point (on command) toward either the most dangerous, safest, shortest, or longest route, as desired by the user. It may be used three times per day. For answers about distance, the destination must be known and named.",
           "title": "Fork of Travel"
+        },
+        {
+          "page": 1593,
+          "title": "Table S3: Special Magic Weapons",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "498",
+                "Fork of Travel"
+              ]
+            ]
+          },
+          "source": {
+            "book": "Encyclopedia Magica, Volume IV",
+            "edition": "2e",
+            "printing": "1995"
+          }
         }
       ],
       "type": "miscellaneous"
@@ -892,6 +1039,27 @@
             ]
           },
           "title": "Polearm"
+        },
+        {
+          "page": 1593,
+          "title": "Table S3: Special Magic Weapons",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "499",
+                "Lacedonbane"
+              ]
+            ]
+          },
+          "source": {
+            "book": "Encyclopedia Magica, Volume IV",
+            "edition": "2e",
+            "printing": "1995"
+          }
         }
       ],
       "type": "weapons"
@@ -906,6 +1074,27 @@
           "page": 842,
           "text": "XP Value: 3,200\nGP Value: 16,000\nMonster Manual II\n\nThis great, three-tined fork +3 can, on command, deliver 3d4 points of cold, electrical, or fire damage, saving throw vs. spell applicable. Each function is usable three times per day. These damage points are in addition to all other damage caused by the weapon.",
           "title": "Mephistopheles’s Fork"
+        },
+        {
+          "page": 1593,
+          "title": "Table S3: Special Magic Weapons",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "500",
+                "Mephistopheles’s Fork"
+              ]
+            ]
+          },
+          "source": {
+            "book": "Encyclopedia Magica, Volume IV",
+            "edition": "2e",
+            "printing": "1995"
+          }
         }
       ],
       "type": "weapons"
@@ -936,6 +1125,27 @@
             ]
           },
           "title": "Polearm"
+        },
+        {
+          "page": 1593,
+          "title": "Table S3: Special Magic Weapons",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "501",
+                "Niord’s Great Trident"
+              ]
+            ]
+          },
+          "source": {
+            "book": "Encyclopedia Magica, Volume IV",
+            "edition": "2e",
+            "printing": "1995"
+          }
         }
       ],
       "type": "weapons"
@@ -966,6 +1176,27 @@
             ]
           },
           "title": "Polearm"
+        },
+        {
+          "page": 1593,
+          "title": "Table S3: Special Magic Weapons",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "502",
+                "O-Wata-Tsu-Mi’s Jade Trident"
+              ]
+            ]
+          },
+          "source": {
+            "book": "Encyclopedia Magica, Volume IV",
+            "edition": "2e",
+            "printing": "1995"
+          }
         }
       ],
       "type": "weapons"
@@ -996,6 +1227,27 @@
             ]
           },
           "title": "Polearm"
+        },
+        {
+          "page": 1593,
+          "title": "Table S3: Special Magic Weapons",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "503",
+                "Persana’s Trident"
+              ]
+            ]
+          },
+          "source": {
+            "book": "Encyclopedia Magica, Volume IV",
+            "edition": "2e",
+            "printing": "1995"
+          }
         }
       ],
       "type": "weapons"
@@ -1218,6 +1470,978 @@
         {
           "page": 838,
           "text": "chance), resulting in death, but in any case it causes incapacitating discomfort."
+        }
+      ]
+    },
+    {
+      "name": "Pitchfork of Penetration",
+      "key": "pitchfork-of-penetration",
+      "type": "weapons",
+      "page": 843,
+      "endPage": 843,
+      "sections": [
+        {
+          "page": 843,
+          "title": "Pitchfork of Penetration",
+          "text": "XP Value: 700\nGP Value: 3,500\nThe Book of Marvelous Magic\n\nThis three-pronged item has a 3-foot-long handle but otherwise appears to be identical to a normal farmer’s tool. It can be used on the Prime Material Plane to attack a creature on the Ethereal Plane, requiring only a normal attack roll. The user must be able to see ethereal things to use the fork (by a detect invisible spell or other means). The pitchfork inflicts 1d6 points of damage plus Strength bonus per hit. In addition, if an attack is successful, the user may pull the victim from the ether into the Prime Material Plane. The victim may make a saving throw vs. spell to avoid being drawn across."
+        },
+        {
+          "page": 841,
+          "title": "Polearm",
+          "table": {
+            "headers": [
+              "Roll",
+              "Polearm Type"
+            ],
+            "rows": [
+              [
+                "79–80",
+                "Pitchfork"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 1593,
+          "title": "Table S3: Special Magic Weapons",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "504",
+                "Pitchfork of Penetration"
+              ]
+            ]
+          },
+          "source": {
+            "book": "Encyclopedia Magica, Volume IV",
+            "edition": "2e",
+            "printing": "1995"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Poseidon’s Trident",
+      "key": "poseidons-trident",
+      "type": "weapons",
+      "page": 843,
+      "endPage": 843,
+      "sections": [
+        {
+          "page": 843,
+          "title": "Poseidon’s Trident",
+          "text": "XP Value: 2,000\nGP Value: 10,000\nLegends & Lore\n\nAny being hit by Poseidon’s avatar’s trident must save vs. paralyzation or be stuck on its prongs. They will remain there until removed by another character (inflicting 1d10 additional points of damage) or released by the avatar himself."
+        },
+        {
+          "page": 841,
+          "title": "Polearm",
+          "table": {
+            "headers": [
+              "Roll",
+              "Polearm Type"
+            ],
+            "rows": [
+              [
+                "91–92",
+                "Trident"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 1593,
+          "title": "Table S3: Special Magic Weapons",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "505",
+                "Poseidon’s Trident"
+              ]
+            ]
+          },
+          "source": {
+            "book": "Encyclopedia Magica, Volume IV",
+            "edition": "2e",
+            "printing": "1995"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Reptilebane",
+      "key": "reptilebane",
+      "type": "weapons",
+      "page": 843,
+      "endPage": 843,
+      "sections": [
+        {
+          "page": 843,
+          "title": "Reptilebane",
+          "text": "XP Value: 1,000\nGP Value: 10,000\nDRAGON Magazine 48\n\nThis weapon is especially effective (+3 on attack and damage rolls) against dragon turtles, lizardmen, dinosaurs, crocodiles, and other types of aquatic and nonaquatic reptiles."
+        },
+        {
+          "page": 1593,
+          "title": "Table S3: Special Magic Weapons",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "506",
+                "Reptilebane"
+              ]
+            ]
+          },
+          "source": {
+            "book": "Encyclopedia Magica, Volume IV",
+            "edition": "2e",
+            "printing": "1995"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Rutterkin Polearm",
+      "key": "rutterkin-polearm",
+      "type": "weapons",
+      "page": 843,
+      "endPage": 843,
+      "sections": [
+        {
+          "page": 843,
+          "title": "Rutterkin",
+          "table": {
+            "headers": [
+              "XP Value",
+              "GP Value"
+            ],
+            "rows": [
+              [
+                "+1: 1,000",
+                "6,000"
+              ],
+              [
+                "+2: 2,000",
+                "12,000"
+              ],
+              [
+                "+3: 3,000",
+                "18,000"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 843,
+          "text": "Outer Planes MC Appendix\n\nThe least tanar’ri, rutterkins, use a polearm with a double crescent head. The weapon weighs eight pounds, is Size L, has a Speed Factor of 8, and causes 1d10/1d8 points damage."
+        },
+        {
+          "page": 843,
+          "title": "Rutterkin",
+          "table": {
+            "headers": [
+              "Roll",
+              "Attack/Damage Modifier"
+            ],
+            "rows": [
+              [
+                "01–05",
+                "+1"
+              ],
+              [
+                "06–08",
+                "+2"
+              ],
+              [
+                "09–00",
+                "+3"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 1593,
+          "title": "Table S3: Special Magic Weapons",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "507",
+                "Rutterkin Polearm"
+              ]
+            ]
+          },
+          "source": {
+            "book": "Encyclopedia Magica, Volume IV",
+            "edition": "2e",
+            "printing": "1995"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Saw-Toothed Glaive",
+      "key": "saw-toothed-glaive",
+      "type": "weapons",
+      "page": 844,
+      "endPage": 844,
+      "sections": [
+        {
+          "page": 844,
+          "title": "Saw-Toothed Glaive",
+          "text": "XP Value: 2,000\nGP Value: 15,000\nMonster Manual II\n\nThese appalling weapons are used by various types of lower planar beings in the pursuit of evil. The saw-toothed glaive is a +3 weapon equipped with a treblehook at the base of the blade. The treblehook curves backward and is used to entangle or snag opponents closing or fleeing, causing an additional 1d3 points of damage above and beyond the glaive’s normal damage. The victim is held fast unless a successful open doors roll is made."
+        },
+        {
+          "page": 840,
+          "title": "Polearm",
+          "table": {
+            "headers": [
+              "Roll",
+              "Polearm Type"
+            ],
+            "rows": [
+              [
+                "30–31",
+                "Glaive"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 1593,
+          "title": "Table S3: Special Magic Weapons",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "508",
+                "Saw-Toothed Glaive"
+              ]
+            ]
+          },
+          "source": {
+            "book": "Encyclopedia Magica, Volume IV",
+            "edition": "2e",
+            "printing": "1995"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Trident of Elemental Death",
+      "key": "trident-of-elemental-death",
+      "type": "weapons",
+      "page": 844,
+      "endPage": 844,
+      "sections": [
+        {
+          "page": 844,
+          "title": "Trident of Elemental Death",
+          "text": "XP Value: 800\nGP Value: 10,000\nDRAGON Magazine 91\n\nAnother item manufactured by the most powerful sahuagin priests, this weapon gives its wielder a +2 combat bonus against creatures like tritons, water weirds, and water elementals; +1 against all others. As with the dagger dolphins’ bane, this weapon has a lawful evil alignment and function as a −1 weapon in the hands of anyone of another alignment. Only the most powerful sahuagin warriors carry them."
+        },
+        {
+          "page": 841,
+          "title": "Polearm",
+          "table": {
+            "headers": [
+              "Roll",
+              "Polearm Type"
+            ],
+            "rows": [
+              [
+                "91–92",
+                "Trident"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 1593,
+          "title": "Table S3: Special Magic Weapons",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "509",
+                "Trident of Elemental Death"
+              ]
+            ]
+          },
+          "source": {
+            "book": "Encyclopedia Magica, Volume IV",
+            "edition": "2e",
+            "printing": "1995"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Trident of Fish Command",
+      "key": "trident-of-fish-command",
+      "type": "weapons",
+      "page": 844,
+      "endPage": 844,
+      "sections": [
+        {
+          "page": 844,
+          "title": "Trident of Fish Command",
+          "text": "XP Value: 500\nGP Value: 4,000\nDUNGEON MASTER Guide\n\nThis three-tined fork atop a stout rod 6 feet long appears to be a barbed military fork of some sort. However, its magical properties enable its wielder to cause all fish within a 60-foot radius to roll saving throws vs. spell. This uses one charge of the trident. Fish failing the throw are completely under empathic command and will not attack the possessor of the trident nor any creature within 10 feet of him. The wielder of the device can cause fish to move in whatever direction is desired and can convey messages of emotion (fear, hunger, anger, indifference, repletion). Fish who make the saving throw are free of empathic control, but they cannot approach closer than 10 feet of the trident. In addition to ordinary fish the trident affects sharks and eels. It doesn’t affect mollusks, crustaceans, amphibians, reptiles, mammals, and similar sorts of nonpiscine marine creatures. A school of fish should be checked as a single entity. A trident of this type contains 1d4+16 charges."
+        },
+        {
+          "page": 841,
+          "title": "Polearm",
+          "table": {
+            "headers": [
+              "Roll",
+              "Polearm Type"
+            ],
+            "rows": [
+              [
+                "91–92",
+                "Trident"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 1593,
+          "title": "Table S3: Special Magic Weapons",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "510",
+                "Trident of Fish Command"
+              ]
+            ]
+          },
+          "source": {
+            "book": "Encyclopedia Magica, Volume IV",
+            "edition": "2e",
+            "printing": "1995"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Trident of Fish Control",
+      "key": "trident-of-fish-control",
+      "type": "weapons",
+      "page": 844,
+      "endPage": 844,
+      "sections": [
+        {
+          "page": 844,
+          "title": "Trident of Fish Control",
+          "text": "XP Value: 500\nGP Value: 4,000\nBLACKMOOR®\n\nOn a successful strike or touch, this trident will allow the wielder to control any nonairbreathing, swimming creature (save vs. spell applicable)."
+        },
+        {
+          "page": 841,
+          "title": "Polearm",
+          "table": {
+            "headers": [
+              "Roll",
+              "Polearm Type"
+            ],
+            "rows": [
+              [
+                "91–92",
+                "Trident"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 1593,
+          "title": "Table S3: Special Magic Weapons",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "511",
+                "Trident of Fish Control"
+              ]
+            ]
+          },
+          "source": {
+            "book": "Encyclopedia Magica, Volume IV",
+            "edition": "2e",
+            "printing": "1995"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Trident/Military Fork",
+      "key": "trident-military-fork",
+      "type": "weapons",
+      "page": 844,
+      "endPage": 844,
+      "sections": [
+        {
+          "page": 844,
+          "title": "Trident/Military Fork",
+          "text": "XP Value: 750\nGP Value: 6,000\nDUNGEON MASTER Guide, 1st Edition\n\nThis weapon is about 6 feet long. Upon command, the middle tine of the trident retracts into the pole while the shaft of the weapon lengthens to 9 feet, creating a military fork with a short center spike. The changing of the form of the weapon from trident to fork or vice versa requires one round."
+        },
+        {
+          "page": 840,
+          "title": "Polearm",
+          "table": {
+            "headers": [
+              "Roll",
+              "Polearm Type"
+            ],
+            "rows": [
+              [
+                "65–67",
+                "Military Fork"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 841,
+          "title": "Polearm",
+          "table": {
+            "headers": [
+              "Roll",
+              "Polearm Type"
+            ],
+            "rows": [
+              [
+                "91–92",
+                "Trident"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 1593,
+          "title": "Table S3: Special Magic Weapons",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "512–513",
+                "Trident/Military Fork"
+              ]
+            ]
+          },
+          "source": {
+            "book": "Encyclopedia Magica, Volume IV",
+            "edition": "2e",
+            "printing": "1995"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Trident of the Oljatt Sea",
+      "key": "trident-of-the-oljatt-sea",
+      "type": "weapons",
+      "page": 844,
+      "endPage": 846,
+      "sections": [
+        {
+          "page": 844,
+          "title": "Trident of the Oljatt Sea",
+          "text": "XP Value: 1,500\nGP Value: 12,000\nGREYHAWK Adventures\n\nRumored to be a weapon of sahuagin fighters, this weapon gives a bonus of +2 to attack and damage. Once per turn, it can fire a jet of steam in an area 60 feet long, 20 feet high, and 20 feet wide. The steam inflicts 6d6 points of damage, half if a successful saving throw vs. spell is made."
+        },
+        {
+          "page": 846,
+          "text": "When fired underwater, the steam travels only half the distance, and causes half damage (a saving throw for ¼ damage is applicable)."
+        },
+        {
+          "page": 841,
+          "title": "Polearm",
+          "table": {
+            "headers": [
+              "Roll",
+              "Polearm Type"
+            ],
+            "rows": [
+              [
+                "91–92",
+                "Trident"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 1593,
+          "title": "Table S3: Special Magic Weapons",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "514",
+                "Trident of the Oljatt Sea"
+              ]
+            ]
+          },
+          "source": {
+            "book": "Encyclopedia Magica, Volume IV",
+            "edition": "2e",
+            "printing": "1995"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Trident of the Phlogiston",
+      "key": "trident-of-the-phlogiston",
+      "type": "weapons",
+      "page": 846,
+      "endPage": 846,
+      "sections": [
+        {
+          "page": 846,
+          "title": "Trident of the Phlogiston",
+          "text": "XP Value: 1,800\nGP Value: 18,000\nWar Captain’s Companion\n\nThis special weapon was designed by an unknown power, and is extremely old. The blades show centuries of nicking armor. Thousands of polishings, rust removals, and sharpenings are evident. The leather-bound hilt looks worn, tattered, and partially rotted. The trident appears on the verge of uselessness. It is actually a trident +4, which causes 1d6+5 points of damage to small and human-sized opponents, and 3d4+4 points of damage to larger opponents (this damage includes the +4 bonus).\n\nWhen wielded on a world, it acts as a trident +4, and nothing more. When wielded in wildspace or in hostile, other planar environments, it can purify enough air for one person to use in a single day.\n\nWhen wielded in the phlogiston, it has the powers stated above, as well as its greatest power. When the weapon strikes an opponent of opposite alignment to the wielder (as given on the table below), the weapon creates a concentrated bead of fire when the opponent is struck. This detonates on the target only—the wielder is protected by the length of the shaft. The 2-foot fireball inflicts 1d3 points of fire damage plus the level of the trident’s wielder upon the opponent (a 6th-level wielder would inflict 7–9 points of fire damage in addition to the trident damage). The alignment oppositions are:"
+        },
+        {
+          "page": 846,
+          "table": {
+            "rows": [
+              [
+                "LG—CE",
+                "NG—NE"
+              ],
+              [
+                "CG—LE",
+                "LN—CN"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 846,
+          "text": "It takes a week for the weapon to adopt the alignment of a new owner, after that time it will register as the owner’s alignment if tested."
+        },
+        {
+          "page": 841,
+          "title": "Polearm",
+          "table": {
+            "headers": [
+              "Roll",
+              "Polearm Type"
+            ],
+            "rows": [
+              [
+                "91–92",
+                "Trident"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 1593,
+          "title": "Table S3: Special Magic Weapons",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "515",
+                "Trident of the Phlogiston"
+              ]
+            ]
+          },
+          "source": {
+            "book": "Encyclopedia Magica, Volume IV",
+            "edition": "2e",
+            "printing": "1995"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Trident of Submission",
+      "key": "trident-of-submission",
+      "type": "weapons",
+      "page": 846,
+      "endPage": 846,
+      "sections": [
+        {
+          "page": 846,
+          "title": "Trident of Submission",
+          "text": "XP Value: 1,250\nGP Value: 12,500\nDUNGEON MASTER Guide\n\nA weapon of this nature appears unremarkable, exactly like any normal trident. The wielder of a trident of submission causes any opponent struck to save vs. spell. If the opponent fails to save, it must check morale the next round instead of attacking; if morale is good, the opponent may act normally next round, but if it is poor, the opponent ceases to fight and surrenders, overcome with a feeling of hopelessness. The duration of the hopelessness is 2d4 rounds. After that the creature is normal again. The trident has 1d4+16 charges."
+        },
+        {
+          "page": 841,
+          "title": "Polearm",
+          "table": {
+            "headers": [
+              "Roll",
+              "Polearm Type"
+            ],
+            "rows": [
+              [
+                "91–92",
+                "Trident"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 1593,
+          "title": "Table S3: Special Magic Weapons",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "516",
+                "Trident of Submission"
+              ]
+            ]
+          },
+          "source": {
+            "book": "Encyclopedia Magica, Volume IV",
+            "edition": "2e",
+            "printing": "1995"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Trident of Warning",
+      "key": "trident-of-warning",
+      "type": "weapons",
+      "page": 846,
+      "endPage": 846,
+      "sections": [
+        {
+          "page": 846,
+          "title": "Trident of Warning",
+          "text": "XP Value: 750\nGP Value: 7,500\nDUNGEON MASTER Guide\n\nA weapon of this type enables its wielder to determine the location, depth, species, and number of hostile or hungry marine predators within 240 feet. A trident of warning must be grasped and pointed in order for the person using it to gain such information, and it requires one round to scan a hemisphere with a radius of 240 feet. There are 1d6+18 charges in a trident of this type, each charge sufficient to last for two rounds of scanning."
+        },
+        {
+          "page": 841,
+          "title": "Polearm",
+          "table": {
+            "headers": [
+              "Roll",
+              "Polearm Type"
+            ],
+            "rows": [
+              [
+                "91–92",
+                "Trident"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 1593,
+          "title": "Table S3: Special Magic Weapons",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "517",
+                "Trident of Warning"
+              ]
+            ]
+          },
+          "source": {
+            "book": "Encyclopedia Magica, Volume IV",
+            "edition": "2e",
+            "printing": "1995"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Trident of Yearning",
+      "key": "trident-of-yearning",
+      "type": "weapons",
+      "page": 846,
+      "endPage": 846,
+      "sections": [
+        {
+          "page": 846,
+          "title": "Trident of Yearning",
+          "text": "XP Value: —\nGP Value: 1,000\nDUNGEON MASTER Guide\n\nA trident of yearning looks exactly like any normal trident, and its aura is indistinguishable from that of other enchanted weapons of this sort. Any character grasping this type of trident immediately feels an overwhelming desire to be immersed in as great a depth of water as possible. This unquenchable longing causes the affected character to proceed immediately toward the largest and deepest body of water available—in any event, one that is sufficient to completely cover his or her person. Once there, the character immerses—permanently.\n\nThe character cannot loose his or her grip on the trident, and only a water breathing spell (after submersion) or a wish can enable the character to do so. The trident is otherwise a −2 cursed magical weapon. Note that this item does not confer the ability to breathe underwater."
+        },
+        {
+          "page": 841,
+          "title": "Polearm",
+          "table": {
+            "headers": [
+              "Roll",
+              "Polearm Type"
+            ],
+            "rows": [
+              [
+                "91–92",
+                "Trident"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 1593,
+          "title": "Table S3: Special Magic Weapons",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "518",
+                "Trident of Yearning"
+              ]
+            ]
+          },
+          "source": {
+            "book": "Encyclopedia Magica, Volume IV",
+            "edition": "2e",
+            "printing": "1995"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Uluth’gak’s Gythka",
+      "key": "uluthgaks-gythka",
+      "type": "weapons",
+      "page": 846,
+      "endPage": 846,
+      "sections": [
+        {
+          "page": 846,
+          "title": "Uluth’gak’s Gythka",
+          "text": "XP Value: 1,000\nGP Value: 7,500\n1992 Fantasy Collector Card 136\n\nThis magical weapon consists of a thick shaft with a set of metal blades mounted at both ends. Uluth’gak is very proud of this particular weapon, for it was given to her by her clutch-leader when she came of age. Its superior attention to detail and magical enchantments (+2 enhancement) have helped Uluth’gak to become a keen warrior."
+        },
+        {
+          "page": 840,
+          "title": "Polearm",
+          "table": {
+            "headers": [
+              "Roll",
+              "Polearm Type"
+            ],
+            "rows": [
+              [
+                "41–42",
+                "Gythka"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 1593,
+          "title": "Table S3: Special Magic Weapons",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "519",
+                "Uluth’gak’s Gythka"
+              ]
+            ]
+          },
+          "source": {
+            "book": "Encyclopedia Magica, Volume IV",
+            "edition": "2e",
+            "printing": "1995"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Water Elemental Slayer",
+      "key": "water-elemental-slayer",
+      "type": "weapons",
+      "page": 847,
+      "endPage": 847,
+      "sections": [
+        {
+          "page": 847,
+          "title": "Water Elemental Slayer",
+          "text": "XP Value: 800\nGP Value: 10,000\nDRAGON Magazine 48\n\nCreatures most severely affected by this trident include all those known or thought to be native to the Elemental Plane of Water, such as tritons, water weirds and water elementals—the attacker gains an additional +2 on the attack. Another of the items crafted by sahuagin priests, this trident is normally only found in the possession of the most powerful members of that society."
+        },
+        {
+          "page": 841,
+          "title": "Polearm",
+          "table": {
+            "headers": [
+              "Roll",
+              "Polearm Type"
+            ],
+            "rows": [
+              [
+                "91–92",
+                "Trident"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 1593,
+          "title": "Table S3: Special Magic Weapons",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "520",
+                "Water Elemental Slayer"
+              ]
+            ]
+          },
+          "source": {
+            "book": "Encyclopedia Magica, Volume IV",
+            "edition": "2e",
+            "printing": "1995"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Wave",
+      "key": "wave",
+      "type": "weapons",
+      "page": 847,
+      "endPage": 847,
+      "sections": [
+        {
+          "page": 847,
+          "title": "Wave",
+          "text": "XP Value: 3,000\nGP Value: 20,000\nWhite Plume Mountain\n\nWave, a neutral trident +3, does 1d10 points of damage per strike. It has a 14 Intelligence and an Ego of 20. Its special purpose is death or disfigurement to all who won’t convert to the worship of Poseidon (or any similar sea-god).\n\nIt functions as a trident of fish commanding and as a trident of warning. It also finds water, confers water breathing and underwater action upon the bearer, and confers a cube of force ability. It possesses speech and telepathy (in the common tongue as well as the languages of all sea creatures).\n\nOn a natural roll of 20, in addition to its normal damage, wave dehydrates its opponent, draining one-half of his or her remaining hit points (compute normal damage first)."
+        },
+        {
+          "page": 841,
+          "title": "Polearm",
+          "table": {
+            "headers": [
+              "Roll",
+              "Polearm Type"
+            ],
+            "rows": [
+              [
+                "91–92",
+                "Trident"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 1593,
+          "title": "Table S3: Special Magic Weapons",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "521",
+                "Wave"
+              ]
+            ]
+          },
+          "source": {
+            "book": "Encyclopedia Magica, Volume IV",
+            "edition": "2e",
+            "printing": "1995"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Zezen Washio’s Trident",
+      "key": "zezen-washios-trident",
+      "type": "weapons",
+      "page": 847,
+      "endPage": 847,
+      "sections": [
+        {
+          "page": 847,
+          "title": "Zezen Washio’s Trident",
+          "text": "XP Value: 2,200\nGP Value: 11,000\nOchimo: The Spirit Warrior\n\nZezen Washio, a 6th-level Samurai, owns a trident +3 with an Intelligence of 15. It has the power to detect magic in a 10-foot radius, detect large traps within 10 feet, and detect precious metals in a 20-foot radius. It is semi-empathic with an Ego of 6."
+        },
+        {
+          "page": 841,
+          "title": "Polearm",
+          "table": {
+            "headers": [
+              "Roll",
+              "Polearm Type"
+            ],
+            "rows": [
+              [
+                "91–92",
+                "Trident"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 1593,
+          "title": "Table S3: Special Magic Weapons",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "522",
+                "Zezen Washio’s Trident"
+              ]
+            ]
+          },
+          "source": {
+            "book": "Encyclopedia Magica, Volume IV",
+            "edition": "2e",
+            "printing": "1995"
+          }
         }
       ]
     }
@@ -1984,6 +3208,498 @@
               [
                 "592–595",
                 "Violin Rack"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Zither of Speed",
+      "key": "zither-of-speed",
+      "type": "miscellaneous",
+      "page": 1334,
+      "endPage": 1334,
+      "sections": [
+        {
+          "page": 1334,
+          "title": "Zither of Speed",
+          "text": "XP Value: 1,000\nGP Value: 7,500\nThe Complete Bard’s Handbook\n\nThis zither appears to be a normal musical instrument. However, if it is played in a rapid tempo and the musician says, “allegretto,” all allies within 30 feet are affected as if under the influence of a haste spell.\n\nIf the zither is played slowly and “adagio” is spoken, all foes within 30 feet are affected as if under a slow spell (no saving throw). The effects last as long as the bard concentrates upon the music or until he plays the zither at a moderate tempo and says, “Andante.” If the bard moves, defends, suffers damage, rolls for a saving throw, or performs any other action, concentration is broken.\n\nA zither of speed functions only once per day. Furthermore, for every successive day in a row that its magic is used, there is a 10% cumulative chance that one of its strings breaks, rendering it useless unless it can be repaired."
+        },
+        {
+          "page": 1586,
+          "title": "Table O: Musical Instruments",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "596–600",
+                "Zither of Speed"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Zither of Zombie Control",
+      "key": "zither-of-zombie-control",
+      "type": "miscellaneous",
+      "page": 1334,
+      "endPage": 1334,
+      "sections": [
+        {
+          "page": 1334,
+          "title": "of Zombie Control",
+          "text": "XP Value: 7,000\nGP Value: 25,000\nThe Book of Marvelous Magic\n\nThis musical instrument is shaped like a flat box with strings attached. When strummed and the command word spoken, all zombies within 60 feet hear and obey the user to the best of their abilities. However, if the zombies leave the area of effect, they are released from the enchantment and can no longer be affected by it. This item may be used three times per day."
+        },
+        {
+          "page": 1586,
+          "title": "Table O: Musical Instruments",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "601–605",
+                "Zither of Zombie Control"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Zither of Zombie Protection",
+      "key": "zither-of-zombie-protection",
+      "type": "miscellaneous",
+      "page": 1334,
+      "endPage": 1334,
+      "sections": [
+        {
+          "page": 1334,
+          "title": "of Zombie Protection",
+          "text": "XP Value: 2,000\nGP Value: 10,000\nThe Book of Marvelous Magic\n\nThis item appears and may function as a zither of zombie control, but there is a 50% chance per use that it will malfunction. If so, the zombies are enraged and attack the user with a +4 bonus to all attack rolls; they inflict maximum damage (8) per hit. Furthermore, they are magically protected. If the zombies are turned by a priest, each may make a saving throw vs. spell; if the throw is successful, the turn fails and the priest can no longer affect the creatures. Once the zombies are enraged, they retain the bonuses and protection, regardless of distance from the zither, until the user is slain."
+        },
+        {
+          "page": 1586,
+          "title": "Table O: Musical Instruments",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "606–610",
+                "Zither of Zombie Protection"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Stylus of Scribing",
+      "key": "stylus-of-scribing",
+      "type": "miscellaneous",
+      "page": 1335,
+      "endPage": 1335,
+      "sections": [
+        {
+          "page": 1335,
+          "title": "Stylus of Scribing",
+          "text": "XP Value: 25\nGP Value: 100\nThe Ruins of Undermountain\n\nThis wand of black stone animates itself when commanded, and is able to write three words in Thorass. The activator must utter a command word marked on the wand (typical word: “Kathlas”) while touching the stylus. The next three words spoken by the activator will be graven deeply and clearly on any nonmagical, nonliving surface mentally selected by the caster that is on the same plane.\n\nIf no surface is chosen by the activator, the DM should choose a nearby stone surface at random. If the stylus is moved (physically carried) between words, it can be made to do its work on two or three surfaces rather than one. Upon writing the third word, it vanishes forever. Note that the stylus cannot distinguish between the user’s unintentional speech and desired words—but the activator can, by force of will, alter spellings.\n\nIf the activator does not speak three words before abandoning the stylus, it retains some magical power. If touched by a another being and its command word uttered, it writes that being’s next words, but the stylus won’t write more words than it has words remaining—the second user of this item may only get one word inscribed before the item disappears. If no being speaks the command word, and the original activator never utters another word on the same plane as the stylus, a stylus will hover above the location of its last writing until physically moved elsewhere. The stylus of scribing is often used by adventurers to leave messages for others on dungeon walls."
+        },
+        {
+          "page": 1585,
+          "title": "Table N: Household Items",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "872–873",
+                "Stylus of Scribing"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Sundial of Direction",
+      "key": "sundial-of-direction",
+      "type": "miscellaneous",
+      "page": 1335,
+      "endPage": 1335,
+      "sections": [
+        {
+          "page": 1335,
+          "title": "of Direction",
+          "text": "XP Value: 500\nGP Value: 4,500\nDRAGON Magazine Issue 73\n\nThis looks like a wooden sundial without numerals, about 4 inches in diameter. Close examination will reveal that there are 16 marks rather than 12. When the command word is spoken, the “fin” or “hand” of the dial points due north. It does not work underground."
+        },
+        {
+          "page": 1585,
+          "title": "Table N: Household Items",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "874–875",
+                "of Direction"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Sundial of Timekeeping",
+      "key": "sundial-of-timekeeping",
+      "type": "miscellaneous",
+      "page": 1335,
+      "endPage": 1335,
+      "sections": [
+        {
+          "page": 1335,
+          "title": "of Timekeeping",
+          "text": "XP Value: 800\nGP Value: 4,000\nThe Book of Marvelous Magic\n\nThis large item consists of a stone pedestal and table with an iron finlike attachment atop it, and is similar to an ordinary sundial. However, the fin always casts a shadow on the dial as if it were in bright sunlight. It functions only on the Prime Material Plane but keeps perfect time even on cloudy days or if taken indoors, or underground. It need not be aligned with the position of the sun, as would a normal sundial; it works upside down, sideways, or when rotated. Its magic can be dispelled, though with difficulty (treat as 36th-level magic)."
+        },
+        {
+          "page": 1585,
+          "title": "Table N: Household Items",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "876–877",
+                "of Timekeeping"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Sweatsuit",
+      "key": "sweatsuit",
+      "type": "miscellaneous",
+      "page": 1335,
+      "endPage": 1335,
+      "sections": [
+        {
+          "page": 1335,
+          "title": "Sweatsuit",
+          "text": "XP Value: 5,000\nGP Value: 25,000\nDRAGON Magazine 72\n\nThis magical suit +5, if worn constantly for longer than one day, allows the wearer to cast the equivalent of a stinking cloud spell up to three times a day after that. A nonjock who attacks a jock attired in such a magical sweatsuit can choose to try to tear either the shirt or pants from the jock’s body instead of attempting a normal attack in combat. Once a sweatsuit has been “activated,” burning is the only way to get rid of the stinking cloud property of the suit; not even soap of scrubbing will do any good. The sweatsuit also acts as a cloak of protection."
+        },
+        {
+          "page": 1589,
+          "title": "Table Q: Humorous Items",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "919–938",
+                "Sweatsuit"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Aasimon",
+      "key": "aasimon-sword",
+      "type": "weapons",
+      "page": 1336,
+      "endPage": 1336,
+      "sections": [
+        {
+          "page": 1336,
+          "title": "Aasimon",
+          "text": "XP Value: 3,500\nGP Value: 35,000\nOuter Planes MC Appendix\n\nEach solar fights with a mighty sword that only it can wield. The weapon acts as a sword +5 and has all the properties of a sword of dancing and a vorpal sword. A solar can attack with its sword four times per melee round, and does a base of 2d10 points of damage per hit."
+        },
+        {
+          "page": 1593,
+          "title": "Table S3: Special Magic Weapons",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "586",
+                "Aasimon"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Abhorrence of Shape Changers",
+      "key": "abhorrence-of-shape-changers",
+      "type": "weapons",
+      "page": 1336,
+      "endPage": 1336,
+      "sections": [
+        {
+          "page": 1336,
+          "title": "Abhorrence of Shape Changers",
+          "text": "XP Value: 700\nGP Value: 3,500\nDUNGEON MASTER Guide\n\nThis sword gives an additional +2 bonus against shapechangers and werecreatures—those able to assume the form of another creature (such as a vampire or a druid), or any creature under the influence of a polymorph or shape change spell."
+        },
+        {
+          "page": 1593,
+          "title": "Table S3: Special Magic Weapons",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "587",
+                "of Abhorrence of Shape Changers"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Adjatha, the Drinker",
+      "key": "adjatha-the-drinker",
+      "type": "weapons",
+      "page": 1336,
+      "endPage": 1337,
+      "sections": [
+        {
+          "page": 1336,
+          "title": "Adjatha, the Drinker",
+          "text": "XP Value: 7,000\nGP Value: 35,000\nDRAGON Magazine 74\n\nAdjatha is a sword +2 of fine blue steel, hilted with a steel, single quillon and a plain, spherical, polished knob pommel. Set in the heart of the tang, where the quillons meet, just above the fine chain-wrapped grip, is a large (1-inch-diameter), cabochon-cut black sapphire (worth 6,000 gp). There are no markings or runes on the blade, and it does not shed any radiance.\n\nHowever, when this sword touches any magical item (not including scrolls), Adjatha siphons off magical energy, causing the item to glow, shedding a pale green-white radiance, until the item is drained of dweomer or the sword and the item are separated.\n\nThe Drinker can never permanently drain an artifact, but it can steal the magic of lesser items."
+        },
+        {
+          "page": 1337,
+          "text": "In all cases, the touch of Adjatha causes one power or effect (per round of contact) of the item to be nullified for 1–4 turns after contact. If the item has limited charges or operates but once, sufficient contact with Adjatha can drain it entirely of magic. The blade absorbs the dweomer into itself in a peculiar way, retaining magical energy to protect itself and its bearer.\n\nAdjatha gains 2 hit points per charge drained or round of contact (many lesser items of magic are drained after 13 or so rounds of contact). It has 9 points of Strength, and may add any magically drained points to its own, without (known) limit. Any attack on Adjatha or its bearer must exhaust the phantom hit points before they can harm the physical entities of blade or bearer. When reduced to its original 9 hit points, Adjatha cannot absorb further damage for its bearer, and is itself vulnerable. Anyone grasping the grip of Adjatha receives its hit point protection; there is room for a maximum of two bare human hands to grasp the hilt at one time.\n\nAdjatha, it must be noted, cannot repeatedly drain the vitality of the same item; after two contacts with any single item, the Drinker cannot drain any more from it—but note also that a contact, if uninterrupted, can continue for up to one turn before any bearer must withdraw or risk the onset of feeblemindedness due to a magical backlash (10% chance each round beyond one turn of continuous contact). Drained hit points gained by Adjatha do not cure existing damage to the user, but merely absorb all further attacks until exhausted.\n\nAdjatha cannot drain or negate spells cast at it or its bearer, and confers no special magic resistance except immunity to psionic domination, charm spells, and similar direct mind-control spells. That immunity does not extend to sleep, suggestion, ESP, and the like.\n\nThe Drinker is first known to have existed more than 400 years ago, in the reign of Kurskos Ironhand; it was the sword of that monarch’s herald and chief counselor, Amrok of the Dwarves. Kurskos slew Amrok in a night of revelry after a Shieldmeet, and took Adjatha the Drinker (and the enmity of the dwarves) as his own. Amrok was of almost human stature, and it has often been said Adjatha is of human and not dwarven manufacture, for it is of the full size and heft for a strong, long-armed, human swordsman.\n\nThe stories of its creation are many and colorful—most are doubtless as fanciful as the tale told by Thyri of Amn, who stole Adjatha from the palace vaults in the sack of Aumreayum on the death of Kurskos. Thyri held that Adjatha was given to his grandfather by the gods, and made any of the family who wielded it invulnerable in battle.\n\nThyri was easily, almost contemptuously, slain by the first man who challenged him, a merchant from Calimshan. That merchant, whose name is lost, was slain while in a caravan soon after by a mischievous kenku. In like manner, the Drinker has often changed hands over the years, usually remaining with any one owner for only a short time. Elminster saw Adjatha 40 winters ago at the court of Nesker of Mulmaster, when the sorcerer-king was studying it to increase his own arts. It disappeared before Nesker’s death and came to light briefly in reports of fighting in the Shaar, apparently being wielded by one of the nomad chieftains. The sword was stolen from him, and despite sending agents far afield, he was unable to recover it. The present whereabouts of the blade are unknown."
+        },
+        {
+          "page": 1593,
+          "title": "Table S3: Special Magic Weapons",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "588",
+                "Adjatha the Drinker"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Albruin",
+      "key": "albruin",
+      "type": "weapons",
+      "page": 1337,
+      "endPage": 1339,
+      "sections": [
+        {
+          "page": 1337,
+          "title": "Albruin",
+          "text": "XP Value: 5,000\nGP Value: 25,000\nDRAGON Magazine 74\n\nAlbruin is a sword made from an alloy that combines steel, electrum, and silver, demonstrably as effective as silver against undead and other creatures who suffer particular effects from contact with that metal. It is +1 on attack rolls and +3 on damage. It sheds an eerie blue radiance (up to 10-foot radius) when drawn from its scabbard. It is of chaotic neutral alignment (Intelligence 17, Ego 13), communicates by speech (Common, Elf, Drow, Thieves’ Cant), and can read languages and magical writing.\n\nAlbruin’s bearer can, at will, activate the sword’s power to detect invisible objects in a 10-foot radius, maintaining it by concentration. Albruin can also neutralize poison once every three days, and heal its bearer once every 12 days. These powers are evoked at the will of the bearer, or by the sword if the bearer is unconscious and Albruin deems it advantageous to activate either power by itself. Physical contact between Albruin and the flesh of the bearer is necessary for the powers to work.\n\nAlbruin is believed to be the creation of the long-dead smith Surdee, who was famous in his day for thecraftsmanship of the work that came out of the forges of icebound Glister, where he worked ore fresh from the mines above the city, on the edge of the glacier. The blade itself evades questions about its origins; there are no markings or definite touches of workmanship that identify Albruin as the work of anyone in particular.\n\nAlbruin was held for decades in the royal house of Cormyr, kept as a family treasure, but seldom (due to its alignment) borne by the kings of that land. It was stolen from the palace at Suzail some 90 winters ago by the thief Nyparr (“Nipe”), a"
+        },
+        {
+          "page": 1339,
+          "text": "halfling who was soon arrested at Wheloon by soldiers of Cormyr and slain while attempting to escape. Nipe did not have the blade when he was seized, and did not reveal its whereabouts. It was rumored among the thieves of that place that he had sold it to a “gray trader” (a “fence”) by the name of Blusken Shtult, who had a merchant barge on the Wyvernwater, and that Blusken had sailed from Wheloon up to a port on the northern shore of the Wyvernwater and delivered the blade to a waiting buyer.\n\nThe blade’s whereabouts were uncertain for some 24 winters, until a lady of high birth in Selgaunt, one Shamur, found the blade left behind in her bedchamber by a visitor fleeing the city guard. He never returned, and Shamur sold it when she married. It was bought by an adventurer visiting the city of Selgaunt on matters of trade (gold for mercenaries), and wielded thereafter in several minor skirmishes about the Eastingreach before its owner died in an ambush. His slayer, the adventurer-prince Thaum of Telflamm, used Albruin to help him take the lands of Impiltur forcibly from his father and found his own kingdom. Thaum eventually died by magic (a wizard hired by his father Kuskur, who was unable to regain control of the lost lands), and Albruin was acquired by one of Thaum’s warriors, who fled the dead king’s keep and took the blade back westward into the Dalelands.\n\nThis warrior, one Adjuz by name, perished at the hands of brigands on a northern road, and Albruin disappeared from view—but not before Adjuz had sought out a sage in Shadowdale to learn the blade’s true nature and powers.\n\nAfter the death of Adjuz, the trail of the sword is hidden for some eight winters, but it is known to have been in the hands of the mercenary general Malakar on his visit to Zhentil Keep in the spring of the ninth year following, and was identified again by the sage Murail of Sarbreen when a mercenary warrior sought him out to learn the blade’s properties in that city some six winters beyond that time. From then until now, the whereabouts of Albruin are unknown, but Elminster is careful to remind us that its plain appearance and its ability to control many of its bearers would contribute to its anonymity."
+        },
+        {
+          "page": 1593,
+          "title": "Table S3: Special Magic Weapons",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "589",
+                "Albruin"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Amatsu-Mikaboshi’s Sword",
+      "key": "amatsu-mikaboshis-sword",
+      "type": "weapons",
+      "page": 1339,
+      "endPage": 1339,
+      "sections": [
+        {
+          "page": 1339,
+          "title": "Amatsu-Mikaboshi’s",
+          "text": "XP Value: 3,000\nGP Value: 30,000\nLegends & Lore\n\nAnybody hit by the avatar’s sword blade suffers an additional 1d10 points of poison damage each round until the poison is neutralized."
+        },
+        {
+          "page": 1593,
+          "title": "Table S3: Special Magic Weapons",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "590",
+                "Amatsu-Mikaboshi’s"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Anduvar",
+      "key": "anduvar",
+      "type": "weapons",
+      "page": 1339,
+      "endPage": 1339,
+      "sections": [
+        {
+          "page": 1339,
+          "title": "Anduvar",
+          "text": "XP Value: 700\nGP Value: 3,500\nDRAGON MOUNTAIN® Campaign Set\n\nThis sword +3 is intelligent. To activate the dormant weapon, one needs only to speak its name, which is etched in elven runes along the blade. Its alignment is chaotic good, and it communicates through empathy. Its only power is to detect evil 10′ radius."
+        },
+        {
+          "page": 1593,
+          "title": "Table S3: Special Magic Weapons",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "591",
+                "Anduvar"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Angurvadal",
+      "key": "angurvadal",
+      "type": "weapons",
+      "page": 1339,
+      "endPage": 1339,
+      "sections": [
+        {
+          "page": 1339,
+          "title": "Angurvadal",
+          "text": "XP Value: 4,000\nGP Value: 8,000\nDUNGEONS & DRAGONS Master Set\n\nAngurvadal, also known as the Stream of Anguish, was owned by the hero of “Frithiof’s Saga,” a 13th- Century Scandinavian work. This sword +4 allows the user to cast one water elemental spell (1st through 5th level) per day."
+        },
+        {
+          "page": 1593,
+          "title": "Table S3: Special Magic Weapons",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "592",
+                "Angurvadal"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Annacon",
+      "key": "annacon",
+      "type": "weapons",
+      "page": 1339,
+      "endPage": 1340,
+      "sections": [
+        {
+          "page": 1339,
+          "title": "Annacon",
+          "text": "XP Value: 2,000\nGP Value: 8,000\nDRAGON Magazine 92\n\nFalrik Moondance is a rather eccentric elf. While quite bright and a good-natured sort, he is also rather impulsive. His appearance is youthful, but he gives the impression that he is much older and wiser than he seems at first glance. Fairly suspicious, almost to the point of paranoia, he panics easily. Often he does things that seem quite clever (in a twisted sort of way) but are bound to be misinterpreted by others at the moment he acts. His impulsiveness and shortsightedness do not make his deeds logical in a conventional (that is, lawful) sense, but he is very cunning and has an intuitive grasp of the “smartest thing to do” in most situations.\n\nFalrik does not like being a fugitive, but he likes the idea of being unjustly executed for his rash acts even less. He has certain knowledge about Annacon which might help save him, but he doesn’t think that the local villagers will believe him. He is stubborn as well as cautious and suspicious, so it will prove difficult to get him to believe that a pardon is not a trap.\n\nBasically a peaceable sort, Falrik avoids combat as much as possible. He will not attempt to physically harm anyone who is not attacking him, preferring to harass, confuse, and frustrate them into leaving him alone. The DM should carefully consider what spells he and the sword have available when deciding Falrik’s tactics. Charming characters with the sword, for instance, is one possibility, as is going invisible and hiding if in danger of being discovered.\n\nFalrik Moondance is a lawful good, 3rd-level elf fighter with silvery hair and gold-colored eyes. He stands 5′ 4″ tall and weighs 104 lbs.; he is 263 years old. His statistics are: Str 15, Int 17,"
+        },
+        {
+          "page": 1340,
+          "text": "Wis 7, Dex 17, Con 15, Cha 14, hp 18. He has AC 2 from armor, Dexterity, and magical bonuses, has a +1 to hit and damage in combat, and has a +2 bonus with missiles. Falrik speaks Common, Elf, Orc, Hobgoblin, Gnoll, Halfling, and Pixie. He carries three spells at all times: hold portal, ventriloquism, and invisibility. His current possessions include: Annacon, a bow +1; a chainmail suit; a ring of protection +1; a quiver with 20 arrows (4 of them with silver arrowheads); a pack with his rations, water, spellbook, and tinderbox; and his prize, a wand of illusion with 12 charges.\n\nAnnacon is a sword +2 with charm person ability. It has an Intelligence of 8 and an Ego of 6 (total Will Power: 14), and possesses two primary powers: it can detect lies spoken within 10 feet of the person holding it, and it detects elves within a 10-foot radius. Annacon is of lawful good alignment and as such damages wielders who are not lawful good, causing 1d6 points of damage per round of contact.\n\nUnfortunately, both abilities cause the sword blade to glow with the same blue color, shining as brightly as a light spell, and therein lies the problem—Falrik, knowing from tales told among the elves in the region about the latter ability of the weapon, realized that the sword would glow in his presence because he is an elf. He feared that the people who knew of the sword’s detect lies ability would assume he was always lying. The duration of the sword’s blue glow varies from a mere three seconds (in the case of the detect lie power) to potentially infinite (for as long as an elf remains in detection range).\n\nThe elven legends about Annacon say it was forged by a dwarf weaponsmith and a human wizard ally about three centuries ago. At that time, the elves and dwarves of this region were fighting a war against each other over the damage that dwarven surface mines were doing to local forests and wildlife. The battles were settled long ago, though some slight hostility between the two races still exists."
+        },
+        {
+          "page": 1593,
+          "title": "Table S3: Special Magic Weapons",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "593",
+                "Annacon"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Ansanther",
+      "key": "ansanther",
+      "type": "weapons",
+      "page": 1340,
+      "endPage": 1340,
+      "sections": [
+        {
+          "page": 1340,
+          "title": "Ansanther",
+          "text": "XP Value: 4,000\nGP Value: 20,000\nTreasures of GREYHAWK\n\nAnsanther, a holy avenger, has an alignment of lawful good, an Intelligence of 14, and an Ego of 18. She has the ability to speak common. Her primary abilities allow her to detect evil, and locate objects. Her special purpose is to slay Xenous Zenpor with the special purpose power of disintegration. (Xenous Zenpor is an evil wizard who, years ago, slew Ansanther’s last adventuring group, and she lost her wielder.)\n\nAnsanther wants an owner of “most pure of heart” to carry and wield her. She will use her new powers to the best of her ability when wielded by a lawful good individual. She will make her presence and desires known to the first person who picks up the sword."
+        },
+        {
+          "page": 1593,
+          "title": "Table S3: Special Magic Weapons",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "594",
+                "Ansanther"
               ]
             ]
           }

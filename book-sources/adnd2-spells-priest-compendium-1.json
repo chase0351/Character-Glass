@@ -569,6 +569,927 @@
       "book": "Priest’s Spell Compendium, Volume One",
       "edition": "2e",
       "printing": "1999"
+    },
+    "published-spell:adnd2-spells-priest-compendium-1:priest-4-abjure-shukenja": {
+      "sections": [
+        {
+          "page": 11,
+          "text": "Abjure — Shukenja"
+        },
+        {
+          "page": 11,
+          "text": "The oriental (shukenja) version of this spell is the same, except that it is reversible.\n\nThe spell’s reverse, implore, can summon a specific creature, of the same alignment as the shukenja, from another plane. Success is the same as for abjure, and the exact and proper names of the creature must be known. The implore does not restrain a summoned creature, and neither version affects entities of deity or demigod power\n\nThe material components include the holy symbol of the shukenja, holy water, and any substance the creature craves or respects."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume One",
+      "edition": "2e",
+      "printing": "1999"
+    },
+    "published-spell:adnd2-spells-priest-compendium-1:priest-3-accelerate-healing": {
+      "sections": [
+        {
+          "page": 11,
+          "text": "Accelerate Healing\n(Alteration)"
+        },
+        {
+          "page": 11,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Time"
+              ],
+              [
+                "Level:",
+                "3"
+              ],
+              [
+                "Range:",
+                "Touch"
+              ],
+              [
+                "Components:",
+                "V, S"
+              ],
+              [
+                "Casting Time:",
+                "1 turn"
+              ],
+              [
+                "Duration:",
+                "1–4 days"
+              ],
+              [
+                "Area of Effect:",
+                "Creature touched"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 12,
+          "text": "This spell enables the affected creature to experience natural healing at twice the normal rate for 1–4 days. In other words, an individual affected by accelerate healing regains 2 hit points per day of normal rest or 6 hit points per day spent resting in bed. The spell has no effect on potions of healing or other magical forms of healing.\n\nNotes: Uncommon spell; a specialty for priests of Time (ToM)."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume One",
+      "edition": "2e",
+      "printing": "1999"
+    },
+    "published-spell:adnd2-spells-priest-compendium-1:priest-4-acid-rain": {
+      "sections": [
+        {
+          "page": 12,
+          "text": "Acid Rain\n(Conjuration)"
+        },
+        {
+          "page": 12,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Elemental Water"
+              ],
+              [
+                "Level:",
+                "4"
+              ],
+              [
+                "Range:",
+                "120 yds."
+              ],
+              [
+                "Components:",
+                "V, S"
+              ],
+              [
+                "Casting Time:",
+                "3 rds."
+              ],
+              [
+                "Duration:",
+                "1 rd./level"
+              ],
+              [
+                "Area of Effect:",
+                "20-ft. × 20-ft. cube"
+              ],
+              [
+                "Saving Throw:",
+                "Special"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 12,
+          "text": "This terrible conjuration creates a toxic shower that covers all within its area of effect. The droplets are a corrosive acid that eats through metal, cloth, and flesh. Creatures caught beneath the rain take 2d6 points of damage. It is easy enough to move out of the cube, but those who cannot continue to take 1d6 points of damage for each round spent in the rain. Anyone who fails to make a successful saving throw vs. spell must make item saving throws vs. acid for exposed equipment as well.\n\nNotes: Common for Elemental Water priests from the DARK SUN setting."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume One",
+      "edition": "2e",
+      "printing": "1999"
+    },
+    "published-spell:adnd2-spells-priest-compendium-1:priest-2-acorn-barrage-elf": {
+      "sections": [
+        {
+          "page": 12,
+          "text": "Acorn Barrage — Elf\n(Enchantment)"
+        },
+        {
+          "page": 12,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Plant"
+              ],
+              [
+                "Level:",
+                "2"
+              ],
+              [
+                "Range:",
+                "10 yds."
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Casting Time:",
+                "5"
+              ],
+              [
+                "Duration:",
+                "1 rd."
+              ],
+              [
+                "Area of Effect:",
+                "1 acorn/level"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 12,
+          "text": "By means of this spell, the priest can cause a barrage of acorns to launch from his or her hand, from the ground, or from an oak tree within 10 yards. The acorns, up to one acorn per level of the caster, fly up to 40 yards in the round of casting. The priest can direct them in any combination against any living or nonliving targets in sight.\n\nEach acorn requires a successful attack roll to hit its target. Each attack is made as if the priest was hurling the acorns with a sling. Each acorn that hits a creature inflicts 1d2 points of damage. Although they are magically propelled, the acorns are nonmagical missiles and range modifiers apply (10/20/40). Dexterity modifiers apply only if the acorns are hurled from the hand. The spell is ineffective underwater.\n\nThe material components of this spell are the priest’s holy symbol and as many acorns as needed.\n\nNotes: Granted by the elven deity Rillifane Rallathil."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume One",
+      "edition": "2e",
+      "printing": "1999"
+    },
+    "published-spell:adnd2-spells-priest-compendium-1:priest-4-adamantite-mace": {
+      "sections": [
+        {
+          "page": 12,
+          "text": "Adamantite Mace\n(Alteration)"
+        },
+        {
+          "page": 12,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Elemental Earth"
+              ],
+              [
+                "Level:",
+                "4"
+              ],
+              [
+                "Range:",
+                "Touch"
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Casting Time:",
+                "7"
+              ],
+              [
+                "Duration:",
+                "1 rd./level"
+              ],
+              [
+                "Area of Effect:",
+                "The caster’s weapon"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 12,
+          "text": "By means of this spell, the priest transmutes his own cudgel, mace, or staff into an enchanted weapon of adamantite. The adamantite mace gains a +2 bonus to attack and damage rolls and can strike creatures hit by +4 weapons or less. As an incarnation of elemental earth, the mace inflicts up to twice the damage (roll damage dice twice) against creatures of elemental air and magical avians, such as griffons, perytons, pegasi, and winged baatezu or tanar’ri. The adamantite mace retains its special properties for one round per level of the caster.\n\nThe material component is a special powder made from a diamond worth 100 gp, sprinkled over the weapon.\n\nNotes: Uncommon spell for druids and specialty priests of Elemental Earth. (PO:SM)"
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume One",
+      "edition": "2e",
+      "printing": "1999"
+    },
+    "published-spell:adnd2-spells-priest-compendium-1:priest-5-adaptation": {
+      "sections": [
+        {
+          "page": 13,
+          "text": "Adaptation\n(Alteration)"
+        },
+        {
+          "page": 13,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Protection"
+              ],
+              [
+                "Level:",
+                "5"
+              ],
+              [
+                "Range:",
+                "Touch"
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Casting Time:",
+                "8"
+              ],
+              [
+                "Duration:",
+                "24 hrs."
+              ],
+              [
+                "Area of Effect:",
+                "Creature touched"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 13,
+          "text": "This spell allows the recipient to ignore gases affecting respiration, to breathe underwater, or even to exist in airless space for the duration of the spell (much like the magical item, necklace of adaptation). The priest can divide the base duration between multiple beings, to a minimum of one half hour each.\n\nThe material component is holy water.\n\nNotes: Very rare spell for clerics. (Updated from POLYHEDRON Newszine.)"
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume One",
+      "edition": "2e",
+      "printing": "1999"
+    },
+    "published-spell:adnd2-spells-priest-compendium-1:priest-4-addition": {
+      "sections": [
+        {
+          "page": 13,
+          "text": "Addition\n(Alteration)"
+        },
+        {
+          "page": 13,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Numbers"
+              ],
+              [
+                "Level:",
+                "4"
+              ],
+              [
+                "Range:",
+                "30 yds."
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Casting Time:",
+                "1 rd."
+              ],
+              [
+                "Duration:",
+                "Special"
+              ],
+              [
+                "Area of Effect:",
+                "Special"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 13,
+          "text": "The Sphere of Numbers holds that the structure of reality, the equation of the moment, can be analyzed and modified by someone with sufficient knowledge and power. The addition spell allows a priest to add a new mathematical term to the equation of the moment. This effectively allows a new object or even a living creature to be brought into existence temporarily.\n\nThe effect of this spell varies depending on the level of the caster. A caster of 10th level or less can create a single, inanimate object weighing up to 10 pounds. The caster’s control is rudimentary, the object cannot be complex. The object must be described in a single word or short phrase (for example, a water pitcher or a block of stone). The caster has no control over elements such as shape or color; thus, the water pitcher might be short, squat, and blue, or tall, slender, and red. Objects created with this spell cannot be of any greater mechanical complexity or technological level than a crossbow. If the priest tries to create an object that breaks this prohibition, the spell fails and nothing is created. Thus, if the priest tried to create a pistol, assuming he had heard the word somewhere, the spell would fail.\n\nObjects cannot contain any information in an abstract form such as writing or diagrams. If the priest tries to create an object that breaks this prohibition, there are two possible results: the spell may fail, or the object may be created without the information. Thus, if the priest were to attempt to create a spellbook, the result would be either a book similar to a spellbook with blank pages or nothing at all.\n\nThe object appears at whatever location the caster wills, as long as it is within spell range. The object cannot appear in the same space occupied by another object or creature, or within a hollow object (for example, the priest cannot create an object blocking the trachea of an enemy).\n\nThe created object exists for 1 turn per level of the caster. During this time, it obeys all the laws of physics as if it were a real object. The object cannot be disbelieved and spells such as true seeing cannot distinguish it from a naturally occurring object."
+        },
+        {
+          "page": 14,
+          "text": "Priests of 11th to 15th level can create a single inanimate object of up to 20 pounds in mass or two identical objects, each of up to five pounds in mass. The object(s) so created exists for two hours (12 turns) per level of the caster.\n\nPriests of 16th to 19th level can create a single inanimate object of up to 50 pounds in mass or up to 10 identical objects, each of up to five pounds in mass. The object(s) is permanent unless destroyed. Since these objects are not magical constructs, but real additions to the equation of the moment, dispel magic has no effect on them. Alternatively, the caster can create a single normal (nonmonstrous) living creature of up to 20 pounds in weight. The creature, once created, behaves as a normal member of its species; the caster has no control over its actions. This creature remains in existence for 5 rounds per level of the caster.\n\nPriests of 20th level and above can create a single inanimate object of up to 100 pounds in mass or up to 10 identical objects, each of up to 10 pounds in mass. The object(s) are permanent. Alternatively, the caster can create a single normal (nonmonstrous) living creature of up to 100 pounds in weight and up to 2 Hit Dice. The creature, once created, behaves as a normal member of its species; the caster has no control over its actions. This creature remains in existence for 2 turns per level of the caster.\n\nThe material component is a small table of numerological formulae inscribed on an ivory plaque, plus a length of silken cord. During the casting, the priest ties the cord into a complex knot. As the magical energy is discharged, the cord vanishes in a flash of light. The plaque is not consumed in the casting.\n\nNotes: Common spell for priests with major access to the sphere of Numbers (ToM)."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume One",
+      "edition": "2e",
+      "printing": "1999"
+    },
+    "published-spell:adnd2-spells-priest-compendium-1:priest-4-advanced-sunshine": {
+      "sections": [
+        {
+          "page": 14,
+          "text": "Advanced Sunshine\n(Alteration)"
+        },
+        {
+          "page": 14,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Sun"
+              ],
+              [
+                "Level:",
+                "4"
+              ],
+              [
+                "Range:",
+                "5 yds./level"
+              ],
+              [
+                "Components:",
+                "V, M"
+              ],
+              [
+                "Casting Time:",
+                "7"
+              ],
+              [
+                "Duration:",
+                "Special"
+              ],
+              [
+                "Area of Effect:",
+                "15 ft./level"
+              ],
+              [
+                "Saving Throw:",
+                "Special"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 14,
+          "text": "This spell is a multi-use incantation that can be cast in one of three forms. The spell borrows the sunshine from the day it is cast (or the next day if cast at night) to render these effects. This spell is unpopular among farmers and herders, who see it as a miscarriage of divine intervention.\n\nLight: This form of the spell borrows sunshine to create a light spell lasting one turn per level of the caster. It shortens the day’s sunshine by one minute per level of the caster.\n\nFireball: A piece of the sun’s energy can be converted into a fireball as though cast by a mage of the casting priest’s level. This lowers the temperature within a 90-mile radius by 1 degree Fahrenheit for a tenday each time it is cast. This aspect of the spell cannot be cast at night or during cloudy days.\n\nIllumination: This version of advanced sunshine can be used to borrow sunlight from later in the day (or the next day if at night) to cast continual light at double the range and effect for the caster’s level. This shortens the day’s sunshine by one hour.\n\nNotes: Granted by the sun god Amaunator of the FORGOTTEN REALMS setting."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume One",
+      "edition": "2e",
+      "printing": "1999"
+    },
+    "published-spell:adnd2-spells-priest-compendium-1:priest-5-advice": {
+      "sections": [
+        {
+          "page": 14,
+          "text": "Advice\n(Enchantment/Charm)"
+        },
+        {
+          "page": 14,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Charm"
+              ],
+              [
+                "Level:",
+                "5"
+              ],
+              [
+                "Range:",
+                "1"
+              ],
+              [
+                "Components:",
+                "V"
+              ],
+              [
+                "Casting Time:",
+                "5"
+              ],
+              [
+                "Duration:",
+                "Instantaneous"
+              ],
+              [
+                "Area of Effect:",
+                "1 creature"
+              ],
+              [
+                "Saving Throw:",
+                "Neg."
+              ]
+            ]
+          }
+        },
+        {
+          "page": 14,
+          "text": "This spell allows the shukenja to give profound and thoughtful advice to any creature of at least low intelligence The two must also share a common language. When cast, the creature is allowed a saving throw vs. spell to avoid the effect. If this is failed, the shukenja can give the creature instructions in the form of advice. These can be instructions to do anything, including acts obviously foolish or destructive. The advised creature then does its best to obey the instructions. However, if the advice would place the creature in great peril or cause its death, the creature is allowed a second saving throw vs. spell with a +4 bonus just before committing the act. Should, for example, the shukenja give advice to go to a nearby cliff and jump off (and the creature cannot fly), the second saving throw would be allowed just before, the creature took the fatal step."
+        },
+        {
+          "page": 15,
+          "text": "The spell does not in any way conceal the identity of the one who gave the advice, and bad advice can often cause trouble for the shukenja, should those who follow it survive.\n\nNotes: Common for oriental priests; otherwise, very rare."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume One",
+      "edition": "2e",
+      "printing": "1999"
+    },
+    "published-spell:adnd2-spells-priest-compendium-1:priest-6-aerial-servant": {
+      "sections": [
+        {
+          "page": 15,
+          "text": "Aerial Servant\n(Conjuration/Summoning)"
+        },
+        {
+          "page": 15,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Summoning"
+              ],
+              [
+                "Level:",
+                "6"
+              ],
+              [
+                "Range:",
+                "10 yds."
+              ],
+              [
+                "Components:",
+                "V, S"
+              ],
+              [
+                "Casting Time:",
+                "9"
+              ],
+              [
+                "Duration:",
+                "1 day/level"
+              ],
+              [
+                "Area of Effect:",
+                "Special"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 15,
+          "text": "This spell summons an invisible aerial servant to find and bring back an object or creature described to it by the priest. Unlike an elemental, an aerial servant cannot be commanded to fight for the caster. When it is summoned, the priest must have cast a protection from evil spell, be within a protective circle, or have a special item used to control the aerial servant. Otherwise, it attempts to slay its summoner and return from whence it came.\n\nThe object or creature to be brought must be such as to allow the aerial servant to physically bring it to the priest (an aerial servant can carry at least 1,000 pounds). If prevented, for any reason, from completing the assigned duty, the aerial servant returns to its own plane whenever the spell lapses, its duty is fulfilled, it is dispelled, the priest releases it, or the priest is slain. The spell lasts for a maximum of one day for each level of experience of the priest who cast it.\n\nIf the creature to be fetched cannot detect invisible objects, the aerial servant attacks, automatically gaining surprise. If the creature involved can detect invisible objects, it still suffers a −2 penalty to all surprise rolls caused by the aerial servant. Each round of combat, the aerial servant must roll to attack. When a hit is scored, the aerial servant has grabbed the item or creature it was sent for. A creature with a Strength rating is allowed an evasion roll, equal to twice its bend bars chance, to escape the hold. If the creature in question does not have a Strength rating, roll 1d8 for each Hit Die the aerial servant and the creature grabbed have. The higher total is the stronger. Once seized, the creature cannot free itself by Strength or Dexterity and is flown to the priest forthwith.\n\nNotes: Common spell for clerics (PHB)."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume One",
+      "edition": "2e",
+      "printing": "1999"
+    },
+    "published-spell:adnd2-spells-priest-compendium-1:priest-6-age-creature": {
+      "sections": [
+        {
+          "page": 15,
+          "text": "Age Creature\n(Alteration)\nReversible"
+        },
+        {
+          "page": 15,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Time"
+              ],
+              [
+                "Level:",
+                "6"
+              ],
+              [
+                "Range:",
+                "Touch"
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Casting Time:",
+                "1 rd."
+              ],
+              [
+                "Duration:",
+                "Instantaneous"
+              ],
+              [
+                "Area of Effect:",
+                "Creature touched"
+              ],
+              [
+                "Saving Throw:",
+                "Neg."
+              ]
+            ]
+          }
+        },
+        {
+          "page": 15,
+          "text": "This spell ages the affected creature one year per level of the caster. Unwilling creatures are allowed a saving throw vs. spell to negate the effect. Those affected must make a successful system shock roll to survive the aging.\n\nA creature cannot be aged beyond its natural life span. If the priest’s level indicates that a creature would be aged beyond this point, the creature is aged to one year short of its maximum age. The spell cannot cause a creature to die of old age.\n\nHumans and humanoids affected by the spell experience changes in appearance associated with increased age, such as gray hair and wrinkles. More significantly, they suffer losses in Strength, Dexterity, and Constitution when they reach certain age levels. These are summarized in Table 12: Aging Effects in the Player’s Handbook\n\nNonmagical monsters can be affected. The DM determines a monster’s current age and natural life span based on its description in the MONSTROUS COMPENDIUM or based on his own judgment. To determine the effects of aging on a monster, assume the following: A monster is middle-aged when it reaches half its natural life span; a monster reaches old age at two-thirds of its natural life span; a monster reaches venerable age in the last one-sixth of its years. A monster suffers the penalties that follow when it reaches these age levels. The penalties are cumulative and permanent (unless the affected monster becomes younger)."
+        },
+        {
+          "page": 15,
+          "table": {
+            "headers": [
+              "Age",
+              "Penalty"
+            ],
+            "rows": [
+              [
+                "Middle Age",
+                "−1 to all saving throws"
+              ],
+              [
+                "Old Age",
+                "−1 to all saving throws"
+              ],
+              [
+                "",
+                "−1 to all attack rolls"
+              ],
+              [
+                "Venerable",
+                "−1 to all saving throws"
+              ],
+              [
+                "",
+                "−1 to all attack rolls"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 16,
+          "text": "The material component is a pinch of powdered emerald.\n\nThe reverse of this spell, restore youth, permanently restores age that has been lost as a result of magic in which aging is the primary effect, such as an age creature spell, staff of withering, and attacks by ghosts. It does not reverse incidental aging effects, such as those inflicted by casting a wish or receiving a haste spell. Restore youth reduces the creature’s age by one year per level of the caster. The creature must make a successful system shock roll to survive the change. Creatures that become younger regain the lost ability scores described above. A creature cannot become younger than its actual age as a result of this spell.\n\nThe material component is a pinch of powdered ruby.\n\nNotes: Common for to priests with major access to the sphere of Time (ToM)."
+        },
+        {
+          "page": 33,
+          "title": "Table 12: Aging Effects",
+          "source": {
+            "book": "Player’s Handbook",
+            "edition": "2e",
+            "printing": "1995 revised text, 2013 Premium"
+          },
+          "table": {
+            "headers": [
+              "Race",
+              "Middle Age* (½ Base Max.)",
+              "Old Age** (⅔ Base Max.)",
+              "Venerable*** (Base Max.)"
+            ],
+            "rows": [
+              [
+                "Dwarf",
+                "125 years",
+                "167 years",
+                "250 years"
+              ],
+              [
+                "Elf",
+                "175 years",
+                "233 years",
+                "350 years"
+              ],
+              [
+                "Gnome",
+                "100 years",
+                "133 years",
+                "200 years"
+              ],
+              [
+                "Half-elf",
+                "62 years",
+                "83 years",
+                "125 years"
+              ],
+              [
+                "Halfling",
+                "50 years",
+                "67 years",
+                "100 years"
+              ],
+              [
+                "Human",
+                "45 years",
+                "60 years",
+                "90 years"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 33,
+          "source": {
+            "book": "Player’s Handbook",
+            "edition": "2e",
+            "printing": "1995 revised text, 2013 Premium"
+          },
+          "text": "* −1 Str/Con; +1 Int/Wis\n** −2 Str/Dex, −1 Con; +1 Wis\n*** −1 Str/Dex/Con; +1 Int/Wis"
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume One",
+      "edition": "2e",
+      "printing": "1999"
+    },
+    "published-spell:adnd2-spells-priest-compendium-1:priest-7-age-dragon": {
+      "sections": [
+        {
+          "page": 16,
+          "text": "Age Dragon\n(Alteration)"
+        },
+        {
+          "page": 16,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Time"
+              ],
+              [
+                "Level:",
+                "7"
+              ],
+              [
+                "Range:",
+                "30 yds."
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Casting Time:",
+                "1 rd."
+              ],
+              [
+                "Duration:",
+                "1 rd./level"
+              ],
+              [
+                "Area of Effect:",
+                "1 dragon"
+              ],
+              [
+                "Saving Throw:",
+                "Neg."
+              ]
+            ]
+          }
+        },
+        {
+          "page": 16,
+          "text": "This spell allows the caster to cause any dragon to temporarily gain or lose one age level per five levels of the caster. For instance, a 14th-level caster could cause a dragon to gain or lose two age levels; a mature adult dragon could be temporarily transformed into a young adult dragon or into a very old dragon. A dragon’s age cannot be reduced below hatchling or increased beyond great wyrm.\n\nUnwilling dragons are allowed a saving throw vs. spell with a −4 penalty to avoid the effect.\n\nA dragon affected by age dragon temporarily acquires the armor class, hit points, spell abilities, combat modifiers, size, and other attributes of his new age level. The dragon retains its memories and personality. At the end of the spell’s duration, the dragon returns to its normal age level.\n\nDamage suffered at the modified age remains when the dragon resumes its normal age. A dragon losing more hit points at the modified age than it has at its actual age dies when the spell expires. For example, a young adult bronze dragon with 110 hit points is aged to a mature adult with 120 hit points. The dragon suffers 115 hit points in combat. Unless the dragon is healed of 6 points of damage before the spell expires, the dragon dies when the spell ends. A dragon is killed while under the effect of age dragon is dead at the end of the spell’s duration.\n\nThe material component is a handful of dirt taken from a dragon’s footprint.\n\nNotes: Common for to priests with major access to the sphere of Time (ToM)."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume One",
+      "edition": "2e",
+      "printing": "1999"
+    },
+    "published-spell:adnd2-spells-priest-compendium-1:priest-5-age-object": {
+      "sections": [
+        {
+          "page": 16,
+          "text": "Age Object\n(Alteration)\nReversible"
+        },
+        {
+          "page": 16,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Time"
+              ],
+              [
+                "Level:",
+                "5"
+              ],
+              [
+                "Range:",
+                "10 yds."
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Casting Time:",
+                "1 rd."
+              ],
+              [
+                "Duration:",
+                "Instantaneous"
+              ],
+              [
+                "Area of Effect:",
+                "1 cu. ft./level"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 16,
+          "text": "With this spell, the caster can cause an amount of nonliving, nonmagical matter to age dramatically. Matter can be aged up to 20 years per level of the caster. The following table gives typical results of 100 years of aging for various objects, arranged in order of descending severity:"
+        },
+        {
+          "page": 16,
+          "table": {
+            "headers": [
+              "Object",
+              "Result of Aging"
+            ],
+            "rows": [
+              [
+                "Diamond",
+                "None"
+              ],
+              [
+                "Silver",
+                "Becomes tarnished"
+              ],
+              [
+                "Masonry",
+                "Cracks and weakens"
+              ],
+              [
+                "Iron",
+                "Rusts and corrodes"
+              ],
+              [
+                "Parchment",
+                "Cracks, turns brittle"
+              ],
+              [
+                "Wood",
+                "Rots, crumbles, turns to sawdust"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 16,
+          "text": "The caster controls the extent of the aging; thus, he could age a book so its pages become yellowed and brittle but stop short of causing the book to crumble to dust. As a guideline, each additional 100 years of aging causes an increasingly severe reaction. Thus, after 200 years, parchment might become little more than powder, while iron might begin to flake away at a touch.\n\nMany items (especially gems) show little reaction to age. The DM must adjudicate all effects.\n\nThe material components are a flask of seawater and a piece of coal.\n\nThe reverse of this spell, youthful object, re-"
+        },
+        {
+          "page": 17,
+          "text": "turns an object ravaged by the effects of time to its original condition; thus, rusty iron becomes strong and shiny, crumbled masonry becomes firm, and rotten wood becomes solid. The age of matter can be reduced by 20 years per level of the caster.\n\nThe material components for youthful object are a piece of eggshell and a hair from the head of a human or humanoid infant.\n\nNotes: Common for to priests with major access to the sphere of Time (ToM)."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume One",
+      "edition": "2e",
+      "printing": "1999"
+    },
+    "published-spell:adnd2-spells-priest-compendium-1:priest-4-age-plant": {
+      "sections": [
+        {
+          "page": 17,
+          "text": "Age Plant\n(Alteration)"
+        },
+        {
+          "page": 17,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Time"
+              ],
+              [
+                "Level:",
+                "4"
+              ],
+              [
+                "Range:",
+                "30 yds."
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Casting Time:",
+                "1 rd."
+              ],
+              [
+                "Duration:",
+                "Instantaneous"
+              ],
+              [
+                "Area of Effect:",
+                "1 plant, seed, or tree/level"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 17,
+          "text": "This spell enables the caster to affect the aging of any plant, seed, or tree. The process can operate either forward or backward, causing flowers to blossom, seeds to sprout and grow, and trees to bear fruit; or fruit to turn to blossoms, trees to become saplings, and new shoots to turn to seeds.\n\nThe change in age, either forward or backward, is chosen by the priest at the time of casting. The changes associated with normal or reversed growth occur instantaneously. Plants can be altered in age up to 10 years per level of the caster. The caster can stop the aging at any point within the limits imposed by his level: He could cause a tree to grow from a sapling until it withers and dies from old age or he could stop the tree’s growth at a stage at which it would shelter his home.\n\nThe spell does not alter the appearance or characteristics of a plant except those that result from normal aging (or regression). Age plant has no effect on magically generated plants or plant-based monsters.\n\nThe material components are the priest’s holy symbol and the petal from an apple blossom.\n\nNotes: Common for to priests with major access to the sphere of Time (ToM)."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume One",
+      "edition": "2e",
+      "printing": "1999"
+    },
+    "published-spell:adnd2-spells-priest-compendium-1:priest-2-aid": {
+      "sections": [
+        {
+          "page": 17,
+          "text": "Aid\n(Necromancy, Conjuration)"
+        },
+        {
+          "page": 17,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Combat, Necromantic"
+              ],
+              [
+                "Level:",
+                "2"
+              ],
+              [
+                "Range:",
+                "Touch"
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Casting Time:",
+                "5"
+              ],
+              [
+                "Duration:",
+                "1 rd. + 1 rd./level"
+              ],
+              [
+                "Area of Effect:",
+                "Creature touched"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 17,
+          "text": "The recipient of this spell gains the benefit of a bless spell (+1 to attack rolls and saving throws) and a special bonus of 1d8 additional hit points for the duration of the spell. The aid spell enables the recipient to actually have more bit points than his full normal total. The bonus hit points are lost first when the recipient takes damage; they cannot be regained by curative magic. Example: A 1st-level fighter has 8 hit points, suffers 2 points of damage (8 − 2 = 6), and then receives an aid spell that gives 5 additional hit points. The fighter now has 11 hit points, 5 of which are temporary. If he is then hit for 7 points of damage, 2 normal hit points and all 5 temporary hit points are lost. He then receives a cure light wounds spell that heals 4 points of damage, restoring him to his original 8 hit points.\n\nNote that the operation of the spell is unaffected by permanent hit point losses due to energy drain, Hit Die losses, the loss of a familiar, or the operation of certain artifacts; the temporary hit point gain is figured from the new, lower total.\n\nThe material components of this spell are a tiny strip of white cloth with a sticky substance (such as tree sap) on the ends, plus the priest’s holy symbol.\n\nNotes: Common for clerics (PHB)."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume One",
+      "edition": "2e",
+      "printing": "1999"
     }
   }
 }

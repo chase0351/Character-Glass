@@ -1,5 +1,7 @@
 """Printed rules referenced by catalog descriptions and treasure tables."""
 
+from magic_encyclopedia_entries import INDEX_REFERENCES
+
 CORE = "odnd-spells-men-and-magic"
 GREYHAWK = "odnd-spells-greyhawk"
 ELDRITCH = "odnd-spells-eldritch-wizardry"
@@ -143,25 +145,31 @@ def reference_id(entry_id):
         target = SPELL_REFERENCES.get(book, {}).get(key)
         if target:
             return "published-spell:" + ":".join(target)
-    return ITEM_REFERENCES.get(entry_id)
+    return ITEM_REFERENCES.get(entry_id) or INDEX_REFERENCES.get(entry_id)
 
 
 def with_references(entry_id, result, read_entry):
     """Append exact supporting rules with their own source citations."""
+    indexed_entry = INDEX_REFERENCES.get(entry_id)
     seen = {entry_id}
     related = []
     while (entry_id := reference_id(entry_id)) and entry_id not in seen:
         seen.add(entry_id)
         entry = read_entry(entry_id)
         citation = {key: entry[key] for key in ("book", "edition", "printing")}
+        if entry_id == indexed_entry and entry.get("incomplete"):
+            result = {**result, "incomplete": True}
+            if entry.get("sourceNote"):
+                result["sourceNote"] = entry["sourceNote"]
         for section in entry["sections"]:
             if section not in result["sections"] and (
-                section.get("text") or (
+                entry_id == indexed_entry or section.get("text") or (
                     entry_id.startswith("published-spell:")
                     and not (section.get("title") or "").startswith(("Spells Table", "Monster Level Table"))
                 )
             ):
-                related.append({**section, "source": citation})
+                source = section.get("source", citation) if entry_id == indexed_entry else citation
+                related.append({**section, "source": source})
     if related:
         return {**result, "sections": [*result["sections"], *related]}
     return result

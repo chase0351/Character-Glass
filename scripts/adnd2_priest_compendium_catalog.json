@@ -592,6 +592,972 @@
       "text": "Smoldering: The subject constantly emits smoke from his skin and hair. This can cause some visual impairment, reducing attack rolls by 2 points and causing errors in distance judgment for spell casting. Furthermore, anyone suffering from this curse has no chance of going undetected unless he is standing downwind in a gale.\n\nSneezing: Sneezing fits occur when a particular event happens or the subject is under stress, causing a 25% chance of spell failure during casting.\n\nSpike Growth: Once cursed, the subject sprouts spikes all over his body. While the spikes are no danger to the accursed, they can cause serious damage to clothing and to others (1d4 points of damage per spike).\n\nStumbling: This affects Dexterity with regard to movement. Any walking or running requires a successful Dexterity check at a −2 penalty to avoid tripping over one’s own feet. This is in addition to a general penalty of −2 to the effective Dexterity score.\n\nTruth: This is the opposite of pathological lying.\n\nUncontrollable Laughter: Many people find being laughed at insulting. This can have serious repercussions when the accursed laughs at the wrong persons in the wrong places.\n\nUnintentional Insulting: The cursed individual has no control over his tongue when around others. It usually only takes a few curse-inspired insults to cause major problems.\n\nVulgarity: Insults can be forthcoming with this curse but unlike the unintentional insulting curse, profanity is uttered in some form with every breath.\n\nWart Growth: The cursed person becomes covered from head to toes with warts. This reduces Charisma by 4 points.\n\nWeariness: The accursed individual is always tired. This causes a −2 penalty to attack rolls. Furthermore, this curse reduces Constitution by 2 points. This makes wearing armor or equally heavy objects for long periods of time nearly impossible.\n\nWeight Gain: The subject immediately begins to gain weight at a rate of 5 pounds per day. The curse ultimately adds 100 pounds to the subject’s original weight. Of course, clothing and armor no longer fit.\n\nWeight Loss: The exact opposite of weight gain. However, the subject’s weight is not reduced below 1% of the original weight.\n\nWhistling: This curse appears at random times. When it does it has a 25% chance not only of interrupting the subject’s spellcasting, but also of interrupting the spellcasting of those in the immediate vicinity. It also makes hiding difficult."
      }
     ]
+   },
+   {
+    "key": "priest-4-abjure-shukenja",
+    "name": "Abjure — Shukenja",
+    "type": "Priest",
+    "level": 4,
+    "page": 11,
+    "endPage": 11,
+    "proofreadSections": [
+     {
+      "page": 11,
+      "text": "Abjure — Shukenja"
+     },
+     {
+      "page": 11,
+      "text": "The oriental (shukenja) version of this spell is the same, except that it is reversible.\n\nThe spell’s reverse, implore, can summon a specific creature, of the same alignment as the shukenja, from another plane. Success is the same as for abjure, and the exact and proper names of the creature must be known. The implore does not restrain a summoned creature, and neither version affects entities of deity or demigod power\n\nThe material components include the holy symbol of the shukenja, holy water, and any substance the creature craves or respects."
+     }
+    ]
+   },
+   {
+    "key": "priest-3-accelerate-healing",
+    "name": "Accelerate Healing",
+    "type": "Priest",
+    "level": 3,
+    "page": 11,
+    "endPage": 12,
+    "proofreadSections": [
+     {
+      "page": 11,
+      "text": "Accelerate Healing\n(Alteration)"
+     },
+     {
+      "page": 11,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Time"
+        ],
+        [
+         "Level:",
+         "3"
+        ],
+        [
+         "Range:",
+         "Touch"
+        ],
+        [
+         "Components:",
+         "V, S"
+        ],
+        [
+         "Casting Time:",
+         "1 turn"
+        ],
+        [
+         "Duration:",
+         "1–4 days"
+        ],
+        [
+         "Area of Effect:",
+         "Creature touched"
+        ],
+        [
+         "Saving Throw:",
+         "None"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 12,
+      "text": "This spell enables the affected creature to experience natural healing at twice the normal rate for 1–4 days. In other words, an individual affected by accelerate healing regains 2 hit points per day of normal rest or 6 hit points per day spent resting in bed. The spell has no effect on potions of healing or other magical forms of healing.\n\nNotes: Uncommon spell; a specialty for priests of Time (ToM)."
+     }
+    ]
+   },
+   {
+    "key": "priest-4-acid-rain",
+    "name": "Acid Rain",
+    "type": "Priest",
+    "level": 4,
+    "page": 12,
+    "endPage": 12,
+    "proofreadSections": [
+     {
+      "page": 12,
+      "text": "Acid Rain\n(Conjuration)"
+     },
+     {
+      "page": 12,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Elemental Water"
+        ],
+        [
+         "Level:",
+         "4"
+        ],
+        [
+         "Range:",
+         "120 yds."
+        ],
+        [
+         "Components:",
+         "V, S"
+        ],
+        [
+         "Casting Time:",
+         "3 rds."
+        ],
+        [
+         "Duration:",
+         "1 rd./level"
+        ],
+        [
+         "Area of Effect:",
+         "20-ft. × 20-ft. cube"
+        ],
+        [
+         "Saving Throw:",
+         "Special"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 12,
+      "text": "This terrible conjuration creates a toxic shower that covers all within its area of effect. The droplets are a corrosive acid that eats through metal, cloth, and flesh. Creatures caught beneath the rain take 2d6 points of damage. It is easy enough to move out of the cube, but those who cannot continue to take 1d6 points of damage for each round spent in the rain. Anyone who fails to make a successful saving throw vs. spell must make item saving throws vs. acid for exposed equipment as well.\n\nNotes: Common for Elemental Water priests from the DARK SUN setting."
+     }
+    ]
+   },
+   {
+    "key": "priest-2-acorn-barrage-elf",
+    "name": "Acorn Barrage — Elf",
+    "type": "Priest",
+    "level": 2,
+    "page": 12,
+    "endPage": 12,
+    "proofreadSections": [
+     {
+      "page": 12,
+      "text": "Acorn Barrage — Elf\n(Enchantment)"
+     },
+     {
+      "page": 12,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Plant"
+        ],
+        [
+         "Level:",
+         "2"
+        ],
+        [
+         "Range:",
+         "10 yds."
+        ],
+        [
+         "Components:",
+         "V, S, M"
+        ],
+        [
+         "Casting Time:",
+         "5"
+        ],
+        [
+         "Duration:",
+         "1 rd."
+        ],
+        [
+         "Area of Effect:",
+         "1 acorn/level"
+        ],
+        [
+         "Saving Throw:",
+         "None"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 12,
+      "text": "By means of this spell, the priest can cause a barrage of acorns to launch from his or her hand, from the ground, or from an oak tree within 10 yards. The acorns, up to one acorn per level of the caster, fly up to 40 yards in the round of casting. The priest can direct them in any combination against any living or nonliving targets in sight.\n\nEach acorn requires a successful attack roll to hit its target. Each attack is made as if the priest was hurling the acorns with a sling. Each acorn that hits a creature inflicts 1d2 points of damage. Although they are magically propelled, the acorns are nonmagical missiles and range modifiers apply (10/20/40). Dexterity modifiers apply only if the acorns are hurled from the hand. The spell is ineffective underwater.\n\nThe material components of this spell are the priest’s holy symbol and as many acorns as needed.\n\nNotes: Granted by the elven deity Rillifane Rallathil."
+     }
+    ]
+   },
+   {
+    "key": "priest-4-adamantite-mace",
+    "name": "Adamantite Mace",
+    "type": "Priest",
+    "level": 4,
+    "page": 12,
+    "endPage": 12,
+    "proofreadSections": [
+     {
+      "page": 12,
+      "text": "Adamantite Mace\n(Alteration)"
+     },
+     {
+      "page": 12,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Elemental Earth"
+        ],
+        [
+         "Level:",
+         "4"
+        ],
+        [
+         "Range:",
+         "Touch"
+        ],
+        [
+         "Components:",
+         "V, S, M"
+        ],
+        [
+         "Casting Time:",
+         "7"
+        ],
+        [
+         "Duration:",
+         "1 rd./level"
+        ],
+        [
+         "Area of Effect:",
+         "The caster’s weapon"
+        ],
+        [
+         "Saving Throw:",
+         "None"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 12,
+      "text": "By means of this spell, the priest transmutes his own cudgel, mace, or staff into an enchanted weapon of adamantite. The adamantite mace gains a +2 bonus to attack and damage rolls and can strike creatures hit by +4 weapons or less. As an incarnation of elemental earth, the mace inflicts up to twice the damage (roll damage dice twice) against creatures of elemental air and magical avians, such as griffons, perytons, pegasi, and winged baatezu or tanar’ri. The adamantite mace retains its special properties for one round per level of the caster.\n\nThe material component is a special powder made from a diamond worth 100 gp, sprinkled over the weapon.\n\nNotes: Uncommon spell for druids and specialty priests of Elemental Earth. (PO:SM)"
+     }
+    ]
+   },
+   {
+    "key": "priest-5-adaptation",
+    "name": "Adaptation",
+    "type": "Priest",
+    "level": 5,
+    "page": 13,
+    "endPage": 13,
+    "proofreadSections": [
+     {
+      "page": 13,
+      "text": "Adaptation\n(Alteration)"
+     },
+     {
+      "page": 13,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Protection"
+        ],
+        [
+         "Level:",
+         "5"
+        ],
+        [
+         "Range:",
+         "Touch"
+        ],
+        [
+         "Components:",
+         "V, S, M"
+        ],
+        [
+         "Casting Time:",
+         "8"
+        ],
+        [
+         "Duration:",
+         "24 hrs."
+        ],
+        [
+         "Area of Effect:",
+         "Creature touched"
+        ],
+        [
+         "Saving Throw:",
+         "None"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 13,
+      "text": "This spell allows the recipient to ignore gases affecting respiration, to breathe underwater, or even to exist in airless space for the duration of the spell (much like the magical item, necklace of adaptation). The priest can divide the base duration between multiple beings, to a minimum of one half hour each.\n\nThe material component is holy water.\n\nNotes: Very rare spell for clerics. (Updated from POLYHEDRON Newszine.)"
+     }
+    ]
+   },
+   {
+    "key": "priest-4-addition",
+    "name": "Addition",
+    "type": "Priest",
+    "level": 4,
+    "page": 13,
+    "endPage": 14,
+    "proofreadSections": [
+     {
+      "page": 13,
+      "text": "Addition\n(Alteration)"
+     },
+     {
+      "page": 13,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Numbers"
+        ],
+        [
+         "Level:",
+         "4"
+        ],
+        [
+         "Range:",
+         "30 yds."
+        ],
+        [
+         "Components:",
+         "V, S, M"
+        ],
+        [
+         "Casting Time:",
+         "1 rd."
+        ],
+        [
+         "Duration:",
+         "Special"
+        ],
+        [
+         "Area of Effect:",
+         "Special"
+        ],
+        [
+         "Saving Throw:",
+         "None"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 13,
+      "text": "The Sphere of Numbers holds that the structure of reality, the equation of the moment, can be analyzed and modified by someone with sufficient knowledge and power. The addition spell allows a priest to add a new mathematical term to the equation of the moment. This effectively allows a new object or even a living creature to be brought into existence temporarily.\n\nThe effect of this spell varies depending on the level of the caster. A caster of 10th level or less can create a single, inanimate object weighing up to 10 pounds. The caster’s control is rudimentary, the object cannot be complex. The object must be described in a single word or short phrase (for example, a water pitcher or a block of stone). The caster has no control over elements such as shape or color; thus, the water pitcher might be short, squat, and blue, or tall, slender, and red. Objects created with this spell cannot be of any greater mechanical complexity or technological level than a crossbow. If the priest tries to create an object that breaks this prohibition, the spell fails and nothing is created. Thus, if the priest tried to create a pistol, assuming he had heard the word somewhere, the spell would fail.\n\nObjects cannot contain any information in an abstract form such as writing or diagrams. If the priest tries to create an object that breaks this prohibition, there are two possible results: the spell may fail, or the object may be created without the information. Thus, if the priest were to attempt to create a spellbook, the result would be either a book similar to a spellbook with blank pages or nothing at all.\n\nThe object appears at whatever location the caster wills, as long as it is within spell range. The object cannot appear in the same space occupied by another object or creature, or within a hollow object (for example, the priest cannot create an object blocking the trachea of an enemy).\n\nThe created object exists for 1 turn per level of the caster. During this time, it obeys all the laws of physics as if it were a real object. The object cannot be disbelieved and spells such as true seeing cannot distinguish it from a naturally occurring object."
+     },
+     {
+      "page": 14,
+      "text": "Priests of 11th to 15th level can create a single inanimate object of up to 20 pounds in mass or two identical objects, each of up to five pounds in mass. The object(s) so created exists for two hours (12 turns) per level of the caster.\n\nPriests of 16th to 19th level can create a single inanimate object of up to 50 pounds in mass or up to 10 identical objects, each of up to five pounds in mass. The object(s) is permanent unless destroyed. Since these objects are not magical constructs, but real additions to the equation of the moment, dispel magic has no effect on them. Alternatively, the caster can create a single normal (nonmonstrous) living creature of up to 20 pounds in weight. The creature, once created, behaves as a normal member of its species; the caster has no control over its actions. This creature remains in existence for 5 rounds per level of the caster.\n\nPriests of 20th level and above can create a single inanimate object of up to 100 pounds in mass or up to 10 identical objects, each of up to 10 pounds in mass. The object(s) are permanent. Alternatively, the caster can create a single normal (nonmonstrous) living creature of up to 100 pounds in weight and up to 2 Hit Dice. The creature, once created, behaves as a normal member of its species; the caster has no control over its actions. This creature remains in existence for 2 turns per level of the caster.\n\nThe material component is a small table of numerological formulae inscribed on an ivory plaque, plus a length of silken cord. During the casting, the priest ties the cord into a complex knot. As the magical energy is discharged, the cord vanishes in a flash of light. The plaque is not consumed in the casting.\n\nNotes: Common spell for priests with major access to the sphere of Numbers (ToM)."
+     }
+    ]
+   },
+   {
+    "key": "priest-4-advanced-sunshine",
+    "name": "Advanced Sunshine",
+    "type": "Priest",
+    "level": 4,
+    "page": 14,
+    "endPage": 14,
+    "proofreadSections": [
+     {
+      "page": 14,
+      "text": "Advanced Sunshine\n(Alteration)"
+     },
+     {
+      "page": 14,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Sun"
+        ],
+        [
+         "Level:",
+         "4"
+        ],
+        [
+         "Range:",
+         "5 yds./level"
+        ],
+        [
+         "Components:",
+         "V, M"
+        ],
+        [
+         "Casting Time:",
+         "7"
+        ],
+        [
+         "Duration:",
+         "Special"
+        ],
+        [
+         "Area of Effect:",
+         "15 ft./level"
+        ],
+        [
+         "Saving Throw:",
+         "Special"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 14,
+      "text": "This spell is a multi-use incantation that can be cast in one of three forms. The spell borrows the sunshine from the day it is cast (or the next day if cast at night) to render these effects. This spell is unpopular among farmers and herders, who see it as a miscarriage of divine intervention.\n\nLight: This form of the spell borrows sunshine to create a light spell lasting one turn per level of the caster. It shortens the day’s sunshine by one minute per level of the caster.\n\nFireball: A piece of the sun’s energy can be converted into a fireball as though cast by a mage of the casting priest’s level. This lowers the temperature within a 90-mile radius by 1 degree Fahrenheit for a tenday each time it is cast. This aspect of the spell cannot be cast at night or during cloudy days.\n\nIllumination: This version of advanced sunshine can be used to borrow sunlight from later in the day (or the next day if at night) to cast continual light at double the range and effect for the caster’s level. This shortens the day’s sunshine by one hour.\n\nNotes: Granted by the sun god Amaunator of the FORGOTTEN REALMS setting."
+     }
+    ]
+   },
+   {
+    "key": "priest-5-advice",
+    "name": "Advice",
+    "type": "Priest",
+    "level": 5,
+    "page": 14,
+    "endPage": 15,
+    "proofreadSections": [
+     {
+      "page": 14,
+      "text": "Advice\n(Enchantment/Charm)"
+     },
+     {
+      "page": 14,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Charm"
+        ],
+        [
+         "Level:",
+         "5"
+        ],
+        [
+         "Range:",
+         "1"
+        ],
+        [
+         "Components:",
+         "V"
+        ],
+        [
+         "Casting Time:",
+         "5"
+        ],
+        [
+         "Duration:",
+         "Instantaneous"
+        ],
+        [
+         "Area of Effect:",
+         "1 creature"
+        ],
+        [
+         "Saving Throw:",
+         "Neg."
+        ]
+       ]
+      }
+     },
+     {
+      "page": 14,
+      "text": "This spell allows the shukenja to give profound and thoughtful advice to any creature of at least low intelligence The two must also share a common language. When cast, the creature is allowed a saving throw vs. spell to avoid the effect. If this is failed, the shukenja can give the creature instructions in the form of advice. These can be instructions to do anything, including acts obviously foolish or destructive. The advised creature then does its best to obey the instructions. However, if the advice would place the creature in great peril or cause its death, the creature is allowed a second saving throw vs. spell with a +4 bonus just before committing the act. Should, for example, the shukenja give advice to go to a nearby cliff and jump off (and the creature cannot fly), the second saving throw would be allowed just before, the creature took the fatal step."
+     },
+     {
+      "page": 15,
+      "text": "The spell does not in any way conceal the identity of the one who gave the advice, and bad advice can often cause trouble for the shukenja, should those who follow it survive.\n\nNotes: Common for oriental priests; otherwise, very rare."
+     }
+    ]
+   },
+   {
+    "key": "priest-6-aerial-servant",
+    "name": "Aerial Servant",
+    "type": "Priest",
+    "level": 6,
+    "page": 15,
+    "endPage": 15,
+    "proofreadSections": [
+     {
+      "page": 15,
+      "text": "Aerial Servant\n(Conjuration/Summoning)"
+     },
+     {
+      "page": 15,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Summoning"
+        ],
+        [
+         "Level:",
+         "6"
+        ],
+        [
+         "Range:",
+         "10 yds."
+        ],
+        [
+         "Components:",
+         "V, S"
+        ],
+        [
+         "Casting Time:",
+         "9"
+        ],
+        [
+         "Duration:",
+         "1 day/level"
+        ],
+        [
+         "Area of Effect:",
+         "Special"
+        ],
+        [
+         "Saving Throw:",
+         "None"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 15,
+      "text": "This spell summons an invisible aerial servant to find and bring back an object or creature described to it by the priest. Unlike an elemental, an aerial servant cannot be commanded to fight for the caster. When it is summoned, the priest must have cast a protection from evil spell, be within a protective circle, or have a special item used to control the aerial servant. Otherwise, it attempts to slay its summoner and return from whence it came.\n\nThe object or creature to be brought must be such as to allow the aerial servant to physically bring it to the priest (an aerial servant can carry at least 1,000 pounds). If prevented, for any reason, from completing the assigned duty, the aerial servant returns to its own plane whenever the spell lapses, its duty is fulfilled, it is dispelled, the priest releases it, or the priest is slain. The spell lasts for a maximum of one day for each level of experience of the priest who cast it.\n\nIf the creature to be fetched cannot detect invisible objects, the aerial servant attacks, automatically gaining surprise. If the creature involved can detect invisible objects, it still suffers a −2 penalty to all surprise rolls caused by the aerial servant. Each round of combat, the aerial servant must roll to attack. When a hit is scored, the aerial servant has grabbed the item or creature it was sent for. A creature with a Strength rating is allowed an evasion roll, equal to twice its bend bars chance, to escape the hold. If the creature in question does not have a Strength rating, roll 1d8 for each Hit Die the aerial servant and the creature grabbed have. The higher total is the stronger. Once seized, the creature cannot free itself by Strength or Dexterity and is flown to the priest forthwith.\n\nNotes: Common spell for clerics (PHB)."
+     }
+    ]
+   },
+   {
+    "key": "priest-6-age-creature",
+    "name": "Age Creature",
+    "type": "Priest",
+    "level": 6,
+    "page": 15,
+    "endPage": 16,
+    "proofreadSections": [
+     {
+      "page": 15,
+      "text": "Age Creature\n(Alteration)\nReversible"
+     },
+     {
+      "page": 15,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Time"
+        ],
+        [
+         "Level:",
+         "6"
+        ],
+        [
+         "Range:",
+         "Touch"
+        ],
+        [
+         "Components:",
+         "V, S, M"
+        ],
+        [
+         "Casting Time:",
+         "1 rd."
+        ],
+        [
+         "Duration:",
+         "Instantaneous"
+        ],
+        [
+         "Area of Effect:",
+         "Creature touched"
+        ],
+        [
+         "Saving Throw:",
+         "Neg."
+        ]
+       ]
+      }
+     },
+     {
+      "page": 15,
+      "text": "This spell ages the affected creature one year per level of the caster. Unwilling creatures are allowed a saving throw vs. spell to negate the effect. Those affected must make a successful system shock roll to survive the aging.\n\nA creature cannot be aged beyond its natural life span. If the priest’s level indicates that a creature would be aged beyond this point, the creature is aged to one year short of its maximum age. The spell cannot cause a creature to die of old age.\n\nHumans and humanoids affected by the spell experience changes in appearance associated with increased age, such as gray hair and wrinkles. More significantly, they suffer losses in Strength, Dexterity, and Constitution when they reach certain age levels. These are summarized in Table 12: Aging Effects in the Player’s Handbook\n\nNonmagical monsters can be affected. The DM determines a monster’s current age and natural life span based on its description in the MONSTROUS COMPENDIUM or based on his own judgment. To determine the effects of aging on a monster, assume the following: A monster is middle-aged when it reaches half its natural life span; a monster reaches old age at two-thirds of its natural life span; a monster reaches venerable age in the last one-sixth of its years. A monster suffers the penalties that follow when it reaches these age levels. The penalties are cumulative and permanent (unless the affected monster becomes younger)."
+     },
+     {
+      "page": 15,
+      "table": {
+       "headers": [
+        "Age",
+        "Penalty"
+       ],
+       "rows": [
+        [
+         "Middle Age",
+         "−1 to all saving throws"
+        ],
+        [
+         "Old Age",
+         "−1 to all saving throws"
+        ],
+        [
+         "",
+         "−1 to all attack rolls"
+        ],
+        [
+         "Venerable",
+         "−1 to all saving throws"
+        ],
+        [
+         "",
+         "−1 to all attack rolls"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 16,
+      "text": "The material component is a pinch of powdered emerald.\n\nThe reverse of this spell, restore youth, permanently restores age that has been lost as a result of magic in which aging is the primary effect, such as an age creature spell, staff of withering, and attacks by ghosts. It does not reverse incidental aging effects, such as those inflicted by casting a wish or receiving a haste spell. Restore youth reduces the creature’s age by one year per level of the caster. The creature must make a successful system shock roll to survive the change. Creatures that become younger regain the lost ability scores described above. A creature cannot become younger than its actual age as a result of this spell.\n\nThe material component is a pinch of powdered ruby.\n\nNotes: Common for to priests with major access to the sphere of Time (ToM)."
+     },
+     {
+      "page": 33,
+      "title": "Table 12: Aging Effects",
+      "source": {
+       "book": "Player’s Handbook",
+       "edition": "2e",
+       "printing": "1995 revised text, 2013 Premium"
+      },
+      "table": {
+       "headers": [
+        "Race",
+        "Middle Age* (½ Base Max.)",
+        "Old Age** (⅔ Base Max.)",
+        "Venerable*** (Base Max.)"
+       ],
+       "rows": [
+        [
+         "Dwarf",
+         "125 years",
+         "167 years",
+         "250 years"
+        ],
+        [
+         "Elf",
+         "175 years",
+         "233 years",
+         "350 years"
+        ],
+        [
+         "Gnome",
+         "100 years",
+         "133 years",
+         "200 years"
+        ],
+        [
+         "Half-elf",
+         "62 years",
+         "83 years",
+         "125 years"
+        ],
+        [
+         "Halfling",
+         "50 years",
+         "67 years",
+         "100 years"
+        ],
+        [
+         "Human",
+         "45 years",
+         "60 years",
+         "90 years"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 33,
+      "source": {
+       "book": "Player’s Handbook",
+       "edition": "2e",
+       "printing": "1995 revised text, 2013 Premium"
+      },
+      "text": "* −1 Str/Con; +1 Int/Wis\n** −2 Str/Dex, −1 Con; +1 Wis\n*** −1 Str/Dex/Con; +1 Int/Wis"
+     }
+    ]
+   },
+   {
+    "key": "priest-7-age-dragon",
+    "name": "Age Dragon",
+    "type": "Priest",
+    "level": 7,
+    "page": 16,
+    "endPage": 16,
+    "proofreadSections": [
+     {
+      "page": 16,
+      "text": "Age Dragon\n(Alteration)"
+     },
+     {
+      "page": 16,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Time"
+        ],
+        [
+         "Level:",
+         "7"
+        ],
+        [
+         "Range:",
+         "30 yds."
+        ],
+        [
+         "Components:",
+         "V, S, M"
+        ],
+        [
+         "Casting Time:",
+         "1 rd."
+        ],
+        [
+         "Duration:",
+         "1 rd./level"
+        ],
+        [
+         "Area of Effect:",
+         "1 dragon"
+        ],
+        [
+         "Saving Throw:",
+         "Neg."
+        ]
+       ]
+      }
+     },
+     {
+      "page": 16,
+      "text": "This spell allows the caster to cause any dragon to temporarily gain or lose one age level per five levels of the caster. For instance, a 14th-level caster could cause a dragon to gain or lose two age levels; a mature adult dragon could be temporarily transformed into a young adult dragon or into a very old dragon. A dragon’s age cannot be reduced below hatchling or increased beyond great wyrm.\n\nUnwilling dragons are allowed a saving throw vs. spell with a −4 penalty to avoid the effect.\n\nA dragon affected by age dragon temporarily acquires the armor class, hit points, spell abilities, combat modifiers, size, and other attributes of his new age level. The dragon retains its memories and personality. At the end of the spell’s duration, the dragon returns to its normal age level.\n\nDamage suffered at the modified age remains when the dragon resumes its normal age. A dragon losing more hit points at the modified age than it has at its actual age dies when the spell expires. For example, a young adult bronze dragon with 110 hit points is aged to a mature adult with 120 hit points. The dragon suffers 115 hit points in combat. Unless the dragon is healed of 6 points of damage before the spell expires, the dragon dies when the spell ends. A dragon is killed while under the effect of age dragon is dead at the end of the spell’s duration.\n\nThe material component is a handful of dirt taken from a dragon’s footprint.\n\nNotes: Common for to priests with major access to the sphere of Time (ToM)."
+     }
+    ]
+   },
+   {
+    "key": "priest-5-age-object",
+    "name": "Age Object",
+    "type": "Priest",
+    "level": 5,
+    "page": 16,
+    "endPage": 17,
+    "proofreadSections": [
+     {
+      "page": 16,
+      "text": "Age Object\n(Alteration)\nReversible"
+     },
+     {
+      "page": 16,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Time"
+        ],
+        [
+         "Level:",
+         "5"
+        ],
+        [
+         "Range:",
+         "10 yds."
+        ],
+        [
+         "Components:",
+         "V, S, M"
+        ],
+        [
+         "Casting Time:",
+         "1 rd."
+        ],
+        [
+         "Duration:",
+         "Instantaneous"
+        ],
+        [
+         "Area of Effect:",
+         "1 cu. ft./level"
+        ],
+        [
+         "Saving Throw:",
+         "None"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 16,
+      "text": "With this spell, the caster can cause an amount of nonliving, nonmagical matter to age dramatically. Matter can be aged up to 20 years per level of the caster. The following table gives typical results of 100 years of aging for various objects, arranged in order of descending severity:"
+     },
+     {
+      "page": 16,
+      "table": {
+       "headers": [
+        "Object",
+        "Result of Aging"
+       ],
+       "rows": [
+        [
+         "Diamond",
+         "None"
+        ],
+        [
+         "Silver",
+         "Becomes tarnished"
+        ],
+        [
+         "Masonry",
+         "Cracks and weakens"
+        ],
+        [
+         "Iron",
+         "Rusts and corrodes"
+        ],
+        [
+         "Parchment",
+         "Cracks, turns brittle"
+        ],
+        [
+         "Wood",
+         "Rots, crumbles, turns to sawdust"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 16,
+      "text": "The caster controls the extent of the aging; thus, he could age a book so its pages become yellowed and brittle but stop short of causing the book to crumble to dust. As a guideline, each additional 100 years of aging causes an increasingly severe reaction. Thus, after 200 years, parchment might become little more than powder, while iron might begin to flake away at a touch.\n\nMany items (especially gems) show little reaction to age. The DM must adjudicate all effects.\n\nThe material components are a flask of seawater and a piece of coal.\n\nThe reverse of this spell, youthful object, re-"
+     },
+     {
+      "page": 17,
+      "text": "turns an object ravaged by the effects of time to its original condition; thus, rusty iron becomes strong and shiny, crumbled masonry becomes firm, and rotten wood becomes solid. The age of matter can be reduced by 20 years per level of the caster.\n\nThe material components for youthful object are a piece of eggshell and a hair from the head of a human or humanoid infant.\n\nNotes: Common for to priests with major access to the sphere of Time (ToM)."
+     }
+    ]
+   },
+   {
+    "key": "priest-4-age-plant",
+    "name": "Age Plant",
+    "type": "Priest",
+    "level": 4,
+    "page": 17,
+    "endPage": 17,
+    "proofreadSections": [
+     {
+      "page": 17,
+      "text": "Age Plant\n(Alteration)"
+     },
+     {
+      "page": 17,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Time"
+        ],
+        [
+         "Level:",
+         "4"
+        ],
+        [
+         "Range:",
+         "30 yds."
+        ],
+        [
+         "Components:",
+         "V, S, M"
+        ],
+        [
+         "Casting Time:",
+         "1 rd."
+        ],
+        [
+         "Duration:",
+         "Instantaneous"
+        ],
+        [
+         "Area of Effect:",
+         "1 plant, seed, or tree/level"
+        ],
+        [
+         "Saving Throw:",
+         "None"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 17,
+      "text": "This spell enables the caster to affect the aging of any plant, seed, or tree. The process can operate either forward or backward, causing flowers to blossom, seeds to sprout and grow, and trees to bear fruit; or fruit to turn to blossoms, trees to become saplings, and new shoots to turn to seeds.\n\nThe change in age, either forward or backward, is chosen by the priest at the time of casting. The changes associated with normal or reversed growth occur instantaneously. Plants can be altered in age up to 10 years per level of the caster. The caster can stop the aging at any point within the limits imposed by his level: He could cause a tree to grow from a sapling until it withers and dies from old age or he could stop the tree’s growth at a stage at which it would shelter his home.\n\nThe spell does not alter the appearance or characteristics of a plant except those that result from normal aging (or regression). Age plant has no effect on magically generated plants or plant-based monsters.\n\nThe material components are the priest’s holy symbol and the petal from an apple blossom.\n\nNotes: Common for to priests with major access to the sphere of Time (ToM)."
+     }
+    ]
+   },
+   {
+    "key": "priest-2-aid",
+    "name": "Aid",
+    "type": "Priest",
+    "level": 2,
+    "page": 17,
+    "endPage": 17,
+    "proofreadSections": [
+     {
+      "page": 17,
+      "text": "Aid\n(Necromancy, Conjuration)"
+     },
+     {
+      "page": 17,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Combat, Necromantic"
+        ],
+        [
+         "Level:",
+         "2"
+        ],
+        [
+         "Range:",
+         "Touch"
+        ],
+        [
+         "Components:",
+         "V, S, M"
+        ],
+        [
+         "Casting Time:",
+         "5"
+        ],
+        [
+         "Duration:",
+         "1 rd. + 1 rd./level"
+        ],
+        [
+         "Area of Effect:",
+         "Creature touched"
+        ],
+        [
+         "Saving Throw:",
+         "None"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 17,
+      "text": "The recipient of this spell gains the benefit of a bless spell (+1 to attack rolls and saving throws) and a special bonus of 1d8 additional hit points for the duration of the spell. The aid spell enables the recipient to actually have more bit points than his full normal total. The bonus hit points are lost first when the recipient takes damage; they cannot be regained by curative magic. Example: A 1st-level fighter has 8 hit points, suffers 2 points of damage (8 − 2 = 6), and then receives an aid spell that gives 5 additional hit points. The fighter now has 11 hit points, 5 of which are temporary. If he is then hit for 7 points of damage, 2 normal hit points and all 5 temporary hit points are lost. He then receives a cure light wounds spell that heals 4 points of damage, restoring him to his original 8 hit points.\n\nNote that the operation of the spell is unaffected by permanent hit point losses due to energy drain, Hit Die losses, the loss of a familiar, or the operation of certain artifacts; the temporary hit point gain is figured from the new, lower total.\n\nThe material components of this spell are a tiny strip of white cloth with a sticky substance (such as tree sap) on the ends, plus the priest’s holy symbol.\n\nNotes: Common for clerics (PHB)."
+     }
+    ]
    }
   ]
  },
@@ -1004,6 +1970,562 @@
       "text": "This spell creates a wall of energy from the Negative Energy Plane that is actually a portal to that fell place. A gate of doom appears as a shimmering curtain of lightless black. Any mortal creature who touches a gate of doom suffers 2d6 points of damage and permanently loses one level of experience or Hit Dice per round of contact. Those foolish enough to pass through this curtain are instantly transported to the Negative Energy Plane, almost certainly causing their deaths, as this spell creates no portal on that side by which to return.\n\nThe spellcaster can cast this spell in any loosely rectangular configuration that does not exceed the area of effect. Once cast, the location of the gate of doom is fixed and cannot be moved by the priest or anyone else until the effect fades. This spell cannot be cast on any living creature. Attempting to do so causes the gate of doom to appear nearby in a random location.\n\nThe spell negative plane protection provides complete immunity to this spell while it is in effect, including preventing an individual from passing into the Negative Energy Plane. All undead creatures except mummies (or any other type of undead tied to the Positive Energy Plane) ignore this spell’s effects as well.\n\nLevel-draining undead, energy drain spells, and enervations and similar effects and abilities cast or used within 100 yards of a gate of doom always operate at twice their maximum effect.\n\nThe material components of this spell are a small stick of black charcoal, a solid black gemstone of at least 50 gp value, and the priest’s holy symbol.\n\nNotes: Granted by the demipower Jergal, Scribe of the Doomed, of the FORGOTTEN REALMS setting."
      }
     ]
+   },
+   {
+    "key": "priest-4-ghost-knight",
+    "name": "Ghost Knight",
+    "type": "Priest",
+    "level": 4,
+    "page": 299,
+    "endPage": 300,
+    "proofreadSections": [
+     {
+      "page": 299,
+      "text": "Ghost Knight\n(Conjuration/Summoning, Illusion/Phantasm)"
+     },
+     {
+      "page": 299,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Summoning"
+        ],
+        [
+         "Level:",
+         "4"
+        ],
+        [
+         "Range:",
+         "30 yds."
+        ],
+        [
+         "Components:",
+         "V, S, M"
+        ],
+        [
+         "Casting Time:",
+         "7"
+        ],
+        [
+         "Duration:",
+         "2 rds./level"
+        ],
+        [
+         "Area of Effect:",
+         "Special"
+        ],
+        [
+         "Saving Throw:",
+         "None"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 299,
+      "text": "This spell brings into being the silent, floating apparition of a fully armored human. The features of this knight are completely concealed by its closed helm. Its body armor is an ornate coat-of-plates. A ghost knight can’t speak or unleash magic, but it can move about and gesture as its caster wills it, and it can carry a single nonliving item (such as a sword, a scroll, a rope, or the like). The carried"
+     },
+     {
+      "page": 300,
+      "text": "item can bear an enchantment and can be something harmful that can be dropped on foes from above or activated from afar by the caster or another being.\n\nA ghost knight always walks about (at MV 12), but it can walk on empty air at any visible altitude or in the ground or in walls so that only a part of it appears above or outside the surface. A carried item can’t pass into or through such things, and is left behind if the caster directs the knight to enter or pass through solid objects.\n\nThe caster must be able to see the ghost knight in order to direct it at least once during each round of its existence or it simply stops until visual contact is reacquired. A ghost knight has no corporeal existence. It carries things by means of magical force. It cannot snatch things, stop someone from taking what it is carrying, or be struck or harmed in any way. Contact with a dispel magic spell and certain magical barriers, instantly destroys a ghost knight, causing it to wink out.)\n\nA ghost knight can launch apparent attacks (with illusory weapons). These cause a momentary chilling sensation in any living creatures struck by the knight—such attacks inflict no damage. The ghost knight can carry a real weapon just as it might any other object, but can wield it in battle only by dropping it from above (attempts to do this use the caster’s THAC0 with a −3 penalty).\n\nThe priest casting this spell can elect to make more than one ghost knight appear. One for each level of the caster above 5th can be created, to a maximum of 20 knights. Each ghost knight can carry one item, and their movement can be coordinated: one knight can pass its item to another (who is empty-handed), and separate items can be held so as to work together (shields overlapping to form a wall, for example).\n\nA ghost knight can counterfeit the gestures of spellcasting or aim a real magical item, but it cannot cast spells, pass on magical effects by its touch, or otherwise interact with unleashed magic.\n\nThe material component is a piece of metal armor of any size. This can be fragmentary, rusted, or damaged, but must have been worn into a battle in which at least one being died.\n\nNotes: Granted by the god Kelemvor, Judge of the Damned, of the FORGOTTEN REALMS setting."
+     }
+    ]
+   },
+   {
+    "key": "priest-2-ghost-pipes",
+    "name": "Ghost Pipes",
+    "type": "Priest",
+    "level": 2,
+    "page": 300,
+    "endPage": 301,
+    "proofreadSections": [
+     {
+      "page": 300,
+      "text": "Ghost Pipes\n(Alteration, Illusion/Phantasm)"
+     },
+     {
+      "page": 300,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Charm"
+        ],
+        [
+         "Level:",
+         "2"
+        ],
+        [
+         "Range:",
+         "Touch"
+        ],
+        [
+         "Components:",
+         "V, S"
+        ],
+        [
+         "Casting Time:",
+         "1 rd."
+        ],
+        [
+         "Duration:",
+         "Permanent"
+        ],
+        [
+         "Area of Effect:",
+         "10-ft./level radius"
+        ],
+        [
+         "Saving Throw:",
+         "None"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 300,
+      "text": "When this spell is cast, the caster can cause any one nonmagical musical instrument to play itself. The instrument must be whole and in playing condition. It need not be an instrument that the caster can play, but he or she must be able to softly whistle or hum the desired tune. This tune can be no more than one minute long.\n\nUpon releasing the instrument, it glows as if limned with faerie fire and levitates at the level it was released. The various parts of the instrument (keys, valves, strings, and so on) move under the control of the magic. Upon reaching the end of the song, the instrument repeats the tune over and over until stopped.\n\nThe ghost pipes stop playing when any living creature touches the instrument. The radiance fades and the instrument slowly settles to the ground.\n\nNotes: Granted by Finder Wyvernspur of the FORGOTTEN REALMS setting. (Some sources list this as a 3rd-level spell—it is 2nd level.)"
+     },
+     {
+      "page": 301,
+      "text": "Realmslore\n\nThis spell is the priest version of the ghost pipes spell from the Libram of Lathintel. That spell was originally created by Vangerdahast of Suzail, currently royal magician to King Azoun IV. It was made available through the Council of Mages. Royal scuttlebutt claims firmly that the august and puissant Vangerdahast is deeply embarrassed by this early attempt at spell research and would have banned it completely except that His Majesty enjoys the spell as a novelty. The throne room is often filled with an orchestra of levitating, glowing instruments.\n\nFinder Wyvernspur learned the spell some time ago and taught it to his bardic followers because of its occasional usefulness and to gently needle Vangerdahast. He has granted this parallel version to his priesthood."
+     }
+    ]
+   },
+   {
+    "key": "priest-4-giant-insect",
+    "name": "Giant Insect",
+    "type": "Priest",
+    "level": 4,
+    "page": 301,
+    "endPage": 301,
+    "proofreadSections": [
+     {
+      "page": 301,
+      "text": "Giant Insect\n(Alteration)\nReversible"
+     },
+     {
+      "page": 301,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Animal"
+        ],
+        [
+         "Level:",
+         "4"
+        ],
+        [
+         "Range:",
+         "20 yds."
+        ],
+        [
+         "Components:",
+         "V, S, M"
+        ],
+        [
+         "Casting Time:",
+         "7"
+        ],
+        [
+         "Duration:",
+         "2 rds./level"
+        ],
+        [
+         "Area of Effect:",
+         "1 to 6 insects"
+        ],
+        [
+         "Saving Throw:",
+         "None"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 301,
+      "text": "By means of this spell, the priest can turn one or more normal-sized insects into larger forms resembling the giant insects described in the MONSTROUS MANUAL™ tome. Only one type of insect can be altered at one time (that is, a single casting cannot affect both an ant and a fly), and all insects affected must be grown to the same size. The number of insects and the size to which they can be grown depend upon the priest’s level (see table)."
+     },
+     {
+      "page": 301,
+      "table": {
+       "headers": [
+        "Priest’s Level",
+        "Insect Hit Dice",
+        "Maximum Total HD"
+       ],
+       "rows": [
+        [
+         "7–9",
+         "3",
+         "9"
+        ],
+        [
+         "10–12",
+         "4",
+         "12"
+        ],
+        [
+         "13+",
+         "6",
+         "15"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 301,
+      "text": "For example, an 8th-level priest can grow three insects to 3 Hit Dice, four insects to 2 Hit Dice, or nine insects to 1 Hit Die. Insects of 3 Hit Dice or more can carry a rider of human size (assume that such can carry 80 pounds per Hit Die).\n\nIf the casting is interrupted for any reason, or if the insects are currently subject to any other magical effect (including this one), the insects die and the spell is ruined. The DM decides how many normal insects of what type are available; this is often a greater limitation on the spell than the limits above.\n\nIf the insect created by this spell matches an existing monster description, use the description. Otherwise, unless the DM creates a special description, the giant form has an Armor Class of between 8 and 4, one attack, and inflicts 1d4 points of damage per Hit Die.\n\nFor example, a 14th-level priest uses the giant insect spell to enlarge one beetle (all that is available) to 6 HD size. The DM decides the beetle has AC 5 and bites once per round for 6d4 points of damage.\n\nThe spell works only on actual insects. Arachnids, crustaceans, and other types of small creatures are not affected. Any giant insects created by this spell do not attempt to harm the priest, but the priest’s control of such creatures is limited to simple commands (“attack,” “defend,” “guard,” and so forth). Orders to attack a certain creature when it appears or to guard against a particular occurrence are too complex. Unless commanded to do otherwise, the giant insects attempt to attack whoever or whatever is near them.\n\nThe reverse of the spell, shrink insect, reduces any giant insect to normal insect size. The number of Hit Dice affected by the priest is subtracted from the number of Hit Dice of the insects, and any insect reduced to 0 Hit Dice has been shrunk. Partial shrinking is ignored; an insect is either shrunk or unaffected. Thus, a 9th-level priest attacked by giant ants could shrink three warrior ants or four worker ants to normal insect size with no saving throw. This spell has no effect on intelligent insectlike creatures.\n\nThe material component for both versions of the spell is the priest’s holy symbol.\n\nNotes: Common for druids (PHB)."
+     }
+    ]
+   },
+   {
+    "key": "priest-3-giant-spider-drow",
+    "name": "Giant Spider — Drow",
+    "type": "Priest",
+    "level": 3,
+    "page": 301,
+    "endPage": 302,
+    "proofreadSections": [
+     {
+      "page": 301,
+      "text": "Giant Spider — Drow\n(Alteration)"
+     },
+     {
+      "page": 301,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Animal"
+        ],
+        [
+         "Level:",
+         "3"
+        ],
+        [
+         "Range:",
+         "20 yds."
+        ],
+        [
+         "Components:",
+         "V, S, M"
+        ],
+        [
+         "Casting Time:",
+         "2 per arachnid"
+        ],
+        [
+         "Duration:",
+         "3 rds. + 1 rd./level"
+        ],
+        [
+         "Area of Effect:",
+         "1 arachnid/level"
+        ],
+        [
+         "Saving Throw:",
+         "None"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 302,
+      "text": "This spell enables a priest to turn one or more normal-sized arachnids into giant spiders (see the “Spider” entry in the MONSTROUS MANUAL tome). Only arachnids are changed: insects, crustaceans, and other similar small creatures are unaffected.\n\nUnlike normal giant spiders, the bite of the spiders created by this spell is not a fatal poison: instead, those failing the poison save are stunned (no attacks or deliberate activities) for one round, and slowed for the rest of the spell duration.\n\nEven if a spider is normally poisonous, or the arachnid is a non-spider of some sort, the spell transforms it into a giant spider as described above. The giant spiders are unable to spin webs, but can readily navigate in existing webs (even the sticky strands of web or spellweb spells).\n\nIf spellcasting is interrupted for any reason, or the spiders used already bear a magical dweomer (for example, they are other creatures polymorphed into spiders), the spell is ruined. They are freed from arachnid form by the attempt to use them in a giant spider spell, and the would-be caster is stunned (unable to think or act coherently) for 1 round.\n\nThe material components are the priest’s holy symbol and the arachnids to be transformed. They must be alive and relatively unharmed, and their numbers limit the number of giant spiders a high-level priest can create.\n\nNotes: Granted by the gods of the drow."
+     }
+    ]
+   },
+   {
+    "key": "priest-5-giantsize-halfling",
+    "name": "Giantsize — Halfling",
+    "type": "Priest",
+    "level": 5,
+    "page": 302,
+    "endPage": 302,
+    "proofreadSections": [
+     {
+      "page": 302,
+      "text": "Giantsize — Halfling\n(Alteration)"
+     },
+     {
+      "page": 302,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Combat"
+        ],
+        [
+         "Level:",
+         "5"
+        ],
+        [
+         "Range:",
+         "Touch"
+        ],
+        [
+         "Components:",
+         "V, S"
+        ],
+        [
+         "Casting Time:",
+         "3"
+        ],
+        [
+         "Duration:",
+         "9 rds. + 1 rds./level above 9th"
+        ],
+        [
+         "Area of Effect:",
+         "1 halfling"
+        ],
+        [
+         "Saving Throw:",
+         "None"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 302,
+      "text": "This spell makes a halfling grow to the size of hill giant and appear exactly like a hill giant; however, the halfling’s Armor Class does not change. Everything the halfling wears and carries (equipment) grows proportionately. A short sword, for example, grows to the size of a bastard sword (which a giant can wield for full effect in one hand). The halfling is not disoriented by the change and can function as if the body was of normal size. The halfling’s Strength becomes 19 for the duration of the spell. Only true seeing reveals the true race of the affected halfling. A caster using the spell personally can end it and return to normal size and form at will; otherwise, the spell lasts for the full duration.\n\nNotes: Granted by the halfling god Arvoreen the Defender. (Updated from DRAGON Magazine.)"
+     }
+    ]
+   },
+   {
+    "key": "priest-2-gift-of-speech",
+    "name": "Gift of Speech",
+    "type": "Priest",
+    "level": 2,
+    "page": 302,
+    "endPage": 302,
+    "proofreadSections": [
+     {
+      "page": 302,
+      "text": "Gift of Speech\n(Enchantment/Charm)"
+     },
+     {
+      "page": 302,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Animal"
+        ],
+        [
+         "Level:",
+         "2"
+        ],
+        [
+         "Range:",
+         "10 yds./level"
+        ],
+        [
+         "Components:",
+         "V, S, M"
+        ],
+        [
+         "Casting Time:",
+         "5"
+        ],
+        [
+         "Duration:",
+         "1 turn/level"
+        ],
+        [
+         "Area of Effect:",
+         "1 animal"
+        ],
+        [
+         "Saving Throw:",
+         "None"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 302,
+      "text": "The gift of speech spell grants a normal animal (or a giant version of a normal animal) the ability to speak any one of the languages the caster knows, whichever the caster chooses, along with the ability to understand words and simple concepts expressed in that language. The affected animal’s reactions do not change, nor does its Intelligence increase. The spell has no effect if cast on a creature with an Intelligence score of less than 1.\n\nThe material component is the priest’s holy symbol.\n\nNotes: Common for druids; otherwise, rare."
+     }
+    ]
+   },
+   {
+    "key": "priest-7-glass-storm",
+    "name": "Glass Storm",
+    "type": "Priest",
+    "level": 7,
+    "page": 302,
+    "endPage": 303,
+    "proofreadSections": [
+     {
+      "page": 302,
+      "text": "Glass Storm\n(Evocation, Summoning)"
+     },
+     {
+      "page": 302,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Elemental Earth or Silt"
+        ],
+        [
+         "Level:",
+         "7"
+        ],
+        [
+         "Range:",
+         "0"
+        ],
+        [
+         "Components:",
+         "V, S, M"
+        ],
+        [
+         "Casting Time:",
+         "1 turn"
+        ],
+        [
+         "Duration:",
+         "1 rd./level"
+        ],
+        [
+         "Area of Effect:",
+         "30 ft. radius"
+        ],
+        [
+         "Saving Throw:",
+         "None"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 302,
+      "text": "This powerful version of the glass spray spell not only lifts and separates tiny crystal shards from sand or silt, it creates a terrible wind to propel them. The particles whip about the storm’s area leaving a circular 5-foot “eye” where the caster and companions can stand unharmed.\n\nMissile combat is impossible in the spell’s area of effect. Everyone inside the area is blinded and distracted. The storm is very rough on leather armor, flesh, and other soft targets. Any equipment composed of such material must make a"
+     },
+     {
+      "page": 303,
+      "text": "saving throw vs. normal fire or become useless. Living and undead creatures take 2d8 points of damage per round until they leave the path of the storm. A character escaping from the area is likely to be facing a randomly determined direction upon emerging from the storm (the DM determines this).\n\nNotes: Uncommon for priests from the DARK SUN setting; otherwise, very rare."
+     }
+    ]
+   },
+   {
+    "key": "priest-2-gloom-sahuagin",
+    "name": "Gloom — Sahuagin",
+    "type": "Priest",
+    "level": 2,
+    "page": 303,
+    "endPage": 303,
+    "proofreadSections": [
+     {
+      "page": 303,
+      "text": "Gloom — Sahuagin\n(Alteration)"
+     },
+     {
+      "page": 303,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Combat"
+        ],
+        [
+         "Level:",
+         "2"
+        ],
+        [
+         "Range:",
+         "Touch"
+        ],
+        [
+         "Components:",
+         "V, S, M"
+        ],
+        [
+         "Casting Time:",
+         "4"
+        ],
+        [
+         "Duration:",
+         "2 rds. + 1 rd./level"
+        ],
+        [
+         "Area of Effect:",
+         "20-ft. radius"
+        ],
+        [
+         "Saving Throw:",
+         "Special"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 303,
+      "text": "Gloom is essentially an underwater version of the obscurement spell, adapted for sahuagin preferences. The spell clouds the water in a 40-foot-diameter globe centered on the spell’s recipient, which can be a creature, object, or point in space. Unwilling creatures receive a saving throw vs. spell to negate the effect. Placing the spell on a mobile creature or object creates a mobile effect.\n\nWithin the globe of cloudy water, visibility falls to 2d4 feet for most creatures. Sahuagin, however, can see twice as far (4d4 feet). All light sources—including magical sources such as continual light—dim within the area of effect. A light source’s radius remains unaffected, but the light becomes highly diffused, equaling the brightness of a half moon. (A light or continual light spell cast on a creature’s eyes, however, still blinds the creature if it fails its saving throw). Within the globe, all saving throws vs. light-based attacks receive a +2 bonus (this negates the sahuagin’s racial penalty against light attacks). If the attack does not allow a saving throw, creatures within the globe still resist the effect on a roll of 18 or higher on 1d20; any magical saving throw adjustments still apply to the roll. Above water, this spell creates a cloud of acrid smoke. The spell’s duration halves above the surface (round fractions down), and even a slight breeze disperses it in a single round.\n\nNotes: Restricted to sahuagin; uncommon."
+     }
+    ]
+   },
+   {
+    "key": "priest-4-gloomcloud",
+    "name": "Gloomcloud",
+    "type": "Priest",
+    "level": 4,
+    "page": 303,
+    "endPage": 303,
+    "proofreadSections": [
+     {
+      "page": 303,
+      "text": "Gloomcloud\n(Conjuration/Summoning)"
+     },
+     {
+      "page": 303,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Charm"
+        ],
+        [
+         "Level:",
+         "4"
+        ],
+        [
+         "Range:",
+         "10 yds."
+        ],
+        [
+         "Components:",
+         "V, S, M"
+        ],
+        [
+         "Casting Time:",
+         "4"
+        ],
+        [
+         "Duration:",
+         "2 rds. + 1 rd./level"
+        ],
+        [
+         "Area of Effect:",
+         "1 creature"
+        ],
+        [
+         "Saving Throw:",
+         "None"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 303,
+      "text": "Usually reserved as punishment for transgressions, this spell causes a drizzling gray cloud to form over the head of a single creature. The cloud appears 4 feet above the creature’s head and moves with it. The cloud is unaffected by wind or fire. The creature feels despair as if affected by the 4th-level wizard spell emotion unless it makes a successful saving throw vs. spell at a −2 penalty. No benefit can be gained from the gloomcloud’s drizzle; thirst is not quenched and fire is not put out by it.\n\nThe enchantment can be canceled by dispel magic. However, the creature is too dispirited to cast dispel magic on itself.\n\nThose viewing the affected creature might also be affected by the dismal sight—causing them to laugh, take pity, or simply distrust the wet individual (causing a −3 penalty to reaction rolls).\n\nThe material component is a drop of dirty water.\n\nNotes: Very rare spell. (Updated from the POLYHEDRON® Newszine.)"
+     }
+    ]
    }
   ]
  },
@@ -1414,6 +2936,458 @@
      {
       "page": 587,
       "text": "While under the effect of this spell, a cadaver becomes immune to the normal effects of rot and decay. Spirit bind can thus be employed to preserve a body for a subsequent raising or resurrection, for which the spirit-bound individual is considered to have been dead for less than a day. Because of the strong, necromantic link already forged between the spirit and the body, the subject receives a −10% penalty to his or her Resurrection Survival roll.\n\nHowever, this spell is more often put to much darker ends by death priests. Note that, for the deceased, being spirit-bound is not a pleasant experience. The spirit may not be aware of its current location or the passage of time (or so good-aligned priests who employ this spell may like to think), but it is most certainly aware of being trapped or constrained. Once bound to its body, a spirit is much easier to coerce with threats of permanent imprisonment and to interrogate with speak with dead spells. Some sages speculate spirit bind may also be involved in the loathsome creation of a flesh golem.\n\nWhile immune to normal decay and dissolution (and the ravaging of animals and dumb monsters), the spirit-bound corpse is in no way protected from destruction. Should its body be destroyed, the spirit is bound to the area instead. Such a restless, quasi-liberated spirit might become a noncorporeal undead (such as an apparition, banshee, haunt, poltergeist, wraith, ghost, or spectre). A spirit imprisoned in this manner can be released by casting the reverse of this spell or dispel evil (dispel magic and remove curse are ineffective). Because of the considerable dangers for the subject and moral quandaries involved, good-aligned priests are naturally reluctant to employ spirit bind except in the most dire emergencies.\n\nThe reverse of this spell, spirit release, severs a spirit’s ties with the material world. Unwilling noncorporeal undead are allowed a saving throw vs. spell effect, subject to the same penalties as spirit bind. If failed, the undead spirit departs for the Outer Planes and is effectively dispersed. Note that neither version of this spell affects corporeal undead (such as ghouls, liches, and vampires), nor do they affect extraplanar creatures.\n\nNotes: Uncommon for necromancer-priests."
+     }
+    ]
+   },
+   {
+    "key": "priest-7-spirit-of-power",
+    "name": "Spirit of Power",
+    "type": "Priest",
+    "level": 7,
+    "page": 588,
+    "endPage": 589,
+    "proofreadSections": [
+     {
+      "page": 588,
+      "text": "Spirit of Power*\n(Invocation, Summoning)"
+     },
+     {
+      "page": 588,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Summoning"
+        ],
+        [
+         "Level:",
+         "7"
+        ],
+        [
+         "Range:",
+         "0"
+        ],
+        [
+         "Components:",
+         "V, S, M"
+        ],
+        [
+         "Casting Time:",
+         "3 turns"
+        ],
+        [
+         "Duration:",
+         "1 hr."
+        ],
+        [
+         "Area of Effect:",
+         "The caster"
+        ],
+        [
+         "Saving Throw:",
+         "None"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 588,
+      "text": "This cooperative spell is rarely used or spoken of, since its requirements are strict and the outcome is uncertain. The spell must be cast by six priests of the same faith. All six must touch hands at the time of casting. At the completion of the spell, the priests fall into a trance. The life essences of the priests leave their bodies and merge at a point within 10 feet of the casters. The spirits of the priests meld together to form the avatar of the priests’ deity.\n\nIn this manner, the six become a single being with all the powers and abilities allowed to that avatar. The only stipulation is that the priests’ deity cannot have created all avatars allowed to it at that moment. If this has happened, the spell fails and the priests are drained as described below.\n\nIf the spell succeeds, the priests have completely given their wills over to their deity, essentially forming the vessel into which it funnels power. In becoming the avatar, the priests retain the ability to make most of their own decisions. (The six must work in harmony or allow one of their number to decide all actions.) However, the deity can assume direct control of the avatar at any time it desires—the avatar is, after all, an earthly manifestation of the deity.\n\nAlthough the spell has a duration of one hour, the deity is not obliged to release the priests at that time. If the priests are not released at the end of the spell’s duration, they instantly die. A deity can choose to sacrifice its priests in order to maintain its avatar on the Prime Material Plane. For good deities or those that have any respect for life, free will, or mercy to abuse this spell is virtually unknown. For dark and sinister gods, the question is much more uncertain. If a deity chooses to maintain the avatar longer than one hour, control of the avatar instantly and permanently passes to the DM. (Clearly, a DM should seldom if ever exercise this power.)\n\nWhile the priests are formed into the avatar, their bodies remain in a death-like trance. The priests have no idea what might be happening to their real bodies (unless the avatar can observe"
+     },
+     {
+      "page": 589,
+      "text": "them). Any damage to a priest’s body requires an instant System Shock roll. If successful, the damage is recorded normally, but the damage does not take effect until the spell ends (at which point the priest will almost certainly die). If the System Shock roll is failed, the priest dies instantly and the spell ends. Those who die in this manner cannot be raised, resurrected, or reincarnated. They have been taken to the ultimate reward (or punishment) for the service they have rendered. If the bodies are moved from their positions, the spell ends.\n\nEven if the deity releases the priests, they are left severely drained. All spells memorized are lost until the priests can rest and perform their prayers once again. The physical drain leaves each priest with only 1 hit point upon awakening, regardless of the number of hit points the priest had when the spell was cast. Since damage suffered during the spell takes effect instantly, any priest who is hurt may die immediately (although quick action by others might save him).\n\nEach priest who survives the spell will be bound by a quest (a duty that must be completed in exchange for calling upon their god).\n\nThe material component is an offering appropriate to the deity. The DM determines the exact nature of the offering required.\n\nNotes: Uncommon for priests with major access to the sphere of Summoning (ToM)."
+     }
+    ]
+   },
+   {
+    "key": "priest-6-spirit-quest",
+    "name": "Spirit Quest",
+    "type": "Priest",
+    "level": 6,
+    "page": 589,
+    "endPage": 589,
+    "proofreadSections": [
+     {
+      "page": 589,
+      "text": "Spirit Quest\n(Divination)"
+     },
+     {
+      "page": 589,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Divination"
+        ],
+        [
+         "Level:",
+         "6"
+        ],
+        [
+         "Range:",
+         "Touch"
+        ],
+        [
+         "Components:",
+         "V, S, M"
+        ],
+        [
+         "Casting Time:",
+         "24 hrs."
+        ],
+        [
+         "Duration:",
+         "Special"
+        ],
+        [
+         "Area of Effect:",
+         "1 being"
+        ],
+        [
+         "Saving Throw:",
+         "None"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 589,
+      "text": "This spell combines the strictures of a quest spell (as the 5th-level priest spell) with a series of visions that appear to the spell recipient in his or her dreams or feverish hallucinations. Unlike a quest spell, a spirit quest can be cast only on a willing recipient. The spellcasting shaman cannot specify the nature of the quest or the requirements of the task in any fashion. Instead, the totem spirit of the beast cult communicates the spirit quest to the spell recipient through an ongoing series of cryptic dreams and mystifying visions. The spell recipient must interpret the visions and attempt to complete the quest. If the visions indicate that certain companions are allowed to join the quester on his or her spirit quest, then they (and only they) can participate without afflicting the spell recipient with the penalties of a standard quest spell.\n\nIf the spell recipient admits failure and gives up the spirit quest at any time, the effects of the spell end immediately and the carried token (described below) crumbles into dust. The quester suffers no further effects, except a loss of status in the tribe. However, if a quester succeeds, he or she becomes a legend among the children of Uthgar and receives a permanent, unique power granted by his or her tribe’s totem spirit. (This unique ability must be designed by the DM and should be commensurate for the difficulty and importance of the spirit quest performed. In addition, the successful completion of a spirit quest should be marked by the granting of a large experience point reward.)\n\nNo being can attempt a spirit quest more than once per lifetime, regardless of the success or failure of a previous attempt.\n\nThe spell requires that the quester carry a small token of his or her beast totem, such as a bear claw or raven feather. If the token is lost for any reason before the spirit quest is completed, the visions cease immediately, although the requirements of the quest aspect of the spell remain in force. The visions resume if and when the token is recovered.\n\nThe material components are the priest’s holy symbol (the shaman’s sacred bundle) and a bundle of potent herbs and incense that is burned while the spell is cast.\n\nNotes: Granted by the barbarian demipower Uthgar of the FORGOTTEN REALMS setting."
+     }
+    ]
+   },
+   {
+    "key": "priest-5-spirit-trap-of-the-darkbringer",
+    "name": "Spirit Trap (of the Darkbringer)",
+    "type": "Priest",
+    "level": 5,
+    "page": 589,
+    "endPage": 590,
+    "proofreadSections": [
+     {
+      "page": 589,
+      "text": "Spirit Trap (of the Darkbringer)\n(Abjuration)"
+     },
+     {
+      "page": 589,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Plant, Necromantic"
+        ],
+        [
+         "Level:",
+         "5"
+        ],
+        [
+         "Range:",
+         "0"
+        ],
+        [
+         "Components:",
+         "V, S, M"
+        ],
+        [
+         "Casting Time:",
+         "1 hr."
+        ],
+        [
+         "Duration:",
+         "Special"
+        ],
+        [
+         "Area of Effect:",
+         "1 living creature"
+        ],
+        [
+         "Saving Throw:",
+         "Neg."
+        ]
+       ]
+      }
+     },
+     {
+      "page": 589,
+      "text": "This spell creates an innocuous-appearing false walnut. Once the spell is cast to create it, it can be activated at will by any possessed Minion of Moander by clenching it in a special way. When activated, the round nut radiates a sphere of darkness that expands to the size of a pumpkin to encompass the bearer’s hand and forearm in an inky black ball in"
+     },
+     {
+      "page": 590,
+      "text": "a single round. In the following round, the sphere shimmers like hot tar and emits a vinelike tendril of glassy black up to 20 feet in length that touches the target being. A subject who fails a saving throw vs. spell with a −4 penalty is enveloped in darkness and transformed into a silhouette. The silhouette then constricts and squeezes into a tiny, black, marble-size sphere that is pulled by the tendril into the Minion’s hand. The darkness then dissipates, leaving a clear, crystal walnut in the Minion’s hand surrounding the marble-size black sphere that is the imprisoned being. A being who makes a successful saving throw vs. spell is unaffected by the vinelike tendril, and the spell dissipates immediately.\n\nThe clear spirit prison lasts for 1 day per level of the spellcaster. When the crystal nut is shattered or when the spell duration expires, the marble-size sphere of darkness reforms into the shape of the imprisoned creature and then the darkness dissipates, leaving the creature unharmed.\n\nThe material component is a black sapphire with greenish-yellow highlights of at least 5,000 gp value, which is transformed into the false walnut.\n\nNotes: Granted by Moander the Darkbringer of the FORGOTTEN REALMS setting."
+     }
+    ]
+   },
+   {
+    "key": "priest-6-spiritual-corruption",
+    "name": "Spiritual Corruption",
+    "type": "Priest",
+    "level": 6,
+    "page": 590,
+    "endPage": 590,
+    "proofreadSections": [
+     {
+      "page": 590,
+      "text": "Spiritual Corruption\n(Enchantment/Charm)"
+     },
+     {
+      "page": 590,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Charm"
+        ],
+        [
+         "Level:",
+         "6"
+        ],
+        [
+         "Range:",
+         "Touch"
+        ],
+        [
+         "Components:",
+         "V, S, M"
+        ],
+        [
+         "Casting Time:",
+         "8"
+        ],
+        [
+         "Duration:",
+         "Special"
+        ],
+        [
+         "Area of Effect:",
+         "Living creature touched"
+        ],
+        [
+         "Saving Throw:",
+         "Special"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 590,
+      "text": "This spell is an insidious enchantment that tempts the heart and soul of any victim subject to its degenerative effects. The effects of a spiritual corruption spell can be ended only by a limited wish or wish spells or the actions of a deity, artifact, or relic. Dispel magic and similar spells have no effect. The casting of this spell is an evil act.\n\nThe target creature is allowed an initial saving throw vs. spell to avoid the effects of spiritual corruption entirely. Good-aligned beings receive a +4 bonus to their initial saving throw, neutral-aligned beings (with respect to good and evil) receive no bonus or penalty, and evil-aligned creatures are unaffected by this spell.\n\nOnce under the effects of a spiritual corruption spell, a being’s moral fiber is severely tested. Within one day of the casting of this spell, the being is tested by a minor moral dilemma selected by the DM. A being who fails a saving throw vs. spell (secretly rolled by the DM, and the above-mentioned modifiers do not apply) chooses the morally suspect option. A being that succeeds at the saving throw is no longer under the effect of the spiritual corruption spell. Saving throws can, of course, be voluntarily forgone.\n\nIf the saving throw is failed on the first day, the being is tested again by a more significant moral dilemma on the second day. Again a saving throw is required, this time with a −1 penalty. Success means the creature is tested again the following day by a less significant moral dilemma, but with no penalty to his or her saving throw. If the saving throw fails, the temptations increase, and a third test occurs on the third day, with a −2 penalty.\n\nThis series of temptations fluctuates in degree and penalty indefinitely until the being either makes his or her saving throw on a day with no penalty or fails a saving throw vs. spell with a −7 penalty. In the former case, being is no longer under the effect of the spiritual corruption spell, but still has to deal with the consequences of any moral failures and may need an atonement spell. In the latter case, the spell also ends, but the being’s alignment irrevocably shifts to evil (alignment with respect to law and chaos remains unchanged), and he or she feels strongly drawn to the worship of Gargauth.\n\nThe material component is a piece of fruit that looks delicious on the outside, but which is completely rotten within.\n\nNotes: Granted by the evil demigod Gargauth the Outcast of the FORGOTTEN REALMS setting."
+     }
+    ]
+   },
+   {
+    "key": "priest-2-spiritual-hammer",
+    "name": "Spiritual Hammer",
+    "type": "Priest",
+    "level": 2,
+    "page": 590,
+    "endPage": 591,
+    "proofreadSections": [
+     {
+      "page": 590,
+      "text": "Spiritual Hammer\n(Invocation)"
+     },
+     {
+      "page": 590,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Combat"
+        ],
+        [
+         "Level:",
+         "2"
+        ],
+        [
+         "Range:",
+         "10 yds./level"
+        ],
+        [
+         "Components:",
+         "V, S, M"
+        ],
+        [
+         "Casting Time:",
+         "5"
+        ],
+        [
+         "Duration:",
+         "3 rds. + 1 rd./level"
+        ],
+        [
+         "Area of Effect:",
+         "Special"
+        ],
+        [
+         "Saving Throw:",
+         "None"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 590,
+      "text": "By calling upon his deity, the caster of a spiritual hammer spell brings into existence a field of force shaped vaguely like a hammer. As long as the caster concentrates upon the hammer, it strikes at any opponent within its range, as desired. Each round the caster can choose to attack the same creature as the previous round or switch to a new creature that he can see anywhere within his maximum range. The hammer’s chance to successfully hit is"
+     },
+     {
+      "page": 591,
+      "text": "equal to that of the caster, without any Strength bonuses. In addition, it strikes as a magical weapon with a bonus of +1 for every six experience levels (or fraction) of the spellcaster, up to a total of +3 to the attack roll and +3 to the damage roll for a 13th-level caster. The base damage inflicted when it scores a hit is the same as a normal war hammer (1d4+1 vs. opponents of man-size or smaller, 1d4 upon larger opponents), plus the magical bonus. The hammer strikes in the same direction as the caster is facing, so if he is behind the creature, all bonuses for rear attack are gained along with the loss of any modifications to the creature’s AC for shield and Dexterity.\n\nAs soon as the caster ceases concentration, the spiritual hammer spell ends. A dispel magic spell that includes either the caster or the force in its area of effect has a chance to dispel the spiritual hammer. If an attacked creature has magic resistance, the resistance is checked the first time the spiritual hammer strikes. If the hammer is successfully resisted, the spell is lost. If not, the hammer has its normal full effect for the duration of the spell.\n\nThe material component is a normal war hammer that the priest must hurl toward opponents while uttering a plea to his deity. The hammer disappears when the spell is cast.\n\nNotes: Common for clerics (PHB)."
+     }
+    ]
+   },
+   {
+    "key": "priest-6-spiritual-wrath",
+    "name": "Spiritual Wrath",
+    "type": "Priest",
+    "level": 6,
+    "page": 591,
+    "endPage": 591,
+    "proofreadSections": [
+     {
+      "page": 591,
+      "text": "Spiritual Wrath*\n(Invocation)"
+     },
+     {
+      "page": 591,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Combat"
+        ],
+        [
+         "Level:",
+         "6"
+        ],
+        [
+         "Range:",
+         "300 yds."
+        ],
+        [
+         "Components:",
+         "V, S"
+        ],
+        [
+         "Casting Time:",
+         "1 turn"
+        ],
+        [
+         "Duration:",
+         "Instantaneous"
+        ],
+        [
+         "Area of Effect:",
+         "60 ft. to 120 ft. radius"
+        ],
+        [
+         "Saving Throw:",
+         "½"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 591,
+      "text": "This powerful cooperative spell is rarely invoked since it requires the concerted effort of six or more high-level priests. The casting effort severely weakens the priests, discouraging casual use of this spell.\n\nTo cast the spell, six or more priests must be within a 15-foot radius. Each priest must cast spiritual wrath at the same time. Before beginning the spell, the priests must decide upon the area of effect. The spell causes 10d6 points of damage, plus an additional 1d6 points per priest casting the spell. (The minimum damage, therefore, is 16d6.) Creatures within the area of effect are allowed a saving throw vs. spell to reduce the damage to half.\n\nThe spell strikes as a great wave of force that descends from the sky. Small objects exposed to it must save vs. crushing blow. Structures suffer damage as if hit by a heavy catapult. The force of this spell raises a great cloud of dirt and dust, obscuring the area for 1d4+1 rounds.\n\nThe spell’s area of effect is determined by the number of casters. Each priest contributes 10 feet to the radius of the spell. Six casters would create a spell with a radius of 60 feet. No more than twelve casters can cooperate to cast this spell (maximum of 22d6 damage and a 120-foot radius area of effect).\n\nThe spell is difficult to cast, physically taxing the priests so much that each suffers 3d10 points of damage from the effort (no saving throw).\n\nNotes: Uncommon for priests with major access to the sphere of Combat (ToM)."
+     }
+    ]
+   },
+   {
+    "key": "priest-1-spittle",
+    "name": "Spittle",
+    "type": "Priest",
+    "level": 1,
+    "page": 591,
+    "endPage": 591,
+    "proofreadSections": [
+     {
+      "page": 591,
+      "text": "Spittle\n(Alteration)"
+     },
+     {
+      "page": 591,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Combat"
+        ],
+        [
+         "Level:",
+         "1"
+        ],
+        [
+         "Range:",
+         "10 yds."
+        ],
+        [
+         "Components:",
+         "S"
+        ],
+        [
+         "Casting Time:",
+         "1"
+        ],
+        [
+         "Duration:",
+         "1 attack"
+        ],
+        [
+         "Area of Effect:",
+         "1 creature"
+        ],
+        [
+         "Saving Throw:",
+         "Neg."
+        ]
+       ]
+      }
+     },
+     {
+      "page": 591,
+      "text": "This spell allows the priest to generate a disgusting spittle that can paralyze any creature it touches. The priest must make successful attack, and the creature is considered to be is at short range. Any creature struck must make a successful saving throw vs. spell or lose the use of the area struck (see the table below). The attack can be used but once, and the spells ends if not used within 5 rounds of the casting. All effects last 1d4+1 rounds. The DM might alter the hit location chart to account for creature facing or non-humanoid body type.\n\nNotes: Granted by Iuz the Evil of the GREYHAWK setting."
+     },
+     {
+      "page": 591,
+      "text": "Spittle Hit Location Table"
+     },
+     {
+      "page": 591,
+      "table": {
+       "headers": [
+        "1d8 Roll",
+        "Area Struck",
+        "Effect"
+       ],
+       "rows": [
+        [
+         "1",
+         "Head",
+         "Unconscious"
+        ],
+        [
+         "2–4",
+         "Body",
+         "Paralyzed"
+        ],
+        [
+         "5",
+         "Weapon Arm",
+         "No attacks"
+        ],
+        [
+         "6",
+         "Non-weapon Arm",
+         "No shield bonus"
+        ],
+        [
+         "7–8",
+         "Leg",
+         "Movement reduced 50%; lose defensive Dexterity bonuses"
+        ]
+       ]
+      }
      }
     ]
    }

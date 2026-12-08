@@ -382,6 +382,437 @@
       "book": "Priest’s Spell Compendium, Volume Three",
       "edition": "2e",
       "printing": "2000"
+    },
+    "published-spell:adnd2-spells-priest-compendium-3:priest-7-spirit-of-power": {
+      "sections": [
+        {
+          "page": 588,
+          "text": "Spirit of Power*\n(Invocation, Summoning)"
+        },
+        {
+          "page": 588,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Summoning"
+              ],
+              [
+                "Level:",
+                "7"
+              ],
+              [
+                "Range:",
+                "0"
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Casting Time:",
+                "3 turns"
+              ],
+              [
+                "Duration:",
+                "1 hr."
+              ],
+              [
+                "Area of Effect:",
+                "The caster"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 588,
+          "text": "This cooperative spell is rarely used or spoken of, since its requirements are strict and the outcome is uncertain. The spell must be cast by six priests of the same faith. All six must touch hands at the time of casting. At the completion of the spell, the priests fall into a trance. The life essences of the priests leave their bodies and merge at a point within 10 feet of the casters. The spirits of the priests meld together to form the avatar of the priests’ deity.\n\nIn this manner, the six become a single being with all the powers and abilities allowed to that avatar. The only stipulation is that the priests’ deity cannot have created all avatars allowed to it at that moment. If this has happened, the spell fails and the priests are drained as described below.\n\nIf the spell succeeds, the priests have completely given their wills over to their deity, essentially forming the vessel into which it funnels power. In becoming the avatar, the priests retain the ability to make most of their own decisions. (The six must work in harmony or allow one of their number to decide all actions.) However, the deity can assume direct control of the avatar at any time it desires—the avatar is, after all, an earthly manifestation of the deity.\n\nAlthough the spell has a duration of one hour, the deity is not obliged to release the priests at that time. If the priests are not released at the end of the spell’s duration, they instantly die. A deity can choose to sacrifice its priests in order to maintain its avatar on the Prime Material Plane. For good deities or those that have any respect for life, free will, or mercy to abuse this spell is virtually unknown. For dark and sinister gods, the question is much more uncertain. If a deity chooses to maintain the avatar longer than one hour, control of the avatar instantly and permanently passes to the DM. (Clearly, a DM should seldom if ever exercise this power.)\n\nWhile the priests are formed into the avatar, their bodies remain in a death-like trance. The priests have no idea what might be happening to their real bodies (unless the avatar can observe"
+        },
+        {
+          "page": 589,
+          "text": "them). Any damage to a priest’s body requires an instant System Shock roll. If successful, the damage is recorded normally, but the damage does not take effect until the spell ends (at which point the priest will almost certainly die). If the System Shock roll is failed, the priest dies instantly and the spell ends. Those who die in this manner cannot be raised, resurrected, or reincarnated. They have been taken to the ultimate reward (or punishment) for the service they have rendered. If the bodies are moved from their positions, the spell ends.\n\nEven if the deity releases the priests, they are left severely drained. All spells memorized are lost until the priests can rest and perform their prayers once again. The physical drain leaves each priest with only 1 hit point upon awakening, regardless of the number of hit points the priest had when the spell was cast. Since damage suffered during the spell takes effect instantly, any priest who is hurt may die immediately (although quick action by others might save him).\n\nEach priest who survives the spell will be bound by a quest (a duty that must be completed in exchange for calling upon their god).\n\nThe material component is an offering appropriate to the deity. The DM determines the exact nature of the offering required.\n\nNotes: Uncommon for priests with major access to the sphere of Summoning (ToM)."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume Three",
+      "edition": "2e",
+      "printing": "2000"
+    },
+    "published-spell:adnd2-spells-priest-compendium-3:priest-6-spirit-quest": {
+      "sections": [
+        {
+          "page": 589,
+          "text": "Spirit Quest\n(Divination)"
+        },
+        {
+          "page": 589,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Divination"
+              ],
+              [
+                "Level:",
+                "6"
+              ],
+              [
+                "Range:",
+                "Touch"
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Casting Time:",
+                "24 hrs."
+              ],
+              [
+                "Duration:",
+                "Special"
+              ],
+              [
+                "Area of Effect:",
+                "1 being"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 589,
+          "text": "This spell combines the strictures of a quest spell (as the 5th-level priest spell) with a series of visions that appear to the spell recipient in his or her dreams or feverish hallucinations. Unlike a quest spell, a spirit quest can be cast only on a willing recipient. The spellcasting shaman cannot specify the nature of the quest or the requirements of the task in any fashion. Instead, the totem spirit of the beast cult communicates the spirit quest to the spell recipient through an ongoing series of cryptic dreams and mystifying visions. The spell recipient must interpret the visions and attempt to complete the quest. If the visions indicate that certain companions are allowed to join the quester on his or her spirit quest, then they (and only they) can participate without afflicting the spell recipient with the penalties of a standard quest spell.\n\nIf the spell recipient admits failure and gives up the spirit quest at any time, the effects of the spell end immediately and the carried token (described below) crumbles into dust. The quester suffers no further effects, except a loss of status in the tribe. However, if a quester succeeds, he or she becomes a legend among the children of Uthgar and receives a permanent, unique power granted by his or her tribe’s totem spirit. (This unique ability must be designed by the DM and should be commensurate for the difficulty and importance of the spirit quest performed. In addition, the successful completion of a spirit quest should be marked by the granting of a large experience point reward.)\n\nNo being can attempt a spirit quest more than once per lifetime, regardless of the success or failure of a previous attempt.\n\nThe spell requires that the quester carry a small token of his or her beast totem, such as a bear claw or raven feather. If the token is lost for any reason before the spirit quest is completed, the visions cease immediately, although the requirements of the quest aspect of the spell remain in force. The visions resume if and when the token is recovered.\n\nThe material components are the priest’s holy symbol (the shaman’s sacred bundle) and a bundle of potent herbs and incense that is burned while the spell is cast.\n\nNotes: Granted by the barbarian demipower Uthgar of the FORGOTTEN REALMS setting."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume Three",
+      "edition": "2e",
+      "printing": "2000"
+    },
+    "published-spell:adnd2-spells-priest-compendium-3:priest-5-spirit-trap-of-the-darkbringer": {
+      "sections": [
+        {
+          "page": 589,
+          "text": "Spirit Trap (of the Darkbringer)\n(Abjuration)"
+        },
+        {
+          "page": 589,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Plant, Necromantic"
+              ],
+              [
+                "Level:",
+                "5"
+              ],
+              [
+                "Range:",
+                "0"
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Casting Time:",
+                "1 hr."
+              ],
+              [
+                "Duration:",
+                "Special"
+              ],
+              [
+                "Area of Effect:",
+                "1 living creature"
+              ],
+              [
+                "Saving Throw:",
+                "Neg."
+              ]
+            ]
+          }
+        },
+        {
+          "page": 589,
+          "text": "This spell creates an innocuous-appearing false walnut. Once the spell is cast to create it, it can be activated at will by any possessed Minion of Moander by clenching it in a special way. When activated, the round nut radiates a sphere of darkness that expands to the size of a pumpkin to encompass the bearer’s hand and forearm in an inky black ball in"
+        },
+        {
+          "page": 590,
+          "text": "a single round. In the following round, the sphere shimmers like hot tar and emits a vinelike tendril of glassy black up to 20 feet in length that touches the target being. A subject who fails a saving throw vs. spell with a −4 penalty is enveloped in darkness and transformed into a silhouette. The silhouette then constricts and squeezes into a tiny, black, marble-size sphere that is pulled by the tendril into the Minion’s hand. The darkness then dissipates, leaving a clear, crystal walnut in the Minion’s hand surrounding the marble-size black sphere that is the imprisoned being. A being who makes a successful saving throw vs. spell is unaffected by the vinelike tendril, and the spell dissipates immediately.\n\nThe clear spirit prison lasts for 1 day per level of the spellcaster. When the crystal nut is shattered or when the spell duration expires, the marble-size sphere of darkness reforms into the shape of the imprisoned creature and then the darkness dissipates, leaving the creature unharmed.\n\nThe material component is a black sapphire with greenish-yellow highlights of at least 5,000 gp value, which is transformed into the false walnut.\n\nNotes: Granted by Moander the Darkbringer of the FORGOTTEN REALMS setting."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume Three",
+      "edition": "2e",
+      "printing": "2000"
+    },
+    "published-spell:adnd2-spells-priest-compendium-3:priest-6-spiritual-corruption": {
+      "sections": [
+        {
+          "page": 590,
+          "text": "Spiritual Corruption\n(Enchantment/Charm)"
+        },
+        {
+          "page": 590,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Charm"
+              ],
+              [
+                "Level:",
+                "6"
+              ],
+              [
+                "Range:",
+                "Touch"
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Casting Time:",
+                "8"
+              ],
+              [
+                "Duration:",
+                "Special"
+              ],
+              [
+                "Area of Effect:",
+                "Living creature touched"
+              ],
+              [
+                "Saving Throw:",
+                "Special"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 590,
+          "text": "This spell is an insidious enchantment that tempts the heart and soul of any victim subject to its degenerative effects. The effects of a spiritual corruption spell can be ended only by a limited wish or wish spells or the actions of a deity, artifact, or relic. Dispel magic and similar spells have no effect. The casting of this spell is an evil act.\n\nThe target creature is allowed an initial saving throw vs. spell to avoid the effects of spiritual corruption entirely. Good-aligned beings receive a +4 bonus to their initial saving throw, neutral-aligned beings (with respect to good and evil) receive no bonus or penalty, and evil-aligned creatures are unaffected by this spell.\n\nOnce under the effects of a spiritual corruption spell, a being’s moral fiber is severely tested. Within one day of the casting of this spell, the being is tested by a minor moral dilemma selected by the DM. A being who fails a saving throw vs. spell (secretly rolled by the DM, and the above-mentioned modifiers do not apply) chooses the morally suspect option. A being that succeeds at the saving throw is no longer under the effect of the spiritual corruption spell. Saving throws can, of course, be voluntarily forgone.\n\nIf the saving throw is failed on the first day, the being is tested again by a more significant moral dilemma on the second day. Again a saving throw is required, this time with a −1 penalty. Success means the creature is tested again the following day by a less significant moral dilemma, but with no penalty to his or her saving throw. If the saving throw fails, the temptations increase, and a third test occurs on the third day, with a −2 penalty.\n\nThis series of temptations fluctuates in degree and penalty indefinitely until the being either makes his or her saving throw on a day with no penalty or fails a saving throw vs. spell with a −7 penalty. In the former case, being is no longer under the effect of the spiritual corruption spell, but still has to deal with the consequences of any moral failures and may need an atonement spell. In the latter case, the spell also ends, but the being’s alignment irrevocably shifts to evil (alignment with respect to law and chaos remains unchanged), and he or she feels strongly drawn to the worship of Gargauth.\n\nThe material component is a piece of fruit that looks delicious on the outside, but which is completely rotten within.\n\nNotes: Granted by the evil demigod Gargauth the Outcast of the FORGOTTEN REALMS setting."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume Three",
+      "edition": "2e",
+      "printing": "2000"
+    },
+    "published-spell:adnd2-spells-priest-compendium-3:priest-2-spiritual-hammer": {
+      "sections": [
+        {
+          "page": 590,
+          "text": "Spiritual Hammer\n(Invocation)"
+        },
+        {
+          "page": 590,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Combat"
+              ],
+              [
+                "Level:",
+                "2"
+              ],
+              [
+                "Range:",
+                "10 yds./level"
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Casting Time:",
+                "5"
+              ],
+              [
+                "Duration:",
+                "3 rds. + 1 rd./level"
+              ],
+              [
+                "Area of Effect:",
+                "Special"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 590,
+          "text": "By calling upon his deity, the caster of a spiritual hammer spell brings into existence a field of force shaped vaguely like a hammer. As long as the caster concentrates upon the hammer, it strikes at any opponent within its range, as desired. Each round the caster can choose to attack the same creature as the previous round or switch to a new creature that he can see anywhere within his maximum range. The hammer’s chance to successfully hit is"
+        },
+        {
+          "page": 591,
+          "text": "equal to that of the caster, without any Strength bonuses. In addition, it strikes as a magical weapon with a bonus of +1 for every six experience levels (or fraction) of the spellcaster, up to a total of +3 to the attack roll and +3 to the damage roll for a 13th-level caster. The base damage inflicted when it scores a hit is the same as a normal war hammer (1d4+1 vs. opponents of man-size or smaller, 1d4 upon larger opponents), plus the magical bonus. The hammer strikes in the same direction as the caster is facing, so if he is behind the creature, all bonuses for rear attack are gained along with the loss of any modifications to the creature’s AC for shield and Dexterity.\n\nAs soon as the caster ceases concentration, the spiritual hammer spell ends. A dispel magic spell that includes either the caster or the force in its area of effect has a chance to dispel the spiritual hammer. If an attacked creature has magic resistance, the resistance is checked the first time the spiritual hammer strikes. If the hammer is successfully resisted, the spell is lost. If not, the hammer has its normal full effect for the duration of the spell.\n\nThe material component is a normal war hammer that the priest must hurl toward opponents while uttering a plea to his deity. The hammer disappears when the spell is cast.\n\nNotes: Common for clerics (PHB)."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume Three",
+      "edition": "2e",
+      "printing": "2000"
+    },
+    "published-spell:adnd2-spells-priest-compendium-3:priest-6-spiritual-wrath": {
+      "sections": [
+        {
+          "page": 591,
+          "text": "Spiritual Wrath*\n(Invocation)"
+        },
+        {
+          "page": 591,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Combat"
+              ],
+              [
+                "Level:",
+                "6"
+              ],
+              [
+                "Range:",
+                "300 yds."
+              ],
+              [
+                "Components:",
+                "V, S"
+              ],
+              [
+                "Casting Time:",
+                "1 turn"
+              ],
+              [
+                "Duration:",
+                "Instantaneous"
+              ],
+              [
+                "Area of Effect:",
+                "60 ft. to 120 ft. radius"
+              ],
+              [
+                "Saving Throw:",
+                "½"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 591,
+          "text": "This powerful cooperative spell is rarely invoked since it requires the concerted effort of six or more high-level priests. The casting effort severely weakens the priests, discouraging casual use of this spell.\n\nTo cast the spell, six or more priests must be within a 15-foot radius. Each priest must cast spiritual wrath at the same time. Before beginning the spell, the priests must decide upon the area of effect. The spell causes 10d6 points of damage, plus an additional 1d6 points per priest casting the spell. (The minimum damage, therefore, is 16d6.) Creatures within the area of effect are allowed a saving throw vs. spell to reduce the damage to half.\n\nThe spell strikes as a great wave of force that descends from the sky. Small objects exposed to it must save vs. crushing blow. Structures suffer damage as if hit by a heavy catapult. The force of this spell raises a great cloud of dirt and dust, obscuring the area for 1d4+1 rounds.\n\nThe spell’s area of effect is determined by the number of casters. Each priest contributes 10 feet to the radius of the spell. Six casters would create a spell with a radius of 60 feet. No more than twelve casters can cooperate to cast this spell (maximum of 22d6 damage and a 120-foot radius area of effect).\n\nThe spell is difficult to cast, physically taxing the priests so much that each suffers 3d10 points of damage from the effort (no saving throw).\n\nNotes: Uncommon for priests with major access to the sphere of Combat (ToM)."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume Three",
+      "edition": "2e",
+      "printing": "2000"
+    },
+    "published-spell:adnd2-spells-priest-compendium-3:priest-1-spittle": {
+      "sections": [
+        {
+          "page": 591,
+          "text": "Spittle\n(Alteration)"
+        },
+        {
+          "page": 591,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Combat"
+              ],
+              [
+                "Level:",
+                "1"
+              ],
+              [
+                "Range:",
+                "10 yds."
+              ],
+              [
+                "Components:",
+                "S"
+              ],
+              [
+                "Casting Time:",
+                "1"
+              ],
+              [
+                "Duration:",
+                "1 attack"
+              ],
+              [
+                "Area of Effect:",
+                "1 creature"
+              ],
+              [
+                "Saving Throw:",
+                "Neg."
+              ]
+            ]
+          }
+        },
+        {
+          "page": 591,
+          "text": "This spell allows the priest to generate a disgusting spittle that can paralyze any creature it touches. The priest must make successful attack, and the creature is considered to be is at short range. Any creature struck must make a successful saving throw vs. spell or lose the use of the area struck (see the table below). The attack can be used but once, and the spells ends if not used within 5 rounds of the casting. All effects last 1d4+1 rounds. The DM might alter the hit location chart to account for creature facing or non-humanoid body type.\n\nNotes: Granted by Iuz the Evil of the GREYHAWK setting."
+        },
+        {
+          "page": 591,
+          "text": "Spittle Hit Location Table"
+        },
+        {
+          "page": 591,
+          "table": {
+            "headers": [
+              "1d8 Roll",
+              "Area Struck",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "1",
+                "Head",
+                "Unconscious"
+              ],
+              [
+                "2–4",
+                "Body",
+                "Paralyzed"
+              ],
+              [
+                "5",
+                "Weapon Arm",
+                "No attacks"
+              ],
+              [
+                "6",
+                "Non-weapon Arm",
+                "No shield bonus"
+              ],
+              [
+                "7–8",
+                "Leg",
+                "Movement reduced 50%; lose defensive Dexterity bonuses"
+              ]
+            ]
+          }
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume Three",
+      "edition": "2e",
+      "printing": "2000"
     }
   }
 }

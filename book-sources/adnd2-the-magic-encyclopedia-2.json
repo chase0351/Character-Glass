@@ -393,6 +393,4514 @@
       "book": "The Magic Encyclopedia, Volume Two",
       "edition": "2e",
       "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p77-hammer-plus-2": {
+      "sections": [
+        {
+          "page": 77,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Hammer +2",
+                "650",
+                "6,000",
+                "2011-125"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 125,
+          "table": {
+            "headers": [
+              "Dice",
+              "Result",
+              "Experience Point Value",
+              "G.P. Sale Value"
+            ],
+            "rows": [
+              [
+                "57-60",
+                "Hammer +2",
+                "300",
+                "2,500"
+              ],
+              [
+                "61-62",
+                "Hammer +2",
+                "650",
+                "6,000"
+              ]
+            ]
+          },
+          "title": "III.H. MISCELLANEOUS WEAPONS",
+          "source": {
+            "book": "Dungeon Masters Guide",
+            "edition": "1e",
+            "printing": "2012 Premium reprint of the 1979 first edition"
+          }
+        },
+        {
+          "page": 168,
+          "title": "Miscellaneous Weapons (III.H.)",
+          "text": "The various items listed generally have their bonus applied to both “to hit” and damage dice, whether it is +1, +2, +3, or +4. Any miscellaneous weapon which is not totally self-explanatory is detailed in one of the special paragraphs below:",
+          "source": {
+            "book": "Dungeon Masters Guide",
+            "edition": "1e",
+            "printing": "2012 Premium reprint of the 1979 first edition"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p79-hat-difference": {
+      "sections": [
+        {
+          "page": 79,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Hat, Difference",
+                "1,000",
+                "8,000",
+                "2017-100"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 100,
+          "text": "Hat of Difference: When this dweomered chapeau is donned, the wearer is able to assume the role of a character of any profession different from that he or she actually follows. This magical headgear only empowers assumption of 1st-level ability, but as long as it is worn, the possessor is able to act as a member of the named profession. Any experience thus gained is in the assumed role only, but it is cumulative, so if in several wearings the individual actually goes to 2nd level, then he or she will re-tain that level whenever adorned with the hat and desiring to assume the different profession. Such progress may continue indeﬁnitely, but if the hat is discarded, lost or stolen, or not within a one-mile radius of its own-er for any 24-hour period, then all experience in the different profession is likewise lost. The hit points of the character are always those actually possessed, just as all ability scores are those of the actual character.",
+          "source": {
+            "book": "Unearthed Arcana",
+            "edition": "1e",
+            "printing": "1985 text, 2013 Premium"
+          }
+        },
+        {
+          "page": 88,
+          "table": {
+            "rows": [
+              [
+                "84-88",
+                "Hat of Difference",
+                "1,000",
+                "8,000"
+              ]
+            ],
+            "headers": [
+              "Dice",
+              "Result",
+              "Experience Point Value",
+              "G.P. Sale Value"
+            ]
+          },
+          "title": "TABLE III.E.6.",
+          "source": {
+            "book": "Unearthed Arcana",
+            "edition": "1e",
+            "printing": "1985 text, 2013 Premium"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p79-headband-corusk-mountains": {
+      "sections": [
+        {
+          "page": 79,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Headband, Corusk Mountains",
+                "1,800",
+                "18,000",
+                "2023-080"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 80,
+          "text": "Headband of the Corusk Mountains: Carved from the skull of an ancient white dragon, this headband was enchanted by a powerful wizard who sought to drive the mountain dwarves from their homes and rich mines. Though the magic-user died in a cloud of throwing axes from the dwarven army, the item was never recovered, and\n\nso remains lost (or possibly in someone’s possession) in the Corusk Mountains. The headband allows the wearer to affect white dragons as a potion of white dragon control, and also gives airborne riding proficiency with white dragons a - 2 die roll modifier.\n\nThe wearer is totally resistant to white dragon breath and all effects of cold attacks (spells, weather, or any other type of cold). X.l? value: 1,800 x.p. G.P. value: 18,000 g.p.",
+          "source": {
+            "book": "Greyhawk Adventures",
+            "edition": "1e",
+            "printing": "1988"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p82-horn-azure-sea": {
+      "sections": [
+        {
+          "page": 82,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Horn, Azure Sea",
+                "750",
+                "5,000",
+                "2023-080"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 80,
+          "text": "Horn of the Azure Sea: This magical horn was created by an evil high priest who sought a source of undead to befriend and control. “he mention of this item causes all sailors and ocean-faring merchants great distress, and they refuse to sail with a character whom they suspect of owning the horn.\n\nOnce per week, only at night on the open sea, the horn can summon a ghost ship. The ship appears in 2-5 rounds, materializing from the Ethereal plane into the Border Ethereal, where it can be seen from the Prime Material plane. The vessel is usually large and multi-decked, with two or three masts and tattered sails. It is white and trans-parent, and it makes no sound. For ten turns, it floats beside the ship upon which the summoner stands, then vanishes back into the Deep Ethereal.\n\nAny character who sees the ghost ship must save versus spell or be struck with fear for one turn. The summoner himself is immune from this effect.\n\nThe ghost ship appears to be deserted, but is actually haunted by the following types of undead",
+          "source": {
+            "book": "Greyhawk Adventures",
+            "edition": "1e",
+            "printing": "1988"
+          }
+        },
+        {
+          "page": 80,
+          "table": {
+            "rows": [
+              [
+                "1-2",
+                "1-4 apparitions"
+              ],
+              [
+                "3-4",
+                "1 ghost"
+              ],
+              [
+                "5-7",
+                "3-12 shadows"
+              ],
+              [
+                "8-0",
+                "1-4 spectres"
+              ]
+            ],
+            "headers": [
+              "ldlO Roll",
+              "Undead"
+            ]
+          },
+          "source": {
+            "book": "Greyhawk Adventures",
+            "edition": "1e",
+            "printing": "1988"
+          }
+        },
+        {
+          "page": 81,
+          "text": "These undead do not normally make themselves known, but there is a 75% chance that one of them will transfer to the summoner’s ship. Thereafter it will reluctantly obey the orders of the summoner for the rest of the summoner’s life or until it is destroyed. X.P. value: 750 x.p. G.P. value: 5,000 g.p.",
+          "source": {
+            "book": "Greyhawk Adventures",
+            "edition": "1e",
+            "printing": "1988"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p82-horn-barrier-peaks": {
+      "sections": [
+        {
+          "page": 82,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Horn, Barrier Peaks",
+                "3,000",
+                "18,000",
+                "2023-081"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 81,
+          "text": "Horn of the Barrier Peaks: This iron instrument was enchanted by a dwarven smith to cement the friendship between demi-humans and giant eagles. It is not used often\n\nout of respect to the great birds, but has found occasional use in desperate times.\n\nThe horn is usable only once per week. In areas where giant eagles dwell, it can summon 7-12 giant eagles, and they arrive in 4-7 rounds. If dwarves, elves, or halflings are in danger, the eagles will attack whatever is threatening them and/or carry the demi-humans (and their compan-ions) to safety. The eagles will not fight to the death or risk their lives uselessly, but will call reinforcements if more humans or demi-humans need to be saved from danger.\n\n‘Ib ensure that the eagles continue to answer to the horn’s call, a those rescued must accept a geas to perform some service for the eagles. Failure for all those rescued to do so breaks the ancient pact and causes the horn to shatter. X.P. value: 3,000 x.p. G.P. value: 18,000 g.p.",
+          "source": {
+            "book": "Greyhawk Adventures",
+            "edition": "1e",
+            "printing": "1988"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p82-horn-change": {
+      "sections": [
+        {
+          "page": 82,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Horn, Change",
+                "Relic",
+                "20,000",
+                "2011-158"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 158,
+          "text": "Horn of Change: This ancient artifact exactly resembles any of the more common magical horns such as a horn of blasting, a horn of bubbles, etc. If it is winded 1 time, a power from Table I or an effect from Table III will occur. If the Horn is twice sounded, a power from Table II or an effect from Table VI will",
+          "source": {
+            "book": "Dungeon Masters Guide",
+            "edition": "1e",
+            "printing": "2012 Premium reprint of the 1979 first edition"
+          }
+        },
+        {
+          "page": 158,
+          "text": "occur. If 3 blasts are given, a power from Table V or an effect from Table IV will occur. You must determine the probability of a power or effect. 75%/25% is suggested and then dice for a random result on the appropriate table. Results which are inappropriate should be ignored.",
+          "source": {
+            "book": "Dungeon Masters Guide",
+            "edition": "1e",
+            "printing": "2012 Premium reprint of the 1979 first edition"
+          }
+        },
+        {
+          "page": 124,
+          "table": {
+            "headers": [
+              "Dice",
+              "Result",
+              "G.P. Sale Value*"
+            ],
+            "rows": [
+              [
+                "27",
+                "Horn of Change",
+                "20,000"
+              ]
+            ]
+          },
+          "title": "TABLE (III.E.) Special.",
+          "source": {
+            "book": "Dungeon Masters Guide",
+            "edition": "1e",
+            "printing": "2012 Premium reprint of the 1979 first edition"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p82-horn-valor": {
+      "sections": [
+        {
+          "page": 82,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Horn, Valor",
+                "5,000",
+                "25,000",
+                "2121-138"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 138,
+          "text": "Horn of Valor: This golden horn is indistinguish-able from any other magical horn until it is sounded. When sounded, each unit hearing it who is allied with or loyal to the character sound-ing the horn gains the following benefits. First, the unit gains a +2 bonus to its morale for Id4 BATTLESYSTEM™ rules turns. Second, any routed friendly unit who hears it immediately makes a rally check with a bonus of 2 to its mo-rale (for that check only). (This check is made when the horn is sounded—during the magic phase—rather than in the rally phase. If this addi-tional check is failed, the unit is entitled to a sec-ond check in the rally phase, as normal.)\n\nEnemy units who hear the horn are also affect-ed: they suffer a —1 penalty to morale for Id2 BATTLESYSTEM rules turns.\n\nUnder normal conditions, the sound of the horn can be heard at a range of 24\" . Unusual con-ditions, such as a raging storm, can decrease this range, but the horn can always be heard at a range of 9\" (unless the character blowing the horn is within an area of magical silence, of course).\n\nThe horn of valor can be sounded only once per BATTLESYSTEM Rules turn, and no more than three times in any 12 hour period. If blown a fourth time within this period, it becomes totally nonmagical for Id6 days, and any effects remain-ing from earlier soundings immediately termi-nate. Effects from multiple soundings are not cumulative. (Instantaneous effects such as the au-tomatic rally check for friendly units take place each time the horn is sounded.)",
+          "source": {
+            "book": "Tome of Magic",
+            "edition": "2e",
+            "printing": "1991"
+          }
+        },
+        {
+          "page": 124,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "6",
+                "Horn of Valor",
+                "5,000"
+              ]
+            ]
+          },
+          "title": "Table 12",
+          "source": {
+            "book": "Tome of Magic",
+            "edition": "2e",
+            "printing": "1991"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p82-horn-vast-swamp": {
+      "sections": [
+        {
+          "page": 82,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Horn, Vast Swamp",
+                "1,000",
+                "2,500",
+                "2023-081"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 81,
+          "text": "Horn of the Vast Swamp (C, M): This conch shell was enchanted by a renegade magic-user who was banished by the Count of Sunndi for criminal behavior. The wizard sought to gain power over the inhabitants of his new home, though he paid a heavy price for it (see explanation below).\n\nThe horn summons 7-12 giant toads. Any summoner can command these toads for a number of rounds equal to twice his level. A non-evil summoner must make a saving throw versus spells or lose control of the toads and be attacked by them. Each use of the horn causes the summoner to save versus spells or permanently lose 3 wisdom points. The summoner will not notice the change until his wisdom score drops to 0, when he becomes a giant toad. The cumu-lative changes are:\n\nTotal Wisdom",
+          "source": {
+            "book": "Greyhawk Adventures",
+            "edition": "1e",
+            "printing": "1988"
+          }
+        },
+        {
+          "page": 81,
+          "table": {
+            "rows": [
+              [
+                "3",
+                "glassy eyes, warts"
+              ],
+              [
+                "6",
+                "light green hair"
+              ],
+              [
+                "9",
+                "frog-like facial features, croaking voice"
+              ],
+              [
+                "12",
+                "dark green skin"
+              ],
+              [
+                "15",
+                "bloated body, hunched back"
+              ]
+            ],
+            "headers": [
+              "Points Lost",
+              "Effect"
+            ]
+          },
+          "source": {
+            "book": "Greyhawk Adventures",
+            "edition": "1e",
+            "printing": "1988"
+          }
+        },
+        {
+          "page": 81,
+          "text": "X.P. value: 1000 x.p. G.P. value: 2,500 g.p.",
+          "source": {
+            "book": "Greyhawk Adventures",
+            "edition": "1e",
+            "printing": "1988"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p84-jacinth-inestimable-beauty": {
+      "sections": [
+        {
+          "page": 84,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Jacinth, Inestimable Beauty",
+                "Relic",
+                "100,000",
+                "2011-158"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 158,
+          "text": "Jacinth of Inestimable Beauty: It is said that the finest corundum gem from the heart of the largest mountain was taken and fashioned by the gods themselves to form the Jacinth of Inestimable Beauty. This huge, priceless fiery orange jewel is indescribably beautiful and exquisitely cut in dozens of facets which shoot forth brilliant beams, and all who see it within 20’ or less must save versus magic or be charmed by it. Legend relates that the Jacinth was possessed by the fabled Sultan Jehef Peh’reen for a time and then passed into the Land of Ket and southward into Keoland (see THE WORLD OF GREYHAWK), where all trace disappeared. When the possessor firmly grasps this lustrous orange gem, the following powers/effects are gained:\n\n2 × I: ______________, ______________ 2 × II: ______________, ______________ 1 × III: ______________ 1 × IV: ______________ 1 × V: ______________ 1 × VI: ______________",
+          "source": {
+            "book": "Dungeon Masters Guide",
+            "edition": "1e",
+            "printing": "2012 Premium reprint of the 1979 first edition"
+          }
+        },
+        {
+          "page": 124,
+          "table": {
+            "headers": [
+              "Dice",
+              "Result",
+              "G.P. Sale Value*"
+            ],
+            "rows": [
+              [
+                "32",
+                "Jacinth of Inestimable Beauty",
+                "100,000"
+              ]
+            ]
+          },
+          "title": "TABLE (III.E.) Special.",
+          "source": {
+            "book": "Dungeon Masters Guide",
+            "edition": "1e",
+            "printing": "2012 Premium reprint of the 1979 first edition"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p84-jar-preserving": {
+      "sections": [
+        {
+          "page": 84,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Jar, Preserving",
+                "500",
+                "2,500",
+                "2121-139"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 139,
+          "text": "Jar of Preserving: This piece of magical glassware is able to hold up to one cubic foot of material. The round jar is equipped with a glass lid that screws into place.\n\nAny animal or vegetable matter placed in a jar of preserving enters a form of suspended anima-tion. A rosebud never wilts, for example, and a small animal never ages and does not require food, water, or air. Spell components placed in the jar never lose potency.",
+          "source": {
+            "book": "Tome of Magic",
+            "edition": "2e",
+            "printing": "1991"
+          }
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "9-13",
+                "Jar of Preserving",
+                "500"
+              ]
+            ]
+          },
+          "title": "Table 10",
+          "source": {
+            "book": "Tome of Magic",
+            "edition": "2e",
+            "printing": "1991"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p88-lens-speed-reading": {
+      "sections": [
+        {
+          "page": 88,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Lens, Speed Reading",
+                "500",
+                "2,500",
+                "2121-139"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 139,
+          "text": "Lens of Speed Reading: While looking through this lens, the user can read any book, document, or other written material at three times his nor-mal speed with full comprehension. When used",
+          "source": {
+            "book": "Tome of Magic",
+            "edition": "2e",
+            "printing": "1991"
+          }
+        },
+        {
+          "page": 139,
+          "text": "in conjunction with read magic, the lens of speed reading enables the user to quickly scan scrolls and magical tomes to learn their contents, but it has no effect on the time required to cast spells. The lens will not decipher codes, improve illegi-ble writing, or allow magic to be read without the proper spells.",
+          "source": {
+            "book": "Tome of Magic",
+            "edition": "2e",
+            "printing": "1991"
+          }
+        },
+        {
+          "page": 124,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "8",
+                "Lens of Speed Reading",
+                "500"
+              ]
+            ]
+          },
+          "title": "Table 12",
+          "source": {
+            "book": "Tome of Magic",
+            "edition": "2e",
+            "printing": "1991"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p88-lens-ultravision": {
+      "sections": [
+        {
+          "page": 88,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Lens, Ultravision",
+                "750",
+                "5,000",
+                "2017-101"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 101,
+          "text": "Lens of Ultravision: This circular, faceted prism is fashioned from a per-fect crystal of pale aquamarine. When held before the eye, it enables the user to sense radiation in the ultraviolet spectrum. In effect, the user is able to see in total darkness as if he or she were in bright moonlight. General outlines can be distinguished from up to 240 feet away, and details can be seen clearly for 120 feet distance. Of course, the device must be held so as to be able to look through it. A lens of ultravision is about 1½ inches in diameter.",
+          "source": {
+            "book": "Unearthed Arcana",
+            "edition": "1e",
+            "printing": "1985 text, 2013 Premium"
+          }
+        },
+        {
+          "page": 88,
+          "table": {
+            "rows": [
+              [
+                "19-21",
+                "Lens of Ultravision",
+                "750",
+                "5,000"
+              ]
+            ],
+            "headers": [
+              "Dice",
+              "Result",
+              "Experience Point Value",
+              "G.P. Sale Value"
+            ]
+          },
+          "title": "TABLE III.E.7.",
+          "source": {
+            "book": "Unearthed Arcana",
+            "edition": "1e",
+            "printing": "1985 text, 2013 Premium"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p90-locket-great-kingdom": {
+      "sections": [
+        {
+          "page": 90,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Locket, Great Kingdom",
+                "3,500",
+                "25,000",
+                "2023-081"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 81,
+          "text": "Locket of the Great Kingdom (M): This item was cre-ated by a wizard who greatly feared death. It has since been used by two or three other spellcasters, though usu-ally at the expense of another living creature. Under stress the locket makes saving throws as a hard metal.\n\nWhen the command word is spoken, the locket draws in the magic-user’s psyche (soul) and holds it safe. If the char-\n\nacter later dies, his or her life force travels to the locket (cf. magic jar spell). If the owner is on a different plane than the locket, his life force has 7 days to return to locket or the psyche departs to the outer plane of the character’s align-ment. Once the life force is in the locket, it is aware of events that occur in a 50’ radius, though it cannot commu-nicate with creatures that are not telepathic or have appro-priate spell abilities. If the locket is destroyed while containing a psyche but no life force, the psyche is utterly and irrevocably annihilated; but if it is destroyed while containing the life force, the psyche travels to the outer plane of the character’s alignment, allowing resurrection.\n\nThe locket allows the life force three spell-like abilities, each usable once per day: animate dead (a single skeleton or body only), magic jar (as the magic-user’s spell), and feeblemind, at the user’s own level. Note that an animated body (zombie) or skeleton has all the characteristics of the monster, but has the user’s intelligence. Also, a zombie that is animated for more than 60 days must save versus death each additional day or turn into a skeleton. X.P. value: 3,500 x.p. G.P. value: 25,000 g.p.",
+          "source": {
+            "book": "Greyhawk Adventures",
+            "edition": "1e",
+            "printing": "1988"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p90-mace-plus-4": {
+      "sections": [
+        {
+          "page": 90,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Mace +4",
+                "1,500",
+                "15,000",
+                "2011-125"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 125,
+          "table": {
+            "headers": [
+              "Dice",
+              "Result",
+              "Experience Point Value",
+              "G.P. Sale Value"
+            ],
+            "rows": [
+              [
+                "77",
+                "Mace +4",
+                "1,500",
+                "15,000"
+              ]
+            ]
+          },
+          "title": "III.H. MISCELLANEOUS WEAPONS",
+          "source": {
+            "book": "Dungeon Masters Guide",
+            "edition": "1e",
+            "printing": "2012 Premium reprint of the 1979 first edition"
+          }
+        },
+        {
+          "page": 168,
+          "title": "Miscellaneous Weapons (III.H.)",
+          "text": "The various items listed generally have their bonus applied to both “to hit” and damage dice, whether it is +1, +2, +3, or +4. Any miscellaneous weapon which is not totally self-explanatory is detailed in one of the special paragraphs below:",
+          "source": {
+            "book": "Dungeon Masters Guide",
+            "edition": "1e",
+            "printing": "2012 Premium reprint of the 1979 first edition"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p91-machine-lum-the-mad": {
+      "sections": [
+        {
+          "page": 91,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Machine, Lum the Mad",
+                "Relic",
+                "72,500",
+                "2011-159"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 159,
+          "text": "Machine of Lum the Mad: Perhaps this strange device was built by gods long forgotten and survived the eons since their passing, for it is incredibly ancient and of workmanship unlike anything known today. The Machine was used by Baron Lum to build an empire, but what has since become of this ponderous mechanism none can say. Legends report that it has 60 levers, 40 dials, and 20 switches (but only about one-half still function). Singly or in combination, these controls will generate all sorts of powers and effects.\n\nThe Machine is delicate, intricate, bulky and very heavy (5,500 pounds). It cannot be moved normally, and any serious jolt will set off and then destroy 1-4 functions of the artifact which can never be restored. It has a booth of a size suitable for 4 man-sized creatures (4’ × 5’ × 7’) to stand inside, and if a creature or object is placed therein and the Machine’s controls are worked, something might happen.\n\nYou must matrix the 60 levers, 40 dials, and 20 switches, showing which will perform functions. You may opt to include powers and/or effects of your own devising:\n\n___________, ___________, ___________,___________, ___________, 15 × I: ___________, ___________, ___________,___________, ___________, ___________, ___________, ___________,___________, ___________ ___________, ___________, ___________,___________, ___________, 15 × II: ___________, ___________, ___________,___________, ___________, ___________, ___________, ___________,___________, ___________ 10 × III: ___________, ___________, ___________,___________, ___________, ___________, ___________, ___________,___________, ___________ 10 × IV: ___________, ___________, ___________,___________, ___________, ___________, ___________, ___________,___________, ___________ ___________, ___________, ___________,___________, ___________, 15 × V: ___________, ___________, ___________,___________, ___________, ___________, ___________, ___________,___________, ___________ ___________, ___________, ___________,___________, ___________ 5 × VI:",
+          "source": {
+            "book": "Dungeon Masters Guide",
+            "edition": "1e",
+            "printing": "2012 Premium reprint of the 1979 first edition"
+          }
+        },
+        {
+          "page": 124,
+          "table": {
+            "headers": [
+              "Dice",
+              "Result",
+              "G.P. Sale Value*"
+            ],
+            "rows": [
+              [
+                "38",
+                "Machine of Lum the Mad",
+                "72,500"
+              ]
+            ]
+          },
+          "title": "TABLE (III.E.) Special.",
+          "source": {
+            "book": "Dungeon Masters Guide",
+            "edition": "1e",
+            "printing": "2012 Premium reprint of the 1979 first edition"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p91-mantle-celestian": {
+      "sections": [
+        {
+          "page": 91,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Mantle, Celestian",
+                "1,500",
+                "15,000",
+                "2017-101"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 101,
+          "text": "Mantle of Celestian: This garment is of black cloth — the color of the 7th Order of clerics of Celestian. It is otherwise unremarkable. If magic is checked for, the mantle will radiate an aura of alteration. The principal",
+          "source": {
+            "book": "Unearthed Arcana",
+            "edition": "1e",
+            "printing": "1985 text, 2013 Premium"
+          }
+        },
+        {
+          "page": 101,
+          "text": "power of this wrap is to enable the wearer to exist in the cold void of outer space. Its wearer can breathe and feel as if he or she were in a cool, well-ventilated place where any oxygen-breathing creature could exist. It also protects against poison gases of all sorts. The mantle also provides +1 on all saving throws versus electricity, ﬁre, and noise (including drums of deafening or panic, roaring, thunder). The mantle is also well suited for travel, having the following qualities:",
+          "source": {
+            "book": "Unearthed Arcana",
+            "edition": "1e",
+            "printing": "1985 text, 2013 Premium"
+          }
+        },
+        {
+          "page": 101,
+          "table": {
+            "rows": [
+              [
+                "Food:",
+                "The wearer may simply reach inside one of its many pockets and ﬁnd sufﬁcient rations for one person for one day; this nourishment is available once per day."
+              ],
+              [
+                "Drink:",
+                "In another pocket there will be a small ewer which will provide up to seven gallons of water, pouring cold or warm as the pourer commands. Such a draught is obtainable once per day."
+              ],
+              [
+                "Shelter:",
+                "The wearer will not grow cold or hot or become wet or damp while wearing the mantle."
+              ]
+            ]
+          },
+          "source": {
+            "book": "Unearthed Arcana",
+            "edition": "1e",
+            "printing": "1985 text, 2013 Premium"
+          }
+        },
+        {
+          "page": 101,
+          "text": "Belongings: The mantle has seven large and seven small pockets,\n\nand only one of each are needed for food and water, so the remaining 12 can be used to store whatever is de-sired (up to 70 gp weight in the small pockets or 140 gp weight in the large) with no bulk, bulge, or added weight.\n\nThe mantle also has a special power which is conveyed to the wearer only if he or she is a cleric of Celestian, whether druidical or not. This dweomer enables the wearer to “see” the aura of any stranger met along the way, so as to give warning of evil, neutral, or good intent. The power is not automatically bestowed, however, for the wearer must concentrate to sense the aura.",
+          "source": {
+            "book": "Unearthed Arcana",
+            "edition": "1e",
+            "printing": "1985 text, 2013 Premium"
+          }
+        },
+        {
+          "page": 88,
+          "table": {
+            "rows": [
+              [
+                "22-23",
+                "Mantle of Celestian",
+                "1,500",
+                "15,000"
+              ]
+            ],
+            "headers": [
+              "Dice",
+              "Result",
+              "Experience Point Value",
+              "G.P. Sale Value"
+            ]
+          },
+          "title": "TABLE III.E.7.",
+          "source": {
+            "book": "Unearthed Arcana",
+            "edition": "1e",
+            "printing": "1985 text, 2013 Premium"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p91-manual-dogmatic-methods": {
+      "sections": [
+        {
+          "page": 91,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Manual, Dogmatic Methods",
+                "—",
+                "5,000",
+                "2121-139"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 139,
+          "text": "Manual of Dogmatic Methods: This silver-bound book, studded with jewels, appears to be a tome of considerable value. The book is actually cursed, although this is not immediately obvious.\n\nThe manual has the power to provide advice on any action that its owner might consider tak-ing. The owner need only open to any page in the book, and there before him will be a list of actions, most of them ritualistic in nature, to in-sure the success of any project he undertakes.\n\nThe first time the book is used, the owner is suddenly struck with the idea that he now owns a source of information that can give him valuable advice on any matter. It becomes a guide for his whole life. He will not share the book or let any-one take it away from him. If anyone tries to re-move it, he will fight to keep the book.",
+          "source": {
+            "book": "Tome of Magic",
+            "edition": "2e",
+            "printing": "1991"
+          }
+        },
+        {
+          "page": 140,
+          "text": "Following the first use of the book, the owner cannot do anything without first checking the book. The information in the manual is com-pletely worthless, but the owner of the book does not realize this. The pages in the manual change constantly, offering its owner an obscure (and usually ridiculous) ritual to perform before doing anything. Thus, if a character is about to go into battle, he might check the book and find several exercises he should undertake to loosen his mus-cles. If he is going to speak to a duke, he might find instructions for the color of his clothing ac-cording to the day of the year and the time of day of the meeting. If he is going to pray to his god for a spell, he might find six pages of cleansing rituals that should be performed first.\n\nThe manual's instructions are almost never harmful, but they might delay the owner's actions at a crucial moment.\n\nWhenever a character is in a situation that re-quires hasty action (for example, he is attacked), the book will delay its owner by Id8 rounds. If the owner is preparing for a lengthy activity (a long trip, for example), he will be busy for Id4 days getting ready for the event. The DM should be creative in detailing the tasks the owner must perform before he can comfortably commit him-self to his goal.\n\nThe compulsion to follow the manual's instruc-tions can be ended with a remove curse spell. Fol-lowing this, the next person to open the book becomes its new owner. If an owner should die, the book becomes the property of the next person to open its cover.\n\nIf possible, the DM should hint that the charac-ter is actually gaining bonuses for using the book, while allowing the other characters in the group to figure out the effects for themselves.",
+          "source": {
+            "book": "Tome of Magic",
+            "edition": "2e",
+            "printing": "1991"
+          }
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "1-7",
+                "Manual of Dogmatic Methods",
+                "—"
+              ]
+            ]
+          },
+          "title": "Table 7",
+          "source": {
+            "book": "Tome of Magic",
+            "edition": "2e",
+            "printing": "1991"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p93-medallion-malog": {
+      "sections": [
+        {
+          "page": 93,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Medallion, Malog",
+                "1,500",
+                "7,500",
+                "2023-081"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 81,
+          "text": "Medallion of Malog (M): Hung on a golden necklace, this medallion was created in the evil temples of the capital of the Horned Society. It allows any magic-user with a mini-mum of 12 intelligence and 10 wisdom to perform a mon-ster summoning V spell once per week. X.P. value: 1,500 x.p. G.P. value: 7,500 g.p.",
+          "source": {
+            "book": "Greyhawk Adventures",
+            "edition": "1e",
+            "printing": "1988"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p93-medallion-spell-exchange": {
+      "sections": [
+        {
+          "page": 93,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Medallion, Spell Exchange",
+                "3,000",
+                "15,000",
+                "2121-140"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 140,
+          "text": "Medallion of Spell Exchange: This medallion al-lows the spellcaster to exchange one memorized spell of up to 6th level for others of lower levels, rather in the manner of Mordenkainen's lucubra-tion. The wizard loses the sacrificed spell and re-calls one or more spells from those he had memorized and cast within the past 24 hours. The total levels of these spells must be one less in sum than the spell sacrificed. For example, by sacrific-ing a 5th-level spell, a wizard could recall one lst-and one 3rd-level spell, two 2nd-level spells, four lst-level spells, and so on. The medallion can function only once per day. The wizard must have available any spell components required for exchanged spells.",
+          "source": {
+            "book": "Tome of Magic",
+            "edition": "2e",
+            "printing": "1991"
+          }
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "13-14",
+                "Medallion of Spell Exchange (W)",
+                "3,000"
+              ]
+            ]
+          },
+          "title": "Table 8",
+          "source": {
+            "book": "Tome of Magic",
+            "edition": "2e",
+            "printing": "1991"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p94-military-pick-plus-1": {
+      "sections": [
+        {
+          "page": 94,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Military Pick +1",
+                "350",
+                "2,500",
+                "2011-125"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 125,
+          "table": {
+            "headers": [
+              "Dice",
+              "Result",
+              "Experience Point Value",
+              "G.P. Sale Value"
+            ],
+            "rows": [
+              [
+                "78-80",
+                "Military Pick +1",
+                "350",
+                "2,500"
+              ]
+            ]
+          },
+          "title": "III.H. MISCELLANEOUS WEAPONS",
+          "source": {
+            "book": "Dungeon Masters Guide",
+            "edition": "1e",
+            "printing": "2012 Premium reprint of the 1979 first edition"
+          }
+        },
+        {
+          "page": 168,
+          "title": "Miscellaneous Weapons (III.H.)",
+          "text": "The various items listed generally have their bonus applied to both “to hit” and damage dice, whether it is +1, +2, +3, or +4. Any miscellaneous weapon which is not totally self-explanatory is detailed in one of the special paragraphs below:",
+          "source": {
+            "book": "Dungeon Masters Guide",
+            "edition": "1e",
+            "printing": "2012 Premium reprint of the 1979 first edition"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p95-mirror-simple-order": {
+      "sections": [
+        {
+          "page": 95,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Mirror, Simple Order",
+                "—",
+                "3,000",
+                "2121-140"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 140,
+          "text": "Mirror of Simple Order: When a character steps in front of this mirror, he sees a strangely distort-ed image of himself. The reflection moves as he does, but the face reflected in the mirror is the im-age of an ordinary face. There are eyes, a mouth, and a nose, but all lack character. Although the figure moves as the character does, it is shorter or taller than he is, adjusted in whatever direction approaches the average height of the character's race. Any clothing worn by the character is al-tered as well. Bright colors will be muted, appear-ing to be shades of grey. Any ornamental work on armor, weapons, or clothing will be gone.\n\nIf the character stands in front of the mirror for more than two rounds, he is instantly poly-morphed into the image in the mirror. The poly-morphed character must succeed on a system shock roll to survive the change.\n\nLike the polymorph other spell, there is a chance that the subject's personality and mentality change into that of the new form. In this case, each of his ability scores becomes 11 and his hit points be-come the average for his Hit Dice at his level. He retains his level and class, but is not as exceptional as he might have been. He is bland and boring. The character's alignment changes to lawful neu-tral, and he becomes interested in little else other than setting order to the world. He passionlessly travels to wipe out chaos wherever he finds it.",
+          "source": {
+            "book": "Tome of Magic",
+            "edition": "2e",
+            "printing": "1991"
+          }
+        },
+        {
+          "page": 141,
+          "text": "All effects of the mirror can be removed through a dispel magic spell. Until the effects are removed, however, the character is unaware that any change has occured.",
+          "source": {
+            "book": "Tome of Magic",
+            "edition": "2e",
+            "printing": "1991"
+          }
+        },
+        {
+          "page": 124,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "12",
+                "Mirror of Simple Order",
+                "—"
+              ]
+            ]
+          },
+          "title": "Table 12",
+          "source": {
+            "book": "Tome of Magic",
+            "edition": "2e",
+            "printing": "1991"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p96-morning-star-plus-1": {
+      "sections": [
+        {
+          "page": 96,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Morning Star +1",
+                "400",
+                "3,000",
+                "2011-125"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 125,
+          "table": {
+            "headers": [
+              "Dice",
+              "Result",
+              "Experience Point Value",
+              "G.P. Sale Value"
+            ],
+            "rows": [
+              [
+                "81-83",
+                "Morning Star +1",
+                "400",
+                "3,000"
+              ]
+            ]
+          },
+          "title": "III.H. MISCELLANEOUS WEAPONS",
+          "source": {
+            "book": "Dungeon Masters Guide",
+            "edition": "1e",
+            "printing": "2012 Premium reprint of the 1979 first edition"
+          }
+        },
+        {
+          "page": 168,
+          "title": "Miscellaneous Weapons (III.H.)",
+          "text": "The various items listed generally have their bonus applied to both “to hit” and damage dice, whether it is +1, +2, +3, or +4. Any miscellaneous weapon which is not totally self-explanatory is detailed in one of the special paragraphs below:",
+          "source": {
+            "book": "Dungeon Masters Guide",
+            "edition": "1e",
+            "printing": "2012 Premium reprint of the 1979 first edition"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p97-necklace-almor": {
+      "sections": [
+        {
+          "page": 97,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Necklace, Almor",
+                "—",
+                "2,000",
+                "2023-082"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 82,
+          "text": "Necklace of Almor: Appearing as a rusted, worthless piece of jewelry, this item was enchanted by a spiteful wiz-ard who wore the it all of his life. Ironically, his peaceful death did not activate its vengeful powers. Other wearers have since used it.\n\nThe item is cursed, it cannot be removed once it is put on except with the aid of a remove curse spell. Its magic takes effect only if an intelligent creature causes the wearer’s vie lent death. Nine days aRer death, the wearer rises as a walk-ing corpse, whose single goal is to destroy those responsible for its death. It will ignore any except those who interfere with it, and then only until the interference ends.\n\nThe power of the item animates the body, allowing it to regenerate damage as a troll (3 hp per round), or to animate a fresh body nearby if the original body was destroyed. The animated corpse is immune to clerical turns, holy water, or other clerical items; the only sure way to destroy the body is to burn it to ashes.\n\nFor purposes of combat, the animated corpse will have 8 hit dice, and will attack by strangling for 2d8 points of damage, which is continuous once the initial attack succeeds. It single mindedly attacks the creature responsible for its death.\n\nAlthough all damage will be eventually regenerated (or another body taken), the corpse will show an irreversible process of decay. After 15 days, during which the wearer will try to take his revenge, the character’s psyche can no longer remain and will depart forever from the Prime Material Plane; neither reincarnation nor resurrection is possible once this occurs.",
+          "source": {
+            "book": "Greyhawk Adventures",
+            "edition": "1e",
+            "printing": "1988"
+          }
+        },
+        {
+          "page": 82,
+          "text": "There is a 50% chance that the wearer will transfer his vengence to others than the creature responsible for its death, under the following conditions: 1) the others were with the primary subject when the wearer was killed, 2) the others aided the primary subject and were present when the primary subject was slain, and 3) the others slew the primary subject, frustrating the wearer’s desire for revenge. Otherwise, the wearer departs when his vengence is completed or his time runs out. X.P. value: -- x.p. G.P. value: 2,000 g.p.",
+          "source": {
+            "book": "Greyhawk Adventures",
+            "edition": "1e",
+            "printing": "1988"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p101-oil-preservation": {
+      "sections": [
+        {
+          "page": 101,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Oil, Preservation",
+                "750",
+                "4,000",
+                "2121-127"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 127,
+          "text": "Oil of Preservation: Any nonliving, non-magical object may be coated with a layer of oil of preser-vation. If every surface of the object is covered, it will suffer no ill effects from the passage of time. Thus, wood will not rot, metal will not rust, and masonry will not crumble. The oil provides pro-",
+          "source": {
+            "book": "Tome of Magic",
+            "edition": "2e",
+            "printing": "1991"
+          }
+        },
+        {
+          "page": 127,
+          "text": "tection from both natural and magical aging.\n\nOne flask of oil of preservation will protect 1 cubic foot of surface area. The effects of the oil wear off after one century, at which time normal aging resumes.",
+          "source": {
+            "book": "Tome of Magic",
+            "edition": "2e",
+            "printing": "1991"
+          }
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "14-15",
+                "Oil of Preservation",
+                "750"
+              ]
+            ]
+          },
+          "title": "Table 4",
+          "source": {
+            "book": "Tome of Magic",
+            "edition": "2e",
+            "printing": "1991"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p105-philter-beauty": {
+      "sections": [
+        {
+          "page": 105,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Philter, Beauty",
+                "250",
+                "1,500",
+                "2017-091"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 91,
+          "text": "Philter of Beauty: When this substance is consumed, the individual gains +1 on charisma (18 maximum) and +1 to +4 on his or her comeli-ness score for the duration of the liquid’s effect. All reactions pertain-ing to charisma and comeliness apply, but if the effects wear off within sight of any creature that was inﬂuenced by the enhanced charisma and comeliness, then the creature(s) will certainly have a hostile reaction to this turn of events and attack the individual.",
+          "source": {
+            "book": "Unearthed Arcana",
+            "edition": "1e",
+            "printing": "1985 text, 2013 Premium"
+          }
+        },
+        {
+          "page": 84,
+          "table": {
+            "rows": [
+              [
+                "71-75",
+                "Philter of Beauty",
+                "250",
+                "1,500"
+              ]
+            ],
+            "headers": [
+              "Dice",
+              "Result",
+              "Experience Point Value",
+              "G.P. Sale Value"
+            ]
+          },
+          "title": "III.A.2. POTIONS",
+          "source": {
+            "book": "Unearthed Arcana",
+            "edition": "1e",
+            "printing": "1985 text, 2013 Premium"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p106-pick-earth-parting": {
+      "sections": [
+        {
+          "page": 106,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Pick, Earth Parting",
+                "5,000",
+                "25,000",
+                "2121-142"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 142,
+          "text": "Pick of Earth Parting: This enchanted pick allows its wielder to cut through elemental earth quickly. The wielder of the pick must have strength of 17 or better. By repeatedly swinging the pick at ele-mental earth, the wielder can carve out a 10' x 10' x 60' tunnel per round. The pick's magi-cal properties create a smooth, clean surface re-gardless of the mining skill of the user. All rubble from the excavation magically disappears, leav-ing a clear passage.",
+          "source": {
+            "book": "Tome of Magic",
+            "edition": "2e",
+            "printing": "1991"
+          }
+        },
+        {
+          "page": 124,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "15",
+                "Pick of Earth Parting",
+                "5,000"
+              ]
+            ]
+          },
+          "title": "Table 12",
+          "source": {
+            "book": "Tome of Magic",
+            "edition": "2e",
+            "printing": "1991"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p112-powder-black-veil": {
+      "sections": [
+        {
+          "page": 112,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Powder, Black Veil",
+                "1,000",
+                "5,000",
+                "2121-127"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 127,
+          "text": "Powder of the Black Veil: This sooty, black pow-der causes temporary magical blindness to all those in the area of effect. If a creature's saving throw is successful, he suffers no effects. If the roll fails, the creature is blinded and suffers a — 4 penalty to attack rolls, a - 4 penalty to Armor Class, and a +2 penalty to initiative rolls. Blind-ness persists each round until the victim succeeds at a saving throw vs. spell, at which time the ef-fect is instantly negated. An entire packet or blow tube must be used for each application.",
+          "source": {
+            "book": "Tome of Magic",
+            "edition": "2e",
+            "printing": "1991"
+          }
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "6-7",
+                "Powder of the Black Veil",
+                "1,000"
+              ]
+            ]
+          },
+          "title": "Table 11",
+          "source": {
+            "book": "Tome of Magic",
+            "edition": "2e",
+            "printing": "1991"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p112-powder-magic-detection": {
+      "sections": [
+        {
+          "page": 112,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Powder, Magic Detection",
+                "1,000",
+                "5,000",
+                "2121-127"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 127,
+          "text": "Powder of Magic Detection: Under close inspec-tion, this ordinary-looking powder can be seen",
+          "source": {
+            "book": "Tome of Magic",
+            "edition": "2e",
+            "printing": "1991"
+          }
+        },
+        {
+          "page": 128,
+          "text": "for what it truly is—an extremely fine powder of minute, crystalline granules. When this powder contacts a magical object, the crystals spark and flash with a rainbow of colors. This effect does not reveal the nature or intensity of the enchantment—only that the item is magical.\n\nA small pinch of powder is needed for each use, no matter how large or small the object. Each packet contains ldlO + 10 pinches. Powder that is placed on a nonmagical item yields no ef-fect and cannot be reused.",
+          "source": {
+            "book": "Tome of Magic",
+            "edition": "2e",
+            "printing": "1991"
+          }
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "12-13",
+                "Powder of Magic Detection",
+                "1,000"
+              ]
+            ]
+          },
+          "title": "Table 11",
+          "source": {
+            "book": "Tome of Magic",
+            "edition": "2e",
+            "printing": "1991"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p113-prism-light-splitting": {
+      "sections": [
+        {
+          "page": 113,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Prism, Light Splitting",
+                "1,500",
+                "7,500",
+                "2121-142"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 142,
+          "text": "Prism of Light Splitting: This useful device re-fracts light into the three primary colors of light—red, blue, and green. The user can choose the color of light that is emitted by the prism.\n\nWhen creating a magical fluid or powder, the wizard casts the enchant an item spell. Following this, the wizard may use the prism of light split-ting to shine a blue, red, or green beam of light on the mixture. The light must shine on the sub-stance for one full day. At the end of this time, the material gains an additional magical property, depending upon the color of the beam employed.\n\nRed: The potion, powder, or aromatic oil is\n\nstronger than normal; targets of its effects suffer a - 2 saving throw penalty. Blue: The duration of the magical potion, pow-\n\nder, or fragrance's effect is doubled. Green: The amount of liquid or powder is dou-\n\nbled; the wizard now has enough for two potions, powders, or aromatic oils.",
+          "source": {
+            "book": "Tome of Magic",
+            "edition": "2e",
+            "printing": "1991"
+          }
+        },
+        {
+          "page": 124,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "16",
+                "Prism of Light Splitting",
+                "1,500"
+              ]
+            ]
+          },
+          "title": "Table 13",
+          "source": {
+            "book": "Tome of Magic",
+            "edition": "2e",
+            "printing": "1991"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p113-prison-zagyg": {
+      "sections": [
+        {
+          "page": 113,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Prison, Zagyg",
+                "2,750",
+                "25,000",
+                "2017-102"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 102,
+          "text": "Prison of Zagyg: Only ﬁve of these brass devices are thought to exist. Each is nearly identical, appearing to be nothing more than a small, well-made birdcage. No amount of normal handling or examination will reveal it to be magical, but if a detect magic spell is cast upon one, it is 50% likely to show a vague dweomer of uncertain nature — either no class of magic or an erroneous one will be detected. Each prison-cage has a permanent anti-magic and non-detection spell in and upon it. Each such item attunes itself to the magic-user possessing it when he or she learns the wording which activates that particular Prison of Zagyg. Speaking the activation word has two effects: First, the door to the cage is im-mediately held fast by a wizard lock spell as if the possessor had cast it, and that portal can be opened only from the outside by a character of the magic-user profession who can normally overcome such a wizard lock without resorting to additional magic. Second, the cage is attuned to a single trigger word which will enable its possessor to imprison a creature within the cage by invoking an enchantment of 1 round casting time. This command spell must name the true name of the creature to be imprisoned, or else its history (in great detail) in the case of creatures without a name. If the creature being commanded into imprisonment fails to make its saving throw versus spell, it shrinks to about ¼ foot in height and is instantaneously transported into the cage. Since magic does not function within the cage, the imprisoned creature cannot itself escape. It can be freed by a magic-user able to open the door of the device or by any other being who can do so by use of a wish or an alter reality spell. A Prison of Zagyg cannot be harmed or affected by the use of force or magic. Any creature inside cannot be located by any means except actual sight or hearing due to normal proximity. Naturally, the possessor can free a prisoner by use of a single freedom word. Once freed, the former captive is restored to its former size and abilities. Im-prisoned creatures need neither food nor drink when in the cage, for its magic negates the need for either.",
+          "source": {
+            "book": "Unearthed Arcana",
+            "edition": "1e",
+            "printing": "1985 text, 2013 Premium"
+          }
+        },
+        {
+          "page": 88,
+          "table": {
+            "rows": [
+              [
+                "38",
+                "Prison of Zagyg (M)",
+                "2,750",
+                "25,000"
+              ]
+            ],
+            "headers": [
+              "Dice",
+              "Result",
+              "Experience Point Value",
+              "G.P. Sale Value"
+            ]
+          },
+          "title": "TABLE III.E.7.",
+          "source": {
+            "book": "Unearthed Arcana",
+            "edition": "1e",
+            "printing": "1985 text, 2013 Premium"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p114-quill-law": {
+      "sections": [
+        {
+          "page": 114,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Quill, Law",
+                "7,000",
+                "35,000",
+                "2121-143"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 143,
+          "text": "Quill of Law: This magical pen is used by despots and good rulers alike to ensure that their laws and proclamations are obeyed. Anyone reading a posted proclamation or law that was written with the pen must obey the law, regardless of whether it is a good law.\n\nThis effect applies only to persons who actu-ally see the written message. If a person knows about the law but has not read a notice written with the quill, he still has the option to obey or break the law. Once he has read it, however, he must obey it.\n\nThe magical effect is limited in that only the three most recent laws written with the quill maintain this power. Laws written prior to the most recent three can still be the law, but citizens are not compelled to obey them.\n\nCreatures with 15 or greater Intelligence and 12 or more Hit Dice or levels are entitled to a saving throw vs. spell when viewing the proclamation. If the saving throw is successful, the effect is ne-gated and the person is left to his own moral deci-sions.",
+          "source": {
+            "book": "Tome of Magic",
+            "edition": "2e",
+            "printing": "1991"
+          }
+        },
+        {
+          "page": 124,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "17",
+                "Quill of Law",
+                "7,000"
+              ]
+            ]
+          },
+          "title": "Table 13",
+          "source": {
+            "book": "Tome of Magic",
+            "edition": "2e",
+            "printing": "1991"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p116-recorder-ye-cind": {
+      "sections": [
+        {
+          "page": 116,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Recorder, Ye’Cind",
+                "Relic",
+                "80,000",
+                "2011-160"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 160,
+          "text": "Recorder of Ye’Cind: This most magical wind instrument needs no musician to play upon it, for the Recorder itself can play the most complicated of airs upon command. It will always sound an alarm if anything belonging to its possessor (including itself) is stolen while within 30’ of it, and the Recorder is able to give information through music to its possessor by playing certain tunes and songs with clue words in their lyrics if the character desires information of what has taken place within 30’ of the instrument. It is also rumored that the device can communicate other information, as well as cast certain spells, by means of its notes. Its other powers and effects are:\n\n___________, ___________, ___________, ___________, ___________ 5 × I: 2 × II: ___________, ___________ 1 × III: ___________ 1 × IV: ___________ 1 × V: ___________ 1 × VI: ___________",
+          "source": {
+            "book": "Dungeon Masters Guide",
+            "edition": "1e",
+            "printing": "2012 Premium reprint of the 1979 first edition"
+          }
+        },
+        {
+          "page": 124,
+          "table": {
+            "headers": [
+              "Dice",
+              "Result",
+              "G.P. Sale Value*"
+            ],
+            "rows": [
+              [
+                "65-66",
+                "Recorder of Ye’Cind",
+                "80,000"
+              ]
+            ]
+          },
+          "title": "TABLE (III.E.) Special.",
+          "source": {
+            "book": "Dungeon Masters Guide",
+            "edition": "1e",
+            "printing": "2012 Premium reprint of the 1979 first edition"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p116-ring-armoring": {
+      "sections": [
+        {
+          "page": 116,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Ring, Armoring",
+                "2,000",
+                "10,000",
+                "2121-128"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 128,
+          "text": "Ring of Armoring: A wizard wearing this ring gains an additional +1 bonus to any AC bonus he receives from casting a spell upon himself. Thus, an armor spell grants the wizard AC 5 in-stead of AC 6, and a shield spell grants the wizard AC 1 versus hand-hurled missiles instead of AC\n\n2. Restrictions that apply to a spell (for example, armor does not affect a character already wear-ing armor) are in no way altered through use of this ring.",
+          "source": {
+            "book": "Tome of Magic",
+            "edition": "2e",
+            "printing": "1991"
+          }
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "4-6",
+                "Armoring (W)",
+                "2,000"
+              ]
+            ]
+          },
+          "title": "Table 5",
+          "source": {
+            "book": "Tome of Magic",
+            "edition": "2e",
+            "printing": "1991"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p117-ring-boccob": {
+      "sections": [
+        {
+          "page": 117,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Ring, Boccob",
+                "250",
+                "2,500",
+                "2017-092"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 92,
+          "text": "Ring of Boccob: This ornate piece of jewelry initially appears to be a valuable but non-magical ring. Even magical detection of the most pow-erful sort will not reveal the dweomer of the item. The function of the ring comes into play whenever the wearer is assailed by some magical device which actually contacts his or her person — the magical device will mal-function, failing to affect its intended target, and if it does not save versus the power of the ring, it will furthermore be turned into a non-magical item. Whenever the ring cancels the power of an item in this fashion, it will cease to function for 1-4 hours thereafter. After this period of quiescence, it will operate normally again. Note that single-use magic items, such as a magic arrow or crossbow bolt or a javelin of lightning, will not have their function cancelled by the ring, but will merely give the wearer protection from their magical effects. This immunity from magical effect does not prevent normal damage from being administered by such an item. Saving throws for items against the cancellation power of the ring are as follows:",
+          "source": {
+            "book": "Unearthed Arcana",
+            "edition": "1e",
+            "printing": "1985 text, 2013 Premium"
+          }
+        },
+        {
+          "page": 92,
+          "table": {
+            "rows": [
+              [
+                "1",
+                "Automatic failure for any item"
+              ],
+              [
+                "2",
+                "Saving throw for relics"
+              ],
+              [
+                "3",
+                "Saving throw for artifacts"
+              ],
+              [
+                "4",
+                "Saving throw for hand-held weapons"
+              ],
+              [
+                "5",
+                "Saving throw for rods and staves"
+              ],
+              [
+                "6",
+                "Saving throw for all other items"
+              ],
+              [
+                "7-20",
+                "Any item saves on a roll in this range"
+              ]
+            ]
+          },
+          "source": {
+            "book": "Unearthed Arcana",
+            "edition": "1e",
+            "printing": "1985 text, 2013 Premium"
+          }
+        },
+        {
+          "page": 85,
+          "table": {
+            "rows": [
+              [
+                "21-22",
+                "Boccob",
+                "250",
+                "2,500"
+              ]
+            ],
+            "headers": [
+              "Dice",
+              "Result",
+              "Experience Point Value",
+              "G.P. Sale Value"
+            ]
+          },
+          "title": "III.C.2. RINGS",
+          "source": {
+            "book": "Unearthed Arcana",
+            "edition": "1e",
+            "printing": "1985 text, 2013 Premium"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p117-ring-bureaucratic-wizardry": {
+      "sections": [
+        {
+          "page": 117,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Ring, Bureaucratic Wizardry",
+                "—",
+                "1,500",
+                "2121-128"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 128,
+          "text": "Ring of Bureaucratic Wizardry: This cursed ring is indistinguishable from a ring of wizardry, but has one important difference. When a wizard casts any spell while wearing the ring, a sheaf of papers and a quill pen suddenly appear in his hand. The papers are forms that must be filled out in triplicate explaining the effects of the spell, why the wizard wishes to cast it, whether it is for business or pleasure, and so on. The forms must be filled out before the effects of the spell will oc-cur. The higher the level of the spell cast, the more complicated the forms become. Filling out the forms requires one round per level of spell.\n\nAs soon as the papers are filled out, the forms and the pen disappear and the spell effects occur as the spellcaster desired.\n\nThe ring cannot be removed willingly. Remove curse or a similar spell must be cast upon the wearer in order to remove the ring.",
+          "source": {
+            "book": "Tome of Magic",
+            "edition": "2e",
+            "printing": "1991"
+          }
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "7-8",
+                "Bureaucratic Wizardry (W)",
+                "—"
+              ]
+            ]
+          },
+          "title": "Table 5",
+          "source": {
+            "book": "Tome of Magic",
+            "edition": "2e",
+            "printing": "1991"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p117-ring-faerie": {
+      "sections": [
+        {
+          "page": 117,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Ring, Faerie",
+                "1,000",
+                "7,500",
+                "2017-093"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 93,
+          "text": "Ring of Faerie: This specially dweomered ring is given by the grey elves to their closest associates and allies only. Each ring is aligned either to-ward evil (5%), good (75%), or neutrality (20%). It enables the wearer to perform certain functions as if he or she were an elf:\n\nConcealment in woodlands is such that the wearer can be detected only by those creatures able to detect invisible objects.\n\nIf alone and not in metal armor, the wearer can move silently with a 662/3% chance of success, enabling him or her to achieve surprise on a roll of 1-4 on a d6. An attempt to move silently will succeed on a roll of 01-67; if the number rolled is 68 or higher, then noise generated by the wearer’s movement will be discernible up to that number of feet away from the individual.\n\nInfravision to a range of 60 feet is bestowed by the ring.\n\nConcealed doors are noted 16 2/3% of the time (roll of 1 on d6) when going past them, 50% of the time when actively searched for.\n\nSecret doors are found 33 1/3% of the time (1-2 on d6) when actively searched for.\n\nRings of an alignment not corresponding to that of the wearer will not function.",
+          "source": {
+            "book": "Unearthed Arcana",
+            "edition": "1e",
+            "printing": "1985 text, 2013 Premium"
+          }
+        },
+        {
+          "page": 85,
+          "table": {
+            "rows": [
+              [
+                "41-49",
+                "Faerie",
+                "1,000",
+                "7,500"
+              ]
+            ],
+            "headers": [
+              "Dice",
+              "Result",
+              "Experience Point Value",
+              "G.P. Sale Value"
+            ]
+          },
+          "title": "III.C.2. RINGS",
+          "source": {
+            "book": "Unearthed Arcana",
+            "edition": "1e",
+            "printing": "1985 text, 2013 Premium"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p117-ring-fortitude": {
+      "sections": [
+        {
+          "page": 117,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Ring, Fortitude",
+                "1,000",
+                "5,000",
+                "2121-129"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 129,
+          "text": "Ring of Fortitude: When worn, the ring of forti-tude grants the wearer a bonus of +4 to one ran-domly selected ability score (roll Idl2: 1-6 = Dexterity, 7-11 = Wisdom, 12 = Constitu-tion) for the purposes of spell resolution only. It does not affect ability checks or other aspects of ability scores, except those as a direct result of spells or spell-like abilities.\n\nFor example, a character with a natural Consti-tution of 14 would have an enhanced score of 18 while wearing such a ring. He does not gain any extra hit points from wearing it, but his system shock for resolving the polymorph other spell is increased to 99%. With the Constitution-enhancing ring, the bonuses even apply to the raise dead and resurrection spells. All effects are lost when the wearer removes the ring.",
+          "source": {
+            "book": "Tome of Magic",
+            "edition": "2e",
+            "printing": "1991"
+          }
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "12-14",
+                "Fortitude",
+                "1,000"
+              ]
+            ]
+          },
+          "title": "Table 5",
+          "source": {
+            "book": "Tome of Magic",
+            "edition": "2e",
+            "printing": "1991"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p117-ring-gaxx": {
+      "sections": [
+        {
+          "page": 117,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Ring, Gaxx",
+                "Relic",
+                "17,500",
+                "2011-160"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 160,
+          "text": "Ring of Gaxx: This piece of jewelry is of totally alien origin, for while its loop appears to be of platinum and its stone a very fine spinel, examination by the most astute dwarf or expert jeweler will discover the workmanship to be unique and the gem of unknown type. The Ring of Gaxx must be placed on a finger in order to discover its powers. Its wearer can turn the nine-faceted gem set in the Ring, and each facing of the gem gives a different power/effect when it is faced towards the top (the finger end) of the ring. Note, however, that the stone will turn by itself whenever the Ring is taken off, put on, or its wearer is asleep. Therefore, each day the ring is used, a random facet facing must be determined (secretly by the DM) and discovered by the wearer. Of course, once all powers/effects are known to the possessor, knowledge of a single facet facing should enable him or her to determine the order of the other facets and make desired settings. It is absolutely impossible to mark either the ring or the gem stone in any way, so random determination and discovery is totally unavoidable — even a wish will not help determine which facet is which. The Ring has the following powers/effects:\n\n3 × I: ______________, ______________, ______________ 2 × II: ______________, ______________ 1 × III: ______________, 1 × IV: ______________, 1 × V: ______________, 1 × VI: ______________,",
+          "source": {
+            "book": "Dungeon Masters Guide",
+            "edition": "1e",
+            "printing": "2012 Premium reprint of the 1979 first edition"
+          }
+        },
+        {
+          "page": 124,
+          "table": {
+            "headers": [
+              "Dice",
+              "Result",
+              "G.P. Sale Value*"
+            ],
+            "rows": [
+              [
+                "67-68",
+                "Ring of Gaxx",
+                "17,500"
+              ]
+            ]
+          },
+          "title": "TABLE (III.E.) Special.",
+          "source": {
+            "book": "Dungeon Masters Guide",
+            "edition": "1e",
+            "printing": "2012 Premium reprint of the 1979 first edition"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p119-robe-repetition": {
+      "sections": [
+        {
+          "page": 119,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Robe, Repetition",
+                "6,000",
+                "30,000",
+                "2121-143"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 143,
+          "text": "Robe of Repetition: This ordinary-looking robe radiates strong alteration magic if magic is detect-",
+          "source": {
+            "book": "Tome of Magic",
+            "edition": "2e",
+            "printing": "1991"
+          }
+        },
+        {
+          "page": 143,
+          "text": "ed. The wearer of this robe acquires a unique and powerful augmentation to his magic. After cast-ing a spell, there is a percentage chance that a mnemonic/harmonic effect occurs so that the magical energies liberated in spellcasting are am-plified and retained briefly. The wizard is then able to cast the same spell a second time. This must be done on the succeeding round or the bo-nus spell is lost.\n\nOnce the spell has been cast a second time, the energy is completely liberated. There is no possi-bility of a third casting. In all cases, the spell is lost from the wizard's memory until the wizard memorizes it again.\n\nThe chance of a spell being available for a sec-ond casting varies according to spell level:",
+          "source": {
+            "book": "Tome of Magic",
+            "edition": "2e",
+            "printing": "1991"
+          }
+        },
+        {
+          "page": 143,
+          "table": {
+            "rows": [
+              [
+                "1st Level",
+                "50%"
+              ],
+              [
+                "2nd Level",
+                "40%"
+              ],
+              [
+                "3rd Level",
+                "30%"
+              ],
+              [
+                "4th Level",
+                "20%"
+              ],
+              [
+                "5th Level",
+                "10%"
+              ]
+            ]
+          },
+          "source": {
+            "book": "Tome of Magic",
+            "edition": "2e",
+            "printing": "1991"
+          }
+        },
+        {
+          "page": 143,
+          "text": "Energy from spells of 6th level and above are not retained within the robe's magical weave. Furthermore, a maximum of 24 spell levels per day can be reused with the benefit of this robe. If the wizard opts not to use a spell which is made available for a second use, this counts toward the maximum limit.\n\nIf a wizard removes the robe, spells cast while the robe is off do not count toward the spell limit. For example, if a wizard casts 15 spell levels that count against the robe's daily limit and he then removes the robe, subsequent spells do not count against the robe's limit. If the wizard then puts on the robe during the same day and casts more spells, the robe retains the 15 spell levels that counted against it and all spells cast subsequently also count against the robe.\n\nOnly one wizard may use the robe's magic in a single day; if a second wizard puts on the robe, it does not function.",
+          "source": {
+            "book": "Tome of Magic",
+            "edition": "2e",
+            "printing": "1991"
+          }
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "13-16",
+                "Robe of Repetition (P,W)",
+                "6,000"
+              ]
+            ]
+          },
+          "title": "Table 9",
+          "source": {
+            "book": "Tome of Magic",
+            "edition": "2e",
+            "printing": "1991"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p119-robe-veluna": {
+      "sections": [
+        {
+          "page": 119,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Robe, Veluna",
+                "2,000",
+                "10,000",
+                "2023-083"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 83,
+          "text": "Robe of Veluna: Enchanted by a wizard who enjoyed the luxuries of wealth, this purple garment gives its wearer the physical appearance of nobility: well-groomed hair, clean skin, and rich, colorful clothes of silk and fine wool. The character’s charisma rises by 2 points (to racial maxi-mum), and he or she will tend to be treated with respect by members of a civilized society (i.e. a +15% reaction by NPCs below Upper Middle Class). However, etiquette and social graces are left to the character’s intelligence, cha-risma, and training.",
+          "source": {
+            "book": "Greyhawk Adventures",
+            "edition": "1e",
+            "printing": "1988"
+          }
+        },
+        {
+          "page": 83,
+          "text": "In trading with others the robe gives its wearer a 20% chance to make a more favorable deal. X.P. value: 2,000 x.p. G.P. value: 10,000 g.p.",
+          "source": {
+            "book": "Greyhawk Adventures",
+            "edition": "1e",
+            "printing": "1988"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p120-rod-distortion": {
+      "sections": [
+        {
+          "page": 120,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Rod, Distortion",
+                "5,000",
+                "25,000",
+                "2121-130"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 130,
+          "text": "Rod of Distortion: This unpredictable device is capable of affecting the operation of all rods, staves, and wands within a 20-foot radius for a single round. The wielder rolls ld20. On a roll of 1-15, the rod of distortion does not influence oth-er items. On a roll of 16-19, it acts as a wand of negation and rods, staves, and wands within 20 feet simply do not function during that round (but are otherwise unaffected). On a roll of 20, the rod of distortion completely disrupts the functioning of rods, staves, and wands. This dis-tortion results in the backfiring of these devices, causing maximum damage to their users if the item is used during that round (e.g., a wand of lightning will fire a backward-directed bolt strik-ing its user, a rod of cancellation will affect one random magical item possessed by its owner, and so on). Items used by the wielder of the rod are unaffected.\n\nThis rod cannot be recharged.",
+          "source": {
+            "book": "Tome of Magic",
+            "edition": "2e",
+            "printing": "1991"
+          }
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "1-4",
+                "Rod of Distortion",
+                "5,000"
+              ]
+            ]
+          },
+          "title": "Table 6",
+          "source": {
+            "book": "Tome of Magic",
+            "edition": "2e",
+            "printing": "1991"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p120-rod-welkwood": {
+      "sections": [
+        {
+          "page": 120,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Rod, Welkwood",
+                "5,000",
+                "25,000",
+                "2023-074"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 74,
+          "text": "Rod of Welkwood (C): Fashioned from an oaken branch, this item was created by druids serving the woodsmen who inhabit this majestic forest. As they enchanted the branch, they instilled in it their awe and respect for the great trees and vegetation that set this woodland apart.\n\nThe rod can be used as a shillelagh (magical weapon, + 1 “to hit,” damage 2-8 versus S and M or 2-5 vs L). If charges are expended, the following effects can be created as if by an 8th level druid\n\nentangle 1 plant growth 2 wall of thorns 3 This rod has up to 25 charges and can be recharged. X.P. value: 5,000 x.p. G.P. value: 25,000 g.p.\n\nSkull-Staff of Hepmonaland (C, M): This is a 7‘ long pole that is topped with a skull with a wild mane of white hair and sharp, demonic features. The shaman who uses the staff claims that it is the skull of an ancient demon, though many suspect that it belonged to an evil wizard who died in the hands of head-hunters in Hepmonaland. The skull can magically cause fear in any creature gazing upon the skull when this power is invoked.\n\nIts secondary powers, which require no charges, are a personal protection from evil effect that surrounds the wielder, and displacement, as a cloak of displacement (a + 2 bonus to armor class and saving throws, and the first attack misses) against creatures from the lower planes. The rod has up to 25 charges and cannot be recharged. X.P. value: 5,000 x.p. G.P. value: 20,000 g.p.\n\nStaff of Gnatmarsh (C, M): Enchanted by a shaman of the tribesmen in Gnatmarsh, this staff has the following spell-like functions:\n\n1. Death ray against a single insect or insectoid monster, fatal unless a saving throw versus death ray is suc-cessful (1 charge).\n\n2. Animate dead insect or fallen insect life in a 10’ area (2 charges).\n\n3. Summon ld4 +2 friendly thri-kreen (or insects decid-ed by the DM) to fight for the summoner for 8 hours or until until slain (at which time they disappear, 3 charges). The staff can be recharged. X.P. value: 4,000 x.p. G.P. value: 20,000 g.p.\n\nStaff of Hornwood (M): This wooden staff was enchanted by a wizard who wanted to make his travels in the wilder-ness less dangerous. When the command word is spoken, the staff creates an area of antipathy in a 20’ radius that will be avoided by normal animals (including giant varia-tions) unless attacked by the staff holder or his party. Ani-mals with higher than animal intelligence can enter the\n\nI\n\nwarded area if a successful saving throw versus rod, staff or wand is made.\n\nEnchanted creatures of the forest will be irritated by the operation of the staff; 75% of the time these will leave the area in disgust, and the other 25% of the time they will take steps to drive away the staff holder.",
+          "source": {
+            "book": "Greyhawk Adventures",
+            "edition": "1e",
+            "printing": "1988"
+          }
+        },
+        {
+          "page": 75,
+          "text": "The staff can also be used as a melee weapon, in which case the antipathy effect will cause any animal struck to flee the encounter, subject to any applicable saving throw.\n\nEach such hit drains a charge from the staff.\n\nNote that with sufficient time and effort, animals can be trained to withstand the effects of this staff. The staff can be recharged. X.P. value: 4,000 x.p. G.P. value: 15,000 g.p.",
+          "source": {
+            "book": "Greyhawk Adventures",
+            "edition": "1e",
+            "printing": "1988"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p121-saddle-flying": {
+      "sections": [
+        {
+          "page": 121,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Saddle, Flying",
+                "4,000",
+                "20,000",
+                "2121-143"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 143,
+          "text": "Saddle of Flying: This saddle resembles a normal leather saddle with a small, silver buckle near the pommel. When the saddle is secured to a horse or any other nonmagical mount and the silver buck-le is fastened, the mount sprouts wings and ac-quires the ability to fly at its normal movement rate (Maneuverability Class D). The flying mount can carry its normal encumbrance.\n\nThe saddle of flying functions for only one hour per day. When the silver buckle is unfas-tened or the duration expires, the wings disap-",
+          "source": {
+            "book": "Tome of Magic",
+            "edition": "2e",
+            "printing": "1991"
+          }
+        },
+        {
+          "page": 144,
+          "text": "pear and all flying ability is immediately lost, re-gardless of whether the mount is airborne or on the ground.",
+          "source": {
+            "book": "Tome of Magic",
+            "edition": "2e",
+            "printing": "1991"
+          }
+        },
+        {
+          "page": 124,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "18",
+                "Saddle of Flying",
+                "4,000"
+              ]
+            ]
+          },
+          "title": "Table 13",
+          "source": {
+            "book": "Tome of Magic",
+            "edition": "2e",
+            "printing": "1991"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p123-scarab-uncertainty": {
+      "sections": [
+        {
+          "page": 123,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Scarab, Uncertainty",
+                "1,000",
+                "5,000",
+                "2121-144"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 144,
+          "text": "Scarab of Uncertainty: This scarab has a specific and potentially powerful effect. If the wearer is within range of a monster summoning or similar spell (invisible stalker, conjure animals, etc.) when cast by another creature or character, the summoned creatures make a saving throw versus spell the instant they appear. If the summoned creatures fail this saving throw, they mistakenly believe that the wearer of the scarab is the indi-vidual who summoned them and will then serve the scarab wearer as best they can, rather than the caster of the spell.",
+          "source": {
+            "book": "Tome of Magic",
+            "edition": "2e",
+            "printing": "1991"
+          }
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "17-18",
+                "Scarab of Uncertainty",
+                "1,000"
+              ]
+            ]
+          },
+          "title": "Table 8",
+          "source": {
+            "book": "Tome of Magic",
+            "edition": "2e",
+            "printing": "1991"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p123-scarf-dry-steppes": {
+      "sections": [
+        {
+          "page": 123,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Scarf, Dry Steppes",
+                "2,000",
+                "12,500",
+                "2023-083"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 83,
+          "text": "Scarf of the Dry Steppes This brown garment was enchanted by an evil wizard who used it against the der-vishes of the Dry Steppes. Though the dervishes eventu-ally caught and imprisoned the magic-user, they never found the item, and so it disappeared into the wasteland, possibly into the hands of the nomads or tribesmen who fre-quent the land.\n\nOnce per week the scarf allows a magic-user to summon ld4 invisible stalkers. The summoner must save versus spell to control the creatures, at - 5 if good-aligned and at\n\n+ 2 if evil-aligned. If the saving throw fails, then the stalk-ers will attack if the summoner is good; otherwise they will depart. If the saving throw is successful, the magic-user can command a service that can be carried out within 200 miles. X.P. value: 2,000 x.p. G.P. value: 12,500 g.p.",
+          "source": {
+            "book": "Greyhawk Adventures",
+            "edition": "1e",
+            "printing": "1988"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p127-shield-plus-3": {
+      "sections": [
+        {
+          "page": 127,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Shield +3",
+                "800",
+                "8,000",
+                "2011-124"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 124,
+          "table": {
+            "headers": [
+              "Dice",
+              "Result",
+              "Experience Point Value",
+              "G.P. Sale Value"
+            ],
+            "rows": [
+              [
+                "90-93",
+                "Shield +3",
+                "800",
+                "8,000"
+              ]
+            ]
+          },
+          "title": "III.F. ARMOR AND SHIELD",
+          "source": {
+            "book": "Dungeon Masters Guide",
+            "edition": "1e",
+            "printing": "2012 Premium reprint of the 1979 first edition"
+          }
+        },
+        {
+          "page": 164,
+          "title": "Armor and Shield (III.F.)",
+          "text": "As Dungeon Master you must be fully conversant with the armor gradation system. Because prior game forms worked from a high base number (9) upwards, I have opted to follow the same progression herein for the sake of continuity and familiarity. As a shield is the single common factor, it must be given a +1 factor, i.e. be 1 class (5%) better than no armor, but listed before the diverse armor types, in order to allow its inclusion as a constant (without over-valuing it). For each +1 of armor, regardless of the type of armor, the wearer moves upwards (toward or beyond AC 2 to 1, 0, −1, −2, etc.). Thus, chain mail +1 is chain mail (AC 5) 1 category better (AC 4), while a shield +1 is equal to armor class 8 — or 2 places better than the armor worn by its inclusion, rather than but 1 (+1 for bearing shield, +1 for the magical bonus of the shield).\n\nFor game purposes all magical armor should be considered as being virtually weightless — equal to normal clothing, let us assume. This gives characters so clad a base movement speed equal to an unarmored man. Magic shields, however, weigh the same as a normal shield of the same size.",
+          "source": {
+            "book": "Dungeon Masters Guide",
+            "edition": "1e",
+            "printing": "2012 Premium reprint of the 1979 first edition"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p127-shield-plus-4": {
+      "sections": [
+        {
+          "page": 127,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Shield +4",
+                "1,200",
+                "12,000",
+                "2011-124"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 124,
+          "table": {
+            "headers": [
+              "Dice",
+              "Result",
+              "Experience Point Value",
+              "G.P. Sale Value"
+            ],
+            "rows": [
+              [
+                "94-95",
+                "Shield +4",
+                "1,200",
+                "12,000"
+              ]
+            ]
+          },
+          "title": "III.F. ARMOR AND SHIELD",
+          "source": {
+            "book": "Dungeon Masters Guide",
+            "edition": "1e",
+            "printing": "2012 Premium reprint of the 1979 first edition"
+          }
+        },
+        {
+          "page": 164,
+          "title": "Armor and Shield (III.F.)",
+          "text": "As Dungeon Master you must be fully conversant with the armor gradation system. Because prior game forms worked from a high base number (9) upwards, I have opted to follow the same progression herein for the sake of continuity and familiarity. As a shield is the single common factor, it must be given a +1 factor, i.e. be 1 class (5%) better than no armor, but listed before the diverse armor types, in order to allow its inclusion as a constant (without over-valuing it). For each +1 of armor, regardless of the type of armor, the wearer moves upwards (toward or beyond AC 2 to 1, 0, −1, −2, etc.). Thus, chain mail +1 is chain mail (AC 5) 1 category better (AC 4), while a shield +1 is equal to armor class 8 — or 2 places better than the armor worn by its inclusion, rather than but 1 (+1 for bearing shield, +1 for the magical bonus of the shield).\n\nFor game purposes all magical armor should be considered as being virtually weightless — equal to normal clothing, let us assume. This gives characters so clad a base movement speed equal to an unarmored man. Magic shields, however, weigh the same as a normal shield of the same size.",
+          "source": {
+            "book": "Dungeon Masters Guide",
+            "edition": "1e",
+            "printing": "2012 Premium reprint of the 1979 first edition"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p127-shield-plus-5": {
+      "sections": [
+        {
+          "page": 127,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Shield +5",
+                "1,750",
+                "17,500",
+                "2011-124"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 124,
+          "table": {
+            "headers": [
+              "Dice",
+              "Result",
+              "Experience Point Value",
+              "G.P. Sale Value"
+            ],
+            "rows": [
+              [
+                "96",
+                "Shield +5",
+                "1,750",
+                "17,500"
+              ]
+            ]
+          },
+          "title": "III.F. ARMOR AND SHIELD",
+          "source": {
+            "book": "Dungeon Masters Guide",
+            "edition": "1e",
+            "printing": "2012 Premium reprint of the 1979 first edition"
+          }
+        },
+        {
+          "page": 164,
+          "title": "Armor and Shield (III.F.)",
+          "text": "As Dungeon Master you must be fully conversant with the armor gradation system. Because prior game forms worked from a high base number (9) upwards, I have opted to follow the same progression herein for the sake of continuity and familiarity. As a shield is the single common factor, it must be given a +1 factor, i.e. be 1 class (5%) better than no armor, but listed before the diverse armor types, in order to allow its inclusion as a constant (without over-valuing it). For each +1 of armor, regardless of the type of armor, the wearer moves upwards (toward or beyond AC 2 to 1, 0, −1, −2, etc.). Thus, chain mail +1 is chain mail (AC 5) 1 category better (AC 4), while a shield +1 is equal to armor class 8 — or 2 places better than the armor worn by its inclusion, rather than but 1 (+1 for bearing shield, +1 for the magical bonus of the shield).\n\nFor game purposes all magical armor should be considered as being virtually weightless — equal to normal clothing, let us assume. This gives characters so clad a base movement speed equal to an unarmored man. Magic shields, however, weigh the same as a normal shield of the same size.",
+          "source": {
+            "book": "Dungeon Masters Guide",
+            "edition": "1e",
+            "printing": "2012 Premium reprint of the 1979 first edition"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p131-spear-plus-1": {
+      "sections": [
+        {
+          "page": 131,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Spear +1",
+                "500",
+                "3,000",
+                "2011-125"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 125,
+          "table": {
+            "headers": [
+              "Dice",
+              "Result",
+              "Experience Point Value",
+              "G.P. Sale Value"
+            ],
+            "rows": [
+              [
+                "90-94",
+                "Spear +1",
+                "500",
+                "3,000"
+              ]
+            ]
+          },
+          "title": "III.H. MISCELLANEOUS WEAPONS",
+          "source": {
+            "book": "Dungeon Masters Guide",
+            "edition": "1e",
+            "printing": "2012 Premium reprint of the 1979 first edition"
+          }
+        },
+        {
+          "page": 168,
+          "title": "Miscellaneous Weapons (III.H.)",
+          "text": "The various items listed generally have their bonus applied to both “to hit” and damage dice, whether it is +1, +2, +3, or +4. Any miscellaneous weapon which is not totally self-explanatory is detailed in one of the special paragraphs below:",
+          "source": {
+            "book": "Dungeon Masters Guide",
+            "edition": "1e",
+            "printing": "2012 Premium reprint of the 1979 first edition"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p131-spear-plus-2": {
+      "sections": [
+        {
+          "page": 131,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Spear +2",
+                "1,000",
+                "6,500",
+                "2011-125"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 125,
+          "table": {
+            "headers": [
+              "Dice",
+              "Result",
+              "Experience Point Value",
+              "G.P. Sale Value"
+            ],
+            "rows": [
+              [
+                "95-96",
+                "Spear +2",
+                "1,000",
+                "6,500"
+              ]
+            ]
+          },
+          "title": "III.H. MISCELLANEOUS WEAPONS",
+          "source": {
+            "book": "Dungeon Masters Guide",
+            "edition": "1e",
+            "printing": "2012 Premium reprint of the 1979 first edition"
+          }
+        },
+        {
+          "page": 168,
+          "title": "Miscellaneous Weapons (III.H.)",
+          "text": "The various items listed generally have their bonus applied to both “to hit” and damage dice, whether it is +1, +2, +3, or +4. Any miscellaneous weapon which is not totally self-explanatory is detailed in one of the special paragraphs below:",
+          "source": {
+            "book": "Dungeon Masters Guide",
+            "edition": "1e",
+            "printing": "2012 Premium reprint of the 1979 first edition"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p131-spear-plus-3": {
+      "sections": [
+        {
+          "page": 131,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Spear +3",
+                "1,750",
+                "15,000",
+                "2011-125"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 125,
+          "table": {
+            "headers": [
+              "Dice",
+              "Result",
+              "Experience Point Value",
+              "G.P. Sale Value"
+            ],
+            "rows": [
+              [
+                "97",
+                "Spear +3",
+                "1,750",
+                "15,000"
+              ]
+            ]
+          },
+          "title": "III.H. MISCELLANEOUS WEAPONS",
+          "source": {
+            "book": "Dungeon Masters Guide",
+            "edition": "1e",
+            "printing": "2012 Premium reprint of the 1979 first edition"
+          }
+        },
+        {
+          "page": 168,
+          "title": "Miscellaneous Weapons (III.H.)",
+          "text": "The various items listed generally have their bonus applied to both “to hit” and damage dice, whether it is +1, +2, +3, or +4. Any miscellaneous weapon which is not totally self-explanatory is detailed in one of the special paragraphs below:",
+          "source": {
+            "book": "Dungeon Masters Guide",
+            "edition": "1e",
+            "printing": "2012 Premium reprint of the 1979 first edition"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p133-spoon-stirring": {
+      "sections": [
+        {
+          "page": 133,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Spoon, Stirring",
+                "500",
+                "5,000",
+                "2017-103"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 103,
+          "text": "Spoon of Stirring: Appearing as a normal spoon of unremarkable sort, this instrument will not even radiate magic unless it is dipped into a po-tion. Immediately upon being inserted into a container of such magical liquid, the spoon will give off a burst of the alteration sort of magic. The contents of the container will be magically altered into some other sort of potion, and the spoon will again seem normal thereafter. The spoon can be taken out of the liquid and used repeatedly on the same potion or on different ones. However, if the same potion is treated thus more than three times, the liquid will lose all of its magical properties (when a fourth usage of the spoon is tried), becoming a noisome liquor of no value whatsoever. To ﬁnd out the type of potion produced by the spoon, simply use dice to determine it from Table III.A. or Table III.A.2. If the result is the same as the previous contents, then the appearance of the liquid has changed and the strength of the stuff is twice normal (01-50) or half normal (51-00).",
+          "source": {
+            "book": "Unearthed Arcana",
+            "edition": "1e",
+            "printing": "1985 text, 2013 Premium"
+          }
+        },
+        {
+          "page": 88,
+          "table": {
+            "rows": [
+              [
+                "73-77",
+                "Spoon of Stirring",
+                "500",
+                "5,000"
+              ]
+            ],
+            "headers": [
+              "Dice",
+              "Result",
+              "Experience Point Value",
+              "G.P. Sale Value"
+            ]
+          },
+          "title": "TABLE III.E.7.",
+          "source": {
+            "book": "Unearthed Arcana",
+            "edition": "1e",
+            "printing": "1985 text, 2013 Premium"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p137-sword-plus-4": {
+      "sections": [
+        {
+          "page": 137,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Sword +4",
+                "2,000",
+                "10,000",
+                "2011-124"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 124,
+          "table": {
+            "headers": [
+              "Dice",
+              "Result",
+              "Experience Point Value",
+              "G.P. Sale Value"
+            ],
+            "rows": [
+              [
+                "75-76",
+                "Sword +4",
+                "2,000",
+                "10,000"
+              ]
+            ]
+          },
+          "title": "III.G. SWORDS",
+          "source": {
+            "book": "Dungeon Masters Guide",
+            "edition": "1e",
+            "printing": "2012 Premium reprint of the 1979 first edition"
+          }
+        },
+        {
+          "page": 165,
+          "title": "Swords (III.G.)",
+          "text": "All magic swords receive their stated bonus both for purposes of hitting (as a bonus to the “to hit” die) and for damage (as +1, +2, +3, etc. addition to hit points of damage scored). The special features of listed swords are described below. Thereafter, considerations of unusual aspects of swords are listed, i.e. intelligence, abilities, powers, purpose, alignment, languages, and ego. Finally, the effects of unusual swords are dealt with. Note that few swords will have any unusual aspects.",
+          "source": {
+            "book": "Dungeon Masters Guide",
+            "edition": "1e",
+            "printing": "2012 Premium reprint of the 1979 first edition"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p137-sword-plus-5": {
+      "sections": [
+        {
+          "page": 137,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Sword +5",
+                "3,000",
+                "15,000",
+                "2011-124"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 124,
+          "table": {
+            "headers": [
+              "Dice",
+              "Result",
+              "Experience Point Value",
+              "G.P. Sale Value"
+            ],
+            "rows": [
+              [
+                "78",
+                "Sword +5",
+                "3,000",
+                "15,000"
+              ]
+            ]
+          },
+          "title": "III.G. SWORDS",
+          "source": {
+            "book": "Dungeon Masters Guide",
+            "edition": "1e",
+            "printing": "2012 Premium reprint of the 1979 first edition"
+          }
+        },
+        {
+          "page": 165,
+          "title": "Swords (III.G.)",
+          "text": "All magic swords receive their stated bonus both for purposes of hitting (as a bonus to the “to hit” die) and for damage (as +1, +2, +3, etc. addition to hit points of damage scored). The special features of listed swords are described below. Thereafter, considerations of unusual aspects of swords are listed, i.e. intelligence, abilities, powers, purpose, alignment, languages, and ego. Finally, the effects of unusual swords are dealt with. Note that few swords will have any unusual aspects.",
+          "source": {
+            "book": "Dungeon Masters Guide",
+            "edition": "1e",
+            "printing": "2012 Premium reprint of the 1979 first edition"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p137-sword-anything": {
+      "sections": [
+        {
+          "page": 137,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Sword, Anything",
+                "5,000",
+                "35,000",
+                "2017-089"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 104,
+          "text": "Sword, Anything will originally appear to be a sword +1 of any type — short, long, etc. Upon command, however, it will change into any desired type of magic sword of any power (for instance, from a short sword +1 to a",
+          "source": {
+            "book": "Unearthed Arcana",
+            "edition": "1e",
+            "printing": "1985 text, 2013 Premium"
+          }
+        },
+        {
+          "page": 105,
+          "text": "holy avenger +5 of long, bastard. or even two-handed sort). The sword will remain as commanded for 1 day (24 hours) or until it performs a special, highly powerful function such as draining a level, severing some body part, etc. The sword can be commanded to assume another form no more than three times, and each form is singular and may not be repeated; i.e., the weapon can be a dancing sword but once, a frost brand but once, and a vorpal blade but once. After changing upon command for a third time and then reverting to its original form, the anything sword loses all of its dweo-mer and is thereafter an ordinary blade. This type of sword can never have intelligence, ego, communication power, or any other sort of special ability.",
+          "source": {
+            "book": "Unearthed Arcana",
+            "edition": "1e",
+            "printing": "1985 text, 2013 Premium"
+          }
+        },
+        {
+          "page": 89,
+          "table": {
+            "rows": [
+              [
+                "16",
+                "Sword, Anything",
+                "5,000",
+                "35,000"
+              ]
+            ],
+            "headers": [
+              "Dice",
+              "Result",
+              "Experience Point Value",
+              "G.P. Sale Value"
+            ]
+          },
+          "title": "III.G.2. SWORDS",
+          "source": {
+            "book": "Unearthed Arcana",
+            "edition": "1e",
+            "printing": "1985 text, 2013 Premium"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p137-sword-cold": {
+      "sections": [
+        {
+          "page": 137,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Sword, Cold",
+                "800",
+                "4,000",
+                "2003-46"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 46,
+          "text": "Sword of Cold: In addition to the bonus shown vs. creatures of fiery origin, the\nweapon scores triple damage whenever a 20 is rolled. It is able to dispell a Wall of Fire\nand gives its user the same protection as a Ring of Fire Resistance.",
+          "title": "Sword of Cold",
+          "source": {
+            "book": "Supplement I: Greyhawk",
+            "edition": "OD&D",
+            "printing": "12th printing, November 1979"
+          }
+        },
+        {
+          "page": 41,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "77-78",
+                "Sword, of Cold: +3 +5 vs. Fire Using/Dwelling Creatures"
+              ]
+            ]
+          },
+          "title": "SWORDS",
+          "source": {
+            "book": "Supplement I: Greyhawk",
+            "edition": "OD&D",
+            "printing": "12th printing, November 1979"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p140-talisman-lawfulness": {
+      "sections": [
+        {
+          "page": 140,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Talisman, Lawfulness",
+                "3,500",
+                "32,500",
+                "2003-55"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 55,
+          "text": "Talisman of Lawfulness: This small silver device will cause any Patriarch to have\nthe ability to sink an Evil High Priest to the center of the earth forever. It contains 7 such\ncharges. It may never be recharged. If an evil Cleric touches it, it will deliver from 5-50\npoints of damage, and any other persons who touch a Talisman of Lawfulness, other\nthan Lawful Clerics, take from 5-30 points of damage.",
+          "title": "Talisman of Lawfulness",
+          "source": {
+            "book": "Supplement I: Greyhawk",
+            "edition": "OD&D",
+            "printing": "12th printing, November 1979"
+          }
+        },
+        {
+          "page": 45,
+          "table": {
+            "headers": [
+              "Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "98",
+                "Talisman of Lawfulness (All)"
+              ]
+            ]
+          },
+          "title": "MISCELLANEOUS MAGIC, Table III",
+          "source": {
+            "book": "Supplement I: Greyhawk",
+            "edition": "OD&D",
+            "printing": "12th printing, November 1979"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p140-talisman-memorization": {
+      "sections": [
+        {
+          "page": 140,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Talisman, Memorization",
+                "1,000",
+                "5,000",
+                "2121-144"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 144,
+          "text": "Talisman of Memorization: This talisman allows a wizard to memorize spells in half the normal time (i.e., 5 minutes per spell level). Half of these amulets (1-5 on ldlO) affect memorization of spells only of levels 1-5. The remaining half affect memorization of spells of levels 1-8. Spells of 9th level are never affected by this talisman.",
+          "source": {
+            "book": "Tome of Magic",
+            "edition": "2e",
+            "printing": "1991"
+          }
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "19-20",
+                "Talisman of Memorization (W)",
+                "1,000"
+              ]
+            ]
+          },
+          "title": "Table 8",
+          "source": {
+            "book": "Tome of Magic",
+            "edition": "2e",
+            "printing": "1991"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p140-tapestry-disease-warding": {
+      "sections": [
+        {
+          "page": 140,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Tapestry, Disease Warding",
+                "2,000",
+                "10,000",
+                "2121-145"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 145,
+          "text": "Tapestry of Disease Warding: This is a 3-foot-square cotton tapestry bearing the image of a rainbow. When hung in a house or other building (10,000 square feet or less), it protects the occu-pants from nonmagical diseases. It has no effect on persons already suffering from diseases, but protects healthy characters from contracting con-tagious diseases ranging from common colds to deadly plagues. The tapestry offers no protection against any disease caused by magic or of a magi-cal nature.\n\nThe tapestry of disease warding is subject to rips, fire, and other damage that could be sus-tained by a normal tapestry, although it is al-lowed a saving throw. Its magic is permanent only as long as it remains intact. The tapestry may be moved to a new location, but has no ef-fect outdoors.",
+          "source": {
+            "book": "Tome of Magic",
+            "edition": "2e",
+            "printing": "1991"
+          }
+        },
+        {
+          "page": 124,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "18-19",
+                "Tapestry of Disease Warding",
+                "2,000"
+              ]
+            ]
+          },
+          "title": "Table 12",
+          "source": {
+            "book": "Tome of Magic",
+            "edition": "2e",
+            "printing": "1991"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p140-tapestry-ekbir": {
+      "sections": [
+        {
+          "page": 140,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Tapestry, Ekbir",
+                "1,250",
+                "12,500",
+                "2023-084"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 84,
+          "text": "Tapestry of Ekbir: This 10’ X 15’ woven tapestry displays a scene of a dark river in a bleak, rocky landscape. The tap-estry was intended to be a gate from Ekbir to the lower planes for disposal of its worst criminals. It is rumored, however, that the tapestry actually opens into a previously undiscovered plane and not one of the lower planes, although the landscape is bleak enough.\n\nThe command word causes a branch of the river to enter the Prime Material Plane. The water rushes out from the tapestry and forms a 10’ wide, 5’ deep river. It flows for 50‘ before vanishing back into the plane that it normally occu-pies. The river exists in the Prime Material Plane for 3 turns, and can only be summoned once per month. The water is brackish and evil-smelling, and the current is\n\nswift and strong.\n\nA character who enters the river must make a strength check or be swept along with the water. This check must be made every five rounds, or once per 10’ of the river traveled by swimming, whichever comes first. A character who fails the check in the last 10’ of the river is carried through the gate into the land beyond and cannot return back through the gate. X.P. value: 1,250 x.p. G.P. value: 12,500 g.p.",
+          "source": {
+            "book": "Greyhawk Adventures",
+            "edition": "1e",
+            "printing": "1988"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p142-throne-gods-of-the": {
+      "sections": [
+        {
+          "page": 142,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Throne, Gods, of the",
+                "Relic",
+                "P",
+                "2011-161"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 161,
+          "text": "Throne of the Gods: It is said that somewhere there is carven from the heart of a majestic mountain a massive stone chair, inlaid with mosaics of ivory and precious metals and set about with gems, a throne upon which certain gods actually sat when they walked the world. The Throne supposedly is within a great cavern, a part of the mountain’s core, so as to be immobile and immovable. Anyone daring to seat himself or herself upon this chair is subject to the effects, and may gain benefits from the Throne’s magic. It is certain, according to fables, that the character will gain a magic item, but in doing so he or she will also be subject to malevolent effect. The same character cannot again gain any magic item, but he or she can have the Throne affect him or her if the proper words and gestures are known and followed. The powers/effects of the Throne of the Gods are:\n\n3 × I: ______________, ______________, ______________ 3 × II: ______________, ______________, ______________ 2 × III: ______________, ______________ 2 × IV: ______________, ______________ 2 × V: ______________, ______________ 2 × VI: ______________, ______________",
+          "source": {
+            "book": "Dungeon Masters Guide",
+            "edition": "1e",
+            "printing": "2012 Premium reprint of the 1979 first edition"
+          }
+        },
+        {
+          "page": 162,
+          "text": "As DM you should determine which power or effect will be activated when the character seated on the Throne grasps either arm, both, or none and utters a command or asks that the Throne give him or her its power.",
+          "source": {
+            "book": "Dungeon Masters Guide",
+            "edition": "1e",
+            "printing": "2012 Premium reprint of the 1979 first edition"
+          }
+        },
+        {
+          "page": 124,
+          "table": {
+            "headers": [
+              "Dice",
+              "Result",
+              "G.P. Sale Value*"
+            ],
+            "rows": [
+              [
+                "99",
+                "Throne of the Gods",
+                "---"
+              ]
+            ]
+          },
+          "title": "TABLE (III.E.) Special.",
+          "source": {
+            "book": "Dungeon Masters Guide",
+            "edition": "1e",
+            "printing": "2012 Premium reprint of the 1979 first edition"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p142-timeglass-mage": {
+      "sections": [
+        {
+          "page": 142,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Timeglass, Mage",
+                "5,000",
+                "50,000",
+                "2023-084"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 84,
+          "text": "Timeglass of the Mage (M): Appearing to be a 1’ tall hour glass, this magical item made its sudden appearance in the hands of an adventurer who had forced his way into the Valley of the Mage. He returned with only the timeglass and the scars of many dangerous encounters. Since then, the timeglass has been sought by many spell-casters because of its reputed powers, which are rumored to be as follows:\n\nVanish time. Time itself will bypass a 30’ cubic area for 1 hour per 1 charge expended. Subjective time does not pass for those within the area, and they simply appear to vanish for the intervening time. They reappear at the end of the duration set by the number of charges expended.\n\nAgeless casting. If the timeglass is held while casting a spell that would normally age the caster (such as gate or wish), the spell will instead drain 1 charge from the timeglass for each year the caster would have aged.\n\nRestore youth. Youth can be restored to the the wielder or any creature of his choice upon command. The proc-ess drains 1 charge from the timeglass and one level from the wielder, and will restore 2 years of youth to the subject creature. The level given up cannot be restored, (doing so will cancel the time reversal); the level must be earned anew.\n\nSecondary power. Once per 24 hour period, the owner can invert the timeglass and command one of the follow-ing spell effects to‘occur: time stop, haste, slow, or part water. Each use ages the wielder 1 year, except timestop, which ages the wielder 2 years.\n\nThe timeglass has up 25 charges and is not rechargeable. When the last charge is expended, it shatters into useless fragments. Note: It is rumored that this device is of extra-planar origin and cannot be constructed on the Prime Material Plane. X.l? value: 5,000 x.p. G.P. value: 50,000 g.p.",
+          "source": {
+            "book": "Greyhawk Adventures",
+            "edition": "1e",
+            "printing": "1988"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p143-tome-mystical-equations": {
+      "sections": [
+        {
+          "page": 143,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Tome, Mystical Equations",
+                "1,000",
+                "10,000",
+                "2121-146"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 146,
+          "text": "Tome of Mystical Equations: This book is indis-tinguishable from other magical tomes. It con-tains charts and equations relating to several of the spells belonging to the sphere of Numbers. It can be used as the material component for the spells personal reading, telethaumaturgy, and ad-dition. If it is used in this manner, the casting time for the spell is halved, and any saving throw that the subject of the spell might be entitled to suffers a —2 penalty.",
+          "source": {
+            "book": "Tome of Magic",
+            "edition": "2e",
+            "printing": "1991"
+          }
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "8-16",
+                "Tome of Mystical Equations (P)",
+                "1,000"
+              ]
+            ]
+          },
+          "title": "Table 7",
+          "source": {
+            "book": "Tome of Magic",
+            "edition": "2e",
+            "printing": "1991"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p145-trident-oljatt-sea-plus-2": {
+      "sections": [
+        {
+          "page": 145,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Trident, Oljatt Sea +2",
+                "1,500",
+                "12,000",
+                "2023-088"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 88,
+          "text": "Trident of the Oljatt Sea +2: Rumored to be a weapon of sahuagin fighters, this weapon gives a bonus of + 2 “to hit” and damage. Once per turn, it can fire a jet of steam in an area 60’ long, 20’ high, and 20’ wide. The steam inflicts 6-36 points of damage (6d6), half if a successful saving throw versus spell is made. When fired under water, the steam travels only half the distance, and causes half dam-age (a saving throw for one-quarter damage is applicable). X.P. value: 1,500 x.p. G.P. value: 12,000 g.p.",
+          "source": {
+            "book": "Greyhawk Adventures",
+            "edition": "1e",
+            "printing": "1988"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p145-trident-submission": {
+      "sections": [
+        {
+          "page": 145,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Trident, Submission",
+                "1,250",
+                "12,500",
+                "2011-124"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 155,
+          "text": "Trident of Submission: A weapon of this nature appears unremarkable, exactly as any normal trident. The wielder of a trident of submission causes any opponent struck to save versus magic. If the opponent fails to save, it must check morale the next round instead of attacking; if morale is good, the opponent may act normally next round, but if it is poor, the opponent will cease fighting and surrender, overcome with a feeling of hopelessness. The duration of this hopelessness is 2-8 rounds. Thereafter the creature is normal once again. The trident has 17-20 charges. A trident of this type is a +1 magic weapon.",
+          "source": {
+            "book": "Dungeon Masters Guide",
+            "edition": "1e",
+            "printing": "2012 Premium reprint of the 1979 first edition"
+          }
+        },
+        {
+          "page": 124,
+          "table": {
+            "headers": [
+              "Dice",
+              "Result",
+              "Experience Point Value",
+              "G.P. Sale Value"
+            ],
+            "rows": [
+              [
+                "77-78",
+                "Trident of Submission (F)",
+                "1,250",
+                "12,500"
+              ]
+            ]
+          },
+          "title": "TABLE (III.E.) 5.",
+          "source": {
+            "book": "Dungeon Masters Guide",
+            "edition": "1e",
+            "printing": "2012 Premium reprint of the 1979 first edition"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p148-wand-corridors": {
+      "sections": [
+        {
+          "page": 148,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Wand, Corridors",
+                "4,000",
+                "20,000",
+                "2121-131"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 131,
+          "text": "Wand of Corridors: This wand allows its user to clear short corridors through the plane of elemen-tal Earth and the quasi-elemental plane of Miner-als. It does not function on any other plane, although it radiates magic. It is especially useful on the plane of minerals since travelers need not contact the sharp edges of the minerals.\n\nOne charge clears a 10'x 10'x 50' path. The corridor is completed in 1 turn. The wand has no effect on animals or living creatures. Thus, if the wand clears a path through a space occupied by an earth elemental, the creature is unharmed, but is alerted to persons in the corridor. The wand can be recharged.",
+          "source": {
+            "book": "Tome of Magic",
+            "edition": "2e",
+            "printing": "1991"
+          }
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "7-12",
+                "Wand of Corridors",
+                "4,000"
+              ]
+            ]
+          },
+          "title": "Table 6",
+          "source": {
+            "book": "Tome of Magic",
+            "edition": "2e",
+            "printing": "1991"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p148-wand-defoliation": {
+      "sections": [
+        {
+          "page": 148,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Wand, Defoliation",
+                "1,000",
+                "6,000",
+                "2017-096"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 96,
+          "text": "Wand of Defoliation: This wand is never constructed of any sort of wood; instead, ivory or bone is typically the major component. It has the following functions:\n\nWhen 1 charge is expended, all chlorophyll in a 3˝ radius from the wand is destroyed. Thus, leaves turn to autumnal colors and drop off, grass becomes brown and dry, and so forth.\n\nWhen 2 charges are expended, all normal plant life within the 3˝ radius area of effect withers and dies. Sentient plant creatures and other non-normal sorts of plants will not necessarily be killed, but they will each suf-fer 1-6 (1d6) points of damage. If so desired, the possessor of the wand can direct the force of this power into a cone-shaped area of 3˝ length, widening to 1˝ diameter at the farthest point from the wand. Effects are the same as for the spherical area of effect, except that sentient and non-normal plant life within the cone will suffer 6-36 points of damage (6d6) instead of only 1-6. Any plant-creature or other non-normal plant that lies partially within the conical area of effect is entitled to a saving throw (versus rods, staves, and wands), and if successful takes only one-half damage (3d6).",
+          "source": {
+            "book": "Unearthed Arcana",
+            "edition": "1e",
+            "printing": "1985 text, 2013 Premium"
+          }
+        },
+        {
+          "page": 86,
+          "table": {
+            "rows": [
+              [
+                "08-10",
+                "Defoliation",
+                "1,000",
+                "6,000"
+              ]
+            ],
+            "headers": [
+              "Dice",
+              "Result",
+              "Experience Point Value*",
+              "G.P. Sale Value*"
+            ]
+          },
+          "title": "III.D.2. WANDS",
+          "source": {
+            "book": "Unearthed Arcana",
+            "edition": "1e",
+            "printing": "1985 text, 2013 Premium"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p148-wand-fireballs": {
+      "sections": [
+        {
+          "page": 148,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Wand, Fireballs",
+                "2,000",
+                "16,000",
+                "2017-096"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 96,
+          "text": "Wand of Fireballs: This wand simply enables the wielder to cast a ﬁre-ball spell as if he or she were a magic-user of 6th level. The wand takes only 1 segment to activate and 1 segment to activate the ﬁreball. Dam-age is 6-36 points (6d6), with saving throw applicable for half damage. The wand can be recharged by any magic-user of 8th or higher level.",
+          "source": {
+            "book": "Unearthed Arcana",
+            "edition": "1e",
+            "printing": "1985 text, 2013 Premium"
+          }
+        },
+        {
+          "page": 86,
+          "table": {
+            "rows": [
+              [
+                "23-26",
+                "Fireballs",
+                "2,000",
+                "16,000"
+              ]
+            ],
+            "headers": [
+              "Dice",
+              "Result",
+              "Experience Point Value*",
+              "G.P. Sale Value*"
+            ]
+          },
+          "title": "III.D.2. WANDS",
+          "source": {
+            "book": "Unearthed Arcana",
+            "edition": "1e",
+            "printing": "1985 text, 2013 Premium"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p148-wand-force": {
+      "sections": [
+        {
+          "page": 148,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Wand, Force",
+                "3,000",
+                "30,000",
+                "2017-096"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 96,
+          "text": "Wand of Force: Although it is rumored that the concept of such a wand has taken many forms, the one which has been standardized, so to speak, is a tri-function device which requires considerable operator knowledge only in the application of its third function.\n\nFirstly, a wand of force enables the wielder to cause a shaft of nearly in-visible, blue-white energy to spring forth from its tip. This shaft of energy extends 4 feet and is equal to a +5 bastard sword with respect to hit probability and damage. This usage expends 1 charge per turn.\n\nSecondly, a wand of force can be employed to create a wall of force duplicating the ﬁfth-level magic-user spell of the same name (qv) as if cast by a 10th-level magic-user. This function expends 1 charge per wall created, and a single usage per round is possible.\n\nThirdly, a wand of force can be employed to create a nearly invisible plane of energy which performs as if it had been created by the cast-ing of a Bigby’s Forceful Hand spell. The wand user must actually be a magic-user in order to activate this function, and regardless of his or her level, one of the various Bigby’s Hand/Fist spells must be recorded for study (not necessarily for casting) in the spell books of the wand wielder. Use of this function expends ½ charge per round.\n\nFighters of all types are able to use the ﬁrst and second functions of the wand. The device can be recharged by a magic-user of 16th or high-er level, and in addition it can draw sufﬁcient energy to regain a single charge by being touched to any of the following: a manifestation of one of the Bigby’s Hand/Fist spells, a manifestation of the Mordenkainen’s Sword spell, or a manifestation of a wall of force. Touching any of these things with the wand causes the effect of a disintegrate spell, destroying the spell/manifestation instantly, and enabling the wand to absorb power equivalent to a single charge.",
+          "source": {
+            "book": "Unearthed Arcana",
+            "edition": "1e",
+            "printing": "1985 text, 2013 Premium"
+          }
+        },
+        {
+          "page": 86,
+          "table": {
+            "rows": [
+              [
+                "31",
+                "Force (F,M)",
+                "3,000",
+                "30,000"
+              ]
+            ],
+            "headers": [
+              "Dice",
+              "Result",
+              "Experience Point Value*",
+              "G.P. Sale Value*"
+            ]
+          },
+          "title": "III.D.2. WANDS",
+          "source": {
+            "book": "Unearthed Arcana",
+            "edition": "1e",
+            "printing": "1985 text, 2013 Premium"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p148-wand-highfolk": {
+      "sections": [
+        {
+          "page": 148,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Wand, Highfolk",
+                "4,000",
+                "18,000",
+                "2023-076"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 76,
+          "text": "Wand of Highfolk (C, M): A favorite weapon of high elves in the northwest, this wand causes dissension between humans, demi-humans, or humanoids of evil alignment in a 30’ X 30’ area. Any of these creatures that fail a saving throw versus wands will become unusually factious and quarrelsome, convinced that their allies are in fact danger-ous enemies. This may lead to open fighting: those affect-ed by the wand must make a saving throw versus spell at each significant provocation to avoid coming to blows.\n\nIf the DM desires, attacks by common enemies or strong leadership may improve the saving throws, while mali-cious insults or actual blows may worsen them. The effect of the wand lasts a maximum of ld6 turns, less if one fac-tion has been slain. X.P. value: 4,000 x.p. G.P. value: 18,000 g.p.",
+          "source": {
+            "book": "Greyhawk Adventures",
+            "edition": "1e",
+            "printing": "1988"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p148-wand-ice-storms": {
+      "sections": [
+        {
+          "page": 148,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Wand, Ice Storms",
+                "2,500",
+                "20,000",
+                "2017-096"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 96,
+          "text": "Wand of Ice Storms: This device enables the wielder to cause an ice storm just as if he or she were a magic-user of 7th level. Either damaging hail or sleet and slippery conditions are possible (see the ice storm spell explanation). Activation time is 1 segment, and causing the dweomer to emerge from the wand likewise requires 1 segment. The wand can be recharged by a magic-user of 9th or higher level.",
+          "source": {
+            "book": "Unearthed Arcana",
+            "edition": "1e",
+            "printing": "1985 text, 2013 Premium"
+          }
+        },
+        {
+          "page": 86,
+          "table": {
+            "rows": [
+              [
+                "33-35",
+                "Ice Storms",
+                "2,500",
+                "20,000"
+              ]
+            ],
+            "headers": [
+              "Dice",
+              "Result",
+              "Experience Point Value*",
+              "G.P. Sale Value*"
+            ]
+          },
+          "title": "III.D.2. WANDS",
+          "source": {
+            "book": "Unearthed Arcana",
+            "edition": "1e",
+            "printing": "1985 text, 2013 Premium"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p148-wand-lightning-bolts": {
+      "sections": [
+        {
+          "page": 148,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Wand, Lightning Bolts",
+                "2,000",
+                "16,000",
+                "2017-096"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 96,
+          "text": "Wand of Lightning Bolts: A wand of this nature enables the possessor to cast a lightning bolt as if he or she were a magic-user of 6th level. Damage is 6-36 (6d6) points, with saving throw applicable for half damage. Either form of bolt (forked or single stroke) is possible. The wand takes 1 seg-ment to activate, and another 1 segment is required to discharge the light-ning. The device can be recharged by a magic-user of 8th or higher level.",
+          "source": {
+            "book": "Unearthed Arcana",
+            "edition": "1e",
+            "printing": "1985 text, 2013 Premium"
+          }
+        },
+        {
+          "page": 86,
+          "table": {
+            "rows": [
+              [
+                "46-49",
+                "Lightning Bolts",
+                "2,000",
+                "16,000"
+              ]
+            ],
+            "headers": [
+              "Dice",
+              "Result",
+              "Experience Point Value*",
+              "G.P. Sale Value*"
+            ]
+          },
+          "title": "III.D.2. WANDS",
+          "source": {
+            "book": "Unearthed Arcana",
+            "edition": "1e",
+            "printing": "1985 text, 2013 Premium"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p148-wand-misplaced-objects": {
+      "sections": [
+        {
+          "page": 148,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Wand, Misplaced Objects",
+                "2,000",
+                "10,000",
+                "2121-131"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 131,
+          "text": "Wand of Misplaced Objects: This wand emits a multitude of golden orbs that rush toward a tar-get creature. The orbs surround the victim and swirl around him wildly for 1 round. During this time the victim is confused and can take no action.\n\nAt the end of the round, the orbs vanish and the victim is free to act. He discovers, however, that all objects on his person have been moved. Some items are inconveniently located, while others are nowhere to be seen. A warrior might find his magical ring on one of his toes, his sword in his pants, his gold pieces in the sheath of his sword, and his breastplate on his head. The more possessions a victim owns, the more confused the situation becomes. The DM is encouraged to be devious.\n\nBecause of the chaotic placement of items, the victim suffers several penalties. Movement is re-duced by half. Armor class of characters wearing armor is reduced by 2, since pieces are not worn properly. Attack rolls made by the victim are made at a — 2 penalty. These penalties are elimi-nated if the victim devotes 2-5 rounds (Id4 +1) to rearranging his gear.\n\nA character requiring an item carried in a back-pack, pouch, pocket, or other container must spend 2-12 (2d6) rounds searching for the item. This penalty is canceled if 3 turns are spent un-packing and repacking all gear.\n\nThe DM must define the locations of objects any time a character reaches for them or if they impair motion or sight. When deciding locations of objects, the DM should state the obvious ef-fects of impaired sight and movement immedi-ately, such as boots worn on hands or a cloak over the face.\n\nItems held within a bag of holding, Heward's handy haversack, or other magical containers are unaffected. However, the containers themselves are subject to relocation.\n\nThe wand uses one charge per attack. It may be recharged.",
+          "source": {
+            "book": "Tome of Magic",
+            "edition": "2e",
+            "printing": "1991"
+          }
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "15-17",
+                "Wand of Misplaced Objects",
+                "2,000"
+              ]
+            ]
+          },
+          "title": "Table 6",
+          "source": {
+            "book": "Tome of Magic",
+            "edition": "2e",
+            "printing": "1991"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p148-wand-orcus-of": {
+      "sections": [
+        {
+          "page": 148,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Wand, Orcus, of",
+                "Relic",
+                "10,000",
+                "2011-162"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 162,
+          "text": "Wand of Orcus: This ghastly weapon is the property of the demon prince, Orcus, but at times it is said that he will allow his Wand to pass into the Prime Material Plane in order to wreak chaos and evil upon all living things there. (See ADVANCED DUNGEONS & DRAGONS, MONSTER MANUAL, Demon, Orcus, for information regarding both Orcus and his Wand.) The wielder of the Wand does not have the full death-dealing power of the device, the victim of its blow having a saving throw versus magic to avoid death or annihilation (gods, godlings, demon lords, greater devils, saints, and demi-gods are not affected at all, of course). However, the Wand of Orcus confers these other powers/effects upon the user:\n\n4 × I: ______________, ______________, ______________ ______________ 2 × II: ______________, ______________ 2 × III: ______________, ______________ 1 × IV: ______________ 1 × VI: ______________",
+          "source": {
+            "book": "Dungeon Masters Guide",
+            "edition": "1e",
+            "printing": "2012 Premium reprint of the 1979 first edition"
+          }
+        },
+        {
+          "page": 124,
+          "table": {
+            "headers": [
+              "Dice",
+              "Result",
+              "G.P. Sale Value*"
+            ],
+            "rows": [
+              [
+                "00",
+                "Wand of Orcus",
+                "10,000"
+              ]
+            ]
+          },
+          "title": "TABLE (III.E.) Special.",
+          "source": {
+            "book": "Dungeon Masters Guide",
+            "edition": "1e",
+            "printing": "2012 Premium reprint of the 1979 first edition"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:index-p148-wand-prime-material-pocket": {
+      "sections": [
+        {
+          "page": 148,
+          "title": "Magic item index",
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Wand, Prime Material Pocket",
+                "5,000",
+                "25,000",
+                "2121-131"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 131,
+          "text": "Wand of Prime Material Pocket: This wand al-lows a spherical pocket to be created in any plane. The conditions within the pocket are simi-lar to the environment of the wielder's Prime Ma-terial plane. The pocket typically contains ground, air, and a controlled temperature. The lower third of the sphere is usually occupied by land and water, while the upper portion of the",
+          "source": {
+            "book": "Tome of Magic",
+            "edition": "2e",
+            "printing": "1991"
+          }
+        },
+        {
+          "page": 132,
+          "text": "sphere is usually occupied by atmosphere.\n\nThe surface of the pocket is semipermeable, al-lowing creatures to exit and enter the sphere, but keeps the elemental conditions of the pocket completely separate from the elemental plane.\n\nOne charge creates a sphere 10' in diameter. If the wielder wishes, multiple charges can be used to create larger spheres. Thus, a 3O'-diameter sphere could be created using three charges.\n\nThe conditions inside the pocket are of the wielder's choosing, although they must be similar to an area that naturally exists on the Prime Ma-terial plane. The pocket cannot contain buildings or man-made items.\n\nThe pocket lasts ld6+6 hours on any plane other than the plane of Fire, on which the pocket will last Id6 hours. The wielder may choose to use the wand before the pocket dissipates to ex-tend the life of the existing pocket. The pocket can be destroyed through the use of a dispel mag-ic spell. The wand is not rechargeable.",
+          "source": {
+            "book": "Tome of Magic",
+            "edition": "2e",
+            "printing": "1991"
+          }
+        },
+        {
+          "page": 123,
+          "table": {
+            "headers": [
+              "D20 Roll",
+              "Item",
+              "XP Value"
+            ],
+            "rows": [
+              [
+                "18-20",
+                "Wand of Prime Material Pocket",
+                "5,000"
+              ]
+            ]
+          },
+          "title": "Table 6",
+          "source": {
+            "book": "Tome of Magic",
+            "edition": "2e",
+            "printing": "1991"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
     }
   }
 }

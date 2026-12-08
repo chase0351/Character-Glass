@@ -1,4 +1,4 @@
-"""Serve verified standalone rules from The Magic Encyclopedia volumes."""
+"""Serve verified rules and index rows from The Magic Encyclopedia volumes."""
 
 from copy import deepcopy
 import json
@@ -10,6 +10,12 @@ MANIFEST = json.loads(
 )
 BOOKS = MANIFEST["magicItems"]
 SPELL_BOOKS = MANIFEST["spells"]
+INDEX_REFERENCES = {
+    f"published-magic:extra:{book_id}:{item['key']}": item["originalEntryId"]
+    for book_id, book in BOOKS.items()
+    for item in book["items"]
+    if "originalEntryId" in item
+}
 
 
 def extract(book_id, doc, record, offset, context):

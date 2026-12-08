@@ -495,6 +495,2179 @@
             "page": 165
           },
           "distinct": true
+        },
+        {
+          "name": "Amulet of the Cairn Hills",
+          "key": "index-p19-amulet-cairn-hills",
+          "type": "miscellaneous",
+          "page": 19,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd1-greyhawk-adventures:amulet-of-the-cairn-hills",
+          "sections": [
+            {
+              "page": 19,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Amulet, Cairn Hills",
+                    "2,000",
+                    "18,000",
+                    "2023-076"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Amulet of Extension",
+          "key": "index-p19-amulet-extension",
+          "type": "miscellaneous magic",
+          "page": 19,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd2-tome-of-magic:amulet-of-extension",
+          "sections": [
+            {
+              "page": 19,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Amulet, Extension",
+                    "1,200",
+                    "15,000",
+                    "2121-132"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Amulet of Far Reaching",
+          "key": "index-p19-amulet-far-reaching",
+          "type": "miscellaneous magic",
+          "page": 19,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd2-tome-of-magic:amulet-of-far-reaching",
+          "sections": [
+            {
+              "page": 19,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Amulet, Far Reaching",
+                    "1,000",
+                    "5,000",
+                    "2121-132"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Amulet of Furyondy",
+          "key": "index-p19-amulet-furyondy",
+          "type": "miscellaneous",
+          "page": 19,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd1-greyhawk-adventures:amulet-of-furyondy",
+          "sections": [
+            {
+              "page": 19,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Amulet, Furyondy",
+                    "1,400",
+                    "7,000",
+                    "2023-076"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Amulet of Leadership",
+          "key": "index-p19-amulet-leadership",
+          "type": "miscellaneous magic",
+          "page": 19,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd2-tome-of-magic:amulet-of-leadership",
+          "sections": [
+            {
+              "page": 19,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Amulet, Leadership",
+                    "5,000",
+                    "25,000",
+                    "2121-132"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Amulet of Metaspell Influence",
+          "key": "index-p19-amulet-metaspell-influence",
+          "type": "miscellaneous magic",
+          "page": 19,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd2-tome-of-magic:amulet-of-metaspell-influence",
+          "sections": [
+            {
+              "page": 19,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Amulet, Metaspell Influence",
+                    "3,000",
+                    "15,000",
+                    "2121-133"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Amulet of Perpetual Youth",
+          "key": "index-p20-amulet-perpetual-youth",
+          "type": "miscellaneous magic",
+          "page": 20,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd2-tome-of-magic:amulet-of-perpetual-youth",
+          "sections": [
+            {
+              "page": 20,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Amulet, Perpetual Youth",
+                    "2,000",
+                    "20,000",
+                    "2121-133"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Amulet of Spinecastle",
+          "key": "index-p20-amulet-spinecastle",
+          "type": "miscellaneous",
+          "page": 20,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd1-greyhawk-adventures:amulet-of-spinecastle",
+          "sections": [
+            {
+              "page": 20,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Amulet, Spinecastle",
+                    "900",
+                    "4,500",
+                    "2023-076"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Anvil of the Lortmil Mountains",
+          "key": "index-p21-anvil-lortmil-mountains",
+          "type": "miscellaneous",
+          "page": 21,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd1-greyhawk-adventures:anvil-of-the-lortmil-mountains",
+          "sections": [
+            {
+              "page": 21,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Anvil, Lortmil Mountains",
+                    "3,000",
+                    "30,000",
+                    "2023-077"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Arrow +3",
+          "key": "index-p23-arrow-plus-3",
+          "type": "weapons",
+          "page": 23,
+          "distinct": true,
+          "originalEntryId": "published-magic:1e:dungeon-masters-guide:320",
+          "sections": [
+            {
+              "page": 23,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Arrow +3",
+                    "75",
+                    "450",
+                    "2011-125"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Axe +2",
+          "key": "index-p25-axe-plus-2",
+          "type": "weapons",
+          "page": 25,
+          "distinct": true,
+          "originalEntryId": "published-magic:1e:dungeon-masters-guide:324",
+          "sections": [
+            {
+              "page": 25,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Axe +2",
+                    "600",
+                    "3,750",
+                    "2011-125"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Axe +3",
+          "key": "index-p25-axe-plus-3",
+          "type": "weapons",
+          "page": 25,
+          "distinct": true,
+          "originalEntryId": "published-magic:1e:dungeon-masters-guide:326",
+          "sections": [
+            {
+              "page": 25,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Axe +3",
+                    "1,000",
+                    "7,000",
+                    "2011-125"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Axe of Sulward +2",
+          "key": "index-p25-axe-sulward-plus-2",
+          "type": "weapons",
+          "page": 25,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd1-greyhawk-adventures:axe-of-sulward-2",
+          "sections": [
+            {
+              "page": 25,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Axe, Sulward +2",
+                    "400",
+                    "2,250",
+                    "2023-088"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Bag of Bones",
+          "key": "index-p26-bag-bones",
+          "type": "miscellaneous magic",
+          "page": 26,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd2-tome-of-magic:bag-of-bones",
+          "sections": [
+            {
+              "page": 26,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Bag, Bones",
+                    "3,000",
+                    "15,000",
+                    "2121-133"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Bolt +2",
+          "key": "index-p32-bolt-plus-2",
+          "type": "weapons",
+          "page": 32,
+          "distinct": true,
+          "originalEntryId": "published-magic:1e:dungeon-masters-guide:328",
+          "sections": [
+            {
+              "page": 32,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Bolt +2",
+                    "50",
+                    "350",
+                    "2011-125"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Book of Exalted Deeds",
+          "key": "index-p33-book-exalted-deeds",
+          "type": "miscellaneous",
+          "page": 33,
+          "distinct": true,
+          "originalEntryId": "published-magic:1e:dungeon-masters-guide:61",
+          "sections": [
+            {
+              "page": 33,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Book, Exalted Deeds",
+                    "8,000",
+                    "40,000",
+                    "2011-138"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Book of Infinite Spells",
+          "key": "index-p33-book-infinite-spells",
+          "type": "miscellaneous",
+          "page": 33,
+          "distinct": true,
+          "originalEntryId": "published-magic:1e:dungeon-masters-guide:62",
+          "sections": [
+            {
+              "page": 33,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Book, Infinite Spells",
+                    "9,000",
+                    "50,000",
+                    "2011-138"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Book of Vile Darkness",
+          "key": "index-p33-book-vile-darkness",
+          "type": "miscellaneous",
+          "page": 33,
+          "distinct": true,
+          "originalEntryId": "published-magic:1e:dungeon-masters-guide:63",
+          "sections": [
+            {
+              "page": 33,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Book, Vile Darkness",
+                    "8,000",
+                    "40,000",
+                    "2011-139"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Brooch of Number Numbing",
+          "key": "index-p36-brooch-number-numbing",
+          "type": "miscellaneous magic",
+          "page": 36,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd2-tome-of-magic:brooch-of-number-numbing",
+          "sections": [
+            {
+              "page": 36,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Brooch, Number Numbing",
+                    "4,000",
+                    "20,000",
+                    "2121-134"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Casket of Furyondy",
+          "key": "index-p40-casket-furyondy",
+          "type": "miscellaneous",
+          "page": 40,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd1-greyhawk-adventures:casket-of-furyondy",
+          "sections": [
+            {
+              "page": 40,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Casket, Furyondy",
+                    "2,500",
+                    "27,500",
+                    "2023-077"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Chalice of the Shield Lands",
+          "key": "index-p42-chalice-shield-lands",
+          "type": "miscellaneous",
+          "page": 42,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd1-greyhawk-adventures:chalice-of-the-shield-lands",
+          "sections": [
+            {
+              "page": 42,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Chalice, Shield Lands",
+                    "3,000",
+                    "25,000",
+                    "2023-077"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Claw of Magic Stealing",
+          "key": "index-p43-claw-magic-stealing",
+          "type": "miscellaneous magic",
+          "page": 43,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd2-tome-of-magic:claw-of-magic-stealing",
+          "sections": [
+            {
+              "page": 43,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Claw, Magic Stealing",
+                    "3,500",
+                    "17,500",
+                    "2121-134"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Cloak of the Bat",
+          "key": "index-p44-cloak-bat-of-the",
+          "type": "miscellaneous",
+          "page": 44,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd1-unearthed-arcana:cloak-of-the-bat",
+          "sections": [
+            {
+              "page": 44,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Cloak, Bat, of the",
+                    "1,500",
+                    "15,000",
+                    "2017-098"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Cloak of the Hellfurnaces",
+          "key": "index-p44-cloak-hellfurnaces",
+          "type": "miscellaneous",
+          "page": 44,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd1-greyhawk-adventures:cloak-of-the-hellfurnaces",
+          "sections": [
+            {
+              "page": 44,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Cloak, Hellfurnaces",
+                    "2,000",
+                    "8,000",
+                    "2023-078"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Coin of Almor",
+          "key": "index-p45-coin-almor",
+          "type": "miscellaneous",
+          "page": 45,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd1-greyhawk-adventures:coin-of-almor",
+          "sections": [
+            {
+              "page": 45,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Coin, Almor",
+                    "—",
+                    "500",
+                    "2023-078"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Collar of Tusmit",
+          "key": "index-p46-collar-tusmit",
+          "type": "miscellaneous",
+          "page": 46,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd1-greyhawk-adventures:collar-of-tusmit",
+          "sections": [
+            {
+              "page": 46,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Collar, Tusmit",
+                    "1,000",
+                    "5,000",
+                    "2023-078"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Cord of Ekbir +1",
+          "key": "index-p46-cord-ekbir-plus-1",
+          "type": "weapons",
+          "page": 46,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd1-greyhawk-adventures:cord-of-ekbir-1",
+          "sections": [
+            {
+              "page": 46,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Cord, Ekbir +1",
+                    "450",
+                    "4,500",
+                    "2023-088"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Crown of Blackmoor",
+          "key": "index-p48-crown-blackmoor",
+          "type": "miscellaneous",
+          "page": 48,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd1-greyhawk-adventures:crown-of-blackmoor",
+          "sections": [
+            {
+              "page": 48,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Crown, Blackmoor",
+                    "—",
+                    "80,000",
+                    "2023-078"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Crucible of Melting",
+          "key": "index-p49-crucible-melting",
+          "type": "miscellaneous magic",
+          "page": 49,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd2-tome-of-magic:crucible-of-melting",
+          "sections": [
+            {
+              "page": 49,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Crucible, Melting",
+                    "1,000",
+                    "5,000",
+                    "2121-135"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Cyclocone",
+          "key": "index-p50-cyclocone",
+          "type": "miscellaneous",
+          "page": 50,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd1-unearthed-arcana:cyclocone",
+          "sections": [
+            {
+              "page": 50,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Cyclocone",
+                    "300",
+                    "1,500",
+                    "2017-098"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Dust of Mind Dulling",
+          "key": "index-p54-dust-mind-dulling",
+          "type": "miscellaneous magic",
+          "page": 54,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd2-tome-of-magic:dust-of-mind-dulling",
+          "sections": [
+            {
+              "page": 54,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Dust, Mind Dulling",
+                    "1,000",
+                    "5,000",
+                    "2121-136"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Egg of Reason",
+          "key": "index-p54-egg-reason",
+          "type": "miscellaneous",
+          "page": 54,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd1-unearthed-arcana:egg-of-reason",
+          "sections": [
+            {
+              "page": 54,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Egg, Reason",
+                    "250",
+                    "2,500",
+                    "2017-100"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Egg of Shattering",
+          "key": "index-p54-egg-shattering",
+          "type": "miscellaneous",
+          "page": 54,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd1-unearthed-arcana:egg-of-shattering",
+          "sections": [
+            {
+              "page": 54,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Egg, Shattering",
+                    "—",
+                    "500",
+                    "2017-100"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Elixir of Life",
+          "key": "index-p55-elixir-life",
+          "type": "potions",
+          "page": 55,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd1-unearthed-arcana:elixir-of-life",
+          "sections": [
+            {
+              "page": 55,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Elixir, Life",
+                    "250",
+                    "2,500",
+                    "2017-090"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Eyepatch of Tenh",
+          "key": "index-p56-eyepatch-tenh",
+          "type": "miscellaneous",
+          "page": 56,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd1-greyhawk-adventures:eyepatch-of-tenh",
+          "sections": [
+            {
+              "page": 56,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Eyepatch, Tenh",
+                    "2000",
+                    "15,000",
+                    "2023-79"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Flail +1",
+          "key": "index-p58-flail-plus-1",
+          "type": "weapons",
+          "page": 58,
+          "distinct": true,
+          "originalEntryId": "published-magic:1e:dungeon-masters-guide:336",
+          "sections": [
+            {
+              "page": 58,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Flail +1",
+                    "450",
+                    "4,000",
+                    "2011-125"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Forge of Metal Protection",
+          "key": "index-p59-forge-metal-protection",
+          "type": "miscellaneous magic",
+          "page": 59,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd2-tome-of-magic:forge-of-metal-protection",
+          "sections": [
+            {
+              "page": 59,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Forge, Metal Protection",
+                    "10,000",
+                    "50,000",
+                    "2121-137"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Fur of Warmth",
+          "key": "index-p60-fur-warmth",
+          "type": "miscellaneous magic",
+          "page": 60,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd2-tome-of-magic:fur-of-warmth",
+          "sections": [
+            {
+              "page": 60,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Fur, Warmth",
+                    "5,000",
+                    "25,000",
+                    "2121-137"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Gem of Insight",
+          "key": "index-p62-gem-insight",
+          "type": "miscellaneous",
+          "page": 62,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd1-unearthed-arcana:gem-of-insight",
+          "sections": [
+            {
+              "page": 62,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Gem, Insight",
+                    "3,000",
+                    "30,000",
+                    "2017-100"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Gem of Retaliation",
+          "key": "index-p62-gem-retaliation",
+          "type": "miscellaneous magic",
+          "page": 62,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd2-tome-of-magic:gem-of-retaliation",
+          "sections": [
+            {
+              "page": 62,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Gem, Retaliation",
+                    "2,000",
+                    "10,000",
+                    "2121-137"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Glass of Preserved Words",
+          "key": "index-p62-glass-preserved-words",
+          "type": "miscellaneous magic",
+          "page": 62,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd2-tome-of-magic:glass-of-preserved-words",
+          "sections": [
+            {
+              "page": 62,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Glass, Preserved Words",
+                    "2,000",
+                    "10,000",
+                    "2121-138"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Globe of Purification",
+          "key": "index-p63-globe-purification",
+          "type": "miscellaneous magic",
+          "page": 63,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd2-tome-of-magic:globe-of-purification",
+          "sections": [
+            {
+              "page": 63,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Globe, Purification",
+                    "500",
+                    "2,500",
+                    "2121-138"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Globe of Serenity",
+          "key": "index-p63-globe-serenity",
+          "type": "miscellaneous magic",
+          "page": 63,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd2-tome-of-magic:globe-of-serenity",
+          "sections": [
+            {
+              "page": 63,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Globe, Serenity",
+                    "500",
+                    "2,500",
+                    "2121-138"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Goblet of the Great Kingdom",
+          "key": "index-p63-goblet-great-kingdom",
+          "type": "miscellaneous",
+          "page": 63,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd1-greyhawk-adventures:goblet-of-the-great-kingdom",
+          "sections": [
+            {
+              "page": 63,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Goblet, Great Kingdom",
+                    "1,200",
+                    "8,000",
+                    "2023-079"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Crossbow of accuracy, +3",
+          "key": "index-p48-crossbow-accuracy-plus-3",
+          "type": "weapons",
+          "page": 48,
+          "distinct": true,
+          "originalEntryId": "published-magic:1e:dungeon-masters-guide:330",
+          "sections": [
+            {
+              "page": 48,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Crossbow, Accuracy +3",
+                    "2,000",
+                    "12,000",
+                    "2011-125"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Crystal of the Ebon Flame",
+          "key": "index-p49-crystal-ebon-flame",
+          "type": "artifacts",
+          "page": 49,
+          "distinct": true,
+          "originalEntryId": "published-magic:1e:dungeon-masters-guide:23",
+          "sections": [
+            {
+              "page": 49,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Crystal, Ebon Flame",
+                    "Relic",
+                    "75,000",
+                    "2011-157"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "key": "index-1989-amulet-inescapable-location",
+          "name": "Amulet of Inescapable Location",
+          "type": "miscellaneous",
+          "page": 19,
+          "distinct": true,
+          "sections": [
+            {
+              "page": 19,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Amulet, Inescapable Location",
+                    "—",
+                    "1,000",
+                    "2100-159"
+                  ]
+                ]
+              }
+            },
+            {
+              "page": 159,
+              "text": "This device is typically worn on a chain or as a brooch. It appears to be an amulet that prevents location, scrying (crystal ball viewing and the like), or detection or influence by ESP or telepathy. Actually, the amulet doubles the likelihood and/or range of these location and detection modes. Normal item identification attempts, including detect magic, will not reveal its true nature.",
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              }
+            },
+            {
+              "page": 137,
+              "title": "Table 96: MISCELLANEOUS MAGIC: Jewels, Jewelry, Phylacteries (D6), Subtable A (1-3)",
+              "table": {
+                "headers": [
+                  "D20 Roll",
+                  "Item",
+                  "XP Value"
+                ],
+                "rows": [
+                  [
+                    "1",
+                    "Amulet of Inescapable Location",
+                    "—"
+                  ]
+                ]
+              },
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              }
+            }
+          ]
+        },
+        {
+          "key": "index-1989-amulet-life-protection",
+          "name": "Amulet of Life Protection",
+          "type": "miscellaneous",
+          "page": 20,
+          "distinct": true,
+          "sections": [
+            {
+              "page": 20,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Amulet, Protection, Life",
+                    "5,000",
+                    "20,000",
+                    "2100-159"
+                  ]
+                ]
+              }
+            },
+            {
+              "page": 159,
+              "text": "This pendant or brooch device serves as protection for the psyche. The wearer is protected from the magic jar spell or any similar mental attack that would usurp control of the wearer's body. If the wearer is slain, the psyche enters the amulet and is protected for seven full days. Thereafter, it departs to the plane of its alignment. If the amulet is destroyed during the seven days, the psyche is utterly and irrevocably annihilated.",
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              }
+            },
+            {
+              "page": 137,
+              "title": "Table 96: MISCELLANEOUS MAGIC: Jewels, Jewelry, Phylacteries (D6), Subtable A (1-3)",
+              "table": {
+                "headers": [
+                  "D20 Roll",
+                  "Item",
+                  "XP Value"
+                ],
+                "rows": [
+                  [
+                    "2",
+                    "Amulet of Life Protection",
+                    "5,000"
+                  ]
+                ]
+              },
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              }
+            }
+          ]
+        },
+        {
+          "key": "index-1989-amulet-planes",
+          "name": "Amulet of the Planes",
+          "type": "miscellaneous",
+          "page": 20,
+          "distinct": true,
+          "sections": [
+            {
+              "page": 20,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Amulet, Planes, of the",
+                    "6,000",
+                    "30,000",
+                    "2100-159"
+                  ]
+                ]
+              }
+            },
+            {
+              "page": 159,
+              "text": "This device enables the individual possessing it to transport himself instantly to or from any one of the closest levels of the Outer Planes. This travel is absolutely safe, if not absolutely sure, but until the individual learns the device, transport will be random. Roll 1d6. On a 4-6, add 12 to the result of a 1d12 roll (for a result between 1 and 24). On a 1-3 = do not add 12 to a 1d12 roll. Figure the total and consult the following table to determine where the holder of the amulet ends up:",
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              }
+            },
+            {
+              "page": 159,
+              "table": {
+                "headers": [],
+                "rows": [
+                  [
+                    "1-2",
+                    "Seven Heavens"
+                  ],
+                  [
+                    "3",
+                    "Twin Paradises"
+                  ],
+                  [
+                    "4",
+                    "Elysium"
+                  ],
+                  [
+                    "5",
+                    "Happy Hunting Grounds"
+                  ],
+                  [
+                    "6-7",
+                    "Olympus"
+                  ],
+                  [
+                    "8",
+                    "Gladsheim"
+                  ],
+                  [
+                    "9",
+                    "Limbo"
+                  ],
+                  [
+                    "10",
+                    "Pandemonium"
+                  ],
+                  [
+                    "11-12",
+                    "Abyss"
+                  ],
+                  [
+                    "13",
+                    "Tarterus"
+                  ],
+                  [
+                    "14",
+                    "Hades"
+                  ],
+                  [
+                    "15",
+                    "Gehenna"
+                  ],
+                  [
+                    "16-17",
+                    "Nine Hells"
+                  ],
+                  [
+                    "18",
+                    "Acheron"
+                  ],
+                  [
+                    "19",
+                    "Nirvana"
+                  ],
+                  [
+                    "20",
+                    "Arcadia"
+                  ],
+                  [
+                    "21-24",
+                    "Prime Material plane*"
+                  ]
+                ]
+              },
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              }
+            },
+            {
+              "page": 159,
+              "text": "* As an alternative, you can substitute the following for totals between 22 and 24:",
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              }
+            },
+            {
+              "page": 159,
+              "table": {
+                "headers": [],
+                "rows": [
+                  [
+                    "22",
+                    "Ethereal plane"
+                  ],
+                  [
+                    "23",
+                    "Astral plane"
+                  ],
+                  [
+                    "24",
+                    "Prime, but alternate Earth"
+                  ]
+                ]
+              },
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              }
+            },
+            {
+              "page": 137,
+              "title": "Table 96: MISCELLANEOUS MAGIC: Jewels, Jewelry, Phylacteries (D6), Subtable A (1-3)",
+              "table": {
+                "headers": [
+                  "D20 Roll",
+                  "Item",
+                  "XP Value"
+                ],
+                "rows": [
+                  [
+                    "3",
+                    "Amulet of the Planes",
+                    "6,000"
+                  ]
+                ]
+              },
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              }
+            }
+          ]
+        },
+        {
+          "key": "index-1989-amulet-proof-against-detection-and-location",
+          "name": "Amulet of Proof Against Detection and Location",
+          "type": "miscellaneous",
+          "page": 20,
+          "distinct": true,
+          "sections": [
+            {
+              "page": 20,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Amulet, Proof against Detection & Location",
+                    "4,000",
+                    "15,000",
+                    "2100-159"
+                  ]
+                ]
+              }
+            },
+            {
+              "page": 159,
+              "text": "This device protects the wearer against all divination and magical location and detection. The wearer cannot be detected through clairaudience, clairvoyance, ESP, crystal balls, or any other scrying devices. No aura is discernible on the wearer, and predictions cannot be made regarding him unless a powerful being is consulted.",
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              }
+            },
+            {
+              "page": 137,
+              "title": "Table 96: MISCELLANEOUS MAGIC: Jewels, Jewelry, Phylacteries (D6), Subtable A (1-3)",
+              "table": {
+                "headers": [
+                  "D20 Roll",
+                  "Item",
+                  "XP Value"
+                ],
+                "rows": [
+                  [
+                    "4",
+                    "Amulet of Proof Against Detection and Location",
+                    "4,000"
+                  ]
+                ]
+              },
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              }
+            }
+          ]
+        },
+        {
+          "key": "index-1989-amulet-versus-undead",
+          "name": "Amulet Versus Undead",
+          "type": "miscellaneous",
+          "page": 20,
+          "distinct": true,
+          "sections": [
+            {
+              "page": 20,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Amulet, Undead, 5th Level",
+                    "1,000",
+                    "5,000",
+                    "2100-159"
+                  ],
+                  [
+                    "Amulet, Undead, 6th Level",
+                    "1,200",
+                    "6,000",
+                    "2100-159"
+                  ],
+                  [
+                    "Amulet, Undead, 7th Level",
+                    "1,400",
+                    "7,000",
+                    "2100-159"
+                  ],
+                  [
+                    "Amulet, Undead, 8th Level",
+                    "1,600",
+                    "8,000",
+                    "2100-159"
+                  ],
+                  [
+                    "Amulet, Undead, 9th Level",
+                    "1,800",
+                    "9,000",
+                    "2100-159"
+                  ]
+                ]
+              }
+            },
+            {
+              "page": 159,
+              "text": "This prized charm is a specially blessed symbol that enables the wearer to turn undead like a cleric. The amulet appears ordinary, but glows brightly when presented strongly (i.e., as if it were a holy symbol) in the presence of undead. The success of the attempt to turn is determined by the power of the amulet—the strength of each amulet varies, and when one is discovered, its type is ascertained by rolling on the following table:",
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              }
+            },
+            {
+              "page": 159,
+              "table": {
+                "headers": [
+                  "Dice Score",
+                  "Effective Clerical Level of Amulet"
+                ],
+                "rows": [
+                  [
+                    "01-30",
+                    "5th"
+                  ],
+                  [
+                    "31-55",
+                    "6th"
+                  ],
+                  [
+                    "56-75",
+                    "7th"
+                  ],
+                  [
+                    "76-90",
+                    "8th"
+                  ],
+                  [
+                    "91-00",
+                    "9th"
+                  ]
+                ]
+              },
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              }
+            },
+            {
+              "page": 159,
+              "text": "The amulet must be worn at all times to remain effective. When it is not worn, it becomes inert, and will remain so for the first seven days after it is put on. Its value is a function of its strength: 200 XP value per effective cleric level.",
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              }
+            },
+            {
+              "page": 137,
+              "title": "Table 96: MISCELLANEOUS MAGIC: Jewels, Jewelry, Phylacteries (D6), Subtable A (1-3)",
+              "table": {
+                "headers": [
+                  "D20 Roll",
+                  "Item",
+                  "XP Value"
+                ],
+                "rows": [
+                  [
+                    "5",
+                    "Amulet Versus Undead",
+                    "200*"
+                  ]
+                ]
+              },
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              }
+            },
+            {
+              "page": 137,
+              "text": "* Per level",
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              }
+            }
+          ]
+        },
+        {
+          "key": "index-1989-apparatus-kwalish",
+          "name": "Apparatus of Kwalish",
+          "type": "miscellaneous",
+          "page": 21,
+          "distinct": true,
+          "sections": [
+            {
+              "page": 21,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Apparatus, Kwalish",
+                    "8,000",
+                    "35,000",
+                    "2100-159"
+                  ]
+                ]
+              }
+            },
+            {
+              "page": 159,
+              "text": "When found, this item appears to be a large, sealed iron barrel, but it has a secret catch that opens a hatch in one end. Inside are 10 levers:",
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              }
+            },
+            {
+              "page": 159,
+              "table": {
+                "headers": [],
+                "rows": [
+                  [
+                    "1",
+                    "Extend/retract legs and tail"
+                  ],
+                  [
+                    "2",
+                    "Uncover/cover forward porthole"
+                  ],
+                  [
+                    "3",
+                    "Uncover/cover side portholes"
+                  ],
+                  [
+                    "4",
+                    "Extend/retract pincers and feelers"
+                  ],
+                  [
+                    "5",
+                    "Snap pincers"
+                  ],
+                  [
+                    "6",
+                    "Forward/left or right"
+                  ],
+                  [
+                    "7",
+                    "Backward/left or right"
+                  ],
+                  [
+                    "8",
+                    "Open “eyes” with continual light inside/close “eyes”"
+                  ],
+                  [
+                    "9",
+                    "Raise (levitate)/sink"
+                  ],
+                  [
+                    "10",
+                    "Open/close hatch"
+                  ]
+                ]
+              },
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              }
+            },
+            {
+              "page": 159,
+              "text": "The apparatus moves forward at a speed of three, backward at six. Two pincers extend forward four feet and snap for 2d6 points of damage each if they hit a creature—25% chance, no reduction for armor, but Dexterity reduction applies. The device can operate in water up to 900 feet deep. It can hold two man-sized characters and enough air to operate for 1d4+1 hours at maximum capacity. The apparatus is AC 0 and requires 100 points of damage to cause a leak, 200 to stave in a side. When the device is operating it looks something like a giant lobster.",
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              }
+            },
+            {
+              "page": 139,
+              "title": "Table 104: MISCELLANEOUS MAGIC: The Weird Stuff (D6), Subtable A (1-3)",
+              "table": {
+                "headers": [
+                  "D20 Roll",
+                  "Item",
+                  "XP Value"
+                ],
+                "rows": [
+                  [
+                    "1",
+                    "Apparatus of Kwalish",
+                    "8,000"
+                  ]
+                ]
+              },
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              }
+            }
+          ]
+        },
+        {
+          "key": "index-1989-bag-of-beans",
+          "name": "Bag of Beans",
+          "type": "miscellaneous",
+          "page": 26,
+          "distinct": true,
+          "sections": [
+            {
+              "page": 26,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Bag, Beans",
+                    "1,000",
+                    "5,000",
+                    "2100-159"
+                  ]
+                ]
+              }
+            },
+            {
+              "page": 159,
+              "text": "This bag, constructed of heavy cloth, is about two feet wide and four feet long (the size of any other large bag or sack). A character who opens it will find several large, pebble-like objects inside. If dumped out of the bag, these objects explode for 5d4 points of damage each. All creatures within a 10 foot radius must successfully save vs. spell or suffer full damage. To be removed safely, the beans in the bag must be taken out by hand—telekinesis won't prevent them from exploding, nor will working them out with tools. If placed in dirt and watered, each pebble-like bean will “sprout” a creature or object. Bags of beans generally hold 3d4 beans, only 1 or 2 of which will be beneficial, the others sprouting monsters or useless things. For example:",
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              }
+            },
+            {
+              "page": 159,
+              "table": {
+                "headers": [],
+                "rows": [
+                  [
+                    "Bean #1",
+                    "Three shriekers spring up and begin wailing"
+                  ],
+                  [
+                    "Bean #2",
+                    "An ice storm strikes the area"
+                  ],
+                  [
+                    "Bean #3",
+                    "A poisonous raspberry bush with animated runners shoots up, but each of its 5d4 berries is a gem of 100 or 500 gp base value (or perhaps just worthless glass)"
+                  ],
+                  [
+                    "Bean #4",
+                    "A hole opens in the ground; a purple worm or a djinni ring can be below"
+                  ],
+                  [
+                    "Bean #5",
+                    "Smoke and gas cover an area of 50 foot radius for five turns; creatures in the smoke cloud can't see and will be blinded for 1d6 rounds when they step out of the cloud."
+                  ],
+                  [
+                    "Bean #6",
+                    "A wyvern grows instantly and attacks; its sting is a javelin of piercing"
+                  ],
+                  [
+                    "Bean #7",
+                    "poison gas seeps out slowly, forming a cloud of 20 foot radius that persists for one turn; while it lasts it might turn some dirt at its center to magical dust (appearance, vanishing, sneezing and choking)"
+                  ]
+                ]
+              },
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              }
+            },
+            {
+              "page": 159,
+              "text": "Thought, imagination, and judgment on the part of the DM are required with this item.",
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              }
+            },
+            {
+              "page": 138,
+              "title": "Table 100: MISCELLANEOUS MAGIC: Bags, Bottles, Pouches, Containers",
+              "table": {
+                "headers": [
+                  "D20 Roll",
+                  "Item",
+                  "XP Value"
+                ],
+                "rows": [
+                  [
+                    "2",
+                    "Bag of Beans",
+                    "1,000"
+                  ]
+                ]
+              },
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              }
+            }
+          ]
+        },
+        {
+          "key": "index-1989-bag-of-devouring",
+          "name": "Bag of Devouring",
+          "type": "miscellaneous",
+          "page": 26,
+          "distinct": true,
+          "sections": [
+            {
+              "page": 26,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Bag, Devouring",
+                    "—",
+                    "1,500",
+                    "2100-159"
+                  ]
+                ]
+              }
+            },
+            {
+              "page": 159,
+              "text": "This bag appears to be an ordinary sack—possibly appearing to be empty, possibly holding beans. The sack is, however, the lure used by an extra-dimensional creature—this is one of its feeding orifices.\n\nAny substance of animal or vegetable nature is subject to “swallowing” if it is thrust within the bag. The bag of devouring is 90% likely to ignore any initial intrusions, but any time it senses living human flesh within, it is 60% likely to close and attempt to draw the whole victim in—base 75% chance for success less Strength bonus for “damage,” each +1 = -5% on base chance. Thus, an 18 Strength character (with +2 damage) is only 65% likely to be drawn into the bag, while a 5 Strength character (with -1 damage) is 80% likely to be drawn in.\n\nThe bag radiates magic. It can hold up to 30 cubic feet of matter. It will act as a bag of holding (normal capacity), but each turn it has a 5% cumulative chance of “swallowing” the contents and then “spitting the stuff out” in some non-space. Creatures drawn within are consumed in one round, eaten, and gone forever.",
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              }
+            },
+            {
+              "page": 138,
+              "title": "Table 100: MISCELLANEOUS MAGIC: Bags, Bottles, Pouches, Containers",
+              "table": {
+                "headers": [
+                  "D20 Roll",
+                  "Item",
+                  "XP Value"
+                ],
+                "rows": [
+                  [
+                    "3",
+                    "Bag of Devouring",
+                    "—"
+                  ]
+                ]
+              },
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              }
+            }
+          ]
         }
       ]
     },
@@ -958,6 +3131,2256 @@
             "page": 90
           },
           "distinct": true
+        },
+        {
+          "name": "Hammer +2",
+          "key": "index-p77-hammer-plus-2",
+          "type": "weapons",
+          "page": 77,
+          "distinct": true,
+          "originalEntryId": "published-magic:1e:dungeon-masters-guide:337",
+          "sections": [
+            {
+              "page": 77,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Hammer +2",
+                    "650",
+                    "6,000",
+                    "2011-125"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Hat of Difference",
+          "key": "index-p79-hat-difference",
+          "type": "miscellaneous",
+          "page": 79,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd1-unearthed-arcana:hat-of-difference",
+          "sections": [
+            {
+              "page": 79,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Hat, Difference",
+                    "1,000",
+                    "8,000",
+                    "2017-100"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Headband of the Corusk Mountains",
+          "key": "index-p79-headband-corusk-mountains",
+          "type": "miscellaneous",
+          "page": 79,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd1-greyhawk-adventures:headband-of-the-corusk-mountains",
+          "sections": [
+            {
+              "page": 79,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Headband, Corusk Mountains",
+                    "1,800",
+                    "18,000",
+                    "2023-080"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Horn of the Azure Sea",
+          "key": "index-p82-horn-azure-sea",
+          "type": "miscellaneous",
+          "page": 82,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd1-greyhawk-adventures:horn-of-the-azure-sea",
+          "sections": [
+            {
+              "page": 82,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Horn, Azure Sea",
+                    "750",
+                    "5,000",
+                    "2023-080"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Horn of the Barrier Peaks",
+          "key": "index-p82-horn-barrier-peaks",
+          "type": "miscellaneous",
+          "page": 82,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd1-greyhawk-adventures:horn-of-the-barrier-peaks",
+          "sections": [
+            {
+              "page": 82,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Horn, Barrier Peaks",
+                    "3,000",
+                    "18,000",
+                    "2023-081"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Horn of Change",
+          "key": "index-p82-horn-change",
+          "type": "artifacts",
+          "page": 82,
+          "distinct": true,
+          "originalEntryId": "published-magic:1e:dungeon-masters-guide:28",
+          "sections": [
+            {
+              "page": 82,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Horn, Change",
+                    "Relic",
+                    "20,000",
+                    "2011-158"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Horn of Valor",
+          "key": "index-p82-horn-valor",
+          "type": "miscellaneous magic",
+          "page": 82,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd2-tome-of-magic:horn-of-valor",
+          "sections": [
+            {
+              "page": 82,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Horn, Valor",
+                    "5,000",
+                    "25,000",
+                    "2121-138"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Horn of the Vast Swamp",
+          "key": "index-p82-horn-vast-swamp",
+          "type": "miscellaneous",
+          "page": 82,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd1-greyhawk-adventures:horn-of-the-vast-swamp",
+          "sections": [
+            {
+              "page": 82,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Horn, Vast Swamp",
+                    "1,000",
+                    "2,500",
+                    "2023-081"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Jacinth of Inestimable Beauty",
+          "key": "index-p84-jacinth-inestimable-beauty",
+          "type": "artifacts",
+          "page": 84,
+          "distinct": true,
+          "originalEntryId": "published-magic:1e:dungeon-masters-guide:31",
+          "sections": [
+            {
+              "page": 84,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Jacinth, Inestimable Beauty",
+                    "Relic",
+                    "100,000",
+                    "2011-158"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Jar of Preserving",
+          "key": "index-p84-jar-preserving",
+          "type": "miscellaneous magic",
+          "page": 84,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd2-tome-of-magic:jar-of-preserving",
+          "sections": [
+            {
+              "page": 84,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Jar, Preserving",
+                    "500",
+                    "2,500",
+                    "2121-139"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Lens of Speed Reading",
+          "key": "index-p88-lens-speed-reading",
+          "type": "miscellaneous magic",
+          "page": 88,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd2-tome-of-magic:lens-of-speed-reading",
+          "sections": [
+            {
+              "page": 88,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Lens, Speed Reading",
+                    "500",
+                    "2,500",
+                    "2121-139"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Lens of Ultravision",
+          "key": "index-p88-lens-ultravision",
+          "type": "miscellaneous",
+          "page": 88,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd1-unearthed-arcana:lens-of-ultravision",
+          "sections": [
+            {
+              "page": 88,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Lens, Ultravision",
+                    "750",
+                    "5,000",
+                    "2017-101"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Locket of the Great Kingdom",
+          "key": "index-p90-locket-great-kingdom",
+          "type": "miscellaneous",
+          "page": 90,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd1-greyhawk-adventures:locket-of-the-great-kingdom",
+          "sections": [
+            {
+              "page": 90,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Locket, Great Kingdom",
+                    "3,500",
+                    "25,000",
+                    "2023-081"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Mace +4",
+          "key": "index-p90-mace-plus-4",
+          "type": "weapons",
+          "page": 90,
+          "distinct": true,
+          "originalEntryId": "published-magic:1e:dungeon-masters-guide:345",
+          "sections": [
+            {
+              "page": 90,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Mace +4",
+                    "1,500",
+                    "15,000",
+                    "2011-125"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Machine of Lum the Mad",
+          "key": "index-p91-machine-lum-the-mad",
+          "type": "artifacts",
+          "page": 91,
+          "distinct": true,
+          "originalEntryId": "published-magic:1e:dungeon-masters-guide:35",
+          "sections": [
+            {
+              "page": 91,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Machine, Lum the Mad",
+                    "Relic",
+                    "72,500",
+                    "2011-159"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Mantle of Celestian",
+          "key": "index-p91-mantle-celestian",
+          "type": "miscellaneous",
+          "page": 91,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd1-unearthed-arcana:mantle-of-celestian",
+          "sections": [
+            {
+              "page": 91,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Mantle, Celestian",
+                    "1,500",
+                    "15,000",
+                    "2017-101"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Manual of Dogmatic Methods",
+          "key": "index-p91-manual-dogmatic-methods",
+          "type": "miscellaneous magic",
+          "page": 91,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd2-tome-of-magic:manual-of-dogmatic-methods",
+          "sections": [
+            {
+              "page": 91,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Manual, Dogmatic Methods",
+                    "—",
+                    "5,000",
+                    "2121-139"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Medallion of Malog",
+          "key": "index-p93-medallion-malog",
+          "type": "miscellaneous",
+          "page": 93,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd1-greyhawk-adventures:medallion-of-malog",
+          "sections": [
+            {
+              "page": 93,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Medallion, Malog",
+                    "1,500",
+                    "7,500",
+                    "2023-081"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Medallion of Spell Exchange",
+          "key": "index-p93-medallion-spell-exchange",
+          "type": "miscellaneous magic",
+          "page": 93,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd2-tome-of-magic:medallion-of-spell-exchange",
+          "sections": [
+            {
+              "page": 93,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Medallion, Spell Exchange",
+                    "3,000",
+                    "15,000",
+                    "2121-140"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Military Pick +1",
+          "key": "index-p94-military-pick-plus-1",
+          "type": "weapons",
+          "page": 94,
+          "distinct": true,
+          "originalEntryId": "published-magic:1e:dungeon-masters-guide:347",
+          "sections": [
+            {
+              "page": 94,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Military Pick +1",
+                    "350",
+                    "2,500",
+                    "2011-125"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Mirror of Simple Order",
+          "key": "index-p95-mirror-simple-order",
+          "type": "miscellaneous magic",
+          "page": 95,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd2-tome-of-magic:mirror-of-simple-order",
+          "sections": [
+            {
+              "page": 95,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Mirror, Simple Order",
+                    "—",
+                    "3,000",
+                    "2121-140"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Morning Star +1",
+          "key": "index-p96-morning-star-plus-1",
+          "type": "weapons",
+          "page": 96,
+          "distinct": true,
+          "originalEntryId": "published-magic:1e:dungeon-masters-guide:348",
+          "sections": [
+            {
+              "page": 96,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Morning Star +1",
+                    "400",
+                    "3,000",
+                    "2011-125"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Necklace of Almor",
+          "key": "index-p97-necklace-almor",
+          "type": "miscellaneous",
+          "page": 97,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd1-greyhawk-adventures:necklace-of-almor",
+          "sections": [
+            {
+              "page": 97,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Necklace, Almor",
+                    "—",
+                    "2,000",
+                    "2023-082"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Oil of Preservation",
+          "key": "index-p101-oil-preservation",
+          "type": "potions",
+          "page": 101,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd2-tome-of-magic:oil-of-preservation",
+          "sections": [
+            {
+              "page": 101,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Oil, Preservation",
+                    "750",
+                    "4,000",
+                    "2121-127"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Philter of Beauty",
+          "key": "index-p105-philter-beauty",
+          "type": "potions",
+          "page": 105,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd1-unearthed-arcana:philter-of-beauty",
+          "sections": [
+            {
+              "page": 105,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Philter, Beauty",
+                    "250",
+                    "1,500",
+                    "2017-091"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Pick of Earth Parting",
+          "key": "index-p106-pick-earth-parting",
+          "type": "miscellaneous magic",
+          "page": 106,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd2-tome-of-magic:pick-of-earth-parting",
+          "sections": [
+            {
+              "page": 106,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Pick, Earth Parting",
+                    "5,000",
+                    "25,000",
+                    "2121-142"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Powder of the Black Veil",
+          "key": "index-p112-powder-black-veil",
+          "type": "miscellaneous magic",
+          "page": 112,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd2-tome-of-magic:powder-of-the-black-veil",
+          "sections": [
+            {
+              "page": 112,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Powder, Black Veil",
+                    "1,000",
+                    "5,000",
+                    "2121-127"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Powder of Magic Detection",
+          "key": "index-p112-powder-magic-detection",
+          "type": "miscellaneous magic",
+          "page": 112,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd2-tome-of-magic:powder-of-magic-detection",
+          "sections": [
+            {
+              "page": 112,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Powder, Magic Detection",
+                    "1,000",
+                    "5,000",
+                    "2121-127"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Prism of Light Splitting",
+          "key": "index-p113-prism-light-splitting",
+          "type": "miscellaneous magic",
+          "page": 113,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd2-tome-of-magic:prism-of-light-splitting",
+          "sections": [
+            {
+              "page": 113,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Prism, Light Splitting",
+                    "1,500",
+                    "7,500",
+                    "2121-142"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Prison of Zagyg",
+          "key": "index-p113-prison-zagyg",
+          "type": "miscellaneous",
+          "page": 113,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd1-unearthed-arcana:prison-of-zagyg",
+          "sections": [
+            {
+              "page": 113,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Prison, Zagyg",
+                    "2,750",
+                    "25,000",
+                    "2017-102"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Quill of Law",
+          "key": "index-p114-quill-law",
+          "type": "miscellaneous magic",
+          "page": 114,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd2-tome-of-magic:quill-of-law",
+          "sections": [
+            {
+              "page": 114,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Quill, Law",
+                    "7,000",
+                    "35,000",
+                    "2121-143"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Recorder of Ye'Cind",
+          "key": "index-p116-recorder-ye-cind",
+          "type": "artifacts",
+          "page": 116,
+          "distinct": true,
+          "originalEntryId": "published-magic:1e:dungeon-masters-guide:40",
+          "sections": [
+            {
+              "page": 116,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Recorder, Ye’Cind",
+                    "Relic",
+                    "80,000",
+                    "2011-160"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Ring of Armoring",
+          "key": "index-p116-ring-armoring",
+          "type": "rings",
+          "page": 116,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd2-tome-of-magic:ring-of-armoring",
+          "sections": [
+            {
+              "page": 116,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Ring, Armoring",
+                    "2,000",
+                    "10,000",
+                    "2121-128"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Ring of Boccob",
+          "key": "index-p117-ring-boccob",
+          "type": "rings",
+          "page": 117,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd1-unearthed-arcana:ring-of-boccob",
+          "sections": [
+            {
+              "page": 117,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Ring, Boccob",
+                    "250",
+                    "2,500",
+                    "2017-092"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Ring of Bureaucratic Wizardry",
+          "key": "index-p117-ring-bureaucratic-wizardry",
+          "type": "rings",
+          "page": 117,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd2-tome-of-magic:ring-of-bureaucratic-wizardry",
+          "sections": [
+            {
+              "page": 117,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Ring, Bureaucratic Wizardry",
+                    "—",
+                    "1,500",
+                    "2121-128"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Ring of Faerie",
+          "key": "index-p117-ring-faerie",
+          "type": "rings",
+          "page": 117,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd1-unearthed-arcana:ring-of-faerie",
+          "sections": [
+            {
+              "page": 117,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Ring, Faerie",
+                    "1,000",
+                    "7,500",
+                    "2017-093"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Ring of Fortitude",
+          "key": "index-p117-ring-fortitude",
+          "type": "rings",
+          "page": 117,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd2-tome-of-magic:ring-of-fortitude",
+          "sections": [
+            {
+              "page": 117,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Ring, Fortitude",
+                    "1,000",
+                    "5,000",
+                    "2121-129"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Ring of Gaxx",
+          "key": "index-p117-ring-gaxx",
+          "type": "artifacts",
+          "page": 117,
+          "distinct": true,
+          "originalEntryId": "published-magic:1e:dungeon-masters-guide:41",
+          "sections": [
+            {
+              "page": 117,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Ring, Gaxx",
+                    "Relic",
+                    "17,500",
+                    "2011-160"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Robe of Repetition",
+          "key": "index-p119-robe-repetition",
+          "type": "miscellaneous magic",
+          "page": 119,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd2-tome-of-magic:robe-of-repetition",
+          "sections": [
+            {
+              "page": 119,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Robe, Repetition",
+                    "6,000",
+                    "30,000",
+                    "2121-143"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Robe of Veluna",
+          "key": "index-p119-robe-veluna",
+          "type": "miscellaneous",
+          "page": 119,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd1-greyhawk-adventures:robe-of-veluna",
+          "sections": [
+            {
+              "page": 119,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Robe, Veluna",
+                    "2,000",
+                    "10,000",
+                    "2023-083"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Rod of Distortion",
+          "key": "index-p120-rod-distortion",
+          "type": "rods, staves and wands",
+          "page": 120,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd2-tome-of-magic:rod-of-distortion",
+          "sections": [
+            {
+              "page": 120,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Rod, Distortion",
+                    "5,000",
+                    "25,000",
+                    "2121-130"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Rod of Welkwood",
+          "key": "index-p120-rod-welkwood",
+          "type": "rods",
+          "page": 120,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd1-greyhawk-adventures:rod-of-welkwood",
+          "sections": [
+            {
+              "page": 120,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Rod, Welkwood",
+                    "5,000",
+                    "25,000",
+                    "2023-074"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Saddle of Flying",
+          "key": "index-p121-saddle-flying",
+          "type": "miscellaneous magic",
+          "page": 121,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd2-tome-of-magic:saddle-of-flying",
+          "sections": [
+            {
+              "page": 121,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Saddle, Flying",
+                    "4,000",
+                    "20,000",
+                    "2121-143"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Scarab of Uncertainty",
+          "key": "index-p123-scarab-uncertainty",
+          "type": "miscellaneous magic",
+          "page": 123,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd2-tome-of-magic:scarab-of-uncertainty",
+          "sections": [
+            {
+              "page": 123,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Scarab, Uncertainty",
+                    "1,000",
+                    "5,000",
+                    "2121-144"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Scarf of the Dry Steppes",
+          "key": "index-p123-scarf-dry-steppes",
+          "type": "miscellaneous",
+          "page": 123,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd1-greyhawk-adventures:scarf-of-the-dry-steppes",
+          "sections": [
+            {
+              "page": 123,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Scarf, Dry Steppes",
+                    "2,000",
+                    "12,500",
+                    "2023-083"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Shield +3",
+          "key": "index-p127-shield-plus-3",
+          "type": "shields",
+          "page": 127,
+          "distinct": true,
+          "originalEntryId": "published-magic:1e:dungeon-masters-guide:290",
+          "sections": [
+            {
+              "page": 127,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Shield +3",
+                    "800",
+                    "8,000",
+                    "2011-124"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Shield +4",
+          "key": "index-p127-shield-plus-4",
+          "type": "shields",
+          "page": 127,
+          "distinct": true,
+          "originalEntryId": "published-magic:1e:dungeon-masters-guide:291",
+          "sections": [
+            {
+              "page": 127,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Shield +4",
+                    "1,200",
+                    "12,000",
+                    "2011-124"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Shield +5",
+          "key": "index-p127-shield-plus-5",
+          "type": "shields",
+          "page": 127,
+          "distinct": true,
+          "originalEntryId": "published-magic:1e:dungeon-masters-guide:292",
+          "sections": [
+            {
+              "page": 127,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Shield +5",
+                    "1,750",
+                    "17,500",
+                    "2011-124"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Spear +1",
+          "key": "index-p131-spear-plus-1",
+          "type": "weapons",
+          "page": 131,
+          "distinct": true,
+          "originalEntryId": "published-magic:1e:dungeon-masters-guide:353",
+          "sections": [
+            {
+              "page": 131,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Spear +1",
+                    "500",
+                    "3,000",
+                    "2011-125"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Spear +2",
+          "key": "index-p131-spear-plus-2",
+          "type": "weapons",
+          "page": 131,
+          "distinct": true,
+          "originalEntryId": "published-magic:1e:dungeon-masters-guide:354",
+          "sections": [
+            {
+              "page": 131,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Spear +2",
+                    "1,000",
+                    "6,500",
+                    "2011-125"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Spear +3",
+          "key": "index-p131-spear-plus-3",
+          "type": "weapons",
+          "page": 131,
+          "distinct": true,
+          "originalEntryId": "published-magic:1e:dungeon-masters-guide:355",
+          "sections": [
+            {
+              "page": 131,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Spear +3",
+                    "1,750",
+                    "15,000",
+                    "2011-125"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Spoon of Stirring",
+          "key": "index-p133-spoon-stirring",
+          "type": "miscellaneous",
+          "page": 133,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd1-unearthed-arcana:spoon-of-stirring",
+          "sections": [
+            {
+              "page": 133,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Spoon, Stirring",
+                    "500",
+                    "5,000",
+                    "2017-103"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Sword +4",
+          "key": "index-p137-sword-plus-4",
+          "type": "weapons",
+          "page": 137,
+          "distinct": true,
+          "originalEntryId": "published-magic:1e:dungeon-masters-guide:371",
+          "sections": [
+            {
+              "page": 137,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Sword +4",
+                    "2,000",
+                    "10,000",
+                    "2011-124"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Sword +5",
+          "key": "index-p137-sword-plus-5",
+          "type": "weapons",
+          "page": 137,
+          "distinct": true,
+          "originalEntryId": "published-magic:1e:dungeon-masters-guide:373",
+          "sections": [
+            {
+              "page": 137,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Sword +5",
+                    "3,000",
+                    "15,000",
+                    "2011-124"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Sword, Anything",
+          "key": "index-p137-sword-anything",
+          "type": "weapons",
+          "page": 137,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd1-unearthed-arcana:sword-anything",
+          "sections": [
+            {
+              "page": 137,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Sword, Anything",
+                    "5,000",
+                    "35,000",
+                    "2017-089"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Sword of Cold",
+          "key": "index-p137-sword-cold",
+          "type": "weapons",
+          "page": 137,
+          "distinct": true,
+          "originalEntryId": "published-magic:od-d:supplement-i-greyhawk:3",
+          "sections": [
+            {
+              "page": 137,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Sword, Cold",
+                    "800",
+                    "4,000",
+                    "2003-46"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Talisman of Lawfulness",
+          "key": "index-p140-talisman-lawfulness",
+          "type": "miscellaneous",
+          "page": 140,
+          "distinct": true,
+          "originalEntryId": "published-magic:od-d:supplement-i-greyhawk:99",
+          "sections": [
+            {
+              "page": 140,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Talisman, Lawfulness",
+                    "3,500",
+                    "32,500",
+                    "2003-55"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Talisman of Memorization",
+          "key": "index-p140-talisman-memorization",
+          "type": "miscellaneous magic",
+          "page": 140,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd2-tome-of-magic:talisman-of-memorization",
+          "sections": [
+            {
+              "page": 140,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Talisman, Memorization",
+                    "1,000",
+                    "5,000",
+                    "2121-144"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Tapestry of Disease Warding",
+          "key": "index-p140-tapestry-disease-warding",
+          "type": "miscellaneous magic",
+          "page": 140,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd2-tome-of-magic:tapestry-of-disease-warding",
+          "sections": [
+            {
+              "page": 140,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Tapestry, Disease Warding",
+                    "2,000",
+                    "10,000",
+                    "2121-145"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Tapestry of Ekbir",
+          "key": "index-p140-tapestry-ekbir",
+          "type": "miscellaneous",
+          "page": 140,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd1-greyhawk-adventures:tapestry-of-ekbir",
+          "sections": [
+            {
+              "page": 140,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Tapestry, Ekbir",
+                    "1,250",
+                    "12,500",
+                    "2023-084"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Throne of the Gods",
+          "key": "index-p142-throne-gods-of-the",
+          "type": "artifacts",
+          "page": 142,
+          "distinct": true,
+          "originalEntryId": "published-magic:1e:dungeon-masters-guide:46",
+          "sections": [
+            {
+              "page": 142,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Throne, Gods, of the",
+                    "Relic",
+                    "P",
+                    "2011-161"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Timeglass of the Mage",
+          "key": "index-p142-timeglass-mage",
+          "type": "miscellaneous",
+          "page": 142,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd1-greyhawk-adventures:timeglass-of-the-mage",
+          "sections": [
+            {
+              "page": 142,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Timeglass, Mage",
+                    "5,000",
+                    "50,000",
+                    "2023-084"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Tome of Mystical Equations",
+          "key": "index-p143-tome-mystical-equations",
+          "type": "miscellaneous magic",
+          "page": 143,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd2-tome-of-magic:tome-of-mystical-equations",
+          "sections": [
+            {
+              "page": 143,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Tome, Mystical Equations",
+                    "1,000",
+                    "10,000",
+                    "2121-146"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Trident of the Oljatt Sea +2",
+          "key": "index-p145-trident-oljatt-sea-plus-2",
+          "type": "weapons",
+          "page": 145,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd1-greyhawk-adventures:trident-of-the-oljatt-sea-2",
+          "sections": [
+            {
+              "page": 145,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Trident, Oljatt Sea +2",
+                    "1,500",
+                    "12,000",
+                    "2023-088"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Trident of Submission",
+          "key": "index-p145-trident-submission",
+          "type": "weapons",
+          "page": 145,
+          "distinct": true,
+          "originalEntryId": "published-magic:1e:dungeon-masters-guide:384",
+          "sections": [
+            {
+              "page": 145,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Trident, Submission",
+                    "1,250",
+                    "12,500",
+                    "2011-124"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Wand of Corridors",
+          "key": "index-p148-wand-corridors",
+          "type": "rods, staves and wands",
+          "page": 148,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd2-tome-of-magic:wand-of-corridors",
+          "sections": [
+            {
+              "page": 148,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Wand, Corridors",
+                    "4,000",
+                    "20,000",
+                    "2121-131"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Wand of Defoliation",
+          "key": "index-p148-wand-defoliation",
+          "type": "wands",
+          "page": 148,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd1-unearthed-arcana:wand-of-defoliation",
+          "sections": [
+            {
+              "page": 148,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Wand, Defoliation",
+                    "1,000",
+                    "6,000",
+                    "2017-096"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Wand of Fireballs",
+          "key": "index-p148-wand-fireballs",
+          "type": "wands",
+          "page": 148,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd1-unearthed-arcana:wand-of-fireballs",
+          "sections": [
+            {
+              "page": 148,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Wand, Fireballs",
+                    "2,000",
+                    "16,000",
+                    "2017-096"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Wand of Force",
+          "key": "index-p148-wand-force",
+          "type": "wands",
+          "page": 148,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd1-unearthed-arcana:wand-of-force",
+          "sections": [
+            {
+              "page": 148,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Wand, Force",
+                    "3,000",
+                    "30,000",
+                    "2017-096"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Wand of Highfolk",
+          "key": "index-p148-wand-highfolk",
+          "type": "wands",
+          "page": 148,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd1-greyhawk-adventures:wand-of-highfolk",
+          "sections": [
+            {
+              "page": 148,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Wand, Highfolk",
+                    "4,000",
+                    "18,000",
+                    "2023-076"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Wand of Ice Storms",
+          "key": "index-p148-wand-ice-storms",
+          "type": "wands",
+          "page": 148,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd1-unearthed-arcana:wand-of-ice-storms",
+          "sections": [
+            {
+              "page": 148,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Wand, Ice Storms",
+                    "2,500",
+                    "20,000",
+                    "2017-096"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Wand of Lightning Bolts",
+          "key": "index-p148-wand-lightning-bolts",
+          "type": "wands",
+          "page": 148,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd1-unearthed-arcana:wand-of-lightning-bolts",
+          "sections": [
+            {
+              "page": 148,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Wand, Lightning Bolts",
+                    "2,000",
+                    "16,000",
+                    "2017-096"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Wand of Misplaced Objects",
+          "key": "index-p148-wand-misplaced-objects",
+          "type": "rods, staves and wands",
+          "page": 148,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd2-tome-of-magic:wand-of-misplaced-objects",
+          "sections": [
+            {
+              "page": 148,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Wand, Misplaced Objects",
+                    "2,000",
+                    "10,000",
+                    "2121-131"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Wand of Orcus",
+          "key": "index-p148-wand-orcus-of",
+          "type": "artifacts",
+          "page": 148,
+          "distinct": true,
+          "originalEntryId": "published-magic:1e:dungeon-masters-guide:47",
+          "sections": [
+            {
+              "page": 148,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Wand, Orcus, of",
+                    "Relic",
+                    "10,000",
+                    "2011-162"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Wand of Prime Material Pocket",
+          "key": "index-p148-wand-prime-material-pocket",
+          "type": "rods, staves and wands",
+          "page": 148,
+          "distinct": true,
+          "originalEntryId": "published-magic:extra:adnd2-tome-of-magic:wand-of-prime-material-pocket",
+          "sections": [
+            {
+              "page": 148,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Wand, Prime Material Pocket",
+                    "5,000",
+                    "25,000",
+                    "2121-131"
+                  ]
+                ]
+              }
+            }
+          ]
         }
       ]
     }
