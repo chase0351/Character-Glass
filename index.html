@@ -36909,6 +36909,7 @@ body[data-cg-mode="glass"] #dialog .cg-custom-coins button{overflow-wrap:anywher
 #character-glass .cg-attack-tooltip .cg-matrix-column{background:#533e23;color:#fff3d4}
 #character-glass .cg-attack-tooltip small{color:var(--cg-muted)}
 #character-glass .cg-ac-tooltip{width:min(485px,calc(100vw - 16px))}
+#character-glass .cg-ac-tooltip:has(.cg-grapple-armor-grid){width:min(620px,calc(100vw - 16px))}
 #character-glass .cg-ac-tooltip-head{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-bottom:5px}
 #character-glass .cg-ac-tooltip-head strong{color:var(--cg-accent)}
 #character-glass .cg-ac-tooltip-head .cg-button{font-size:inherit;min-block-size:26px;padding:3px 7px;white-space:nowrap}
@@ -36923,6 +36924,7 @@ body[data-cg-mode="glass"] #dialog .cg-custom-coins button{overflow-wrap:anywher
 #character-glass .cg-ac-band,#character-glass .cg-ac-situation-note{margin:5px 0;color:var(--cg-muted)}
 #character-glass .cg-ac-band select{max-width:100%;font:inherit;color:var(--cg-ink);background:var(--cg-inset);border:1px solid var(--cg-bronze);padding:2px 5px}
 #character-glass .cg-grapple-rules{display:grid;gap:5px;margin:7px 0}
+#character-glass .cg-ac-tooltip .cg-grapple-rules{gap:3px;margin-block:5px}
 #character-glass .cg-grapple-rules div{display:grid;grid-template-columns:minmax(80px,1fr) 3fr;gap:8px}
 #character-glass .cg-grapple-rules dt{color:var(--cg-accent)}
 #character-glass .cg-grapple-rules dd{margin:0}
@@ -36946,6 +36948,13 @@ body[data-cg-mode="glass"] #dialog .cg-custom-coins button{overflow-wrap:anywher
 #character-glass #cg-armor-reference>.cg-pane-head{display:flex;justify-content:space-between;align-items:center;padding:0 0 7px}
 #character-glass #cg-armor-reference h2{font:inherit;font-weight:bold;font-size:clamp(16px,2.3vw,22px);color:var(--cg-accent);margin:0}
 #character-glass .cg-ac-reference-tabs{display:flex;flex-wrap:wrap;gap:4px;margin-block:7px}
+#character-glass .cg-ac-reference-tabs[hidden],#character-glass .cg-ac-reference-tabs .cg-button[hidden]{display:none}
+#character-glass .cg-armor-edition-tabs{padding-block:5px;border-block:1px solid var(--cg-line)}
+#character-glass .cg-armor-reference-section{margin-top:10px;padding-top:8px;border-top:1px solid var(--cg-line)}
+#character-glass .cg-armor-reference-section :is(h3,h4){font:inherit;font-weight:bold;color:var(--cg-accent);margin:0 0 5px}
+#character-glass .cg-armor-reference-section h4{margin-top:9px}
+#character-glass .cg-armor-optional{margin-top:8px;padding:6px;border:1px solid var(--cg-line)}
+#character-glass .cg-armor-optional summary{color:var(--cg-accent);cursor:pointer}
 #character-glass #cg-armor-reference :is(.cg-ac-reference-tabs .cg-button,.cg-back-arrow,select){background:var(--cg-inset)!important;border-color:var(--cg-bronze)!important;color:var(--cg-ink)!important}
 #character-glass #cg-armor-reference :is(.cg-ac-reference-tabs [aria-pressed=true],.cg-ac-reference-tabs .cg-button:hover){background:var(--cg-selected)!important;border-color:var(--cg-accent)!important;color:var(--cg-accent)!important}
 #character-glass #cg-armor-reference .cg-ac-reference-tabs .cg-button{font-size:clamp(11px,1.48vw,15px)!important;min-block-size:28px;padding:3px 7px}
@@ -36953,13 +36962,17 @@ body[data-cg-mode="glass"] #dialog .cg-custom-coins button{overflow-wrap:anywher
 #character-glass .cg-ac-reference-range select{font:inherit;color:var(--cg-ink);background:var(--cg-inset);border:1px solid var(--cg-bronze);padding:3px}
 #character-glass .cg-ac-reference-note{font-size:clamp(11px,1.45vw,14px);color:var(--cg-muted);margin:6px 0}
 #character-glass .cg-ac-reference-grid{table-layout:fixed;width:100%;border-collapse:collapse;font-size:clamp(10px,1.44vw,15px);line-height:1.13}
-#character-glass #cg-armor-reference .cg-ac-reference-grid :is(th,td){font-size:inherit!important;line-height:inherit!important;padding:3px 2px;border:1px solid var(--cg-line);text-align:center;font-variant-numeric:tabular-nums;background:var(--cg-panel)!important}
+#character-glass :is(#cg-armor-reference,#cg-ac-tooltip) .cg-ac-reference-grid :is(th,td){font-size:inherit!important;line-height:inherit!important;padding:3px 2px;border:1px solid var(--cg-line);text-align:center;font-variant-numeric:tabular-nums;background:var(--cg-panel)!important}
 #character-glass #cg-armor-reference .cg-ac-reference-grid th:first-child{width:23%;text-align:left;padding-inline:6px;overflow-wrap:anywhere}
-#character-glass #cg-armor-reference .cg-ac-reference-grid th{background:var(--cg-inset)!important;overflow-wrap:anywhere}
+#character-glass :is(#cg-armor-reference,#cg-ac-tooltip) .cg-ac-reference-grid th{background:var(--cg-inset)!important;overflow-wrap:anywhere}
 #character-glass #cg-armor-reference .cg-ac-reference-grid th small{display:block;margin-top:.24em;font-size:.82em!important;line-height:1.15!important;color:var(--cg-muted);white-space:nowrap}
 #character-glass #cg-armor-reference .cg-ac-reference-grid .cg-reference-current{background:var(--cg-selected)!important;color:var(--cg-accent)}
 #character-glass #cg-armor-reference .cg-rule-source{margin-top:5px}
 @media(max-width:420px){#character-glass #cg-armor-reference{padding:8px}#character-glass #cg-armor-reference .cg-ac-reference-grid th:first-child{width:25%}}
+#character-glass :is(#cg-armor-reference,#cg-ac-tooltip) .cg-grapple-armor-grid th:first-child,
+#character-glass #cg-armor-reference .cg-armor-comparison-grid th:first-child{width:45%;text-align:left;padding-inline:6px}
+#character-glass #cg-armor-reference .cg-armor-comparison-grid th:nth-child(2){width:12%}
+#character-glass #cg-armor-reference .cg-piecemeal-armor-grid th:first-child{width:24%}
 #character-glass .cg-ac-exact-delta{font-size:.76em;color:inherit}
 #character-glass .cg-ac-star-defs{position:absolute;inline-size:0;block-size:0;pointer-events:none}
 </style>
@@ -38745,6 +38758,30 @@ const glassGrappleSource=()=>CharacterGlassRuleCitation("The Strategic Review, v
 
 const glassShieldSource=()=>CharacterGlassRuleCitation("AD&D Dungeon Masters Guide (1e)","p. 28 · Shield Use");
 
+function glassAcReferenceTable(name,columns,rows,style=""){
+ return '<table class="cg-ac-reference-grid '+style+'" aria-label="'+escapeGlass(name)+'"><thead><tr>'+
+  columns.map(column=>'<th scope="col">'+escapeGlass(column)+'</th>').join("")+'</tr></thead><tbody>'+
+  rows.map(([name,...values])=>'<tr><th scope="row">'+escapeGlass(name)+'</th>'+
+   values.map(value=>'<td>'+escapeGlass(value)+'</td>').join("")+'</tr>').join("")+'</tbody></table>';
+}
+
+function glassGrappleArmorReference(){
+ return '<section class="cg-armor-reference-section" aria-label="Armor against grappling, AD&D 1e">'+
+  '<h3>Armor against grappling · AD&D 1e</h3>'+
+  '<p class="cg-ac-reference-note">Roll percentile dice to attempt a hold, then roll again on success for the result.</p>'+
+  glassAcReferenceTable("1e armor modifiers for grappling",["Defender equipment","Attempt (p. 72)","Hold result (p. 73)"],[
+   ["No armor","0","0"],
+   ["Leather or padded armor","+10%","0"],
+   ["Chain, ring, or scale mail","+20%","0"],
+   ["Splint mail","+30%","0"],
+   ["Banded or plate mail","+30%","−10"],
+   ["Gorget and helmet","0","−10"],
+   ["Shield in use","0","−10"]
+  ],"cg-grapple-armor-grid")+
+  '<p class="cg-ac-reference-note">Add applicable hold modifiers. Attacks from behind bypass the shield.</p>'+
+  CharacterGlassRuleCitation("AD&D Dungeon Masters Guide (1e)","pp. 72–73 · Grapple and Grappling Modifiers")+'</section>';
+}
+
 function glassShieldReference(){
  return '<p class="cg-ac-reference-note">Character Glass extends the optional large-shield defense to equipped shields. The extra step applies to small missiles from the front or shielded flank.</p>'+
   '<table class="cg-ac-reference-grid cg-ac-shield-reference" aria-label="Shield Armor Class adjustments"><thead><tr>'+
@@ -38763,25 +38800,151 @@ function glassGrappleRules(){
   '<div><dt>Defender wins</dt><dd>The defender throws off the grapplers. Divide stun turns among them using the difference between the totals.</dd></div></dl>'+glassGrappleSource();
 }
 
+
+const glassGreyhawkArmorNames=["Plate + shield","Plate","Chain + shield","Chain","Leather + shield","Leather","Shield","No armor"];
+const glassBaseArmor=[
+ ["No armor",10,9],["Shield only",9,8],
+ ["Leather armor",8,7],["Padded armor",8,7,true],
+ ["Studded leather",7,7,true],["Ring mail",7,7,true],
+ ["Scale mail",6,5,true],["Chain mail",5,5],
+ ["Splint mail",4,5,true],["Banded mail",4,5,true],
+ ["Bronze plate mail",4,3,true],["Plate mail",3,3],
+ ["Field plate",2,3,true],["Full plate",1,3,true]
+];
+const glassArmorEditions=[["odnd","OD&D"],["1e","AD&D 1e"],["2e","AD&D 2e"]];
+
+function glassArmorRows(suits){
+ return suits.flatMap(([name,ac,column,approximate])=>column>=8?
+  [[name,ac,column,approximate]]:
+  [[name,ac,column,approximate],[name+" + shield",ac-1,column-1,approximate]]);
+}
+
+function glassArmorComparisonTable(name,rows){
+ return glassAcReferenceTable(name,["Armor or combination","AC","Greyhawk equivalent"],rows.map(([armor,ac,column,approximate])=>
+  [armor,ac,(approximate?"≈ ":"")+glassGreyhawkArmorNames[column-2]+" (AC "+column+")"]),"cg-armor-comparison-grid");
+}
+
+
+function glassOrientalArmorReference(){
+ return '<section class="cg-armor-reference-section"><h3>Oriental Adventures armor</h3>'+
+  glassArmorComparisonTable("Oriental Adventures armor combinations",[
+   ["Leather scale",7,7,true],["Leather scale + shield",6,6,true],
+   ["Hide armor",6,7,true],["Hide armor + shield",5,6,true],
+   ["Metal scale",6,5,true],["Metal scale + shield",5,4,true],
+   ["Brigandine",6,5,true],["Brigandine + shield",5,4,true],
+   ["O-yoroi",3,3,true],["Do-maru + kote + haidate",6,5,true]
+  ])+
+  CharacterGlassRuleCitation("AD&D Oriental Adventures (1e)","pp. 48–50 · Tables 52–53")+'</section>';
+}
+
+
+function glassCombatTacticsArmorReference(){
+ return '<details class="cg-armor-optional"><summary>Player’s Option: Combat &amp; Tactics</summary>'+
+  '<h4>Composite armor</h4>'+
+  glassArmorComparisonTable("2e Combat & Tactics composite armor",[
+   ["Back-and-breast",6,5,true],["Chain hauberk",6,5,true],
+   ["Chain-lamellar",4,5,true],["Gallic",8,7,true],["Half-plate",4,3,true],
+   ["Hoplite",5,3,true],["Lamellar shirt",7,7,true],
+   ["Lorica hamata",6,5,true],["Lorica segmenta",5,5,true],
+   ["Mail and plate",4,3,true],["Three-quarter plate",3,3,true]
+  ])+
+  '<h4>Fractional piecemeal protection</h4>'+
+  '<p class="cg-ac-reference-note">This optional method uses fractional protection. Add the pieces, round the total down at .3 or less and up otherwise, then subtract it from AC 10. For a full suit use the published full-suit value.</p>'+
+  glassAcReferenceTable("2e Combat & Tactics piecemeal protection",["Armor type","Full suit","Torso","One arm","One leg"],[
+   ["Banded mail",6,3,0.6,0.9],["Brigandine",4,2,0.4,0.6],
+   ["Bronze plate",6,3,0.6,0.9],["Chain mail",5,2.5,0.5,0.8],
+   ["Cord armor",2,1,0.2,0.3],["Field plate",8,4,0.8,1.2],
+   ["Full plate",9,4.5,0.9,1.4],["Hide armor",4,2,0.4,0.6],
+   ["Improved mail",6,3,0.6,0.9],["Leather armor",2,1,0.2,0.3],
+   ["Light scale",3,1.5,0.3,0.5],["Metal lamellar",5,2.5,0.5,0.8],
+   ["Padded armor",2,1,0.2,0.3],["Plate mail",7,3.5,0.7,1],
+   ["Ring mail",3,1.5,0.3,0.5],["Scale mail",4,2,0.4,0.6],
+   ["Splint mail",6,3,0.6,0.9],["Studded leather",3,1.5,0.3,0.5],
+   ["Wood or bone armor",3,1.5,0.3,0.5]
+  ],"cg-piecemeal-armor-grid")+
+  CharacterGlassRuleCitation("AD&D Player’s Option: Combat & Tactics (2e)","p. 128, pp. 146–147")+'</details>';
+}
+
+function glassPiecemealArmorReference(){
+ return '<section class="cg-armor-reference-section" id="cg-piecemeal-armor"><h3 tabindex="-1">Piecemeal armor</h3>'+
+  '<p class="cg-ac-reference-note">Subtract the total protection from base AC 10. Use the paired-arm or paired-leg value for two matching pieces. Use each single-piece value when the materials differ. Count only one piece per area.</p>'+
+  glassAcReferenceTable("2e piecemeal armor protection",["Armor type","Full suit","Breastplate","Two arms","One arm","Two legs","One leg"],[
+   ["Banded mail",6,3,2,1,1,0],
+   ["Brigandine",4,2,1,0,1,0],
+   ["Bronze plate",6,3,2,1,1,0],
+   ["Chain mail",5,2,2,1,1,0],
+   ["Field plate",8,4,2,1,2,1],
+   ["Full plate",9,4,3,1,2,1],
+   ["Hide armor",4,2,1,0,1,0],
+   ["Leather armor",2,1,1,0,0,0],
+   ["Padded armor",2,1,1,0,0,0],
+   ["Plate mail",7,3,2,1,2,1],
+   ["Ring mail",3,1,1,0,1,0],
+   ["Scale mail",4,2,1,0,1,0],
+   ["Splint mail",6,3,2,1,1,0],
+   ["Studded leather",3,1,1,0,1,0]
+  ],"cg-piecemeal-armor-grid")+
+  '<h4>Example combinations</h4>'+
+  glassArmorComparisonTable("2e piecemeal armor combinations",[
+   ["Field plate breastplate",6,5,true],
+   ["Field plate breastplate + both field plate arms + one chain leg",4,5,true],
+   ["Same combination + shield",3,4,true],
+   ["Gallic gladiator armor",7,7,true],
+   ["Samnite gladiator armor",5,5,true]
+  ])+
+  '<p class="cg-ac-reference-note">For incomplete suits, estimated Greyhawk columns consider the resulting AC and the coverage of the armor.</p>'+
+  CharacterGlassRuleCitation("AD&D The Complete Fighter’s Handbook (2e, 1989)","pp. 110–112 · Piecemeal Armor and Gladiator Armor")+glassCombatTacticsArmorReference()+'</section>';
+}
+
+function glassArmorCombinations(edition){
+ const reference=CharacterGlassRuleCitation(glassGreyhawkTitle,"pp. 13–14, correction p. 67");
+ if(edition==="odnd"){
+  const rows=glassGreyhawkArmorNames.map((name,i)=>[name,i+2,i+2]).reverse();
+  return glassArmorComparisonTable("OD&D armor and shield combinations",rows)+
+   CharacterGlassRuleCitation("Dungeons & Dragons, Book I: Men & Magic","p. 19 · Attack Matrix I")+reference;
+ }
+ const note='<p class="cg-ac-reference-note">AC follows the selected edition. The Greyhawk column matches the type of protection and shield use. ≈ marks an estimated equivalent.</p>';
+ if(edition==="1e"){
+  const suits=[...glassBaseArmor];
+  suits.splice(8,0,["Elfin chain mail",5,5,true]);
+  return note+glassArmorComparisonTable("AD&D 1e armor and shield combinations",glassArmorRows(suits))+
+   CharacterGlassRuleCitation("AD&D Players Handbook (1e)","p. 36 · Armor Class Table")+
+   CharacterGlassRuleCitation("AD&D Unearthed Arcana (1e)","pp. 26–27, 75–76")+
+   glassOrientalArmorReference()+reference;
+ }
+ const suits=[...glassBaseArmor];
+ suits.splice(7,0,["Hide armor",6,7,true],["Brigandine",6,5,true]);
+ return note+glassArmorComparisonTable("AD&D 2e armor and shield combinations",glassArmorRows(suits))+
+  '<p class="cg-ac-reference-note">Brigandine with a shield uses the one-point shield benefit on pp. 75–76.</p>'+
+  CharacterGlassRuleCitation("AD&D Player’s Handbook (2e, 1989)","pp. 75–76 · Table 46 and Shields")+
+  CharacterGlassRuleCitation("AD&D Player’s Handbook (2e, 1989)","p. 90 · Table 52")+reference+
+  glassPiecemealArmorReference();
+}
+
 function createGlassArmorReference(root,table,onClose) {
- const names=["Plate + shield","Plate","Chain + shield","Chain","Leather + shield","Leather","Shield","No armor"];
  const dialog=document.createElement("dialog");
  dialog.id="cg-armor-reference";
  dialog.setAttribute("aria-labelledby","cg-armor-reference-title");
  dialog.innerHTML='<div class="cg-pane-head"><h2 id="cg-armor-reference-title">Weapons against armor</h2>'+
   '<button type="button" class="cg-back-arrow" data-close-ac-reference aria-label="Close" title="Close" autofocus>×</button></div>'+
   '<nav class="cg-ac-reference-tabs" aria-label="Weapon and armor tables">'+
-  [...glassAcPages,["shield","Shields"]].map(([key,label])=>
+  [...glassAcPages,["shield","Shields"],["armor","Armor combinations"]].map(([key,label])=>
    '<button type="button" class="cg-button" data-ac-reference-page="'+key+'" aria-controls="cg-ac-reference-content" aria-pressed="false">'+escapeGlass(key==="missile"?"Missile":label)+'</button>').join("")+'</nav>'+
-  '<div class="cg-ac-reference-range" hidden><label for="cg-ac-reference-range">Missile range</label> '+
+  '<nav class="cg-ac-reference-tabs cg-armor-edition-tabs" aria-label="Armor rules edition" hidden>'+
+   glassArmorEditions.map(([key,label])=>'<button type="button" class="cg-button" data-ac-armor-edition="'+key+
+    '" aria-controls="cg-ac-reference-content" aria-pressed="'+(key==="odnd")+'">'+escapeGlass(label)+'</button>').join("")+
+   '<button type="button" class="cg-button" data-ac-piecemeal aria-controls="cg-piecemeal-armor" hidden>Piecemeal armor</button></nav>'+
+   '<div class="cg-ac-reference-range" hidden><label for="cg-ac-reference-range">Missile range</label> '+
   '<select id="cg-ac-reference-range"><option value="0">Short</option><option value="1">Medium</option><option value="2">Long</option></select></div>'+
   '<div id="cg-ac-reference-content"></div>';
  root.append(dialog);
  const buttons=dialog.querySelectorAll("[data-ac-reference-page]");
+ const editions=dialog.querySelector(".cg-armor-edition-tabs");
+ const editionButtons=editions.querySelectorAll("[data-ac-armor-edition]");
  const rangeField=dialog.querySelector(".cg-ac-reference-range");
  const range=rangeField.querySelector("select");
  const content=dialog.querySelector("#cg-ac-reference-content");
- let column=null;
+ let column=null,armorEdition="odnd";
 
  function cell(value,ac){
   const sign=value<0?"−"+Math.abs(value):value>0?"+"+value:value===0?"0":"—";
@@ -38791,8 +38954,15 @@ function createGlassArmorReference(root,table,onClose) {
  function render(page){
   for(const button of buttons)button.setAttribute("aria-pressed",String(button.dataset.acReferencePage===page));
   rangeField.hidden=page!=="missile";
+  editions.hidden=page!=="armor";
+  if(page==="armor"){
+   for(const button of editionButtons)button.setAttribute("aria-pressed",String(button.dataset.acArmorEdition===armorEdition));
+   editions.querySelector("[data-ac-piecemeal]").hidden=armorEdition!=="2e";
+   content.innerHTML=glassArmorCombinations(armorEdition);
+   return;
+  }
   let columns=table.columns,rows,description,locator;
-  if(page==="grapple"){content.innerHTML=glassGrappleRules();return;}
+  if(page==="grapple"){content.innerHTML=glassGrappleRules()+glassGrappleArmorReference();return;}
   if(page==="shield"){content.innerHTML=glassShieldReference();return;}
   if(page==="prone"){
    columns=table.columns.filter(({ac})=>Object.hasOwn(table.prone,ac));
@@ -38810,7 +38980,7 @@ function createGlassArmorReference(root,table,onClose) {
   }
   const title=page==="prone"?"Dismounted and prone modifiers":page==="missile"?"Missile weapon modifiers":"Melee weapon modifiers";
   content.innerHTML='<p class="cg-ac-reference-note">'+description+'</p><table class="cg-ac-reference-grid" aria-label="'+title+'"><thead><tr><th scope="col">Weapon</th>'+
-   columns.map(({ac,label})=>'<th scope="col" title="'+escapeGlass(label)+'"'+(column===ac?' class="cg-reference-current" aria-label="'+escapeGlass(label)+', current armor type"':'')+'>'+escapeGlass(names[ac-2])+'<small>AC '+ac+'</small></th>').join("")+
+   columns.map(({ac,label})=>'<th scope="col" title="'+escapeGlass(label)+'"'+(column===ac?' class="cg-reference-current" aria-label="'+escapeGlass(label)+', current armor type"':'')+'>'+escapeGlass(glassGreyhawkArmorNames[ac-2])+'<small>AC '+ac+'</small></th>').join("")+
    '</tr></thead><tbody>'+rows.map(([name,values,note])=>'<tr><th scope="row">'+escapeGlass(name)+
     (note==="*"?'<abbr title="See dismounted and prone">*</abbr>':note?'<small>'+escapeGlass(note)+'</small>':"")+
     '</th>'+columns.map(({ac},i)=>cell(values[i],ac)).join("")+'</tr>').join("")+'</tbody></table>'+
@@ -38821,6 +38991,18 @@ function createGlassArmorReference(root,table,onClose) {
   if(event.target.closest("[data-close-ac-reference]")){dialog.close();return;}
   const button=event.target.closest("[data-ac-reference-page]");
   if(button){render(button.dataset.acReferencePage);return;}
+  const editionButton=event.target.closest("[data-ac-armor-edition]");
+  if(editionButton){
+   armorEdition=editionButton.dataset.acArmorEdition;
+   render("armor");
+   return;
+  }
+  if(event.target.closest("[data-ac-piecemeal]")){
+   const section=content.querySelector("#cg-piecemeal-armor");
+   section.scrollIntoView({block:"start"});
+   section.querySelector("h3").focus({preventScroll:true});
+   return;
+  }
   if(event.target!==dialog)return;
   const box=dialog.getBoundingClientRect();
   if(event.clientX<box.left||event.clientX>box.right||event.clientY<box.top||event.clientY>box.bottom)dialog.close();
@@ -39045,7 +39227,7 @@ function createGlassCombatProfile(root,app,model,render,centerFigureView) {
   const prone=acPage==="prone"?'<p class="cg-ac-situation-note">Against plate or chain, the prone modifier replaces the melee adjustment for dagger, sword, spear, pole arms, and halberd.</p>':"";
   const missileShield=acPage==="missile"&&armor.missileShieldAdjustment!==0;
   const shieldNote=missileShield?'<p class="cg-ac-situation-note">'+label(armor.shield.name)+' provides an extra −1 AC against small missiles it can cover.</p>':"";
-  const source=acPage==="grapple"?glassGrappleRules():CharacterGlassRuleCitation(glassGreyhawkTitle,
+  const source=acPage==="grapple"?glassGrappleRules()+glassGrappleArmorReference():CharacterGlassRuleCitation(glassGreyhawkTitle,
    acPage==="missile"?"p. 14":"pp. 13–14, correction p. 67")+
    (missileShield?glassShieldSource()+CharacterGlassRuleCitation("Character Glass campaign rules","Equipped shields against small missiles"):"");
 
@@ -39213,6 +39395,8 @@ function createGlassCombatProfile(root,app,model,render,centerFigureView) {
  const triggers="[data-cg-combat-attack],[data-cg-combat-ac]";
  root.addEventListener("pointerover",event=>{
   const anchor=event.target.closest(triggers);
+  // Closing the AC tooltip can expose a combat badge under the stationary pointer.
+  if(anchor&&acTip.hidden&&acTip.contains(event.relatedTarget))return;
   if(anchor&&!anchor.contains(event.relatedTarget)&&event.pointerType!=="touch")showTip(anchor);
   else if(shown?.contains(event.target))clearTimeout(closeTimer);
  });
