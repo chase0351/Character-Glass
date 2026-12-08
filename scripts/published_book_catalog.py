@@ -21,7 +21,7 @@ MANIFEST_MODULES = (
 MARKER = "  const additionalBookItems = "
 CLIENT_FIELDS = (
     "id", "readerBook", "name", "type", "edition", "book", "printing", "page",
-    "endPage", "pageLabel", "intelligence",
+    "endPage", "pageLabel", "intelligence", "originalEntryId",
 )
 
 
