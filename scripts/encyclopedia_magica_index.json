@@ -19,6 +19,25 @@
       "endPage": 26
     },
     {
+      "name": "Amulet of Arachnid Control",
+      "type": "miscellaneous",
+      "key": "p28-c1-y3562",
+      "page": 28,
+      "start": [
+        28,
+        0,
+        35.62
+      ],
+      "distinct": true,
+      "stop": [
+        28,
+        0,
+        218.02
+      ],
+      "endPage": 28,
+      "scanDigits": true
+    },
+    {
       "name": "Amulet of Caterpillar Control",
       "type": "miscellaneous",
       "key": "p29-c1-y13750",
@@ -51,6 +70,24 @@
         29,
         0,
         331.63
+      ],
+      "endPage": 29
+    },
+    {
+      "name": "Amulet of Cheetah Speed",
+      "type": "miscellaneous",
+      "key": "p29-c1-y42353",
+      "page": 29,
+      "start": [
+        29,
+        0,
+        423.53
+      ],
+      "distinct": true,
+      "stop": [
+        29,
+        0,
+        560.33
       ],
       "endPage": 29
     },
@@ -107,6 +144,61 @@
         307.14
       ],
       "endPage": 35
+    },
+    {
+      "name": "Amulet of Perpetual Youth",
+      "type": "miscellaneous",
+      "key": "p38-c1-y41523",
+      "page": 38,
+      "start": [
+        38,
+        0,
+        415.23
+      ],
+      "distinct": true,
+      "stop": [
+        38,
+        1,
+        163.74
+      ],
+      "endPage": 38
+    },
+    {
+      "name": "Amulet, Shakti",
+      "type": "miscellaneous",
+      "key": "p42-c2-y42335",
+      "page": 42,
+      "start": [
+        42,
+        1,
+        423.35
+      ],
+      "distinct": true,
+      "stop": [
+        42,
+        1,
+        559.7
+      ],
+      "endPage": 42,
+      "scanDigits": true
+    },
+    {
+      "name": "Amulet of Vadarin",
+      "type": "miscellaneous",
+      "key": "p44-c2-y12378",
+      "page": 44,
+      "start": [
+        44,
+        1,
+        123.78
+      ],
+      "distinct": true,
+      "stop": [
+        44,
+        1,
+        295.38
+      ],
+      "endPage": 44
     },
     {
       "name": "Amulet of Weakening",
@@ -325,6 +417,60 @@
       "endPage": 66
     },
     {
+      "name": "Armband of Variable Strength",
+      "type": "miscellaneous",
+      "key": "p67-c2-y3328",
+      "page": 67,
+      "start": [
+        67,
+        1,
+        33.28
+      ],
+      "distinct": true,
+      "stop": [
+        67,
+        1,
+        167.17
+      ],
+      "endPage": 67
+    },
+    {
+      "name": "Armor, Anything",
+      "type": "armor",
+      "key": "p70-c1-y3284",
+      "page": 70,
+      "start": [
+        70,
+        0,
+        32.84
+      ],
+      "distinct": true,
+      "stop": [
+        70,
+        0,
+        283.76
+      ],
+      "endPage": 70
+    },
+    {
+      "name": "Arvoreen's Chain Mail",
+      "type": "armor",
+      "key": "p71-c1-y3514",
+      "page": 71,
+      "start": [
+        71,
+        0,
+        35.14
+      ],
+      "distinct": true,
+      "stop": [
+        71,
+        0,
+        103.78
+      ],
+      "endPage": 71
+    },
+    {
       "name": "Armor, Bradlie's Leather",
       "type": "armor",
       "key": "p72-c2-y12562",
@@ -469,6 +615,25 @@
       "endPage": 82
     },
     {
+      "name": "Armor, Surtr's Iron",
+      "type": "armor",
+      "key": "p82-c2-y8015",
+      "page": 82,
+      "start": [
+        82,
+        1,
+        80.15
+      ],
+      "distinct": true,
+      "stop": [
+        82,
+        1,
+        160.31
+      ],
+      "endPage": 82,
+      "scanDigits": true
+    },
+    {
       "name": "White Armor of the Griff Mountains",
       "type": "armor",
       "key": "p83-c2-y27334",
@@ -503,6 +668,25 @@
         32.89
       ],
       "endPage": 85
+    },
+    {
+      "name": "Arrow, Apollo's",
+      "type": "weapons",
+      "key": "p85-c1-y43155",
+      "page": 85,
+      "start": [
+        85,
+        0,
+        431.55
+      ],
+      "distinct": true,
+      "stop": [
+        85,
+        0,
+        523.21
+      ],
+      "endPage": 85,
+      "scanDigits": true
     },
     {
       "name": "Arrow of Attraction",
@@ -937,6 +1121,24 @@
       "endPage": 99
     },
     {
+      "name": "Arrow of Sleighing",
+      "type": "weapons",
+      "key": "p100-c1-y3214",
+      "page": 100,
+      "start": [
+        100,
+        0,
+        32.14
+      ],
+      "distinct": true,
+      "stop": [
+        100,
+        0,
+        112.51
+      ],
+      "endPage": 100
+    },
+    {
       "name": "Arrow of Speaking",
       "type": "weapons",
       "key": "p100-c1-y22582",
@@ -991,6 +1193,24 @@
       "endPage": 100
     },
     {
+      "name": "Arrow of Transporting",
+      "type": "weapons",
+      "key": "p101-c1-y3599",
+      "page": 101,
+      "start": [
+        101,
+        0,
+        35.99
+      ],
+      "distinct": true,
+      "stop": [
+        101,
+        0,
+        149.99
+      ],
+      "endPage": 101
+    },
+    {
       "name": "Astrolabe, Celestial",
       "type": "miscellaneous",
       "key": "p109-c1-y45546",
@@ -1025,6 +1245,24 @@
         341.46
       ],
       "endPage": 109
+    },
+    {
+      "name": "Awl, Full",
+      "type": "miscellaneous",
+      "key": "p111-c1-y3250",
+      "page": 111,
+      "start": [
+        111,
+        0,
+        32.5
+      ],
+      "distinct": true,
+      "stop": [
+        111,
+        0,
+        135.43
+      ],
+      "endPage": 111
     },
     {
       "name": "Awl, Mess",
@@ -1099,6 +1337,25 @@
       "endPage": 115
     },
     {
+      "name": "Axe, Deathstriker",
+      "type": "weapons",
+      "key": "p115-c1-y8871",
+      "page": 115,
+      "start": [
+        115,
+        0,
+        88.71
+      ],
+      "distinct": true,
+      "stop": [
+        115,
+        0,
+        214.02
+      ],
+      "endPage": 115,
+      "scanDigits": true
+    },
+    {
       "name": "Axe, Hastseltsi's Hand",
       "type": "weapons",
       "key": "p118-c1-y28924",
@@ -1151,6 +1408,25 @@
         527.33
       ],
       "endPage": 118
+    },
+    {
+      "name": "Axe, Motopua",
+      "type": "weapons",
+      "key": "p119-c1-y3050",
+      "page": 119,
+      "start": [
+        119,
+        0,
+        30.5
+      ],
+      "distinct": true,
+      "stop": [
+        119,
+        0,
+        156.02
+      ],
+      "endPage": 119,
+      "scanDigits": true
     },
     {
       "name": "Axe, Nanna Sin's Black",
@@ -1657,6 +1933,24 @@
       "endPage": 154
     },
     {
+      "name": "Banner, Dragon Flag",
+      "type": "miscellaneous",
+      "key": "p155-c1-y3383",
+      "page": 155,
+      "start": [
+        155,
+        0,
+        33.83
+      ],
+      "distinct": true,
+      "stop": [
+        155,
+        0,
+        284.18
+      ],
+      "endPage": 155
+    },
+    {
       "name": "Banner of Friendship",
       "type": "miscellaneous",
       "key": "p155-c2-y42122",
@@ -1709,6 +2003,24 @@
         263.42
       ],
       "endPage": 156
+    },
+    {
+      "name": "Barding of Easy Travel",
+      "type": "miscellaneous",
+      "key": "p158-c2-y41807",
+      "page": 158,
+      "start": [
+        158,
+        1,
+        418.07
+      ],
+      "distinct": true,
+      "stop": [
+        158,
+        1,
+        569.08
+      ],
+      "endPage": 158
     },
     {
       "name": "Barding of Missile Protection",
@@ -1819,6 +2131,25 @@
       "endPage": 160
     },
     {
+      "name": "Basin of Hidden Dangers",
+      "type": "miscellaneous",
+      "key": "p161-c2-y13195",
+      "page": 161,
+      "start": [
+        161,
+        1,
+        131.95
+      ],
+      "distinct": true,
+      "stop": [
+        161,
+        1,
+        519.04
+      ],
+      "endPage": 161,
+      "scanDigits": true
+    },
+    {
       "name": "Bead of Accuracy",
       "type": "miscellaneous",
       "key": "p163-c2-y33926",
@@ -1851,6 +2182,24 @@
         165,
         0,
         33.06
+      ],
+      "endPage": 165
+    },
+    {
+      "name": "Bead of Prayer II",
+      "type": "miscellaneous",
+      "key": "p165-c1-y42159",
+      "page": 165,
+      "start": [
+        165,
+        0,
+        421.59
+      ],
+      "distinct": true,
+      "stop": [
+        165,
+        0,
+        566.86
       ],
       "endPage": 165
     },
@@ -1909,6 +2258,24 @@
       "endPage": 169
     },
     {
+      "name": "Belt, Meginjarder",
+      "type": "miscellaneous",
+      "key": "p169-c1-y22675",
+      "page": 169,
+      "start": [
+        169,
+        0,
+        226.75
+      ],
+      "distinct": true,
+      "stop": [
+        169,
+        0,
+        328.95
+      ],
+      "endPage": 169
+    },
+    {
       "name": "Zoster of Zoophobia",
       "type": "miscellaneous",
       "key": "p171-c1-y7630",
@@ -1941,6 +2308,24 @@
         173,
         0,
         493.66
+      ],
+      "endPage": 173
+    },
+    {
+      "name": "Silk Coverlet of Warmth",
+      "type": "miscellaneous",
+      "key": "p173-c1-y49366",
+      "page": 173,
+      "start": [
+        173,
+        0,
+        493.66
+      ],
+      "distinct": true,
+      "stop": [
+        173,
+        1,
+        37.35
       ],
       "endPage": 173
     },
@@ -2071,6 +2456,24 @@
       "endPage": 179
     },
     {
+      "name": "Boat, Frog",
+      "type": "miscellaneous",
+      "key": "p179-c1-y30813",
+      "page": 179,
+      "start": [
+        179,
+        0,
+        308.13
+      ],
+      "distinct": true,
+      "stop": [
+        179,
+        0,
+        479.25
+      ],
+      "endPage": 179
+    },
+    {
       "name": "Boat, Joukahainen's",
       "type": "miscellaneous",
       "key": "p180-c1-y10539",
@@ -2085,6 +2488,24 @@
         180,
         0,
         184.5
+      ],
+      "endPage": 180
+    },
+    {
+      "name": "Boat, Mistboat",
+      "type": "miscellaneous",
+      "key": "p180-c1-y25890",
+      "page": 180,
+      "start": [
+        180,
+        0,
+        258.9
+      ],
+      "distinct": true,
+      "stop": [
+        180,
+        0,
+        538.74
       ],
       "endPage": 180
     },
@@ -2161,6 +2582,25 @@
       "endPage": 181
     },
     {
+      "name": "Bone of Animation",
+      "type": "miscellaneous",
+      "key": "p182-c2-y32084",
+      "page": 182,
+      "start": [
+        182,
+        1,
+        320.84
+      ],
+      "distinct": true,
+      "stop": [
+        182,
+        1,
+        560.6
+      ],
+      "endPage": 182,
+      "scanDigits": true
+    },
+    {
       "name": "Bone, Clapper",
       "type": "miscellaneous",
       "key": "p183-c1-y14799",
@@ -2213,6 +2653,43 @@
         491.86
       ],
       "endPage": 184
+    },
+    {
+      "name": "Bonnet, War",
+      "type": "miscellaneous",
+      "key": "p184-c1-y49186",
+      "page": 184,
+      "start": [
+        184,
+        0,
+        491.86
+      ],
+      "distinct": true,
+      "stop": [
+        184,
+        1,
+        44.43
+      ],
+      "endPage": 184
+    },
+    {
+      "name": "Book of the Planes",
+      "type": "miscellaneous",
+      "key": "p189-c1-y21377",
+      "page": 189,
+      "start": [
+        189,
+        0,
+        213.77
+      ],
+      "distinct": true,
+      "stop": [
+        189,
+        0,
+        459.05
+      ],
+      "endPage": 189,
+      "scanDigits": true
     },
     {
       "name": "Thuba's Book of Vile Darkness",
@@ -2285,6 +2762,25 @@
         306.87
       ],
       "endPage": 193
+    },
+    {
+      "name": "Boot, Elven n",
+      "type": "miscellaneous",
+      "key": "p194-c2-y31815",
+      "page": 194,
+      "start": [
+        194,
+        1,
+        318.15
+      ],
+      "distinct": true,
+      "stop": [
+        194,
+        1,
+        466.69
+      ],
+      "endPage": 194,
+      "scanDigits": true
     },
     {
       "name": "Boot, Featherweight",
@@ -2409,6 +2905,24 @@
         197,
         1,
         220.23
+      ],
+      "endPage": 197
+    },
+    {
+      "name": "Boot of Stomping",
+      "type": "miscellaneous",
+      "key": "p197-c2-y22023",
+      "page": 197,
+      "start": [
+        197,
+        1,
+        220.23
+      ],
+      "distinct": true,
+      "stop": [
+        197,
+        1,
+        345.51
       ],
       "endPage": 197
     },
@@ -2573,6 +3087,25 @@
         34.74
       ],
       "endPage": 202
+    },
+    {
+      "name": "Bow, Brihaspati's",
+      "type": "weapons",
+      "key": "p203-c1-y3474",
+      "page": 203,
+      "start": [
+        203,
+        0,
+        34.74
+      ],
+      "distinct": true,
+      "stop": [
+        203,
+        0,
+        113.6
+      ],
+      "endPage": 203,
+      "scanDigits": true
     },
     {
       "name": "Bow of the Centaurs",
@@ -2863,6 +3396,25 @@
       "endPage": 206
     },
     {
+      "name": "Bow, Indra's",
+      "type": "weapons",
+      "key": "p206-c2-y51746",
+      "page": 206,
+      "start": [
+        206,
+        1,
+        517.46
+      ],
+      "distinct": true,
+      "stop": [
+        207,
+        1,
+        31.84
+      ],
+      "endPage": 207,
+      "scanDigits": true
+    },
+    {
       "name": "Bow, Joukahainen's Crossbow",
       "type": "weapons",
       "key": "p208-c2-y11411",
@@ -2917,6 +3469,24 @@
       "endPage": 209
     },
     {
+      "name": "Bow of Neverending Arrows",
+      "type": "weapons",
+      "key": "p209-c1-y20787",
+      "page": 209,
+      "start": [
+        209,
+        0,
+        207.87
+      ],
+      "distinct": true,
+      "stop": [
+        209,
+        0,
+        321.54
+      ],
+      "endPage": 209
+    },
+    {
       "name": "Bow, Oberon's",
       "type": "weapons",
       "key": "p209-c1-y32154",
@@ -2931,6 +3501,24 @@
         209,
         0,
         401.0
+      ],
+      "endPage": 209
+    },
+    {
+      "name": "Bow, Odin's",
+      "type": "weapons",
+      "key": "p209-c1-y40100",
+      "page": 209,
+      "start": [
+        209,
+        0,
+        401.0
+      ],
+      "distinct": true,
+      "stop": [
+        209,
+        0,
+        487.14
       ],
       "endPage": 209
     },
@@ -3133,6 +3721,24 @@
       "endPage": 212
     },
     {
+      "name": "Box, Dido's Flatbox",
+      "type": "miscellaneous",
+      "key": "p213-c1-y10099",
+      "page": 213,
+      "start": [
+        213,
+        0,
+        100.99
+      ],
+      "distinct": true,
+      "stop": [
+        213,
+        0,
+        272.59
+      ],
+      "endPage": 213
+    },
+    {
       "name": "Goerl's Tackle Box and Portable Canoe",
       "type": "miscellaneous",
       "key": "p214-c1-y13838",
@@ -3167,6 +3773,24 @@
         411.52
       ],
       "endPage": 214
+    },
+    {
+      "name": "Box, Money Changer",
+      "type": "miscellaneous",
+      "key": "p215-c1-y35435",
+      "page": 215,
+      "start": [
+        215,
+        0,
+        354.35
+      ],
+      "distinct": true,
+      "stop": [
+        215,
+        1,
+        34.91
+      ],
+      "endPage": 215
     },
     {
       "name": "Box, Mystical Brown Coating",
@@ -3259,6 +3883,25 @@
       "endPage": 219
     },
     {
+      "name": "Bracelet of Scaly Command",
+      "type": "miscellaneous",
+      "key": "p219-c2-y11386",
+      "page": 219,
+      "start": [
+        219,
+        1,
+        113.86
+      ],
+      "distinct": true,
+      "stop": [
+        219,
+        1,
+        364.87
+      ],
+      "endPage": 219,
+      "scanDigits": true
+    },
+    {
       "name": "Bracer of Cleanliness",
       "type": "miscellaneous",
       "key": "p221-c1-y35671",
@@ -3293,6 +3936,25 @@
         430.37
       ],
       "endPage": 222
+    },
+    {
+      "name": "Brazier of Commanding Fire Elementals",
+      "type": "miscellaneous",
+      "key": "p223-c1-y3518",
+      "page": 223,
+      "start": [
+        223,
+        0,
+        35.18
+      ],
+      "distinct": true,
+      "stop": [
+        223,
+        0,
+        251.4
+      ],
+      "endPage": 223,
+      "scanDigits": true
     },
     {
       "name": "Brazier of Sleep Smoke",
@@ -3421,6 +4083,25 @@
       "endPage": 226
     },
     {
+      "name": "Broom of Animated Attack",
+      "type": "miscellaneous",
+      "key": "p228-c2-y31958",
+      "page": 228,
+      "start": [
+        228,
+        1,
+        319.58
+      ],
+      "distinct": true,
+      "stop": [
+        229,
+        0,
+        35.49
+      ],
+      "endPage": 229,
+      "scanDigits": true
+    },
+    {
       "name": "Broom of Blindness",
       "type": "miscellaneous",
       "key": "p229-c1-y3549",
@@ -3435,6 +4116,24 @@
         229,
         0,
         456.93
+      ],
+      "endPage": 229
+    },
+    {
+      "name": "Broom of Flying",
+      "type": "miscellaneous",
+      "key": "p229-c1-y45693",
+      "page": 229,
+      "start": [
+        229,
+        0,
+        456.93
+      ],
+      "distinct": true,
+      "stop": [
+        229,
+        1,
+        35.75
       ],
       "endPage": 229
     },
@@ -3511,6 +4210,24 @@
       "endPage": 231
     },
     {
+      "name": "Button of Fastening",
+      "type": "miscellaneous",
+      "key": "p232-c1-y25020",
+      "page": 232,
+      "start": [
+        232,
+        0,
+        250.2
+      ],
+      "distinct": true,
+      "stop": [
+        232,
+        0,
+        399.43
+      ],
+      "endPage": 232
+    },
+    {
       "name": "Cabinet of Ministering",
       "type": "miscellaneous",
       "key": "p233-c2-y23092",
@@ -3547,6 +4264,25 @@
       "endPage": 233
     },
     {
+      "name": "Cage, Batting",
+      "type": "miscellaneous",
+      "key": "p234-c1-y26258",
+      "page": 234,
+      "start": [
+        234,
+        0,
+        262.58
+      ],
+      "distinct": true,
+      "stop": [
+        234,
+        0,
+        410.9
+      ],
+      "endPage": 234,
+      "scanDigits": true
+    },
+    {
       "name": "Cage of Carrying",
       "type": "miscellaneous",
       "key": "p234-c1-y41090",
@@ -3561,6 +4297,24 @@
         234,
         1,
         34.55
+      ],
+      "endPage": 234
+    },
+    {
+      "name": "Cage of Entrapment",
+      "type": "miscellaneous",
+      "key": "p234-c2-y3455",
+      "page": 234,
+      "start": [
+        234,
+        1,
+        34.55
+      ],
+      "distinct": true,
+      "stop": [
+        234,
+        1,
+        171.35
       ],
       "endPage": 234
     },
@@ -3651,6 +4405,24 @@
         240,
         1,
         297.95
+      ],
+      "endPage": 240
+    },
+    {
+      "name": "Candles, Blue",
+      "type": "miscellaneous",
+      "key": "p240-c2-y29795",
+      "page": 240,
+      "start": [
+        240,
+        1,
+        297.95
+      ],
+      "distinct": true,
+      "stop": [
+        240,
+        1,
+        366.11
       ],
       "endPage": 240
     },
@@ -3943,6 +4715,24 @@
       "endPage": 246
     },
     {
+      "name": "Candle Snuffer, Remote",
+      "type": "miscellaneous",
+      "key": "p247-c1-y42141",
+      "page": 247,
+      "start": [
+        247,
+        0,
+        421.41
+      ],
+      "distinct": true,
+      "stop": [
+        247,
+        0,
+        546.23
+      ],
+      "endPage": 247
+    },
+    {
       "name": "Canteen of Coolness",
       "type": "miscellaneous",
       "key": "p249-c1-y53731",
@@ -4159,6 +4949,24 @@
       "endPage": 255
     },
     {
+      "name": "Cape, Shadow",
+      "type": "miscellaneous",
+      "key": "p255-c1-y41188",
+      "page": 255,
+      "start": [
+        255,
+        0,
+        411.88
+      ],
+      "distinct": true,
+      "stop": [
+        255,
+        1,
+        44.48
+      ],
+      "endPage": 255
+    },
+    {
       "name": "Carpet of Diving",
       "type": "miscellaneous",
       "key": "p256-c2-y23083",
@@ -4193,6 +5001,25 @@
         36.1
       ],
       "endPage": 257
+    },
+    {
+      "name": "Rug of Smothering",
+      "type": "miscellaneous",
+      "key": "p257-c2-y20743",
+      "page": 257,
+      "start": [
+        257,
+        1,
+        207.43
+      ],
+      "distinct": true,
+      "stop": [
+        257,
+        1,
+        366.82
+      ],
+      "endPage": 257,
+      "scanDigits": true
     },
     {
       "name": "Solomon's Magic Carpet",
@@ -4249,6 +5076,24 @@
       "endPage": 259
     },
     {
+      "name": "Carving of Restful Sleep",
+      "type": "miscellaneous",
+      "key": "p261-c1-y3607",
+      "page": 261,
+      "start": [
+        261,
+        0,
+        36.07
+      ],
+      "distinct": true,
+      "stop": [
+        261,
+        0,
+        179.35
+      ],
+      "endPage": 261
+    },
+    {
       "name": "Case of Compression",
       "type": "miscellaneous",
       "key": "p261-c1-y27467",
@@ -4303,6 +5148,24 @@
       "endPage": 261
     },
     {
+      "name": "Cauldron, Ambrosia",
+      "type": "miscellaneous",
+      "key": "p267-c1-y3527",
+      "page": 267,
+      "start": [
+        267,
+        0,
+        35.27
+      ],
+      "distinct": true,
+      "stop": [
+        267,
+        0,
+        160.58
+      ],
+      "endPage": 267
+    },
+    {
       "name": "Cauldron of Creatures",
       "type": "miscellaneous",
       "key": "p267-c1-y44524",
@@ -4319,6 +5182,24 @@
         308.87
       ],
       "endPage": 267
+    },
+    {
+      "name": "Cauldron, Foretelling",
+      "type": "miscellaneous",
+      "key": "p268-c1-y3676",
+      "page": 268,
+      "start": [
+        268,
+        0,
+        36.76
+      ],
+      "distinct": true,
+      "stop": [
+        268,
+        0,
+        128.33
+      ],
+      "endPage": 268
     },
     {
       "name": "Cauldron, Fresh Water",
@@ -4393,6 +5274,24 @@
       "endPage": 269
     },
     {
+      "name": "Censer of Conduct",
+      "type": "miscellaneous",
+      "key": "p270-c1-y33165",
+      "page": 270,
+      "start": [
+        270,
+        0,
+        331.65
+      ],
+      "distinct": true,
+      "stop": [
+        270,
+        0,
+        514.75
+      ],
+      "endPage": 270
+    },
+    {
       "name": "Chain of Transport",
       "type": "miscellaneous",
       "key": "p273-c1-y57455",
@@ -4443,6 +5342,24 @@
         274,
         0,
         34.31
+      ],
+      "endPage": 274
+    },
+    {
+      "name": "Chair of Extra Seating",
+      "type": "miscellaneous",
+      "key": "p274-c1-y3431",
+      "page": 274,
+      "start": [
+        274,
+        0,
+        34.31
+      ],
+      "distinct": true,
+      "stop": [
+        274,
+        0,
+        125.26
       ],
       "endPage": 274
     },
@@ -4771,6 +5688,24 @@
       "endPage": 284
     },
     {
+      "name": "Chess Game, Khas",
+      "type": "miscellaneous",
+      "key": "p286-c1-y34464",
+      "page": 286,
+      "start": [
+        286,
+        0,
+        344.64
+      ],
+      "distinct": true,
+      "stop": [
+        286,
+        0,
+        561.36
+      ],
+      "endPage": 286
+    },
+    {
       "name": "Chest of Sieges",
       "type": "containers",
       "key": "p288-c2-y18285",
@@ -4843,6 +5778,25 @@
       "endPage": 292
     },
     {
+      "name": "Circlet of the Wyrm",
+      "type": "miscellaneous",
+      "key": "p292-c2-y52390",
+      "page": 292,
+      "start": [
+        292,
+        1,
+        523.9
+      ],
+      "distinct": true,
+      "stop": [
+        293,
+        0,
+        384.23
+      ],
+      "endPage": 293,
+      "scanDigits": true
+    },
+    {
       "name": "Noj's Claw of Magic Exchange",
       "type": "miscellaneous",
       "key": "p294-c1-y43644",
@@ -4859,6 +5813,25 @@
         37.08
       ],
       "endPage": 294
+    },
+    {
+      "name": "Talon of Zaltec",
+      "type": "miscellaneous",
+      "key": "p294-c2-y26591",
+      "page": 294,
+      "start": [
+        294,
+        1,
+        265.91
+      ],
+      "distinct": true,
+      "stop": [
+        294,
+        1,
+        482.04
+      ],
+      "endPage": 294,
+      "scanDigits": true
     },
     {
       "name": "Cleats of Gripping",
@@ -4895,6 +5868,43 @@
         436.63
       ],
       "endPage": 295
+    },
+    {
+      "name": "Artemus's Cloak of Displacement",
+      "type": "miscellaneous",
+      "key": "p296-c1-y7255",
+      "page": 296,
+      "start": [
+        296,
+        0,
+        72.55
+      ],
+      "distinct": true,
+      "stop": [
+        296,
+        0,
+        197.5
+      ],
+      "endPage": 296
+    },
+    {
+      "name": "Cloak, Baravar Cloakshadow's",
+      "type": "miscellaneous",
+      "key": "p296-c1-y50545",
+      "page": 296,
+      "start": [
+        296,
+        0,
+        505.45
+      ],
+      "distinct": true,
+      "stop": [
+        296,
+        1,
+        311.04
+      ],
+      "endPage": 296,
+      "scanDigits": true
     },
     {
       "name": "Cloak of the Bat",
@@ -5023,6 +6033,24 @@
       "endPage": 300
     },
     {
+      "name": "Cloak, Elven",
+      "type": "miscellaneous",
+      "key": "p300-c1-y54921",
+      "page": 300,
+      "start": [
+        300,
+        0,
+        549.21
+      ],
+      "distinct": true,
+      "stop": [
+        300,
+        1,
+        35.18
+      ],
+      "endPage": 300
+    },
+    {
       "name": "Cloak of Elvenkind",
       "type": "miscellaneous",
       "key": "p300-c2-y22916",
@@ -5091,6 +6119,24 @@
         306,
         0,
         331.44
+      ],
+      "endPage": 306
+    },
+    {
+      "name": "Cloak, Mummy's",
+      "type": "miscellaneous",
+      "key": "p306-c1-y33144",
+      "page": 306,
+      "start": [
+        306,
+        0,
+        331.44
+      ],
+      "distinct": true,
+      "stop": [
+        306,
+        0,
+        524.75
       ],
       "endPage": 306
     },
@@ -5221,6 +6267,25 @@
       "endPage": 313
     },
     {
+      "name": "Club, Aegir's",
+      "type": "weapons",
+      "key": "p314-c1-y3722",
+      "page": 314,
+      "start": [
+        314,
+        0,
+        37.22
+      ],
+      "distinct": true,
+      "stop": [
+        314,
+        0,
+        105.62
+      ],
+      "endPage": 314,
+      "scanDigits": true
+    },
+    {
       "name": "Club, Bronzewood Cudgel",
       "type": "weapons",
       "key": "p314-c1-y10562",
@@ -5255,6 +6320,25 @@
         345.29
       ],
       "endPage": 314
+    },
+    {
+      "name": "Club, Fire's",
+      "type": "weapons",
+      "key": "p314-c1-y57353",
+      "page": 314,
+      "start": [
+        314,
+        0,
+        573.53
+      ],
+      "distinct": true,
+      "stop": [
+        314,
+        1,
+        82.97
+      ],
+      "endPage": 314,
+      "scanDigits": true
     },
     {
       "name": "Club, Grolantor's",
@@ -5419,6 +6503,24 @@
       "endPage": 329
     },
     {
+      "name": "Container, Watertight",
+      "type": "miscellaneous",
+      "key": "p329-c1-y3770",
+      "page": 329,
+      "start": [
+        329,
+        0,
+        37.7
+      ],
+      "distinct": true,
+      "stop": [
+        329,
+        0,
+        136.99
+      ],
+      "endPage": 329
+    },
+    {
       "name": "Continual Light Reflector",
       "type": "miscellaneous",
       "key": "p329-c1-y13699",
@@ -5563,6 +6665,24 @@
       "endPage": 340
     },
     {
+      "name": "Crucible of Melting",
+      "type": "miscellaneous",
+      "key": "p341-c1-y4576",
+      "page": 341,
+      "start": [
+        341,
+        0,
+        45.76
+      ],
+      "distinct": true,
+      "stop": [
+        341,
+        0,
+        399.28
+      ],
+      "endPage": 341
+    },
+    {
       "name": "Crystal, Abelaat",
       "type": "miscellaneous",
       "key": "p341-c2-y3643",
@@ -5651,6 +6771,25 @@
         571.46
       ],
       "endPage": 349
+    },
+    {
+      "name": "Daern's Instant Fortress",
+      "type": "miscellaneous",
+      "key": "p350-c1-y3638",
+      "page": 350,
+      "start": [
+        350,
+        0,
+        36.38
+      ],
+      "distinct": true,
+      "stop": [
+        350,
+        0,
+        355.14
+      ],
+      "endPage": 350,
+      "scanDigits": true
     },
     {
       "name": "Cube, Ice",
@@ -5977,6 +7116,24 @@
       "endPage": 360
     },
     {
+      "name": "Dagger of the Evil Eye",
+      "type": "weapons",
+      "key": "p360-c2-y13947",
+      "page": 360,
+      "start": [
+        360,
+        1,
+        139.47
+      ],
+      "distinct": true,
+      "stop": [
+        360,
+        1,
+        310.18
+      ],
+      "endPage": 360
+    },
+    {
       "name": "Dagger, Freya's Fiery",
       "type": "weapons",
       "key": "p363-c1-y44636",
@@ -6211,6 +7368,25 @@
       "endPage": 367
     },
     {
+      "name": "Dagger, Rutterkin Sling Blade",
+      "type": "weapons",
+      "key": "p368-c1-y11790",
+      "page": 368,
+      "start": [
+        368,
+        0,
+        117.9
+      ],
+      "distinct": true,
+      "stop": [
+        368,
+        0,
+        243.42
+      ],
+      "endPage": 368,
+      "scanDigits": true
+    },
+    {
       "name": "Dagger, Sahuagin Dolphin",
       "type": "weapons",
       "key": "p368-c1-y24342",
@@ -6227,6 +7403,44 @@
         369.15
       ],
       "endPage": 368
+    },
+    {
+      "name": "Dagger of Set",
+      "type": "weapons",
+      "key": "p368-c1-y36915",
+      "page": 368,
+      "start": [
+        368,
+        0,
+        369.15
+      ],
+      "distinct": true,
+      "stop": [
+        368,
+        0,
+        562.44
+      ],
+      "endPage": 368,
+      "scanDigits": true
+    },
+    {
+      "name": "Dagger, Soma's",
+      "type": "weapons",
+      "key": "p368-c1-y56244",
+      "page": 368,
+      "start": [
+        368,
+        0,
+        562.44
+      ],
+      "distinct": true,
+      "stop": [
+        368,
+        1,
+        72.6
+      ],
+      "endPage": 368,
+      "scanDigits": true
     },
     {
       "name": "Dagger of Sounding",
@@ -6355,6 +7569,25 @@
       "endPage": 371
     },
     {
+      "name": "Dart of Branding",
+      "type": "weapons",
+      "key": "p372-c1-y19787",
+      "page": 372,
+      "start": [
+        372,
+        0,
+        197.87
+      ],
+      "distinct": true,
+      "stop": [
+        372,
+        0,
+        448.91
+      ],
+      "endPage": 372,
+      "scanDigits": true
+    },
+    {
       "name": "Dart of Charming",
       "type": "weapons",
       "key": "p372-c1-y44891",
@@ -6391,6 +7624,44 @@
       "endPage": 373
     },
     {
+      "name": "Dart of Homing",
+      "type": "weapons",
+      "key": "p373-c2-y34566",
+      "page": 373,
+      "start": [
+        373,
+        1,
+        345.66
+      ],
+      "distinct": true,
+      "stop": [
+        373,
+        1,
+        505.26
+      ],
+      "endPage": 373,
+      "scanDigits": true
+    },
+    {
+      "name": "Dart of Light",
+      "type": "weapons",
+      "key": "p374-c1-y43595",
+      "page": 374,
+      "start": [
+        374,
+        0,
+        435.95
+      ],
+      "distinct": true,
+      "stop": [
+        374,
+        0,
+        560.66
+      ],
+      "endPage": 374,
+      "scanDigits": true
+    },
+    {
       "name": "Dart of Penetrating",
       "type": "weapons",
       "key": "p374-c2-y8234",
@@ -6425,6 +7696,24 @@
         320.43
       ],
       "endPage": 377
+    },
+    {
+      "name": "The Void King *, Quarter",
+      "type": "miscellaneous",
+      "key": "p381-c2-y3378",
+      "page": 381,
+      "start": [
+        381,
+        1,
+        33.78
+      ],
+      "distinct": true,
+      "stop": [
+        381,
+        1,
+        148.23
+      ],
+      "endPage": 381
     },
     {
       "name": "The Void King *, Sun",
@@ -6497,6 +7786,43 @@
         159.43
       ],
       "endPage": 405
+    },
+    {
+      "name": "Discus of Disenchantment",
+      "type": "miscellaneous",
+      "key": "p407-c2-y4024",
+      "page": 407,
+      "start": [
+        407,
+        1,
+        40.24
+      ],
+      "distinct": true,
+      "stop": [
+        407,
+        1,
+        390.16
+      ],
+      "endPage": 407,
+      "scanDigits": true
+    },
+    {
+      "name": "Dome of Shapes",
+      "type": "miscellaneous",
+      "key": "p410-c1-y28315",
+      "page": 410,
+      "start": [
+        410,
+        0,
+        283.15
+      ],
+      "distinct": true,
+      "stop": [
+        410,
+        0,
+        453.47
+      ],
+      "endPage": 410
     },
     {
       "name": "Door, Back",
@@ -6699,6 +8025,25 @@
       "endPage": 419
     },
     {
+      "name": "Dust of Disappearance",
+      "type": "miscellaneous",
+      "key": "p419-c1-y26434",
+      "page": 419,
+      "start": [
+        419,
+        0,
+        264.34
+      ],
+      "distinct": true,
+      "stop": [
+        419,
+        0,
+        526.9
+      ],
+      "endPage": 419,
+      "scanDigits": true
+    },
+    {
       "name": "Dust, Feather",
       "type": "miscellaneous",
       "key": "p420-c1-y43678",
@@ -6733,6 +8078,25 @@
         37.63
       ],
       "endPage": 420
+    },
+    {
+      "name": "Dust, Fodder",
+      "type": "miscellaneous",
+      "key": "p420-c2-y3763",
+      "page": 420,
+      "start": [
+        420,
+        1,
+        37.63
+      ],
+      "distinct": true,
+      "stop": [
+        420,
+        1,
+        185.74
+      ],
+      "endPage": 420,
+      "scanDigits": true
     },
     {
       "name": "Dust of Forgetfulness",
@@ -6807,6 +8171,25 @@
       "endPage": 421
     },
     {
+      "name": "Dust of Mind Dulling",
+      "type": "miscellaneous",
+      "key": "p421-c2-y12770",
+      "page": 421,
+      "start": [
+        421,
+        1,
+        127.7
+      ],
+      "distinct": true,
+      "stop": [
+        421,
+        1,
+        378.98
+      ],
+      "endPage": 421,
+      "scanDigits": true
+    },
+    {
       "name": "Dust of Opposition",
       "type": "miscellaneous",
       "key": "p421-c2-y37898",
@@ -6841,6 +8224,25 @@
         234.93
       ],
       "endPage": 422
+    },
+    {
+      "name": "Dust, Sleep",
+      "type": "miscellaneous",
+      "key": "p422-c2-y4034",
+      "page": 422,
+      "start": [
+        422,
+        1,
+        40.34
+      ],
+      "distinct": true,
+      "stop": [
+        422,
+        1,
+        428.63
+      ],
+      "endPage": 422,
+      "scanDigits": true
     },
     {
       "name": "Dust of Sleeping",
@@ -6897,6 +8299,25 @@
       "endPage": 423
     },
     {
+      "name": "Dust of Sneezing and Choking",
+      "type": "miscellaneous",
+      "key": "p423-c1-y21043",
+      "page": 423,
+      "start": [
+        423,
+        0,
+        210.43
+      ],
+      "distinct": true,
+      "stop": [
+        423,
+        0,
+        335.5
+      ],
+      "endPage": 423,
+      "scanDigits": true
+    },
+    {
       "name": "Dust, Sparkling",
       "type": "miscellaneous",
       "key": "p423-c1-y33550",
@@ -6913,6 +8334,25 @@
         438.91
       ],
       "endPage": 423
+    },
+    {
+      "name": "Dust of Tracelessness",
+      "type": "miscellaneous",
+      "key": "dust-of-tracelessness",
+      "page": 423,
+      "start": [
+        423,
+        0,
+        438.91
+      ],
+      "distinct": true,
+      "stop": [
+        423,
+        1,
+        39.79
+      ],
+      "endPage": 423,
+      "scanDigits": true
     },
     {
       "name": "Violet Dindower's Dust of Disappearance",
@@ -7077,6 +8517,42 @@
       "endPage": 428
     },
     {
+      "name": "Egg, Apprentice's",
+      "type": "miscellaneous",
+      "key": "p430-c1-y14143",
+      "page": 430,
+      "start": [
+        430,
+        0,
+        141.43
+      ],
+      "distinct": true,
+      "stop": [
+        430,
+        0,
+        529.27
+      ],
+      "endPage": 430
+    },
+    {
+      "name": "Egg, Black",
+      "type": "miscellaneous",
+      "key": "p430-c1-y52927",
+      "page": 430,
+      "start": [
+        430,
+        0,
+        529.27
+      ],
+      "distinct": true,
+      "stop": [
+        430,
+        1,
+        243.46
+      ],
+      "endPage": 430
+    },
+    {
       "name": "Egg, Cloudkill",
       "type": "miscellaneous",
       "key": "p430-c2-y24346",
@@ -7149,6 +8625,25 @@
       "endPage": 433
     },
     {
+      "name": "Egg, Golden",
+      "type": "miscellaneous",
+      "key": "p433-c2-y19722",
+      "page": 433,
+      "start": [
+        433,
+        1,
+        197.22
+      ],
+      "distinct": true,
+      "stop": [
+        433,
+        1,
+        322.5
+      ],
+      "endPage": 433,
+      "scanDigits": true
+    },
+    {
       "name": "Egg, Hard-Boiled",
       "type": "miscellaneous",
       "key": "p434-c2-y49143",
@@ -7185,6 +8680,43 @@
       "endPage": 435
     },
     {
+      "name": "Egg, Khenel's Philosopher's",
+      "type": "miscellaneous",
+      "key": "p436-c1-y26499",
+      "page": 436,
+      "start": [
+        436,
+        0,
+        264.99
+      ],
+      "distinct": true,
+      "stop": [
+        436,
+        0,
+        447.39
+      ],
+      "endPage": 436
+    },
+    {
+      "name": "Egg, Mishakal's Token",
+      "type": "miscellaneous",
+      "key": "p436-c1-y44739",
+      "page": 436,
+      "start": [
+        436,
+        0,
+        447.39
+      ],
+      "distinct": true,
+      "stop": [
+        436,
+        1,
+        299.07
+      ],
+      "endPage": 436,
+      "scanDigits": true
+    },
+    {
       "name": "Egg, Multicolor",
       "type": "miscellaneous",
       "key": "p436-c2-y29907",
@@ -7219,6 +8751,25 @@
         77.27
       ],
       "endPage": 438
+    },
+    {
+      "name": "Egg of Shattering",
+      "type": "miscellaneous",
+      "key": "p439-c1-y3595",
+      "page": 439,
+      "start": [
+        439,
+        0,
+        35.95
+      ],
+      "distinct": true,
+      "stop": [
+        439,
+        0,
+        229.87
+      ],
+      "endPage": 439,
+      "scanDigits": true
     },
     {
       "name": "Shell of Protection",
@@ -7311,6 +8862,24 @@
       "endPage": 442
     },
     {
+      "name": "Elixir of Health",
+      "type": "potions",
+      "key": "p442-c1-y50586",
+      "page": 442,
+      "start": [
+        442,
+        0,
+        505.86
+      ],
+      "distinct": true,
+      "stop": [
+        442,
+        1,
+        152.34
+      ],
+      "endPage": 442
+    },
+    {
       "name": "Elixir, Heroic Action",
       "type": "potions",
       "key": "p442-c2-y15234",
@@ -7327,6 +8896,25 @@
         255.51
       ],
       "endPage": 442
+    },
+    {
+      "name": "Elixir, Kindness",
+      "type": "potions",
+      "key": "p442-c2-y25551",
+      "page": 442,
+      "start": [
+        442,
+        1,
+        255.51
+      ],
+      "distinct": true,
+      "stop": [
+        442,
+        1,
+        380.58
+      ],
+      "endPage": 442,
+      "scanDigits": true
     },
     {
       "name": "Elixir of Life",
@@ -7491,6 +9079,44 @@
       "endPage": 445
     },
     {
+      "name": "Elixir, Weakness",
+      "type": "potions",
+      "key": "p446-c1-y7770",
+      "page": 446,
+      "start": [
+        446,
+        0,
+        77.7
+      ],
+      "distinct": true,
+      "stop": [
+        446,
+        0,
+        180.81
+      ],
+      "endPage": 446,
+      "scanDigits": true
+    },
+    {
+      "name": "Elixir of Youth",
+      "type": "potions",
+      "key": "p446-c1-y18081",
+      "page": 446,
+      "start": [
+        446,
+        0,
+        180.81
+      ],
+      "distinct": true,
+      "stop": [
+        446,
+        0,
+        295.05
+      ],
+      "endPage": 446,
+      "scanDigits": true
+    },
+    {
       "name": "Elixir, Zorbo Fingers",
       "type": "potions",
       "key": "p446-c1-y29505",
@@ -7563,6 +9189,24 @@
       "endPage": 447
     },
     {
+      "name": "Everdamp Sponge",
+      "type": "potions",
+      "key": "p447-c1-y49952",
+      "page": 447,
+      "start": [
+        447,
+        0,
+        499.52
+      ],
+      "distinct": true,
+      "stop": [
+        447,
+        1,
+        41.81
+      ],
+      "endPage": 447
+    },
+    {
       "name": "Wethilion's Time Bomb",
       "type": "miscellaneous",
       "key": "p449-c2-y3674",
@@ -7579,6 +9223,61 @@
         227.24
       ],
       "endPage": 449
+    },
+    {
+      "name": "Eye of Arik",
+      "type": "miscellaneous",
+      "key": "p452-c1-y30996",
+      "page": 452,
+      "start": [
+        452,
+        0,
+        309.96
+      ],
+      "distinct": true,
+      "stop": [
+        452,
+        1,
+        310.2
+      ],
+      "endPage": 452
+    },
+    {
+      "name": "Eye, Beady",
+      "type": "miscellaneous",
+      "key": "p453-c1-y3830",
+      "page": 453,
+      "start": [
+        453,
+        0,
+        38.3
+      ],
+      "distinct": true,
+      "stop": [
+        453,
+        0,
+        312.35
+      ],
+      "endPage": 453
+    },
+    {
+      "name": "Eye, Cegilune's Hag",
+      "type": "miscellaneous",
+      "key": "p453-c2-y16451",
+      "page": 453,
+      "start": [
+        453,
+        1,
+        164.51
+      ],
+      "distinct": true,
+      "stop": [
+        453,
+        1,
+        312.35
+      ],
+      "endPage": 453,
+      "scanDigits": true
     },
     {
       "name": "Eye of Charming",
@@ -7617,6 +9316,24 @@
       "endPage": 455
     },
     {
+      "name": "Eye, Humbaba's Glaring",
+      "type": "miscellaneous",
+      "key": "p455-c1-y17524",
+      "page": 455,
+      "start": [
+        455,
+        0,
+        175.24
+      ],
+      "distinct": true,
+      "stop": [
+        455,
+        1,
+        163.72
+      ],
+      "endPage": 455
+    },
+    {
       "name": "Eye of the Immortals",
       "type": "miscellaneous",
       "key": "p455-c2-y16372",
@@ -7631,6 +9348,24 @@
         455,
         1,
         311.8
+      ],
+      "endPage": 455
+    },
+    {
+      "name": "Eye of Infravision",
+      "type": "miscellaneous",
+      "key": "p455-c2-y31180",
+      "page": 455,
+      "start": [
+        455,
+        1,
+        311.8
+      ],
+      "distinct": true,
+      "stop": [
+        455,
+        1,
+        402.62
       ],
       "endPage": 455
     },
@@ -7833,6 +9568,24 @@
       "endPage": 469
     },
     {
+      "name": "Figurehead of Protection",
+      "type": "miscellaneous",
+      "key": "p471-c2-y3745",
+      "page": 471,
+      "start": [
+        471,
+        1,
+        37.45
+      ],
+      "distinct": true,
+      "stop": [
+        471,
+        1,
+        196.81
+      ],
+      "endPage": 471
+    },
+    {
       "name": "Figurine, Alabaster Griffon",
       "type": "miscellaneous",
       "key": "p473-c2-y8515",
@@ -7849,6 +9602,25 @@
         244.7
       ],
       "endPage": 473
+    },
+    {
+      "name": "Figurine, Coral Dragon",
+      "type": "miscellaneous",
+      "key": "p475-c1-y36854",
+      "page": 475,
+      "start": [
+        475,
+        0,
+        368.54
+      ],
+      "distinct": true,
+      "stop": [
+        475,
+        1,
+        186.14
+      ],
+      "endPage": 475,
+      "scanDigits": true
     },
     {
       "name": "Dori's Obsidian Steed of Wondrous Power",
@@ -8031,6 +9803,24 @@
       "endPage": 483
     },
     {
+      "name": "Fishing Pole of Treasure Fishing",
+      "type": "miscellaneous",
+      "key": "p483-c2-y16118",
+      "page": 483,
+      "start": [
+        483,
+        1,
+        161.18
+      ],
+      "distinct": true,
+      "stop": [
+        483,
+        1,
+        385.23
+      ],
+      "endPage": 483
+    },
+    {
       "name": "Bael's Morning Star",
       "type": "miscellaneous",
       "key": "p485-c1-y48290",
@@ -8065,6 +9855,43 @@
         117.69
       ],
       "endPage": 485
+    },
+    {
+      "name": "Flail Weapons, Battle Star",
+      "type": "miscellaneous",
+      "key": "p485-c2-y11769",
+      "page": 485,
+      "start": [
+        485,
+        1,
+        117.69
+      ],
+      "distinct": true,
+      "stop": [
+        485,
+        1,
+        482.9
+      ],
+      "endPage": 485,
+      "scanDigits": true
+    },
+    {
+      "name": "Flail Weapons, Dragonflail",
+      "type": "miscellaneous",
+      "key": "p487-c1-y19543",
+      "page": 487,
+      "start": [
+        487,
+        0,
+        195.43
+      ],
+      "distinct": true,
+      "stop": [
+        487,
+        1,
+        92.5
+      ],
+      "endPage": 487
     },
     {
       "name": "Flail Weapons, Fleeting",
@@ -8137,6 +9964,25 @@
         574.64
       ],
       "endPage": 488
+    },
+    {
+      "name": "Flail Weapons, Pharaoh's",
+      "type": "miscellaneous",
+      "key": "p488-c1-y57464",
+      "page": 488,
+      "start": [
+        488,
+        0,
+        574.64
+      ],
+      "distinct": true,
+      "stop": [
+        488,
+        1,
+        262.56
+      ],
+      "endPage": 488,
+      "scanDigits": true
     },
     {
       "name": "Flask, Copper",
@@ -8301,6 +10147,80 @@
       "endPage": 501
     },
     {
+      "name": "Gas of Dreadful Sleep",
+      "type": "miscellaneous",
+      "key": "p501-c1-y44488",
+      "page": 501,
+      "start": [
+        501,
+        0,
+        444.88
+      ],
+      "distinct": true,
+      "stop": [
+        501,
+        0,
+        547.59
+      ],
+      "endPage": 501
+    },
+    {
+      "name": "Claw of the Bear",
+      "type": "miscellaneous",
+      "key": "p503-c1-y32426",
+      "page": 503,
+      "start": [
+        503,
+        0,
+        324.26
+      ],
+      "distinct": true,
+      "stop": [
+        503,
+        0,
+        506.56
+      ],
+      "endPage": 503,
+      "scanDigits": true
+    },
+    {
+      "name": "Gauntlet, Clawed",
+      "type": "miscellaneous",
+      "key": "p503-c1-y50656",
+      "page": 503,
+      "start": [
+        503,
+        0,
+        506.56
+      ],
+      "distinct": true,
+      "stop": [
+        503,
+        1,
+        278.66
+      ],
+      "endPage": 503,
+      "scanDigits": true
+    },
+    {
+      "name": "Gauntlet, Climbing Claws",
+      "type": "miscellaneous",
+      "key": "p503-c2-y27866",
+      "page": 503,
+      "start": [
+        503,
+        1,
+        278.66
+      ],
+      "distinct": true,
+      "stop": [
+        503,
+        1,
+        495.38
+      ],
+      "endPage": 503
+    },
+    {
       "name": "Gauntlet of Dexterity",
       "type": "miscellaneous",
       "key": "p503-c2-y49538",
@@ -8317,6 +10237,25 @@
         575.06
       ],
       "endPage": 503
+    },
+    {
+      "name": "Gauntlet, Fjalar's",
+      "type": "miscellaneous",
+      "key": "p504-c2-y16218",
+      "page": 504,
+      "start": [
+        504,
+        1,
+        162.18
+      ],
+      "distinct": true,
+      "stop": [
+        504,
+        1,
+        229.86
+      ],
+      "endPage": 504,
+      "scanDigits": true
     },
     {
       "name": "Hand of Remote Action",
@@ -8445,6 +10384,25 @@
       "endPage": 507
     },
     {
+      "name": "Razor Claws of Chakyik",
+      "type": "miscellaneous",
+      "key": "p507-c2-y16030",
+      "page": 507,
+      "start": [
+        507,
+        1,
+        160.3
+      ],
+      "distinct": true,
+      "stop": [
+        507,
+        1,
+        308.62
+      ],
+      "endPage": 507,
+      "scanDigits": true
+    },
+    {
       "name": "Gauntlet of Specialization",
       "type": "miscellaneous",
       "key": "p507-c2-y30862",
@@ -8497,6 +10455,24 @@
         446.38
       ],
       "endPage": 508
+    },
+    {
+      "name": "Gauze of Appearance",
+      "type": "miscellaneous",
+      "key": "p512-c1-y34320",
+      "page": 512,
+      "start": [
+        512,
+        0,
+        343.2
+      ],
+      "distinct": true,
+      "stop": [
+        512,
+        1,
+        69.35
+      ],
+      "endPage": 512
     },
     {
       "name": "Gavel of Auctions",
@@ -8643,6 +10619,43 @@
       "endPage": 523
     },
     {
+      "name": "Gem, Karathoth's Jewel",
+      "type": "miscellaneous",
+      "key": "p524-c1-y20875",
+      "page": 524,
+      "start": [
+        524,
+        0,
+        208.75
+      ],
+      "distinct": true,
+      "stop": [
+        524,
+        0,
+        550.49
+      ],
+      "endPage": 524,
+      "scanDigits": true
+    },
+    {
+      "name": "Gem, Nightjewel",
+      "type": "miscellaneous",
+      "key": "p525-c2-y17278",
+      "page": 525,
+      "start": [
+        525,
+        1,
+        172.78
+      ],
+      "distinct": true,
+      "stop": [
+        526,
+        0,
+        37.43
+      ],
+      "endPage": 525
+    },
+    {
       "name": "Opal of Olfactory Illusion",
       "type": "miscellaneous",
       "key": "p526-c1-y3743",
@@ -8675,6 +10688,24 @@
         527,
         0,
         128.14
+      ],
+      "endPage": 527
+    },
+    {
+      "name": "Purple Gem of the Vesve Forest",
+      "type": "miscellaneous",
+      "key": "p527-c1-y12814",
+      "page": 527,
+      "start": [
+        527,
+        0,
+        128.14
+      ],
+      "distinct": true,
+      "stop": [
+        527,
+        0,
+        344.86
       ],
       "endPage": 527
     },
@@ -8787,6 +10818,24 @@
       "endPage": 535
     },
     {
+      "name": "Kerisis's Girdle of Femininity",
+      "type": "miscellaneous",
+      "key": "p535-c1-y28321",
+      "page": 535,
+      "start": [
+        535,
+        0,
+        283.21
+      ],
+      "distinct": true,
+      "stop": [
+        535,
+        0,
+        488.26
+      ],
+      "endPage": 535
+    },
+    {
       "name": "Girdle of Many Pouches",
       "type": "miscellaneous",
       "key": "p535-c2-y26002",
@@ -8821,6 +10870,24 @@
         183.74
       ],
       "endPage": 536
+    },
+    {
+      "name": "Loupe of Cormac",
+      "type": "miscellaneous",
+      "key": "p537-c1-y31198",
+      "page": 537,
+      "start": [
+        537,
+        0,
+        311.98
+      ],
+      "distinct": true,
+      "stop": [
+        537,
+        0,
+        426.43
+      ],
+      "endPage": 537
     },
     {
       "name": "Glass of Preserved Words",
@@ -8875,6 +10942,24 @@
         526.27
       ],
       "endPage": 539
+    },
+    {
+      "name": "Globe, Vision",
+      "type": "miscellaneous",
+      "key": "p540-c1-y37195",
+      "page": 540,
+      "start": [
+        540,
+        0,
+        371.95
+      ],
+      "distinct": true,
+      "stop": [
+        541,
+        0,
+        38.14
+      ],
+      "endPage": 541
     },
     {
       "name": "Globe, OfWisdom",
@@ -9039,6 +11124,24 @@
       "endPage": 545
     },
     {
+      "name": "Gnomewrecker",
+      "type": "miscellaneous",
+      "key": "p546-c1-y30377",
+      "page": 546,
+      "start": [
+        546,
+        0,
+        303.77
+      ],
+      "distinct": true,
+      "stop": [
+        546,
+        1,
+        41.69
+      ],
+      "endPage": 546
+    },
+    {
       "name": "Goblet of the Great Kingdom",
       "type": "miscellaneous",
       "key": "p547-c1-y36662",
@@ -9091,6 +11194,24 @@
         532.17
       ],
       "endPage": 548
+    },
+    {
+      "name": "Grappling Iron, Enchanted",
+      "type": "miscellaneous",
+      "key": "p550-c1-y4014",
+      "page": 550,
+      "start": [
+        550,
+        0,
+        40.14
+      ],
+      "distinct": true,
+      "stop": [
+        550,
+        0,
+        177.39
+      ],
+      "endPage": 550
     },
     {
       "name": "Grappling Iron, Gargoyle",
@@ -9147,6 +11268,24 @@
       "endPage": 550
     },
     {
+      "name": "Gravitic Stabilizer",
+      "type": "miscellaneous",
+      "key": "p550-c2-y36645",
+      "page": 550,
+      "start": [
+        550,
+        1,
+        366.45
+      ],
+      "distinct": true,
+      "stop": [
+        551,
+        0,
+        46.29
+      ],
+      "endPage": 551
+    },
+    {
       "name": "Hammer, Air",
       "type": "miscellaneous",
       "key": "p551-c2-y8547",
@@ -9163,6 +11302,25 @@
         519.15
       ],
       "endPage": 551
+    },
+    {
+      "name": "Hammer, Dwarf Thrower",
+      "type": "miscellaneous",
+      "key": "p552-c2-y3762",
+      "page": 552,
+      "start": [
+        552,
+        1,
+        37.62
+      ],
+      "distinct": true,
+      "stop": [
+        552,
+        1,
+        242.88
+      ],
+      "endPage": 552,
+      "scanDigits": true
     },
     {
       "name": "Hammer, Dwarven Thrower II",
@@ -9469,6 +11627,24 @@
         390.35
       ],
       "endPage": 566
+    },
+    {
+      "name": "Handkerchief of Sneezing",
+      "type": "miscellaneous",
+      "key": "p566-c2-y39035",
+      "page": 566,
+      "start": [
+        566,
+        1,
+        390.35
+      ],
+      "distinct": true,
+      "stop": [
+        567,
+        0,
+        39.97
+      ],
+      "endPage": 567
     },
     {
       "name": "Harpoon, Howling",
@@ -9885,6 +12061,24 @@
       "endPage": 576
     },
     {
+      "name": "Helm, Forge",
+      "type": "armor",
+      "key": "p576-c2-y3614",
+      "page": 576,
+      "start": [
+        576,
+        1,
+        36.14
+      ],
+      "distinct": true,
+      "stop": [
+        577,
+        0,
+        309.09
+      ],
+      "endPage": 576
+    },
+    {
       "name": "Helm, Furnace",
       "type": "armor",
       "key": "p577-c1-y30909",
@@ -10045,6 +12239,25 @@
         256.8
       ],
       "endPage": 586
+    },
+    {
+      "name": "Helmet of Creation",
+      "type": "armor",
+      "key": "p586-c1-y25680",
+      "page": 586,
+      "start": [
+        586,
+        0,
+        256.8
+      ],
+      "distinct": true,
+      "stop": [
+        586,
+        0,
+        428.16
+      ],
+      "endPage": 586,
+      "scanDigits": true
     },
     {
       "name": "Helmet of Darkness",
@@ -10405,6 +12618,24 @@
         139.23
       ],
       "endPage": 597
+    },
+    {
+      "name": "Holy Symbol of Ravenkind",
+      "type": "miscellaneous",
+      "key": "p598-c1-y25642",
+      "page": 598,
+      "start": [
+        598,
+        0,
+        256.42
+      ],
+      "distinct": true,
+      "stop": [
+        598,
+        0,
+        496.24
+      ],
+      "endPage": 598
     },
     {
       "name": "Holy Symbol of Ravenkind II",
@@ -11055,6 +13286,25 @@
       "endPage": 616
     },
     {
+      "name": "Inkwell, Pale Yellow Lozenge",
+      "type": "miscellaneous",
+      "key": "p616-c1-y46155",
+      "page": 616,
+      "start": [
+        616,
+        0,
+        461.55
+      ],
+      "distinct": true,
+      "stop": [
+        616,
+        1,
+        38.98
+      ],
+      "endPage": 616,
+      "scanDigits": true
+    },
+    {
       "name": "Inkwell, Pink Ellipsoid",
       "type": "miscellaneous",
       "key": "p616-c2-y10755",
@@ -11235,6 +13485,24 @@
       "endPage": 619
     },
     {
+      "name": "Iron Pin of the Icy Sea",
+      "type": "miscellaneous",
+      "key": "p619-c2-y9169",
+      "page": 619,
+      "start": [
+        619,
+        1,
+        91.69
+      ],
+      "distinct": true,
+      "stop": [
+        619,
+        1,
+        285.85
+      ],
+      "endPage": 619
+    },
+    {
       "name": "Irons of Imprisonment",
       "type": "miscellaneous",
       "key": "p619-c2-y40214",
@@ -11267,6 +13535,42 @@
         620,
         0,
         36.98
+      ],
+      "endPage": 620
+    },
+    {
+      "name": "Irons of Steam",
+      "type": "miscellaneous",
+      "key": "p620-c1-y3698",
+      "page": 620,
+      "start": [
+        620,
+        0,
+        36.98
+      ],
+      "distinct": true,
+      "stop": [
+        620,
+        0,
+        208.34
+      ],
+      "endPage": 620
+    },
+    {
+      "name": "Irons, Throwing",
+      "type": "miscellaneous",
+      "key": "p620-c1-y20834",
+      "page": 620,
+      "start": [
+        620,
+        0,
+        208.34
+      ],
+      "distinct": true,
+      "stop": [
+        620,
+        0,
+        367.94
       ],
       "endPage": 620
     },
@@ -11343,6 +13647,25 @@
       "endPage": 623
     },
     {
+      "name": "Javelins of Piercing",
+      "type": "miscellaneous",
+      "key": "p624-c1-y16334",
+      "page": 624,
+      "start": [
+        624,
+        0,
+        163.34
+      ],
+      "distinct": true,
+      "stop": [
+        624,
+        0,
+        334.67
+      ],
+      "endPage": 624,
+      "scanDigits": true
+    },
+    {
       "name": "Javelins, Sunbolt",
       "type": "miscellaneous",
       "key": "p624-c1-y33467",
@@ -11359,6 +13682,24 @@
         548.21
       ],
       "endPage": 624
+    },
+    {
+      "name": "Jug, Amorpha",
+      "type": "miscellaneous",
+      "key": "p626-c1-y22111",
+      "page": 626,
+      "start": [
+        626,
+        0,
+        221.11
+      ],
+      "distinct": true,
+      "stop": [
+        626,
+        0,
+        312.31
+      ],
+      "endPage": 626
     },
     {
       "name": "Jug of Jesting",
@@ -11469,6 +13810,24 @@
       "endPage": 627
     },
     {
+      "name": "Key, Courier",
+      "type": "miscellaneous",
+      "key": "p628-c1-y13882",
+      "page": 628,
+      "start": [
+        628,
+        0,
+        138.82
+      ],
+      "distinct": true,
+      "stop": [
+        628,
+        0,
+        401.55
+      ],
+      "endPage": 628
+    },
+    {
       "name": "Key, Dowsing",
       "type": "miscellaneous",
       "key": "p628-c1-y40155",
@@ -11521,6 +13880,42 @@
         312.82
       ],
       "endPage": 629
+    },
+    {
+      "name": "Key of Quinarost II",
+      "type": "miscellaneous",
+      "key": "p629-c2-y3946",
+      "page": 629,
+      "start": [
+        629,
+        1,
+        39.46
+      ],
+      "distinct": true,
+      "stop": [
+        629,
+        1,
+        210.55
+      ],
+      "endPage": 629
+    },
+    {
+      "name": "Key, Rogue's",
+      "type": "miscellaneous",
+      "key": "p631-c1-y12132",
+      "page": 631,
+      "start": [
+        631,
+        0,
+        121.32
+      ],
+      "distinct": true,
+      "stop": [
+        631,
+        0,
+        258.12
+      ],
+      "endPage": 631
     },
     {
       "name": "Key, Saddle",
@@ -11703,6 +14098,24 @@
       "endPage": 634
     },
     {
+      "name": "Kite of Signaling",
+      "type": "miscellaneous",
+      "key": "p634-c1-y3778",
+      "page": 634,
+      "start": [
+        634,
+        0,
+        37.78
+      ],
+      "distinct": true,
+      "stop": [
+        634,
+        0,
+        192.73
+      ],
+      "endPage": 634
+    },
+    {
       "name": "Kulver-Tam's Fruit of Extra Healing",
       "type": "miscellaneous",
       "key": "p634-c1-y19273",
@@ -11753,6 +14166,42 @@
         635,
         0,
         346.5
+      ],
+      "endPage": 635
+    },
+    {
+      "name": "Ladder, Benhi's Express",
+      "type": "miscellaneous",
+      "key": "p635-c1-y34650",
+      "page": 635,
+      "start": [
+        635,
+        0,
+        346.5
+      ],
+      "distinct": true,
+      "stop": [
+        635,
+        0,
+        552.39
+      ],
+      "endPage": 635
+    },
+    {
+      "name": "Ladder of Climbing",
+      "type": "miscellaneous",
+      "key": "p635-c1-y55239",
+      "page": 635,
+      "start": [
+        635,
+        0,
+        552.39
+      ],
+      "distinct": true,
+      "stop": [
+        635,
+        1,
+        39.27
       ],
       "endPage": 635
     },
@@ -12027,6 +14476,24 @@
       "endPage": 643
     },
     {
+      "name": "Lamp of Multichromaticism",
+      "type": "miscellaneous",
+      "key": "p645-c1-y41239",
+      "page": 645,
+      "start": [
+        645,
+        0,
+        412.39
+      ],
+      "distinct": true,
+      "stop": [
+        645,
+        0,
+        515.11
+      ],
+      "endPage": 645
+    },
+    {
       "name": "Lamp of Plant Growth",
       "type": "miscellaneous",
       "key": "p645-c1-y51511",
@@ -12043,6 +14510,25 @@
         81.19
       ],
       "endPage": 645
+    },
+    {
+      "name": "Lamp, Shadow",
+      "type": "miscellaneous",
+      "key": "p645-c2-y8119",
+      "page": 645,
+      "start": [
+        645,
+        1,
+        81.19
+      ],
+      "distinct": true,
+      "stop": [
+        645,
+        1,
+        480.79
+      ],
+      "endPage": 645,
+      "scanDigits": true
     },
     {
       "name": "Lance, Anhur's",
@@ -12099,6 +14585,25 @@
       "endPage": 647
     },
     {
+      "name": "Lance of Fire",
+      "type": "weapons",
+      "key": "p647-c2-y52643",
+      "page": 647,
+      "start": [
+        647,
+        1,
+        526.43
+      ],
+      "distinct": true,
+      "stop": [
+        648,
+        0,
+        39.83
+      ],
+      "endPage": 648,
+      "scanDigits": true
+    },
+    {
       "name": "Hastsezini's Lance of Fire",
       "type": "weapons",
       "key": "p648-c1-y3983",
@@ -12135,6 +14640,25 @@
       "endPage": 648
     },
     {
+      "name": "Lance, Lesser Dragonlance",
+      "type": "weapons",
+      "key": "p648-c1-y18815",
+      "page": 648,
+      "start": [
+        648,
+        0,
+        188.15
+      ],
+      "distinct": true,
+      "stop": [
+        648,
+        1,
+        244.7
+      ],
+      "endPage": 648,
+      "scanDigits": true
+    },
+    {
       "name": "Lance, Puchan's Golden",
       "type": "weapons",
       "key": "p649-c1-y29004",
@@ -12151,6 +14675,43 @@
         38.78
       ],
       "endPage": 649
+    },
+    {
+      "name": "Lance, True Dragonlance",
+      "type": "weapons",
+      "key": "p649-c2-y27851",
+      "page": 649,
+      "start": [
+        649,
+        1,
+        278.51
+      ],
+      "distinct": true,
+      "stop": [
+        650,
+        0,
+        175.75
+      ],
+      "endPage": 650
+    },
+    {
+      "name": "Lance, Wind's",
+      "type": "weapons",
+      "key": "p650-c1-y31279",
+      "page": 650,
+      "start": [
+        650,
+        0,
+        312.79
+      ],
+      "distinct": true,
+      "stop": [
+        650,
+        0,
+        400.36
+      ],
+      "endPage": 650,
+      "scanDigits": true
     },
     {
       "name": "Lapland Wool",
@@ -12459,6 +15020,24 @@
       "endPage": 662
     },
     {
+      "name": "Libram, Gollum Construckzion",
+      "type": "miscellaneous",
+      "key": "p663-c1-y52687",
+      "page": 663,
+      "start": [
+        663,
+        0,
+        526.87
+      ],
+      "distinct": true,
+      "stop": [
+        663,
+        1,
+        36.34
+      ],
+      "endPage": 663
+    },
+    {
       "name": "Grimoire of Archaic Alchemy",
       "type": "miscellaneous",
       "key": "p663-c2-y3634",
@@ -12529,6 +15108,25 @@
         43.14
       ],
       "endPage": 664
+    },
+    {
+      "name": "Libram of the Planes",
+      "type": "miscellaneous",
+      "key": "p664-c2-y4314",
+      "page": 664,
+      "start": [
+        664,
+        1,
+        43.14
+      ],
+      "distinct": true,
+      "stop": [
+        664,
+        1,
+        271.71
+      ],
+      "endPage": 664,
+      "scanDigits": true
     },
     {
       "name": "Libram of Recording",
@@ -12693,6 +15291,24 @@
       "endPage": 673
     },
     {
+      "name": "Log of Burning",
+      "type": "miscellaneous",
+      "key": "p673-c1-y26750",
+      "page": 673,
+      "start": [
+        673,
+        0,
+        267.5
+      ],
+      "distinct": true,
+      "stop": [
+        673,
+        0,
+        381.5
+      ],
+      "endPage": 673
+    },
+    {
       "name": "Log, Combination",
       "type": "miscellaneous",
       "key": "p673-c1-y38150",
@@ -12763,6 +15379,44 @@
         404.3
       ],
       "endPage": 673
+    },
+    {
+      "name": "Mace, Astral Deva",
+      "type": "weapons",
+      "key": "p675-c1-y31567",
+      "page": 675,
+      "start": [
+        675,
+        0,
+        315.67
+      ],
+      "distinct": true,
+      "stop": [
+        675,
+        0,
+        463.78
+      ],
+      "endPage": 675,
+      "scanDigits": true
+    },
+    {
+      "name": "Mace of Crushing",
+      "type": "weapons",
+      "key": "p675-c2-y23503",
+      "page": 675,
+      "start": [
+        675,
+        1,
+        235.03
+      ],
+      "distinct": true,
+      "stop": [
+        675,
+        1,
+        349.3
+      ],
+      "endPage": 675,
+      "scanDigits": true
     },
     {
       "name": "Mace of Darkness",
@@ -12873,6 +15527,25 @@
       "endPage": 677
     },
     {
+      "name": "Ironstar Mace",
+      "type": "weapons",
+      "key": "p677-c1-y48232",
+      "page": 677,
+      "start": [
+        677,
+        0,
+        482.32
+      ],
+      "distinct": true,
+      "stop": [
+        677,
+        1,
+        288.4
+      ],
+      "endPage": 677,
+      "scanDigits": true
+    },
+    {
       "name": "Mace-Wand",
       "type": "weapons",
       "key": "p677-c2-y28840",
@@ -12981,6 +15654,25 @@
       "endPage": 678
     },
     {
+      "name": "Mace, Storm Star",
+      "type": "weapons",
+      "key": "p681-c1-y27731",
+      "page": 681,
+      "start": [
+        681,
+        0,
+        277.31
+      ],
+      "distinct": true,
+      "stop": [
+        681,
+        1,
+        151.79
+      ],
+      "endPage": 681,
+      "scanDigits": true
+    },
+    {
       "name": "Mace, Tadrond's",
       "type": "weapons",
       "key": "p681-c2-y15179",
@@ -13071,6 +15763,25 @@
       "endPage": 689
     },
     {
+      "name": "Manual of Stratagems",
+      "type": "miscellaneous",
+      "key": "p689-c1-y21454",
+      "page": 689,
+      "start": [
+        689,
+        0,
+        214.54
+      ],
+      "distinct": true,
+      "stop": [
+        689,
+        0,
+        565.33
+      ],
+      "endPage": 689,
+      "scanDigits": true
+    },
+    {
       "name": "Map of Illusions",
       "type": "miscellaneous",
       "key": "p692-c1-y4230",
@@ -13087,6 +15798,25 @@
         316.14
       ],
       "endPage": 692
+    },
+    {
+      "name": "Map of Illusions and Secret Doors",
+      "type": "miscellaneous",
+      "key": "p692-c1-y31614",
+      "page": 692,
+      "start": [
+        692,
+        0,
+        316.14
+      ],
+      "distinct": true,
+      "stop": [
+        692,
+        0,
+        487.26
+      ],
+      "endPage": 692,
+      "scanDigits": true
     },
     {
       "name": "Map of Illusions and Traps",
@@ -13141,6 +15871,24 @@
         556.38
       ],
       "endPage": 692
+    },
+    {
+      "name": "Map of Magic and Traps",
+      "type": "miscellaneous",
+      "key": "p693-c1-y11708",
+      "page": 693,
+      "start": [
+        693,
+        0,
+        117.08
+      ],
+      "distinct": true,
+      "stop": [
+        693,
+        0,
+        277.63
+      ],
+      "endPage": 693
     },
     {
       "name": "Map of Mapping",
@@ -13233,6 +15981,24 @@
       "endPage": 696
     },
     {
+      "name": "Marble, Granite",
+      "type": "miscellaneous",
+      "key": "p696-c1-y53296",
+      "page": 696,
+      "start": [
+        696,
+        0,
+        532.96
+      ],
+      "distinct": true,
+      "stop": [
+        696,
+        1,
+        42.4
+      ],
+      "endPage": 696
+    },
+    {
       "name": "Marble of Quarry",
       "type": "miscellaneous",
       "key": "p696-c2-y4240",
@@ -13267,6 +16033,25 @@
         542.98
       ],
       "endPage": 697
+    },
+    {
+      "name": "Mask of Attractiveness",
+      "type": "miscellaneous",
+      "key": "p697-c1-y54298",
+      "page": 697,
+      "start": [
+        697,
+        0,
+        542.98
+      ],
+      "distinct": true,
+      "stop": [
+        697,
+        1,
+        372.1
+      ],
+      "endPage": 697,
+      "scanDigits": true
     },
     {
       "name": "Mask of Combat",
@@ -13359,6 +16144,24 @@
       "endPage": 701
     },
     {
+      "name": "Mask of Knowledge",
+      "type": "miscellaneous",
+      "key": "p702-c2-y22174",
+      "page": 702,
+      "start": [
+        702,
+        1,
+        221.74
+      ],
+      "distinct": true,
+      "stop": [
+        702,
+        1,
+        370.3
+      ],
+      "endPage": 702
+    },
+    {
       "name": "Kyrie's Mask of Disguise",
       "type": "miscellaneous",
       "key": "p702-c2-y37030",
@@ -13431,6 +16234,24 @@
       "endPage": 703
     },
     {
+      "name": "Mask, Mirror",
+      "type": "miscellaneous",
+      "key": "p704-c1-y33139",
+      "page": 704,
+      "start": [
+        704,
+        0,
+        331.39
+      ],
+      "distinct": true,
+      "stop": [
+        704,
+        0,
+        502.75
+      ],
+      "endPage": 704
+    },
+    {
       "name": "Mask, Monster",
       "type": "miscellaneous",
       "key": "p704-c1-y50275",
@@ -13501,6 +16322,24 @@
         536.86
       ],
       "endPage": 704
+    },
+    {
+      "name": "Mask of Silence II",
+      "type": "miscellaneous",
+      "key": "p705-c1-y23006",
+      "page": 705,
+      "start": [
+        705,
+        0,
+        230.06
+      ],
+      "distinct": true,
+      "stop": [
+        705,
+        0,
+        516.38
+      ],
+      "endPage": 705
     },
     {
       "name": "Mask of Smiling",
@@ -13611,6 +16450,24 @@
       "endPage": 707
     },
     {
+      "name": "Mask of Winds",
+      "type": "miscellaneous",
+      "key": "p707-c1-y48570",
+      "page": 707,
+      "start": [
+        707,
+        0,
+        485.7
+      ],
+      "distinct": true,
+      "stop": [
+        707,
+        1,
+        143.46
+      ],
+      "endPage": 707
+    },
+    {
       "name": "Mask of the Wraith",
       "type": "miscellaneous",
       "key": "p708-c2-y12880",
@@ -13627,6 +16484,25 @@
         273.72
       ],
       "endPage": 708
+    },
+    {
+      "name": "Masthead of Durability",
+      "type": "miscellaneous",
+      "key": "p709-c1-y51169",
+      "page": 709,
+      "start": [
+        709,
+        0,
+        511.69
+      ],
+      "distinct": true,
+      "stop": [
+        709,
+        1,
+        146.41
+      ],
+      "endPage": 709,
+      "scanDigits": true
     },
     {
       "name": "Match, Magical",
@@ -14187,6 +17063,25 @@
       "endPage": 728
     },
     {
+      "name": "Mirror of Lakes",
+      "type": "miscellaneous",
+      "key": "p729-c1-y11939",
+      "page": 729,
+      "start": [
+        729,
+        0,
+        119.39
+      ],
+      "distinct": true,
+      "stop": [
+        729,
+        0,
+        405.47
+      ],
+      "endPage": 729,
+      "scanDigits": true
+    },
+    {
       "name": "Mirror of Life Saving",
       "type": "miscellaneous",
       "key": "p729-c1-y40547",
@@ -14201,6 +17096,24 @@
         729,
         1,
         38.75
+      ],
+      "endPage": 729
+    },
+    {
+      "name": "Mirror of Life Trapping",
+      "type": "miscellaneous",
+      "key": "p729-c2-y3875",
+      "page": 729,
+      "start": [
+        729,
+        1,
+        38.75
+      ],
+      "distinct": true,
+      "stop": [
+        729,
+        1,
+        474.11
       ],
       "endPage": 729
     },
@@ -14565,6 +17478,25 @@
       "endPage": 742
     },
     {
+      "name": "Moto Moto Rod of Strength",
+      "type": "rods",
+      "key": "p742-c1-y55561",
+      "page": 742,
+      "start": [
+        742,
+        0,
+        555.61
+      ],
+      "distinct": true,
+      "stop": [
+        742,
+        1,
+        121.25
+      ],
+      "endPage": 742,
+      "scanDigits": true
+    },
+    {
       "name": "Mug, Leomund's",
       "type": "miscellaneous",
       "key": "p742-c2-y39557",
@@ -14581,6 +17513,43 @@
         577.97
       ],
       "endPage": 742
+    },
+    {
+      "name": "Mug of Warming",
+      "type": "miscellaneous",
+      "key": "p743-c1-y11839",
+      "page": 743,
+      "start": [
+        743,
+        0,
+        118.39
+      ],
+      "distinct": true,
+      "stop": [
+        743,
+        0,
+        206.85
+      ],
+      "endPage": 743,
+      "scanDigits": true
+    },
+    {
+      "name": "Music Box",
+      "type": "miscellaneous",
+      "key": "p743-c1-y20685",
+      "page": 743,
+      "start": [
+        743,
+        0,
+        206.85
+      ],
+      "distinct": true,
+      "stop": [
+        743,
+        0,
+        331.91
+      ],
+      "endPage": 743
     },
     {
       "name": "Muzzle of Mauling",
@@ -14745,6 +17714,25 @@
       "endPage": 746
     },
     {
+      "name": "Necklace of Bad Taste",
+      "type": "miscellaneous",
+      "key": "p748-c1-y28094",
+      "page": 748,
+      "start": [
+        748,
+        0,
+        280.94
+      ],
+      "distinct": true,
+      "stop": [
+        748,
+        1,
+        109.82
+      ],
+      "endPage": 748,
+      "scanDigits": true
+    },
+    {
       "name": "Necklace, Elegance",
       "type": "miscellaneous",
       "key": "p749-c1-y32699",
@@ -14853,6 +17841,24 @@
       "endPage": 750
     },
     {
+      "name": "Necklace of Night Seeing",
+      "type": "miscellaneous",
+      "key": "p751-c1-y7334",
+      "page": 751,
+      "start": [
+        751,
+        0,
+        73.34
+      ],
+      "distinct": true,
+      "stop": [
+        751,
+        0,
+        187.58
+      ],
+      "endPage": 751
+    },
+    {
       "name": "Noj's Necklace of Not-so-Smart Missiles",
       "type": "miscellaneous",
       "key": "p751-c1-y18758",
@@ -14921,6 +17927,24 @@
         752,
         0,
         362.75
+      ],
+      "endPage": 752
+    },
+    {
+      "name": "Necklace of Strangulation",
+      "type": "miscellaneous",
+      "key": "p752-c1-y48827",
+      "page": 752,
+      "start": [
+        752,
+        0,
+        488.27
+      ],
+      "distinct": true,
+      "stop": [
+        752,
+        1,
+        42.86
       ],
       "endPage": 752
     },
@@ -15159,6 +18183,25 @@
       "endPage": 756
     },
     {
+      "name": "Net of Landing",
+      "type": "miscellaneous",
+      "key": "p757-c1-y8699",
+      "page": 757,
+      "start": [
+        757,
+        0,
+        86.99
+      ],
+      "distinct": true,
+      "stop": [
+        757,
+        0,
+        258.14
+      ],
+      "endPage": 757,
+      "scanDigits": true
+    },
+    {
       "name": "Loyal Net of Restraint",
       "type": "miscellaneous",
       "key": "p757-c1-y25814",
@@ -15303,6 +18346,25 @@
       "endPage": 763
     },
     {
+      "name": "Oil of Acid Resistance",
+      "type": "miscellaneous",
+      "key": "p763-c1-y54518",
+      "page": 763,
+      "start": [
+        763,
+        0,
+        545.18
+      ],
+      "distinct": true,
+      "stop": [
+        763,
+        1,
+        191.63
+      ],
+      "endPage": 763,
+      "scanDigits": true
+    },
+    {
       "name": "Oil, African Ju Ju",
       "type": "miscellaneous",
       "key": "p763-c2-y19163",
@@ -15337,6 +18399,25 @@
         408.14
       ],
       "endPage": 763
+    },
+    {
+      "name": "Oil, Animation",
+      "type": "miscellaneous",
+      "key": "p764-c1-y10098",
+      "page": 764,
+      "start": [
+        764,
+        0,
+        100.98
+      ],
+      "distinct": true,
+      "stop": [
+        764,
+        0,
+        249.54
+      ],
+      "endPage": 764,
+      "scanDigits": true
     },
     {
       "name": "Oil, Anise",
@@ -15409,6 +18490,25 @@
         580.98
       ],
       "endPage": 764
+    },
+    {
+      "name": "Oil of Armor",
+      "type": "armor",
+      "key": "p764-c1-y58098",
+      "page": 764,
+      "start": [
+        764,
+        0,
+        580.98
+      ],
+      "distinct": true,
+      "stop": [
+        764,
+        1,
+        112.5
+      ],
+      "endPage": 764,
+      "scanDigits": true
     },
     {
       "name": "Oil of Armor II",
@@ -15499,6 +18599,25 @@
         137.9
       ],
       "endPage": 765
+    },
+    {
+      "name": "Oil of Beauty",
+      "type": "miscellaneous",
+      "key": "p765-c1-y13790",
+      "page": 765,
+      "start": [
+        765,
+        0,
+        137.9
+      ],
+      "distinct": true,
+      "stop": [
+        765,
+        0,
+        263.66
+      ],
+      "endPage": 765,
+      "scanDigits": true
     },
     {
       "name": "Oil, Bendover's",
@@ -15625,6 +18744,25 @@
         560.06
       ],
       "endPage": 765
+    },
+    {
+      "name": "Oil, Caloric Shield",
+      "type": "shields",
+      "key": "p766-c1-y4086",
+      "page": 766,
+      "start": [
+        766,
+        0,
+        40.86
+      ],
+      "distinct": true,
+      "stop": [
+        766,
+        0,
+        143.34
+      ],
+      "endPage": 766,
+      "scanDigits": true
     },
     {
       "name": "Oil, Carnation",
@@ -15933,6 +19071,25 @@
       "endPage": 767
     },
     {
+      "name": "Oil of Dexterity",
+      "type": "miscellaneous",
+      "key": "p767-c2-y26911",
+      "page": 767,
+      "start": [
+        767,
+        1,
+        269.11
+      ],
+      "distinct": true,
+      "stop": [
+        767,
+        1,
+        371.42
+      ],
+      "endPage": 767,
+      "scanDigits": true
+    },
+    {
       "name": "Oil, Doas Isay's",
       "type": "miscellaneous",
       "key": "p767-c2-y56575",
@@ -16003,6 +19160,63 @@
         339.91
       ],
       "endPage": 768
+    },
+    {
+      "name": "Oil of the Dryad",
+      "type": "miscellaneous",
+      "key": "p768-c1-y33991",
+      "page": 768,
+      "start": [
+        768,
+        0,
+        339.91
+      ],
+      "distinct": true,
+      "stop": [
+        768,
+        0,
+        442.63
+      ],
+      "endPage": 768,
+      "scanDigits": true
+    },
+    {
+      "name": "Oil of Elasticity",
+      "type": "miscellaneous",
+      "key": "p768-c1-y44263",
+      "page": 768,
+      "start": [
+        768,
+        0,
+        442.63
+      ],
+      "distinct": true,
+      "stop": [
+        768,
+        0,
+        567.82
+      ],
+      "endPage": 768,
+      "scanDigits": true
+    },
+    {
+      "name": "Oil of Elemental Invulnerability",
+      "type": "miscellaneous",
+      "key": "p768-c1-y56782",
+      "page": 768,
+      "start": [
+        768,
+        0,
+        567.82
+      ],
+      "distinct": true,
+      "stop": [
+        768,
+        1,
+        248.14
+      ],
+      "endPage": 768,
+      "scanDigits": true
     },
     {
       "name": "Oil of Enchantment",
@@ -16167,6 +19381,25 @@
       "endPage": 769
     },
     {
+      "name": "Oil of Fiery Burning",
+      "type": "miscellaneous",
+      "key": "p769-c2-y27371",
+      "page": 769,
+      "start": [
+        769,
+        1,
+        273.71
+      ],
+      "distinct": true,
+      "stop": [
+        769,
+        1,
+        490.43
+      ],
+      "endPage": 769,
+      "scanDigits": true
+    },
+    {
       "name": "Oil, Five Finger Grass",
       "type": "miscellaneous",
       "key": "p770-c1-y11349",
@@ -16201,6 +19434,25 @@
         284.61
       ],
       "endPage": 770
+    },
+    {
+      "name": "Oil of Fumbling",
+      "type": "miscellaneous",
+      "key": "p770-c1-y28461",
+      "page": 770,
+      "start": [
+        770,
+        0,
+        284.61
+      ],
+      "distinct": true,
+      "stop": [
+        770,
+        0,
+        421.89
+      ],
+      "endPage": 770,
+      "scanDigits": true
     },
     {
       "name": "Oil, Galangale's",
@@ -16401,6 +19653,63 @@
       "endPage": 771
     },
     {
+      "name": "Oil of Immovability",
+      "type": "miscellaneous",
+      "key": "p771-c1-y56727",
+      "page": 771,
+      "start": [
+        771,
+        0,
+        567.27
+      ],
+      "distinct": true,
+      "stop": [
+        771,
+        1,
+        156.78
+      ],
+      "endPage": 771,
+      "scanDigits": true
+    },
+    {
+      "name": "Oil of Impact",
+      "type": "miscellaneous",
+      "key": "p771-c2-y15678",
+      "page": 771,
+      "start": [
+        771,
+        1,
+        156.78
+      ],
+      "distinct": true,
+      "stop": [
+        771,
+        1,
+        362.07
+      ],
+      "endPage": 771,
+      "scanDigits": true
+    },
+    {
+      "name": "Oil, Invisibility",
+      "type": "miscellaneous",
+      "key": "p771-c2-y36207",
+      "page": 771,
+      "start": [
+        771,
+        1,
+        362.07
+      ],
+      "distinct": true,
+      "stop": [
+        771,
+        1,
+        464.55
+      ],
+      "endPage": 771,
+      "scanDigits": true
+    },
+    {
       "name": "Oil of Invulnerability",
       "type": "miscellaneous",
       "key": "p771-c2-y46455",
@@ -16435,6 +19744,25 @@
         40.48
       ],
       "endPage": 771
+    },
+    {
+      "name": "Jannis's Aroma of Nightmares",
+      "type": "miscellaneous",
+      "key": "p772-c1-y4048",
+      "page": 772,
+      "start": [
+        772,
+        0,
+        40.48
+      ],
+      "distinct": true,
+      "stop": [
+        772,
+        0,
+        223.12
+      ],
+      "endPage": 772,
+      "scanDigits": true
     },
     {
       "name": "Jazper's Oil of Permanent Etherealness",
@@ -16545,6 +19873,24 @@
       "endPage": 772
     },
     {
+      "name": "Oil of Life",
+      "type": "miscellaneous",
+      "key": "p772-c2-y30304",
+      "page": 772,
+      "start": [
+        772,
+        1,
+        303.04
+      ],
+      "distinct": true,
+      "stop": [
+        772,
+        1,
+        382.96
+      ],
+      "endPage": 772
+    },
+    {
       "name": "Oil of Lighting",
       "type": "miscellaneous",
       "key": "p772-c2-y38296",
@@ -16561,6 +19907,25 @@
         485.68
       ],
       "endPage": 772
+    },
+    {
+      "name": "Oil of Lightning Bolts",
+      "type": "miscellaneous",
+      "key": "p772-c2-y48568",
+      "page": 772,
+      "start": [
+        772,
+        1,
+        485.68
+      ],
+      "distinct": true,
+      "stop": [
+        773,
+        0,
+        38.95
+      ],
+      "endPage": 772,
+      "scanDigits": true
     },
     {
       "name": "Lily of the Valley",
@@ -16597,6 +19962,25 @@
         278.26
       ],
       "endPage": 773
+    },
+    {
+      "name": "Oil of Luminescence",
+      "type": "miscellaneous",
+      "key": "p773-c1-y27826",
+      "page": 773,
+      "start": [
+        773,
+        0,
+        278.26
+      ],
+      "distinct": true,
+      "stop": [
+        773,
+        0,
+        415.51
+      ],
+      "endPage": 773,
+      "scanDigits": true
     },
     {
       "name": "Oil, Magnolia",
@@ -16815,6 +20199,25 @@
       "endPage": 775
     },
     {
+      "name": "Oil of Permanent Disenchantment",
+      "type": "miscellaneous",
+      "key": "p775-c1-y39659",
+      "page": 775,
+      "start": [
+        775,
+        0,
+        396.59
+      ],
+      "distinct": true,
+      "stop": [
+        775,
+        0,
+        499.34
+      ],
+      "endPage": 775,
+      "scanDigits": true
+    },
+    {
       "name": "Oil of Petrification",
       "type": "miscellaneous",
       "key": "p775-c1-y49934",
@@ -16959,6 +20362,25 @@
       "endPage": 776
     },
     {
+      "name": "Oil of Rust Proofing",
+      "type": "miscellaneous",
+      "key": "p776-c2-y41575",
+      "page": 776,
+      "start": [
+        776,
+        1,
+        415.75
+      ],
+      "distinct": true,
+      "stop": [
+        776,
+        1,
+        518.47
+      ],
+      "endPage": 776,
+      "scanDigits": true
+    },
+    {
       "name": "Oil, Sandalwood",
       "type": "miscellaneous",
       "key": "p776-c2-y51847",
@@ -17011,6 +20433,44 @@
         307.25
       ],
       "endPage": 777
+    },
+    {
+      "name": "Oil of Scrying",
+      "type": "miscellaneous",
+      "key": "p777-c1-y30725",
+      "page": 777,
+      "start": [
+        777,
+        0,
+        307.25
+      ],
+      "distinct": true,
+      "stop": [
+        777,
+        0,
+        421.27
+      ],
+      "endPage": 777,
+      "scanDigits": true
+    },
+    {
+      "name": "Oil of Slipperiness",
+      "type": "miscellaneous",
+      "key": "p777-c2-y13522",
+      "page": 777,
+      "start": [
+        777,
+        1,
+        135.22
+      ],
+      "distinct": true,
+      "stop": [
+        777,
+        1,
+        386.5
+      ],
+      "endPage": 777,
+      "scanDigits": true
     },
     {
       "name": "Oil, Snake",
@@ -17137,6 +20597,25 @@
         107.29
       ],
       "endPage": 778
+    },
+    {
+      "name": "Oil of Timelessness",
+      "type": "miscellaneous",
+      "key": "p778-c2-y10729",
+      "page": 778,
+      "start": [
+        778,
+        1,
+        107.29
+      ],
+      "distinct": true,
+      "stop": [
+        778,
+        1,
+        255.85
+      ],
+      "endPage": 778,
+      "scanDigits": true
     },
     {
       "name": "Oil, Verbena",
@@ -17373,6 +20852,25 @@
       "endPage": 780
     },
     {
+      "name": "Ointment of Flying",
+      "type": "miscellaneous",
+      "key": "p780-c2-y35194",
+      "page": 780,
+      "start": [
+        780,
+        1,
+        351.94
+      ],
+      "distinct": true,
+      "stop": [
+        780,
+        1,
+        443.14
+      ],
+      "endPage": 780,
+      "scanDigits": true
+    },
+    {
       "name": "Ointment of Healing",
       "type": "miscellaneous",
       "key": "p780-c2-y44314",
@@ -17513,6 +21011,24 @@
         782,
         0,
         397.73
+      ],
+      "endPage": 782
+    },
+    {
+      "name": "Omelet of the Planes",
+      "type": "miscellaneous",
+      "key": "p782-c1-y39773",
+      "page": 782,
+      "start": [
+        782,
+        0,
+        397.73
+      ],
+      "distinct": true,
+      "stop": [
+        782,
+        1,
+        53.57
       ],
       "endPage": 782
     },
@@ -17769,6 +21285,24 @@
       "endPage": 805
     },
     {
+      "name": "Pearl of Entrancement",
+      "type": "miscellaneous",
+      "key": "p805-c1-y27055",
+      "page": 805,
+      "start": [
+        805,
+        0,
+        270.55
+      ],
+      "distinct": true,
+      "stop": [
+        805,
+        0,
+        464.23
+      ],
+      "endPage": 805
+    },
+    {
       "name": "Pearl of Flying",
       "type": "miscellaneous",
       "key": "p805-c1-y46423",
@@ -17841,6 +21375,25 @@
       "endPage": 807
     },
     {
+      "name": "Pearl, Red",
+      "type": "miscellaneous",
+      "key": "p807-c1-y41939",
+      "page": 807,
+      "start": [
+        807,
+        0,
+        419.39
+      ],
+      "distinct": true,
+      "stop": [
+        807,
+        0,
+        499.05
+      ],
+      "endPage": 807,
+      "scanDigits": true
+    },
+    {
       "name": "Pearl of the Rising Tide",
       "type": "miscellaneous",
       "key": "p807-c1-y49905",
@@ -17857,6 +21410,25 @@
         43.07
       ],
       "endPage": 807
+    },
+    {
+      "name": "Pearl, Serpent Spirit",
+      "type": "miscellaneous",
+      "key": "p807-c2-y4307",
+      "page": 807,
+      "start": [
+        807,
+        1,
+        43.07
+      ],
+      "distinct": true,
+      "stop": [
+        807,
+        1,
+        111.23
+      ],
+      "endPage": 807,
+      "scanDigits": true
     },
     {
       "name": "Pearl of the Sirines",
@@ -17911,6 +21483,25 @@
         550.17
       ],
       "endPage": 809
+    },
+    {
+      "name": "Pen of Swift Writing",
+      "type": "miscellaneous",
+      "key": "p809-c2-y48426",
+      "page": 809,
+      "start": [
+        809,
+        1,
+        484.26
+      ],
+      "distinct": true,
+      "stop": [
+        810,
+        0,
+        40.18
+      ],
+      "endPage": 810,
+      "scanDigits": true
     },
     {
       "name": "Bell of Alarm",
@@ -18057,6 +21648,24 @@
       "endPage": 816
     },
     {
+      "name": "Percussion Instrument of Warning",
+      "type": "miscellaneous",
+      "key": "p816-c1-y57906",
+      "page": 816,
+      "start": [
+        816,
+        0,
+        579.06
+      ],
+      "distinct": true,
+      "stop": [
+        816,
+        1,
+        168.42
+      ],
+      "endPage": 816
+    },
+    {
       "name": "Alexander's Chime of Opening",
       "type": "miscellaneous",
       "key": "p816-c2-y32802",
@@ -18129,6 +21738,25 @@
       "endPage": 818
     },
     {
+      "name": "Cymbal of Crashing",
+      "type": "miscellaneous",
+      "key": "p818-c2-y4046",
+      "page": 818,
+      "start": [
+        818,
+        1,
+        40.46
+      ],
+      "distinct": true,
+      "stop": [
+        818,
+        1,
+        394.39
+      ],
+      "endPage": 818,
+      "scanDigits": true
+    },
+    {
       "name": "Percussion Instrument of Symbols",
       "type": "miscellaneous",
       "key": "p818-c2-y39439",
@@ -18183,6 +21811,25 @@
       "endPage": 819
     },
     {
+      "name": "Percussion Instrument of Menace",
+      "type": "miscellaneous",
+      "key": "p819-c1-y44198",
+      "page": 819,
+      "start": [
+        819,
+        0,
+        441.98
+      ],
+      "distinct": true,
+      "stop": [
+        819,
+        1,
+        213.65
+      ],
+      "endPage": 819,
+      "scanDigits": true
+    },
+    {
       "name": "Percussion Instrument, Native",
       "type": "miscellaneous",
       "key": "p819-c2-y21365",
@@ -18217,6 +21864,25 @@
         224.25
       ],
       "endPage": 820
+    },
+    {
+      "name": "Percussion Instrument, Snare",
+      "type": "miscellaneous",
+      "key": "p820-c1-y22425",
+      "page": 820,
+      "start": [
+        820,
+        0,
+        224.25
+      ],
+      "distinct": true,
+      "stop": [
+        820,
+        0,
+        372.57
+      ],
+      "endPage": 820,
+      "scanDigits": true
     },
     {
       "name": "Percussion Instrument, Chain",
@@ -18273,6 +21939,43 @@
       "endPage": 822
     },
     {
+      "name": "Percussion Instrument of Stunning",
+      "type": "miscellaneous",
+      "key": "p822-c1-y29319",
+      "page": 822,
+      "start": [
+        822,
+        0,
+        293.19
+      ],
+      "distinct": true,
+      "stop": [
+        822,
+        0,
+        452.79
+      ],
+      "endPage": 822
+    },
+    {
+      "name": "Percussion Instrument of Summoning",
+      "type": "miscellaneous",
+      "key": "p822-c1-y45279",
+      "page": 822,
+      "start": [
+        822,
+        0,
+        452.79
+      ],
+      "distinct": true,
+      "stop": [
+        822,
+        0,
+        578.55
+      ],
+      "endPage": 822,
+      "scanDigits": true
+    },
+    {
       "name": "Percussion Instrument of the Whirlwind",
       "type": "miscellaneous",
       "key": "p822-c1-y57855",
@@ -18325,6 +22028,80 @@
         167.71
       ],
       "endPage": 823
+    },
+    {
+      "name": "Aroma of Dreams",
+      "type": "miscellaneous",
+      "key": "p823-c2-y36139",
+      "page": 823,
+      "start": [
+        823,
+        1,
+        361.39
+      ],
+      "distinct": true,
+      "stop": [
+        823,
+        1,
+        544.27
+      ],
+      "endPage": 823
+    },
+    {
+      "name": "Perfume, Elyas",
+      "type": "miscellaneous",
+      "key": "p824-c1-y22355",
+      "page": 824,
+      "start": [
+        824,
+        0,
+        223.55
+      ],
+      "distinct": true,
+      "stop": [
+        824,
+        0,
+        577.55
+      ],
+      "endPage": 824,
+      "scanDigits": true
+    },
+    {
+      "name": "Murdock's Insect Ward",
+      "type": "miscellaneous",
+      "key": "p825-c1-y4178",
+      "page": 825,
+      "start": [
+        825,
+        0,
+        41.78
+      ],
+      "distinct": true,
+      "stop": [
+        825,
+        0,
+        212.66
+      ],
+      "endPage": 825,
+      "scanDigits": true
+    },
+    {
+      "name": "Perfume, Starella's Aphrodisiac",
+      "type": "miscellaneous",
+      "key": "p825-c1-y21266",
+      "page": 825,
+      "start": [
+        825,
+        0,
+        212.66
+      ],
+      "distinct": true,
+      "stop": [
+        825,
+        0,
+        540.89
+      ],
+      "endPage": 825
     },
     {
       "name": "Periapt of Foul Rotting",
@@ -18415,6 +22192,81 @@
         360.87
       ],
       "endPage": 828
+    },
+    {
+      "name": "Durimal's Philters",
+      "type": "miscellaneous",
+      "key": "p828-c1-y54327",
+      "page": 828,
+      "start": [
+        828,
+        0,
+        543.27
+      ],
+      "distinct": true,
+      "stop": [
+        828,
+        1,
+        429.27
+      ],
+      "endPage": 828
+    },
+    {
+      "name": "Philter of Glibness",
+      "type": "miscellaneous",
+      "key": "p828-c2-y42927",
+      "page": 828,
+      "start": [
+        828,
+        1,
+        429.27
+      ],
+      "distinct": true,
+      "stop": [
+        828,
+        1,
+        577.59
+      ],
+      "endPage": 828,
+      "scanDigits": true
+    },
+    {
+      "name": "Philter of Persuasiveness",
+      "type": "miscellaneous",
+      "key": "p829-c1-y12350",
+      "page": 829,
+      "start": [
+        829,
+        0,
+        123.5
+      ],
+      "distinct": true,
+      "stop": [
+        829,
+        0,
+        237.74
+      ],
+      "endPage": 829,
+      "scanDigits": true
+    },
+    {
+      "name": "Philter of Stammering and Stuttering",
+      "type": "miscellaneous",
+      "key": "p830-c2-y4087",
+      "page": 830,
+      "start": [
+        830,
+        1,
+        40.87
+      ],
+      "distinct": true,
+      "stop": [
+        830,
+        1,
+        219.76
+      ],
+      "endPage": 830,
+      "scanDigits": true
     },
     {
       "name": "Phylactery of Faithfulness",

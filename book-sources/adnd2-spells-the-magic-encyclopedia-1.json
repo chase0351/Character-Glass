@@ -1,0 +1,72 @@
+{
+  "bookId": "adnd2-spells-the-magic-encyclopedia-1",
+  "entries": {
+    "published-spell:adnd2-spells-the-magic-encyclopedia-1:wizard-7-prismalsreversal": {
+      "sections": [
+        {
+          "page": 13,
+          "text": "Level: 7\nRange: Touch\nComponents: V, S\nDuration: Permanent\nCasting Time: 5 Rounds\nArea of Effect: One portal\nSaving Throw: None",
+          "title": "Prismal's Reversal (Alteration)"
+        },
+        {
+          "page": 13,
+          "text": "This enchantment reverses the relative velocity of an object, whether animate or inanimate, passing through the area of effect. The spell only can be cast upon an area bounded on four sides by solid barriers, such as a window or a door. People running or objects flying through the spell's area are forced to spend more time passing through, while people who walk slowly actually move through very quickly.\n\nThis spell is very rare, and as of yet, Prismal is the only one known to use it. He has refused all offers to sell the spell, since knowing how the spell works makes it easier to destroy. A dispel magic has a 1% chance of negating Prismal's reversal, plus 1% per level of the caster.\n\nPrismal created this spell as a theft deterrent. Since thieves are apt to run from an establishment, this spell makes the running thief extremely easy to catch. The chart below shows the time required to pass through the spell's effect relative to movement rates."
+        },
+        {
+          "page": 13,
+          "table": {
+            "headers": [
+              "Speed",
+              "Time"
+            ],
+            "rows": [
+              [
+                "3",
+                "1/16 Round"
+              ],
+              [
+                "6",
+                "1/8 Round"
+              ],
+              [
+                "9",
+                "1/4 Round"
+              ],
+              [
+                "12",
+                "1/2 Round"
+              ],
+              [
+                "15",
+                "1 Round"
+              ],
+              [
+                "18",
+                "2 Rounds"
+              ],
+              [
+                "21",
+                "4 Rounds"
+              ],
+              [
+                "24",
+                "8 Rounds"
+              ],
+              [
+                "27",
+                "16 Rounds"
+              ],
+              [
+                "30",
+                "32 Rounds"
+              ]
+            ]
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume One",
+      "edition": "2e",
+      "printing": "1992"
+    }
+  }
+}

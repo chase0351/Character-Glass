@@ -1,0 +1,1124 @@
+{
+ "adnd2-spells-priest-compendium-1": {
+  "filename": "2nd Edition (AD&D)/Accessories/Priest Spell Compendium Volume 1.pdf",
+  "book": "Priest’s Spell Compendium, Volume One",
+  "edition": "2e",
+  "printing": "1999",
+  "offset": 1,
+  "items": [
+   {
+    "key": "priest-5-a-day-in-the-life-halfling",
+    "name": "A Day in the Life — Halfling",
+    "type": "Priest",
+    "level": 5,
+    "page": 10,
+    "endPage": 10,
+    "proofreadSections": [
+     {
+      "page": 10,
+      "text": "A Day in the Life — Halfling\n(Alteration, Abjuration)"
+     },
+     {
+      "page": 10,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Law, Combat"
+        ],
+        [
+         "Level:",
+         "5"
+        ],
+        [
+         "Range:",
+         "Touch"
+        ],
+        [
+         "Components:",
+         "V, S, M"
+        ],
+        [
+         "Casting Time:",
+         "8"
+        ],
+        [
+         "Duration:",
+         "1 day"
+        ],
+        [
+         "Area of Effect:",
+         "Creature touched"
+        ],
+        [
+         "Saving Throw:",
+         "Neg."
+        ]
+       ]
+      }
+     },
+     {
+      "page": 10,
+      "text": "This spell transforms a living, sentient, intelligent creature touched by the caster (successful attack roll required) into a normal halfling with no character class abilities (see the MONSTROUS MANUAL tome) provided the creature fails a saving throw vs. spell. The creature transformed retains its alignment, its memory and mental capacity, its normal saving throws, and its hit points. It does not gain the saving throw bonuses that halflings normally possess; the spell gives halfling form and THAC0. Items carried or worn are not changed with the creature, which may now be awash in ill-fitting armor or holding a weapon too big to wield effectively. Magical items usable only by character classes other than fighters no longer function for the creature. The casting of spells by a creature transformed by a day in the life is not possible, although they are not forgotten and can be cast when the creature once again assumes its normal form; similarly, the use of psionic capabilities granted by the psionicist class is not possible. The spell does not require a system shock roll for the creature when it is transformed or when it assumes its normal form, at the spell’s expiration.\n\nThe material components are the priest’s holy symbol and a hair from a halfling’s foot.\n\nNotes: Granted by the halfling deity Yondalla."
+     }
+    ]
+   },
+   {
+    "key": "priest-3-abbathor-s-greed-dwarf",
+    "name": "Abbathor’s Greed — Dwarf",
+    "type": "Priest",
+    "level": 3,
+    "page": 10,
+    "endPage": 10,
+    "proofreadSections": [
+     {
+      "page": 10,
+      "text": "Abbathor’s Greed — Dwarf\n(Divination)"
+     },
+     {
+      "page": 10,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Divination"
+        ],
+        [
+         "Level:",
+         "3"
+        ],
+        [
+         "Range:",
+         "0"
+        ],
+        [
+         "Components:",
+         "V, S"
+        ],
+        [
+         "Casting Time:",
+         "6"
+        ],
+        [
+         "Duration:",
+         "Instantaneous"
+        ],
+        [
+         "Area of Effect:",
+         "10-ft.-path, 10 ft./level"
+        ],
+        [
+         "Saving Throw:",
+         "None"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 10,
+      "text": "The priest who casts this spell can determine the single most valuable item within the spell’s area of effect. This information gained involves the item’s monetary value only. Magical items are revealed to be only as valuable as the materials from which they are made. This aside, the caster learns the item’s exact value (in terms of gold pieces).\n\nFor every 1,000 gp value of the item, there is a 1% cumulative chance that Abbathor himself takes notice of the item and desires it for himself. If this occurs, there is an equal chance that Abbathor sends an avatar to retrieve the object. The total chance won’t exceed 95%.\n\nThe avatar’s sole purpose is to retrieve the desired item and return with it to the Gray Wastes. Under no circumstances does the avatar of Abbathor become involved in the affairs of the priest. Any attempt to prevent the avatar from carrying out its duty is dealt with accordingly.\n\nNotes: Granted by the evil dwarven deity Abbathor."
+     }
+    ]
+   },
+   {
+    "key": "priest-3-ability-alteration",
+    "name": "Ability Alteration",
+    "type": "Priest",
+    "level": 3,
+    "page": 11,
+    "endPage": 11,
+    "proofreadSections": [
+     {
+      "page": 11,
+      "text": "Ability Alteration\n(Alteration)"
+     },
+     {
+      "page": 11,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Creation"
+        ],
+        [
+         "Level:",
+         "3"
+        ],
+        [
+         "Range:",
+         "0"
+        ],
+        [
+         "Components:",
+         "V"
+        ],
+        [
+         "Casting Time:",
+         "6"
+        ],
+        [
+         "Duration:",
+         "1 turn + 5 rds./level"
+        ],
+        [
+         "Area of Effect:",
+         "The caster"
+        ],
+        [
+         "Saving Throw:",
+         "None"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 11,
+      "text": "By means of this spell, the priest can enhance one or more of his physical abilities by temporarily suppressing another physical ability. The priest can expend ability points from one physical ability to gain ability points in another. The ratio is 2 points expended to 1 gained. No ability score can be reduced below 8 by this spell, nor can racial maximums or minimums be exceeded. Exceptional strength is possible, but costs 2 points spent per 10% gain. Example: A priest with Strength 17 and Dexterity 16 could expend up to 8 points of Dexterity to increment Strength to 18/30 (17 to 18 to 18/10 to 18/20 to 18/30). When the spell expires, the original ability score is restored.\n\nNotes: Granted by Wee Jas, intermediate power of magic and death, of the WORLD OF GREYHAWK setting."
+     }
+    ]
+   },
+   {
+    "key": "priest-4-abjure",
+    "name": "Abjure",
+    "type": "Priest",
+    "level": 4,
+    "page": 11,
+    "endPage": 11,
+    "proofreadSections": [
+     {
+      "page": 11,
+      "text": "Abjure\n(Abjuration)"
+     },
+     {
+      "page": 11,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Guardian, Summoning"
+        ],
+        [
+         "Level:",
+         "4"
+        ],
+        [
+         "Range:",
+         "10 ft."
+        ],
+        [
+         "Components:",
+         "V, S, M"
+        ],
+        [
+         "Casting Time:",
+         "1 rd."
+        ],
+        [
+         "Duration:",
+         "Special"
+        ],
+        [
+         "Area of Effect:",
+         "1 creature"
+        ],
+        [
+         "Saving Throw:",
+         "Special"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 11,
+      "text": "This spell can send an extraplanar creature back to its own plane of existence. The spell fails against entities of demigod status or greater, but their servants or minions can be abjured. If the creature has a specific (proper) name, then that must be known and used. Any magic resistance of the subject must be overcome, or the spell fails. The priest has a 50% chance of success (a roll of 11 or better on 1d20).\n\nThe roll is adjusted by the difference in level or Hit Dice between the caster and the creature being abjured: the number needed is decreased if the priest has more Hit Dice and increased if the creature has more Hit Dice. If the spell is successful, the creature is instantly hurled back to its own plane.\n\nThe affected creature must survive a system shock check. If the creature does not have a Constitution score, the required roll is 70%, plus 2% per Hit Die or level. The caster has no control over where in the creature’s plane the abjured creature arrives. If the attempt fails, the priest must gain another level before another attempt can be made on that particular creature.\n\nThe spell requires the priest’s holy symbol, holy water, and some material inimical to the creature.\n\nNotes: Common spell for clerics (PHB)."
+     }
+    ]
+   },
+   {
+    "key": "priest-5-abeyance",
+    "name": "Abeyance",
+    "type": "Priest",
+    "level": 5,
+    "page": 10,
+    "endPage": 11,
+    "proofreadSections": [
+     {
+      "page": 10,
+      "text": "Abeyance\n(Alteration)"
+     },
+     {
+      "page": 10,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "All"
+        ],
+        [
+         "Level:",
+         "5"
+        ],
+        [
+         "Range:",
+         "Touch"
+        ],
+        [
+         "Components:",
+         "V, S"
+        ],
+        [
+         "Casting Time:",
+         "8"
+        ],
+        [
+         "Duration:",
+         "Special"
+        ],
+        [
+         "Area of Effect:",
+         "1 focal stone or 1 magical item"
+        ],
+        [
+         "Saving Throw:",
+         "None"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 10,
+      "text": "This spell can be cast in one of two forms. In the most commonly used form, this magic freezes another spell that has earlier been cast into a focal stone, delaying its execution indefinitely. The frozen dweomer may not take effect for years, until released by a dweomerflow, wondrous web, or holy vesting spell; by the shattering of the focal stone; or by certain other spells that can extract magics from within such a magical prison. (Dispel magic is not one of these) The abeyance is broken by any such contact, freeing the spell to take instant effect, but if the contact is with a dweomerflow, wondrous web, or holy vesting spell, the abeyance fades but the stored magic is not released, being conveyed instead to another magical receptacle.\n\nThe second way that abeyance can be used affects only magical items (not artifacts). If the caster of the abeyance manages to directly touch a magical item with his or her bare flesh as this spell is cast, the next time the magical item is activated,"
+     },
+     {
+      "page": 11,
+      "text": "its effect is delayed from taking effect for 1 round, and the abeyance dissipates thereafter.\n\nNotes: Very rare spell from the FORGOTTEN REALMS setting."
+     }
+    ]
+   }
+  ]
+ },
+ "adnd2-spells-priest-compendium-2": {
+  "filename": "2nd Edition (AD&D)/Accessories/Priest Spell Compendium Volume 2.pdf",
+  "book": "Priest’s Spell Compendium, Volume Two",
+  "edition": "2e",
+  "printing": "1999",
+  "offset": -287,
+  "items": [
+   {
+    "key": "priest-6-garments-of-elvenkind-elf",
+    "name": "Garments of Elvenkind — Elf",
+    "type": "Priest",
+    "level": 6,
+    "page": 297,
+    "endPage": 297,
+    "proofreadSections": [
+     {
+      "page": 297,
+      "text": "Garments of Elvenkind — Elf\n(Enchantment/Charm)"
+     },
+     {
+      "page": 297,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "All"
+        ],
+        [
+         "Level:",
+         "6"
+        ],
+        [
+         "Range:",
+         "Touch"
+        ],
+        [
+         "Components:",
+         "V, S, M"
+        ],
+        [
+         "Casting Time:",
+         "3 rds."
+        ],
+        [
+         "Duration:",
+         "1 turn/level"
+        ],
+        [
+         "Area of Effect:",
+         "Special"
+        ],
+        [
+         "Saving Throw:",
+         "None"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 297,
+      "text": "This spell enables the caster temporarily to enchant a cloak, a pair of boots, and a pair of bracers so that they function as certain magical items. The cloak functions as a cloak of elvenkind for the duration of the spell. Similarly the boots act as boots of elvenkind and the bracers act as bracers of archery for the duration.\n\nOnce enchanted, these items can be used by anyone; however, all three must be used by the same creature. If the items are distributed among several individuals, the magic fails and is wasted. A successful dispel magic ends the spell.\n\nThe material components for this spell are the caster’s holy symbol, three drops from a potion of invisibility (for the cloak), three small objects (a stone, a twig, a coin, and so on) that once carried a silence dweomer (for the boots), and three arrows bearing any form of magical enchantment (including an enchantment as simple as a faith arrow or Nystul’s magic aura). With the exception of the holy symbol, these components are expended in the casting.\n\nNotes: Granted by elven deities."
+     }
+    ]
+   },
+   {
+    "key": "priest-5-gaseous-form",
+    "name": "Gaseous Form",
+    "type": "Priest",
+    "level": 5,
+    "page": 297,
+    "endPage": 297,
+    "proofreadSections": [
+     {
+      "page": 297,
+      "text": "Gaseous Form\n(Alteration, Necromancy)"
+     },
+     {
+      "page": 297,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Necromantic, Elemental Air"
+        ],
+        [
+         "Level:",
+         "5"
+        ],
+        [
+         "Range:",
+         "0"
+        ],
+        [
+         "Components:",
+         "S, M"
+        ],
+        [
+         "Casting Time:",
+         "8"
+        ],
+        [
+         "Duration:",
+         "1 turn/level"
+        ],
+        [
+         "Area of Effect:",
+         "The caster"
+        ],
+        [
+         "Saving Throw:",
+         "None"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 297,
+      "text": "This spell enables the caster to assume gaseous form, as the potion of the same name. In this state, the caster’s body and anything carried or worn becomes a cloud of elemental vapor and essentially invisible. While in this form, the caster can escape from almost any confinement. Any small crack or hole that allows air to penetrate allows passage in gaseous form.\n\nNo form of attack or spell casting is possible while in a gaseous state, but the priest can fly near the ground at a movement rate equal to his Intelligence (Maneuverability Class B). A gust of wind spell or even normal strong air currents blow the caster at air speed in the direction of the gust.\n\nIn this form, the caster is all but immune to attack. Magical fire or lightning inflict normal damage, and a whirlwind inflicts double damage. The caster can return to his original form at will, but this ends the spell immediately. Otherwise, normal form is regained upon the expiration of the spell duration.\n\nThe material component is a pinch of vampire dust or a vial of air from the Elemental Plane of Air.\n\nNotes: Granted by the god Velsharoon the Lich Lord of the FORGOTTEN REALMS setting."
+     }
+    ]
+   },
+   {
+    "key": "priest-4-gauntlet-of-winds",
+    "name": "Gauntlet of Winds",
+    "type": "Priest",
+    "level": 4,
+    "page": 298,
+    "endPage": 298,
+    "proofreadSections": [
+     {
+      "page": 298,
+      "text": "Gauntlet of Winds\n(Alteration, Invocation/Evocation)"
+     },
+     {
+      "page": 298,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Elemental Air, Weather"
+        ],
+        [
+         "Level:",
+         "4"
+        ],
+        [
+         "Range:",
+         "Touch"
+        ],
+        [
+         "Components:",
+         "V, S, M"
+        ],
+        [
+         "Casting Time:",
+         "7"
+        ],
+        [
+         "Duration:",
+         "1 rd./level"
+        ],
+        [
+         "Area of Effect:",
+         "1 gauntlet"
+        ],
+        [
+         "Saving Throw:",
+         "None"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 298,
+      "text": "This spell enchants a gauntlet (the Shaundakun priest’s holy symbol) into a magical gauntlet of winds. The caster can use the gauntlet to create one of the following spell effects per round: feather fall (as the 1st-level wizard spell), gust of wind (as the 3rd-level wizard spell), wind wall (as the 3rd-level wizard spell), or calm winds (as the 4th-level priest spell). Each effect lasts one round. Each effect can be renewed or repeated the following round, or a different effect can be selected. If during any round the caster’s concentration is interrupted, the spell lapses.\n\nThe material component is the priest’s holy symbol, which is not consumed in the casting.\n\nNotes: Granted by the lesser god Shaundakul of the FORGOTTEN REALMS setting."
+     }
+    ]
+   },
+   {
+    "key": "priest-4-genius",
+    "name": "Genius",
+    "type": "Priest",
+    "level": 4,
+    "page": 299,
+    "endPage": 299,
+    "proofreadSections": [
+     {
+      "page": 299,
+      "text": "Genius\n(Divination)"
+     },
+     {
+      "page": 299,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Thought"
+        ],
+        [
+         "Level:",
+         "4"
+        ],
+        [
+         "Range:",
+         "0"
+        ],
+        [
+         "Components:",
+         "V, S, M"
+        ],
+        [
+         "Casting Time:",
+         "5"
+        ],
+        [
+         "Duration:",
+         "Instantaneous"
+        ],
+        [
+         "Area of Effect:",
+         "Caster"
+        ],
+        [
+         "Saving Throw:",
+         "None"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 299,
+      "text": "This spell is similar to the 2nd-level idea spell, except that the priest’s player can ask the DM one question about any event occurring at the moment. The question must be somehow related to evaluation of the current situation, such as “What are these monsters?” Speculation about the future such as “What’s on the other side of the door?” will fail. This spell can be cast only once in any 12-hour period. Subsequent attempts to cast the spell result in no answer.\n\nUsually, the answer is a single word or a short phrase of no more than five words. The answer is relevant and correct, although not necessarily complete, and should not be unbalancing to the situation. The answer might be cryptic or in the form of a riddle or rhyme, depending on the DM’s assessment of the situation.\n\nThe material component is a gem of at least 50 gp value.\n\nNotes: Common for priests with major access to the sphere of Thought (ToM)."
+     }
+    ]
+   },
+   {
+    "key": "priest-5-geyser",
+    "name": "Geyser",
+    "type": "Priest",
+    "level": 5,
+    "page": 299,
+    "endPage": 299,
+    "proofreadSections": [
+     {
+      "page": 299,
+      "text": "Geyser\n(Alteration)"
+     },
+     {
+      "page": 299,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Elemental Water"
+        ],
+        [
+         "Level:",
+         "5"
+        ],
+        [
+         "Range:",
+         "120 yds."
+        ],
+        [
+         "Components:",
+         "V, S, M"
+        ],
+        [
+         "Casting Time:",
+         "1 turn"
+        ],
+        [
+         "Duration:",
+         "1 rd."
+        ],
+        [
+         "Area of Effect:",
+         "10 × 20 ft. to 45 × 90 ft."
+        ],
+        [
+         "Saving Throw:",
+         "½"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 299,
+      "text": "This spell causes a geyser to erupt from the ground, shooting scalding steam and water high into the air. The geyser shoots up to a height of 20 to 90 feet instantaneously (1d8+1 × 10 feet), and continues to spout for 1 round. The area of effect is a function of the geyser’s height; the scalding water falls in a circular pattern around the point of eruption, with a diameter equal to one-half the geyser’s height. A creature hit by the geyser itself takes 3d12 points of damage from the scalding water, while creatures within the area of spray take 1d12 points of damage (save vs. breath weapon for half). The geyser itself is 1 to 4 feet in diameter when it erupts.\n\nNotes: Very rare for druids. (Updated from DRAGON® Magazine.)"
+     }
+    ]
+   },
+   {
+    "key": "priest-7-gate",
+    "name": "Gate",
+    "type": "Priest",
+    "level": 7,
+    "page": 297,
+    "endPage": 298,
+    "proofreadSections": [
+     {
+      "page": 297,
+      "text": "Gate\n(Conjuration/Summoning)"
+     },
+     {
+      "page": 297,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "All"
+        ],
+        [
+         "Level:",
+         "7"
+        ],
+        [
+         "Range:",
+         "30 yds."
+        ],
+        [
+         "Components:",
+         "V, S"
+        ],
+        [
+         "Casting Time:",
+         "5"
+        ],
+        [
+         "Duration:",
+         "Special"
+        ],
+        [
+         "Area of Effect:",
+         "Special"
+        ],
+        [
+         "Saving Throw:",
+         "None"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 297,
+      "text": "Casting a gate spell has two effects: it causes an interdimensional connection between the plane of existence the priest is in and the plane in which dwells a specific being of great power. The result of this connection is that the sought-after being can step through the gate or portal from its plane to that of the priest. Uttering the spell attracts the attention of the dweller on the other plane. When casting the spell, the priest must name the entity he or she desires to make use of the gate and provide aid.\n\nThere is a 100% chance that something steps through the gate. The actions of the being that comes through depend on many factors, including the alignment of the caster, the nature of those in his or her company, and who or what opposes or"
+     },
+     {
+      "page": 298,
+      "text": "threatens the priest. The DM decides the exact result of the spell, based on the being called, the desires of the caster, and the needs of the moment. The being gated in either returns immediately or remains to take action. Casting this spell ages the priest five years.\n\nNotes: Common for clerics (PHB).\n\nThe being in question might come personally (for example, a deity might appear as an avatar) or might send a lesser minion, instead."
+     }
+    ]
+   },
+   {
+    "key": "priest-7-gate-of-doom",
+    "name": "Gate of Doom",
+    "type": "Priest",
+    "level": 7,
+    "page": 298,
+    "endPage": 298,
+    "proofreadSections": [
+     {
+      "page": 298,
+      "text": "Gate of Doom\n(Conjuration/Summoning)"
+     },
+     {
+      "page": 298,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Summoning"
+        ],
+        [
+         "Level:",
+         "7"
+        ],
+        [
+         "Range:",
+         "10 yds."
+        ],
+        [
+         "Components:",
+         "V, S, M"
+        ],
+        [
+         "Casting Time:",
+         "1 rd."
+        ],
+        [
+         "Duration:",
+         "1 rd./level"
+        ],
+        [
+         "Area of Effect:",
+         "10 sq. ft./level"
+        ],
+        [
+         "Saving Throw:",
+         "None"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 298,
+      "text": "This spell creates a wall of energy from the Negative Energy Plane that is actually a portal to that fell place. A gate of doom appears as a shimmering curtain of lightless black. Any mortal creature who touches a gate of doom suffers 2d6 points of damage and permanently loses one level of experience or Hit Dice per round of contact. Those foolish enough to pass through this curtain are instantly transported to the Negative Energy Plane, almost certainly causing their deaths, as this spell creates no portal on that side by which to return.\n\nThe spellcaster can cast this spell in any loosely rectangular configuration that does not exceed the area of effect. Once cast, the location of the gate of doom is fixed and cannot be moved by the priest or anyone else until the effect fades. This spell cannot be cast on any living creature. Attempting to do so causes the gate of doom to appear nearby in a random location.\n\nThe spell negative plane protection provides complete immunity to this spell while it is in effect, including preventing an individual from passing into the Negative Energy Plane. All undead creatures except mummies (or any other type of undead tied to the Positive Energy Plane) ignore this spell’s effects as well.\n\nLevel-draining undead, energy drain spells, and enervations and similar effects and abilities cast or used within 100 yards of a gate of doom always operate at twice their maximum effect.\n\nThe material components of this spell are a small stick of black charcoal, a solid black gemstone of at least 50 gp value, and the priest’s holy symbol.\n\nNotes: Granted by the demipower Jergal, Scribe of the Doomed, of the FORGOTTEN REALMS setting."
+     }
+    ]
+   }
+  ]
+ },
+ "adnd2-spells-priest-compendium-3": {
+  "filename": "2nd Edition (AD&D)/Accessories/Priest Spell Compendium Volume 3.pdf",
+  "book": "Priest’s Spell Compendium, Volume Three",
+  "edition": "2e",
+  "printing": "2000",
+  "offset": -575,
+  "items": [
+   {
+    "key": "priest-3-spike-growth",
+    "name": "Spike Growth",
+    "type": "Priest",
+    "level": 3,
+    "page": 585,
+    "endPage": 585,
+    "proofreadSections": [
+     {
+      "page": 585,
+      "text": "Spike Growth\n(Alteration, Enchantment)"
+     },
+     {
+      "page": 585,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Plant"
+        ],
+        [
+         "Level:",
+         "3"
+        ],
+        [
+         "Range:",
+         "60 yds."
+        ],
+        [
+         "Components:",
+         "V, S, M"
+        ],
+        [
+         "Casting Time:",
+         "6"
+        ],
+        [
+         "Duration:",
+         "3d4 turns + 1 turn/level"
+        ],
+        [
+         "Area of Effect:",
+         "10-ft. square/level"
+        ],
+        [
+         "Saving Throw:",
+         "None"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 585,
+      "text": "Wherever any type of plant growth of moderate size or density is found, this spell can be used. The ground-covering vegetation or roots and rootlets in the area become very hard and sharply pointed. In effect the ground cover, while appearing to be unchanged, acts as if the area were strewn with caltrops. In areas of bare ground or earthen pits, roots and rootlets act in the same way. For each 10 feet of movement through the area, a creature suffers 2d4 points of damage, and must also roll a saving throw vs. spell. If this saving throw is failed, the creature’s movement rate is reduced by ⅓ of its current total (but a creature’s movement rate cannot be less than 1). This penalty lasts for 24 hours, after which the creature’s normal movement rate is regained.\n\nWithout the use of a spell such as true seeing, similar magical aids, or some other special means of detection (such as detect traps or detect snares and pits), an area affected by spike growth is undetectable as such until a creature enters the area and suffers damage. Even then, the creature cannot determine the extent of the perilous area unless some means of magical detection is used.\n\nThe components for this spell are the priest’s holy symbol and either seven sharp thorns or seven small twigs, each sharpened to a point.\n\nNotes: Common for druids (PHB)."
+     }
+    ]
+   },
+   {
+    "key": "priest-5-spike-stones",
+    "name": "Spike Stones",
+    "type": "Priest",
+    "level": 5,
+    "page": 585,
+    "endPage": 585,
+    "proofreadSections": [
+     {
+      "page": 585,
+      "text": "Spike Stones\n(Alteration, Enchantment)"
+     },
+     {
+      "page": 585,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Elemental Earth"
+        ],
+        [
+         "Level:",
+         "5"
+        ],
+        [
+         "Range:",
+         "30 yds."
+        ],
+        [
+         "Components:",
+         "V, S, M"
+        ],
+        [
+         "Casting Time:",
+         "6"
+        ],
+        [
+         "Duration:",
+         "3d4 turns + 1 turn/level"
+        ],
+        [
+         "Area of Effect:",
+         "10-ft. square/level, 1 spike/sq. ft."
+        ],
+        [
+         "Saving Throw:",
+         "None"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 585,
+      "text": "The spike stones spell causes rock to shape itself into long, sharp points that tend to blend into the background. It is effective on both natural rock and worked stone. The spike stones serve to impede progress through an area and to inflict damage. If an area is carefully observed, each observer is 25% likely to notice the sharp points of rock. Otherwise, those entering the spell’s area of effect suffer 1d4 points of damage per round. The success of each attack is determined as if the caster of the spell were actually engaging in combat. Those entering the area are subject to attack immediately upon setting foot in the area and for each round spent in the area thereafter. The initial step enables the individual to become aware of some problem only if the initial attack succeeds; otherwise movement continues and the spike stones remain unnoticed until damage occurs. Charging or running creatures suffer two attacks per round.\n\nThose falling into pits affected by spike stones suffer six such attacks for every 10 feet fallen, each attack having a +2 bonus to the attack roll. In addition, the damage inflicted by each attack increases by +2 for every 10 feet fallen. Finally, the creatures also suffer any normal falling damage.\n\nThe material component is a group of four tiny stalactites.\n\nNotes: Common for druids (PHB)."
+     }
+    ]
+   },
+   {
+    "key": "priest-3-spirit-animal-form",
+    "name": "Spirit Animal Form",
+    "type": "Priest",
+    "level": 3,
+    "page": 586,
+    "endPage": 586,
+    "proofreadSections": [
+     {
+      "page": 586,
+      "text": "Spirit Animal Form\n(Alteration)"
+     },
+     {
+      "page": 586,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Animal"
+        ],
+        [
+         "Level:",
+         "3"
+        ],
+        [
+         "Range:",
+         "Touch"
+        ],
+        [
+         "Components:",
+         "V, S"
+        ],
+        [
+         "Casting Time:",
+         "1 hr."
+        ],
+        [
+         "Duration:",
+         "1d10 days"
+        ],
+        [
+         "Area of Effect:",
+         "Person touched"
+        ],
+        [
+         "Saving Throw:",
+         "None"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 586,
+      "text": "This spell is most commonly used on warriors in the pursuit of some heroic deed. Spirit animal form can be cast upon the self or another willing person. After entering a trance that lasts at least one hour, the subject changes into a typical member of his or her spirit animal’s species. For all intents and purposes, the subject becomes that animal, receiving all of its normal attributes and abilities, save that intellect is retained. The transformed person uses the spirit animal’s combat tables, but the saving throw tables appropriate to his human form. Everything worn or carried becomes part of the animal form, and is still with the subject upon returns to normal form. The spell lasts 1d10 days, and neither the caster nor the subject has any control over when it will expire.\n\nThis spell cannot be used to assume the form of supernatural or supernaturally large animals, such as thunder birds. If such an attempt is made, the receiver assumes the form of a similar type of creature—in the case of thunder birds, for example, an eagle.\n\nNotes: Common for Amerind cultures (originally from Legends & Lore)."
+     }
+    ]
+   },
+   {
+    "key": "priest-6-spirit-annihilation",
+    "name": "Spirit Annihilation",
+    "type": "Priest",
+    "level": 6,
+    "page": 586,
+    "endPage": 586,
+    "proofreadSections": [
+     {
+      "page": 586,
+      "text": "Spirit Annihilation\n(Necromancy)"
+     },
+     {
+      "page": 586,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Necromantic"
+        ],
+        [
+         "Level:",
+         "6"
+        ],
+        [
+         "Range:",
+         "Touch"
+        ],
+        [
+         "Components:",
+         "V, S"
+        ],
+        [
+         "Casting Time:",
+         "3 rds."
+        ],
+        [
+         "Duration:",
+         "Instantaneous"
+        ],
+        [
+         "Area of Effect:",
+         "1 barely living or recently deceased sentient being"
+        ],
+        [
+         "Saving Throw:",
+         "Neg."
+        ]
+       ]
+      }
+     },
+     {
+      "page": 586,
+      "text": "By use of this spell, the caster completely annihilates a creature’s spirit, utterly wiping it from existence. The spirit never reaches the Outer Planes, but is caught up by the force of the spell and utterly shattered, or its energy is diverted to some foul use (such as to power a particularly monstrous spell of gigantic complexity).\n\nThis spell is usable only on those who are about to die or who have died (below 0 hit points, or below −10 hit points if that optional rule is in use) within one round per level of the caster. The subject receives a saving throw vs. spell, which negates the effect if the saving throw is successful. Those who fail their saving throws cannot be spoken with by means of speak with dead, raised, reincarnated, or resurrected, though the body of the victim can be animated as a mindless undead creature.\n\nSpirit annihilation was used by the priests of Bane centuries ago to negate the operation of spells used to retrieve information from the Banites’ victims, such as speak with dead. The only place to currently find this spell is on ancient scrolls hidden deep within old Banite haunts.\n\nNotes: Granted by the evil god Bane of the FORGOTTEN REALMS setting. Knowledge of this spell is all but lost."
+     }
+    ]
+   },
+   {
+    "key": "priest-1-spirit-mask",
+    "name": "Spirit Mask",
+    "type": "Priest",
+    "level": 1,
+    "page": 587,
+    "endPage": 587,
+    "proofreadSections": [
+     {
+      "page": 587,
+      "text": "Spirit Mask\n(Alteration)"
+     },
+     {
+      "page": 587,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Divination"
+        ],
+        [
+         "Level:",
+         "1"
+        ],
+        [
+         "Range:",
+         "0"
+        ],
+        [
+         "Components:",
+         "V, S, M"
+        ],
+        [
+         "Casting Time:",
+         "4"
+        ],
+        [
+         "Duration:",
+         "1 rd./level"
+        ],
+        [
+         "Area of Effect:",
+         "The caster"
+        ],
+        [
+         "Saving Throw:",
+         "None"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 587,
+      "text": "This spell is available only to shamans of Ubtao, known as spiritlords. By means of this incantation, a spiritlord can wrap his or her own essence in that of a minor or major spirit. While under the effects of a spirit mask spell, many Divination spells are diverted to affect the enveloping spirit, not the spiritlord. For example, spells cast on a priest protected by a spirit mask spell such as know alignment and ESP are redirected to detect information about the spirit in which the spellcaster is enshrouded, not the caster. This misdirection is not readily apparent to the caster of the divination magic. Spells such as detect magic, detect invisibility, and similar magics are unaffected by a spirit mask spell.\n\nThe material component is the spiritlord’s spirit mask (his or her holy symbol).\n\nNotes: Granted by the Chultan jungle god Ubtao of the FORGOTTEN REALMS setting."
+     }
+    ]
+   },
+   {
+    "key": "priest-6-spirit-of-flame",
+    "name": "Spirit of Flame",
+    "type": "Priest",
+    "level": 6,
+    "page": 587,
+    "endPage": 587,
+    "proofreadSections": [
+     {
+      "page": 587,
+      "text": "Spirit of Flame\n(Evocation)"
+     },
+     {
+      "page": 587,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Elemental Fire"
+        ],
+        [
+         "Level:",
+         "6"
+        ],
+        [
+         "Range:",
+         "2 mi./level"
+        ],
+        [
+         "Components:",
+         "V, M"
+        ],
+        [
+         "Casting Time:",
+         "6 rds."
+        ],
+        [
+         "Duration:",
+         "Special"
+        ],
+        [
+         "Area of Effect:",
+         "The caster"
+        ],
+        [
+         "Saving Throw:",
+         "None"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 587,
+      "text": "With this spell, a priest can walk into a fire and teleport to any other fire up to the limit of his range. The priest can go blindly, and will appear in a random campfire in a place determined by the DM. If the caster isn’t near a settlement, then 30% of the time no suitable fire is within range and the spell is wasted. The destructive fire elementals demand a high price for this spell, and the priest sacrifices 1d6 hit points (as damage) each time it is cast. The damage can be healed by any method that restores lost hit points.\n\nNotes: Uncommon for Elemental Fire priests from the DARK SUN setting; otherwise, very rare."
+     }
+    ]
+   },
+   {
+    "key": "priest-3-spirit-bind",
+    "name": "Spirit Bind",
+    "type": "Priest",
+    "level": 3,
+    "page": 586,
+    "endPage": 587,
+    "proofreadSections": [
+     {
+      "page": 586,
+      "text": "Spirit Bind\n(Necromancy)\nReversible"
+     },
+     {
+      "page": 586,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Necromantic"
+        ],
+        [
+         "Level:",
+         "3"
+        ],
+        [
+         "Range:",
+         "10 yds."
+        ],
+        [
+         "Components:",
+         "V, S, M"
+        ],
+        [
+         "Casting Time:",
+         "1 rd."
+        ],
+        [
+         "Duration:",
+         "Special"
+        ],
+        [
+         "Area of Effect:",
+         "1 corpse"
+        ],
+        [
+         "Saving Throw:",
+         "Neg."
+        ]
+       ]
+      }
+     },
+     {
+      "page": 586,
+      "text": "When cast near the corpse of a newly dead individual, this spell binds an individual’s life force to its physical remains, preventing a spirit’s departure to the afterlife. The (presumably unwilling) spirit of the deceased is allowed a saving throw vs. spell to resist the effect (made as if still alive). The casting priest imposes a −1 penalty to the save for every 3 levels of experience he or she has attained (−2 penalty at 7th level, −3 at 10th level, to a maximum of −6 at 19th level).\n\nSpirit bind must be cast on the body of the recently deceased within one round per level of the caster. Thus a 10th-level priest can bind the spirit of an individual who was dead for up to a turn. If successful, the spirit-bound corpse takes on a pale silvery or mauve radiance. Normal animals and even monsters of Low Intelligence involuntarily shun this necromantic aura."
+     },
+     {
+      "page": 587,
+      "text": "While under the effect of this spell, a cadaver becomes immune to the normal effects of rot and decay. Spirit bind can thus be employed to preserve a body for a subsequent raising or resurrection, for which the spirit-bound individual is considered to have been dead for less than a day. Because of the strong, necromantic link already forged between the spirit and the body, the subject receives a −10% penalty to his or her Resurrection Survival roll.\n\nHowever, this spell is more often put to much darker ends by death priests. Note that, for the deceased, being spirit-bound is not a pleasant experience. The spirit may not be aware of its current location or the passage of time (or so good-aligned priests who employ this spell may like to think), but it is most certainly aware of being trapped or constrained. Once bound to its body, a spirit is much easier to coerce with threats of permanent imprisonment and to interrogate with speak with dead spells. Some sages speculate spirit bind may also be involved in the loathsome creation of a flesh golem.\n\nWhile immune to normal decay and dissolution (and the ravaging of animals and dumb monsters), the spirit-bound corpse is in no way protected from destruction. Should its body be destroyed, the spirit is bound to the area instead. Such a restless, quasi-liberated spirit might become a noncorporeal undead (such as an apparition, banshee, haunt, poltergeist, wraith, ghost, or spectre). A spirit imprisoned in this manner can be released by casting the reverse of this spell or dispel evil (dispel magic and remove curse are ineffective). Because of the considerable dangers for the subject and moral quandaries involved, good-aligned priests are naturally reluctant to employ spirit bind except in the most dire emergencies.\n\nThe reverse of this spell, spirit release, severs a spirit’s ties with the material world. Unwilling noncorporeal undead are allowed a saving throw vs. spell effect, subject to the same penalties as spirit bind. If failed, the undead spirit departs for the Outer Planes and is effectively dispersed. Note that neither version of this spell affects corporeal undead (such as ghouls, liches, and vampires), nor do they affect extraplanar creatures.\n\nNotes: Uncommon for necromancer-priests."
+     }
+    ]
+   }
+  ]
+ }
+}

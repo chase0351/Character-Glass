@@ -1,0 +1,279 @@
+{
+  "bookId": "adnd2-spells-priest-compendium-1",
+  "entries": {
+    "published-spell:adnd2-spells-priest-compendium-1:priest-5-a-day-in-the-life-halfling": {
+      "sections": [
+        {
+          "page": 10,
+          "text": "A Day in the Life — Halfling\n(Alteration, Abjuration)"
+        },
+        {
+          "page": 10,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Law, Combat"
+              ],
+              [
+                "Level:",
+                "5"
+              ],
+              [
+                "Range:",
+                "Touch"
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Casting Time:",
+                "8"
+              ],
+              [
+                "Duration:",
+                "1 day"
+              ],
+              [
+                "Area of Effect:",
+                "Creature touched"
+              ],
+              [
+                "Saving Throw:",
+                "Neg."
+              ]
+            ]
+          }
+        },
+        {
+          "page": 10,
+          "text": "This spell transforms a living, sentient, intelligent creature touched by the caster (successful attack roll required) into a normal halfling with no character class abilities (see the MONSTROUS MANUAL tome) provided the creature fails a saving throw vs. spell. The creature transformed retains its alignment, its memory and mental capacity, its normal saving throws, and its hit points. It does not gain the saving throw bonuses that halflings normally possess; the spell gives halfling form and THAC0. Items carried or worn are not changed with the creature, which may now be awash in ill-fitting armor or holding a weapon too big to wield effectively. Magical items usable only by character classes other than fighters no longer function for the creature. The casting of spells by a creature transformed by a day in the life is not possible, although they are not forgotten and can be cast when the creature once again assumes its normal form; similarly, the use of psionic capabilities granted by the psionicist class is not possible. The spell does not require a system shock roll for the creature when it is transformed or when it assumes its normal form, at the spell’s expiration.\n\nThe material components are the priest’s holy symbol and a hair from a halfling’s foot.\n\nNotes: Granted by the halfling deity Yondalla."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume One",
+      "edition": "2e",
+      "printing": "1999"
+    },
+    "published-spell:adnd2-spells-priest-compendium-1:priest-3-abbathor-s-greed-dwarf": {
+      "sections": [
+        {
+          "page": 10,
+          "text": "Abbathor’s Greed — Dwarf\n(Divination)"
+        },
+        {
+          "page": 10,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Divination"
+              ],
+              [
+                "Level:",
+                "3"
+              ],
+              [
+                "Range:",
+                "0"
+              ],
+              [
+                "Components:",
+                "V, S"
+              ],
+              [
+                "Casting Time:",
+                "6"
+              ],
+              [
+                "Duration:",
+                "Instantaneous"
+              ],
+              [
+                "Area of Effect:",
+                "10-ft.-path, 10 ft./level"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 10,
+          "text": "The priest who casts this spell can determine the single most valuable item within the spell’s area of effect. This information gained involves the item’s monetary value only. Magical items are revealed to be only as valuable as the materials from which they are made. This aside, the caster learns the item’s exact value (in terms of gold pieces).\n\nFor every 1,000 gp value of the item, there is a 1% cumulative chance that Abbathor himself takes notice of the item and desires it for himself. If this occurs, there is an equal chance that Abbathor sends an avatar to retrieve the object. The total chance won’t exceed 95%.\n\nThe avatar’s sole purpose is to retrieve the desired item and return with it to the Gray Wastes. Under no circumstances does the avatar of Abbathor become involved in the affairs of the priest. Any attempt to prevent the avatar from carrying out its duty is dealt with accordingly.\n\nNotes: Granted by the evil dwarven deity Abbathor."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume One",
+      "edition": "2e",
+      "printing": "1999"
+    },
+    "published-spell:adnd2-spells-priest-compendium-1:priest-3-ability-alteration": {
+      "sections": [
+        {
+          "page": 11,
+          "text": "Ability Alteration\n(Alteration)"
+        },
+        {
+          "page": 11,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Creation"
+              ],
+              [
+                "Level:",
+                "3"
+              ],
+              [
+                "Range:",
+                "0"
+              ],
+              [
+                "Components:",
+                "V"
+              ],
+              [
+                "Casting Time:",
+                "6"
+              ],
+              [
+                "Duration:",
+                "1 turn + 5 rds./level"
+              ],
+              [
+                "Area of Effect:",
+                "The caster"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 11,
+          "text": "By means of this spell, the priest can enhance one or more of his physical abilities by temporarily suppressing another physical ability. The priest can expend ability points from one physical ability to gain ability points in another. The ratio is 2 points expended to 1 gained. No ability score can be reduced below 8 by this spell, nor can racial maximums or minimums be exceeded. Exceptional strength is possible, but costs 2 points spent per 10% gain. Example: A priest with Strength 17 and Dexterity 16 could expend up to 8 points of Dexterity to increment Strength to 18/30 (17 to 18 to 18/10 to 18/20 to 18/30). When the spell expires, the original ability score is restored.\n\nNotes: Granted by Wee Jas, intermediate power of magic and death, of the WORLD OF GREYHAWK setting."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume One",
+      "edition": "2e",
+      "printing": "1999"
+    },
+    "published-spell:adnd2-spells-priest-compendium-1:priest-4-abjure": {
+      "sections": [
+        {
+          "page": 11,
+          "text": "Abjure\n(Abjuration)"
+        },
+        {
+          "page": 11,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Guardian, Summoning"
+              ],
+              [
+                "Level:",
+                "4"
+              ],
+              [
+                "Range:",
+                "10 ft."
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Casting Time:",
+                "1 rd."
+              ],
+              [
+                "Duration:",
+                "Special"
+              ],
+              [
+                "Area of Effect:",
+                "1 creature"
+              ],
+              [
+                "Saving Throw:",
+                "Special"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 11,
+          "text": "This spell can send an extraplanar creature back to its own plane of existence. The spell fails against entities of demigod status or greater, but their servants or minions can be abjured. If the creature has a specific (proper) name, then that must be known and used. Any magic resistance of the subject must be overcome, or the spell fails. The priest has a 50% chance of success (a roll of 11 or better on 1d20).\n\nThe roll is adjusted by the difference in level or Hit Dice between the caster and the creature being abjured: the number needed is decreased if the priest has more Hit Dice and increased if the creature has more Hit Dice. If the spell is successful, the creature is instantly hurled back to its own plane.\n\nThe affected creature must survive a system shock check. If the creature does not have a Constitution score, the required roll is 70%, plus 2% per Hit Die or level. The caster has no control over where in the creature’s plane the abjured creature arrives. If the attempt fails, the priest must gain another level before another attempt can be made on that particular creature.\n\nThe spell requires the priest’s holy symbol, holy water, and some material inimical to the creature.\n\nNotes: Common spell for clerics (PHB)."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume One",
+      "edition": "2e",
+      "printing": "1999"
+    },
+    "published-spell:adnd2-spells-priest-compendium-1:priest-5-abeyance": {
+      "sections": [
+        {
+          "page": 10,
+          "text": "Abeyance\n(Alteration)"
+        },
+        {
+          "page": 10,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "All"
+              ],
+              [
+                "Level:",
+                "5"
+              ],
+              [
+                "Range:",
+                "Touch"
+              ],
+              [
+                "Components:",
+                "V, S"
+              ],
+              [
+                "Casting Time:",
+                "8"
+              ],
+              [
+                "Duration:",
+                "Special"
+              ],
+              [
+                "Area of Effect:",
+                "1 focal stone or 1 magical item"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 10,
+          "text": "This spell can be cast in one of two forms. In the most commonly used form, this magic freezes another spell that has earlier been cast into a focal stone, delaying its execution indefinitely. The frozen dweomer may not take effect for years, until released by a dweomerflow, wondrous web, or holy vesting spell; by the shattering of the focal stone; or by certain other spells that can extract magics from within such a magical prison. (Dispel magic is not one of these) The abeyance is broken by any such contact, freeing the spell to take instant effect, but if the contact is with a dweomerflow, wondrous web, or holy vesting spell, the abeyance fades but the stored magic is not released, being conveyed instead to another magical receptacle.\n\nThe second way that abeyance can be used affects only magical items (not artifacts). If the caster of the abeyance manages to directly touch a magical item with his or her bare flesh as this spell is cast, the next time the magical item is activated,"
+        },
+        {
+          "page": 11,
+          "text": "its effect is delayed from taking effect for 1 round, and the abeyance dissipates thereafter.\n\nNotes: Very rare spell from the FORGOTTEN REALMS setting."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume One",
+      "edition": "2e",
+      "printing": "1999"
+    }
+  }
+}

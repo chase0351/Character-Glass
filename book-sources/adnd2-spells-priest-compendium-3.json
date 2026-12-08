@@ -1,0 +1,387 @@
+{
+  "bookId": "adnd2-spells-priest-compendium-3",
+  "entries": {
+    "published-spell:adnd2-spells-priest-compendium-3:priest-3-spike-growth": {
+      "sections": [
+        {
+          "page": 585,
+          "text": "Spike Growth\n(Alteration, Enchantment)"
+        },
+        {
+          "page": 585,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Plant"
+              ],
+              [
+                "Level:",
+                "3"
+              ],
+              [
+                "Range:",
+                "60 yds."
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Casting Time:",
+                "6"
+              ],
+              [
+                "Duration:",
+                "3d4 turns + 1 turn/level"
+              ],
+              [
+                "Area of Effect:",
+                "10-ft. square/level"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 585,
+          "text": "Wherever any type of plant growth of moderate size or density is found, this spell can be used. The ground-covering vegetation or roots and rootlets in the area become very hard and sharply pointed. In effect the ground cover, while appearing to be unchanged, acts as if the area were strewn with caltrops. In areas of bare ground or earthen pits, roots and rootlets act in the same way. For each 10 feet of movement through the area, a creature suffers 2d4 points of damage, and must also roll a saving throw vs. spell. If this saving throw is failed, the creature’s movement rate is reduced by ⅓ of its current total (but a creature’s movement rate cannot be less than 1). This penalty lasts for 24 hours, after which the creature’s normal movement rate is regained.\n\nWithout the use of a spell such as true seeing, similar magical aids, or some other special means of detection (such as detect traps or detect snares and pits), an area affected by spike growth is undetectable as such until a creature enters the area and suffers damage. Even then, the creature cannot determine the extent of the perilous area unless some means of magical detection is used.\n\nThe components for this spell are the priest’s holy symbol and either seven sharp thorns or seven small twigs, each sharpened to a point.\n\nNotes: Common for druids (PHB)."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume Three",
+      "edition": "2e",
+      "printing": "2000"
+    },
+    "published-spell:adnd2-spells-priest-compendium-3:priest-5-spike-stones": {
+      "sections": [
+        {
+          "page": 585,
+          "text": "Spike Stones\n(Alteration, Enchantment)"
+        },
+        {
+          "page": 585,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Elemental Earth"
+              ],
+              [
+                "Level:",
+                "5"
+              ],
+              [
+                "Range:",
+                "30 yds."
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Casting Time:",
+                "6"
+              ],
+              [
+                "Duration:",
+                "3d4 turns + 1 turn/level"
+              ],
+              [
+                "Area of Effect:",
+                "10-ft. square/level, 1 spike/sq. ft."
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 585,
+          "text": "The spike stones spell causes rock to shape itself into long, sharp points that tend to blend into the background. It is effective on both natural rock and worked stone. The spike stones serve to impede progress through an area and to inflict damage. If an area is carefully observed, each observer is 25% likely to notice the sharp points of rock. Otherwise, those entering the spell’s area of effect suffer 1d4 points of damage per round. The success of each attack is determined as if the caster of the spell were actually engaging in combat. Those entering the area are subject to attack immediately upon setting foot in the area and for each round spent in the area thereafter. The initial step enables the individual to become aware of some problem only if the initial attack succeeds; otherwise movement continues and the spike stones remain unnoticed until damage occurs. Charging or running creatures suffer two attacks per round.\n\nThose falling into pits affected by spike stones suffer six such attacks for every 10 feet fallen, each attack having a +2 bonus to the attack roll. In addition, the damage inflicted by each attack increases by +2 for every 10 feet fallen. Finally, the creatures also suffer any normal falling damage.\n\nThe material component is a group of four tiny stalactites.\n\nNotes: Common for druids (PHB)."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume Three",
+      "edition": "2e",
+      "printing": "2000"
+    },
+    "published-spell:adnd2-spells-priest-compendium-3:priest-3-spirit-animal-form": {
+      "sections": [
+        {
+          "page": 586,
+          "text": "Spirit Animal Form\n(Alteration)"
+        },
+        {
+          "page": 586,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Animal"
+              ],
+              [
+                "Level:",
+                "3"
+              ],
+              [
+                "Range:",
+                "Touch"
+              ],
+              [
+                "Components:",
+                "V, S"
+              ],
+              [
+                "Casting Time:",
+                "1 hr."
+              ],
+              [
+                "Duration:",
+                "1d10 days"
+              ],
+              [
+                "Area of Effect:",
+                "Person touched"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 586,
+          "text": "This spell is most commonly used on warriors in the pursuit of some heroic deed. Spirit animal form can be cast upon the self or another willing person. After entering a trance that lasts at least one hour, the subject changes into a typical member of his or her spirit animal’s species. For all intents and purposes, the subject becomes that animal, receiving all of its normal attributes and abilities, save that intellect is retained. The transformed person uses the spirit animal’s combat tables, but the saving throw tables appropriate to his human form. Everything worn or carried becomes part of the animal form, and is still with the subject upon returns to normal form. The spell lasts 1d10 days, and neither the caster nor the subject has any control over when it will expire.\n\nThis spell cannot be used to assume the form of supernatural or supernaturally large animals, such as thunder birds. If such an attempt is made, the receiver assumes the form of a similar type of creature—in the case of thunder birds, for example, an eagle.\n\nNotes: Common for Amerind cultures (originally from Legends & Lore)."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume Three",
+      "edition": "2e",
+      "printing": "2000"
+    },
+    "published-spell:adnd2-spells-priest-compendium-3:priest-6-spirit-annihilation": {
+      "sections": [
+        {
+          "page": 586,
+          "text": "Spirit Annihilation\n(Necromancy)"
+        },
+        {
+          "page": 586,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Necromantic"
+              ],
+              [
+                "Level:",
+                "6"
+              ],
+              [
+                "Range:",
+                "Touch"
+              ],
+              [
+                "Components:",
+                "V, S"
+              ],
+              [
+                "Casting Time:",
+                "3 rds."
+              ],
+              [
+                "Duration:",
+                "Instantaneous"
+              ],
+              [
+                "Area of Effect:",
+                "1 barely living or recently deceased sentient being"
+              ],
+              [
+                "Saving Throw:",
+                "Neg."
+              ]
+            ]
+          }
+        },
+        {
+          "page": 586,
+          "text": "By use of this spell, the caster completely annihilates a creature’s spirit, utterly wiping it from existence. The spirit never reaches the Outer Planes, but is caught up by the force of the spell and utterly shattered, or its energy is diverted to some foul use (such as to power a particularly monstrous spell of gigantic complexity).\n\nThis spell is usable only on those who are about to die or who have died (below 0 hit points, or below −10 hit points if that optional rule is in use) within one round per level of the caster. The subject receives a saving throw vs. spell, which negates the effect if the saving throw is successful. Those who fail their saving throws cannot be spoken with by means of speak with dead, raised, reincarnated, or resurrected, though the body of the victim can be animated as a mindless undead creature.\n\nSpirit annihilation was used by the priests of Bane centuries ago to negate the operation of spells used to retrieve information from the Banites’ victims, such as speak with dead. The only place to currently find this spell is on ancient scrolls hidden deep within old Banite haunts.\n\nNotes: Granted by the evil god Bane of the FORGOTTEN REALMS setting. Knowledge of this spell is all but lost."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume Three",
+      "edition": "2e",
+      "printing": "2000"
+    },
+    "published-spell:adnd2-spells-priest-compendium-3:priest-1-spirit-mask": {
+      "sections": [
+        {
+          "page": 587,
+          "text": "Spirit Mask\n(Alteration)"
+        },
+        {
+          "page": 587,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Divination"
+              ],
+              [
+                "Level:",
+                "1"
+              ],
+              [
+                "Range:",
+                "0"
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Casting Time:",
+                "4"
+              ],
+              [
+                "Duration:",
+                "1 rd./level"
+              ],
+              [
+                "Area of Effect:",
+                "The caster"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 587,
+          "text": "This spell is available only to shamans of Ubtao, known as spiritlords. By means of this incantation, a spiritlord can wrap his or her own essence in that of a minor or major spirit. While under the effects of a spirit mask spell, many Divination spells are diverted to affect the enveloping spirit, not the spiritlord. For example, spells cast on a priest protected by a spirit mask spell such as know alignment and ESP are redirected to detect information about the spirit in which the spellcaster is enshrouded, not the caster. This misdirection is not readily apparent to the caster of the divination magic. Spells such as detect magic, detect invisibility, and similar magics are unaffected by a spirit mask spell.\n\nThe material component is the spiritlord’s spirit mask (his or her holy symbol).\n\nNotes: Granted by the Chultan jungle god Ubtao of the FORGOTTEN REALMS setting."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume Three",
+      "edition": "2e",
+      "printing": "2000"
+    },
+    "published-spell:adnd2-spells-priest-compendium-3:priest-6-spirit-of-flame": {
+      "sections": [
+        {
+          "page": 587,
+          "text": "Spirit of Flame\n(Evocation)"
+        },
+        {
+          "page": 587,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Elemental Fire"
+              ],
+              [
+                "Level:",
+                "6"
+              ],
+              [
+                "Range:",
+                "2 mi./level"
+              ],
+              [
+                "Components:",
+                "V, M"
+              ],
+              [
+                "Casting Time:",
+                "6 rds."
+              ],
+              [
+                "Duration:",
+                "Special"
+              ],
+              [
+                "Area of Effect:",
+                "The caster"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 587,
+          "text": "With this spell, a priest can walk into a fire and teleport to any other fire up to the limit of his range. The priest can go blindly, and will appear in a random campfire in a place determined by the DM. If the caster isn’t near a settlement, then 30% of the time no suitable fire is within range and the spell is wasted. The destructive fire elementals demand a high price for this spell, and the priest sacrifices 1d6 hit points (as damage) each time it is cast. The damage can be healed by any method that restores lost hit points.\n\nNotes: Uncommon for Elemental Fire priests from the DARK SUN setting; otherwise, very rare."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume Three",
+      "edition": "2e",
+      "printing": "2000"
+    },
+    "published-spell:adnd2-spells-priest-compendium-3:priest-3-spirit-bind": {
+      "sections": [
+        {
+          "page": 586,
+          "text": "Spirit Bind\n(Necromancy)\nReversible"
+        },
+        {
+          "page": 586,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Necromantic"
+              ],
+              [
+                "Level:",
+                "3"
+              ],
+              [
+                "Range:",
+                "10 yds."
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Casting Time:",
+                "1 rd."
+              ],
+              [
+                "Duration:",
+                "Special"
+              ],
+              [
+                "Area of Effect:",
+                "1 corpse"
+              ],
+              [
+                "Saving Throw:",
+                "Neg."
+              ]
+            ]
+          }
+        },
+        {
+          "page": 586,
+          "text": "When cast near the corpse of a newly dead individual, this spell binds an individual’s life force to its physical remains, preventing a spirit’s departure to the afterlife. The (presumably unwilling) spirit of the deceased is allowed a saving throw vs. spell to resist the effect (made as if still alive). The casting priest imposes a −1 penalty to the save for every 3 levels of experience he or she has attained (−2 penalty at 7th level, −3 at 10th level, to a maximum of −6 at 19th level).\n\nSpirit bind must be cast on the body of the recently deceased within one round per level of the caster. Thus a 10th-level priest can bind the spirit of an individual who was dead for up to a turn. If successful, the spirit-bound corpse takes on a pale silvery or mauve radiance. Normal animals and even monsters of Low Intelligence involuntarily shun this necromantic aura."
+        },
+        {
+          "page": 587,
+          "text": "While under the effect of this spell, a cadaver becomes immune to the normal effects of rot and decay. Spirit bind can thus be employed to preserve a body for a subsequent raising or resurrection, for which the spirit-bound individual is considered to have been dead for less than a day. Because of the strong, necromantic link already forged between the spirit and the body, the subject receives a −10% penalty to his or her Resurrection Survival roll.\n\nHowever, this spell is more often put to much darker ends by death priests. Note that, for the deceased, being spirit-bound is not a pleasant experience. The spirit may not be aware of its current location or the passage of time (or so good-aligned priests who employ this spell may like to think), but it is most certainly aware of being trapped or constrained. Once bound to its body, a spirit is much easier to coerce with threats of permanent imprisonment and to interrogate with speak with dead spells. Some sages speculate spirit bind may also be involved in the loathsome creation of a flesh golem.\n\nWhile immune to normal decay and dissolution (and the ravaging of animals and dumb monsters), the spirit-bound corpse is in no way protected from destruction. Should its body be destroyed, the spirit is bound to the area instead. Such a restless, quasi-liberated spirit might become a noncorporeal undead (such as an apparition, banshee, haunt, poltergeist, wraith, ghost, or spectre). A spirit imprisoned in this manner can be released by casting the reverse of this spell or dispel evil (dispel magic and remove curse are ineffective). Because of the considerable dangers for the subject and moral quandaries involved, good-aligned priests are naturally reluctant to employ spirit bind except in the most dire emergencies.\n\nThe reverse of this spell, spirit release, severs a spirit’s ties with the material world. Unwilling noncorporeal undead are allowed a saving throw vs. spell effect, subject to the same penalties as spirit bind. If failed, the undead spirit departs for the Outer Planes and is effectively dispersed. Note that neither version of this spell affects corporeal undead (such as ghouls, liches, and vampires), nor do they affect extraplanar creatures.\n\nNotes: Uncommon for necromancer-priests."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume Three",
+      "edition": "2e",
+      "printing": "2000"
+    }
+  }
+}

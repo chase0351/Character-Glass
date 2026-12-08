@@ -1,0 +1,1315 @@
+{
+  "1": [
+    {
+      "name": "Abi-Dalzim’s Horrid Wilting",
+      "key": "wizard-8-abidalzimshorridwilting",
+      "type": "Wizard",
+      "level": 8,
+      "page": 20,
+      "endPage": 20,
+      "sections": [
+        {
+          "page": 20,
+          "title": "Abi-Dalzim’s Horrid Wilting",
+          "text": "(Alteration, Necromancy)\n(Water)\n\nLevel: 8\nRange: 20 yds./level\nComponents: V, S, M\nCasting Time: 8\nDuration: Instantaneous\nArea of Effect: 30-ft. cube\nSaving Throw: ½\n\nThis spell evaporates moisture from the bodies of every living creature within the area of effect, inflicting 1d8 points of damage per level of the caster, to a maximum of 16d8. Affected creatures are allowed a saving throw vs. spell for half damage. This spell is especially devastating to water elementals and plant creatures, who receive a penalty of −2 to their saving throws.\n\nThe material component is a bit of sponge.\n\nNotes: Uncommon or rare (ToM)."
+        }
+      ]
+    },
+    {
+      "name": "Absorption",
+      "key": "wizard-9-absorption",
+      "type": "Wizard",
+      "level": 9,
+      "page": 20,
+      "endPage": 20,
+      "sections": [
+        {
+          "page": 20,
+          "title": "Absorption",
+          "text": "(Abjuration, Evocation)\n\nLevel: 9\nRange: 0\nComponents: V, S, M\nCasting Time: 9\nDuration: 5 rds./level\nArea of Effect: The caster\nSaving Throw: None\n\nThis spell enables the caster to absorb and redirect magical energy, up to ten spell levels. The incoming spell is nullified and its energy is stored for later use. Any type of spell can be absorbed, except for the following: area spells not targeted directly at the caster, touch attack spells, and the effects of magical devices. Priest spells, any spell scroll, and any spell-like ability use can be absorbed.\n\nAt any time during the spell’s duration, the caster can expend stored energy to cast a currently memorized spell, without wiping it from his memory. This has a casting time of 1. For example, a wizard absorbing a feeblemind spell (5th level) releases a lightning bolt (3rd level), has two levels of energy available, and can absorb five more levels of spell energy before the capacity of the spell is completely used. Unused energy and storage capacity are lost when the spell ends.\n\nIf an incoming spell exceeds the remaining capacity of the absorption spell, the caster gains a +2 bonus to his saving throw for each incoming spell level that is absorbed, even against spells that normally allow no saving throw. A roll of 1 always fails, regardless of the total of the modifiers.\n\nThe caster can voluntarily suppress the absorption for a round in order to receive beneficial spells, but cannot absorb hostile spells in that round.\n\nThe spell requires an amulet worth at least 1,000 gp, which must be kept on the caster’s person for duration of the spell. The amulet glows when spell energy is stored. It can be reused.\n\nNotes: Very rare. (Updated from POLYHEDRON Newszine.)"
+        }
+      ]
+    },
+    {
+      "name": "Accelerate Animal Growth",
+      "key": "wizard-5-accelerateanimalgrowth",
+      "type": "Wizard",
+      "level": 5,
+      "page": 21,
+      "endPage": 21,
+      "sections": [
+        {
+          "page": 21,
+          "title": "Accelerate Animal Growth",
+          "text": "(Chronomancy)\nReversible\n\nLevel: 5\nRange: 10 ft./level\nComponents: V, S, M\nCasting Time: 2 rds.\nDuration: Instantaneous\nArea of Effect: 1 animal\nSaving Throw: Neg.\n\nUpon casting this spell, the chronomancer manipulates time with respect to a creature of animal intelligence (1). A creature ages up to one month per level of the chronomancer. The amount of aging must be decided before the spell is cast. Aging occurs at a rate of one month per turn. The creature must make a system shock check at 85% (+1%/Hit Die of the animal, to 99%) or die within 1d4 rounds. Any actions (combat, flight, and so on) the creature takes during the process occur at half its normal ability (attacks as if at half its Hit Dice and loses half its attacks, movement base is halved, and so on). This spell does not allow the creature to exceed its natural size.\n\nThe material component necessary for this spell is a piece of bio-matter from the type of animal to be affected. If the chronomancer touches the animal during the spell, no material component is required.\n\nThe reverse of this spell, reverse animal growth, reduces the age of the affected creature by up to one month per caster’s level to a minimum age of one month. The amount of change must be decided before the spell is cast, and the reversal occurs at a rate of one month every two turns. The rules for the material component are the same.\n\nNotes: Common for chronomancers; otherwise very rare."
+        }
+      ]
+    },
+    {
+      "name": "Accelerate Lifeline",
+      "key": "wizard-8-acceleratelifeline",
+      "type": "Wizard",
+      "level": 8,
+      "page": 21,
+      "endPage": 21,
+      "sections": [
+        {
+          "page": 21,
+          "title": "Accelerate Lifeline",
+          "text": "(Chronomancy)\nReversible\n\nLevel: 8\nRange: Touch\nComponents: V, S, M\nCasting Time: 1 rd.\nDuration: Instantaneous\nArea of Effect: 1 creature\nSaving Throw: Neg.\n\nThis spell speeds the aging process of any creature of Intelligence 2 or greater. The creature ages up to one year per level of the chronomancer. The exact amount must be set to the nearest month before the spell is cast. Aging occurs at a rate of one year per turn and a system shock roll to avoid death is required. While undergoing the change, any action attempted is performed at one-half normal ability.\n\nThe material component is a small piece of polished amber and an ounce of ichor from a tether beast. The affected creature must be touched, and it receives a saving throw vs. death magic if unwilling.\n\nThe reverse of this spell, reverse lifeline, cannot bring back the dead, but it can reduce the age of the recipient by up to one year per level of the caster. Age reduction occurs at a rate of one year per turn, and a system shock roll to avoid death is required. The creature must still be touched, and it receives a save if unwilling. The material components are the same as above, plus a cup of pure spring water subjected to the Demiplane of Time for one subjective day.\n\nNotes: Restricted to chronomancers; common."
+        }
+      ]
+    },
+    {
+      "name": "Accelerate Plant Growth",
+      "key": "wizard-2-accelerateplantgrowth",
+      "type": "Wizard",
+      "level": 2,
+      "page": 21,
+      "endPage": 22,
+      "sections": [
+        {
+          "page": 21,
+          "title": "Accelerate Plant Growth",
+          "text": "(Chronomancy)\nReversible\n\nLevel: 2\nRange: 10 ft./level\nComponents: V, S, M\nCasting Time: 1 turn\nDuration: Instantaneous\nArea of Effect: 100 sq. ft./level maximum\nSaving Throw: None\n\nWhen this spell is cast, it manipulates time to accelerate the aging of plants. This does not allow them to grow beyond their natural size. The area of effect is up to a maximum of 100 square feet per caster’s level, and the spell can affect either all plant life or be limited to only one type of plant in that area. The caster can accelerate the growth of plant life by up to one month per level.\n\nThe actual amount of aging (to the nearest week) must be decided before the spell is cast. Aging occurs at a rate of one month per turn. If the normal cycle of the plant is exceeded (for a seasonal crop or biannual flower), the plant life withers and dies. This spell is in high demand when early winters or harsh summers threaten crops.\n\nA material component is necessary only if the caster wishes to affect one type of plant. A sample of that plant type is then required."
+        },
+        {
+          "page": 22,
+          "text": "The reverse of this spell, reverse plant growth, cannot bring back plants that have completely died. It can reverse the aging of live plants by up to one month per level of the chronomancer, the total age reversed being set before the spell is cast. Reverse aging occurs at a rate of one month every two turns. A popular use is to get second harvests, but this can be done only with plants that exist year round (fruit trees, berry bushes). The same rule on material components applies.\n\nNotes: Common for chronomancers; otherwise very rare."
+        }
+      ]
+    },
+    {
+      "name": "Accelerate Metabolism",
+      "key": "wizard-6-acceleratemetabolism",
+      "type": "Wizard",
+      "level": 6,
+      "page": 22,
+      "endPage": 22,
+      "sections": [
+        {
+          "page": 22,
+          "title": "Accelerate Metabolism",
+          "text": "(Chronomancy)\n\nLevel: 6\nRange: Touch\nComponents: V, S, M\nCasting Time: 6\nDuration: 1 turn/level + 1–6 turns\nArea of Effect: Creature touched\nSaving Throw: None\n\nThis spell allows for natural healing by speeding up the life processes of the subject. Life processes (sleeping, eating, healing) progress at a rate of 1 day per turn for the duration of the spell. The creature cannot move or fight any faster than normal. If the creature is unwilling, a saving throw vs. spell is allowed to negate the effect.\n\nSeven rounds per turn must be spent eating and drinking a day’s rations, the other three rounds must be spent resting. If insufficient nourishment is provided, the creature suffers from thirst and starvation. If insufficient rest is taken, exhaustion results and no healing occurs.\n\nThe creature regains 1 hit point per turn for the first seven turns (minus any penalty due to poor Constitution). In subsequent multiples of seven turns, those with Constitution bonuses receive the Constitution hit point bonus as additional healing. In any case, 28 turns of accelerated metabolism heal an individual completely, but age the creature a week (as opposed to a day), due to the stresses of the artificially high metabolic rate.\n\nThe material component for this spell is a candle, which must be lit at both ends. The candle must burn for the duration of the spell; if it is extinguished, the spell ends prematurely. The candle is completely burned if the spell runs its normal course.\n\nNotes: Restricted to chronomancers; very rare. (Updated from DRAGON Magazine.)"
+        }
+      ]
+    },
+    {
+      "name": "Accuracy",
+      "key": "wizard-1-accuracy",
+      "type": "Wizard",
+      "level": 1,
+      "page": 22,
+      "endPage": 22,
+      "sections": [
+        {
+          "page": 22,
+          "title": "Accuracy",
+          "text": "(Enchantment/Charm)\n(Geometry)\nReversible\n\nLevel: 1\nRange: 10 ft.\nComponents: V, S, M\nCasting Time: 1 rd.\nDuration: 1 rd./level\nArea of Effect: 1 missile/level\nSaving Throw: None\n\nUsing this spell, a wu jen can temporarily enchant missiles, both normal and magical, to improve the chance of hitting distant targets. Missiles that can be so enchanted include all items that can be discharged or thrown by a normal man-sized creature. A bundle of arrows could be so enchanted, but the bolt fired by a ballista could not. Likewise, a stone thrown by a giant is not affected by this spell nor could the boulder thrown by an individual wearing a girdle of giant strength be affected.\n\nUpon casting the spell, the missile is enchanted and glows faintly, making it easy to distinguish from normal missiles. For the duration of the spell, all range categories for the missile are double their normal range. Thus, an arrow fired from a daikyu (great bow) would have ranges in yards of 140 (short), 280 (medium), and 420 (long) instead of the normal 70, 140, and 210 yards. This improves the accuracy of the missile since the range modifiers may be less than those that would normally apply. The enchantment remains on the missile until the duration ends. It is possible that a missile fired at an opponent could be fired back, if it could be easily found.\n\nThe spell requires brush and ink, which are used to write a mystical character on each missile so enchanted.\n\nThe reverse of this spell, inaccuracy, is cast upon a creature, not a missile. For the duration of the spell, all missiles fired at that creature are treated as if the target were one range category farther away than it actually is. Short range becomes medium range, medium range becomes long range, and a long range target is considered out of range. A thick piece of ground glass is required for the reverse of the spell.\n\nNotes: Common in oriental settings; otherwise very rare."
+        }
+      ]
+    },
+    {
+      "name": "Acid Bolt",
+      "key": "wizard-4-acidbolt",
+      "type": "Wizard",
+      "level": 4,
+      "page": 23,
+      "endPage": 23,
+      "sections": [
+        {
+          "page": 23,
+          "title": "Acid Bolt",
+          "text": "(Evocation)\n(Alchemy)\n\nLevel: 4\nRange: 60 yds. + 10 yds./level\nComponents: V, S\nCasting Time: 4\nDuration: Instantaneous\nArea of Effect: 1 or 2 creatures\nSaving Throw: None\n\nThis spell summons two teardrop-shaped bolts of flesh-corrosive force that dart forth from the caster’s hands to strike their targets unerringly. Each target must be a single creature that the caster can see and distinguish from others during casting. Once hurled, a bolt will follow a fleeing target out of the caster’s view and dodge around obstacles and other creatures, even those who move to intercept it. The caster cannot aim the bolts at specific body parts, areas, or carried items.\n\nAny being struck by an acid bolt suffers 4d4 points of damage. Skeletal or noncorporeal undead and nonliving objects (even wood and cloth) are unaffected by an acid bolt.\n\nNotes: Rare spell. (Updated from DRAGON Magazine.)"
+        }
+      ]
+    },
+    {
+      "name": "Acid Bolt — Drow",
+      "key": "wizard-4-acidboltdrow",
+      "type": "Wizard",
+      "level": 4,
+      "page": 23,
+      "endPage": 23,
+      "sections": [
+        {
+          "page": 23,
+          "title": "Acid Bolt — Drow",
+          "text": "(Conjuration)\nLevel: 4\nRange: 200 yds.\nComponents: V, S, M\nCasting Time: 4\nDuration: Instantaneous + 1 rd./3 levels\nArea of Effect: Special\nSaving Throw: Special\n\nThe caster creates a continuous, straight stream of shimmering liquid that emerges from the caster’s hand, and can be aimed, using the caster’s attack roll to attain a “direct hit.” On impact, the bolt forms a 10-foot radius sphere of acid, and explodes outward in a burst of liquid.\n\nCreatures in the sphere of acid suffer 4d4 damage and each exposed item they wear or carry must make a saving throw vs. acid. Creatures hit by the sphere take damage for multiple rounds, unless the acid is somehow neutralized. The continuing effect is an additional 1d4 points of acid damage per three levels of the caster per round. The effect lasts 1 round for every three experience levels of the caster. Thus a 10th-level caster’s acid bolt lasts for a maximum of three additional rounds, inflicting 3d4 additional points of acid damage per round. The acid can be countered by dousing the victim in at least a half gallon of water, wine, or similar liquid, or other measures deemed sufficient by the DM.\n\nCreatures struck by splashes from the acid bolt (any creature within a 20-foot radius danger zone) take 2d4 points of acid splash damage. Splash damage is only taken for the round in which the bolt strikes and generally won’t require item saving throws.\n\nThe material components of this spell are spittle from the caster, a dart, thorn, needle, or icicle, a crystal or glass sphere of any size, and a clear glass vial of acid.\n\nNotes: Common for drow; otherwise rare."
+        }
+      ]
+    },
+    {
+      "name": "Acid Lash",
+      "key": "wizard-3-acidlash",
+      "type": "Wizard",
+      "level": 3,
+      "page": 23,
+      "endPage": 24,
+      "sections": [
+        {
+          "page": 23,
+          "title": "Acid Lash",
+          "text": "(Evocation)\n\nLevel: 3\nRange: 0\nComponents: V, S, M\nCasting Time: 3\nDuration: 3 rds.\nArea of Effect: Creates 1 lash\nSaving Throw: None\n\nThis spell brings into being a vivid, purple, radiant line of magical force projecting from one of the caster’s hands. Weightless, it crackles and wavers constantly, yet always projects straight out from the caster’s forearm, like a lance. An acid lash is 7 feet in length. It rebounds from solid barriers that restrict its full length, bending in random directions. This poses no harm to the wielder. The caster of an acid lash cannot be harmed by it.\n\nAn acid lash can be swept back and forth to strike opponents. It bends around solid bodies that it is pulled through, passing easily. Though most casters employ an acid lash against a single opponent, it can deal damage to any number of foes—or friendly beings, for that matter—in certain situations. For example, it can be held across a doorway to harm all who pass through, or thrust directly out at charging foes.\n\nAn acid lash has no solidity; it is actually a corrosive field that deals 4d4 points of damage (8d4 to undead). The lash strikes with a THAC0 of 14 because of the ease of striking foes with a sidewise, sweeping motion, but even if the lash is cut across a foe and back many times during a round, 4d4 points of damage is all that is dealt to a given being in a single round. The corrosive"
+        },
+        {
+          "page": 24,
+          "text": "field is not hampered by armor, but as it is not true acid, it does no harm to armor, other metal, or even leathers.\n\nWhile employing an acid lash, the caster cannot directly wield any two-handed weapon or any item larger than a dagger (held or thrown) in the other hand, and cannot cast any spell having a somatic component. An acid lash can be banished instantly by a silent act of will if the caster desires.\n\nThe material components of an acid lash are at least three drops of any acidic liquid.\n\nNotes: Rare in the FORGOTTEN REALMS setting; virtually unknown elsewhere."
+        }
+      ]
+    },
+    {
+      "name": "Acid Rain — Red Wizard",
+      "key": "wizard-6-acidrainredwizard",
+      "type": "Wizard",
+      "level": 6,
+      "page": 24,
+      "endPage": 24,
+      "sections": [
+        {
+          "page": 24,
+          "title": "Acid Rain — Red Wizard",
+          "text": "(Alteration)\n\nLevel: 6\nRange: 30 yds.\nComponents: V, S, M\nCasting Time: 6\nDuration: 1 rd./level\nArea of Effect: 3-ft. diam./level circle\nSaving Throw: ½\n\nThis spell creates an intense storm of burning, corrosive acid over a circle 3 feet in diameter for each level of the caster (a 12th-level wizard can cast the spell in a 36-foot diameter circle). The acid inflicts 6d4+6 points of damage per round as long as the target remains within the area of effect. In addition, exposed equipment must save vs. acid each round that it is in contact with the spell, or be destroyed.\n\nThe material component of this spell is a vial of strong acid.\n\nNotes: Restricted to the Red Wizards of Thay or those trained by them; common."
+        }
+      ]
+    },
+    {
+      "name": "Acid Storm",
+      "key": "wizard-7-acidstorm",
+      "type": "Wizard",
+      "level": 7,
+      "page": 24,
+      "endPage": 24,
+      "sections": [
+        {
+          "page": 24,
+          "title": "Acid Storm",
+          "text": "(Evocation)\n(Alchemy, Water)\n\nLevel: 7\nRange: 10 yds./level\nComponents: V, S, M\nCasting Time: 7\nDuration: 1 rd./level\nArea of Effect: 20 ft. radius, up to 20 ft. high\nSaving Throw: ½\n\nThis deadly spell unleashes a downpour of magical, gelatinous acid droplets. All creatures within the area of effect are coated by globs of gooey acid. The acid can be washed off only with wine, vinegar, or by a successful dispel magic or similar spell. The acid remains present for 1 round per level of the caster, then vanishes.\n\nCreatures coated by the acid suffer 1d4 hit points of damage each round during rounds 1–3, 1d6 points in each of rounds 4–6, and 1d8 points on each round thereafter. Creatures that successfully save vs. spell during the first round suffer only half damage from the acid for the remaining rounds. When the spell expires, no further damage is inflicted. Acid damage can be healed through any means except regeneration.\n\nThe material component is a drop of acid.\n\nNotes: Uncommon spell (ToM)."
+        }
+      ]
+    },
+    {
+      "name": "Adhesion",
+      "key": "wizard-1-adhesion",
+      "type": "Wizard",
+      "level": 1,
+      "page": 24,
+      "endPage": 24,
+      "sections": [
+        {
+          "page": 24,
+          "title": "Adhesion",
+          "text": "(Alteration)\n(Alchemy)\n\nLevel: 1\nRange: Touch\nComponents: V, S, M\nCasting Time: 1 rd.\nDuration: 1 turn/level\nArea of Effect: 2 objects\nSaving Throw: Special\n\nThis dweomer causes two solid objects to adhere to one another for the duration of the spell. The caster must touch the juncture between the objects while intoning the spell. The adhered objects can be separated by a successful bend bars/lift gates check, by means of a dispel magic spell, or by exerting a force of more than 1,000 pounds plus 100 pounds per caster level (about two horsepower at 1st level). If the spell is employed against materials or objects worn or carried by an unwilling creature, the subject gains a saving throw vs. spell to avoid the effect.\n\nThe material component is a pinch of powdered horse’s hoof.\n\nNotes: Uncommon spell. (Updated from POLYHEDRON Newszine.)"
+        }
+      ]
+    },
+    {
+      "key": "wizard-3-agetodestructionninja",
+      "name": "Age to Destruction — Ninja",
+      "type": "Wizard",
+      "level": 3,
+      "page": 27,
+      "endPage": 27,
+      "sections": [
+        {
+          "page": 27,
+          "title": "Age to Destruction — Ninja",
+          "text": "(Alteration, Necromancy)\nLevel: 3 or\nRange: 2 ft./level\nComponents: S\nCasting Time: 1 rd.\nDuration: Instantaneous\nArea of Effect: 1 object (3 cubic ft.)\nSaving Throw: Neg.\nWith this spell, the ninja can age any nonliving\nmaterial (of a maximum volume of 3 cubic feet)\nby about 100 years. An object affected by the\nspell makes an item saving throw vs. disintegration to avoid the spell’s effect.\nAn object that fails its saving throw suffers\nthe ravages of a hundred years of aging, on the\ninside. On the outside it appears normal, but a\nlittle more weathered than before. Stone items\nare affected very little, but wood rots, metal\nrusts or corrodes through, and other materials\nsuffer similar results. The next time an object\naffected by this spell is picked up or otherwise\nused, it crumbles into ruin. If the object is\nalready under strain when the spell is cast on it,\nit gives way immediately.\nThis spell allows a spellcaster to sabotage crucial objects or pieces of equipment: a ladder rung,\na wooden step, the sword of an enemy, etc. A fleeing ninja can use this spell to drop a portcullis,\nbooby trap a stairway he has just descended, or\ndestroy a weapon about to be wielded against him.\nIt will not allow the ninja to sink a boat; the keel\nexceeds the spell’s volume limitations. (However, a\nhull patch that does not exceed the volume limitation could be destroyed by the spell.)\nThe spell does not affect living creatures. It\nwill not cancel the effects ofa potion of longevity.\nIf cast on such a potion, however, the spell permanently renders the potion useless. A potion of\nlongevity is the only item that does not receive a\nsaving throw against this spell.\nNotes: Restricted to ninja spellcasters and\nthose trained by them; common."
+        }
+      ]
+    },
+    {
+      "key": "wizard-4-animalmagnetism",
+      "name": "Animal Magnetism",
+      "type": "Wizard",
+      "level": 4,
+      "page": 45,
+      "endPage": 45,
+      "sections": [
+        {
+          "page": 45,
+          "title": "Animal Magnetism",
+          "text": "(Enchantment/Charm)\nLevel: 4\nRange: Touch\nComponents: V, S, M\nCasting Time: 2 hrs.\nDuration: 1 breeding season\nArea of Effect: 2 creatures\nSaving Throw: Neg.\nThis spell is often used by wizards carrying out\nbreeding projects. Success raises the chance of a\nsuccessful mating by 5% per level of the wizard, to\namaximum of 95%, assuming the subjects are not\nsterile. This spell does not guarantee a viable offspring, merely a successful mating. It can be cast\nonce per pair per mating season. It fails if used on\ncreatures that do not have a specific mating season.\nThe material component is a hair, scale,\nfeather, or similar item from each creature.\nNotes: Very rare spell. (Updated from IMAGINE\nMagazine.)"
+        }
+      ]
+    },
+    {
+      "key": "wizard-7-anticipation",
+      "name": "Anticipation",
+      "type": "Wizard",
+      "level": 7,
+      "page": 51,
+      "endPage": 51,
+      "sections": [
+        {
+          "page": 51,
+          "title": "Anticipation",
+          "text": "(Divination)\nLevel: 7\nRange: 0\nComponents: S\nCasting Time: 1\nDuration: 1 rd.\nArea of Effect: 60-ft. radius\nSaving Throw: None\nThis powerful spell allows the caster to correctly know what attacks and other actions all\nbeings within 60 feet at the time of casting will\nattempt on the following round, so the caster can\nact accordingly. For each weapon attack to occur,\nthe information gained is the type of weapon to\nbe used, whether the weapon is magical (but not\nwhat magical power will be used), and the\nattacker’s intended target.\nIf the attack is to be a spell, the intended target\nor area of effect of the spell is revealed, but not\nthe type of spell. For activities involving items,\nthe precise item to be used is learned. Often this\nreveals the presence of hidden items to the caster.\nUndead beings and creatures from other planes\ncannot be “read” by this spell. Note that the spell\nreveals the presence (but not location) of invisible\nor disguised beings by communicating their\nintended activities to the caster.\nNotes: Restricted to the Seven Sisters, their\napprentices, selected Harpers, and diviners; rare."
+        }
+      ]
+    }
+  ],
+  "2": [
+    {
+      "name": "Elemental Aura",
+      "key": "wizard-9-elementalaura",
+      "type": "Wizard",
+      "level": 9,
+      "page": 299,
+      "endPage": 299,
+      "sections": [
+        {
+          "page": 299,
+          "title": "Elemental Aura",
+          "text": "(Abjuration, Evocation)\n(Air, Earth, Fire, Water)\n\nLevel: 9\nRange: 0\nComponents: V\nCasting Time: 1 rd.\nDuration: 1 hr./level\nArea of Effect: The caster\nSaving Throw: None\n\nThis spell has four very different effects depending on the type of elemental aura cast (air, earth, fire, water). The aura cannot be conferred upon another creature. It is not possible to benefit from more than one aura at one time. Elemental mages are restricted to the auras of their own element.\n\nEach aura is three inches thick and covers the caster’s entire body. An aura of air is hazy white in color, an aura of earth is dull gray, an aura of fire is flickering red, and an aura of water is shimmering blue. The auras have these effects.\n\nAIR\n• immunity to gas and air-based attacks\n• total protection from physical attacks by creatures of the elemental plane of Air\n• ability to cast fly and protection from normal missiles, once each.\n\nEARTH\n• immunity to attacks from nonmagical weapons made of stone or metal\n• immunity to physical attacks by creatures of the elemental plane of Earth\n• ability to breathe and move at full movement rate within the element of earth\n• ability to cast wall of stone once\n\nFIRE\n• immunity to normal and magical fire\n• total protection from physical attacks by creatures of the elemental plane of Fire\n• ability to breathe and move at full movement rate within the element of fire\n• total protection from hostile environmental effects while traveling the plane of Fire\n• ability to cast wall of fire once\n\nWATER\n• immunity to water and cold-based attacks\n• total protection from physical attacks by creatures of the plane of Water\n• ability to breathe and move at full movement rate within the element of water\n• ability to cast wall of ice once\n\nWOOD (Oriental only)\n• immunity to wooden weapons\n• total protection from plant-based attacks (except molds and fungi)\n• ability to pass without trace at will\n• ability to “plant” self in an area with sun and water, regaining 1 hit point per hour\n• ability to speak with plants once\n\nThe auras do not restrict the caster in any way. The caster is free to move and act normally while under the influence of an aura.\n\nNotes: Common for all Elemental mages; otherwise uncommon (ToM)."
+        }
+      ]
+    },
+    {
+      "name": "Elemental Burst",
+      "key": "wizard-1-elementalburst",
+      "type": "Wizard",
+      "level": 1,
+      "page": 299,
+      "endPage": 300,
+      "sections": [
+        {
+          "page": 299,
+          "title": "Elemental Burst",
+          "text": "(Conjuration)\n(Air, Fire, Stone, Water, Wood)\n\nLevel: 1\nRange: 60 yds.\nComponents: V, S\nCasting Time: 3\nDuration: Instantaneous\nArea of Effect: 10-ft. diameter\nSaving Throw: ½\n\nUpon uttering a twisted phrase of great potency, the wu jen indicates the target point within the range of the spell. The target point must be an item composed of one of the five elements wood, fire, water, stone, or air. The element then releases the magical energy within it in a sudden burst. In no case does the spell noticeably affect the structure of the targeted item.\n\nAir: An air burst creates a concussive wave, stunning all in the area of effect for 1 to 2 rounds"
+        },
+        {
+          "page": 300,
+          "text": "unless a successful saving throw vs. spell is made.\n\nFire: A fire shoots off glowing sparks, causing 1d4 points of damage and a successful saving throw vs. spell results in no damage. The sparks have a 5% chance of igniting flammable objects in the area of effect.\n\nStone and Wood: Stone and wooden items throw off sharp slivers in all directions out to the radius of the spell. All within the area of effect must make a successful saving throw vs. spell or suffer 1d8 points of damage. The damage is halved if the saving throw is made.\n\nWater: Water pushes out in a strong wave, knocking down all who fail to make a saving throw vs. spell. Boats and vessels are unaffected by the wave.\n\nNotes: Common in oriental settings; uncommon for Elemental mages; otherwise very rare."
+        }
+      ]
+    },
+    {
+      "name": "Elemental Control",
+      "key": "wizard-5-elementalcontrol",
+      "type": "Wizard",
+      "level": 5,
+      "page": 300,
+      "endPage": 300,
+      "sections": [
+        {
+          "page": 300,
+          "title": "Elemental Control",
+          "text": "(Abjuration)\n(Air, Earth, Fire, Water)\n\nLevel: 5\nRange: 10 yds. + 1 yd./level\nComponents: V, S\nCasting Time: 1 rd.\nDuration: Special\nArea of Effect: 1 elemental or elemental-kin\nSaving Throw: Special\n\nThis spell allows the wizard to seize control of an elemental summoned by someone else. This is determined by the outcome of a special control check, described later.\n\nThe wizard can make only one attempt per elemental; if the wizard does not seize control, no future efforts by the wizard to control the elemental will succeed until the wizard gains an experience level. If the effort is successful, the elemental obeys the wizard for the remainder of its stay on the physical plane.\n\nControl Check: The wizard rolls 1d20 and adds his Wisdom bonus. Add +1 per five levels the wizard has more than the elemental’s Hit Dice (drop fractions). The DM rolls 1d20 and adds the Wisdom bonus of the elemental’s summoner. He adds +1 for every five Hit Dice the elemental has more than the wizard’s level (drop fractions).\n\nIf the wizard has a higher total, then he has seized control. If the rolls are tied, the wizard can wrestle for control (taking no other action the next round) or abandon the control attempt. If he wrestles for control, the elemental loses all actions except melee attacks and the tie is rerolled at the end of the next round. If the summoner has the higher total, then the control elemental spell fails.\n\nNotes: Uncommon for abjurers and Elemental mages; otherwise rare. (Updated from DRAGON Magazine.)"
+        }
+      ]
+    },
+    {
+      "name": "Elemental Form",
+      "key": "wizard-4-elementalform",
+      "type": "Wizard",
+      "level": 4,
+      "page": 300,
+      "endPage": 301,
+      "sections": [
+        {
+          "page": 300,
+          "title": "Elemental Form",
+          "text": "(Alteration)\n(Province: Flame, Sand, Sea, Wind)\n\nLevel: 4\nRange: Touch\nComponents: V, S, M\nCasting Time: 4\nDuration: 1 turn + 1 turn/level\nArea of Effect: Creature touched\nSaving Throw: Neg.\n\nThis spell has four forms, one for each element. The caster must choose which form will be assumed when memorizing the spell: air, earth, fire, or water. In each form, the recipient can move and act without hindrance in a specific elemental environment at a rate of 12. The creature retains its hit points, THAC0, and any spellcasting ability. It also gains a minimum base Armor Class of 4 and an element-based hand-to-hand attack for 1d8 points of damage. Magical weapons are required to hit the creature. Unwilling creatures are entitled to a saving throw vs. spell.\n\nA small vial of the essence of the appropriate type of elemental is required to cast the spell; this"
+        },
+        {
+          "page": 301,
+          "text": "must either be researched and distilled as a potion or bargained for with the genies.\n\nNotes: Common in arabian settings; very rare elsewhere, but most likely in the hands of Elemental mages."
+        }
+      ]
+    },
+    {
+      "name": "Elemental Guide",
+      "key": "wizard-2-elementalguide",
+      "type": "Wizard",
+      "level": 2,
+      "page": 301,
+      "endPage": 301,
+      "sections": [
+        {
+          "page": 301,
+          "title": "Elemental Guide",
+          "text": "(Conjuration/Summoning)\n(Province: Flame, Sand, Sea, Wind)\n\nLevel: 2\nRange: 2 yds.\nComponents: V, S, M\nCasting Time: 2\nDuration: 1 turn/level\nArea of Effect: 30-ft. radius\nSaving Throw: None\n\nEach elemental form of this spell is distinct, and must be learned and memorized separately.\n\nThis spell is much like an elemental form of the spell unseen servant. It conjures a tiny fire sprite, dust devil, pet rock, or a friendly puddle, which serves the caster exactly as an unseen servant does. The caster must conjure the guide from a small amount of the element: a candle flame, a handful of dust, a vial of water, etc. It can serve as a native guide to its own elemental plane, allowing the caster to move while on the plane without getting lost.\n\nThe guide is destroyed if dispelled, sent more than 30 feet from the caster, or if it takes more than 6 points of damage from a breath weapon, area effect spell, or similar attack.\n\nThe spell requires a golden bell and mallet, which are not consumed in the casting.\n\nNotes: Common in arabian settings; uncommon for Elemental mages; rare for others."
+        }
+      ]
+    },
+    {
+      "name": "Elemental Servant",
+      "key": "wizard-7-elementalservant",
+      "type": "Wizard",
+      "level": 7,
+      "page": 301,
+      "endPage": 301,
+      "sections": [
+        {
+          "page": 301,
+          "title": "Elemental Servant",
+          "text": "(Conjuration/Summoning, Enchantment/Charm)\n(Air, Fire, Stone, Water)\n\nLevel: 7\nRange: 0\nComponents: V, S, M\nCasting Time: 1 turn\nDuration: Special\nArea of Effect: 1 elemental\nSaving Throw: Neg.\n\nThis spell allows the wu jen to summon any one of the four types of elementals—air, fire, stone, or water—and compel it to perform a service for the wu jen. Midway through the casting, an elemental of 16 Hit Dice of the appropriate type appears. The caster then states the service he wishes completed. The service must be one that is within the powers of the elemental, can be completed in one day/level of experience of the wu jen or less, and can be done within the natural element of the elemental. Water elementals do not perform services that take them to land, and fire elementals must remain in their fiery realms, for example.\n\nIf the creature makes a successful saving throw vs. spell it disappears instantly, returning to its own plane. If the saving throw is failed, the elemental attempts to fulfill the mission. The wu jen need not supervise the actions of the elemental, agreeing to meet it at some predetermined place when the mission is completed. Typical services include fire elementals forging a blade in the heat of a volcano, water elementals recovering items from the bottom of the ocean, earth elementals producing rare ores from the center of the earth, or air elementals carrying the wu jen to some location. When the mission is completed and the meeting kept, the elemental instantly returns to its own plane. Elementals resent being summoned and forced to perform services and may attempt to exact revenge at some later date.\n\nThe material component for this spell is a large quantity of the appropriate element and a written document stating the exact nature of the service to be done.\n\nNotes: Common in oriental settings; very rare elsewhere."
+        }
+      ]
+    },
+    {
+      "name": "Elemental Turning",
+      "key": "wizard-4-elementalturning",
+      "type": "Wizard",
+      "level": 4,
+      "page": 302,
+      "sections": [
+        {
+          "page": 302,
+          "title": "Elemental Turning",
+          "text": "(Abjuration)\n\nLevel: 4\nRange: Touch\nComponents: V, S, M\nCasting Time: 5\nDuration: 4 + 1d4 rds.\nArea of Effect: 60-ft. radius\nSaving Throw: Neg."
+        },
+        {
+          "page": 302,
+          "text": "This spell allows the wu jen to drive off elementals by uttering a fearsome spell that is their bane. Before casting the spell, the wu jen must determine the type of elemental that is affected. When the spell is cast, all elementals of that type within the area of effect must make a saving throw vs. spell. If the save is successful, the creature can ignore the spell effect. If the saving throw is failed, the creature flees the area of effect and does not enter it again for the duration of the spell.\n\nThe spell centers about the wu jen and moves with him. If the elemental creature is forced into a position where it cannot escape the area of the spell, it disappears to its own plane instead of remaining. The spell does not break the concentration of any creature controlling the elemental.\n\nThe material component for this spell is a pinch of the element opposed to the type being turned, fire for water elementals, earth for air elementals, a puff of breath for earth elementals, and a drop of water for fire elementals.\n\nNotes: Common in oriental settings; uncommon for Elemental mages elsewhere; otherwise very rare."
+        }
+      ]
+    },
+    {
+      "name": "Elevate I — Pluma",
+      "key": "wizard-1-elevateipluma",
+      "type": "Wizard",
+      "level": 1,
+      "page": 302,
+      "sections": [
+        {
+          "page": 302,
+          "title": "Elevate I — Pluma",
+          "text": "(Alteration)\n\nLevel: 1\nRange: 10 yds./level\nComponents: V, S\nCasting Time: 1 rd.\nDuration: 1 turn/level\nArea of Effect: 1 item\nSaving Throw: None"
+        },
+        {
+          "page": 302,
+          "text": "The elevate spell allows the caster to cause an object of pluma to float into the air. This, the most basic, will cause a work of featherweaving to float upward at 1 foot per round. It can lift an object of up to 1 pound/level of the caster in weight. The caster can move it toward or away from him, or cause gentle side to side movement, at no more than 10 feet per round of movement.\n\nNotes: Restricted to Maztican pluma mages and those trained by them; common."
+        }
+      ]
+    },
+    {
+      "name": "Elevate II — Pluma",
+      "key": "wizard-3-elevateiipluma",
+      "type": "Wizard",
+      "level": 3,
+      "page": 302,
+      "sections": [
+        {
+          "page": 302,
+          "title": "Elevate II — Pluma",
+          "text": "(Alteration)\n\nLevel: 3\nRange: 10 yds./level\nComponents: V, S\nCasting Time: 1 rd.\nDuration: 1 hr./level\nArea of Effect: 1 item\nSaving Throw: None"
+        },
+        {
+          "page": 302,
+          "text": "This is a more powerful elevate spell. It is capable of lifting a litter of feathers into the air, and a considerable amount of weight with it. The item to be elevated must be a blanket of featherweaving. (See “plumalitter” under create talisman of pluma).\n\nThe caster can lift an amount of weight on the featherweaving equal to his level times 20 pounds; a 15th-level cleric could elevate 300 pounds on the floating litter.\n\nThe item can be raised at up to 10 feet per round, and can move horizontally at 120 feet per round. It can move into the face of moderate winds, but a truly severe storm will easily overcome it.\n\nNotes: Restricted to Maztican pluma mages and those trained by them; common."
+        }
+      ]
+    },
+    {
+      "name": "Elonia’s Glamer",
+      "key": "wizard-2-eloniasglamer",
+      "type": "Wizard",
+      "level": 2,
+      "page": 305,
+      "sections": [
+        {
+          "page": 305,
+          "title": "Elonia’s Glamer",
+          "text": "(Illusion/Phantasm)\nReversible\n\nLevel: 2\nRange: Touch\nComponents: V, S, M\nCasting Time: 3\nDuration: 1 hr. + 2 turns/level\nArea of Effect: Creature touched\nSaving Throw: Neg."
+        },
+        {
+          "page": 305,
+          "text": "With this spell, the caster enhances the recipient's personal beauty. The recipient's eyes become brighter, the hair and skin become more richly colored and lustrous, teeth become whiter, etc. The recipient is surrounded by a subtle glow in dim light and is covered with minute sparkles in bright light. These effects raise the recipient's Charisma (or Appearance/Comeliness) score by two points (19 maximum). The effect is completely illusory and can be disbelieved. The material component is a pinch of ruby dust.\n\nThe reverse of this spell, Elonia's bane, casts a lackluster pall over the recipient that reduces Charisma by two points (minimum 2). The material component for this version is a pinch of chalk.\n\nNotes: Rare or very rare spell. (Updated from DRAGON Magazine.)"
+        }
+      ]
+    },
+    {
+      "name": "Elude Blow",
+      "key": "wizard-4-eludeblow",
+      "type": "Wizard",
+      "level": 4,
+      "page": 305,
+      "sections": [
+        {
+          "page": 305,
+          "title": "Elude Blow",
+          "text": "(Abjuration)\n(Force)\nReversible\n\nLevel: 4\nRange: 10 yds./level\nComponents: V, S\nCasting Time: 1\nDuration: 1 rd.\nArea of Effect: 20-ft. radius\nSaving Throw: None"
+        },
+        {
+          "page": 305,
+          "text": "The wizard can select any melee strikes in the area of effect and make them miss. Both weapons and natural attacks (claws, teeth, etc.), including touch-delivered spells, appear to be knocked aside by an unseen force. The spell takes effect either in the round of casting, or in the following round, as the caster decides at the instant of casting.\n\nThe caster can affect one creature per level. The spell has no effect on any creature with more Hit Dice or levels than the caster has experience levels. Creatures immune to most magic, such as golems, and those of demigod status or better are not affected. All of these count against the wizard's limit if targeted.\n\nThe reverse of this spell, doomstrike, has the same range, area of effect, and limitations as elude blow, but all melee strikes selected in the area receive a +4 bonus to attack rolls.\n\nNotes: Uncommon for abjurers and Force mages; otherwise rare."
+        }
+      ]
+    },
+    {
+      "name": "Embalm",
+      "key": "wizard-2-embalm",
+      "type": "Wizard",
+      "level": 2,
+      "page": 306,
+      "sections": [
+        {
+          "page": 306,
+          "title": "Embalm",
+          "text": "(Necromancy)\n\nLevel: 2\nRange: Touch\nComponents: V, S, M\nCasting Time: 2 rds.\nDuration: Instantaneous\nArea of Effect: 1 corpse\nSaving Throw: None"
+        },
+        {
+          "page": 306,
+          "text": "An embalm spell enables the caster to protect a corpse (or a part thereof) against the natural forces of decay and dissolution, until some later time when it is needed for a spell. If the embalmed cadaver is later animated as a zombie, golem, or other form of animated undead, the creature gains +2 hit points per Hit Die (8 hp per Hit Die maximum) because of the greater strength and resiliency imparted by the spell to the dead tissue. The spell has no beneficial effect if cast on skeletal remains or on previously animated undead.\n\nThus preserved, a corpse permanently retains the same odor and appearance it had at the time of casting. The embalm spell does not reverse the effects of putrefaction, but it does prevent any further decay of an individual's physical remains. Unlike more powerful spells (such as Nulathoe's ninemen or the priest spell spirit bind), the embalm spell does not facilitate subsequent resurrection of a corpse.\n\nThe material component is a salve of rare unguents worth 100 gp.\n\nNotes: Restricted to necromancers; uncommon."
+        }
+      ]
+    },
+    {
+      "name": "Emotion",
+      "key": "wizard-4-emotion",
+      "type": "Wizard",
+      "level": 4,
+      "page": 306,
+      "sections": [
+        {
+          "page": 306,
+          "title": "Emotion",
+          "text": "(Enchantment/Charm)\n(Song)\n\nLevel: 4\nRange: 10 yds./level\nComponents: V, S\nCasting Time: 4\nDuration: Special\nArea of Effect: 20-ft. cube\nSaving Throw: Neg."
+        },
+        {
+          "page": 306,
+          "text": "When this spell is cast, the wizard can create a single emotional reaction in the subject creatures. The following are typical:\n\n1. Courage: This emotion causes the creatures affected to become berserk, fighting with a +1 bonus to the attack dice, causing +3 points of damage, and temporarily gaining 5 hit points. The recipients fight without shield and regardless of loss of life, never checking morale. This spell counters (and is countered by) fear.\n2. Fear: The affected creatures flee in panic for 2d4 rounds. It counters (and is countered by) courage.\n3. Friendship: The affected creatures react more positively (for example, tolerance becomes goodwill). It counters (and is countered by) hate.\n4. Happiness: This effect creates joy and a feeling of complacent well-being, adding +4 to all reaction rolls and making attack unlikely unless the creatures are subject to extreme provocation. It counters (and is countered by) sadness.\n5. Hate: The affected creatures react more negatively (for example, tolerance becomes negative neutrality). It counters (and is countered by) friendship.\n6. Hope: The effect of hope is to raise morale, saving throw rolls, attack rolls, and damage caused by +2. It counters (and is countered by) hopelessness.\n7. Hopelessness: The affected creatures submit to the demands of any opponent: surrender, get out, etc. Otherwise, the creatures are 25% likely to do nothing in a round, and 25% likely"
+        },
+        {
+          "page": 307,
+          "text": "to turn back or retreat. It counters (and is countered by) hope.\n8. Sadness: This creates unhappiness and a tendency toward maudlin introspection. This emotion penalizes surprise rolls by −1 and adds +1 to initiative rolls. It counters (and is countered by) happiness.\n\nAll creatures in the area at the instant the spell is cast are affected unless successful saving throws vs. spell are made, adjusted for Wisdom. The spell lasts as long as the wizard continues to concentrate on projecting the chosen emotion. Those who fail the saving throw against fear must roll a new saving throw if they return to the affected area.\n\nNotes: Common spell (PHB)."
+        }
+      ],
+      "endPage": 307
+    },
+    {
+      "name": "Empathic Control",
+      "key": "wizard-2-empathiccontrol",
+      "type": "Wizard",
+      "level": 2,
+      "page": 307,
+      "sections": [
+        {
+          "page": 307,
+          "title": "Empathic Control",
+          "text": "(Enchantment/Charm)\n(Mentalism)\n\nLevel: 2\nRange: 60 yds.\nComponents: V, S\nCasting Time: 2\nDuration: Special\nArea of Effect: 1 creature\nSaving Throw: Neg."
+        },
+        {
+          "page": 307,
+          "text": "A more powerful version of the empathic seizure spell, empathic control allows the wizard to seize the mind and control the body of a single creature within the spell's range. Creatures of more than 6 Hit Dice or levels, undead, nonintelligent or mindless creatures, and creatures warded by protection from evil are immune to empathic control. The subject is entitled to a saving throw vs. spell to resist the wizard's control.\n\nThe creature remains aware while under the wizard's command. It cannot be forced to act against its nature or perform obviously self-destructive acts. For example, an orc could be compelled to flee or surrender, but it could not be ordered to let an enemy cut its throat or to fall on its sword. If such an order is given, the victim immediately gains a new saving throw with a +4 bonus to break free of the wizard's influence. The caster suffers damage equal to 25% of the damage taken by the controlled creature while under his influence, due to empathic shock (round fractions down).\n\nThe spell ends when the caster loses sight of the controlled creature for any reason, ceases to concentrate on maintaining his control, or takes damage other than empathic shock. Note that the caster can send the controlled creature beyond the initial casting range, as long as it remains in sight.\n\nNotes: Common for mentalists; uncommon for necromancers or enchanters; otherwise rare. (Updated from POLYHEDRON Newszine.)"
+        }
+      ]
+    },
+    {
+      "name": "Empathic Link",
+      "key": "wizard-3-empathiclink",
+      "type": "Wizard",
+      "level": 3,
+      "page": 307,
+      "sections": [
+        {
+          "page": 307,
+          "title": "Empathic Link",
+          "text": "(Enchantment/Charm)\n(Mentalism)\n\nLevel: 3\nRange: 10 yds./level\nComponents: V, S\nCasting Time: 3\nDuration: 5 rds./level\nArea of Effect: 1 creature\nSaving Throw: Special"
+        },
+        {
+          "page": 307,
+          "text": "This spell allows the caster to make empathic contact with a creature and use its sensory abilities by concentrating on them. The caster can use this spell to see through another's eyes, hear through his ears, and so on. No saving throw is allowed for creatures of animal intelligence, but unwilling creatures of semi-intelligence or greater receive a saving throw vs. spell. Nonintelligent and unratable creatures are immune, as are creatures warded by protection from evil (or its reverse, protection from good). Elves and other creatures with immunity to charm spells are affected by this spell normally.\n\nOnce per round, the caster can try, if desired, to control the actions of a linked subject by concentrating upon the link to the exclusion of all other activities. The subject receives a saving throw vs. spell to fight off the caster's influence. Failure means that the caster can command the subject to perform a specific, short action. If the subject succeeds, the empathic link remains in effect, but the desired action is not carried out. A third failure to force control in this way breaks the entire spell.\n\nA caster who establishes control can direct the subject within certain limits. The subject cannot be ordered to act against its nature or to engage in self-destruction; any such orders are ignored, and the creature immediately gains a new saving throw to break the entire spell with a +4 bonus.\n\nThe link lasts as five rounds per level of the caster, although the caster can end it earlier if desired. Once established, the link has unlimited range. The caster cannot cast spells or attack while the link exists.\n\nThe empathic link is somewhat dangerous, as the wizard takes 25% of any damage suffered by the subject creature due to empathic shock (round down). A caster who is using the subject's sensory"
+        },
+        {
+          "page": 308,
+          "text": "abilities can be affected by special visual, auditory, or olfactory attacks against the subject, such as a basilisk's gaze, a banshee's wail, or ghast stench.\n\nNotes: Common for mentalists; uncommon for enchanters and necromancers; otherwise very rare. (Updated from POLYHEDRON Newszine.)"
+        }
+      ],
+      "endPage": 308
+    },
+    {
+      "name": "Empathic Seizure",
+      "key": "wizard-1-empathicseizure",
+      "type": "Wizard",
+      "level": 1,
+      "page": 308,
+      "sections": [
+        {
+          "page": 308,
+          "title": "Empathic Seizure",
+          "text": "(Enchantment/Charm)\n(Mentalism)\n\nLevel: 1\nRange: 30 yds.\nComponents: V, S\nCasting Time: 1\nDuration: Special\nArea of Effect: 1 creature\nSaving Throw: Neg."
+        },
+        {
+          "page": 308,
+          "text": "This spell enables the caster to seize the mind of a single creature and hold its body rigid. Creatures of more than 6 Hit Dice or levels, mindless or sightless creatures, and those under the influence of a protection from evil spell (or its reverse) are immune to the effects of the spell. Elves and other creatures with immunity to charm spells are affected by this spell normally.\n\nTo establish the effect, the caster must meet the victim's gaze. A victim who fails a saving throw vs. spell is held immobile until the caster takes damage (other than empathic shock) or ceases to concentrate on maintaining the spell. If the immobilized creature is injured while in the caster's power, the caster suffers empathic shock damage equal to 25% of the damage inflicted upon the subject (round fractions down), and must make a successful saving throw vs. death magic to maintain the seizure.\n\nNotes: Common for mentalists; uncommon for enchanters and necromancers; otherwise rare. (Updated from POLYHEDRON Newszine.)"
+        }
+      ]
+    },
+    {
+      "name": "Empathic Wound Transfer",
+      "key": "wizard-4-empathicwoundtransfer",
+      "type": "Wizard",
+      "level": 4,
+      "page": 308,
+      "sections": [
+        {
+          "page": 308,
+          "title": "Empathic Wound Transfer",
+          "text": "(Necromancy)\n\nLevel: 4\nRange: Touch\nComponents: V, S, M\nCasting Time: 1 rd.\nDuration: Instantaneous\nArea of Effect: Creature touched\nSaving Throw: None"
+        },
+        {
+          "page": 308,
+          "text": "By casting this spell, a necromancer transfers some of the wounds of another creature to himself, thereby partially curing the recipient. Up to 2 hit points per level of the caster can be transferred; an 8th-level necromancer could cure an ally of 16 points of damage (but takes 16 points of damage himself).\n\nThis spell cannot restore amputated limbs, drained life levels, or lost life. It cannot undo any continuously acting poison or disease. The spell only temporarily reverses such harm, which will then continue to affect the victim.\n\nThe caster cannot drain his or her own life. Normally, a wizard can transfer only his current hit points. However, if the DM uses the “hovering on death's door” rules, then a caster might voluntarily drain himself to the brink of death (−9 hit points). The caster immediately loses consciousness in this case (as noted in the DMG), but his condition does not deteriorate unless he is further wounded by another agent. At the DM's discretion, this spell enables the caster to immediately restore an incapacitated and dying victim.\n\nHit points lost by the wizard can be regained by normal healing or magic.\n\nAfter the transfer is complete, the wizard"
+        },
+        {
+          "page": 309,
+          "text": "temporarily loses 4 points of Constitution to extreme exhaustion; each point is recovered by one hour of complete rest. If the caster's Constitution drops below 3, unconsciousness results, and full Constitution is not regained for 24 hours.\n\nThe material components are hair and blood from both the recipient and the caster, two newt eyes, and two wolf teeth (each from a different animal). These components are consumed in the casting.\n\nNotes: Restricted to necromancers; rare."
+        }
+      ],
+      "endPage": 309
+    },
+    {
+      "key": "wizard-8-endlessslumber",
+      "name": "Endless Slumber",
+      "type": "Wizard",
+      "level": 8,
+      "page": 314,
+      "endPage": 314,
+      "sections": [
+        {
+          "page": 314,
+          "title": "Endless Slumber",
+          "text": "(Enchantment/Charm)\n(Alchemy)\nLevel: 8\nRange: Touch or special\nComponents: V, S,M\nCasting Time: 8\nDuration: Permanent\nArea of Effect: 1 creature or object\nSaving Throw: None\nThis powerful enchantment places its subject\ncreature in a permanent, unbreakable sleep. While\nsleeping, the creature remains in a state of suspended animation, requiring no air, food, or water.\nSubjects of this spell do not age, but they always\ndream. Even creatures normally resistant or\nimmune to sleep effects are affected by this spell.\nThe endless slumber spell must be cast either\ndirectly on the creature by touch, or else be cast\non an object that delivers the spell to its target. If\ncast on an unwilling, mobile subject, the caster\nmust make a successful attack roll. Failure means\nthe spell is lost.\nIf the spell is cast on an object, the subject\nmust eat the object (such as a fruit), be wounded\nby it (a dagger or arrow), or wear it (as a medallion or ring). Each method of delivering the\nspell has its own limitations. If cast on food, the\nspell dissipates if the object is not eaten within\none day of the enchantment. If cast on a weapon,\nthe enchantment fails if the first attack fails. If\ncast on a decorative object, the enchantment is\nbroken when the token is removed from the\nsleeper.\nDispel magic and limited wish spells do not\naffect this enchantment, but a full wish spell can\ncancel it. Otherwise, the only means of waking\nthe subject of an endless slumber spell is a single\nstrict condition chosen by the caster upon completing the spell. The most famous conditions\ninclude the sleeper’s return to the place of his\nbirth, a solar eclipse, the death of an immortal\ndragon, the kiss of a prince or princess, or even\nthe fall ofa great empire.\nThe material components of this spell are one\nentire, perfect, blue lotus flower and a pure chunk\nof amber.\nNotes: Uncommon for enchanters and Dream\nmages; otherwise rare. (Updated from DRAGON\nMagazine.)"
+        }
+      ]
+    },
+    {
+      "name": "ESP",
+      "type": "Wizard",
+      "level": 2,
+      "page": 324,
+      "endPage": 324,
+      "key": "wizard-2-esp",
+      "sections": [
+        {
+          "page": 324,
+          "title": "ESP",
+          "text": "(Divination)\n(Mentalism)\n\nLevel: 2\nRange: 0\nComponents: V, S, M\nCasting Time: 2\nDuration: 1 rd./level\nArea of Effect: 5 yds./level (90 yds. maximum)\nSaving Throw: None\n\nWhen an ESP spell is used, the caster is able to detect the surface thoughts of any creatures in range—except for those of undead and creatures without minds (as we know them). The ESP is stopped by 2 feet of rock, 2 inches of any metal other than lead, or a thin sheet of lead foil.\n\nThe wizard employing the spell is able to probe the surface thoughts of one creature per round, getting simple instinctual thoughts from lower order creatures. Probes can continue on the same creature from round to round or can move on to other creatures. The caster can use the spell to help determine if a creature lurks behind a door, for example, but the ESP does not always reveal what sort of creature it is. If used as part of a program of interrogation, an intelligent and wary subject receives an initial saving throw. Wisdom modifiers always apply, with a possible additional bonus up to +4 at the DM’s option. If successful, the creature successfully resists and the spell reveals no additional information. If the saving throw is failed, the caster can learn additional information, according to the DM’s ruling. The creature’s Wisdom adjustment applies, as may additional bonuses up to +4, based on the sensitivity of the information sought.\n\nThe material component of this spell is a copper piece.\n\nNotes: Common spell (PHB)."
+        }
+      ]
+    },
+    {
+      "name": "Erdlu Hide",
+      "type": "Wizard",
+      "level": 3,
+      "page": 324,
+      "endPage": 324,
+      "key": "wizard-3-erdluhide",
+      "sections": [
+        {
+          "page": 324,
+          "title": "Erdlu Hide",
+          "text": "(Alteration)\n\nLevel: 3\nRange: Touch\nComponents: V, S, M\nCasting Time: 1 rd.\nDuration: Special\nArea of Effect: 1 creature\nSaving Throw: None\n\nThe wizards of elf nomad tribes of Athas developed this spell to provide an unarmored wizard with effective armor when he needs it the most. This spell causes the recipient’s skin to become as tough as the scaly hide of an erdlu, giving the equivalent of scale mail (AC 6). This armor adds no weight or encumbrance to the wearer, lasting until successfully dispelled or until the wearer sustains cumulative damage greater than 8 hit points, plus 1 hit point per level of the caster. A protected wizard can still cast spells. The erdlu hide spell is cumulative with Dexterity and shield bonuses, but not with any other protective spell, such as giant fur or armor.\n\nThe material components for this spell are a pair of scales from an erdlu.\n\nNotes: Uncommon in a DARK SUN setting; virtually unknown elsewhere."
+        }
+      ]
+    },
+    {
+      "name": "Erik’s Quills",
+      "type": "Wizard",
+      "level": 3,
+      "page": 324,
+      "endPage": 324,
+      "key": "wizard-3-eriksquills",
+      "sections": [
+        {
+          "page": 324,
+          "title": "Erik’s Quills",
+          "text": "(Evocation)\n\nLevel: 3\nRange: 5 yds./level\nComponents: V, S, M\nCasting Time: 3\nDuration: 1 to 3 rds.\nArea of Effect: 1 or 2 creatures within 20 ft.\nSaving Throw: Special\n\nThis enchantment allows the caster to cause a number of magical quills (resembling porcupine quills) to fly from his hands and unerringly strike a chosen target. The quills reach their target even in a melee, and they seek chinks in armor and gaps in clothing when they strike.\n\nA wizard can conjure 2d4 quills, plus 1 quill for every two levels above 5th; thus a 7th-level caster can create 2d4+1 quills. The quills can be directed at no more than two opponents, who must be within 20 feet of each other.\n\nEach quill inflicts 1 point of damage on the initial round. In the second round, a saving throw vs. spell is allowed. Success ends the damage; failure means damage equal to that of the first round is taken.\n\nIn the third round, another saving throw vs. spell is required. Success ends the damage; failure means another round of identical damage is taken. At the end of the third round, all of the quills vanish.\n\nThe enchantment is especially effective against spellcasters, who cannot cast spells while suffering damage from quills. A shield spell requires the caster to make one attack roll for the burst of quills aimed at the protected individual. A miss means the shield spell stopped all of the quills aimed at that individual.\n\nThe material component is a porcupine quill.\n\nNotes: Uncommon or rare spell in Cerilia, the BIRTHRIGHT setting; virtually unknown elsewhere."
+        }
+      ]
+    }
+  ],
+  "3": [
+    {
+      "name": "Monster Summoning VI",
+      "key": "wizard-8-monstersummoningvi",
+      "type": "Wizard",
+      "level": 8,
+      "page": 588,
+      "endPage": 589,
+      "sections": [
+        {
+          "page": 588,
+          "title": "Monster Summoning VI",
+          "text": "(Conjuration/Summoning)\n(Song)\n\nLevel: 8\nRange: Special\nComponents: V, S, M\nCasting Time: 8\nDuration: 7 rds. + 1 rd./level\nArea of Effect: 80-yd. radius\nSaving Throw: None\n\nThis spell is much like the 3rd-level spell monster summoning I, except that it summons 1d3 6th-level monsters. These monsters appear in 1d3 rounds within the spell’s area of effect and attack the caster’s opponents, until either he commands them to cease, the spell duration expires, or the monsters are slain. These creatures do not check morale, and they vanish when slain. If no opponent exists to fight, summoned monsters can, if the wizard can communicate with them, and if they are physically capable, perform other services for the summoning wizard.\n\nThe material components of this spell are a tiny bag and a small (not necessarily lit) candle.\n\nNotes: Common spell (PHB)."
+        },
+        {
+          "page": 589,
+          "title": "Monster Summoning VI",
+          "table": {
+            "headers": [
+              "",
+              "Land"
+            ],
+            "rows": [
+              [
+                "1",
+                "Basilisk"
+              ],
+              [
+                "2",
+                "Beetle, stag"
+              ],
+              [
+                "3",
+                "Carrion crawler"
+              ],
+              [
+                "4",
+                "Dracolisk"
+              ],
+              [
+                "5",
+                "Drider"
+              ],
+              [
+                "6",
+                "Griffon"
+              ],
+              [
+                "7",
+                "Hydra, 8 heads"
+              ],
+              [
+                "8",
+                "Lizard, minotaur"
+              ],
+              [
+                "9",
+                "Lyc, weretiger"
+              ],
+              [
+                "10",
+                "Manticore"
+              ],
+              [
+                "11",
+                "Ogre mane"
+              ],
+              [
+                "12",
+                "Otyugh"
+              ],
+              [
+                "13",
+                "Pyrolisk"
+              ],
+              [
+                "14",
+                "Salamander"
+              ],
+              [
+                "15",
+                "Spider, phase"
+              ],
+              [
+                "16",
+                "Troll"
+              ],
+              [
+                "17",
+                "Wolfwere"
+              ],
+              [
+                "18",
+                "Wraith"
+              ],
+              [
+                "19",
+                "Wyvern"
+              ],
+              [
+                "20",
+                "Yuan-ti, halfbreed"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 589,
+          "table": {
+            "headers": [
+              "",
+              "Aquatic, Salt"
+            ],
+            "rows": [
+              [
+                "1",
+                "Eel, marine"
+              ],
+              [
+                "2",
+                "Narwhal"
+              ],
+              [
+                "3",
+                "Octopus"
+              ],
+              [
+                "4",
+                "Seawolf, greater"
+              ],
+              [
+                "5",
+                "Shark (7–8 HD)"
+              ],
+              [
+                "6",
+                "Snake, giant sea (8 HD)"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 589,
+          "table": {
+            "headers": [
+              "",
+              "Aquatic, Fresh"
+            ],
+            "rows": [
+              [
+                "1",
+                "Eel, marine"
+              ],
+              [
+                "2",
+                "Gar, giant"
+              ],
+              [
+                "3",
+                "Octopus"
+              ],
+              [
+                "4",
+                "Seawolf, greater"
+              ],
+              [
+                "5",
+                "Snake, giant sea (8 HD)"
+              ],
+              [
+                "6",
+                "Vodyanoi (8 HD)"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Monster Summoning VII",
+      "key": "wizard-9-monstersummoningvii",
+      "type": "Wizard",
+      "level": 9,
+      "page": 588,
+      "endPage": 590,
+      "sections": [
+        {
+          "page": 588,
+          "title": "Monster Summoning VII",
+          "text": "(Conjuration/Summoning)\n(Song)\n\nLevel: 9\nRange: Special\nComponents: V, S, M\nCasting Time: 9\nDuration: 8 rds. + 1 rd./level\nArea of Effect: 90-yd. radius\nSaving Throw: None\n\nThis spell is much like the 3rd-level spell monster summoning I, except that it summons one or two 7th-level monsters that appear one round after the spell is cast, or one 8th-level monster that appears two rounds after the spell is cast.\n\nNotes: Common spell (PHB).\n\nNote: The 8th-level monsters that can be summoned by the monster summoning VII spell are listed on page 590."
+        },
+        {
+          "page": 589,
+          "title": "Monster Summoning VII",
+          "table": {
+            "headers": [
+              "",
+              "Land"
+            ],
+            "rows": [
+              [
+                "1",
+                "Basilisk, greater"
+              ],
+              [
+                "2",
+                "Behir or tunnel worm"
+              ],
+              [
+                "3",
+                "Bulette"
+              ],
+              [
+                "4",
+                "Chimera"
+              ],
+              [
+                "5",
+                "Ettin or hill giant"
+              ],
+              [
+                "6",
+                "Golem, flesh"
+              ],
+              [
+                "7",
+                "Gorgon"
+              ],
+              [
+                "8",
+                "Hydra, 10 heads"
+              ],
+              [
+                "9",
+                "Hydra, 8 heads, cryo- or pyro-"
+              ],
+              [
+                "10",
+                "Lizard, fire"
+              ],
+              [
+                "11",
+                "Mummy"
+              ],
+              [
+                "12",
+                "Neo-otyugh"
+              ],
+              [
+                "13",
+                "Pudding, black"
+              ],
+              [
+                "14",
+                "Roper"
+              ],
+              [
+                "15",
+                "Shambling mound"
+              ],
+              [
+                "16",
+                "Slug, giant"
+              ],
+              [
+                "17",
+                "Sphinx, hieraco-"
+              ],
+              [
+                "18",
+                "Troll, 2-headed"
+              ],
+              [
+                "19",
+                "Umber hulk"
+              ],
+              [
+                "20",
+                "Xorn"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 589,
+          "table": {
+            "headers": [
+              "",
+              "Aquatic, Salt"
+            ],
+            "rows": [
+              [
+                "1",
+                "Ray, manta"
+              ],
+              [
+                "2",
+                "Slug, giant sea"
+              ],
+              [
+                "3",
+                "Snake, giant sea (10 HD)"
+              ],
+              [
+                "4",
+                "Squid, giant"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 589,
+          "table": {
+            "headers": [
+              "",
+              "Aquatic, Fresh"
+            ],
+            "rows": [
+              [
+                "1",
+                "Catfish, giant"
+              ],
+              [
+                "2",
+                "Greenhag"
+              ],
+              [
+                "3",
+                "Naga, water"
+              ],
+              [
+                "4",
+                "Snake, giant sea (10 HD)"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 590,
+          "title": "Monster Summoning VIII",
+          "table": {
+            "headers": [
+              "",
+              "Land"
+            ],
+            "rows": [
+              [
+                "1",
+                "Beetle, rhinoceros"
+              ],
+              [
+                "2",
+                "Giant, fire or frost"
+              ],
+              [
+                "3",
+                "Giant, formorian"
+              ],
+              [
+                "4",
+                "Golem, stone"
+              ],
+              [
+                "5",
+                "Gorgimera"
+              ],
+              [
+                "6",
+                "Hydra, 12 heads"
+              ],
+              [
+                "7",
+                "Hydra, lernaean, 8 heads"
+              ],
+              [
+                "8",
+                "Pudding, brown"
+              ],
+              [
+                "9",
+                "Remorhaz"
+              ],
+              [
+                "10",
+                "Rust monster"
+              ],
+              [
+                "11",
+                "Will o’wisp"
+              ],
+              [
+                "12",
+                "Worm, purple"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 590,
+          "table": {
+            "headers": [
+              "",
+              "Aquatic, Salt"
+            ],
+            "rows": [
+              [
+                "1",
+                "Eye of the deep"
+              ],
+              [
+                "2",
+                "Dragon turtle (12 HD)"
+              ],
+              [
+                "3",
+                "Kraken*"
+              ],
+              [
+                "4",
+                "Shark, giant"
+              ],
+              [
+                "5",
+                "Vodyanoi (16 HD)*"
+              ],
+              [
+                "6",
+                "Whale, killer"
+              ],
+              [
+                "7",
+                "Whale, small herbivore (12 HD)"
+              ],
+              [
+                "8",
+                "Worm, mottled (purple)"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 590,
+          "table": {
+            "headers": [
+              "",
+              "Aquatic, Fresh"
+            ],
+            "rows": [
+              [
+                "1",
+                "Slug, giant sea"
+              ],
+              [
+                "2",
+                "Dragon turtle (12 HD)"
+              ],
+              [
+                "3",
+                "Kuo-toan monitor"
+              ],
+              [
+                "4",
+                "Worm, mottled (purple)"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 590,
+          "text": "*This creature is 10% likely to become free-willed if ordered to act against its nature or inclinations."
+        }
+      ]
+    },
+    {
+      "name": "Moon Rune",
+      "key": "wizard-2-moonrune",
+      "type": "Wizard",
+      "level": 2,
+      "page": 590,
+      "endPage": 590,
+      "sections": [
+        {
+          "page": 590,
+          "title": "Moon Rune",
+          "text": "(Alteration)\n(Artifice, Geometry)\n\nLevel: 2\nRange: 0\nComponents: V, S, M\nCasting Time: 2\nDuration: Permanent\nArea of Effect: Up to 1 sq. ft.\nSaving Throw: None\n\nBy using this spell, the wizard can create an invisible mark or rune on any surface. This mark remains invisible until conditions specified at the time of the casting are met. For example, the wizard could specify that the runes are only visible by the light of the moon or by the light of a moon of a certain phase (half, full, etc.), when viewed by an elf, at sunset or sunrise, when viewed by a wizard, when the caster is present, and so on.\n\nThe spell cannot transcribe magical runes, signs, glyphs, or symbols. As many as seven letters or marks can be drawn. Unlike a magic mouth spell, a moon rune is permanent and will appear any time its conditions are met.\n\nBesides appearing when the proper conditions are met, a moon rune also becomes visible if a detect magic, detect invisibility, true seeing, or other such spell or effect is used on it. A read magic spell will reveal the maker’s words, if in magical script. A moon rune cannot be cast on a living creature.\n\nThe rune cannot be dispelled, but it can be removed by the caster or by an erase spell.\n\nA moon rune requires a special mixture of pigment including mithral filings or powder worth at least 100 gp.\n\nNotes: Uncommon spell (PO:SM)."
+        }
+      ]
+    },
+    {
+      "key": "wizard-4-phantomshieldmaidens",
+      "name": "Phantom Shield-Maidens",
+      "type": "Wizard",
+      "level": 4,
+      "page": 595,
+      "endPage": 595,
+      "sections": [
+        {
+          "page": 595,
+          "title": "Phantom Shield-Maidens",
+          "text": "(Summoning)\nLevel: 4\nRange: 50 yds.\nComponents: V, S, M\nCasting Time: 4\nDuration: 3 rds./level\nArea of Effect: Special\nSaving Throw: None\nThis spell summonsa pair of shimmering\nviolet phantom beings that will stay on either\nside of the wizard and protect him from all attackers.\nThe shield-maidens stay close enough to the\ncaster for their shields to help cover the wizard.\nThe shield of one maiden will provide the caster\nwith a +1 Armor Class bonus. If both shieldmaidens protect the same side of the caster with\ntheir shields, the Armor Class bonus is +2. While\nthe shield-maidens can protect the caster from attacks from different directions, they will move\nno farther than 50 feet away from the caster, even\nif the wizard orders them to move away. They\nfollow magically wherever the caster goes.\nThe material components are a pair of small\ncrystal shields tied with string to a miniature\nwooden figure of the caster.\nNotes: Uncommon or rare spell (WoG).\nPhantom Shield-Maiden: AC 4 (phantom\nchain mail and large shield); MV 12; HD 3;\nhp 20 each; Dmg 1d6 (phantom spear);\nTHAC0 17; AL N."
+        }
+      ]
+    },
+    {
+      "key": "wizard-6-mordenkainenslucubration",
+      "name": "Mordenkainen’s Lucubration",
+      "type": "Wizard",
+      "level": 6,
+      "page": 596,
+      "endPage": 596,
+      "sections": [
+        {
+          "page": 596,
+          "title": "Mordenkainen’s Lucubration",
+          "text": "(Alteration)\n(Mentalism)\nLevel: 6\nRange: 0\nComponents: V, S\nCasting Time: 1\nDuration: Instantaneous\nArea of Effect: The caster\nSaving Throw: None\nBy use of this spell, the wizard is able to instantly recall any Ist- through Sth-level spell he\nhas used during the past 24 hours. The spell must\nhave been memorized and actually used during\nthat time period. Mordenkainen’s lucubration\nallows the recovery of only one spell. If the recalled spell requires material components, these\nmust be provided by the caster; the recovered\nspell is not usable until the material components\nare available.\nNotes: Common or uncommon spell (PHB)."
+        }
+      ]
+    },
+    {
+      "key": "wizard-7-mordenkainenssword",
+      "name": "Mordenkainen’s Sword",
+      "type": "Wizard",
+      "level": 7,
+      "page": 599,
+      "endPage": 599,
+      "sections": [
+        {
+          "page": 599,
+          "title": "Mordenkainen’s Sword",
+          "text": "(Evocation)\n(Force)\nLevel: 7\nRange: 30 yds.\nComponents: V, S, M\nCasting Time: 7\nDuration: 1 rd./level\nArea of Effect: Special\nSaving Throw: None\nUpon casting this spell, the wizard brings into\nbeing a shimmering, swordlike plane of force.\nThe spellcaster can mentally wield this weapon\n(to the exclusion of all activities other than\nmovement), causing it to move and strike as if it\nwere being used by a fighter. The basic chance\nfor Mordenkainen’s sword to hit is the same as\nthe chance for a sword wielded by a fighter of\nhalf the level of the spellcaster. For example, if\ncast by a 14th-level wizard, the weapon has the\nsame hit probability as a sword wielded by a 7thlevel fighter.\nThe sword has no magical attack bonuses, but\nit can hit nearly any type of opponent, even those\nnormally struck only by +3 weapons or those\nwho are astral, ethereal, or out of phase. It hits\nany Armor Class ona roll of 19 or 20. It inflicts\n5d4 points of damage to opponents of man size\nor smaller, and 5d6 points of damage to opponents larger than man size. It lasts until the spell\nduration expires, a dispel magic is used successfully upon it, or its caster no longer desires it.\nThe material component is a miniature platinum sword with a grip and pommel of copper\nand zinc (500 gp). The miniature disappears\nupon the completion of the casting.\nNotes: Common or uncommon spell (PHB)."
+        }
+      ]
+    },
+    {
+      "name": "Net",
+      "type": "Wizard",
+      "level": 2,
+      "page": 615,
+      "endPage": 615,
+      "key": "wizard-2-net",
+      "sections": [
+        {
+          "page": 615,
+          "title": "Net",
+          "text": "(Evocation)\n(Alchemy)\n\nLevel: 2\nRange: 5 yds./level\nCasting Time: 2\nComponents: V, S, M\nDuration: 5 rds./level\nArea of Effect: 10-ft. cube\nSaving Throw: Neg.\n\nThis spell, conjures a heavy, sticky weblike net in a 10-foot cube around its target area. The net doesn’t anchor itself to surfaces, but entangles any moving objects or persons within its area.\n\nThose in the area of effect must make saving throws vs. spell. If successful, they manage to dodge the net or break the few strands that hold them. Those who fail are entangled and immobilized for at least one round. They can cut their way free in following rounds or break free if their Strength is greater than 15. The net is not flammable.\n\nThe net spell is a variation of the web spell, but its limitations make it far more useful for use within the city of Waterdeep. The net needs no anchors and can be conjured in mid-air, either to drop on miscreants below or to entangle flying creatures. Its size limitations and shorter duration create fewer problems with traffic and bystanders, since it doesn’t obstruct entire streets like a normal web spell. Due to their flame retardance, multiple nets can be used to help smother small fires as part of a fire-guard.\n\nThe material component is a bit of spider web or rope.\n\nNotes: Known to the Watch-Wizards and Wizard Guild of Waterdeep; common among them."
+        }
+      ]
+    },
+    {
+      "name": "Otiluke’s Acid Cloud",
+      "type": "Wizard",
+      "level": 3,
+      "page": 637,
+      "endPage": 637,
+      "key": "wizard-3-otilukesacidcloud",
+      "sections": [
+        {
+          "page": 637,
+          "title": "Otiluke’s Acid Cloud",
+          "text": "(Evocation)\n(Alchemy)\n\nLevel: 3\nRange: 60 yds.\nComponents: V, S, M\nCasting Time: 3\nDuration: Special\nArea of Effect: 15-ft. radius globe\nSaving Throw: Special\n\nThis spell creates a small crystalline sphere filled with a yellowish-brown mist. The crystal sphere must be used within three rounds or its contents become useless. The sphere can be thrown up to 20 yards as a grenade-like missile. When the sphere shatters, the mist is released, filling the air in a 30-foot radius with yellowish acid fumes.\n\nEverything within the area of effect is affected as if placed in an acid bath. All creatures within the fumes take 4d4 points of acid damage immediately, with no saving throw, and suffer 1d4 points of damage for every additional round of exposure to the fumes. All objects touched by the acid fumes must make a saving throw vs. acid or be eaten away. For every additional round of exposure to the fumes, an item must save again. The acid bath remains in existence for one round per two levels of the caster, but any wind, rain, or turbulent atmospheric condition negates the spell in a round.\n\nThe material component is a small vial of diluted aqua regia (royal water).\n\nNotes: Uncommon or rare spell (WoG)."
+        }
+      ]
+    },
+    {
+      "name": "Otiluke’s Boiling Oil Bath",
+      "type": "Wizard",
+      "level": 2,
+      "page": 637,
+      "endPage": 637,
+      "key": "wizard-2-otilukesboilingoilbath",
+      "sections": [
+        {
+          "page": 637,
+          "title": "Otiluke’s Boiling Oil Bath",
+          "text": "(Conjuration, Evocation)\n(Alchemy)\n\nLevel: 2\nRange: 60 yds.\nComponents: V, S, M\nCasting Time: 2\nDuration: Instantaneous\nArea of Effect: 1 creature\nSaving Throw: Neg.\n\nThis spell creates a cauldron-shaped container of force filled with boiling oil, which appears over the target creature’s head. The cauldron dumps its contents onto the creature unless a successful saving throw vs. spell is made. Success means the creature notes the cauldron’s sudden appearance and leaps clear before the oil is poured. A creature who fails takes the full dose of boiling oil, suffering 3d4 heat damage.\n\nThe material components are a few drops of oil and a pinch of sulphur.\n\nNotes: Uncommon or rare spell (WoG)."
+        }
+      ]
+    },
+    {
+      "name": "Otiluke’s Bubbling Buoyancy",
+      "type": "Wizard",
+      "level": 1,
+      "page": 637,
+      "endPage": 637,
+      "key": "wizard-1-otilukesbubblingbuoyancy",
+      "sections": [
+        {
+          "page": 637,
+          "title": "Otiluke’s Bubbling Buoyancy",
+          "text": "(Alteration)\n(Air, Alchemy)\n\nLevel: 1\nRange: 20 yds./level\nComponents: V, S, M\nCasting Time: 1\nDuration: 1 turn/level\nArea of Effect: 100 lbs./level\nSaving Throw: None\n\nThis spell allows normally non-buoyant objects to float upon a layer of small crystal bubbles filled with air. Up to 100 pounds of matter per level of the caster can be made to float, including gold, lead, stone, or a living creature. An object that has sunk can be raised to the surface if the object is within the spell’s range.\n\nThe material components are a small cork and a pinch of bromine salt.\n\nNotes: Uncommon or rare spell (WoG)."
+        }
+      ]
+    }
+  ],
+  "4": [
+    {
+      "name": "Statue",
+      "key": "wizard-7-statue",
+      "type": "Wizard",
+      "level": 7,
+      "page": 876,
+      "endPage": 876,
+      "sections": [
+        {
+          "page": 876,
+          "title": "Statue",
+          "text": "(Alteration)\n(Alchemy, Earth)\n\nLevel: 7\nRange: Touch\nComponents: V, S, M\nCasting Time: 7\nDuration: 1 hr./level\nArea of Effect: Creature touched\nSaving Throw: Special\n\nWhen a statue spell is cast, the wizard or other creature is apparently turned to solid stone, along with any garments and equipment worn or carried. The initial transformation from flesh to stone requires one full round after the spell is cast.\n\nDuring this initial transformation, there’s a base 18% chance that the targeted creature suffers a system shock failure and dies. The creature must roll percentile dice and add its Constitution score to the roll. If the total is 18 or less, the creature dies. If the total is 19 or more, the creature survives the transformation; the creature can withstand any inspection and appear to be a stone statue, although a faint magic is detected from the stone if someone checks for it. Note that a creature with a Constitution of 18 or more will always survive the transformation.\n\nDespite being in this condition, the petrified individual can see, hear, and smell normally. Feeling is limited to those sensations that can affect the granite-hard substance of the individual’s body—i.e., chipping is equal to a slight wound, but breaking off one of the statue’s arms is serious damage.\n\nThe individual under the magic of a statue spell can return to his normal state instantly, act, and then return to the statue state, if desired, as long as the spell duration is in effect. No other action is possible while in stone form, including psionics.\n\nThe material components of this spell are lime, sand, and a drop of water stirred by an iron bar, such as a nail or spike.\n\nNotes: Common spell (PHB)."
+        }
+      ]
+    },
+    {
+      "name": "Statue Form",
+      "key": "wizard-8-statueform",
+      "type": "Wizard",
+      "level": 8,
+      "page": 876,
+      "endPage": 877,
+      "sections": [
+        {
+          "page": 876,
+          "title": "Statue Form",
+          "text": "(Alteration)\n(Artifice)\n\nLevel: 8\nRange: 40 yds.\nComponents: V, S, M\nCasting Time: 2\nDuration: 15 rds.\nArea of Effect: 20-ft. radius\nSaving Throw: None"
+        },
+        {
+          "page": 877,
+          "text": "When the spell is cast, up to six intelligent creatures within a 20-foot radius of a specially prepared statue have their bodies and life forces transferred into the statue (including a caster who is in the area and so desires).\n\nThereafter, the statue responds each round to the commands of any of the affected creatures with regard to movement, attacks, etc. If two or more conflicting commands are given, initiative among those giving the commands is rolled to determine the controller for the round, with ties broken by rerolls. The statue has a movement rate of 12 and one attack per round. For purposes other than controlling movement and choosing the attack, all those within the statue are involved in its operation.\n\nWhen attacking with the statue, all inhabitants make an attack roll at their own THAC0 with a magical bonus of +4. The highest roll is used as the statue’s attack roll. If the attack is successful, all inhabitants roll 1d6 for damage. The results are added to determine the damage inflicted by the statue’s blow.\n\nAfter 15 rounds (sooner if the caster desires) those within return to their normal forms and the statue crumbles to lifeless gravel.\n\nThe statue has an Armor Class of 0 and can take 76 points of damage before being destroyed. It has a magic resistance of 65%. A stone to flesh spell makes the statue AC 10 permanently, while a rock to mud spell breaching its magic resistance destroys it utterly. Anyone in the statue when it is destroyed is killed instantly. However, since damage short of destruction does not affect the inhabitants, everyone inside when the spell ends reforms whole and well.\n\nBefore this spell can be used, a statue of a 6-foot humanoid must be carved from granite. The statue is sprinkled with a mixture of wormroot, wildroot, and beetroot. Decorative writings and drawings can be added to the statue as desired. A new statue must be created for each use of the spell.\n\nNotes: Very rare spell. (Updated from POLYHEDRON Newszine)."
+        }
+      ]
+    },
+    {
+      "name": "Statue — Wu Jen",
+      "key": "wizard-3-statuewujen",
+      "type": "Wizard",
+      "level": 3,
+      "page": 876,
+      "endPage": 876,
+      "sections": [
+        {
+          "page": 876,
+          "title": "Statue — Wu Jen",
+          "text": "(Alteration)\n\nLevel: 3\nRange: Touch\nComponents: V, S, M\nCasting Time: 3\nDuration: 1 hr./level\nArea of Effect: Creature touched\nSaving Throw: Special\n\nThis spell turns the wu jen or another creature touched into solid stone in a single round. The affected being can still see, hear, and think, and can at will return to normal state almost instantaneously, and can similarly switch back to stone form, and do this repeatedly for the duration of the spell. The statue can be wounded by chipping or breaking off parts, but is hard as granite. For the initial transformation, the creature rolls percentile dice as a system shock roll and adds its Constitution score to the roll. If the total is 18 or less, the creature dies.\n\nThe material components are mortar, sand, and lime, mixed with water and stirred with a bar of iron.\n\nNotes: Restricted to wu jen. Common in oriental settings; otherwise very rare."
+        }
+      ]
+    },
+    {
+      "name": "Steal Enchantment",
+      "key": "wizard-7-stealenchantment",
+      "type": "Wizard",
+      "level": 7,
+      "page": 877,
+      "endPage": 877,
+      "sections": [
+        {
+          "page": 877,
+          "title": "Steal Enchantment",
+          "text": "(Enchantment)\n(Artifice)\n\nLevel: 7\nRange: Touch\nComponents: V, S, M\nCasting Time: 1 hr.\nDuration: Instantaneous\nArea of Effect: 1 item\nSaving Throw: Neg.\n\nThis spell steals the enchantment from one magical item and places it within another, nonmagical item. The two items must be of the same category (blunt weapon, edged weapon, ring, amulet, shield, armor, wand, etc.). The wizard must touch both objects during casting.\n\nThe enchantment can be transferred only to a nonmagical item. Only the enchantment of one item can be transferred; it is not possible to combine two magical items into one item. The new item has all the properties of the original magical item (including the same number of charges, if any).\n\nAt the culmination of the spell, the original magical object is allowed an item saving throw vs. disintegration with all modifiers it is allowed as a magical item. Exceptionally powerful objects (such as holy swords) might automatically succeed at the DM’s discretion. (Recommended: Artifact-level items have no more than a 1% chance to be affected, at best.)\n\nIf the saving throw is successful, the magical object resists the effect and the spell fails. If the roll is failed, either all powers of the original magical item are transferred to the previously nonmagical object or the powers are lost. The base chance for loss of powers is 100%, reduced by −5% per level of the caster. Thus, a 20th-level wizard has no chance of losing the magic. If the enchantment is lost, both items become nonmagical. (Recommended: The chance of losing the powers of an artifact-level item should be no more than 1%, regardless of the caster’s level.)\n\nThe spell requires a nonmagical item that is to receive the enchantment. It must be of equal or greater value than the object to be drained.\n\nNotes: Common for incantatrixes; otherwise, uncommon (ToM)."
+        }
+      ]
+    },
+    {
+      "name": "Stealspell",
+      "key": "wizard-7-stealspell",
+      "type": "Wizard",
+      "level": 7,
+      "page": 878,
+      "endPage": 878,
+      "sections": [
+        {
+          "page": 878,
+          "title": "Stealspell",
+          "text": "(Enchantment/Charm)\n\nLevel: 7\nRange: 10 yds./level\nComponents: V, S\nCasting Time: 7\nDuration: Special\nArea of Effect: 1 spellcaster\nSaving Throw: Neg.\n\nBy means of this incantation, any single spellcaster chosen by the caster must save vs. spell at −1 or suffer the theft of any one memorized spell or spell-like ability use from his or her mind. The stolen spell is determined randomly; the identity of the stolen spell is not revealed by its theft. If no spell is available, the stealspell is wasted.\n\nThe stolen spell is transferred at the end of the round in which the stealspell is cast. A spell in the process of being cast cannot be stolen. The magic of the stealspell works in spite of all known shielding spells, save antimagic shell.\n\nA stolen spell can be cast immediately by the user of this spell, or held in mind up to 24 hours. The casting can be made without understanding or sufficient level to cast the stolen spell. Any spell cast in this fashion is cast as if by the being from whom the spell was stolen.\n\nWhile the spell itself has no material components, any material components required by the stolen spell and carried by the original owner are expended at the time the spell is stolen.\n\nThis powerful magical spell is rarely known beyond the circles of the Witches of Rasheman, and how it came into the hands of Shoon is unknown.\n\nNotes: Common for Incantrixes and the Witches of Rasheman in the FORGOTTEN REALMS setting; otherwise, very rare."
+        }
+      ]
+    },
+    {
+      "name": "Stealth",
+      "key": "wizard-2-stealth",
+      "type": "Wizard",
+      "level": 2,
+      "page": 878,
+      "endPage": 878,
+      "sections": [
+        {
+          "page": 878,
+          "title": "Stealth",
+          "text": "(Alteration)\n(Shadow)\n\nLevel: 2\nRange: Touch\nComponents: V, S, M\nCasting Time: 2\nDuration: 1 turn/level\nArea of Effect: 1 creature\nSaving Throw: None\n\nThis spell mutes sounds made by a creature’s equipment or movement, giving an 80% chance to move silently regardless of equipment carried, terrain, or other factors. It does not hinder normal communication or spellcasting in any way. It provides no protection against alarms or noisy traps triggered by the affected creature. (For this purpose, a “nightingale floor” is considered a trap.)\n\nThe chance for silent movement is not cumulative with other magic, natural abilities, or special devices; only the highest chance applies. Thus, the spell is useless to a thief with a 90% chance for silent movement, or to an individual wearing boots of elvenkind.\n\nThe material component is a small piece of soft leather.\n\nNotes: Rare spell. (Updated from POLYHEDRON Newszine.)"
+        }
+      ]
+    }
+  ]
+}

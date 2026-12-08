@@ -1,0 +1,1045 @@
+{
+  "magicItems": {
+    "adnd2-the-magic-encyclopedia-1": {
+      "filename": "2nd Edition (AD&D)/Accessories/The Magic Encyclopedia Volume 1.pdf",
+      "book": "The Magic Encyclopedia, Volume One",
+      "edition": "2e",
+      "printing": "1992",
+      "offset": 1,
+      "items": [
+        {
+          "name": "The Chemcheaux Teleport Pad",
+          "key": "chemcheaux-teleport-pad",
+          "type": "miscellaneous",
+          "page": 13,
+          "sections": [
+            {
+              "page": 13,
+              "text": "These pads are found only in Chemcheaux Magic Shops. By specifying a number, the person standing on the star-shaped pad is instantly teleported to the pad at the specified Chemcheaux.\n\nIf a teleport pad is stolen, Prismal and several of the strongest mages in his employ teleport themselves to the stolen pad. The mages simply stand on any of the remaining teleport pads, use the number of the Chemcheaux from which the pad is stolen, and they appear at the stolen pad, wherever it is. All the mages who come to retrieve the item are never under the 18th level of experience, and all carry items of extreme power. XP Value 20,000. GP Value 60,000.",
+              "title": "The Chemcheaux Teleport Pad:"
+            }
+          ],
+          "distinct": true
+        },
+        {
+          "name": "Abacus of Calculation",
+          "key": "abacus-of-calculation",
+          "type": "miscellaneous",
+          "page": 19,
+          "sections": [
+            {
+              "page": 19,
+              "text": "This is a wooden frame, about eight by ten inches across, in which several heavy wires are tightly strung parallel to one another. On each wire are ten wooden balls. The balls on the wires can be manipulated to perform simple mathematical operations such as addition, subtraction, multiplication, and division. Complex equations are not possible.",
+              "title": "Abacus"
+            },
+            {
+              "page": 19,
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Abacus, Calculation",
+                    "1,200",
+                    "12,000",
+                    "DRAG073-39"
+                  ]
+                ]
+              }
+            }
+          ],
+          "originalReference": {
+            "book": "Dragon Magazine 73",
+            "page": 39
+          },
+          "distinct": true
+        },
+        {
+          "name": "Accelerator",
+          "key": "accelerator",
+          "type": "miscellaneous",
+          "page": 19,
+          "sections": [
+            {
+              "page": 19,
+              "text": "An accelerator is a fantastic weapon built exclusively by the spacefaring Arcane. The device consists of a beam with a cup at one end and a swivel that allows the operator to rotate the beam. Objects placed into the cup are magically accelerated to incredible speeds and flung out into space in whatever direction the beam is pointing.",
+              "title": "Accelerator"
+            },
+            {
+              "page": 19,
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Accelerator",
+                    "2,000",
+                    "8,000",
+                    "1072-75"
+                  ]
+                ]
+              }
+            }
+          ],
+          "originalReference": {
+            "book": "War Captain's Companion",
+            "page": 75
+          },
+          "distinct": true
+        },
+        {
+          "name": "Honest Obie's All-Night Armor Merchant",
+          "key": "honest-obies-all-night-armor-merchant",
+          "type": "miscellaneous",
+          "page": 23,
+          "sections": [
+            {
+              "page": 23,
+              "text": "When metal is placed into an armor merchant, it pays a fair price as long as it is fed simple dross metal. It pays 1 gp for every 10 lbs. of metal. Anyone putting in useful items, or magical items, will be disappointed. The machine makes no distinction between gold and lead, silver and iron. All it knows is metal. It cannot detect magic; if a sword +5 is dumped in, only the value of the weight of the metal is redeemed.",
+              "title": "Armor Merchant"
+            },
+            {
+              "page": 23,
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Armor Merchant, Honest Obie's All-Night",
+                    "5,000",
+                    "15,000",
+                    "AC11-051"
+                  ]
+                ]
+              }
+            }
+          ],
+          "originalReference": {
+            "book": "The Book of Wondrous Inventions",
+            "page": 51
+          },
+          "distinct": true
+        },
+        {
+          "name": "Teldon's Ever-Glowing Beam",
+          "key": "teldons-ever-glowing-beam",
+          "type": "miscellaneous",
+          "page": 30,
+          "sections": [
+            {
+              "page": 30,
+              "text": "The ever-glowing beam is a short metal tube containing a series of tiny mirrors and lenses. The light coming from a continual light spell contained within is multiplied and shoots forth from the opening at the front of the tube. Any violent shock, direct strike during combat, or fall greater than five feet breaks the lenses and mirrors inside.",
+              "title": "Beam"
+            },
+            {
+              "page": 30,
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Beam, Teldon's Ever-Glowing",
+                    "50",
+                    "500",
+                    "AC11-092"
+                  ]
+                ]
+              }
+            }
+          ],
+          "originalReference": {
+            "book": "The Book of Wondrous Inventions",
+            "page": 92
+          },
+          "distinct": true
+        },
+        {
+          "name": "Gusir's Gifts",
+          "key": "gusirs-gifts",
+          "type": "weapons",
+          "page": 62,
+          "sections": [
+            {
+              "page": 62,
+              "text": "Gusir's gifts are magical arrows found in bundles of 1d3. They are fine looking examples of the fletcher's craft with golden feathers and wonderfully wrought shafts. If detections are made, they appear to be arrows +1 and give this bonus to attacks. After hitting their target, the arrows magically streak back to their owner, returning to the quiver where they can be used again. Each arrow has only 1d4 charges, however. Each shot with the arrow costs a charge, and once spent, the arrows lose their magic.",
+              "title": "Gift"
+            },
+            {
+              "page": 62,
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Gift, Gusir's",
+                    "Relic",
+                    "2,500",
+                    "HR1-65"
+                  ]
+                ]
+              }
+            },
+            {
+              "page": 65,
+              "text": "Gusir's gifts are magical arrows found in bundles of 1d3. They are fine-looking examples of the fletcher's craft with golden feathers and wonderfully wrought shafts. If detections are made, they appear to be +1 arrows and do give this bonus to attacks. However, after hitting their target, the arrows magically streak back to their owner, returning to the quiver where they can be used again. Each arrow possesses only 1d4 charges, however. Each shot with the arrow costs a charge and when all the charges are spent, the arrows lose their magical properties.\n\nThe arrows are called Gusir's Gifts because they were once the property of King Gusir of Lapland. He, in turn, got these arrows from the cunning dwarves who made them.",
+              "title": "Gusir's Gifts:",
+              "source": {
+                "book": "Vikings Campaign Sourcebook",
+                "edition": "2e",
+                "printing": "1992"
+              }
+            },
+            {
+              "page": 65,
+              "table": {
+                "headers": [
+                  "d20 Roll",
+                  "Item"
+                ],
+                "rows": [
+                  [
+                    "5-6",
+                    "Gusir's Gifts"
+                  ]
+                ]
+              },
+              "title": "Table 10: Viking Magical Items",
+              "source": {
+                "book": "Vikings Campaign Sourcebook",
+                "edition": "2e",
+                "printing": "1992"
+              }
+            }
+          ],
+          "originalReference": {
+            "book": "Vikings Campaign Source Book",
+            "page": 65
+          },
+          "distinct": true
+        },
+        {
+          "name": "Glasses of the Arcanist",
+          "key": "glasses-of-the-arcanist",
+          "type": "miscellaneous",
+          "page": 63,
+          "sections": [
+            {
+              "page": 63,
+              "text": "The glasses of the Arcanist are magical eyeglasses (see page 55) designed and built on the world of Krynn. The lenses are set in solid platinum frames which are so narrow that they will only fit on a kender, elf, or other small humanoid. The wearer can read all writings, and render a perfect translation of any topic in any language. Magical scrolls and spell books can also be read using these glasses. The glasses do not enable a non-spell caster to cast spells. However, they do enable a low-level caster to cast higher level spells from scrolls with no chance of failure.",
+              "title": "Glasses"
+            },
+            {
+              "page": 63,
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Glasses, Arcanist",
+                    "3,000",
+                    "15,000",
+                    "2021-092"
+                  ]
+                ]
+              }
+            }
+          ],
+          "originalReference": {
+            "book": "Dragonlance Adventures",
+            "page": 92
+          },
+          "distinct": true
+        },
+        {
+          "name": "Sovereign Glue",
+          "key": "sovereign-glue",
+          "type": "miscellaneous",
+          "page": 63,
+          "sections": [
+            {
+              "page": 63,
+              "text": "This pale amber substance is thick and viscous. Because of its particular powers, it can be contained only within a flask coated with oil of slipperiness, and each time any glue is poured from the flask, a new application of the oil of slipperiness must be put on the flask within one round to prevent the remaining glue from adhering to the side of the container. One ounce of the adhesive will cover about one square foot of surface, bonding virtually any two substances together permanently. The glue takes one minute to set; if the objects are pulled apart before that time elapses, that application of the glue loses its stickiness and is worthless. A typical container of the substance holds 1d10 ounces of glue.",
+              "title": "Glue"
+            },
+            {
+              "page": 63,
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Glue, Sovereign",
+                    "1,000",
+                    "7,500",
+                    "2100-180"
+                  ]
+                ]
+              }
+            }
+          ],
+          "originalReference": {
+            "book": "AD&D Dungeon Master Guide (1989)",
+            "page": 180
+          },
+          "distinct": true
+        },
+        {
+          "name": "Cyclocone",
+          "key": "cyclocone",
+          "type": "miscellaneous",
+          "page": 50,
+          "sections": [
+            {
+              "page": 50,
+              "text": "Appearing as an ordinary pointed hat, this magical device radiates a dim Evocation dweomer. Any mage possessing the item can cause its power to function by pointing the small end toward the ground and tossing the cyclocone forward with a spinning motion. This creates a magical whirlwind. The cyclocone is not reusable.",
+              "title": "Cyclocone"
+            },
+            {
+              "page": 50,
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Cyclocone",
+                    "300",
+                    "1,500",
+                    "2017-098"
+                  ]
+                ]
+              }
+            }
+          ],
+          "originalReference": {
+            "book": "Unearthed Arcana",
+            "page": 98
+          },
+          "distinct": true
+        },
+        {
+          "name": "Cold Fire",
+          "key": "cold-fire",
+          "type": "miscellaneous",
+          "page": 57,
+          "sections": [
+            {
+              "page": 57,
+              "text": "Magical fire is altered in some way, but has fire's basic form. Cold fire looks the same as normal fire but generates no heat. Cold fire is useful as a light source without danger of accidental fires.",
+              "title": "Fire"
+            },
+            {
+              "page": 57,
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Fire, Cold",
+                    "500",
+                    "2,500",
+                    "PHBR4-109"
+                  ]
+                ]
+              }
+            }
+          ],
+          "originalReference": {
+            "book": "The Complete Wizard's Handbook",
+            "page": 109
+          },
+          "distinct": true
+        },
+        {
+          "name": "Dark Fire",
+          "key": "dark-fire",
+          "type": "miscellaneous",
+          "page": 57,
+          "sections": [
+            {
+              "page": 57,
+              "text": "Magical fire is altered in some way, but has fire's basic form. Dark fire generates heat as normal fire but it produces no light. Dark fire is useful for soldiers who want warmth, but do not wish to be spotted.",
+              "title": "Fire"
+            },
+            {
+              "page": 57,
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Fire, Dark",
+                    "500",
+                    "2,500",
+                    "PHBR4-109"
+                  ]
+                ]
+              }
+            }
+          ],
+          "originalReference": {
+            "book": "The Complete Wizard's Handbook",
+            "page": 109
+          },
+          "distinct": true
+        },
+        {
+          "name": "Aldryk's Fire Quencher",
+          "key": "aldryks-fire-quencher",
+          "type": "miscellaneous",
+          "page": 57,
+          "sections": [
+            {
+              "page": 57,
+              "text": "The heart of Aldryk's Fire Quencher is a decanter of endless water, unstoppered and attached to a system of copper pipes which distribute the water throughout the area where it is installed. A small box for adding dry chemicals to the water is attached to the main pipe. Although the device is not invisible, most characters who enter a building where one is installed don't notice it unless they actually look for it.",
+              "title": "Fire Extinguisher"
+            },
+            {
+              "page": 57,
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Fire Quencher, Aldryk's",
+                    "300",
+                    "3,000",
+                    "AC11-003"
+                  ]
+                ]
+              }
+            }
+          ],
+          "originalReference": {
+            "book": "The Book of Wondrous Inventions",
+            "page": 3
+          },
+          "distinct": true
+        },
+        {
+          "name": "Daern's Instant Fortress",
+          "key": "daerns-instant-fortress",
+          "type": "miscellaneous",
+          "page": 60,
+          "sections": [
+            {
+              "page": 60,
+              "text": "Daern's instant fortress is a small metal cube, but when activated it becomes a tower 20′ square and 30′ high, with arrow slits on all sides and a machicolated battlement atop it. The metal walls extend 10′ into the ground. The fortress has a small door which will open only at the command of the owner—even knock spells cannot open the door. The walls of the fortress are unaffected by normal weapons other than catapults. The tower can absorb 200 points of damage before collapsing.",
+              "title": "Fortress"
+            },
+            {
+              "page": 60,
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Fortress, Daern's Instant",
+                    "7,000",
+                    "27,500",
+                    "2100-165"
+                  ]
+                ]
+              }
+            }
+          ],
+          "originalReference": {
+            "book": "AD&D Dungeon Master Guide (1989)",
+            "page": 165
+          },
+          "distinct": true
+        }
+      ]
+    },
+    "adnd2-the-magic-encyclopedia-2": {
+      "filename": "2nd Edition (AD&D)/Accessories/The Magic Encyclopedia Volume 2.pdf",
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993",
+      "offset": -63,
+      "items": [
+        {
+          "name": "Jelly of Attraction",
+          "key": "jelly-of-attraction",
+          "type": "miscellaneous",
+          "page": 85,
+          "sections": [
+            {
+              "page": 85,
+              "text": "This sweet-smelling, magical confection made of ripe fruit and sugar attracts the attention of all insects within 30′. Giant-sized insects are permitted a saving throw versus spells to resist the effect, but with a −4 penalty. When attacking an insect thus attracted, the attacker gains a +4 bonus to the first “to-hit” roll, but the insect is thereafter free from the charm.",
+              "title": "Jelly"
+            },
+            {
+              "page": 85,
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Jelly, Attraction",
+                    "300",
+                    "1,500",
+                    "POLY023-12"
+                  ]
+                ]
+              }
+            }
+          ],
+          "originalReference": {
+            "book": "Polyhedron Newszine 23",
+            "page": 12
+          },
+          "distinct": true
+        },
+        {
+          "name": "Mist of Rapture",
+          "key": "mist-of-rapture",
+          "type": "miscellaneous",
+          "page": 95,
+          "sections": [
+            {
+              "page": 95,
+              "text": "Mist of rapture usually is found in glass globes or metal vials. When released, the mist forms a spherical cloud. The cloud's diameter varies from 15 to 45 feet depending upon the amount released. The vapors are heavy and linger for 1-4 days, drifting very slowly in any wind. They cling to clothing and skin. Victims who breathe the mist are incapacitated for 1d6 rounds.",
+              "title": "Mist"
+            },
+            {
+              "page": 95,
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Mist, Rapture",
+                    "200",
+                    "9,000",
+                    "DRAG039-42"
+                  ]
+                ]
+              }
+            }
+          ],
+          "originalReference": {
+            "book": "Dragon Magazine 39",
+            "page": 42
+          },
+          "distinct": true
+        },
+        {
+          "name": "Merty's Miraculous Mistmaker",
+          "key": "mertys-miraculous-mistmaker",
+          "type": "miscellaneous",
+          "page": 95,
+          "sections": [
+            {
+              "page": 95,
+              "text": "This device appears to be a hand-held crystal vial. When the crystal stopper is removed, the vial produces a 30′-radius cloud of thick mist that no sight, infravision, or ultravision can penetrate. The effect lasts for 3d6 rounds but can be dispelled instantly with a gust of wind spell. Simply refilling the vial with plain water and allowing it to sit for 24 hours. recharges the item.",
+              "title": "Mist Maker"
+            },
+            {
+              "page": 95,
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Mistmaker, Merty's Miraculous",
+                    "180",
+                    "1,800",
+                    "DRAG168-16"
+                  ]
+                ]
+              }
+            }
+          ],
+          "originalReference": {
+            "book": "Dragon Magazine 168",
+            "page": 16
+          },
+          "distinct": true
+        },
+        {
+          "name": "Folding Moat",
+          "key": "folding-moat",
+          "type": "miscellaneous",
+          "page": 95,
+          "sections": [
+            {
+              "page": 95,
+              "text": "A folding moat appears to be a large loop of cloth. When placed on the ground, however, it expands to become a trench 30′ wide, and 10′ deep, enclosing a 500′ by 300′ area. If a command word is spoken, the moat fills with water that remains until a second command word is spoken.",
+              "title": "Moat"
+            },
+            {
+              "page": 95,
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Moat, Folding",
+                    "8,000",
+                    "80,000",
+                    "POLY058-10"
+                  ]
+                ]
+              }
+            }
+          ],
+          "originalReference": {
+            "book": "Polyhedron Newszine 58",
+            "page": 10
+          },
+          "distinct": true
+        },
+        {
+          "name": "Raistlin's Cursed Money",
+          "key": "raistlins-cursed-money",
+          "type": "miscellaneous",
+          "page": 95,
+          "sections": [
+            {
+              "page": 95,
+              "text": "These magical coins work only when they are part of a broken promise. For example, a character is vulnerable if he agrees to stand guard in exchange for money, then flees his post. The curse inflicts 1d4 points of rotting damage each day until the victim fulfills the promise, receives a remove curse, spell, or dies. A victim need carry only one coin to be affected.",
+              "title": "Money"
+            },
+            {
+              "page": 95,
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Money, Raistlin's Cursed",
+                    "5",
+                    "25",
+                    "2021-099"
+                  ]
+                ]
+              }
+            }
+          ],
+          "originalReference": {
+            "book": "Dragonlance Adventures",
+            "page": 99
+          },
+          "distinct": true
+        },
+        {
+          "name": "Merty's Multiplanar Mushrooms",
+          "key": "mertys-multiplanar-mushrooms",
+          "type": "miscellaneous",
+          "page": 97,
+          "sections": [
+            {
+              "page": 97,
+              "text": "Merty's multiplanar mushrooms instantly transport the imbiber to the Ethereal plane. The consumer can stay in the plane for as long as he wishes. Eating another returns the imbiber to his or her plane of origin. The chance for random encounters in the Ethereal plane is doubled when these mushrooms are used.",
+              "title": "Mushroom"
+            },
+            {
+              "page": 97,
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Mushroom, Merty's Multiplanar",
+                    "1,120",
+                    "11,250",
+                    "DRAG168-15"
+                  ]
+                ]
+              }
+            }
+          ],
+          "originalReference": {
+            "book": "Dragon Magazine 168",
+            "page": 15
+          },
+          "distinct": true
+        },
+        {
+          "name": "Merty's Mmm-mmm Muskmelon",
+          "key": "mertys-mmm-mmm-muskmelon",
+          "type": "miscellaneous",
+          "page": 97,
+          "sections": [
+            {
+              "page": 97,
+              "text": "A single Merty's mmm-mmm muskmelon provides a nutritious meal for one person. Each also has an enchantment that allows it to stay fresh and delicious indefinitely. Furthermore, if a seed from a melon is planted watered, it will sprout into a new melon plant in only six hours. Each seed will sprout one to two melons.",
+              "title": "Muskmelon"
+            },
+            {
+              "page": 97,
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Muskmelon, Merty's Mmm-mmm",
+                    "50",
+                    "500",
+                    "DRAG168-16"
+                  ]
+                ]
+              }
+            }
+          ],
+          "originalReference": {
+            "book": "Dragon Magazine 168",
+            "page": 16
+          },
+          "distinct": true
+        },
+        {
+          "name": "Pick of Earth Parting",
+          "key": "pick-of-earth-parting",
+          "type": "miscellaneous",
+          "page": 106,
+          "sections": [
+            {
+              "page": 106,
+              "text": "The pick of earth parting allows its wielder to cut through elemental earth quickly. The wielder must have Strength of 17 or greater to use it. The pick creates a smooth, clean surface regardless of the user's mining skills. All rubble from the excavation magically disappears, leaving a clear passage. See the Military Pick entry (page 94) for more magical options.",
+              "title": "Pick"
+            },
+            {
+              "page": 106,
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Pick, Earth Parting",
+                    "5,000",
+                    "25,000",
+                    "2121-142"
+                  ]
+                ]
+              }
+            }
+          ],
+          "originalReference": {
+            "book": "Tome of Magic",
+            "page": 142
+          },
+          "distinct": true
+        },
+        {
+          "name": "Tea Set of Skill and Grace",
+          "key": "tea-set-of-skill-and-grace",
+          "type": "miscellaneous",
+          "page": 141,
+          "sections": [
+            {
+              "page": 141,
+              "text": "The tea set of skill and grace is made of the finest materials. It enables its user to conduct an oriental tea ceremony as if he had the tea-ceremony proficiency. Possession of the set also adds +4 to the chances of attaining utter concentration while conducting the ceremony; this benefit to both proficient and non-proficient tea masters.",
+              "title": "Tea Set"
+            },
+            {
+              "page": 141,
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Tea Set, Skill & Grace",
+                    "1,500",
+                    "2,000",
+                    "DRAG126-51"
+                  ]
+                ]
+              }
+            }
+          ],
+          "originalReference": {
+            "book": "Dragon Magazine 126",
+            "page": 51
+          },
+          "distinct": true
+        },
+        {
+          "name": "The Chemcheaux Teleport Pad",
+          "key": "chemcheaux-teleport-pad",
+          "type": "miscellaneous",
+          "page": 141,
+          "sections": [
+            {
+              "page": 141,
+              "text": "Teleport pads are found only in the Chemcheaux Magic Shops. By designating a shop number, the person standing on the star-shaped pad is instantly teleported to the pad at the specified Chemcheaux. If a pad is stolen, Prismal (the Chemcheaux owner) and several mages in his employ teleport to the stolen pad—even when removed from a shop, a teleport pad still is linked to the Chemcheaux network. All the mages who come to retrieve the item are at least 18th-level, and carry powerful items. If the mages do not encounter hostilities, they merely pick up the teleport pad, and teleport themselves via spells to the appropriate shop to return the item. If they meet aggression, they do not hesitate to obliterate the opponents.",
+              "title": "Teleport Pad, Chemcheaux"
+            },
+            {
+              "page": 141,
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Teleport Pad, Chemcheaux",
+                    "20,000",
+                    "60,000",
+                    "MAGIC1-13"
+                  ]
+                ]
+              }
+            },
+            {
+              "page": 13,
+              "text": "These pads are found only in Chemcheaux Magic Shops. By specifying a number, the person standing on the star-shaped pad is instantly teleported to the pad at the specified Chemcheaux.\n\nIf a teleport pad is stolen, Prismal and several of the strongest mages in his employ teleport themselves to the stolen pad. The mages simply stand on any of the remaining teleport pads, use the number of the Chemcheaux from which the pad is stolen, and they appear at the stolen pad, wherever it is. All the mages who come to retrieve the item are never under the 18th level of experience, and all carry items of extreme power. XP Value 20,000. GP Value 60,000.",
+              "title": "The Chemcheaux Teleport Pad:",
+              "source": {
+                "book": "The Magic Encyclopedia, Volume One",
+                "edition": "2e",
+                "printing": "1992"
+              }
+            }
+          ],
+          "originalReference": {
+            "book": "The Magic Encyclopedia, Volume One",
+            "page": 13
+          },
+          "distinct": true
+        },
+        {
+          "name": "Pocket Watch of Nirvana",
+          "key": "pocket-watch-of-nirvana",
+          "type": "miscellaneous",
+          "page": 149,
+          "sections": [
+            {
+              "page": 149,
+              "text": "The pocket watch of Nirvana is a small, very rare device that can transport the user to the plane of Nirvana. The watch also keeps perfect time according to the yearly cycle of the sun and never needs rewinding. The watch is solid gold and has two long, thin gold chains that run through a metal hoop at the top of the watch.",
+              "title": "Watch"
+            },
+            {
+              "page": 149,
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Watch, Pocket, Nirvana",
+                    "1,000",
+                    "5,000",
+                    "2121-146"
+                  ]
+                ]
+              }
+            }
+          ],
+          "originalReference": {
+            "book": "Tome of Magic",
+            "page": 146
+          },
+          "distinct": true
+        },
+        {
+          "name": "Ambreville's Watershoe",
+          "key": "ambrevilles-watershoe",
+          "type": "miscellaneous",
+          "page": 149,
+          "sections": [
+            {
+              "page": 149,
+              "text": "This invention consists of two narrow wooden boxes, each six feet long. The user's feet fit in holes in the middle of each box. The watershoes float and contain leather mechanisms that must be wound up before use. When released the mechanisms drive small propellers which push the watershoes forward through the water.",
+              "title": "Watershoe"
+            },
+            {
+              "page": 149,
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Watershoe, Ambreville's",
+                    "50",
+                    "250",
+                    "AC11-090"
+                  ]
+                ]
+              }
+            }
+          ],
+          "originalReference": {
+            "book": "The Book of Wondrous Inventions",
+            "page": 90
+          },
+          "distinct": true
+        }
+      ]
+    }
+  },
+  "spells": {
+    "adnd2-spells-the-magic-encyclopedia-1": {
+      "filename": "2nd Edition (AD&D)/Accessories/The Magic Encyclopedia Volume 1.pdf",
+      "book": "The Magic Encyclopedia, Volume One",
+      "edition": "2e",
+      "printing": "1992",
+      "offset": 1,
+      "items": [
+        {
+          "name": "Prismal's Reversal",
+          "key": "wizard-7-prismalsreversal",
+          "type": "Wizard",
+          "level": 7,
+          "page": 13,
+          "sections": [
+            {
+              "page": 13,
+              "text": "Level: 7\nRange: Touch\nComponents: V, S\nDuration: Permanent\nCasting Time: 5 Rounds\nArea of Effect: One portal\nSaving Throw: None",
+              "title": "Prismal's Reversal (Alteration)"
+            },
+            {
+              "page": 13,
+              "text": "This enchantment reverses the relative velocity of an object, whether animate or inanimate, passing through the area of effect. The spell only can be cast upon an area bounded on four sides by solid barriers, such as a window or a door. People running or objects flying through the spell's area are forced to spend more time passing through, while people who walk slowly actually move through very quickly.\n\nThis spell is very rare, and as of yet, Prismal is the only one known to use it. He has refused all offers to sell the spell, since knowing how the spell works makes it easier to destroy. A dispel magic has a 1% chance of negating Prismal's reversal, plus 1% per level of the caster.\n\nPrismal created this spell as a theft deterrent. Since thieves are apt to run from an establishment, this spell makes the running thief extremely easy to catch. The chart below shows the time required to pass through the spell's effect relative to movement rates."
+            },
+            {
+              "page": 13,
+              "table": {
+                "headers": [
+                  "Speed",
+                  "Time"
+                ],
+                "rows": [
+                  [
+                    "3",
+                    "1/16 Round"
+                  ],
+                  [
+                    "6",
+                    "1/8 Round"
+                  ],
+                  [
+                    "9",
+                    "1/4 Round"
+                  ],
+                  [
+                    "12",
+                    "1/2 Round"
+                  ],
+                  [
+                    "15",
+                    "1 Round"
+                  ],
+                  [
+                    "18",
+                    "2 Rounds"
+                  ],
+                  [
+                    "21",
+                    "4 Rounds"
+                  ],
+                  [
+                    "24",
+                    "8 Rounds"
+                  ],
+                  [
+                    "27",
+                    "16 Rounds"
+                  ],
+                  [
+                    "30",
+                    "32 Rounds"
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -41,6 +41,32 @@ BOOKS = {
 for _book_id, _book in BOOKS.items():
     _book["items"] = _ITEMS.get(_book_id, _book.get("items", []))
 
+COMPENDIUM_PREFIX = "adnd2-spells-wizards-compendium-"
+_COMPENDIUM_VOLUMES = {
+    "1": ("One", "1996", 1),
+    "2": ("Two", "1997", -287),
+    "3": ("Three", "February 1998, first printing", -575),
+    "4": ("Four", "1998", -863),
+}
+_COMPENDIUM_ITEMS = json.loads(
+    Path(__file__).with_name("adnd2_wizard_compendium_verified.json").read_text(encoding="utf-8")
+)
+for _volume, _items in _COMPENDIUM_ITEMS.items():
+    _numeral, _printing, _offset = _COMPENDIUM_VOLUMES[_volume]
+    _reader_book = COMPENDIUM_PREFIX + _volume
+    _registered = BOOKS.setdefault(_reader_book, {
+        "filename": f"2nd Edition (AD&D)/Accessories/Wizards Spell Compendium Volume {_volume}.pdf",
+        "book": f"Wizard\u2019s Spell Compendium, Volume {_numeral}",
+        "edition": "2e",
+        "printing": _printing,
+        "offset": _offset,
+        "items": [],
+    })
+    _existing = {record["key"]: record for record in _registered["items"]}
+    _existing.update({record["key"]: record for record in _items})
+    _registered["items"] = list(_existing.values())
+
+
 
 _LEVEL_LABEL = re.compile(
     r"^(?:(?:first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|[&s]ixth)[ -]*level|quest) spells$",
@@ -207,7 +233,9 @@ def _compendium_excerpt(doc, record, offset):
 
 
 def extract(book_id, doc, record, offset, context):
-    if book_id == "adnd2-spells-wizards-compendium-3":
+    if book_id.startswith(COMPENDIUM_PREFIX):
+        if "sections" in record:
+            return {"sections": record["sections"]}
         return _compendium_excerpt(doc, record, offset)
     pages = context.setdefault("spell_lines", {})
     start, stop = tuple(record["start"]), tuple(record["stop"])

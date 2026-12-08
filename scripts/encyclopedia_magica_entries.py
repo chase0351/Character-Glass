@@ -1,6 +1,7 @@
 """Index individual magic-item entries in the Encyclopedia Magica scans."""
 
 import argparse
+from bisect import bisect_left
 from dataclasses import dataclass
 import json
 from pathlib import Path
@@ -87,12 +88,12 @@ def page_columns(doc, offset, printed, context):
     return pages[printed]
 
 
-def title_line(line):
-    return (line.size >= 10.65 and not price(line) and bool(TITLE_WORD.search(line.text))
+def title_line(line, minimum_size=10.65):
+    return (line.size >= minimum_size and not price(line) and bool(TITLE_WORD.search(line.text))
             and bool(re.match(r"(?:[A-Z]|of\b|against\b|for\b|from\b|to\b|with\b)", line.text)))
 
 
-def heading_at(lines, xp):
+def heading_at(lines, xp, minimum_size):
     header = lines[xp]
     candidate = xp - 1
     while candidate >= 0 and abs(header.y - lines[candidate].y) < 3:
@@ -100,11 +101,11 @@ def heading_at(lines, xp):
     if candidate < 0:
         return None
     line = lines[candidate]
-    if not 6 <= header.y - line.y <= 26 or not title_line(line):
+    if not 6 <= header.y - line.y <= 26 or not title_line(line, minimum_size):
         return None
     while candidate > 0:
         prev = lines[candidate - 1]
-        if not title_line(prev) or not 7 <= lines[candidate].y - prev.y <= 15:
+        if not title_line(prev, minimum_size) or not 7 <= lines[candidate].y - prev.y <= 15:
             break
         if abs((prev.x + prev.right) - (line.x + line.right)) > 20:
             break
@@ -112,7 +113,7 @@ def heading_at(lines, xp):
     return candidate
 
 
-def value_heads(lines):
+def value_heads(lines, minimum_size=10.65):
     heads = {}
     xp_lines = [i for i, line in enumerate(lines) if price(line) == "xp"]
     gp_lines = [line for line in lines if price(line) == "gp" or ("gpvalue" in re.sub(r"\W", "", line.text.casefold()))]
@@ -120,7 +121,7 @@ def value_heads(lines):
         row = lines[xp]
         if not any(abs(line.y - row.y) <= 3 for line in gp_lines):
             continue
-        head = heading_at(lines, xp)
+        head = heading_at(lines, xp, minimum_size)
         if head is not None:
             title = " ".join(line.text for line in lines[head:xp] if not price(line))
             heads[head] = title
@@ -158,16 +159,20 @@ def major_heading(line, column_width):
 
 def scan_volume(doc, volume, offset):
     start, end = FOLIOS[volume]
-    by_page = {}
-    for printed in range(start, end + 1):
-        by_page[printed] = page_columns(doc, offset, printed, {})
+    pages = (
+        (printed, doc[printed + offset - 1].rect.width, page_columns(doc, offset, printed, {}))
+        for printed in range(start, end + 1)
+    )
+    return scan_ordered_pages(pages)
+
+
+def scan_ordered_pages(pages, minimum_heading_size=10.65):
     category = None
     result = []
     pending = None
-    for printed, page in by_page.items():
-        page_width = doc[printed + offset - 1].rect.width
+    for printed, page_width, page in pages:
         for column, lines in enumerate(page):
-            heads = value_heads(lines)
+            heads = value_heads(lines, minimum_heading_size)
             for i, line in enumerate(lines):
                 title = heads.get(i)
                 major = major_heading(line, (column * page_width / 2, page_width / 2))
@@ -194,8 +199,8 @@ def scan_volume(doc, volume, offset):
                     "key": key, "page": printed, "start": point, "distinct": True,
                 }
     if pending:
-        pending["stop"] = [end, 2, 0]
-        pending["endPage"] = end
+        pending["stop"] = [printed, 2, 0]
+        pending["endPage"] = printed
         result.append(pending)
     return result
 
@@ -214,6 +219,20 @@ def entry_lines(lines):
         last_y, last_right = line.y, line.right
 
 
+AMBIGUOUS_DICE = re.compile(r"(?<!\w)([0-9IlO]{1,4})([dD])([0-9IlO]{1,4})(\s*[+-]\s*[0-9IlO]{1,4})?(?!\w)")
+DIGIT_EQUIVALENTS = str.maketrans("IlO", "110")
+
+
+def repair_scan_glyphs(text):
+    def dice(match):
+        count, letter, sides, adjustment = match.groups()
+        return count.translate(DIGIT_EQUIVALENTS) + letter + sides.translate(DIGIT_EQUIVALENTS) + (
+            adjustment or ""
+        ).translate(DIGIT_EQUIVALENTS)
+
+    return re.sub(r"\b[Il](?=st Edition\b)", "1", AMBIGUOUS_DICE.sub(dice, text))
+
+
 def extract_indexed_encyclopedia(doc, record, offset, context):
     if "sections" in record:
         return {"sections": record["sections"], "incomplete": False}
@@ -227,6 +246,14 @@ def extract_indexed_encyclopedia(doc, record, offset, context):
         if section.get("text"):
             for wrong, correct in LOCAL_CORRECTIONS.get(record["key"], ()):
                 section["text"] = section["text"].replace(wrong, correct)
+        if record.get("scanDigits"):
+            if "text" in section:
+                section["text"] = repair_scan_glyphs(section["text"])
+            else:
+                table = section["table"]
+                table["rows"] = [[repair_scan_glyphs(cell) for cell in row] for row in table["rows"]]
+                if "headers" in table:
+                    table["headers"] = [repair_scan_glyphs(cell) for cell in table["headers"]]
     return {"sections": pages, "incomplete": not pages}
 
 
@@ -255,10 +282,16 @@ def transcription_key(text):
     return re.sub(r"[\s_]", "", text)
 
 
+def nearest_line(center, centers):
+    position = bisect_left(centers, (center, -1))
+    return min(centers[max(0, position - 1):position + 1], key=lambda row: (abs(row[0] - center), row[1]))[1]
+
+
 def verify_with_ocr(doc, record, offset, context, audit):
     """Accept only complete entries whose independently recognized text agrees."""
     start, stop = record["start"], record["stop"]
-    native, reference = [], []
+    native = []
+    reference = [[], [], []]
     for printed in range(start[0], stop[0] + 1):
         if str(printed) not in audit:
             return False
@@ -274,14 +307,23 @@ def verify_with_ocr(doc, record, offset, context, audit):
             following = next((line for line in lines if line.y >= kept[-1].y + 4), None)
             if following:
                 upper = min(upper, (following.y + kept[-1].y) / 2 + 5)
-            words = sorted((round(y / 3), x, text) for x, y, bottom, text in words
-                           if lower <= (y + bottom) / 2 - 4 <= upper)
-            reference.extend(text for _, _, text in words)
+            words = [(x, y, (y + bottom) / 2 - 4, text) for x, y, bottom, text in words
+                     if lower <= (y + bottom) / 2 - 4 <= upper]
+            centers = sorted((line.y + 0.15 * line.size, i) for i, line in enumerate(kept))
+            pixel_order = sorted(words, key=lambda word: (round(word[1] / 3), word[0]))
+            aligned_order = sorted(words, key=lambda word: (nearest_line(word[2], centers), word[0]))
+            for result, sequence in zip(reference, (pixel_order, aligned_order, words)):
+                result.extend(word[3] for word in sequence)
     body = " ".join(native)
+    if record.get("scanDigits"):
+        body = repair_scan_glyphs(body)
+        reference = [repair_scan_glyphs(" ".join(result)) for result in reference]
+    else:
+        reference = [" ".join(result) for result in reference]
     if not body or OCR_NOISE.search(body) or OCR_NOISE.search(record["name"]):
         return False
     key = transcription_key(body)
-    if key != transcription_key(" ".join(reference)):
+    if all(key != transcription_key(result) for result in reference):
         return False
     rendered = []
     for section in extract_indexed_encyclopedia(doc, record, offset, context)["sections"]:
@@ -338,8 +380,14 @@ def main():
                 reference = {str(page): image_audit_page(document, offset, page, args.tessdata)
                              for page in range(first, last + 1)}
             context = {}
-            records = [record for record in candidates
-                       if verify_with_ocr(document, record, offset, context, reference)]
+            records = []
+            for record in candidates:
+                if verify_with_ocr(document, record, offset, context, reference):
+                    records.append(record)
+                    continue
+                candidate = {**record, "scanDigits": True}
+                if verify_with_ocr(document, candidate, offset, context, reference):
+                    records.append(candidate)
         data[f"{PREFIX}{volume}"] = records
         print(f"Volume {volume}: {len(records):,} of {len(candidates):,} entries pass the text audit.")
     with args.output.open("w", encoding="utf-8", newline="\n") as target:

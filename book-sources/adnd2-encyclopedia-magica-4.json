@@ -475,6 +475,142 @@
       "book": "Encyclopedia Magica, Volume IV",
       "edition": "2e",
       "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-4:cli-mandolin": {
+      "sections": [
+        {
+          "page": 1332,
+          "text": "Cli\n\nXP Value: 3,000    GP Value: 17,000\n\nSTRATEGIC REVIEW Magazine 6\n\nThis mandolin adds 50% to a bard’s chance of charming creatures and has all the abilities of a Canaith lyre. In addition to this it has the power of telekinesis, contains one elemental, and can heal better than the Canaith lyre, being able to heal from 3d6 points of damage. (Note that this is the only healing it can perform—the abilities of the Canaith lyre are not cumulative in this mandolin.) This mandolin also has a song of fire which can remove curse like the 4th-level spell."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume IV",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-4:pick-of-proficiency": {
+      "sections": [
+        {
+          "page": 1332,
+          "text": "Pick of Proficiency\n\nNew Item\n\nXP Value: 500    GP Value: 2,500\n\nThis enchanted pick grants a proficiency in music and singing to all who pick it up and use it. However, these abilities last for only three hours and the pick usually times the cessation of its boon to strike in the middle of a performance."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume IV",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-4:pick-of-propitiousness": {
+      "sections": [
+        {
+          "page": 1332,
+          "text": "of Propitiousness\n\nXP Value: 1,500    GP Value: 7,500\n\nPOLYHEDRON Newszine 78\n\nThis magical implement functions only when a skilled musician uses it to play on a stringed instrument. During the first round of playing, the user must sing the exact name of a particular foe. If the exact name is not known, the foe must be precisely identified.\n\nAll characters within 50 feet of the user receive a +2 bonus to all attack rolls against the stated enemy, even if the foe is not within 50 feet of the user. If the foe enters the area of effect, he or she suffers a −1 penalty on all attack rolls.\n\nThe pick of propitiousness can be used once a week for up to one hour. The user must concentrate on playing and must remain motionless while using the pick. The user can perform no other actions while playing, and loses concentration if damage is taken or if struck by a missile or melee attack. A silence spell also breaks the effect. Optionally, the DM might require a music proficiency check for every 10 minutes of playing, failure breaking the effect.\n\nThe user must have an unobstructed line of sight to the named foe, and must keep the enemy in sight while playing."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume IV",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-4:pick-of-strumming": {
+      "sections": [
+        {
+          "page": 1332,
+          "text": "of Strumming\n\nXP Value: 300    GP Value: 1,200\n\nThe Complete Bard’s Handbook\n\nThis magical pick enables the user to play any stringed instrument that is normally plucked with fingers or a pick. This includes harps, lutes, mandolins, and so on. The person grasping the pick can play any song he or she has ever heard. The pick’s magic is so great that all functions of the instrument are instantly mastered. Thus, a bard automatically knows the proper chords positions for a lute, how to hold a harp, how to adjust the strings of a mandolin, and all other virtuoso details. His or her skill level rivals that of a master musician proficient in the instrument’s use. Also, a bard who uses this pick to play the lyre of wounding does not suffer any severed fingers."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume IV",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-4:qanun-of-charming": {
+      "sections": [
+        {
+          "page": 1332,
+          "text": "Qanun of Charming\n\nXP Value: 1,000    GP Value: 7,000\n\nOriental Adventures\n\nThis instrument looks like any other quanun. When played by a person proficient in the instrument, a proficiency roll is made. If successful, the character can cast one suggestion spell that round. If the saving throw fails (but is greater than 1), the music has no effect. If a 1 is rolled, the musician’s playing is so poor that the instrument acts as a qanun of discord."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume IV",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-4:qanun-of-discord": {
+      "sections": [
+        {
+          "page": 1332,
+          "text": "of Discord\n\nXP Value: —    GP Value: 8,000\n\nOriental Adventures\n\nIdentical to other magical qanun, this instrument emits painful and discordant tones when played, enraging all within 30 feet. Those enraged attack the musician 50% of the time and the nearest target the other 50%. The frenzy lasts for 1d4+1 rounds. The player of this instrument is not affected by the frenzy. The properties of the instrument cannot be detected until it is actually played in earnest—tuning and idly strumming the strings only create lucid, clear tones."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume IV",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-4:qanun-of-quiet": {
+      "sections": [
+        {
+          "page": 1332,
+          "text": "of Quiet\n\nXP Value: 5,000    GP Value: 25,000\n\nLand of Fate\n\nWhile this magical instrument is played, it creates a magical zone of protection and silence 30 feet in radius. Those inside may talk among themselves and clearly hear noises beyond the range of the magic, but none outside the radius can hear what is happening within the zone over the sound of the qanun. Further, divination spells will not reveal thoughts, words, intentions, alignment, or the presence of magic while the qanun is being played."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume IV",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-4:qanun-of-the-spirits": {
+      "sections": [
+        {
+          "page": 1332,
+          "text": "of the Spirits\n\nXP Value: 3,000    GP Value: 15,000\n\nDRAGON Magazine 190\n\nThe qanun is made of the finest mahogany brought from the Isle of the Elephant. Its strings are said to be solidified light, though others"
+        },
+        {
+          "page": 1333,
+          "text": "report they are made of spun gold, hardened and tightened to the breaking point. Its picks are carved from a single emerald gem.\n\nThe qanun of the spirits is the most powerful of the five instruments of the jann. When the qanun is played, the player has the effect of the fire truth, the 1st-level wizard spell. Instead of fire, the truth of the speaker’s words is determined by the sweetness of the instrument’s tone. Untrue statements create sour notes. The spell may be used once per day, twice if the player is a bard.\n\nA bard also may use the qanun to “call the ancestors”: to speak with dead (as the 3rd-level priest spell), and to animate dead (as the 2nd-level priest spell), both as if the bard were a 20th-level priest. Each of these abilities may be performed once a week, and the qanun is needed only to cast the magical abilities, not to maintain control or contact."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume IV",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-4:rababah-of-the-dao": {
+      "sections": [
+        {
+          "page": 1333,
+          "text": "Rababah of the Dao\n\nXP Value: 4,000    GP Value: 20,000\n\nDRAGON Magazine 190\n\nThe rababah of the dao is constructed of the finest materials. Its bow is made of the hair of the fastest horse in the High Desert, and the circular soundbox is made of the skull of a great roc.\n\nThe rababah of the dao allows its user to cast an entangle spell, as the 1st-level priest spell of the same name. This operates against any target on sand or soft soil as opposed to those near grass and vines, but the effects of the spell are the same. This spell may be cast once a day, twice a day if the rababah is used by a bard.\n\nA bard also may use the rababah of the dao to “shift the earth,” to call into being an earth elemental of 8 HD, once a week. The elemental is under the full control of the rababah player, such that if the musician stops or is interrupted, the elemental will return to its native plane without attacking the bard."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume IV",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-4:ud-of-the-marids": {
+      "sections": [
+        {
+          "page": 1333,
+          "text": "’Ud of the Marids\n\nXP Value: 3,200    GP Value: 28,000\n\nDRAGON Magazine 190\n\nThe ‘ud of the marids is solid white, its hardwood surfaces covered with thin, ornate carvings of pearl. The soundbox itself is made of a single great pearl, harvested from the largest clam in the deepest part of the Crowded Sea. The marids do not risk their own lives in these endeavors, but instead avail themselves of lesser beings to recover the pearls.\n\nThe ‘ud of the marids allows a bard to cast a powerful charm person spell, as the 1st-level wizard spell, with a −4 penalty on all saving throws against the spell. This spell may be cast once a day, twice a day if the ‘ud is used by a bard.\n\nA bard, regardless of kit or origin, may use the ‘ud to “raise the waters,” to summon a water elemental of 8 HD once per week. A suitable amount of water, such as a river or lake, must be available to use this ability. The elemental is under total control of the ‘ud player, and if the ‘ud player stops, the elemental will return to its native plane without harming the bard."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume IV",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-4:extreme-violins": {
+      "sections": [
+        {
+          "page": 1333,
+          "text": "Extreme Violins\n\nXP Value: 1,000    GP Value: 5,000\n\nPOLYHEDRON Newszine 23\n\nThese items appear identical to unnecessary violins, but when an attack roll of 20 occurs, the user flies into a battle rage, dropping any shield carried and gaining a +4 bonus on attack and damage rolls while suffering a +4 penalty to Armor Class. The victim will fight until slain, or until all enemies are slain, without thought of personal safety. There is no limit to the duration or frequency of the effect."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume IV",
+      "edition": "2e",
+      "printing": "1995"
     }
   }
 }

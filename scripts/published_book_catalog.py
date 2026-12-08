@@ -16,6 +16,7 @@ MANIFEST_MODULES = (
     "adnd2_adventure_entries",
     "adnd2_extra_entries",
     "adnd2_late_entries",
+    "magic_encyclopedia_entries",
 )
 MARKER = "  const additionalBookItems = "
 CLIENT_FIELDS = (

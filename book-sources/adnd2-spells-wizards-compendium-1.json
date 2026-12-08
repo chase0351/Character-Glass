@@ -1,0 +1,205 @@
+{
+  "bookId": "adnd2-spells-wizards-compendium-1",
+  "entries": {
+    "published-spell:adnd2-spells-wizards-compendium-1:wizard-8-abidalzimshorridwilting": {
+      "sections": [
+        {
+          "page": 20,
+          "title": "Abi-Dalzim’s Horrid Wilting",
+          "text": "(Alteration, Necromancy)\n(Water)\n\nLevel: 8\nRange: 20 yds./level\nComponents: V, S, M\nCasting Time: 8\nDuration: Instantaneous\nArea of Effect: 30-ft. cube\nSaving Throw: ½\n\nThis spell evaporates moisture from the bodies of every living creature within the area of effect, inflicting 1d8 points of damage per level of the caster, to a maximum of 16d8. Affected creatures are allowed a saving throw vs. spell for half damage. This spell is especially devastating to water elementals and plant creatures, who receive a penalty of −2 to their saving throws.\n\nThe material component is a bit of sponge.\n\nNotes: Uncommon or rare (ToM)."
+        }
+      ],
+      "book": "Wizard’s Spell Compendium, Volume One",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-wizards-compendium-1:wizard-9-absorption": {
+      "sections": [
+        {
+          "page": 20,
+          "title": "Absorption",
+          "text": "(Abjuration, Evocation)\n\nLevel: 9\nRange: 0\nComponents: V, S, M\nCasting Time: 9\nDuration: 5 rds./level\nArea of Effect: The caster\nSaving Throw: None\n\nThis spell enables the caster to absorb and redirect magical energy, up to ten spell levels. The incoming spell is nullified and its energy is stored for later use. Any type of spell can be absorbed, except for the following: area spells not targeted directly at the caster, touch attack spells, and the effects of magical devices. Priest spells, any spell scroll, and any spell-like ability use can be absorbed.\n\nAt any time during the spell’s duration, the caster can expend stored energy to cast a currently memorized spell, without wiping it from his memory. This has a casting time of 1. For example, a wizard absorbing a feeblemind spell (5th level) releases a lightning bolt (3rd level), has two levels of energy available, and can absorb five more levels of spell energy before the capacity of the spell is completely used. Unused energy and storage capacity are lost when the spell ends.\n\nIf an incoming spell exceeds the remaining capacity of the absorption spell, the caster gains a +2 bonus to his saving throw for each incoming spell level that is absorbed, even against spells that normally allow no saving throw. A roll of 1 always fails, regardless of the total of the modifiers.\n\nThe caster can voluntarily suppress the absorption for a round in order to receive beneficial spells, but cannot absorb hostile spells in that round.\n\nThe spell requires an amulet worth at least 1,000 gp, which must be kept on the caster’s person for duration of the spell. The amulet glows when spell energy is stored. It can be reused.\n\nNotes: Very rare. (Updated from POLYHEDRON Newszine.)"
+        }
+      ],
+      "book": "Wizard’s Spell Compendium, Volume One",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-wizards-compendium-1:wizard-5-accelerateanimalgrowth": {
+      "sections": [
+        {
+          "page": 21,
+          "title": "Accelerate Animal Growth",
+          "text": "(Chronomancy)\nReversible\n\nLevel: 5\nRange: 10 ft./level\nComponents: V, S, M\nCasting Time: 2 rds.\nDuration: Instantaneous\nArea of Effect: 1 animal\nSaving Throw: Neg.\n\nUpon casting this spell, the chronomancer manipulates time with respect to a creature of animal intelligence (1). A creature ages up to one month per level of the chronomancer. The amount of aging must be decided before the spell is cast. Aging occurs at a rate of one month per turn. The creature must make a system shock check at 85% (+1%/Hit Die of the animal, to 99%) or die within 1d4 rounds. Any actions (combat, flight, and so on) the creature takes during the process occur at half its normal ability (attacks as if at half its Hit Dice and loses half its attacks, movement base is halved, and so on). This spell does not allow the creature to exceed its natural size.\n\nThe material component necessary for this spell is a piece of bio-matter from the type of animal to be affected. If the chronomancer touches the animal during the spell, no material component is required.\n\nThe reverse of this spell, reverse animal growth, reduces the age of the affected creature by up to one month per caster’s level to a minimum age of one month. The amount of change must be decided before the spell is cast, and the reversal occurs at a rate of one month every two turns. The rules for the material component are the same.\n\nNotes: Common for chronomancers; otherwise very rare."
+        }
+      ],
+      "book": "Wizard’s Spell Compendium, Volume One",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-wizards-compendium-1:wizard-8-acceleratelifeline": {
+      "sections": [
+        {
+          "page": 21,
+          "title": "Accelerate Lifeline",
+          "text": "(Chronomancy)\nReversible\n\nLevel: 8\nRange: Touch\nComponents: V, S, M\nCasting Time: 1 rd.\nDuration: Instantaneous\nArea of Effect: 1 creature\nSaving Throw: Neg.\n\nThis spell speeds the aging process of any creature of Intelligence 2 or greater. The creature ages up to one year per level of the chronomancer. The exact amount must be set to the nearest month before the spell is cast. Aging occurs at a rate of one year per turn and a system shock roll to avoid death is required. While undergoing the change, any action attempted is performed at one-half normal ability.\n\nThe material component is a small piece of polished amber and an ounce of ichor from a tether beast. The affected creature must be touched, and it receives a saving throw vs. death magic if unwilling.\n\nThe reverse of this spell, reverse lifeline, cannot bring back the dead, but it can reduce the age of the recipient by up to one year per level of the caster. Age reduction occurs at a rate of one year per turn, and a system shock roll to avoid death is required. The creature must still be touched, and it receives a save if unwilling. The material components are the same as above, plus a cup of pure spring water subjected to the Demiplane of Time for one subjective day.\n\nNotes: Restricted to chronomancers; common."
+        }
+      ],
+      "book": "Wizard’s Spell Compendium, Volume One",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-wizards-compendium-1:wizard-2-accelerateplantgrowth": {
+      "sections": [
+        {
+          "page": 21,
+          "title": "Accelerate Plant Growth",
+          "text": "(Chronomancy)\nReversible\n\nLevel: 2\nRange: 10 ft./level\nComponents: V, S, M\nCasting Time: 1 turn\nDuration: Instantaneous\nArea of Effect: 100 sq. ft./level maximum\nSaving Throw: None\n\nWhen this spell is cast, it manipulates time to accelerate the aging of plants. This does not allow them to grow beyond their natural size. The area of effect is up to a maximum of 100 square feet per caster’s level, and the spell can affect either all plant life or be limited to only one type of plant in that area. The caster can accelerate the growth of plant life by up to one month per level.\n\nThe actual amount of aging (to the nearest week) must be decided before the spell is cast. Aging occurs at a rate of one month per turn. If the normal cycle of the plant is exceeded (for a seasonal crop or biannual flower), the plant life withers and dies. This spell is in high demand when early winters or harsh summers threaten crops.\n\nA material component is necessary only if the caster wishes to affect one type of plant. A sample of that plant type is then required."
+        },
+        {
+          "page": 22,
+          "text": "The reverse of this spell, reverse plant growth, cannot bring back plants that have completely died. It can reverse the aging of live plants by up to one month per level of the chronomancer, the total age reversed being set before the spell is cast. Reverse aging occurs at a rate of one month every two turns. A popular use is to get second harvests, but this can be done only with plants that exist year round (fruit trees, berry bushes). The same rule on material components applies.\n\nNotes: Common for chronomancers; otherwise very rare."
+        }
+      ],
+      "book": "Wizard’s Spell Compendium, Volume One",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-wizards-compendium-1:wizard-6-acceleratemetabolism": {
+      "sections": [
+        {
+          "page": 22,
+          "title": "Accelerate Metabolism",
+          "text": "(Chronomancy)\n\nLevel: 6\nRange: Touch\nComponents: V, S, M\nCasting Time: 6\nDuration: 1 turn/level + 1–6 turns\nArea of Effect: Creature touched\nSaving Throw: None\n\nThis spell allows for natural healing by speeding up the life processes of the subject. Life processes (sleeping, eating, healing) progress at a rate of 1 day per turn for the duration of the spell. The creature cannot move or fight any faster than normal. If the creature is unwilling, a saving throw vs. spell is allowed to negate the effect.\n\nSeven rounds per turn must be spent eating and drinking a day’s rations, the other three rounds must be spent resting. If insufficient nourishment is provided, the creature suffers from thirst and starvation. If insufficient rest is taken, exhaustion results and no healing occurs.\n\nThe creature regains 1 hit point per turn for the first seven turns (minus any penalty due to poor Constitution). In subsequent multiples of seven turns, those with Constitution bonuses receive the Constitution hit point bonus as additional healing. In any case, 28 turns of accelerated metabolism heal an individual completely, but age the creature a week (as opposed to a day), due to the stresses of the artificially high metabolic rate.\n\nThe material component for this spell is a candle, which must be lit at both ends. The candle must burn for the duration of the spell; if it is extinguished, the spell ends prematurely. The candle is completely burned if the spell runs its normal course.\n\nNotes: Restricted to chronomancers; very rare. (Updated from DRAGON Magazine.)"
+        }
+      ],
+      "book": "Wizard’s Spell Compendium, Volume One",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-wizards-compendium-1:wizard-1-accuracy": {
+      "sections": [
+        {
+          "page": 22,
+          "title": "Accuracy",
+          "text": "(Enchantment/Charm)\n(Geometry)\nReversible\n\nLevel: 1\nRange: 10 ft.\nComponents: V, S, M\nCasting Time: 1 rd.\nDuration: 1 rd./level\nArea of Effect: 1 missile/level\nSaving Throw: None\n\nUsing this spell, a wu jen can temporarily enchant missiles, both normal and magical, to improve the chance of hitting distant targets. Missiles that can be so enchanted include all items that can be discharged or thrown by a normal man-sized creature. A bundle of arrows could be so enchanted, but the bolt fired by a ballista could not. Likewise, a stone thrown by a giant is not affected by this spell nor could the boulder thrown by an individual wearing a girdle of giant strength be affected.\n\nUpon casting the spell, the missile is enchanted and glows faintly, making it easy to distinguish from normal missiles. For the duration of the spell, all range categories for the missile are double their normal range. Thus, an arrow fired from a daikyu (great bow) would have ranges in yards of 140 (short), 280 (medium), and 420 (long) instead of the normal 70, 140, and 210 yards. This improves the accuracy of the missile since the range modifiers may be less than those that would normally apply. The enchantment remains on the missile until the duration ends. It is possible that a missile fired at an opponent could be fired back, if it could be easily found.\n\nThe spell requires brush and ink, which are used to write a mystical character on each missile so enchanted.\n\nThe reverse of this spell, inaccuracy, is cast upon a creature, not a missile. For the duration of the spell, all missiles fired at that creature are treated as if the target were one range category farther away than it actually is. Short range becomes medium range, medium range becomes long range, and a long range target is considered out of range. A thick piece of ground glass is required for the reverse of the spell.\n\nNotes: Common in oriental settings; otherwise very rare."
+        }
+      ],
+      "book": "Wizard’s Spell Compendium, Volume One",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-wizards-compendium-1:wizard-4-acidbolt": {
+      "sections": [
+        {
+          "page": 23,
+          "title": "Acid Bolt",
+          "text": "(Evocation)\n(Alchemy)\n\nLevel: 4\nRange: 60 yds. + 10 yds./level\nComponents: V, S\nCasting Time: 4\nDuration: Instantaneous\nArea of Effect: 1 or 2 creatures\nSaving Throw: None\n\nThis spell summons two teardrop-shaped bolts of flesh-corrosive force that dart forth from the caster’s hands to strike their targets unerringly. Each target must be a single creature that the caster can see and distinguish from others during casting. Once hurled, a bolt will follow a fleeing target out of the caster’s view and dodge around obstacles and other creatures, even those who move to intercept it. The caster cannot aim the bolts at specific body parts, areas, or carried items.\n\nAny being struck by an acid bolt suffers 4d4 points of damage. Skeletal or noncorporeal undead and nonliving objects (even wood and cloth) are unaffected by an acid bolt.\n\nNotes: Rare spell. (Updated from DRAGON Magazine.)"
+        }
+      ],
+      "book": "Wizard’s Spell Compendium, Volume One",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-wizards-compendium-1:wizard-4-acidboltdrow": {
+      "sections": [
+        {
+          "page": 23,
+          "title": "Acid Bolt — Drow",
+          "text": "(Conjuration)\nLevel: 4\nRange: 200 yds.\nComponents: V, S, M\nCasting Time: 4\nDuration: Instantaneous + 1 rd./3 levels\nArea of Effect: Special\nSaving Throw: Special\n\nThe caster creates a continuous, straight stream of shimmering liquid that emerges from the caster’s hand, and can be aimed, using the caster’s attack roll to attain a “direct hit.” On impact, the bolt forms a 10-foot radius sphere of acid, and explodes outward in a burst of liquid.\n\nCreatures in the sphere of acid suffer 4d4 damage and each exposed item they wear or carry must make a saving throw vs. acid. Creatures hit by the sphere take damage for multiple rounds, unless the acid is somehow neutralized. The continuing effect is an additional 1d4 points of acid damage per three levels of the caster per round. The effect lasts 1 round for every three experience levels of the caster. Thus a 10th-level caster’s acid bolt lasts for a maximum of three additional rounds, inflicting 3d4 additional points of acid damage per round. The acid can be countered by dousing the victim in at least a half gallon of water, wine, or similar liquid, or other measures deemed sufficient by the DM.\n\nCreatures struck by splashes from the acid bolt (any creature within a 20-foot radius danger zone) take 2d4 points of acid splash damage. Splash damage is only taken for the round in which the bolt strikes and generally won’t require item saving throws.\n\nThe material components of this spell are spittle from the caster, a dart, thorn, needle, or icicle, a crystal or glass sphere of any size, and a clear glass vial of acid.\n\nNotes: Common for drow; otherwise rare."
+        }
+      ],
+      "book": "Wizard’s Spell Compendium, Volume One",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-wizards-compendium-1:wizard-3-acidlash": {
+      "sections": [
+        {
+          "page": 23,
+          "title": "Acid Lash",
+          "text": "(Evocation)\n\nLevel: 3\nRange: 0\nComponents: V, S, M\nCasting Time: 3\nDuration: 3 rds.\nArea of Effect: Creates 1 lash\nSaving Throw: None\n\nThis spell brings into being a vivid, purple, radiant line of magical force projecting from one of the caster’s hands. Weightless, it crackles and wavers constantly, yet always projects straight out from the caster’s forearm, like a lance. An acid lash is 7 feet in length. It rebounds from solid barriers that restrict its full length, bending in random directions. This poses no harm to the wielder. The caster of an acid lash cannot be harmed by it.\n\nAn acid lash can be swept back and forth to strike opponents. It bends around solid bodies that it is pulled through, passing easily. Though most casters employ an acid lash against a single opponent, it can deal damage to any number of foes—or friendly beings, for that matter—in certain situations. For example, it can be held across a doorway to harm all who pass through, or thrust directly out at charging foes.\n\nAn acid lash has no solidity; it is actually a corrosive field that deals 4d4 points of damage (8d4 to undead). The lash strikes with a THAC0 of 14 because of the ease of striking foes with a sidewise, sweeping motion, but even if the lash is cut across a foe and back many times during a round, 4d4 points of damage is all that is dealt to a given being in a single round. The corrosive"
+        },
+        {
+          "page": 24,
+          "text": "field is not hampered by armor, but as it is not true acid, it does no harm to armor, other metal, or even leathers.\n\nWhile employing an acid lash, the caster cannot directly wield any two-handed weapon or any item larger than a dagger (held or thrown) in the other hand, and cannot cast any spell having a somatic component. An acid lash can be banished instantly by a silent act of will if the caster desires.\n\nThe material components of an acid lash are at least three drops of any acidic liquid.\n\nNotes: Rare in the FORGOTTEN REALMS setting; virtually unknown elsewhere."
+        }
+      ],
+      "book": "Wizard’s Spell Compendium, Volume One",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-wizards-compendium-1:wizard-6-acidrainredwizard": {
+      "sections": [
+        {
+          "page": 24,
+          "title": "Acid Rain — Red Wizard",
+          "text": "(Alteration)\n\nLevel: 6\nRange: 30 yds.\nComponents: V, S, M\nCasting Time: 6\nDuration: 1 rd./level\nArea of Effect: 3-ft. diam./level circle\nSaving Throw: ½\n\nThis spell creates an intense storm of burning, corrosive acid over a circle 3 feet in diameter for each level of the caster (a 12th-level wizard can cast the spell in a 36-foot diameter circle). The acid inflicts 6d4+6 points of damage per round as long as the target remains within the area of effect. In addition, exposed equipment must save vs. acid each round that it is in contact with the spell, or be destroyed.\n\nThe material component of this spell is a vial of strong acid.\n\nNotes: Restricted to the Red Wizards of Thay or those trained by them; common."
+        }
+      ],
+      "book": "Wizard’s Spell Compendium, Volume One",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-wizards-compendium-1:wizard-7-acidstorm": {
+      "sections": [
+        {
+          "page": 24,
+          "title": "Acid Storm",
+          "text": "(Evocation)\n(Alchemy, Water)\n\nLevel: 7\nRange: 10 yds./level\nComponents: V, S, M\nCasting Time: 7\nDuration: 1 rd./level\nArea of Effect: 20 ft. radius, up to 20 ft. high\nSaving Throw: ½\n\nThis deadly spell unleashes a downpour of magical, gelatinous acid droplets. All creatures within the area of effect are coated by globs of gooey acid. The acid can be washed off only with wine, vinegar, or by a successful dispel magic or similar spell. The acid remains present for 1 round per level of the caster, then vanishes.\n\nCreatures coated by the acid suffer 1d4 hit points of damage each round during rounds 1–3, 1d6 points in each of rounds 4–6, and 1d8 points on each round thereafter. Creatures that successfully save vs. spell during the first round suffer only half damage from the acid for the remaining rounds. When the spell expires, no further damage is inflicted. Acid damage can be healed through any means except regeneration.\n\nThe material component is a drop of acid.\n\nNotes: Uncommon spell (ToM)."
+        }
+      ],
+      "book": "Wizard’s Spell Compendium, Volume One",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-wizards-compendium-1:wizard-1-adhesion": {
+      "sections": [
+        {
+          "page": 24,
+          "title": "Adhesion",
+          "text": "(Alteration)\n(Alchemy)\n\nLevel: 1\nRange: Touch\nComponents: V, S, M\nCasting Time: 1 rd.\nDuration: 1 turn/level\nArea of Effect: 2 objects\nSaving Throw: Special\n\nThis dweomer causes two solid objects to adhere to one another for the duration of the spell. The caster must touch the juncture between the objects while intoning the spell. The adhered objects can be separated by a successful bend bars/lift gates check, by means of a dispel magic spell, or by exerting a force of more than 1,000 pounds plus 100 pounds per caster level (about two horsepower at 1st level). If the spell is employed against materials or objects worn or carried by an unwilling creature, the subject gains a saving throw vs. spell to avoid the effect.\n\nThe material component is a pinch of powdered horse’s hoof.\n\nNotes: Uncommon spell. (Updated from POLYHEDRON Newszine.)"
+        }
+      ],
+      "book": "Wizard’s Spell Compendium, Volume One",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-wizards-compendium-1:wizard-3-agetodestructionninja": {
+      "sections": [
+        {
+          "page": 27,
+          "title": "Age to Destruction — Ninja",
+          "text": "(Alteration, Necromancy)\nLevel: 3 or\nRange: 2 ft./level\nComponents: S\nCasting Time: 1 rd.\nDuration: Instantaneous\nArea of Effect: 1 object (3 cubic ft.)\nSaving Throw: Neg.\nWith this spell, the ninja can age any nonliving\nmaterial (of a maximum volume of 3 cubic feet)\nby about 100 years. An object affected by the\nspell makes an item saving throw vs. disintegration to avoid the spell’s effect.\nAn object that fails its saving throw suffers\nthe ravages of a hundred years of aging, on the\ninside. On the outside it appears normal, but a\nlittle more weathered than before. Stone items\nare affected very little, but wood rots, metal\nrusts or corrodes through, and other materials\nsuffer similar results. The next time an object\naffected by this spell is picked up or otherwise\nused, it crumbles into ruin. If the object is\nalready under strain when the spell is cast on it,\nit gives way immediately.\nThis spell allows a spellcaster to sabotage crucial objects or pieces of equipment: a ladder rung,\na wooden step, the sword of an enemy, etc. A fleeing ninja can use this spell to drop a portcullis,\nbooby trap a stairway he has just descended, or\ndestroy a weapon about to be wielded against him.\nIt will not allow the ninja to sink a boat; the keel\nexceeds the spell’s volume limitations. (However, a\nhull patch that does not exceed the volume limitation could be destroyed by the spell.)\nThe spell does not affect living creatures. It\nwill not cancel the effects ofa potion of longevity.\nIf cast on such a potion, however, the spell permanently renders the potion useless. A potion of\nlongevity is the only item that does not receive a\nsaving throw against this spell.\nNotes: Restricted to ninja spellcasters and\nthose trained by them; common."
+        }
+      ],
+      "book": "Wizard’s Spell Compendium, Volume One",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-wizards-compendium-1:wizard-4-animalmagnetism": {
+      "sections": [
+        {
+          "page": 45,
+          "title": "Animal Magnetism",
+          "text": "(Enchantment/Charm)\nLevel: 4\nRange: Touch\nComponents: V, S, M\nCasting Time: 2 hrs.\nDuration: 1 breeding season\nArea of Effect: 2 creatures\nSaving Throw: Neg.\nThis spell is often used by wizards carrying out\nbreeding projects. Success raises the chance of a\nsuccessful mating by 5% per level of the wizard, to\namaximum of 95%, assuming the subjects are not\nsterile. This spell does not guarantee a viable offspring, merely a successful mating. It can be cast\nonce per pair per mating season. It fails if used on\ncreatures that do not have a specific mating season.\nThe material component is a hair, scale,\nfeather, or similar item from each creature.\nNotes: Very rare spell. (Updated from IMAGINE\nMagazine.)"
+        }
+      ],
+      "book": "Wizard’s Spell Compendium, Volume One",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-wizards-compendium-1:wizard-7-anticipation": {
+      "sections": [
+        {
+          "page": 51,
+          "title": "Anticipation",
+          "text": "(Divination)\nLevel: 7\nRange: 0\nComponents: S\nCasting Time: 1\nDuration: 1 rd.\nArea of Effect: 60-ft. radius\nSaving Throw: None\nThis powerful spell allows the caster to correctly know what attacks and other actions all\nbeings within 60 feet at the time of casting will\nattempt on the following round, so the caster can\nact accordingly. For each weapon attack to occur,\nthe information gained is the type of weapon to\nbe used, whether the weapon is magical (but not\nwhat magical power will be used), and the\nattacker’s intended target.\nIf the attack is to be a spell, the intended target\nor area of effect of the spell is revealed, but not\nthe type of spell. For activities involving items,\nthe precise item to be used is learned. Often this\nreveals the presence of hidden items to the caster.\nUndead beings and creatures from other planes\ncannot be “read” by this spell. Note that the spell\nreveals the presence (but not location) of invisible\nor disguised beings by communicating their\nintended activities to the caster.\nNotes: Restricted to the Seven Sisters, their\napprentices, selected Harpers, and diviners; rare."
+        }
+      ],
+      "book": "Wizard’s Spell Compendium, Volume One",
+      "edition": "2e",
+      "printing": "1996"
+    }
+  }
+}

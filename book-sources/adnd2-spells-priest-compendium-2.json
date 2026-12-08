@@ -1,0 +1,387 @@
+{
+  "bookId": "adnd2-spells-priest-compendium-2",
+  "entries": {
+    "published-spell:adnd2-spells-priest-compendium-2:priest-6-garments-of-elvenkind-elf": {
+      "sections": [
+        {
+          "page": 297,
+          "text": "Garments of Elvenkind — Elf\n(Enchantment/Charm)"
+        },
+        {
+          "page": 297,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "All"
+              ],
+              [
+                "Level:",
+                "6"
+              ],
+              [
+                "Range:",
+                "Touch"
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Casting Time:",
+                "3 rds."
+              ],
+              [
+                "Duration:",
+                "1 turn/level"
+              ],
+              [
+                "Area of Effect:",
+                "Special"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 297,
+          "text": "This spell enables the caster temporarily to enchant a cloak, a pair of boots, and a pair of bracers so that they function as certain magical items. The cloak functions as a cloak of elvenkind for the duration of the spell. Similarly the boots act as boots of elvenkind and the bracers act as bracers of archery for the duration.\n\nOnce enchanted, these items can be used by anyone; however, all three must be used by the same creature. If the items are distributed among several individuals, the magic fails and is wasted. A successful dispel magic ends the spell.\n\nThe material components for this spell are the caster’s holy symbol, three drops from a potion of invisibility (for the cloak), three small objects (a stone, a twig, a coin, and so on) that once carried a silence dweomer (for the boots), and three arrows bearing any form of magical enchantment (including an enchantment as simple as a faith arrow or Nystul’s magic aura). With the exception of the holy symbol, these components are expended in the casting.\n\nNotes: Granted by elven deities."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume Two",
+      "edition": "2e",
+      "printing": "1999"
+    },
+    "published-spell:adnd2-spells-priest-compendium-2:priest-5-gaseous-form": {
+      "sections": [
+        {
+          "page": 297,
+          "text": "Gaseous Form\n(Alteration, Necromancy)"
+        },
+        {
+          "page": 297,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Necromantic, Elemental Air"
+              ],
+              [
+                "Level:",
+                "5"
+              ],
+              [
+                "Range:",
+                "0"
+              ],
+              [
+                "Components:",
+                "S, M"
+              ],
+              [
+                "Casting Time:",
+                "8"
+              ],
+              [
+                "Duration:",
+                "1 turn/level"
+              ],
+              [
+                "Area of Effect:",
+                "The caster"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 297,
+          "text": "This spell enables the caster to assume gaseous form, as the potion of the same name. In this state, the caster’s body and anything carried or worn becomes a cloud of elemental vapor and essentially invisible. While in this form, the caster can escape from almost any confinement. Any small crack or hole that allows air to penetrate allows passage in gaseous form.\n\nNo form of attack or spell casting is possible while in a gaseous state, but the priest can fly near the ground at a movement rate equal to his Intelligence (Maneuverability Class B). A gust of wind spell or even normal strong air currents blow the caster at air speed in the direction of the gust.\n\nIn this form, the caster is all but immune to attack. Magical fire or lightning inflict normal damage, and a whirlwind inflicts double damage. The caster can return to his original form at will, but this ends the spell immediately. Otherwise, normal form is regained upon the expiration of the spell duration.\n\nThe material component is a pinch of vampire dust or a vial of air from the Elemental Plane of Air.\n\nNotes: Granted by the god Velsharoon the Lich Lord of the FORGOTTEN REALMS setting."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume Two",
+      "edition": "2e",
+      "printing": "1999"
+    },
+    "published-spell:adnd2-spells-priest-compendium-2:priest-4-gauntlet-of-winds": {
+      "sections": [
+        {
+          "page": 298,
+          "text": "Gauntlet of Winds\n(Alteration, Invocation/Evocation)"
+        },
+        {
+          "page": 298,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Elemental Air, Weather"
+              ],
+              [
+                "Level:",
+                "4"
+              ],
+              [
+                "Range:",
+                "Touch"
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Casting Time:",
+                "7"
+              ],
+              [
+                "Duration:",
+                "1 rd./level"
+              ],
+              [
+                "Area of Effect:",
+                "1 gauntlet"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 298,
+          "text": "This spell enchants a gauntlet (the Shaundakun priest’s holy symbol) into a magical gauntlet of winds. The caster can use the gauntlet to create one of the following spell effects per round: feather fall (as the 1st-level wizard spell), gust of wind (as the 3rd-level wizard spell), wind wall (as the 3rd-level wizard spell), or calm winds (as the 4th-level priest spell). Each effect lasts one round. Each effect can be renewed or repeated the following round, or a different effect can be selected. If during any round the caster’s concentration is interrupted, the spell lapses.\n\nThe material component is the priest’s holy symbol, which is not consumed in the casting.\n\nNotes: Granted by the lesser god Shaundakul of the FORGOTTEN REALMS setting."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume Two",
+      "edition": "2e",
+      "printing": "1999"
+    },
+    "published-spell:adnd2-spells-priest-compendium-2:priest-4-genius": {
+      "sections": [
+        {
+          "page": 299,
+          "text": "Genius\n(Divination)"
+        },
+        {
+          "page": 299,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Thought"
+              ],
+              [
+                "Level:",
+                "4"
+              ],
+              [
+                "Range:",
+                "0"
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Casting Time:",
+                "5"
+              ],
+              [
+                "Duration:",
+                "Instantaneous"
+              ],
+              [
+                "Area of Effect:",
+                "Caster"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 299,
+          "text": "This spell is similar to the 2nd-level idea spell, except that the priest’s player can ask the DM one question about any event occurring at the moment. The question must be somehow related to evaluation of the current situation, such as “What are these monsters?” Speculation about the future such as “What’s on the other side of the door?” will fail. This spell can be cast only once in any 12-hour period. Subsequent attempts to cast the spell result in no answer.\n\nUsually, the answer is a single word or a short phrase of no more than five words. The answer is relevant and correct, although not necessarily complete, and should not be unbalancing to the situation. The answer might be cryptic or in the form of a riddle or rhyme, depending on the DM’s assessment of the situation.\n\nThe material component is a gem of at least 50 gp value.\n\nNotes: Common for priests with major access to the sphere of Thought (ToM)."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume Two",
+      "edition": "2e",
+      "printing": "1999"
+    },
+    "published-spell:adnd2-spells-priest-compendium-2:priest-5-geyser": {
+      "sections": [
+        {
+          "page": 299,
+          "text": "Geyser\n(Alteration)"
+        },
+        {
+          "page": 299,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Elemental Water"
+              ],
+              [
+                "Level:",
+                "5"
+              ],
+              [
+                "Range:",
+                "120 yds."
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Casting Time:",
+                "1 turn"
+              ],
+              [
+                "Duration:",
+                "1 rd."
+              ],
+              [
+                "Area of Effect:",
+                "10 × 20 ft. to 45 × 90 ft."
+              ],
+              [
+                "Saving Throw:",
+                "½"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 299,
+          "text": "This spell causes a geyser to erupt from the ground, shooting scalding steam and water high into the air. The geyser shoots up to a height of 20 to 90 feet instantaneously (1d8+1 × 10 feet), and continues to spout for 1 round. The area of effect is a function of the geyser’s height; the scalding water falls in a circular pattern around the point of eruption, with a diameter equal to one-half the geyser’s height. A creature hit by the geyser itself takes 3d12 points of damage from the scalding water, while creatures within the area of spray take 1d12 points of damage (save vs. breath weapon for half). The geyser itself is 1 to 4 feet in diameter when it erupts.\n\nNotes: Very rare for druids. (Updated from DRAGON® Magazine.)"
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume Two",
+      "edition": "2e",
+      "printing": "1999"
+    },
+    "published-spell:adnd2-spells-priest-compendium-2:priest-7-gate": {
+      "sections": [
+        {
+          "page": 297,
+          "text": "Gate\n(Conjuration/Summoning)"
+        },
+        {
+          "page": 297,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "All"
+              ],
+              [
+                "Level:",
+                "7"
+              ],
+              [
+                "Range:",
+                "30 yds."
+              ],
+              [
+                "Components:",
+                "V, S"
+              ],
+              [
+                "Casting Time:",
+                "5"
+              ],
+              [
+                "Duration:",
+                "Special"
+              ],
+              [
+                "Area of Effect:",
+                "Special"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 297,
+          "text": "Casting a gate spell has two effects: it causes an interdimensional connection between the plane of existence the priest is in and the plane in which dwells a specific being of great power. The result of this connection is that the sought-after being can step through the gate or portal from its plane to that of the priest. Uttering the spell attracts the attention of the dweller on the other plane. When casting the spell, the priest must name the entity he or she desires to make use of the gate and provide aid.\n\nThere is a 100% chance that something steps through the gate. The actions of the being that comes through depend on many factors, including the alignment of the caster, the nature of those in his or her company, and who or what opposes or"
+        },
+        {
+          "page": 298,
+          "text": "threatens the priest. The DM decides the exact result of the spell, based on the being called, the desires of the caster, and the needs of the moment. The being gated in either returns immediately or remains to take action. Casting this spell ages the priest five years.\n\nNotes: Common for clerics (PHB).\n\nThe being in question might come personally (for example, a deity might appear as an avatar) or might send a lesser minion, instead."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume Two",
+      "edition": "2e",
+      "printing": "1999"
+    },
+    "published-spell:adnd2-spells-priest-compendium-2:priest-7-gate-of-doom": {
+      "sections": [
+        {
+          "page": 298,
+          "text": "Gate of Doom\n(Conjuration/Summoning)"
+        },
+        {
+          "page": 298,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Summoning"
+              ],
+              [
+                "Level:",
+                "7"
+              ],
+              [
+                "Range:",
+                "10 yds."
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Casting Time:",
+                "1 rd."
+              ],
+              [
+                "Duration:",
+                "1 rd./level"
+              ],
+              [
+                "Area of Effect:",
+                "10 sq. ft./level"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 298,
+          "text": "This spell creates a wall of energy from the Negative Energy Plane that is actually a portal to that fell place. A gate of doom appears as a shimmering curtain of lightless black. Any mortal creature who touches a gate of doom suffers 2d6 points of damage and permanently loses one level of experience or Hit Dice per round of contact. Those foolish enough to pass through this curtain are instantly transported to the Negative Energy Plane, almost certainly causing their deaths, as this spell creates no portal on that side by which to return.\n\nThe spellcaster can cast this spell in any loosely rectangular configuration that does not exceed the area of effect. Once cast, the location of the gate of doom is fixed and cannot be moved by the priest or anyone else until the effect fades. This spell cannot be cast on any living creature. Attempting to do so causes the gate of doom to appear nearby in a random location.\n\nThe spell negative plane protection provides complete immunity to this spell while it is in effect, including preventing an individual from passing into the Negative Energy Plane. All undead creatures except mummies (or any other type of undead tied to the Positive Energy Plane) ignore this spell’s effects as well.\n\nLevel-draining undead, energy drain spells, and enervations and similar effects and abilities cast or used within 100 yards of a gate of doom always operate at twice their maximum effect.\n\nThe material components of this spell are a small stick of black charcoal, a solid black gemstone of at least 50 gp value, and the priest’s holy symbol.\n\nNotes: Granted by the demipower Jergal, Scribe of the Doomed, of the FORGOTTEN REALMS setting."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume Two",
+      "edition": "2e",
+      "printing": "1999"
+    }
+  }
+}

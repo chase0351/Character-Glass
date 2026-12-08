@@ -9,6 +9,7 @@ import published_book_catalog as catalog
 MODULES = (
     "odnd_spell_entries", "adnd1_spell_entries", "adnd2_spell_entries",
     "adnd2_setting_spell_entries", "adnd2_faiths_spell_entries",
+    "adnd2_priest_compendium_entries", "magic_encyclopedia_spell_entries",
 )
 MARKER = "  const publishedSpells = "
 FIELDS = ("id", "readerBook", "name", "type", "level", "edition", "book", "printing", "page", "endPage", "pageLabel", "variant")

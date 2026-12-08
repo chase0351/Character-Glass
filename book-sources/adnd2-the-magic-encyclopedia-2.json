@@ -1,0 +1,398 @@
+{
+  "bookId": "adnd2-the-magic-encyclopedia-2",
+  "entries": {
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:jelly-of-attraction": {
+      "sections": [
+        {
+          "page": 85,
+          "text": "This sweet-smelling, magical confection made of ripe fruit and sugar attracts the attention of all insects within 30′. Giant-sized insects are permitted a saving throw versus spells to resist the effect, but with a −4 penalty. When attacking an insect thus attracted, the attacker gains a +4 bonus to the first “to-hit” roll, but the insect is thereafter free from the charm.",
+          "title": "Jelly"
+        },
+        {
+          "page": 85,
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Jelly, Attraction",
+                "300",
+                "1,500",
+                "POLY023-12"
+              ]
+            ]
+          }
+        }
+      ],
+      "sourceNote": "The encyclopedia points to Polyhedron Newszine 23, p. 12.",
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:mist-of-rapture": {
+      "sections": [
+        {
+          "page": 95,
+          "text": "Mist of rapture usually is found in glass globes or metal vials. When released, the mist forms a spherical cloud. The cloud's diameter varies from 15 to 45 feet depending upon the amount released. The vapors are heavy and linger for 1-4 days, drifting very slowly in any wind. They cling to clothing and skin. Victims who breathe the mist are incapacitated for 1d6 rounds.",
+          "title": "Mist"
+        },
+        {
+          "page": 95,
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Mist, Rapture",
+                "200",
+                "9,000",
+                "DRAG039-42"
+              ]
+            ]
+          }
+        }
+      ],
+      "sourceNote": "The encyclopedia points to Dragon Magazine 39, p. 42.",
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:mertys-miraculous-mistmaker": {
+      "sections": [
+        {
+          "page": 95,
+          "text": "This device appears to be a hand-held crystal vial. When the crystal stopper is removed, the vial produces a 30′-radius cloud of thick mist that no sight, infravision, or ultravision can penetrate. The effect lasts for 3d6 rounds but can be dispelled instantly with a gust of wind spell. Simply refilling the vial with plain water and allowing it to sit for 24 hours. recharges the item.",
+          "title": "Mist Maker"
+        },
+        {
+          "page": 95,
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Mistmaker, Merty's Miraculous",
+                "180",
+                "1,800",
+                "DRAG168-16"
+              ]
+            ]
+          }
+        }
+      ],
+      "sourceNote": "The encyclopedia points to Dragon Magazine 168, p. 16.",
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:folding-moat": {
+      "sections": [
+        {
+          "page": 95,
+          "text": "A folding moat appears to be a large loop of cloth. When placed on the ground, however, it expands to become a trench 30′ wide, and 10′ deep, enclosing a 500′ by 300′ area. If a command word is spoken, the moat fills with water that remains until a second command word is spoken.",
+          "title": "Moat"
+        },
+        {
+          "page": 95,
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Moat, Folding",
+                "8,000",
+                "80,000",
+                "POLY058-10"
+              ]
+            ]
+          }
+        }
+      ],
+      "sourceNote": "The encyclopedia points to Polyhedron Newszine 58, p. 10.",
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:raistlins-cursed-money": {
+      "sections": [
+        {
+          "page": 95,
+          "text": "These magical coins work only when they are part of a broken promise. For example, a character is vulnerable if he agrees to stand guard in exchange for money, then flees his post. The curse inflicts 1d4 points of rotting damage each day until the victim fulfills the promise, receives a remove curse, spell, or dies. A victim need carry only one coin to be affected.",
+          "title": "Money"
+        },
+        {
+          "page": 95,
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Money, Raistlin's Cursed",
+                "5",
+                "25",
+                "2021-099"
+              ]
+            ]
+          }
+        }
+      ],
+      "sourceNote": "The encyclopedia points to Dragonlance Adventures, p. 99.",
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:mertys-multiplanar-mushrooms": {
+      "sections": [
+        {
+          "page": 97,
+          "text": "Merty's multiplanar mushrooms instantly transport the imbiber to the Ethereal plane. The consumer can stay in the plane for as long as he wishes. Eating another returns the imbiber to his or her plane of origin. The chance for random encounters in the Ethereal plane is doubled when these mushrooms are used.",
+          "title": "Mushroom"
+        },
+        {
+          "page": 97,
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Mushroom, Merty's Multiplanar",
+                "1,120",
+                "11,250",
+                "DRAG168-15"
+              ]
+            ]
+          }
+        }
+      ],
+      "sourceNote": "The encyclopedia points to Dragon Magazine 168, p. 15.",
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:mertys-mmm-mmm-muskmelon": {
+      "sections": [
+        {
+          "page": 97,
+          "text": "A single Merty's mmm-mmm muskmelon provides a nutritious meal for one person. Each also has an enchantment that allows it to stay fresh and delicious indefinitely. Furthermore, if a seed from a melon is planted watered, it will sprout into a new melon plant in only six hours. Each seed will sprout one to two melons.",
+          "title": "Muskmelon"
+        },
+        {
+          "page": 97,
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Muskmelon, Merty's Mmm-mmm",
+                "50",
+                "500",
+                "DRAG168-16"
+              ]
+            ]
+          }
+        }
+      ],
+      "sourceNote": "The encyclopedia points to Dragon Magazine 168, p. 16.",
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:pick-of-earth-parting": {
+      "sections": [
+        {
+          "page": 106,
+          "text": "The pick of earth parting allows its wielder to cut through elemental earth quickly. The wielder must have Strength of 17 or greater to use it. The pick creates a smooth, clean surface regardless of the user's mining skills. All rubble from the excavation magically disappears, leaving a clear passage. See the Military Pick entry (page 94) for more magical options.",
+          "title": "Pick"
+        },
+        {
+          "page": 106,
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Pick, Earth Parting",
+                "5,000",
+                "25,000",
+                "2121-142"
+              ]
+            ]
+          }
+        }
+      ],
+      "sourceNote": "The encyclopedia points to Tome of Magic, p. 142.",
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:tea-set-of-skill-and-grace": {
+      "sections": [
+        {
+          "page": 141,
+          "text": "The tea set of skill and grace is made of the finest materials. It enables its user to conduct an oriental tea ceremony as if he had the tea-ceremony proficiency. Possession of the set also adds +4 to the chances of attaining utter concentration while conducting the ceremony; this benefit to both proficient and non-proficient tea masters.",
+          "title": "Tea Set"
+        },
+        {
+          "page": 141,
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Tea Set, Skill & Grace",
+                "1,500",
+                "2,000",
+                "DRAG126-51"
+              ]
+            ]
+          }
+        }
+      ],
+      "sourceNote": "The encyclopedia points to Dragon Magazine 126, p. 51.",
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:chemcheaux-teleport-pad": {
+      "sections": [
+        {
+          "page": 141,
+          "text": "Teleport pads are found only in the Chemcheaux Magic Shops. By designating a shop number, the person standing on the star-shaped pad is instantly teleported to the pad at the specified Chemcheaux. If a pad is stolen, Prismal (the Chemcheaux owner) and several mages in his employ teleport to the stolen pad—even when removed from a shop, a teleport pad still is linked to the Chemcheaux network. All the mages who come to retrieve the item are at least 18th-level, and carry powerful items. If the mages do not encounter hostilities, they merely pick up the teleport pad, and teleport themselves via spells to the appropriate shop to return the item. If they meet aggression, they do not hesitate to obliterate the opponents.",
+          "title": "Teleport Pad, Chemcheaux"
+        },
+        {
+          "page": 141,
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Teleport Pad, Chemcheaux",
+                "20,000",
+                "60,000",
+                "MAGIC1-13"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 13,
+          "text": "These pads are found only in Chemcheaux Magic Shops. By specifying a number, the person standing on the star-shaped pad is instantly teleported to the pad at the specified Chemcheaux.\n\nIf a teleport pad is stolen, Prismal and several of the strongest mages in his employ teleport themselves to the stolen pad. The mages simply stand on any of the remaining teleport pads, use the number of the Chemcheaux from which the pad is stolen, and they appear at the stolen pad, wherever it is. All the mages who come to retrieve the item are never under the 18th level of experience, and all carry items of extreme power. XP Value 20,000. GP Value 60,000.",
+          "title": "The Chemcheaux Teleport Pad:",
+          "source": {
+            "book": "The Magic Encyclopedia, Volume One",
+            "edition": "2e",
+            "printing": "1992"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:pocket-watch-of-nirvana": {
+      "sections": [
+        {
+          "page": 149,
+          "text": "The pocket watch of Nirvana is a small, very rare device that can transport the user to the plane of Nirvana. The watch also keeps perfect time according to the yearly cycle of the sun and never needs rewinding. The watch is solid gold and has two long, thin gold chains that run through a metal hoop at the top of the watch.",
+          "title": "Watch"
+        },
+        {
+          "page": 149,
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Watch, Pocket, Nirvana",
+                "1,000",
+                "5,000",
+                "2121-146"
+              ]
+            ]
+          }
+        }
+      ],
+      "sourceNote": "The encyclopedia points to Tome of Magic, p. 146.",
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-2:ambrevilles-watershoe": {
+      "sections": [
+        {
+          "page": 149,
+          "text": "This invention consists of two narrow wooden boxes, each six feet long. The user's feet fit in holes in the middle of each box. The watershoes float and contain leather mechanisms that must be wound up before use. When released the mechanisms drive small propellers which push the watershoes forward through the water.",
+          "title": "Watershoe"
+        },
+        {
+          "page": 149,
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Watershoe, Ambreville's",
+                "50",
+                "250",
+                "AC11-090"
+              ]
+            ]
+          }
+        }
+      ],
+      "sourceNote": "The encyclopedia points to The Book of Wondrous Inventions, p. 90.",
+      "book": "The Magic Encyclopedia, Volume Two",
+      "edition": "2e",
+      "printing": "1993"
+    }
+  }
+}

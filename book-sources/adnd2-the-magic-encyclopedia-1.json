@@ -1,0 +1,431 @@
+{
+  "bookId": "adnd2-the-magic-encyclopedia-1",
+  "entries": {
+    "published-magic:extra:adnd2-the-magic-encyclopedia-1:chemcheaux-teleport-pad": {
+      "sections": [
+        {
+          "page": 13,
+          "text": "These pads are found only in Chemcheaux Magic Shops. By specifying a number, the person standing on the star-shaped pad is instantly teleported to the pad at the specified Chemcheaux.\n\nIf a teleport pad is stolen, Prismal and several of the strongest mages in his employ teleport themselves to the stolen pad. The mages simply stand on any of the remaining teleport pads, use the number of the Chemcheaux from which the pad is stolen, and they appear at the stolen pad, wherever it is. All the mages who come to retrieve the item are never under the 18th level of experience, and all carry items of extreme power. XP Value 20,000. GP Value 60,000.",
+          "title": "The Chemcheaux Teleport Pad:"
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume One",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-1:abacus-of-calculation": {
+      "sections": [
+        {
+          "page": 19,
+          "text": "This is a wooden frame, about eight by ten inches across, in which several heavy wires are tightly strung parallel to one another. On each wire are ten wooden balls. The balls on the wires can be manipulated to perform simple mathematical operations such as addition, subtraction, multiplication, and division. Complex equations are not possible.",
+          "title": "Abacus"
+        },
+        {
+          "page": 19,
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Abacus, Calculation",
+                "1,200",
+                "12,000",
+                "DRAG073-39"
+              ]
+            ]
+          }
+        }
+      ],
+      "sourceNote": "The encyclopedia points to Dragon Magazine 73, p. 39.",
+      "book": "The Magic Encyclopedia, Volume One",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-1:accelerator": {
+      "sections": [
+        {
+          "page": 19,
+          "text": "An accelerator is a fantastic weapon built exclusively by the spacefaring Arcane. The device consists of a beam with a cup at one end and a swivel that allows the operator to rotate the beam. Objects placed into the cup are magically accelerated to incredible speeds and flung out into space in whatever direction the beam is pointing.",
+          "title": "Accelerator"
+        },
+        {
+          "page": 19,
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Accelerator",
+                "2,000",
+                "8,000",
+                "1072-75"
+              ]
+            ]
+          }
+        }
+      ],
+      "sourceNote": "The encyclopedia points to War Captain's Companion, p. 75.",
+      "book": "The Magic Encyclopedia, Volume One",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-1:honest-obies-all-night-armor-merchant": {
+      "sections": [
+        {
+          "page": 23,
+          "text": "When metal is placed into an armor merchant, it pays a fair price as long as it is fed simple dross metal. It pays 1 gp for every 10 lbs. of metal. Anyone putting in useful items, or magical items, will be disappointed. The machine makes no distinction between gold and lead, silver and iron. All it knows is metal. It cannot detect magic; if a sword +5 is dumped in, only the value of the weight of the metal is redeemed.",
+          "title": "Armor Merchant"
+        },
+        {
+          "page": 23,
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Armor Merchant, Honest Obie's All-Night",
+                "5,000",
+                "15,000",
+                "AC11-051"
+              ]
+            ]
+          }
+        }
+      ],
+      "sourceNote": "The encyclopedia points to The Book of Wondrous Inventions, p. 51.",
+      "book": "The Magic Encyclopedia, Volume One",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-1:teldons-ever-glowing-beam": {
+      "sections": [
+        {
+          "page": 30,
+          "text": "The ever-glowing beam is a short metal tube containing a series of tiny mirrors and lenses. The light coming from a continual light spell contained within is multiplied and shoots forth from the opening at the front of the tube. Any violent shock, direct strike during combat, or fall greater than five feet breaks the lenses and mirrors inside.",
+          "title": "Beam"
+        },
+        {
+          "page": 30,
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Beam, Teldon's Ever-Glowing",
+                "50",
+                "500",
+                "AC11-092"
+              ]
+            ]
+          }
+        }
+      ],
+      "sourceNote": "The encyclopedia points to The Book of Wondrous Inventions, p. 92.",
+      "book": "The Magic Encyclopedia, Volume One",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-1:gusirs-gifts": {
+      "sections": [
+        {
+          "page": 62,
+          "text": "Gusir's gifts are magical arrows found in bundles of 1d3. They are fine looking examples of the fletcher's craft with golden feathers and wonderfully wrought shafts. If detections are made, they appear to be arrows +1 and give this bonus to attacks. After hitting their target, the arrows magically streak back to their owner, returning to the quiver where they can be used again. Each arrow has only 1d4 charges, however. Each shot with the arrow costs a charge, and once spent, the arrows lose their magic.",
+          "title": "Gift"
+        },
+        {
+          "page": 62,
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Gift, Gusir's",
+                "Relic",
+                "2,500",
+                "HR1-65"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 65,
+          "text": "Gusir's gifts are magical arrows found in bundles of 1d3. They are fine-looking examples of the fletcher's craft with golden feathers and wonderfully wrought shafts. If detections are made, they appear to be +1 arrows and do give this bonus to attacks. However, after hitting their target, the arrows magically streak back to their owner, returning to the quiver where they can be used again. Each arrow possesses only 1d4 charges, however. Each shot with the arrow costs a charge and when all the charges are spent, the arrows lose their magical properties.\n\nThe arrows are called Gusir's Gifts because they were once the property of King Gusir of Lapland. He, in turn, got these arrows from the cunning dwarves who made them.",
+          "title": "Gusir's Gifts:",
+          "source": {
+            "book": "Vikings Campaign Sourcebook",
+            "edition": "2e",
+            "printing": "1992"
+          }
+        },
+        {
+          "page": 65,
+          "table": {
+            "headers": [
+              "d20 Roll",
+              "Item"
+            ],
+            "rows": [
+              [
+                "5-6",
+                "Gusir's Gifts"
+              ]
+            ]
+          },
+          "title": "Table 10: Viking Magical Items",
+          "source": {
+            "book": "Vikings Campaign Sourcebook",
+            "edition": "2e",
+            "printing": "1992"
+          }
+        }
+      ],
+      "book": "The Magic Encyclopedia, Volume One",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-1:glasses-of-the-arcanist": {
+      "sections": [
+        {
+          "page": 63,
+          "text": "The glasses of the Arcanist are magical eyeglasses (see page 55) designed and built on the world of Krynn. The lenses are set in solid platinum frames which are so narrow that they will only fit on a kender, elf, or other small humanoid. The wearer can read all writings, and render a perfect translation of any topic in any language. Magical scrolls and spell books can also be read using these glasses. The glasses do not enable a non-spell caster to cast spells. However, they do enable a low-level caster to cast higher level spells from scrolls with no chance of failure.",
+          "title": "Glasses"
+        },
+        {
+          "page": 63,
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Glasses, Arcanist",
+                "3,000",
+                "15,000",
+                "2021-092"
+              ]
+            ]
+          }
+        }
+      ],
+      "sourceNote": "The encyclopedia points to Dragonlance Adventures, p. 92.",
+      "book": "The Magic Encyclopedia, Volume One",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-1:sovereign-glue": {
+      "sections": [
+        {
+          "page": 63,
+          "text": "This pale amber substance is thick and viscous. Because of its particular powers, it can be contained only within a flask coated with oil of slipperiness, and each time any glue is poured from the flask, a new application of the oil of slipperiness must be put on the flask within one round to prevent the remaining glue from adhering to the side of the container. One ounce of the adhesive will cover about one square foot of surface, bonding virtually any two substances together permanently. The glue takes one minute to set; if the objects are pulled apart before that time elapses, that application of the glue loses its stickiness and is worthless. A typical container of the substance holds 1d10 ounces of glue.",
+          "title": "Glue"
+        },
+        {
+          "page": 63,
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Glue, Sovereign",
+                "1,000",
+                "7,500",
+                "2100-180"
+              ]
+            ]
+          }
+        }
+      ],
+      "sourceNote": "The encyclopedia points to AD&D Dungeon Master Guide (1989), p. 180.",
+      "book": "The Magic Encyclopedia, Volume One",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-1:cyclocone": {
+      "sections": [
+        {
+          "page": 50,
+          "text": "Appearing as an ordinary pointed hat, this magical device radiates a dim Evocation dweomer. Any mage possessing the item can cause its power to function by pointing the small end toward the ground and tossing the cyclocone forward with a spinning motion. This creates a magical whirlwind. The cyclocone is not reusable.",
+          "title": "Cyclocone"
+        },
+        {
+          "page": 50,
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Cyclocone",
+                "300",
+                "1,500",
+                "2017-098"
+              ]
+            ]
+          }
+        }
+      ],
+      "sourceNote": "The encyclopedia points to Unearthed Arcana, p. 98.",
+      "book": "The Magic Encyclopedia, Volume One",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-1:cold-fire": {
+      "sections": [
+        {
+          "page": 57,
+          "text": "Magical fire is altered in some way, but has fire's basic form. Cold fire looks the same as normal fire but generates no heat. Cold fire is useful as a light source without danger of accidental fires.",
+          "title": "Fire"
+        },
+        {
+          "page": 57,
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Fire, Cold",
+                "500",
+                "2,500",
+                "PHBR4-109"
+              ]
+            ]
+          }
+        }
+      ],
+      "sourceNote": "The encyclopedia points to The Complete Wizard's Handbook, p. 109.",
+      "book": "The Magic Encyclopedia, Volume One",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-1:dark-fire": {
+      "sections": [
+        {
+          "page": 57,
+          "text": "Magical fire is altered in some way, but has fire's basic form. Dark fire generates heat as normal fire but it produces no light. Dark fire is useful for soldiers who want warmth, but do not wish to be spotted.",
+          "title": "Fire"
+        },
+        {
+          "page": 57,
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Fire, Dark",
+                "500",
+                "2,500",
+                "PHBR4-109"
+              ]
+            ]
+          }
+        }
+      ],
+      "sourceNote": "The encyclopedia points to The Complete Wizard's Handbook, p. 109.",
+      "book": "The Magic Encyclopedia, Volume One",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-1:aldryks-fire-quencher": {
+      "sections": [
+        {
+          "page": 57,
+          "text": "The heart of Aldryk's Fire Quencher is a decanter of endless water, unstoppered and attached to a system of copper pipes which distribute the water throughout the area where it is installed. A small box for adding dry chemicals to the water is attached to the main pipe. Although the device is not invisible, most characters who enter a building where one is installed don't notice it unless they actually look for it.",
+          "title": "Fire Extinguisher"
+        },
+        {
+          "page": 57,
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Fire Quencher, Aldryk's",
+                "300",
+                "3,000",
+                "AC11-003"
+              ]
+            ]
+          }
+        }
+      ],
+      "sourceNote": "The encyclopedia points to The Book of Wondrous Inventions, p. 3.",
+      "book": "The Magic Encyclopedia, Volume One",
+      "edition": "2e",
+      "printing": "1992"
+    },
+    "published-magic:extra:adnd2-the-magic-encyclopedia-1:daerns-instant-fortress": {
+      "sections": [
+        {
+          "page": 60,
+          "text": "Daern's instant fortress is a small metal cube, but when activated it becomes a tower 20′ square and 30′ high, with arrow slits on all sides and a machicolated battlement atop it. The metal walls extend 10′ into the ground. The fortress has a small door which will open only at the command of the owner—even knock spells cannot open the door. The walls of the fortress are unaffected by normal weapons other than catapults. The tower can absorb 200 points of damage before collapsing.",
+          "title": "Fortress"
+        },
+        {
+          "page": 60,
+          "table": {
+            "headers": [
+              "Name",
+              "EP",
+              "Cost",
+              "Book/Page"
+            ],
+            "rows": [
+              [
+                "Fortress, Daern's Instant",
+                "7,000",
+                "27,500",
+                "2100-165"
+              ]
+            ]
+          }
+        }
+      ],
+      "sourceNote": "The encyclopedia points to AD&D Dungeon Master Guide (1989), p. 165.",
+      "book": "The Magic Encyclopedia, Volume One",
+      "edition": "2e",
+      "printing": "1992"
+    }
+  }
+}

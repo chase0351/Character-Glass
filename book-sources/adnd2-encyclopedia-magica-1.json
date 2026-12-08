@@ -13,6 +13,18 @@
       "edition": "2e",
       "printing": "1994"
     },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p28-c1-y3562": {
+      "sections": [
+        {
+          "page": 28,
+          "text": "XP Value: 2,000\nGP Value: 8,000\nWar Captain's Companion\n\nThis amulet can control one giant or 1d10 normal arachnids of any type. This includes beings who have magically assumed arachnid form in whole or in part. Arachnids are allowed a saving throw if they have an Intelligence of three or better. Unlike the ring of arachnid control, all neogi (even the Great Old Masters) must make a saving throw vs. spell at a -2 penalty in order to avoid being magically compelled to obey the command of the amulet's wearer. (If successful, the neogi can choose whether or not to obey.)"
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
     "published-magic:extra:adnd2-encyclopedia-magica-1:p29-c1-y13750": {
       "sections": [
         {
@@ -49,6 +61,18 @@
         {
           "page": 29,
           "text": "Top Ballista\n\nThese small amulets of brass or bronze allow the wearer to save against all charm effects (charm person spells, the charm song of a harpy, the charm of a vampire) with a +4 bonus,"
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p29-c1-y42353": {
+      "sections": [
+        {
+          "page": 29,
+          "text": "XP Value: 1,000\nGP Value: 4,000\nDungeon Magazine 15\n\nThis is an ordinary silver amulet engraved with the silhouette of a long-legged cat on one side. The movement rate of anyone wearing this amulet increases by 2. Once per day, the wearer can run at the speed of a cheetah (MV 45 for three rounds). This amulet works only for lightly encumbered characters wearing nonbulky or no armor."
         }
       ],
       "incomplete": false,
@@ -112,6 +136,46 @@
         {
           "page": 35,
           "text": "Kaleen's Undead Stone XP Value: 6,000 GP Value: 30,000 1992 Fantasy Collector Card 243 Kaleen's magical amulet is a particularly potent version of a typical amulet vs. undead, allowing Kaleen to turn undead as if a 12th-level priest. The amulet also holds at bay forms of undead that are normally immune to the effects of turning unless those creatures roll a successful saving throw vs. spell. Failure means that the undead creature must remain at least 5 feet from the holder of the amulet."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p38-c1-y41523": {
+      "sections": [
+        {
+          "page": 38,
+          "text": "of Perpetual Youth XP Value: 2,000 GP Value: 20,000 Tome of Magic This amulet glows with a faint, blue light. The wearer has temporary immunity to the effects of both natural and magical aging; the amulet grows older instead of the wearer. As the amulet ages, it gradually becomes dimmer. It can absorb 5d6 years of aging, at which time its light dims com-pletely, its magic negated, and the wearer resumes normal aging,\n\nof Perpetual Youth\n\nand Inexperience XP Value: — GP Value: 2,000 1992 Fantasy Collector Card 624 This amulet glows continuously with a faint, blue light and conveys immunity from aging for 5d6 years, just like an amulet of perpetual youth. Once"
+        },
+        {
+          "page": 38,
+          "text": "donned, however, it cannot be removed without the aid of a remove curse spell or similar magical means until its magic has expired. Furthermore. the wearer cannot accumulate any experience points until the amulet is removed. A PC wearing this amulet should not be advised of this by the DM until the curse is broken—the character should continue to believe that experience points are being accumulated (unless attempting to advance while wearing the cursed item)."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p42-c2-y42335": {
+      "sections": [
+        {
+          "page": 42,
+          "text": "Shakti XP Value: 6,000 GP Value: 60,000 DUNGEON Magazine 45 When called to battle, Cosette uses a small fig-urine at her belt called a shakti. When she speaks the command word, the shakti sur-rounds her in scintillating blue-green armor (AC 0) and arms her with two short swords +1 that give off electrical discharges when they hit an opponent (2d6+1 hp damage) on an attack roll of 20."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p44-c2-y12378": {
+      "sections": [
+        {
+          "page": 44,
+          "text": "of Vadarin XP Value: — GP Value: 2,500 1992 Fantasy Collector Card 21 This amulet has been specifically created by Vadarin, psionically enhanced by him to provide the following powers—five times per day, the amulet issues a Psionic Blast as if the user's power score were rolled and without consump-tion of the user's Psionic Strength Points. The amulet also generates an Intellect Fortress at all times to a radius of 5 yards from the user, provid-ing mental protection from psionic attack for any-one within range. This defense is made as if the user's power score were rolled."
         }
       ],
       "incomplete": false,
@@ -263,6 +327,42 @@
       "edition": "2e",
       "printing": "1994"
     },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p67-c2-y3328": {
+      "sections": [
+        {
+          "page": 67,
+          "text": "of Variable Strength XP Value: — GP Value: 750 The Book of Marvelous Magic This armband is indistinguishable from an arm-band of strength but, when commanded to func-tion it drops the wearer's Strength score to 3. The Strength score rises by one per turn, until 18 is reached, and drops again to 3 on the following turn. The victim's original Strength returns only if a remove curse spell is applied by a Spellcaster of 15th level."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p70-c1-y3284": {
+      "sections": [
+        {
+          "page": 70,
+          "text": "Anything XP Value: 4,500 GP Value: 45,000 Unearthed Arcana Anything armor can be of any construction, from leather to plate. Initially, it has a +1 dweomer, but, on command, it can become any sort of other normal magical armor—one of the types listed on the tables, and not necessarily of the same con-struction as the anything armor in its unchanged form (for example, anything armor that appears as leather can change into plate, or vice versa). However, each such change is singular; anything armor never forms into a specific type of armor more than once. A change into a nonspecial sort of armor lasts for one day (24 hours) before any-thing armor reverts to its usual +1 status. A change into armor with a special function (such as plate mail of etherealness) lasts but one hour. After the owner has commanded the anything armor to change three different times, the armor loses all of its magical properties."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p71-c1-y3514": {
+      "sections": [
+        {
+          "page": 71,
+          "text": "Arvoreen's Chain Mail XP Value: — GP Value: — Monster Mythology Arvoreen's avatar wears chain mail +3 that can cast all cure wounds spells on him once each day."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
     "published-magic:extra:adnd2-encyclopedia-magica-1:p72-c2-y12562": {
       "sections": [
         {
@@ -359,6 +459,18 @@
       "edition": "2e",
       "printing": "1994"
     },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p82-c2-y8015": {
+      "sections": [
+        {
+          "page": 82,
+          "text": "Surtr's Iron XP Value: GP Value: — Legends & Lore Any being touching this red-hot iron armor suf-fers 1d10 damage. The person in the armor is immune to its effects."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
     "published-magic:extra:adnd2-encyclopedia-magica-1:p83-c2-y27334": {
       "sections": [
         {
@@ -376,6 +488,18 @@
         {
           "page": 84,
           "text": "Acid XP Value: 30 GP Value: 75 POLYHEDRON Newszine 47 Found in caches of 1d6, these +1 oddities are highly valued. They transform themselves into a spray of acid when fired, doing 2d6 points of damage to the target, and soaking everything within 15 feet of the point of impact with acid (items must save vs. acid or be destroyed)."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p85-c1-y43155": {
+      "sections": [
+        {
+          "page": 85,
+          "text": "Apollo's XP Value: — GP Value: — Legends & Lore Anyone struck by an arrow of Apollo's avatar must save vs, death magic or become instantly ill, suffering a loss of 1d10 points per round until a cure disease spell is cast upon the victim,"
         }
       ],
       "incomplete": false,
@@ -679,6 +803,18 @@
       "edition": "2e",
       "printing": "1994"
     },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p100-c1-y3214": {
+      "sections": [
+        {
+          "page": 100,
+          "text": "of Sleighing XP Value: — GP Value: 50 DRAGON Magazine 35 When this powerful item is drawn in a bow, in a combat situation, it immediately expands and unfolds into a full-size, four-place toboggan."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
     "published-magic:extra:adnd2-encyclopedia-magica-1:p100-c1-y22582": {
       "sections": [
         {
@@ -715,6 +851,18 @@
       "edition": "2e",
       "printing": "1994"
     },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p101-c1-y3599": {
+      "sections": [
+        {
+          "page": 101,
+          "text": "of Transporting XP Value: 400 GP Value: 800 DUNGEONS & DRAGONS Rules Cyclopedia A victim hit by this missile must make a saving throw vs. spell or be sent to a point up to 360 feet away, as determined by the missile user. This is identical to the wizard spell dimension door, and cannot cause the victim to appear within a solid object."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
     "published-magic:extra:adnd2-encyclopedia-magica-1:p109-c1-y45546": {
       "sections": [
         {
@@ -736,6 +884,18 @@
         {
           "page": 109,
           "text": "of Henrik XP Value: GP Value: 8,000 In the Phantom's Wake The astrolabe of Henrik is a cursed item of great power. When activated, it sends the user and everything within 10 feet of the user, to the near-est cursed location or to a place enchanted by evil. The astrolabe of Henrik usually sends people to the Hollandes, but the DM is free to send the characters anywhere. The device itself does not go with the transported party."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p111-c1-y3250": {
+      "sections": [
+        {
+          "page": 111,
+          "text": "Full XP Value: 3,000 GP Value: 12,000 The Book of Marvelous Magic When this awl is inserted into a skin containing one or more drops of water, wine, or oil and the command word is spoken, it causes the container to fill completely with the same liquid. Only non-magical liquids can be affected by the full awl."
         }
       ],
       "incomplete": false,
@@ -795,6 +955,18 @@
       "edition": "2e",
       "printing": "1994"
     },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p115-c1-y8871": {
+      "sections": [
+        {
+          "page": 115,
+          "text": "Deathstriker XP Value: 3,000 GP Value: 15,000 Dragon's Rest This double-edged axe (damage 1d10) can dis-charge a bolt of lighting, either forked or straight like the wizard spell lightning bolt, to cause 6d6 points of damage; saving throw is applicable. The weapon has an initiative modifier of+2. Each use consumes one charge; the axe has 2d10+10 charges when found."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
     "published-magic:extra:adnd2-encyclopedia-magica-1:p118-c1-y28924": {
       "sections": [
         {
@@ -824,6 +996,18 @@
         {
           "page": 118,
           "text": "Might of Heroes\n\nXPValue: 1,500 GPVaiue: 12,000 DRAGON Magazine 16 This axe is +3 on attack rolls and does 2d8 points of damage."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p119-c1-y3050": {
+      "sections": [
+        {
+          "page": 119,
+          "text": "Motopua XP Value: 1,000 GP Value: 7,000 DRAGON QUEST Game This black battle axe was forged from metal rained from the heart of an ancient volcano. Its name means \"fire steel\" in a forgotten tongue. Anyone who uses Motopua in combat can add a +1 bonus to his or her attack and damage rolls. This is a large weapon and may only be used by fighters. (Size Large, Damage 1d8+1)"
         }
       ],
       "incomplete": false,
@@ -1171,6 +1355,18 @@
       "edition": "2e",
       "printing": "1994"
     },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p155-c1-y3383": {
+      "sections": [
+        {
+          "page": 155,
+          "text": "Dragon Flag XP Value: 1,000 GP Value: Heart of the Enemy This 3-foot-square, black cloth bears the outline of a dragon. When not in use, it is rolled into a tube and stored in a special ivory case. When unfurled and displayed on a spelljamming ship, usually from the top of a mast, it causes the entire ship to appear as an immense, three-headed mul-ticolor dragon, spewing fire and clawing at the air. The effect is purely illusionary, and the dragon flag is commonly used to scare away predators and pirates. Because the illusion is entirely visual, without benefit of sound or smell, sophisticated observers aren't likely to be fooled for very long. The effect is subject to all the nor-mal restrictions of an illusion, including normal chances of detection. The dragon flag can be used for one hour per day. If it is not stored in its ivory case between uses, it permanently loses its enchantment."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
     "published-magic:extra:adnd2-encyclopedia-magica-1:p155-c2-y42122": {
       "sections": [
         {
@@ -1200,6 +1396,18 @@
         {
           "page": 156,
           "text": "of Privacy XP Value: 1,500 GP Value: 5,000 The Book of Marvelous Magic When seen by any creature of less than 5 Hit Dice, this banner apparently says, \"Keep Out.\" All monsters and NPCs affected have a 66% chance of wanting to leave the area undisturbed."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p158-c2-y41807": {
+      "sections": [
+        {
+          "page": 158,
+          "text": "of Easy Travel\n\nXP Value: 200 GP Value: 2,000 The Book of Marvelous Magic This is a 2-inch-long set of complete horse barding. When the user places it on the ground and speaks the proper command word, it enlarges to full size and magically creates a war horse within it; hit points are determined randomly for each use. This can be done once per day at most. The animal dis-appears on command, when slain, or if the barding is removed. When the animal disappears, the bard-ing returns to its original (empty), miniature state."
         }
       ],
       "incomplete": false,
@@ -1279,6 +1487,18 @@
       "edition": "2e",
       "printing": "1994"
     },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p161-c2-y13195": {
+      "sections": [
+        {
+          "page": 161,
+          "text": "of Hidden Dangers\n\nXP Value: GP Value: 3,000 DRAGON Magazine 145 This magical item appears to be a basin of the angel, even to the point of radiating a strong aura of good. However, any evil creature may handle this item with impunity, for it is actually a device built by evil gods. A basin of hidden dangers is constructed by forces of the Outer Planes directly opposed to those who have basins of the angel dedicated to them. Thus, Loki may create a basin of hidden dangers that appears exactly like a benevolent basin dedicated to Thor, or Set to a basin dedicated to Osiris.\n\nA basin of hidden dangers immediately and permanently defiles any good temple it enters, simultaneously inflicting the temple's high priest with a powerful curse. Unless the defiled temple is razed, the ground beneath it sown with salt, and a new temple of at least the same size and value of the old one is built elsewhere, the cursed high priest will carry temporary defilement (lasting 10d10 years) to any good temple the unfortunate priest enters. Furthermore, he or she is unable to learn any spells above the 3rd level until an atonement is received. This is such a powerful curse it may only be removed by the methods pre-scribed above or by employing a wish.\n\nA basin of hidden dangers may be easily destroyed and does not \"follow\" a character in the manner of some cursed items. Note that the destruction of the basin does nothing to alleviate its curse."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
     "published-magic:extra:adnd2-encyclopedia-magica-1:p163-c2-y33926": {
       "sections": [
         {
@@ -1296,6 +1516,18 @@
         {
           "page": 164,
           "text": "Pearl XP Value: — GP Value:500 The Book of Marvelous Magic Upon command, this bead turns into a perfect pearl of 10,000 gp value. It remains magical, however, and is not of sufficient quality to fool a jeweler, moneylender, or dwarf. It disintegrates three hours after becoming a pearl."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p165-c1-y42159": {
+      "sections": [
+        {
+          "page": 165,
+          "text": "of Prayer II XP Value: 200 GP Value: 300 The Book of Marvelous Magic This valuable item allows a priest to exchange one known spell {not yet cast) for another, if both are of the same spell level. For example, if the priest knows detect magic but needs cure light wounds, the priest may use the bead to forget detect magic and gain knowledge of cure light wounds. The new spell may be cast when needed. The priest need not be fully rested to use the bead. After changing one spell, the bead disintegrates."
         }
       ],
       "incomplete": false,
@@ -1339,6 +1571,18 @@
       "edition": "2e",
       "printing": "1994"
     },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p169-c1-y22675": {
+      "sections": [
+        {
+          "page": 169,
+          "text": "Meginjarder XP Value: — GP Value: — Gods, Demigods, & Heroes This is a magical belt of power. Combined with his magical gloves, these items give Thor's avatar the comparable strength of a storm giant. When used by itself, the belt merely raises the thunder god's strength to that of a fire giant."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
     "published-magic:extra:adnd2-encyclopedia-magica-1:p171-c1-y7630": {
       "sections": [
         {
@@ -1356,6 +1600,18 @@
         {
           "page": 173,
           "text": "of Protection XP Value: 3,000 GP Value: 15,000 The Book of Marvelous Magic This plain, gray blanket is 6 feet square. Its user can rest easily, for it blocks all magical and nor-mal attacks as long as the user is asleep. It has no power while the user is awake. A wish spell is needed to remove the blanket without the user's permission."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p173-c1-y49366": {
+      "sections": [
+        {
+          "page": 173,
+          "text": "Silk Coverlet of Warmth XP Value: 1,000 GP Value: 7,500 POLYHEDRON Newszine 43 Although it appears as only a finely woven bed-covering of dazzling color, this coverlet is capa-ble of maintaining a comfortable temperature for sleeping—even in the most extreme conditions of cold and wind. It is always large enough to spread over three human-sized individuals. It does not work if it is wrapped around a person. It must be spread out over someone on a horizontal surface."
         }
       ],
       "incomplete": false,
@@ -1470,11 +1726,35 @@
       "edition": "2e",
       "printing": "1994"
     },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p179-c1-y30813": {
+      "sections": [
+        {
+          "page": 179,
+          "text": "Frog XP Value: 400 GP Value: 4,000 The Book of Marvelous Magic The amazing frog boat leaps on command, jumping out of the water to a height of 120 yards and landing up to 360 yards away. It treats its cargo, crew, and passengers gently and causes no ill effects when leaping and landing. On landing, its keel reaches a depth of only 5 feet and immediately returns to the usual 2-3 foot draft. The one-round leap is nearly vertical and quite useful to prevent boarding, a monster attack, etc. The frog boat can leap up to three times per day."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
     "published-magic:extra:adnd2-encyclopedia-magica-1:p180-c1-y10539": {
       "sections": [
         {
           "page": 180,
           "text": "Joukahainen's XP Value: 2,000 GP Value: 10,000 Gods, Demigods, & Heroes Joukahainen has two boats. This one is light and may go an additional MV 4 per round over nor-mal movement rates for a similar boat."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p180-c1-y25890": {
+      "sections": [
+        {
+          "page": 180,
+          "text": "Mistboat\n\nXP Value: 4,500 GP Value: 45,000 POLYHEDRON Newszine 58 This powerful magical item only works on water; it is a miniature ivory carving of a sailing ship. However, when the command word \"mistform\" is spoken, the carving turns into full-size ship made entirely of mist. Despite its appearance, the ship is quite solid and has the statistics of a carrack (length 120 feet, width 20 feet, movement 21, carrying capacity 685 tons). The ship has 70 hull points, and is equipped with one light mangonel, one medium mangonel, and four ballistae with 10 rounds of ammunition each. It requires a crew of\n\n20. The mistboat is impervious to nonmagical fire and cold, and to crushing attacks, excluding ramming and constriction. Wall of fog repairs one point of damage to the ship per level of the caster; solid fog repairs two points per level. If the ship sustains more than 70 points of damage, the mist fades and the ivory miniature turns to dust. A mistboat can be used three times a week, for a maximum of 24 hours each time."
         }
       ],
       "incomplete": false,
@@ -1538,6 +1818,18 @@
       "edition": "2e",
       "printing": "1994"
     },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p182-c2-y32084": {
+      "sections": [
+        {
+          "page": 182,
+          "text": "of Animation XP Value: 1,000 GP Value: 5,000 The Book of Marvelous Magic This bone grows into a human skeleton (as the monster) on command. The skeleton understands and obeys the person animating it, but cannot speak, even if a speak with dead spell is cast. If given a weapon, it fights on command (AC 4; hp 30, otherwise identical to the monster descrip-tion). The skeleton can be damaged by any sort of weapon and disappears if \"slain,\" resuming its original bone form. It can carry up to 100 pounds weight. If turned (as a spirit, as any bone), the skeleton disappears, replaced by the original bone for 1d4+2 rounds; the skeleton then reappears and resumes its previous activity. A dispel magic spell automatically causes the skeleton to stop, paralyzed, for 1d4+2 rounds. The bone of anima-tion can create a skeleton once per day, and the creature will serve for one hour or until slain."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
     "published-magic:extra:adnd2-encyclopedia-magica-1:p183-c1-y14799": {
       "sections": [
         {
@@ -1567,6 +1859,30 @@
         {
           "page": 184,
           "text": "Horn XP Value: 1,000 GP Value: 5,000 . DUNGEON Magazine 32 This bonnet is made from a bison scalp with the horns attached. It is often decorated with feath-ers. Magical versions of the headdress give the warrior a Strength of 19 (+3 to hit, +7 to dam-age), but only for the purposes of attacking and damage with weapons. The Strength lasts for one turn and can be used only once per day."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p184-c1-y49186": {
+      "sections": [
+        {
+          "page": 184,
+          "text": "War XP Value: 1,000 GP Value: 5,000 DUNGEON Magazine 32 Worn only by noted warriors, a war bonnet con-sist of a feathered headdress with two long trail-ers of feathers. Nonmagical bonnets are made of eagle feathers, while magical ones are made of the feathers from giant eagles. A war bonnet gives a Rover extremely sharp hearing and vision, the odds of surprise are only 1 in 10."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p189-c1-y21377": {
+      "sections": [
+        {
+          "page": 189,
+          "text": "of the Planes\n\nXP Value: 2,000 GP Value: 10,000 Tales of the Outer Planes As with all magical writings of this nature, the metalbound Book of the Planes appears to be an arcane, rare, but nonmagical book. It will radi-ate a magical aura if a detect magic spell is cast on it. Any single wizard or priest can read one chapter at a time (taking 1d12 months to assim-ilate the information), in total isolation, to gain knowledge about a particular plane. After the character has read a chapter as described above, he or she gains the ability to travel freely to and from that plane. Once a chapter has been read, there is a 5% chance the book disappears. This chance is cumulative, so that after three chap-ters have been studied, the chance of the book disappearing is 15%. Any nonmages or non-priests attempting to read the manual must save vs. spell or go insane."
         }
       ],
       "incomplete": false,
@@ -1615,6 +1931,18 @@
         {
           "page": 193,
           "text": "of Concealing XPValue: 2,000 GP Value: 15,000 POLYHEDRON Newszine 43 These knee high boots are capable of completely concealing up to five objects in each boot, each object being no more than 3 inches wide and 12 inches long. For example, each boot could con-ceal a dagger, a pouched set of thieves tools, a scroll, a vial, and a short wand, and no one who searches the individual wearing the boots could feel, see, or otherwise distinguish the hidden object as long as the boots are being worn. In 30% of the cases, the boots have heels with hid-den compartments capable of concealing a few coins or gems or a small bit of jewelry, with the same concealment abilities."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p194-c2-y31815": {
+      "sections": [
+        {
+          "page": 194,
+          "text": "Elven n XP Value: 1,000 GP Value: 5,000 The Elves of Alfheim The upper portions of these boots are made of finely crafted leather, but the soles are made of the specially-treated bark of the tree of life. For a normal person or elf, it takes a roll of 1 on 1d10 for the wearer to be heard, for anyone success-fully using the hide skill, it takes a roll of 1 on 1d20.\n\nIn Kara-Tur: Elven booty are not commonly available in Oriental lands. Reroll this result."
         }
       ],
       "incomplete": false,
@@ -1707,6 +2035,18 @@
         {
           "page": 197,
           "text": "with no oscillation through the plane. Any char-acter falling prone on the plane remains there; when the character orients so as to tell which end is up and changes position, the boots interact with the gravity plane and the wearer \"bobs\" up to the surface of the gravity plane until he or she stands on it.\n\nThe boots allow for running and jumping to other gravity planes at the wearer's regular move-ment rate. Due to the flexibility of the gravity planes, the boots give the wearer a Jumping pro-ficiency when used to leap onto other gravity planes. The wearer can also use the jumping pro-ficiency when jumping from the gravity plane to the ship with no damage or penalties."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p197-c2-y22023": {
+      "sections": [
+        {
+          "page": 197,
+          "text": "of Stomping XP Value: 900 GP Value: 1,800 The Book of Marvelous Magic These boots appear and function as boots of speed but only affect movement rates, not Armor Class, number of attacks, or anything else. When they are used to move quickly, they make the footsteps of the wearer sound like the thuds of an elephant that can be easily heard up to 120 feet away."
         }
       ],
       "incomplete": false,
@@ -1815,6 +2155,18 @@
         {
           "page": 202,
           "text": "Black XP Value: 2,500 GP Value: 15,000 Black Courser Whenever a character draws this bow, the target is automatically hit—provided the target is visible and within a range of one mile. The shot inflicts maximum damage according to the type of arrow fired, so this weapon is truly devastating if the black quiver (see Quiver) is also found. Unfortu-nately, every time the bow is drawn, it perma-nently drains one point of Constitution (the PC doesn't realize this until after the first shot has been fired)."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p203-c1-y3474": {
+      "sections": [
+        {
+          "page": 203,
+          "text": "Brihaspati's XP Value: 1,000 GP Value: 6,000 Legends & Lore Brihaspati's avatar carries a bow that fires arrows of brilliant light that render his targets blind for 1d10 days (save vs. paralyzation to negate)."
         }
       ],
       "incomplete": false,
@@ -2041,6 +2393,18 @@
       "edition": "2e",
       "printing": "1994"
     },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p206-c2-y51746": {
+      "sections": [
+        {
+          "page": 206,
+          "text": "Indra's\n\nXP Value: 1,900 GP Value: 9,500 Legends & Lore Indra's avatar carries a bow from which he can fire lightning bolts that do 2d10 points of damage and have a range of 1,000 yards. The magic of this bow eliminates all negative modifiers for range."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
     "published-magic:extra:adnd2-encyclopedia-magica-1:p208-c2-y11411": {
       "sections": [
         {
@@ -2077,11 +2441,35 @@
       "edition": "2e",
       "printing": "1994"
     },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p209-c1-y20787": {
+      "sections": [
+        {
+          "page": 209,
+          "text": "of Neverending Arrows XP Value: 400 GP Value: 3,000 POLYHEDRON Newszine 82 These polished long bows of cherry wood have tiny enchanted sapphires set at each end. When the bow string is drawn, the sapphires create an arrow that must be fired within the next three rounds or vanish. The magic of the bow is lost if the sapphires are removed."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
     "published-magic:extra:adnd2-encyclopedia-magica-1:p209-c1-y32154": {
       "sections": [
         {
           "page": 209,
           "text": "Oberon's XP Value: 2,750 GP Value: 18,000 Monster Mythology The avatar's long bow +3 has triple normal ranges, and it can enchant up to 20 arrows per day as arrows +3 by touch."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p209-c1-y40100": {
+      "sections": [
+        {
+          "page": 209,
+          "text": "Odin's XP Value: 4,000 GP Value: 20,000 Gods, Demigods, & Heroes Treat as a composite recurve +3 as far as range and additional accuracy is concerned. This weapon fires a total of 10 arrows +3 each turn that never miss."
         }
       ],
       "incomplete": false,
@@ -2244,6 +2632,18 @@
       "edition": "2e",
       "printing": "1994"
     },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p213-c1-y10099": {
+      "sections": [
+        {
+          "page": 213,
+          "text": "Dido's Flatbox XP Value: 5,500 GP Value: 22,500 1992 Fantasy Collector Card 510 Dido 'sflatbox is set with an obsidian chip on its lid that is very hard to see. The chip has been imbued with an antimagic shell with a radius of 5 feet. Because of the chip, Dido can carry his flat-box in a bag of holding or magically teleport without it exploding. However, the box is not pro-tected against psionic extradimensional travel. Since most of Dido's rivals are psionicists, he feels fairly safe with his storage container. Exter-nally, the flatbox is 3 feet by 2 feet by 2 feet, but its interior is about 6 feet deep."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
     "published-magic:extra:adnd2-encyclopedia-magica-1:p214-c1-y13838": {
       "sections": [
         {
@@ -2261,6 +2661,18 @@
         {
           "page": 214,
           "text": "of Heating XP Value: 1,200 GP Value: 6,000 DRAGON Magazine 73 This is a box of gears and cogs, with a crank handle protruding from one side. When the crank is turned, heat emanates from the top of the box, more heat as the crank is turned faster. Through magical means, the energy of motion of the crank is magnified and turned into heat sufficient (with steady cranking) to heat a medium-sized room in winter."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p215-c1-y35435": {
+      "sections": [
+        {
+          "page": 215,
+          "text": "Money Changer XP Value: 1,000 GP Value: 3,000 POLYHEDRON Newszine 90 Roughly three dozen of these items are believed to exist, and all of them look the same—a warm-to-the-touch box made of dull gray metal that is 3 inches wide, 3 inches high, and 12 inches long. There is one slot on the top of the box, and one on the bottom; each is large enough to manage a siz-able coin. Anyone who looks into a slot sees only a blob of moving, molten metal.\n\nNear the slot on the top are buttons made of different metals—copper, silver, bronze, elec-trum, gold, and platinum.\n\nThe box is used to convert coins to different currencies of the same value. For example, if a gold coin is put in the slot and the silver button is pressed, 10 silver pieces are released. Pressing the copper button releases 200 copper pieces. Pressing the gold button releases a gold coin of a different minting—a gold danter might become a gold bicenta.\n\nThe box cannot be used to create coins of greater value. Only exact conversions are made."
         }
       ],
       "incomplete": false,
@@ -2328,6 +2740,18 @@
       "edition": "2e",
       "printing": "1994"
     },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p219-c2-y11386": {
+      "sections": [
+        {
+          "page": 219,
+          "text": "of Scaly Command XP Value: 2,500 GP Value: 25,000 The Complete Wizard's Handbook This coral bracelet enables the wearer to control water dwelling creatures with animal intelligence or lower (mainly fishes and reptiles). The crea-tures must be within a half-mile radius of the caster in order to be controlled, and they must be within 30 feet of each other. The number of crea-tures that can be affected is a function of Hit Dice. The spell affects 1d10 Hit Dice of mon-sters. Monsters with 5+3 Hit Dice or more are unaffected.\n\nThe center of the area of effect is determined by the Spellcaster. The creatures with the fewest Hit Dice are affected first, and partial effects are ignored. The caster does not have to be in the water to command the creatures. The control lasts for 2d6 turns and cannot be dispelled. No saving throw is allowed against the magic of the bracelet. The wearer can use this ability once per week."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
     "published-magic:extra:adnd2-encyclopedia-magica-1:p221-c1-y35671": {
       "sections": [
         {
@@ -2345,6 +2769,18 @@
         {
           "page": 222,
           "text": "Brass Horseman\n\nXP Value: 24,000 GP Value: 120,000 The Emirates ofYlaruam These brass golems were created by the ancient race of the City of Brass as guardians and guides. They serve only those who know the command words— all others are attacked on sight. Only by learning the command words and finding a brass horseman can one visit the fabled City of Brass, for the horseman may be commanded to guide its master to the city and grant protection for the journey."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p223-c1-y3518": {
+      "sections": [
+        {
+          "page": 223,
+          "text": "of Commanding Fire Elementals XP Value: 4,000 GP Value: 25,000 DUNGEON MASTER Guide, 1st Edition This device appears to be a normal container for holding burning coals, however, if detect magic is used, a dweomer is present. It enables a wizard to summon an elemental of 12 Hit Dice from the Elemental Plane of Fire. A fire must be lit in the brazier—one round is required to do so. If sul-phur is added, the elemental gains +1 on each Hit Die (1d8+1 hit points per Hit Die). The fire ele-mental appears as soon as the fire is burning and a command word is uttered. (See the MONSTROUS MANUAL accessory for other details.)\n\nIn Ravenloft: The elemental cannot return to its native plane unless it finds a normal escape route from Ravenloft. If the elemental is freed somehow from control, it attacks the summoner."
         }
       ],
       "incomplete": false,
@@ -2440,11 +2876,35 @@
       "edition": "2e",
       "printing": "1994"
     },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p228-c2-y31958": {
+      "sections": [
+        {
+          "page": 228,
+          "text": "of Animated Attack XP Value: — GP Value: 3,000 DUNGEON MASTER Guide, 1st Edition Indistinguishable from a normal broom, except by means of magical detection, this item is identi-cal to a broom of flying by all tests short of attempted use. Using it reveals that a broom of animated attack is a very nasty item.\n\nIf a command word (\"soar\") is spoken, the broom does a loop-the-loop with its hopeful rider, dumping the hapless flyer on his or her head from 1d4+5 feet off the ground. The broom then attacks the stunned victim, swatting the would-be rider's face with the straw end and beating with the handle.\n\nThe broom gets two attacks per round with each end (two swats with the straw, two with the handle). It attacks as if it were a 4-HD monster. The straw end causes blindness for one round if it hits. The other end causes 1d3 points of damage when it hits. The broom is Armor Class 7 and takes 18 hit points to destroy.\n\nIn Kara-Tur: This broom is not commonly available in Oriental lands. Reroll this result."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
     "published-magic:extra:adnd2-encyclopedia-magica-1:p229-c1-y3549": {
       "sections": [
         {
           "page": 229,
           "text": "of Blindness XP Value: GP Value:\n\nThe Book of Marvelous Magic This apparently normal broom attacks anyone who touches or moves it, be it by magical or any other means. It attacks as a 20 HD monster, can attack an invisible victim without penalty, and inflicts five points of damage per hit. Each time it hits, the victim must make a saving throw vs. spell or be blinded. The broom is AC 0, has 20 hp, and can be affected only by magical spells or weapons."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p229-c1-y45693": {
+      "sections": [
+        {
+          "page": 229,
+          "text": "of Flying XP Value: 2,000 GP Value: 10,000 DUNGEON MASTER Guide, 1st Edition This magical broom is able to fly through the air at up to 30 base movement speed. The broom can carry 182 pounds at this rate, but every 14 addi-tional pounds slow movement by one. The device can climb or dive at an angle of 30°. A command word (determined by the DM) must be used. The broom will travel alone to any destination named. It comes up to within 300 yards of its owner when the command word is spoken.\n\nIn Kara-Tur: This broom is not commonly available in Oriental lands. Reroll this result."
         }
       ],
       "incomplete": false,
@@ -2500,6 +2960,18 @@
       "edition": "2e",
       "printing": "1994"
     },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p232-c1-y25020": {
+      "sections": [
+        {
+          "page": 232,
+          "text": "of Fastening XP Value: 600 GP Value: 3,000 The Book of Marvelous Magic This small, dark ivory bone button may be used to lock any cloth item, magical or ordinary. When it is placed on cloth and the command word spo-ken, the cloth becomes rigid; the cloth is treated as if a stout door fastened by a wizard lock cast by a 21st-level wizard. Something such as a normal blanket may thus be used to secure valuables. The button unlocks when touched and the command word spoken."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
     "published-magic:extra:adnd2-encyclopedia-magica-1:p233-c2-y23092": {
       "sections": [
         {
@@ -2524,11 +2996,35 @@
       "edition": "2e",
       "printing": "1994"
     },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p234-c1-y26258": {
+      "sections": [
+        {
+          "page": 234,
+          "text": "Batting XPValue:300 GP Value: 1,500 The Book of Marvelous Magic This cage is identical to a cage of carrying. How-ever, when touched to a creature, the cage expands to a 9-foot cube and fills with 1,000 ordinary bats—then the cage disintegrates. The user may point the cage in any direction, and the bats will travel in that direction for at least 1d4+1 rounds. Afterward, the bats are not under any sort of control. The batting cage is useless after that, but the bats are real and permanent."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
     "published-magic:extra:adnd2-encyclopedia-magica-1:p234-c1-y41090": {
       "sections": [
         {
           "page": 234,
           "text": "of Carrying XP Value: 3,000 GP Value: 15,000 The Book of Marvelous Magic This small wooden cage measures 3 inches on a side and has a tiny door. When touched to a nor-mal, nonmagical creature of animal intelli-gence, such as a war horse, the creature must make a saving throw vs. spell; if it fails, the beast is drawn into the cage in miniature form along with all the equipment it carries. Mounted riders are unaffected except by the disappear-ance of their mounts. The cage can be used to avoid leaving one's horse and equipment out-side a dungeon."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p234-c2-y3455": {
+      "sections": [
+        {
+          "page": 234,
+          "text": "of Entrapment XP Value: — GP Value: 1,500 The Book of Marvelous Magic This cage looks and functions like a cage of car-rying. However, if a touched animal makes its saving throw against the effect, the user is drawn into the cage in miniature form instead, with all equipment carried, and cannot be released until a remove curse spell is applied. Items carried and spells known by an entrapped victim cannot be used until the victim is released."
         }
       ],
       "incomplete": false,
@@ -2624,6 +3120,18 @@
         {
           "page": 240,
           "text": "DRAGON Magazine 179 Upon lighting this candle, the user begins blink-ing (as the spell) and continues to do so until the candle is extinguished or the user blinks outside of the area of effect. The spell effect is limited to the user only, though in 5% of these candles the blinking effect affects all other creatures within the area of effect except the individual who lit the candle. These candles are made with onion juice, crushed chicory root, and a few drops of blink dog blood."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p240-c2-y29795": {
+      "sections": [
+        {
+          "page": 240,
+          "text": "Blue XP Value: 200 GP Value: 1,000 DRAGON Magazine 43 One turn of protection from evil/good (spell-caster's choice) for each turn of burning."
         }
       ],
       "incomplete": false,
@@ -2984,6 +3492,18 @@
       "edition": "2e",
       "printing": "1994"
     },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p247-c1-y42141": {
+      "sections": [
+        {
+          "page": 247,
+          "text": "Remote XP Value: 300 GP Value: 1,500 DRAGON Magazine 73 This is a 6-inch-long stick in the shape of a minia-ture candle snuffer—a stick with a hook at the top, ending in a bell without a clapper. When pointed at a candle while the word of command is spoken, the candle is snuffed out, regardless of the range, as long as the candle is visible. It does not work on lanterns, torches, or lamps—only candles."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
     "published-magic:extra:adnd2-encyclopedia-magica-1:p249-c1-y53731": {
       "sections": [
         {
@@ -3174,6 +3694,18 @@
       "edition": "2e",
       "printing": "1994"
     },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p255-c1-y41188": {
+      "sections": [
+        {
+          "page": 255,
+          "text": "Shadow XP Value: 2,500 GP Value: 15,000 The Book of Marvelous Magic This powerful cape is of immediate benefit to thieves, it bestows a +25% bonus to hide in shad-ows attempts. Any character may use the item, however, and any creature not wearing metal armor can hide in shadows with a 25% chance of success. In addition, the cape enables the wearer to magi-cally travel from one shadow to another; the effect is identical to a wizard's dimension door spell (360- foot range, no chance of error), except that the user must be in shadow to activate the cape and must arrive in a shadow. The shadow cape may be used for magic travel three times per day, but misuse does not count as a use. (Any attempt to travel to lighted or occupied areas fails.) Any fire, normal or magical, can instantly destroy the cape unless the user makes a successful saving throw vs. spell."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
     "published-magic:extra:adnd2-encyclopedia-magica-1:p256-c2-y23083": {
       "sections": [
         {
@@ -3191,6 +3723,18 @@
         {
           "page": 257,
           "text": "Leonardo's Carpet of Flying XP Value: 8,000 GP Value: 40,000 1992 Fantasy Collector Card 81 Leonardo's magical carpet is of an unusual size—it is a mere 3 feet wide, but fully 12 feet long. This unusual size allows 6 fully equipped individuals to travel in single file on the carpet. The narrow design, however, allows the carpet to travel at a speed of 42, despite the size and the weight of its burden, Leonardo uses the carpet to transport other wizards and himself, flying fast and low to the ground. Thus, they are able to catch enemies off guard and either attack them magically with sur-prise or get away from them without being followed."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p257-c2-y20743": {
+      "sections": [
+        {
+          "page": 257,
+          "text": "Rug of Smothering XP Value: — GP Value: 1,500 DUNGEON MASTER Guide This finely woven carpet resembles a carpet of flying and detects as magical. The character sit-ting on it, and giving a command is surprised, however, as the rug of smothering rolls itself tightly around the victim, suffocating the unfortu-nate one in 1d4+2 rounds. The rug cannot be physically prevented from wrapping itself, and it can only be prevented from smothering its victim by the casting of any one of the following spells: animate object, hold plant, wish."
         }
       ],
       "incomplete": false,
@@ -3227,6 +3771,18 @@
         {
           "page": 259,
           "text": "of Decks XPValue: 1,100 GPValue: 5,500 The Book of Marvelous Magic If the command word for this cart is spoken after the cart has been loaded normally, all its contents vanish into an extradimensional space, leaving the cart apparently empty. The cart can then be refilled, and the command word spoken again; the contents disappear once more, only to be replaced by the original load. Like a cargo vessel, the cart's two \"decks\" can be loaded and unloaded normally, but the cart's total encumbrance limits (400 or 800 pounds) still apply. The cart is useful for carrying valuable cargo while appearing to carry only ordinary goods."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p261-c1-y3607": {
+      "sections": [
+        {
+          "page": 261,
+          "text": "Carving of Restful Sleep\n\nXP Value: GP Value: 2,000 Assault on Raven's Ruin This cursed woodcarving depicts a peaceful pas-toral scene with a number of sheep grazing in a field, while two shepherds doze under a tree. The item's curse is activated when the carving is hung on a wall. Anyone in the room where the carving hangs falls asleep instantly, with no saving throw. Even elves and other demihumans are susceptible to the curse. The item may be broken or burned easily."
         }
       ],
       "incomplete": false,
@@ -3293,11 +3849,35 @@
       "edition": "2e",
       "printing": "1994"
     },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p267-c1-y3527": {
+      "sections": [
+        {
+          "page": 267,
+          "text": "Ambrosia XP Value: 100 GP Value: 500 DRAGON Magazine 32 Once per week this cauldron produces one gallon of a golden wine with an exquisite taste. The wine may be sold for a minimum of 50 gp. It also has a 50% chance of distracting any nonintelli-gent monster, if splashed in front of it, with its tantalizing odor. The wine turns to vinegar in one week."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
     "published-magic:extra:adnd2-encyclopedia-magica-1:p267-c1-y44524": {
       "sections": [
         {
           "page": 267,
           "text": "of Creatures XP Value: 300 GP Value: 1,500 DRAGON Magazine 32 Once per week this cauldron allows a druid to polymorph into any natural animal, bird, or rep-tile. This is done by sprinkling a powder made of crushed ruby (500 gp minimum value), mistletoe, mandrake, and some part of the tar-get creature into fresh water. The polymorphed form lasts for up to one week, but can be termi-nated at any time by the druid who is changed. Treat otherwise as polymorph self, but the druid is only rendered unconscious if a system shock roll fails."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p268-c1-y3676": {
+      "sections": [
+        {
+          "page": 268,
+          "text": "Foretelling XP Value: 1,000 GP Value: 9,000 DRAGON Magazine 32 The possessor of this item can cast one extra augury spell per day by concentrating on the swirling of mistletoe in the water. The augury takes effect as the water is magically heated."
         }
       ],
       "incomplete": false,
@@ -3353,6 +3933,18 @@
       "edition": "2e",
       "printing": "1994"
     },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p270-c1-y33165": {
+      "sections": [
+        {
+          "page": 270,
+          "text": "of Conduct XP Value: 1,200 GP Value: 12,000 POLYHEDRON Newszine 23 This item appears to be a censer of controlling air elementals. However, instead of producing the expected result, it emits an invisible gas that has an odd effect on all within 60 feet. Those affected become unable to explain any detailed action in combat. The victims cannot aim at a specific por-tion of a target such as a tentacle. When any vic-tim reaches 0 hit points, it quietly sits down and expires, without bleeding, moaning, or perform-ing any other sort of normal dying activity. The effect is identical to that produced by game vio-lins (See Stringed Instruments)."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
     "published-magic:extra:adnd2-encyclopedia-magica-1:p273-c1-y57455": {
       "sections": [
         {
@@ -3386,6 +3978,18 @@
         {
           "page": 273,
           "text": "of the Ancestors XP Value: 1,000 GP Value: 10,000 POLYHEDRON Newszine 43 This miniature chair, on command, grows into a full-size chair of finely carved wood. When sit-ting in the chair and invoking the command word, the seated individual is be able to communicate with one deceased ancestor (character's choice). There is a 5% chance the chair won't work, a 5% chance the chair becomes confused and calls upon someone else's ancestor, a 10% chance the wrong ancestor is called, and a 10% chance that if the ancestor is called upon by name, rather than relationship, a person of that name, but who is not a relative, is reached. Each ancestor may converse for 1d4 rounds. Deceased persons contacted in this manner know nothing of the world since their deaths, so it is quite possible that the ancestor invoked does not know the answer to a particular question."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p274-c1-y3431": {
+      "sections": [
+        {
+          "page": 274,
+          "text": "of Extra Seating XP Value: 500 GP Value: 2,500 DRAGON Magazine 73 A carved, miniature wooden chair. At a command word (carved in an ancient language on the underside of the seat), it expands to a full-size chair. Useful for travelers and some officials."
         }
       ],
       "incomplete": false,
@@ -3613,6 +4217,18 @@
       "edition": "2e",
       "printing": "1994"
     },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p286-c1-y34464": {
+      "sections": [
+        {
+          "page": 286,
+          "text": "Khas XP Value: 4,000 GP Value: 20,000 Dragons of War Khas is Krynn's version of chess. It is played with the same types and numbers of pieces as chess (eight pawns, two rooks, two knights, two bish-ops, and one king and queen on each side), but it is played on a hexagonal field with each troop starting in opposing corners of the board.\n\nThe Solamnic Knights believe that the game reflects battles that are currently being fought somewhere in the world. Indeed, legends tell that great battles have been won or lost because of a Khas game being played elsewhere.\n\nYarus's board is 3 feet across, made of fine, carved ivory, and inlaid with polished blue and cream marble. The pieces themselves are intri-cately crafted blue and cream granite."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
     "published-magic:extra:adnd2-encyclopedia-magica-1:p288-c2-y18285": {
       "sections": [
         {
@@ -3665,11 +4281,39 @@
       "edition": "2e",
       "printing": "1994"
     },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p292-c2-y52390": {
+      "sections": [
+        {
+          "page": 292,
+          "text": "of the Wyrm XP Value: 2,000 GP Value: 10,000 Draconomicon This band of platinum is usually unadorned and magically expands or contracts to fit snugly around the brow of any dragon that wears it. While wearing the circlet, a dragon receives all the powers of a wyrm of the appropriate species. This includes increased damage from breath 1,028"
+        },
+        {
+          "page": 293,
+          "text": "weapon, increased Hit Dice, increased combat modifier, and decreased THACO. A dragon auto-matically receives the innate, magical powers that are normally gained by dragons only when they reach the age category of wyrm. Finally, a dragon can cast as many spells as a wyrm (it doesn't automatically learn any new spells, however, so this might not be a significant benefit).\n\nAll of this assumes that the dragon isn't already a wyrm or great wyrm. Wyrms are unaffected by the circlet, while great wyrms diminish in power while wearing the circlet.\n\nThe circlet may be removed at any time, but the mental shock causes the creature to be stunned for 1d4+1 rounds. For each round that the dragon engages in melee combat, there's a 5% (noncu-mulative) chance that the circlet falls off, stun-ning the dragon. If the dragon grapples or is grappled by another dragon, the chance increases to 10% per round (noncumulative) as long as the dragons continue to grapple. There is also a one-shot, 7% chance that the circlet falls off during a wingover maneuver.\n\nDragons can wear the circlet only when they're in their own form. Polymorph and shape change spells cause the circlet to fall off, stunning the dragon.\n\nThere are legends of a similar circlet of the great wyrm, but this magical item has never been found."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
     "published-magic:extra:adnd2-encyclopedia-magica-1:p294-c1-y43644": {
       "sections": [
         {
           "page": 294,
           "text": "Noj's Claw of Magic Exchange XP Value: — GP Value: 2,000 1992 Trading Card 393 Noj thought he had a bonafide, noncursed item, a claw of magic stealing, when he found this claw—the first time he used it, he realized that he had a new spell floating around his head. Soon after, though, he realized that he had also lost his best memorized spell, A little experimentation with the claw showed him that he received a ran-dom spell from his victim's memory in exchange for his own most powerful memorized spell. Therefore, Noj carries only cantrips or spells that are worthless in combat. Now, when his enemies fail a saving throw vs. spell, Noj gets a spell he can use."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p294-c2-y26591": {
+      "sections": [
+        {
+          "page": 294,
+          "text": "Talon of Zaltec XP Value: 700 GP Value: 6,000 Maztica Campaign Set This is a small object made from the claw of a jaguar. The tip contains lethal venom (-4 to sav-ing throws). The wielder of the talon must make a successful attack roll in hand to hand combat. The victim must make a saving throw or die. There is enough venom for 1d10 doses in a single talon.\n\nThe other use of the talon is contained in the wide upper end of the claw. This contains a small amount of powder. If cast into the eyes of a vic-tim within 5 feet, that victim must save vs. spell or be blinded for 2d6 hours. All victims are con-sidered AC 10 for purposes of the blinding pow-der. There is enough of the powder for 2d12 uses per talon."
         }
       ],
       "incomplete": false,
@@ -3694,6 +4338,30 @@
         {
           "page": 295,
           "text": "of Appearance XP Value: 800 GP Value: 4,000 DRAGON Magazine 73 Anyone wearing this item appears to be 5-10% lighter in weight. Generally, the effect is to make overweight people look normal or normal ones look quite slim. A disguise aid."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p296-c1-y7255": {
+      "sections": [
+        {
+          "page": 296,
+          "text": "Artemus's Cloak of Displacement XP Value: 2,500 GP Value: 12,500 1992 Fantasy Collector Card 185 Artemus's magical cloak functions much like a typical cloak of displacement, distorting light and providing a bonus of+2 to Armor Class, How-ever, this cloak also serves as a sort of lightning rod, attracting all electricity-based spells. When this happens, Artemus is not allowed a saving throw to halve the effects of those spells."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p296-c1-y50545": {
+      "sections": [
+        {
+          "page": 296,
+          "text": "Baravar Cloakshadow's XP Value: 7,000 GP Value: 35,000 Monster Mythology His magical cloak has properties of blending and displacement, and can also cast 1d4+2 mirror images as shadowy duplicates of the avatar within a 60-foot radius."
         }
       ],
       "incomplete": false,
@@ -3844,6 +4512,18 @@
       "edition": "2e",
       "printing": "1994"
     },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p300-c1-y54921": {
+      "sections": [
+        {
+          "page": 300,
+          "text": "Elven XP Value: 1,000 GP Value: 6,000 DUNGEONS & DRAGONS Basic Rules Set A wearer of this cloak is nearly invisible (roll 1d6; seen only on a 1). A wearer becomes visible when attacking or casting a spell, and may not become invisible again for a full turn."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
     "published-magic:extra:adnd2-encyclopedia-magica-1:p300-c2-y22916": {
       "sections": [
         {
@@ -3961,6 +4641,18 @@
       "edition": "2e",
       "printing": "1994"
     },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p306-c1-y33144": {
+      "sections": [
+        {
+          "page": 306,
+          "text": "Mummy's XP Value: 3,000 GP Value: 12,000 POLYHEDRON Newszine 47 Only a beggar would be seen in this once white, now tattered, rotting cloak. When worn by a law-ful evil character, it enfolds the wearer, making him or her appear as a mummy with a 10% chance to detect the deception. Additionally, the cloak confers the power to cause disease three times per day by touch, and makes a wearer immune to the attacks of mummies. All good creatures touching the cloak must save vs. death magic at -1 (paladins save at -2) or lose 3,000 experience points. A good creature who destroys the cloak immediately gains 3,000 experience points. The cloak can be used by characters of any class."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
     "published-magic:extra:adnd2-encyclopedia-magica-1:p309-c1-y20282": {
       "sections": [
         {
@@ -4053,6 +4745,18 @@
       "edition": "2e",
       "printing": "1994"
     },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p314-c1-y3722": {
+      "sections": [
+        {
+          "page": 314,
+          "text": "Aegir's XP Value: 1,000 GP Value: 5,000 Legends & Lore Anyone hit by the avatar's club must save vs. death magic or fall unconscious for 1d10 hours."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
     "published-magic:extra:adnd2-encyclopedia-magica-1:p314-c1-y10562": {
       "sections": [
         {
@@ -4070,6 +4774,22 @@
         {
           "page": 314,
           "text": "Daghdha's XP Value: 15,000 GP Value: 75,000 Legends & Lore Daghdha's avatar wields a club of a highly magi-cal nature. If he so chooses, any blow from its heavy end automatically slays a living being (no saving throw). However, if he reverses the club and touches a dead being, it grants life (as a raise dead spell). Daghdha's avatar also has the ability to charm any woman, mortal or otherwise, and bend her to his will."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p314-c1-y57353": {
+      "sections": [
+        {
+          "page": 314,
+          "text": "Fire's XP Value: 2,000 GP Value: 10,000 Legends & Lore Wind's avatar carries a large club that causes 1d10 points of damage. If a mortal touches the"
+        },
+        {
+          "page": 314,
+          "text": "weapon, he or she suffers 1d10 points of fire damage per round—even if magically protected from fire."
         }
       ],
       "incomplete": false,
@@ -4224,6 +4944,18 @@
       "edition": "2e",
       "printing": "1994"
     },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p329-c1-y3770": {
+      "sections": [
+        {
+          "page": 329,
+          "text": "Watertight XP Value: 20 GP Value: 100 Port of Raven's Bluff Manufactured by tritons and mermen, these are made of wood and treated with a magical, antirot-ting process known only to undersea races. They have the additional benefit of high buoyancy, so they will float unless weighed down."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
     "published-magic:extra:adnd2-encyclopedia-magica-1:p329-c1-y13699": {
       "sections": [
         {
@@ -4328,6 +5060,18 @@
       "edition": "2e",
       "printing": "1994"
     },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p341-c1-y4576": {
+      "sections": [
+        {
+          "page": 341,
+          "text": "Crucible of Melting XPValue: 1,000 GPValue: 5,000 Tome of Magic A crucible is a small bowl, usually made of fired cJay or porcelain, used for heating substances to extreme temperatures. The bowl is usually placed on a furnace. The crucible of melting, however, requires no furnace. It melts any metals within it when the command word is spoken. It takes one turn to bring the crucible to sufficient tempera-ture to melt metals placed inside. It has no effect on substances other than metals.\n\nThe average crucible of melting can hold up to 1 cubic foot of material. Note that magical items are allowed an item saving throw vs. magical fire to avoid destruction. Crucibles of melting are most often found (when found at all) in the labo-ratories of wizards, particularly enchanters who specialize in the construction of magical devices. Whenever a crucible of melting is used, there is a 5% chance of a mishap resulting in an explo-sion that inflicts 3d10 points of dawizard to all creatures within 10 feet. A save vs. rod, staff, or wand is allowed, with success indicating half dawizard. The crucible is allowed an item saving throw vs. disintegration. If it fails, it is destroyed; otherwise, it is unharmed and may be used again. Half of all these crucibles remain hot for three turns. The rest remain hot until a command word is spoken that cancels the heat."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
     "published-magic:extra:adnd2-encyclopedia-magica-1:p341-c2-y3643": {
       "sections": [
         {
@@ -4404,6 +5148,18 @@
         {
           "page": 349,
           "text": "Bullion XP Value: 800 GP Value: 4,000 The Book of Marvelous Magic This cube, when touched to any small lead item (up to 100 pounds weight), transmutes the lead to gold. The cube can be used once per week at most."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p350-c1-y3638": {
+      "sections": [
+        {
+          "page": 350,
+          "text": "Daern's Instant Fortress XP Value: 7,000 GP Value: 27,500 DUNGEON MASTER Guide This metal cube is small, but when activated it grows to form a tower 20 feet square and 30 feet high with arrow slits on all sides and a machico-lated battlement atop it. The metal walls extend 10 feet into the ground. The fortress has a small door that opens only at the command of the owner of the fortress—even knock spells can't open the door.\n\nThe adamantite walls of Daern 's instant fortress are unaffected by normal weapons other than catapults. The tower can absorb 200 points of dawizard before collapsing. Dawizard sus-tained is cumulative, and the fortress cannot be repaired (although a wish restores 10 points of dawizard sustained).\n\nThe fortress springs up in just one round, with the door facing the device's owner. The door opens and closes instantly at his or her command. People and creatures (except the owner) must be careful not to be caught by the fortress's sudden growth. Anyone who is caught sustains 10d10 points of dawizard.\n\nIn a DRAGONLANCE campaign: Daern's instant fortress does not exist on Ansalon."
         }
       ],
       "incomplete": false,
@@ -4670,6 +5426,18 @@
       "edition": "2e",
       "printing": "1994"
     },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p360-c2-y13947": {
+      "sections": [
+        {
+          "page": 360,
+          "text": "of the Evil Eye XP Value: — GP Value: 1,000 DRAGON Magazine 179 This weapon appears as a simple magical dagger. However, an individual who uses this weapon in combat immediately receives the effects of the evil eye. The evil eye may be removed by using an avert evil eye spell (see Arabian Adventures), but the spell effects will be reinstated as soon as the weapon is used again in combat. Other weapons may be affected by this form of the evil eye, but daggers are the most common ones. Such weap-ons usually have a history and once belonged to some hero or other legendary figure."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
     "published-magic:extra:adnd2-encyclopedia-magica-1:p363-c1-y44636": {
       "sections": [
         {
@@ -4830,11 +5598,51 @@
       "edition": "2e",
       "printing": "1994"
     },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p368-c1-y11790": {
+      "sections": [
+        {
+          "page": 368,
+          "text": "Rutterkin Sling Blade XP Value: 600 GP Value: 3,000 Outer Planes MC Appendix The least tanar'ri, rutterkins, use a three-armed blade thrown from a sling-like device. The weapon weighs two pounds, is Size S, has a Speed Factor of 3, causes 1d6/1d6 points dam-age, and has ranges of 2/4/6. These weapons gen-erally have a +3 enchantment that applies to both damage and attack rolls."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
     "published-magic:extra:adnd2-encyclopedia-magica-1:p368-c1-y24342": {
       "sections": [
         {
           "page": 368,
           "text": "Sahuagin Dolphin XP Value: 100 GP Value: 1,000 DRAGON Magazine 91 Found only in undersea lairs, this weapon is a coral or shark-tooth dagger made by powerful sahuagin priests. These daggers are +1, but +2 when used against dolphins; they have a lawful evil alignment, and anyone of another alignment finds that such daggers function as -1 cursed weapons when used by them."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p368-c1-y36915": {
+      "sections": [
+        {
+          "page": 368,
+          "text": "of Set XP Value: 2,000 GP Value: 10,000 Old Empires This horrible, snake-shaped blade is a throwing dagger used by warriors in the service of Set. It is a dagger +2, with a typical range. Should it roll a natural 19 or 20, it has found a vital organ of its victim and kills instantly. Furthermore, it remains in the wound and continues to inflict 1d4+2 points of damage each round, until it is pulled free (an 18 or greater Strength is required to pull it from the wound; the action takes one round). For each round it is in the wound, roll 1 d20; if a 19 or 20 is ever rolled, it has found a vital organ and killed its target. The number of daggers of Set that exist is unknown."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p368-c1-y56244": {
+      "sections": [
+        {
+          "page": 368,
+          "text": "Soma's XP Value: 2,000 GP Value: 10,000 Legends & Lore Anyone struck by the avatar's dagger must suc-cessfully save vs. death magic or believe that they have died. The misconception lasts 1d10 turns,"
+        },
+        {
+          "page": 368,
+          "text": "during which the affected character is effectively out of the game."
         }
       ],
       "incomplete": false,
@@ -4930,6 +5738,18 @@
       "edition": "2e",
       "printing": "1994"
     },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p372-c1-y19787": {
+      "sections": [
+        {
+          "page": 372,
+          "text": "of Branding XP Value: 200 GP Value: 1,5 00 The Magister When thrown, darts of branding burst into blind-ing flame, unquenchable by water or cold, and this conflagration leaves a branded mark where the dart strikes. The marks are usually shaped by careful construction of the dart into runes or devices. The dartfire consumes the weapon and does 1d6+3 points more damage than normal darts. Creatures not resistant to fire get no save vs. the fiery damage, but dartfire is relatively fee-ble and does no damage if the target is protected by a resist fire, dispel magic, or more powerful protective spell. Darts of branding can pass undamaged through a wall of fire, however, and derive additional heat from the wall, doing one point of additional damage for every 1 inch (and remaining fraction) of flames they pass through. Flame strike and flame arrow spells have no effect on darts of branding."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
     "published-magic:extra:adnd2-encyclopedia-magica-1:p372-c1-y44891": {
       "sections": [
         {
@@ -4954,6 +5774,30 @@
       "edition": "2e",
       "printing": "1994"
     },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p373-c2-y34566": {
+      "sections": [
+        {
+          "page": 373,
+          "text": "of Homing XP Value: 450 GP Value: 4,500 DUNGEON MASTER Guide, 1st Edition These appear to be normal projectiles, but are actually +3 magical weapons. If a dart hits the intended target, it magically returns to the thrower in the same round and can be reused. A dart inflicts a base 1d6 points of damage plus its mag-ical bonus on a successful attack against any size creature (44 points total). A dart that misses its target loses its magical power. These weapons have twice the range of ordinary darts—20 yards short, 40 yards medium, 80 yards long."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p374-c1-y43595": {
+      "sections": [
+        {
+          "page": 374,
+          "text": "of Light XP Value: 20 GP Value: 75 POLYHEDRON Newszine 47 Several (2d10) of these glowing darts will be found together. When they strike an object, they explode in a burst of white light (as a continual light spell), blinding all within the 10-foot explo-sion area for 1d6 rounds. Shadows, shades, and other creatures of darkness take 1d10 points of damage from each dart."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
     "published-magic:extra:adnd2-encyclopedia-magica-1:p374-c2-y8234": {
       "sections": [
         {
@@ -4971,6 +5815,18 @@
         {
           "page": 377,
           "text": "of Decking XP Value: 700 GP Value: 2,100 The Book of Marvelous Magic This item appears identical to a quarter deck. However, there is a 25% chance that any card drawn may be dangerous; if so, a user, and not an intended victim, is suddenly stunned by the card and falls to the floor. A victim remains stunned for 1d6 more rounds and is unable to get up, talk, attack, or cast spells."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p381-c2-y3378": {
+      "sections": [
+        {
+          "page": 381,
+          "text": "Quarter XP Value: 1,200 GP Value: 12,000 The Book of Marvelous Magic If a card is drawn from this small deck and shown to any creature of 7 Hit Dice or less within 30 feet, the victim must make a saving throw vs. spell. If the throw fails, the creature immediately offers to surrender, if its life is spared. If the offer is not accepted, the card has no other effect."
         }
       ],
       "incomplete": false,
@@ -5019,6 +5875,30 @@
         {
           "page": 405,
           "text": "of Studying\n\nXP Value: 7,000 GP Value: 70,000 The Book of Marvelous Magic This bulky desk is 6 feet long, 3 feet tall, and 4 feet wide. It has five drawers that lock on com-mand as if wizard locked by a 25th-level magic-user. Any mage who sits at this desk to relearn spells (after the usual resting period) requires only 10 minutes to memorize spells for the day, regardless of their number or level."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p407-c2-y4024": {
+      "sections": [
+        {
+          "page": 407,
+          "text": "Discus of Disenchantment\n\nXP Value: 500 GP Value: 9,000 Lost Ships It is not known who devised these strange weapons—small, sharp-edged, circular metal plates with thick centers that taper smoothly toward the edges. Often used by halflings (who may sell them to humans, elves, and giff), they are missile weapons, and may be used without penalty by those proficient in slings or throw-ing stars. A discus striking a being causes 1d4+1 points of damage, and interrupts any ongoing spellcasting or activity requiring dex-terity. It forces a Dexterity check on characters who are climbing or clinging to rigging. A failed check indicates a fall.\n\nIts strike also forces a saving throw vs. crush-ing blow for all glass and other fragile items it strikes. All magical items except helms and arti-facts struck by a discus of disenchantment must save vs. spell at +2, in addition to any usual bonuses, or be rendered magically inert for 1d4+1 turns. The DM should also make another, secret saving throw for any such inert item. If it fails, it has been drained of all magic, forever. Any discus striking a magical item exhausts its own magical powers at once, releasing this magi-cal energy and that of the drained item harmlessly into the surrounding area."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume I",
+      "edition": "2e",
+      "printing": "1994"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-1:p410-c1-y28315": {
+      "sections": [
+        {
+          "page": 410,
+          "text": "Dome of Shapes\n\nXP Value: 1,000 GP Value: 5,000 DRAGON Magic This dome is transparent, and about 50 feet across. Dark lines, shadowy angles, and vague shapes drift in and out of each other inside the dome. With every movement of the observer, the shapes pulsate and appear to turn inside out.\n\nThe dome acts as a sort of hypnotic pattern. Anyone staring at the dome must save vs. spell or continue gazing at it for 2d10 minutes. The enchantment is broken if the PC is physically pulled away from the dome by a companion who shields his or her eyes."
         }
       ],
       "incomplete": false,
@@ -5210,18 +6090,6 @@
       "edition": "2e",
       "printing": "1994"
     },
-    "published-magic:extra:adnd2-encyclopedia-magica-1:p28-c1-y3562": {
-      "sections": [
-        {
-          "page": 28,
-          "text": "XP Value: 2,000\nGP Value: 8,000\nWar Captain's Companion\n\nThis amulet can control one giant or 1d10 normal arachnids of any type. This includes beings who have magically assumed arachnid form in whole or in part. Arachnids are allowed a saving throw if they have an Intelligence of three or better. Unlike the ring of arachnid control, all neogi (even the Great Old Masters) must make a saving throw vs. spell at a -2 penalty in order to avoid being magically compelled to obey the command of the amulet's wearer. (If successful, the neogi can choose whether or not to obey.)"
-        }
-      ],
-      "incomplete": false,
-      "book": "Encyclopedia Magica, Volume I",
-      "edition": "2e",
-      "printing": "1994"
-    },
     "published-magic:extra:adnd2-encyclopedia-magica-1:p28-c1-y21802": {
       "sections": [
         {
@@ -5270,18 +6138,6 @@
         {
           "page": 29,
           "text": "XP Value: 2,500\nGP Value: 12,500\nPolyhedron Newszine 50\n\nAnyone viewing the amulet is favorably disposed to the wearer (saving throw vs. spell negates the effect). Furthermore, the wearer's Charisma and comeliness are raised 3 points."
-        }
-      ],
-      "incomplete": false,
-      "book": "Encyclopedia Magica, Volume I",
-      "edition": "2e",
-      "printing": "1994"
-    },
-    "published-magic:extra:adnd2-encyclopedia-magica-1:p29-c1-y42353": {
-      "sections": [
-        {
-          "page": 29,
-          "text": "XP Value: 1,000\nGP Value: 4,000\nDungeon Magazine 15\n\nThis is an ordinary silver amulet engraved with the silhouette of a long-legged cat on one side. The movement rate of anyone wearing this amulet increases by 2. Once per day, the wearer can run at the speed of a cheetah (MV 45 for three rounds). This amulet works only for lightly encumbered characters wearing nonbulky or no armor."
         }
       ],
       "incomplete": false,

@@ -1,0 +1,81 @@
+{
+  "bookId": "adnd2-spells-wizards-compendium-4",
+  "entries": {
+    "published-spell:adnd2-spells-wizards-compendium-4:wizard-7-statue": {
+      "sections": [
+        {
+          "page": 876,
+          "title": "Statue",
+          "text": "(Alteration)\n(Alchemy, Earth)\n\nLevel: 7\nRange: Touch\nComponents: V, S, M\nCasting Time: 7\nDuration: 1 hr./level\nArea of Effect: Creature touched\nSaving Throw: Special\n\nWhen a statue spell is cast, the wizard or other creature is apparently turned to solid stone, along with any garments and equipment worn or carried. The initial transformation from flesh to stone requires one full round after the spell is cast.\n\nDuring this initial transformation, there’s a base 18% chance that the targeted creature suffers a system shock failure and dies. The creature must roll percentile dice and add its Constitution score to the roll. If the total is 18 or less, the creature dies. If the total is 19 or more, the creature survives the transformation; the creature can withstand any inspection and appear to be a stone statue, although a faint magic is detected from the stone if someone checks for it. Note that a creature with a Constitution of 18 or more will always survive the transformation.\n\nDespite being in this condition, the petrified individual can see, hear, and smell normally. Feeling is limited to those sensations that can affect the granite-hard substance of the individual’s body—i.e., chipping is equal to a slight wound, but breaking off one of the statue’s arms is serious damage.\n\nThe individual under the magic of a statue spell can return to his normal state instantly, act, and then return to the statue state, if desired, as long as the spell duration is in effect. No other action is possible while in stone form, including psionics.\n\nThe material components of this spell are lime, sand, and a drop of water stirred by an iron bar, such as a nail or spike.\n\nNotes: Common spell (PHB)."
+        }
+      ],
+      "book": "Wizard’s Spell Compendium, Volume Four",
+      "edition": "2e",
+      "printing": "1998"
+    },
+    "published-spell:adnd2-spells-wizards-compendium-4:wizard-8-statueform": {
+      "sections": [
+        {
+          "page": 876,
+          "title": "Statue Form",
+          "text": "(Alteration)\n(Artifice)\n\nLevel: 8\nRange: 40 yds.\nComponents: V, S, M\nCasting Time: 2\nDuration: 15 rds.\nArea of Effect: 20-ft. radius\nSaving Throw: None"
+        },
+        {
+          "page": 877,
+          "text": "When the spell is cast, up to six intelligent creatures within a 20-foot radius of a specially prepared statue have their bodies and life forces transferred into the statue (including a caster who is in the area and so desires).\n\nThereafter, the statue responds each round to the commands of any of the affected creatures with regard to movement, attacks, etc. If two or more conflicting commands are given, initiative among those giving the commands is rolled to determine the controller for the round, with ties broken by rerolls. The statue has a movement rate of 12 and one attack per round. For purposes other than controlling movement and choosing the attack, all those within the statue are involved in its operation.\n\nWhen attacking with the statue, all inhabitants make an attack roll at their own THAC0 with a magical bonus of +4. The highest roll is used as the statue’s attack roll. If the attack is successful, all inhabitants roll 1d6 for damage. The results are added to determine the damage inflicted by the statue’s blow.\n\nAfter 15 rounds (sooner if the caster desires) those within return to their normal forms and the statue crumbles to lifeless gravel.\n\nThe statue has an Armor Class of 0 and can take 76 points of damage before being destroyed. It has a magic resistance of 65%. A stone to flesh spell makes the statue AC 10 permanently, while a rock to mud spell breaching its magic resistance destroys it utterly. Anyone in the statue when it is destroyed is killed instantly. However, since damage short of destruction does not affect the inhabitants, everyone inside when the spell ends reforms whole and well.\n\nBefore this spell can be used, a statue of a 6-foot humanoid must be carved from granite. The statue is sprinkled with a mixture of wormroot, wildroot, and beetroot. Decorative writings and drawings can be added to the statue as desired. A new statue must be created for each use of the spell.\n\nNotes: Very rare spell. (Updated from POLYHEDRON Newszine)."
+        }
+      ],
+      "book": "Wizard’s Spell Compendium, Volume Four",
+      "edition": "2e",
+      "printing": "1998"
+    },
+    "published-spell:adnd2-spells-wizards-compendium-4:wizard-3-statuewujen": {
+      "sections": [
+        {
+          "page": 876,
+          "title": "Statue — Wu Jen",
+          "text": "(Alteration)\n\nLevel: 3\nRange: Touch\nComponents: V, S, M\nCasting Time: 3\nDuration: 1 hr./level\nArea of Effect: Creature touched\nSaving Throw: Special\n\nThis spell turns the wu jen or another creature touched into solid stone in a single round. The affected being can still see, hear, and think, and can at will return to normal state almost instantaneously, and can similarly switch back to stone form, and do this repeatedly for the duration of the spell. The statue can be wounded by chipping or breaking off parts, but is hard as granite. For the initial transformation, the creature rolls percentile dice as a system shock roll and adds its Constitution score to the roll. If the total is 18 or less, the creature dies.\n\nThe material components are mortar, sand, and lime, mixed with water and stirred with a bar of iron.\n\nNotes: Restricted to wu jen. Common in oriental settings; otherwise very rare."
+        }
+      ],
+      "book": "Wizard’s Spell Compendium, Volume Four",
+      "edition": "2e",
+      "printing": "1998"
+    },
+    "published-spell:adnd2-spells-wizards-compendium-4:wizard-7-stealenchantment": {
+      "sections": [
+        {
+          "page": 877,
+          "title": "Steal Enchantment",
+          "text": "(Enchantment)\n(Artifice)\n\nLevel: 7\nRange: Touch\nComponents: V, S, M\nCasting Time: 1 hr.\nDuration: Instantaneous\nArea of Effect: 1 item\nSaving Throw: Neg.\n\nThis spell steals the enchantment from one magical item and places it within another, nonmagical item. The two items must be of the same category (blunt weapon, edged weapon, ring, amulet, shield, armor, wand, etc.). The wizard must touch both objects during casting.\n\nThe enchantment can be transferred only to a nonmagical item. Only the enchantment of one item can be transferred; it is not possible to combine two magical items into one item. The new item has all the properties of the original magical item (including the same number of charges, if any).\n\nAt the culmination of the spell, the original magical object is allowed an item saving throw vs. disintegration with all modifiers it is allowed as a magical item. Exceptionally powerful objects (such as holy swords) might automatically succeed at the DM’s discretion. (Recommended: Artifact-level items have no more than a 1% chance to be affected, at best.)\n\nIf the saving throw is successful, the magical object resists the effect and the spell fails. If the roll is failed, either all powers of the original magical item are transferred to the previously nonmagical object or the powers are lost. The base chance for loss of powers is 100%, reduced by −5% per level of the caster. Thus, a 20th-level wizard has no chance of losing the magic. If the enchantment is lost, both items become nonmagical. (Recommended: The chance of losing the powers of an artifact-level item should be no more than 1%, regardless of the caster’s level.)\n\nThe spell requires a nonmagical item that is to receive the enchantment. It must be of equal or greater value than the object to be drained.\n\nNotes: Common for incantatrixes; otherwise, uncommon (ToM)."
+        }
+      ],
+      "book": "Wizard’s Spell Compendium, Volume Four",
+      "edition": "2e",
+      "printing": "1998"
+    },
+    "published-spell:adnd2-spells-wizards-compendium-4:wizard-7-stealspell": {
+      "sections": [
+        {
+          "page": 878,
+          "title": "Stealspell",
+          "text": "(Enchantment/Charm)\n\nLevel: 7\nRange: 10 yds./level\nComponents: V, S\nCasting Time: 7\nDuration: Special\nArea of Effect: 1 spellcaster\nSaving Throw: Neg.\n\nBy means of this incantation, any single spellcaster chosen by the caster must save vs. spell at −1 or suffer the theft of any one memorized spell or spell-like ability use from his or her mind. The stolen spell is determined randomly; the identity of the stolen spell is not revealed by its theft. If no spell is available, the stealspell is wasted.\n\nThe stolen spell is transferred at the end of the round in which the stealspell is cast. A spell in the process of being cast cannot be stolen. The magic of the stealspell works in spite of all known shielding spells, save antimagic shell.\n\nA stolen spell can be cast immediately by the user of this spell, or held in mind up to 24 hours. The casting can be made without understanding or sufficient level to cast the stolen spell. Any spell cast in this fashion is cast as if by the being from whom the spell was stolen.\n\nWhile the spell itself has no material components, any material components required by the stolen spell and carried by the original owner are expended at the time the spell is stolen.\n\nThis powerful magical spell is rarely known beyond the circles of the Witches of Rasheman, and how it came into the hands of Shoon is unknown.\n\nNotes: Common for Incantrixes and the Witches of Rasheman in the FORGOTTEN REALMS setting; otherwise, very rare."
+        }
+      ],
+      "book": "Wizard’s Spell Compendium, Volume Four",
+      "edition": "2e",
+      "printing": "1998"
+    },
+    "published-spell:adnd2-spells-wizards-compendium-4:wizard-2-stealth": {
+      "sections": [
+        {
+          "page": 878,
+          "title": "Stealth",
+          "text": "(Alteration)\n(Shadow)\n\nLevel: 2\nRange: Touch\nComponents: V, S, M\nCasting Time: 2\nDuration: 1 turn/level\nArea of Effect: 1 creature\nSaving Throw: None\n\nThis spell mutes sounds made by a creature’s equipment or movement, giving an 80% chance to move silently regardless of equipment carried, terrain, or other factors. It does not hinder normal communication or spellcasting in any way. It provides no protection against alarms or noisy traps triggered by the affected creature. (For this purpose, a “nightingale floor” is considered a trap.)\n\nThe chance for silent movement is not cumulative with other magic, natural abilities, or special devices; only the highest chance applies. Thus, the spell is useless to a thief with a 90% chance for silent movement, or to an individual wearing boots of elvenkind.\n\nThe material component is a small piece of soft leather.\n\nNotes: Rare spell. (Updated from POLYHEDRON Newszine.)"
+        }
+      ],
+      "book": "Wizard’s Spell Compendium, Volume Four",
+      "edition": "2e",
+      "printing": "1998"
+    }
+  }
+}

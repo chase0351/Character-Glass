@@ -521,6 +521,212 @@
       "book": "Encyclopedia Magica, Volume III",
       "edition": "2e",
       "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-3:pick-of-earth-parting": {
+      "sections": [
+        {
+          "page": 835,
+          "text": "of Earth Parting\n\nXP Value: 5,000    GP Value: 25,000\n\nTome of Magic\n\nThis enchanted pick allows its wielder to cut through elemental earth quickly. The wielder of the pick must have strength of 17 or better. By repeatedly swinging the pick at elemental earth, the wielder can carve out a 10- by 10- by 60-foot tunnel per round. The pick’s magical properties create a smooth, clean surface regardless of the mining skill of the user. All rubble from the excavation magically disappears, leaving a clear passage."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume III",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-3:cursed-pick-of-earth-parting": {
+      "sections": [
+        {
+          "page": 835,
+          "text": "Cursed Pick of Earth Parting\n\nXP Value: —    GP Value: 5,000\n\n1992 Fantasy Collector Card 635\n\nThis item functions almost exactly like the uncursed item of the same name, it allows the wielder to cut through elemental earth at a rate of 10 feet by 10 feet by 60 feet per round. The wall surfaces are clean and excavated rubble magically disappears. Unfortunately the user discovers, after six rounds that he or she has consistently varied the digging direction by 1° per foot, resulting in a 360° turn and a circular tunnel. Furthermore, any dwarf who uses the pick finds that all dwarven mining abilities are lost until a remove curse spell is cast."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume III",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-3:pie-of-four-and-twenty-blackbirds": {
+      "sections": [
+        {
+          "page": 835,
+          "text": "of Four-and-Twenty Blackbirds\n\nXP Value: 250    GP Value: 800\n\nPOLYHEDRON® Newszine 23\n\nThis magical pie looks and smells delicious, and causes no ill effect if eaten. If the proper command is spoken while holding the pie, it opens and releases 24 black pterodactyls who can understand and will obey the holder of the pie. They will fight or carry if so instructed, but are too dim-witted to report observations or carry messages. They disappear when slain, and cannot be replaced. This item functions once."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume III",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-3:pie-of-raspberries": {
+      "sections": [
+        {
+          "page": 835,
+          "text": "of Raspberries\n\nXP Value:    GP Value: 700\n\nPolyhedron Newszine 23\n\nThis pie is identical to the pie of four-and-twenty blackbirds, but, when commanded to release, it instead emits a long, loud burbling sound, audible to all within 120 feet regardless of walls or doors."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume III",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-3:rhubarb-pie": {
+      "sections": [
+        {
+          "page": 835,
+          "text": "Rhubarb\n\nXP Value: 700    GP Value: 2,100\n\nPOLYHEDRON Newszine 23\n\nThis pie is also identical to a pie of four-and-twenty blackbirds, but when commanded to release its residents, it produces a cloud of reddish smoke in an area 60 feet across and 20 feet high. All within the cloud start to argue about meaningless things for three rounds; After that, each victim may make a saving throw vs. spell to negate the effect. Those who fail continue to argue even if attacked; those who make a successful saving throw may act normally. The smoke does not itself cause an NPC or monster"
+        },
+        {
+          "page": 836,
+          "text": "to attack, though a PC may respond violently if desired and if appropriate to the alignment of the character."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume III",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-3:pick-of-propitiousness": {
+      "sections": [
+        {
+          "page": 835,
+          "text": "Pick of Propitiousness\n\nSee Stringed Instruments"
+        },
+        {
+          "page": 1332,
+          "text": "of Propitiousness\n\nXP Value: 1,500    GP Value: 7,500\n\nPOLYHEDRON Newszine 78\n\nThis magical implement functions only when a skilled musician uses it to play on a stringed instrument. During the first round of playing, the user must sing the exact name of a particular foe. If the exact name is not known, the foe must be precisely identified.\n\nAll characters within 50 feet of the user receive a +2 bonus to all attack rolls against the stated enemy, even if the foe is not within 50 feet of the user. If the foe enters the area of effect, he or she suffers a −1 penalty on all attack rolls.\n\nThe pick of propitiousness can be used once a week for up to one hour. The user must concentrate on playing and must remain motionless while using the pick. The user can perform no other actions while playing, and loses concentration if damage is taken or if struck by a missile or melee attack. A silence spell also breaks the effect. Optionally, the DM might require a music proficiency check for every 10 minutes of playing, failure breaking the effect.\n\nThe user must have an unobstructed line of sight to the named foe, and must keep the enemy in sight while playing.",
+          "source": {
+            "book": "Encyclopedia Magica, Volume IV",
+            "edition": "2e",
+            "printing": "1995"
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume III",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-3:pick-of-strumming": {
+      "sections": [
+        {
+          "page": 835,
+          "text": "Pick of Strumming\n\nSee Stringed Instruments"
+        },
+        {
+          "page": 1332,
+          "text": "of Strumming\n\nXP Value: 300    GP Value: 1,200\n\nThe Complete Bard’s Handbook\n\nThis magical pick enables the user to play any stringed instrument that is normally plucked with fingers or a pick. This includes harps, lutes, mandolins, and so on. The person grasping the pick can play any song he or she has ever heard. The pick’s magic is so great that all functions of the instrument are instantly mastered. Thus, a bard automatically knows the proper chords positions for a lute, how to hold a harp, how to adjust the strings of a mandolin, and all other virtuoso details. His or her skill level rivals that of a master musician proficient in the instrument’s use. Also, a bard who uses this pick to play the lyre of wounding does not suffer any severed fingers.",
+          "source": {
+            "book": "Encyclopedia Magica, Volume IV",
+            "edition": "2e",
+            "printing": "1995"
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume III",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-3:bells-palette-of-identity": {
+      "sections": [
+        {
+          "page": 836,
+          "text": "Bell’s Palette of Identity\n\nXP Value: 1,000    GP Value: 5,000\n\nTome of Magic\n\nThis device offers protection against polymorph spells and other magical effects that change a person’s physical appearance.\n\nThe item is an artist’s palette covered with bright, mystical paints. To use the item, a person must paint a self-portrait. The painting does not need to be created with any expertise, but the painter must believe that the portrait is accurate. Any time a character carries this self-portrait on his or her person, the portrait suffers the effects of unsuccessful saving throws when massmorph, polymorph other, polymorph any object, or seeming spells are cast on the owner. The portrait also suffers the effects if a character steps in front of a mirror of simple order.\n\nThe character’s saving throw is made normally. If successful, the spell simply fails. If the saving throw is unsuccessful, the portrait is altered, reflecting the effect of the spell, but the character remains unharmed. Once the portrait suffers these effects, it no longer can offer protection for the person it represents.\n\nA person on the Plane of the Gray Waste, carrying a picture made from Bell’s palette of identity is protected from the effects of fading on this plane. It is the picture that slowly fades to gray while the person retains all of his or her color. After two weeks in that plane, the character makes a saving throw against being trapped in the Gray Waste. If the saving throw is unsuccessful, the portrait becomes useless to the person who painted it.\n\nThere is always a risk that some denizen of the Gray Waste will discover a baneful use for a discarded painting. Travelers are wise not to leave such personal effects behind on this plane. A single Bell’s palette of identity can be used to paint 1d4+1 portraits."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume III",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-3:pigment-of-blackmoor": {
+      "sections": [
+        {
+          "page": 836,
+          "text": "of Blackmoor\n\nXP Value: 300    GP Value: 2,500\n\nGREYHAWK® Adventures\n\nThis set of multicolor paints was enchanted when the city of Blackmoor was in full power. After the city and castle fell into ruin, the wizard used the paints to insure his own survival in the hostile land.\n\nEach set has five applications of each color. Each color comes in a tiny jar held in a box of holding (as the smallest bag of holding). The paint is applied all over the body of the user and lasts for 24 hours. During this time its effects can only be taken away by a remove curse.\n\n• Red transforms the user into a 7th-level fighter with an AC of 2, a two-handed sword +1, and 70 hit points.\n• Blue transforms the user into a 7th-level priest with an AC of 3, a footman’s mace +2, and 60 hit points. Spells should be selected immediately—three 1st, three 2nd, two 3rd, and one 4th-level spell.\n• Green transforms the user into a 7th-level ranger with an AC of 4, a long bow +3, and 56 hp.\n• Black transforms the user into a 7th-level thief with an AC of 6, a dagger +2, and 32 hp.\n• White transforms the user into a 7th-level paladin with an AC of 1, a long sword +3, and 67 hp.\n• Brown Transforms the user into a 7th-level druid with an AC of 6, a quarter staff +2, and 44 hp.\n\nUsing the paints twice in a 24-hour period results in the instant death of the user. Upon return to normal, the user regains 1d10 lost hit points. For purposes of operating in the assumed class, all ability scores are treated as at least the minimum starting scores required for the class for the duration of the effect. A transformed character has all the memories of the original character but all the powers of the new class. Failure to adhere strictly to the limits of the assumed class breaks the magic and restores the original form. A transformed character is proficient in the new weapon magically acquired (that vanishes with the effect) and in any weapons known and used before the transformation."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume III",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-3:pigment-of-longevity": {
+      "sections": [
+        {
+          "page": 837,
+          "text": "of Longevity\n\nXP Value: 5,000    GP Value: 25,000\n\nDUNGEON® Magazine 10\n\nThe pigments necessary to paint a portrait of longevity are created from the blood of the subject to be painted, many hard-to-acquire materials, and a wish spell, which gathers the necessary life force from the surrounding land (often causing plagues and other natural disasters). The pigments may be altered to paint other subjects by use of limited wish and alter reality spells, applied together with the blood and sweat of the new subject."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume III",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-3:nolzurs-marvelous-pigments": {
+      "sections": [
+        {
+          "page": 837,
+          "text": "Nolzur’s Marvelous Pigments\n\nXP Value: 500    GP Value: 3,000\n\nDUNGEON MASTER® Guide\n\nThese magical emulsions enable their possessor to create actual objects simply by depicting their form in two dimensions. The pigments are applied by a stick tipped with bristles, hair, or fur. The emulsion flows from the application to form the desired object as the wielder concentrates on the desired image. One pot of Nolzur’s marvelous pigments is sufficient to create an object of 1,000 cubic feet by depicting it in two dimensions over a surface 100 feet square. Thus, a 10- by 10-foot rendition of a pit would result in an actual 10- by 10- by 10-foot pit; a 10- by 10-foot depiction of a room would result in a 10- by 10- by 10-foot room; and so on.\n\nOnly normal, inanimate things can be created—doors, pits, flowers, trees, cells, but monsters, people, golems, and the like can’t be created. The pigments must be applied to a surface (a floor, wall, ceiling, or door).\n\nFrom 1d4 containers of pigments are usually found, normally with a single instrument about 1-foot long with which to apply them. It takes one turn to depict an object with pigments. Objects of value depicted by pigments, precious metals, gems, jewelry, ivory, appear to be valuable but are actually made of tin, lead, paste gems, brass, bone, and similarly worthless materials. Normal armor or weapons can, of course, be created.\n\nIn a DRAGONLANCE® Campaign: Nolzur’s marvelous pigments are called Branchala’s paints on Ansalon."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume III",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-3:yellow-kohl": {
+      "sections": [
+        {
+          "page": 837,
+          "text": "Yellow Kohl\n\nXP Value: 5,000    GP Value: 25,000\n\nThe Emirates of Ylaruam\n\nKohl is a greasy, pigmented eye makeup. An evil alchemist has discovered a formula that turns 1d10 pounds of metal into gold. He concealed it by fashioning it and its container to resemble a woman’s makeup case. The stratagem backfired; an apprentice in his shop mistook the substance for real kohl, and sold it to a woman."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume III",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-3:desalination-tablet": {
+      "sections": [
+        {
+          "page": 837,
+          "text": "Desalination Tablet\n\nXP Value: 10    GP Value: 100\n\nPort of RAVEN’S BLUFF™\n\nThese orange pills are about the size of a marble. Each pill transforms one gallon of seawater into fresh, drinkable water. Incidently, each pill also causes 1d4 points of damage to water weirds and water elementals"
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume III",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-3:hangover-relief-pill": {
+      "sections": [
+        {
+          "page": 837,
+          "text": "Hangover Relief\n\nXP Value: 40    GP Value: 200\n\nDRAGON® Magazine 73\n\nThis small pouch contains 2d6 pills, each shaped like a huge teardrop. If a pill is dissolved in water, and the water is immediately consumed, all effects of alcoholic hangovers disappear."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume III",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-3:pill-of-plentiful-water": {
+      "sections": [
+        {
+          "page": 837,
+          "text": "of Plentiful Water\n\nXP Value: 100    GP Value: 500\n\nDRAGON Magazine 73\n\nThese blue pills are about the size of aspirin tablets, usually found in a group of 2d10. When covered with spittle, a pill expands and changes within 10 seconds, becoming one gallon of water. Customarily, one would dab the pill in one’s mouth and then quickly pop it into a waterskin or bucket to expand. If the pill is left in the mouth, the water may (5% chance) drown the victim as it expands and is forced into the lungs. (The chance rises to 50% if no one is present to help the victim. Back-slapping or some similar action helps the victim to expel most or all of the water.) If the pill is swallowed, the victim’s stomach may burst (10%"
+        },
+        {
+          "page": 838,
+          "text": "chance), resulting in death, but in any case it causes incapacitating discomfort."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume III",
+      "edition": "2e",
+      "printing": "1995"
     }
   }
 }

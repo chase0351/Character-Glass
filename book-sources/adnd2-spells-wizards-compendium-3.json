@@ -50,6 +50,568 @@
       "book": "Wizard’s Spell Compendium, Volume Three",
       "edition": "2e",
       "printing": "February 1998, first printing"
+    },
+    "published-spell:adnd2-spells-wizards-compendium-3:wizard-8-monstersummoningvi": {
+      "sections": [
+        {
+          "page": 588,
+          "title": "Monster Summoning VI",
+          "text": "(Conjuration/Summoning)\n(Song)\n\nLevel: 8\nRange: Special\nComponents: V, S, M\nCasting Time: 8\nDuration: 7 rds. + 1 rd./level\nArea of Effect: 80-yd. radius\nSaving Throw: None\n\nThis spell is much like the 3rd-level spell monster summoning I, except that it summons 1d3 6th-level monsters. These monsters appear in 1d3 rounds within the spell’s area of effect and attack the caster’s opponents, until either he commands them to cease, the spell duration expires, or the monsters are slain. These creatures do not check morale, and they vanish when slain. If no opponent exists to fight, summoned monsters can, if the wizard can communicate with them, and if they are physically capable, perform other services for the summoning wizard.\n\nThe material components of this spell are a tiny bag and a small (not necessarily lit) candle.\n\nNotes: Common spell (PHB)."
+        },
+        {
+          "page": 589,
+          "title": "Monster Summoning VI",
+          "table": {
+            "headers": [
+              "",
+              "Land"
+            ],
+            "rows": [
+              [
+                "1",
+                "Basilisk"
+              ],
+              [
+                "2",
+                "Beetle, stag"
+              ],
+              [
+                "3",
+                "Carrion crawler"
+              ],
+              [
+                "4",
+                "Dracolisk"
+              ],
+              [
+                "5",
+                "Drider"
+              ],
+              [
+                "6",
+                "Griffon"
+              ],
+              [
+                "7",
+                "Hydra, 8 heads"
+              ],
+              [
+                "8",
+                "Lizard, minotaur"
+              ],
+              [
+                "9",
+                "Lyc, weretiger"
+              ],
+              [
+                "10",
+                "Manticore"
+              ],
+              [
+                "11",
+                "Ogre mane"
+              ],
+              [
+                "12",
+                "Otyugh"
+              ],
+              [
+                "13",
+                "Pyrolisk"
+              ],
+              [
+                "14",
+                "Salamander"
+              ],
+              [
+                "15",
+                "Spider, phase"
+              ],
+              [
+                "16",
+                "Troll"
+              ],
+              [
+                "17",
+                "Wolfwere"
+              ],
+              [
+                "18",
+                "Wraith"
+              ],
+              [
+                "19",
+                "Wyvern"
+              ],
+              [
+                "20",
+                "Yuan-ti, halfbreed"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 589,
+          "table": {
+            "headers": [
+              "",
+              "Aquatic, Salt"
+            ],
+            "rows": [
+              [
+                "1",
+                "Eel, marine"
+              ],
+              [
+                "2",
+                "Narwhal"
+              ],
+              [
+                "3",
+                "Octopus"
+              ],
+              [
+                "4",
+                "Seawolf, greater"
+              ],
+              [
+                "5",
+                "Shark (7–8 HD)"
+              ],
+              [
+                "6",
+                "Snake, giant sea (8 HD)"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 589,
+          "table": {
+            "headers": [
+              "",
+              "Aquatic, Fresh"
+            ],
+            "rows": [
+              [
+                "1",
+                "Eel, marine"
+              ],
+              [
+                "2",
+                "Gar, giant"
+              ],
+              [
+                "3",
+                "Octopus"
+              ],
+              [
+                "4",
+                "Seawolf, greater"
+              ],
+              [
+                "5",
+                "Snake, giant sea (8 HD)"
+              ],
+              [
+                "6",
+                "Vodyanoi (8 HD)"
+              ]
+            ]
+          }
+        }
+      ],
+      "book": "Wizard’s Spell Compendium, Volume Three",
+      "edition": "2e",
+      "printing": "February 1998, first printing"
+    },
+    "published-spell:adnd2-spells-wizards-compendium-3:wizard-9-monstersummoningvii": {
+      "sections": [
+        {
+          "page": 588,
+          "title": "Monster Summoning VII",
+          "text": "(Conjuration/Summoning)\n(Song)\n\nLevel: 9\nRange: Special\nComponents: V, S, M\nCasting Time: 9\nDuration: 8 rds. + 1 rd./level\nArea of Effect: 90-yd. radius\nSaving Throw: None\n\nThis spell is much like the 3rd-level spell monster summoning I, except that it summons one or two 7th-level monsters that appear one round after the spell is cast, or one 8th-level monster that appears two rounds after the spell is cast.\n\nNotes: Common spell (PHB).\n\nNote: The 8th-level monsters that can be summoned by the monster summoning VII spell are listed on page 590."
+        },
+        {
+          "page": 589,
+          "title": "Monster Summoning VII",
+          "table": {
+            "headers": [
+              "",
+              "Land"
+            ],
+            "rows": [
+              [
+                "1",
+                "Basilisk, greater"
+              ],
+              [
+                "2",
+                "Behir or tunnel worm"
+              ],
+              [
+                "3",
+                "Bulette"
+              ],
+              [
+                "4",
+                "Chimera"
+              ],
+              [
+                "5",
+                "Ettin or hill giant"
+              ],
+              [
+                "6",
+                "Golem, flesh"
+              ],
+              [
+                "7",
+                "Gorgon"
+              ],
+              [
+                "8",
+                "Hydra, 10 heads"
+              ],
+              [
+                "9",
+                "Hydra, 8 heads, cryo- or pyro-"
+              ],
+              [
+                "10",
+                "Lizard, fire"
+              ],
+              [
+                "11",
+                "Mummy"
+              ],
+              [
+                "12",
+                "Neo-otyugh"
+              ],
+              [
+                "13",
+                "Pudding, black"
+              ],
+              [
+                "14",
+                "Roper"
+              ],
+              [
+                "15",
+                "Shambling mound"
+              ],
+              [
+                "16",
+                "Slug, giant"
+              ],
+              [
+                "17",
+                "Sphinx, hieraco-"
+              ],
+              [
+                "18",
+                "Troll, 2-headed"
+              ],
+              [
+                "19",
+                "Umber hulk"
+              ],
+              [
+                "20",
+                "Xorn"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 589,
+          "table": {
+            "headers": [
+              "",
+              "Aquatic, Salt"
+            ],
+            "rows": [
+              [
+                "1",
+                "Ray, manta"
+              ],
+              [
+                "2",
+                "Slug, giant sea"
+              ],
+              [
+                "3",
+                "Snake, giant sea (10 HD)"
+              ],
+              [
+                "4",
+                "Squid, giant"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 589,
+          "table": {
+            "headers": [
+              "",
+              "Aquatic, Fresh"
+            ],
+            "rows": [
+              [
+                "1",
+                "Catfish, giant"
+              ],
+              [
+                "2",
+                "Greenhag"
+              ],
+              [
+                "3",
+                "Naga, water"
+              ],
+              [
+                "4",
+                "Snake, giant sea (10 HD)"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 590,
+          "title": "Monster Summoning VIII",
+          "table": {
+            "headers": [
+              "",
+              "Land"
+            ],
+            "rows": [
+              [
+                "1",
+                "Beetle, rhinoceros"
+              ],
+              [
+                "2",
+                "Giant, fire or frost"
+              ],
+              [
+                "3",
+                "Giant, formorian"
+              ],
+              [
+                "4",
+                "Golem, stone"
+              ],
+              [
+                "5",
+                "Gorgimera"
+              ],
+              [
+                "6",
+                "Hydra, 12 heads"
+              ],
+              [
+                "7",
+                "Hydra, lernaean, 8 heads"
+              ],
+              [
+                "8",
+                "Pudding, brown"
+              ],
+              [
+                "9",
+                "Remorhaz"
+              ],
+              [
+                "10",
+                "Rust monster"
+              ],
+              [
+                "11",
+                "Will o’wisp"
+              ],
+              [
+                "12",
+                "Worm, purple"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 590,
+          "table": {
+            "headers": [
+              "",
+              "Aquatic, Salt"
+            ],
+            "rows": [
+              [
+                "1",
+                "Eye of the deep"
+              ],
+              [
+                "2",
+                "Dragon turtle (12 HD)"
+              ],
+              [
+                "3",
+                "Kraken*"
+              ],
+              [
+                "4",
+                "Shark, giant"
+              ],
+              [
+                "5",
+                "Vodyanoi (16 HD)*"
+              ],
+              [
+                "6",
+                "Whale, killer"
+              ],
+              [
+                "7",
+                "Whale, small herbivore (12 HD)"
+              ],
+              [
+                "8",
+                "Worm, mottled (purple)"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 590,
+          "table": {
+            "headers": [
+              "",
+              "Aquatic, Fresh"
+            ],
+            "rows": [
+              [
+                "1",
+                "Slug, giant sea"
+              ],
+              [
+                "2",
+                "Dragon turtle (12 HD)"
+              ],
+              [
+                "3",
+                "Kuo-toan monitor"
+              ],
+              [
+                "4",
+                "Worm, mottled (purple)"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 590,
+          "text": "*This creature is 10% likely to become free-willed if ordered to act against its nature or inclinations."
+        }
+      ],
+      "book": "Wizard’s Spell Compendium, Volume Three",
+      "edition": "2e",
+      "printing": "February 1998, first printing"
+    },
+    "published-spell:adnd2-spells-wizards-compendium-3:wizard-2-moonrune": {
+      "sections": [
+        {
+          "page": 590,
+          "title": "Moon Rune",
+          "text": "(Alteration)\n(Artifice, Geometry)\n\nLevel: 2\nRange: 0\nComponents: V, S, M\nCasting Time: 2\nDuration: Permanent\nArea of Effect: Up to 1 sq. ft.\nSaving Throw: None\n\nBy using this spell, the wizard can create an invisible mark or rune on any surface. This mark remains invisible until conditions specified at the time of the casting are met. For example, the wizard could specify that the runes are only visible by the light of the moon or by the light of a moon of a certain phase (half, full, etc.), when viewed by an elf, at sunset or sunrise, when viewed by a wizard, when the caster is present, and so on.\n\nThe spell cannot transcribe magical runes, signs, glyphs, or symbols. As many as seven letters or marks can be drawn. Unlike a magic mouth spell, a moon rune is permanent and will appear any time its conditions are met.\n\nBesides appearing when the proper conditions are met, a moon rune also becomes visible if a detect magic, detect invisibility, true seeing, or other such spell or effect is used on it. A read magic spell will reveal the maker’s words, if in magical script. A moon rune cannot be cast on a living creature.\n\nThe rune cannot be dispelled, but it can be removed by the caster or by an erase spell.\n\nA moon rune requires a special mixture of pigment including mithral filings or powder worth at least 100 gp.\n\nNotes: Uncommon spell (PO:SM)."
+        }
+      ],
+      "book": "Wizard’s Spell Compendium, Volume Three",
+      "edition": "2e",
+      "printing": "February 1998, first printing"
+    },
+    "published-spell:adnd2-spells-wizards-compendium-3:wizard-4-phantomshieldmaidens": {
+      "sections": [
+        {
+          "page": 595,
+          "title": "Phantom Shield-Maidens",
+          "text": "(Summoning)\nLevel: 4\nRange: 50 yds.\nComponents: V, S, M\nCasting Time: 4\nDuration: 3 rds./level\nArea of Effect: Special\nSaving Throw: None\nThis spell summonsa pair of shimmering\nviolet phantom beings that will stay on either\nside of the wizard and protect him from all attackers.\nThe shield-maidens stay close enough to the\ncaster for their shields to help cover the wizard.\nThe shield of one maiden will provide the caster\nwith a +1 Armor Class bonus. If both shieldmaidens protect the same side of the caster with\ntheir shields, the Armor Class bonus is +2. While\nthe shield-maidens can protect the caster from attacks from different directions, they will move\nno farther than 50 feet away from the caster, even\nif the wizard orders them to move away. They\nfollow magically wherever the caster goes.\nThe material components are a pair of small\ncrystal shields tied with string to a miniature\nwooden figure of the caster.\nNotes: Uncommon or rare spell (WoG).\nPhantom Shield-Maiden: AC 4 (phantom\nchain mail and large shield); MV 12; HD 3;\nhp 20 each; Dmg 1d6 (phantom spear);\nTHAC0 17; AL N."
+        }
+      ],
+      "book": "Wizard’s Spell Compendium, Volume Three",
+      "edition": "2e",
+      "printing": "February 1998, first printing"
+    },
+    "published-spell:adnd2-spells-wizards-compendium-3:wizard-6-mordenkainenslucubration": {
+      "sections": [
+        {
+          "page": 596,
+          "title": "Mordenkainen’s Lucubration",
+          "text": "(Alteration)\n(Mentalism)\nLevel: 6\nRange: 0\nComponents: V, S\nCasting Time: 1\nDuration: Instantaneous\nArea of Effect: The caster\nSaving Throw: None\nBy use of this spell, the wizard is able to instantly recall any Ist- through Sth-level spell he\nhas used during the past 24 hours. The spell must\nhave been memorized and actually used during\nthat time period. Mordenkainen’s lucubration\nallows the recovery of only one spell. If the recalled spell requires material components, these\nmust be provided by the caster; the recovered\nspell is not usable until the material components\nare available.\nNotes: Common or uncommon spell (PHB)."
+        }
+      ],
+      "book": "Wizard’s Spell Compendium, Volume Three",
+      "edition": "2e",
+      "printing": "February 1998, first printing"
+    },
+    "published-spell:adnd2-spells-wizards-compendium-3:wizard-7-mordenkainenssword": {
+      "sections": [
+        {
+          "page": 599,
+          "title": "Mordenkainen’s Sword",
+          "text": "(Evocation)\n(Force)\nLevel: 7\nRange: 30 yds.\nComponents: V, S, M\nCasting Time: 7\nDuration: 1 rd./level\nArea of Effect: Special\nSaving Throw: None\nUpon casting this spell, the wizard brings into\nbeing a shimmering, swordlike plane of force.\nThe spellcaster can mentally wield this weapon\n(to the exclusion of all activities other than\nmovement), causing it to move and strike as if it\nwere being used by a fighter. The basic chance\nfor Mordenkainen’s sword to hit is the same as\nthe chance for a sword wielded by a fighter of\nhalf the level of the spellcaster. For example, if\ncast by a 14th-level wizard, the weapon has the\nsame hit probability as a sword wielded by a 7thlevel fighter.\nThe sword has no magical attack bonuses, but\nit can hit nearly any type of opponent, even those\nnormally struck only by +3 weapons or those\nwho are astral, ethereal, or out of phase. It hits\nany Armor Class ona roll of 19 or 20. It inflicts\n5d4 points of damage to opponents of man size\nor smaller, and 5d6 points of damage to opponents larger than man size. It lasts until the spell\nduration expires, a dispel magic is used successfully upon it, or its caster no longer desires it.\nThe material component is a miniature platinum sword with a grip and pommel of copper\nand zinc (500 gp). The miniature disappears\nupon the completion of the casting.\nNotes: Common or uncommon spell (PHB)."
+        }
+      ],
+      "book": "Wizard’s Spell Compendium, Volume Three",
+      "edition": "2e",
+      "printing": "February 1998, first printing"
+    },
+    "published-spell:adnd2-spells-wizards-compendium-3:wizard-2-net": {
+      "sections": [
+        {
+          "page": 615,
+          "title": "Net",
+          "text": "(Evocation)\n(Alchemy)\n\nLevel: 2\nRange: 5 yds./level\nCasting Time: 2\nComponents: V, S, M\nDuration: 5 rds./level\nArea of Effect: 10-ft. cube\nSaving Throw: Neg.\n\nThis spell, conjures a heavy, sticky weblike net in a 10-foot cube around its target area. The net doesn’t anchor itself to surfaces, but entangles any moving objects or persons within its area.\n\nThose in the area of effect must make saving throws vs. spell. If successful, they manage to dodge the net or break the few strands that hold them. Those who fail are entangled and immobilized for at least one round. They can cut their way free in following rounds or break free if their Strength is greater than 15. The net is not flammable.\n\nThe net spell is a variation of the web spell, but its limitations make it far more useful for use within the city of Waterdeep. The net needs no anchors and can be conjured in mid-air, either to drop on miscreants below or to entangle flying creatures. Its size limitations and shorter duration create fewer problems with traffic and bystanders, since it doesn’t obstruct entire streets like a normal web spell. Due to their flame retardance, multiple nets can be used to help smother small fires as part of a fire-guard.\n\nThe material component is a bit of spider web or rope.\n\nNotes: Known to the Watch-Wizards and Wizard Guild of Waterdeep; common among them."
+        }
+      ],
+      "book": "Wizard’s Spell Compendium, Volume Three",
+      "edition": "2e",
+      "printing": "February 1998, first printing"
+    },
+    "published-spell:adnd2-spells-wizards-compendium-3:wizard-3-otilukesacidcloud": {
+      "sections": [
+        {
+          "page": 637,
+          "title": "Otiluke’s Acid Cloud",
+          "text": "(Evocation)\n(Alchemy)\n\nLevel: 3\nRange: 60 yds.\nComponents: V, S, M\nCasting Time: 3\nDuration: Special\nArea of Effect: 15-ft. radius globe\nSaving Throw: Special\n\nThis spell creates a small crystalline sphere filled with a yellowish-brown mist. The crystal sphere must be used within three rounds or its contents become useless. The sphere can be thrown up to 20 yards as a grenade-like missile. When the sphere shatters, the mist is released, filling the air in a 30-foot radius with yellowish acid fumes.\n\nEverything within the area of effect is affected as if placed in an acid bath. All creatures within the fumes take 4d4 points of acid damage immediately, with no saving throw, and suffer 1d4 points of damage for every additional round of exposure to the fumes. All objects touched by the acid fumes must make a saving throw vs. acid or be eaten away. For every additional round of exposure to the fumes, an item must save again. The acid bath remains in existence for one round per two levels of the caster, but any wind, rain, or turbulent atmospheric condition negates the spell in a round.\n\nThe material component is a small vial of diluted aqua regia (royal water).\n\nNotes: Uncommon or rare spell (WoG)."
+        }
+      ],
+      "book": "Wizard’s Spell Compendium, Volume Three",
+      "edition": "2e",
+      "printing": "February 1998, first printing"
+    },
+    "published-spell:adnd2-spells-wizards-compendium-3:wizard-2-otilukesboilingoilbath": {
+      "sections": [
+        {
+          "page": 637,
+          "title": "Otiluke’s Boiling Oil Bath",
+          "text": "(Conjuration, Evocation)\n(Alchemy)\n\nLevel: 2\nRange: 60 yds.\nComponents: V, S, M\nCasting Time: 2\nDuration: Instantaneous\nArea of Effect: 1 creature\nSaving Throw: Neg.\n\nThis spell creates a cauldron-shaped container of force filled with boiling oil, which appears over the target creature’s head. The cauldron dumps its contents onto the creature unless a successful saving throw vs. spell is made. Success means the creature notes the cauldron’s sudden appearance and leaps clear before the oil is poured. A creature who fails takes the full dose of boiling oil, suffering 3d4 heat damage.\n\nThe material components are a few drops of oil and a pinch of sulphur.\n\nNotes: Uncommon or rare spell (WoG)."
+        }
+      ],
+      "book": "Wizard’s Spell Compendium, Volume Three",
+      "edition": "2e",
+      "printing": "February 1998, first printing"
+    },
+    "published-spell:adnd2-spells-wizards-compendium-3:wizard-1-otilukesbubblingbuoyancy": {
+      "sections": [
+        {
+          "page": 637,
+          "title": "Otiluke’s Bubbling Buoyancy",
+          "text": "(Alteration)\n(Air, Alchemy)\n\nLevel: 1\nRange: 20 yds./level\nComponents: V, S, M\nCasting Time: 1\nDuration: 1 turn/level\nArea of Effect: 100 lbs./level\nSaving Throw: None\n\nThis spell allows normally non-buoyant objects to float upon a layer of small crystal bubbles filled with air. Up to 100 pounds of matter per level of the caster can be made to float, including gold, lead, stone, or a living creature. An object that has sunk can be raised to the surface if the object is within the spell’s range.\n\nThe material components are a small cork and a pinch of bromine salt.\n\nNotes: Uncommon or rare spell (WoG)."
+        }
+      ],
+      "book": "Wizard’s Spell Compendium, Volume Three",
+      "edition": "2e",
+      "printing": "February 1998, first printing"
     }
   }
 }

@@ -1,0 +1,321 @@
+{
+  "bookId": "adnd2-spells-wizards-compendium-2",
+  "entries": {
+    "published-spell:adnd2-spells-wizards-compendium-2:wizard-9-elementalaura": {
+      "sections": [
+        {
+          "page": 299,
+          "title": "Elemental Aura",
+          "text": "(Abjuration, Evocation)\n(Air, Earth, Fire, Water)\n\nLevel: 9\nRange: 0\nComponents: V\nCasting Time: 1 rd.\nDuration: 1 hr./level\nArea of Effect: The caster\nSaving Throw: None\n\nThis spell has four very different effects depending on the type of elemental aura cast (air, earth, fire, water). The aura cannot be conferred upon another creature. It is not possible to benefit from more than one aura at one time. Elemental mages are restricted to the auras of their own element.\n\nEach aura is three inches thick and covers the caster’s entire body. An aura of air is hazy white in color, an aura of earth is dull gray, an aura of fire is flickering red, and an aura of water is shimmering blue. The auras have these effects.\n\nAIR\n• immunity to gas and air-based attacks\n• total protection from physical attacks by creatures of the elemental plane of Air\n• ability to cast fly and protection from normal missiles, once each.\n\nEARTH\n• immunity to attacks from nonmagical weapons made of stone or metal\n• immunity to physical attacks by creatures of the elemental plane of Earth\n• ability to breathe and move at full movement rate within the element of earth\n• ability to cast wall of stone once\n\nFIRE\n• immunity to normal and magical fire\n• total protection from physical attacks by creatures of the elemental plane of Fire\n• ability to breathe and move at full movement rate within the element of fire\n• total protection from hostile environmental effects while traveling the plane of Fire\n• ability to cast wall of fire once\n\nWATER\n• immunity to water and cold-based attacks\n• total protection from physical attacks by creatures of the plane of Water\n• ability to breathe and move at full movement rate within the element of water\n• ability to cast wall of ice once\n\nWOOD (Oriental only)\n• immunity to wooden weapons\n• total protection from plant-based attacks (except molds and fungi)\n• ability to pass without trace at will\n• ability to “plant” self in an area with sun and water, regaining 1 hit point per hour\n• ability to speak with plants once\n\nThe auras do not restrict the caster in any way. The caster is free to move and act normally while under the influence of an aura.\n\nNotes: Common for all Elemental mages; otherwise uncommon (ToM)."
+        }
+      ],
+      "book": "Wizard’s Spell Compendium, Volume Two",
+      "edition": "2e",
+      "printing": "1997"
+    },
+    "published-spell:adnd2-spells-wizards-compendium-2:wizard-1-elementalburst": {
+      "sections": [
+        {
+          "page": 299,
+          "title": "Elemental Burst",
+          "text": "(Conjuration)\n(Air, Fire, Stone, Water, Wood)\n\nLevel: 1\nRange: 60 yds.\nComponents: V, S\nCasting Time: 3\nDuration: Instantaneous\nArea of Effect: 10-ft. diameter\nSaving Throw: ½\n\nUpon uttering a twisted phrase of great potency, the wu jen indicates the target point within the range of the spell. The target point must be an item composed of one of the five elements wood, fire, water, stone, or air. The element then releases the magical energy within it in a sudden burst. In no case does the spell noticeably affect the structure of the targeted item.\n\nAir: An air burst creates a concussive wave, stunning all in the area of effect for 1 to 2 rounds"
+        },
+        {
+          "page": 300,
+          "text": "unless a successful saving throw vs. spell is made.\n\nFire: A fire shoots off glowing sparks, causing 1d4 points of damage and a successful saving throw vs. spell results in no damage. The sparks have a 5% chance of igniting flammable objects in the area of effect.\n\nStone and Wood: Stone and wooden items throw off sharp slivers in all directions out to the radius of the spell. All within the area of effect must make a successful saving throw vs. spell or suffer 1d8 points of damage. The damage is halved if the saving throw is made.\n\nWater: Water pushes out in a strong wave, knocking down all who fail to make a saving throw vs. spell. Boats and vessels are unaffected by the wave.\n\nNotes: Common in oriental settings; uncommon for Elemental mages; otherwise very rare."
+        }
+      ],
+      "book": "Wizard’s Spell Compendium, Volume Two",
+      "edition": "2e",
+      "printing": "1997"
+    },
+    "published-spell:adnd2-spells-wizards-compendium-2:wizard-5-elementalcontrol": {
+      "sections": [
+        {
+          "page": 300,
+          "title": "Elemental Control",
+          "text": "(Abjuration)\n(Air, Earth, Fire, Water)\n\nLevel: 5\nRange: 10 yds. + 1 yd./level\nComponents: V, S\nCasting Time: 1 rd.\nDuration: Special\nArea of Effect: 1 elemental or elemental-kin\nSaving Throw: Special\n\nThis spell allows the wizard to seize control of an elemental summoned by someone else. This is determined by the outcome of a special control check, described later.\n\nThe wizard can make only one attempt per elemental; if the wizard does not seize control, no future efforts by the wizard to control the elemental will succeed until the wizard gains an experience level. If the effort is successful, the elemental obeys the wizard for the remainder of its stay on the physical plane.\n\nControl Check: The wizard rolls 1d20 and adds his Wisdom bonus. Add +1 per five levels the wizard has more than the elemental’s Hit Dice (drop fractions). The DM rolls 1d20 and adds the Wisdom bonus of the elemental’s summoner. He adds +1 for every five Hit Dice the elemental has more than the wizard’s level (drop fractions).\n\nIf the wizard has a higher total, then he has seized control. If the rolls are tied, the wizard can wrestle for control (taking no other action the next round) or abandon the control attempt. If he wrestles for control, the elemental loses all actions except melee attacks and the tie is rerolled at the end of the next round. If the summoner has the higher total, then the control elemental spell fails.\n\nNotes: Uncommon for abjurers and Elemental mages; otherwise rare. (Updated from DRAGON Magazine.)"
+        }
+      ],
+      "book": "Wizard’s Spell Compendium, Volume Two",
+      "edition": "2e",
+      "printing": "1997"
+    },
+    "published-spell:adnd2-spells-wizards-compendium-2:wizard-4-elementalform": {
+      "sections": [
+        {
+          "page": 300,
+          "title": "Elemental Form",
+          "text": "(Alteration)\n(Province: Flame, Sand, Sea, Wind)\n\nLevel: 4\nRange: Touch\nComponents: V, S, M\nCasting Time: 4\nDuration: 1 turn + 1 turn/level\nArea of Effect: Creature touched\nSaving Throw: Neg.\n\nThis spell has four forms, one for each element. The caster must choose which form will be assumed when memorizing the spell: air, earth, fire, or water. In each form, the recipient can move and act without hindrance in a specific elemental environment at a rate of 12. The creature retains its hit points, THAC0, and any spellcasting ability. It also gains a minimum base Armor Class of 4 and an element-based hand-to-hand attack for 1d8 points of damage. Magical weapons are required to hit the creature. Unwilling creatures are entitled to a saving throw vs. spell.\n\nA small vial of the essence of the appropriate type of elemental is required to cast the spell; this"
+        },
+        {
+          "page": 301,
+          "text": "must either be researched and distilled as a potion or bargained for with the genies.\n\nNotes: Common in arabian settings; very rare elsewhere, but most likely in the hands of Elemental mages."
+        }
+      ],
+      "book": "Wizard’s Spell Compendium, Volume Two",
+      "edition": "2e",
+      "printing": "1997"
+    },
+    "published-spell:adnd2-spells-wizards-compendium-2:wizard-2-elementalguide": {
+      "sections": [
+        {
+          "page": 301,
+          "title": "Elemental Guide",
+          "text": "(Conjuration/Summoning)\n(Province: Flame, Sand, Sea, Wind)\n\nLevel: 2\nRange: 2 yds.\nComponents: V, S, M\nCasting Time: 2\nDuration: 1 turn/level\nArea of Effect: 30-ft. radius\nSaving Throw: None\n\nEach elemental form of this spell is distinct, and must be learned and memorized separately.\n\nThis spell is much like an elemental form of the spell unseen servant. It conjures a tiny fire sprite, dust devil, pet rock, or a friendly puddle, which serves the caster exactly as an unseen servant does. The caster must conjure the guide from a small amount of the element: a candle flame, a handful of dust, a vial of water, etc. It can serve as a native guide to its own elemental plane, allowing the caster to move while on the plane without getting lost.\n\nThe guide is destroyed if dispelled, sent more than 30 feet from the caster, or if it takes more than 6 points of damage from a breath weapon, area effect spell, or similar attack.\n\nThe spell requires a golden bell and mallet, which are not consumed in the casting.\n\nNotes: Common in arabian settings; uncommon for Elemental mages; rare for others."
+        }
+      ],
+      "book": "Wizard’s Spell Compendium, Volume Two",
+      "edition": "2e",
+      "printing": "1997"
+    },
+    "published-spell:adnd2-spells-wizards-compendium-2:wizard-7-elementalservant": {
+      "sections": [
+        {
+          "page": 301,
+          "title": "Elemental Servant",
+          "text": "(Conjuration/Summoning, Enchantment/Charm)\n(Air, Fire, Stone, Water)\n\nLevel: 7\nRange: 0\nComponents: V, S, M\nCasting Time: 1 turn\nDuration: Special\nArea of Effect: 1 elemental\nSaving Throw: Neg.\n\nThis spell allows the wu jen to summon any one of the four types of elementals—air, fire, stone, or water—and compel it to perform a service for the wu jen. Midway through the casting, an elemental of 16 Hit Dice of the appropriate type appears. The caster then states the service he wishes completed. The service must be one that is within the powers of the elemental, can be completed in one day/level of experience of the wu jen or less, and can be done within the natural element of the elemental. Water elementals do not perform services that take them to land, and fire elementals must remain in their fiery realms, for example.\n\nIf the creature makes a successful saving throw vs. spell it disappears instantly, returning to its own plane. If the saving throw is failed, the elemental attempts to fulfill the mission. The wu jen need not supervise the actions of the elemental, agreeing to meet it at some predetermined place when the mission is completed. Typical services include fire elementals forging a blade in the heat of a volcano, water elementals recovering items from the bottom of the ocean, earth elementals producing rare ores from the center of the earth, or air elementals carrying the wu jen to some location. When the mission is completed and the meeting kept, the elemental instantly returns to its own plane. Elementals resent being summoned and forced to perform services and may attempt to exact revenge at some later date.\n\nThe material component for this spell is a large quantity of the appropriate element and a written document stating the exact nature of the service to be done.\n\nNotes: Common in oriental settings; very rare elsewhere."
+        }
+      ],
+      "book": "Wizard’s Spell Compendium, Volume Two",
+      "edition": "2e",
+      "printing": "1997"
+    },
+    "published-spell:adnd2-spells-wizards-compendium-2:wizard-4-elementalturning": {
+      "sections": [
+        {
+          "page": 302,
+          "title": "Elemental Turning",
+          "text": "(Abjuration)\n\nLevel: 4\nRange: Touch\nComponents: V, S, M\nCasting Time: 5\nDuration: 4 + 1d4 rds.\nArea of Effect: 60-ft. radius\nSaving Throw: Neg."
+        },
+        {
+          "page": 302,
+          "text": "This spell allows the wu jen to drive off elementals by uttering a fearsome spell that is their bane. Before casting the spell, the wu jen must determine the type of elemental that is affected. When the spell is cast, all elementals of that type within the area of effect must make a saving throw vs. spell. If the save is successful, the creature can ignore the spell effect. If the saving throw is failed, the creature flees the area of effect and does not enter it again for the duration of the spell.\n\nThe spell centers about the wu jen and moves with him. If the elemental creature is forced into a position where it cannot escape the area of the spell, it disappears to its own plane instead of remaining. The spell does not break the concentration of any creature controlling the elemental.\n\nThe material component for this spell is a pinch of the element opposed to the type being turned, fire for water elementals, earth for air elementals, a puff of breath for earth elementals, and a drop of water for fire elementals.\n\nNotes: Common in oriental settings; uncommon for Elemental mages elsewhere; otherwise very rare."
+        }
+      ],
+      "book": "Wizard’s Spell Compendium, Volume Two",
+      "edition": "2e",
+      "printing": "1997"
+    },
+    "published-spell:adnd2-spells-wizards-compendium-2:wizard-1-elevateipluma": {
+      "sections": [
+        {
+          "page": 302,
+          "title": "Elevate I — Pluma",
+          "text": "(Alteration)\n\nLevel: 1\nRange: 10 yds./level\nComponents: V, S\nCasting Time: 1 rd.\nDuration: 1 turn/level\nArea of Effect: 1 item\nSaving Throw: None"
+        },
+        {
+          "page": 302,
+          "text": "The elevate spell allows the caster to cause an object of pluma to float into the air. This, the most basic, will cause a work of featherweaving to float upward at 1 foot per round. It can lift an object of up to 1 pound/level of the caster in weight. The caster can move it toward or away from him, or cause gentle side to side movement, at no more than 10 feet per round of movement.\n\nNotes: Restricted to Maztican pluma mages and those trained by them; common."
+        }
+      ],
+      "book": "Wizard’s Spell Compendium, Volume Two",
+      "edition": "2e",
+      "printing": "1997"
+    },
+    "published-spell:adnd2-spells-wizards-compendium-2:wizard-3-elevateiipluma": {
+      "sections": [
+        {
+          "page": 302,
+          "title": "Elevate II — Pluma",
+          "text": "(Alteration)\n\nLevel: 3\nRange: 10 yds./level\nComponents: V, S\nCasting Time: 1 rd.\nDuration: 1 hr./level\nArea of Effect: 1 item\nSaving Throw: None"
+        },
+        {
+          "page": 302,
+          "text": "This is a more powerful elevate spell. It is capable of lifting a litter of feathers into the air, and a considerable amount of weight with it. The item to be elevated must be a blanket of featherweaving. (See “plumalitter” under create talisman of pluma).\n\nThe caster can lift an amount of weight on the featherweaving equal to his level times 20 pounds; a 15th-level cleric could elevate 300 pounds on the floating litter.\n\nThe item can be raised at up to 10 feet per round, and can move horizontally at 120 feet per round. It can move into the face of moderate winds, but a truly severe storm will easily overcome it.\n\nNotes: Restricted to Maztican pluma mages and those trained by them; common."
+        }
+      ],
+      "book": "Wizard’s Spell Compendium, Volume Two",
+      "edition": "2e",
+      "printing": "1997"
+    },
+    "published-spell:adnd2-spells-wizards-compendium-2:wizard-2-eloniasglamer": {
+      "sections": [
+        {
+          "page": 305,
+          "title": "Elonia’s Glamer",
+          "text": "(Illusion/Phantasm)\nReversible\n\nLevel: 2\nRange: Touch\nComponents: V, S, M\nCasting Time: 3\nDuration: 1 hr. + 2 turns/level\nArea of Effect: Creature touched\nSaving Throw: Neg."
+        },
+        {
+          "page": 305,
+          "text": "With this spell, the caster enhances the recipient's personal beauty. The recipient's eyes become brighter, the hair and skin become more richly colored and lustrous, teeth become whiter, etc. The recipient is surrounded by a subtle glow in dim light and is covered with minute sparkles in bright light. These effects raise the recipient's Charisma (or Appearance/Comeliness) score by two points (19 maximum). The effect is completely illusory and can be disbelieved. The material component is a pinch of ruby dust.\n\nThe reverse of this spell, Elonia's bane, casts a lackluster pall over the recipient that reduces Charisma by two points (minimum 2). The material component for this version is a pinch of chalk.\n\nNotes: Rare or very rare spell. (Updated from DRAGON Magazine.)"
+        }
+      ],
+      "book": "Wizard’s Spell Compendium, Volume Two",
+      "edition": "2e",
+      "printing": "1997"
+    },
+    "published-spell:adnd2-spells-wizards-compendium-2:wizard-4-eludeblow": {
+      "sections": [
+        {
+          "page": 305,
+          "title": "Elude Blow",
+          "text": "(Abjuration)\n(Force)\nReversible\n\nLevel: 4\nRange: 10 yds./level\nComponents: V, S\nCasting Time: 1\nDuration: 1 rd.\nArea of Effect: 20-ft. radius\nSaving Throw: None"
+        },
+        {
+          "page": 305,
+          "text": "The wizard can select any melee strikes in the area of effect and make them miss. Both weapons and natural attacks (claws, teeth, etc.), including touch-delivered spells, appear to be knocked aside by an unseen force. The spell takes effect either in the round of casting, or in the following round, as the caster decides at the instant of casting.\n\nThe caster can affect one creature per level. The spell has no effect on any creature with more Hit Dice or levels than the caster has experience levels. Creatures immune to most magic, such as golems, and those of demigod status or better are not affected. All of these count against the wizard's limit if targeted.\n\nThe reverse of this spell, doomstrike, has the same range, area of effect, and limitations as elude blow, but all melee strikes selected in the area receive a +4 bonus to attack rolls.\n\nNotes: Uncommon for abjurers and Force mages; otherwise rare."
+        }
+      ],
+      "book": "Wizard’s Spell Compendium, Volume Two",
+      "edition": "2e",
+      "printing": "1997"
+    },
+    "published-spell:adnd2-spells-wizards-compendium-2:wizard-2-embalm": {
+      "sections": [
+        {
+          "page": 306,
+          "title": "Embalm",
+          "text": "(Necromancy)\n\nLevel: 2\nRange: Touch\nComponents: V, S, M\nCasting Time: 2 rds.\nDuration: Instantaneous\nArea of Effect: 1 corpse\nSaving Throw: None"
+        },
+        {
+          "page": 306,
+          "text": "An embalm spell enables the caster to protect a corpse (or a part thereof) against the natural forces of decay and dissolution, until some later time when it is needed for a spell. If the embalmed cadaver is later animated as a zombie, golem, or other form of animated undead, the creature gains +2 hit points per Hit Die (8 hp per Hit Die maximum) because of the greater strength and resiliency imparted by the spell to the dead tissue. The spell has no beneficial effect if cast on skeletal remains or on previously animated undead.\n\nThus preserved, a corpse permanently retains the same odor and appearance it had at the time of casting. The embalm spell does not reverse the effects of putrefaction, but it does prevent any further decay of an individual's physical remains. Unlike more powerful spells (such as Nulathoe's ninemen or the priest spell spirit bind), the embalm spell does not facilitate subsequent resurrection of a corpse.\n\nThe material component is a salve of rare unguents worth 100 gp.\n\nNotes: Restricted to necromancers; uncommon."
+        }
+      ],
+      "book": "Wizard’s Spell Compendium, Volume Two",
+      "edition": "2e",
+      "printing": "1997"
+    },
+    "published-spell:adnd2-spells-wizards-compendium-2:wizard-4-emotion": {
+      "sections": [
+        {
+          "page": 306,
+          "title": "Emotion",
+          "text": "(Enchantment/Charm)\n(Song)\n\nLevel: 4\nRange: 10 yds./level\nComponents: V, S\nCasting Time: 4\nDuration: Special\nArea of Effect: 20-ft. cube\nSaving Throw: Neg."
+        },
+        {
+          "page": 306,
+          "text": "When this spell is cast, the wizard can create a single emotional reaction in the subject creatures. The following are typical:\n\n1. Courage: This emotion causes the creatures affected to become berserk, fighting with a +1 bonus to the attack dice, causing +3 points of damage, and temporarily gaining 5 hit points. The recipients fight without shield and regardless of loss of life, never checking morale. This spell counters (and is countered by) fear.\n2. Fear: The affected creatures flee in panic for 2d4 rounds. It counters (and is countered by) courage.\n3. Friendship: The affected creatures react more positively (for example, tolerance becomes goodwill). It counters (and is countered by) hate.\n4. Happiness: This effect creates joy and a feeling of complacent well-being, adding +4 to all reaction rolls and making attack unlikely unless the creatures are subject to extreme provocation. It counters (and is countered by) sadness.\n5. Hate: The affected creatures react more negatively (for example, tolerance becomes negative neutrality). It counters (and is countered by) friendship.\n6. Hope: The effect of hope is to raise morale, saving throw rolls, attack rolls, and damage caused by +2. It counters (and is countered by) hopelessness.\n7. Hopelessness: The affected creatures submit to the demands of any opponent: surrender, get out, etc. Otherwise, the creatures are 25% likely to do nothing in a round, and 25% likely"
+        },
+        {
+          "page": 307,
+          "text": "to turn back or retreat. It counters (and is countered by) hope.\n8. Sadness: This creates unhappiness and a tendency toward maudlin introspection. This emotion penalizes surprise rolls by −1 and adds +1 to initiative rolls. It counters (and is countered by) happiness.\n\nAll creatures in the area at the instant the spell is cast are affected unless successful saving throws vs. spell are made, adjusted for Wisdom. The spell lasts as long as the wizard continues to concentrate on projecting the chosen emotion. Those who fail the saving throw against fear must roll a new saving throw if they return to the affected area.\n\nNotes: Common spell (PHB)."
+        }
+      ],
+      "book": "Wizard’s Spell Compendium, Volume Two",
+      "edition": "2e",
+      "printing": "1997"
+    },
+    "published-spell:adnd2-spells-wizards-compendium-2:wizard-2-empathiccontrol": {
+      "sections": [
+        {
+          "page": 307,
+          "title": "Empathic Control",
+          "text": "(Enchantment/Charm)\n(Mentalism)\n\nLevel: 2\nRange: 60 yds.\nComponents: V, S\nCasting Time: 2\nDuration: Special\nArea of Effect: 1 creature\nSaving Throw: Neg."
+        },
+        {
+          "page": 307,
+          "text": "A more powerful version of the empathic seizure spell, empathic control allows the wizard to seize the mind and control the body of a single creature within the spell's range. Creatures of more than 6 Hit Dice or levels, undead, nonintelligent or mindless creatures, and creatures warded by protection from evil are immune to empathic control. The subject is entitled to a saving throw vs. spell to resist the wizard's control.\n\nThe creature remains aware while under the wizard's command. It cannot be forced to act against its nature or perform obviously self-destructive acts. For example, an orc could be compelled to flee or surrender, but it could not be ordered to let an enemy cut its throat or to fall on its sword. If such an order is given, the victim immediately gains a new saving throw with a +4 bonus to break free of the wizard's influence. The caster suffers damage equal to 25% of the damage taken by the controlled creature while under his influence, due to empathic shock (round fractions down).\n\nThe spell ends when the caster loses sight of the controlled creature for any reason, ceases to concentrate on maintaining his control, or takes damage other than empathic shock. Note that the caster can send the controlled creature beyond the initial casting range, as long as it remains in sight.\n\nNotes: Common for mentalists; uncommon for necromancers or enchanters; otherwise rare. (Updated from POLYHEDRON Newszine.)"
+        }
+      ],
+      "book": "Wizard’s Spell Compendium, Volume Two",
+      "edition": "2e",
+      "printing": "1997"
+    },
+    "published-spell:adnd2-spells-wizards-compendium-2:wizard-3-empathiclink": {
+      "sections": [
+        {
+          "page": 307,
+          "title": "Empathic Link",
+          "text": "(Enchantment/Charm)\n(Mentalism)\n\nLevel: 3\nRange: 10 yds./level\nComponents: V, S\nCasting Time: 3\nDuration: 5 rds./level\nArea of Effect: 1 creature\nSaving Throw: Special"
+        },
+        {
+          "page": 307,
+          "text": "This spell allows the caster to make empathic contact with a creature and use its sensory abilities by concentrating on them. The caster can use this spell to see through another's eyes, hear through his ears, and so on. No saving throw is allowed for creatures of animal intelligence, but unwilling creatures of semi-intelligence or greater receive a saving throw vs. spell. Nonintelligent and unratable creatures are immune, as are creatures warded by protection from evil (or its reverse, protection from good). Elves and other creatures with immunity to charm spells are affected by this spell normally.\n\nOnce per round, the caster can try, if desired, to control the actions of a linked subject by concentrating upon the link to the exclusion of all other activities. The subject receives a saving throw vs. spell to fight off the caster's influence. Failure means that the caster can command the subject to perform a specific, short action. If the subject succeeds, the empathic link remains in effect, but the desired action is not carried out. A third failure to force control in this way breaks the entire spell.\n\nA caster who establishes control can direct the subject within certain limits. The subject cannot be ordered to act against its nature or to engage in self-destruction; any such orders are ignored, and the creature immediately gains a new saving throw to break the entire spell with a +4 bonus.\n\nThe link lasts as five rounds per level of the caster, although the caster can end it earlier if desired. Once established, the link has unlimited range. The caster cannot cast spells or attack while the link exists.\n\nThe empathic link is somewhat dangerous, as the wizard takes 25% of any damage suffered by the subject creature due to empathic shock (round down). A caster who is using the subject's sensory"
+        },
+        {
+          "page": 308,
+          "text": "abilities can be affected by special visual, auditory, or olfactory attacks against the subject, such as a basilisk's gaze, a banshee's wail, or ghast stench.\n\nNotes: Common for mentalists; uncommon for enchanters and necromancers; otherwise very rare. (Updated from POLYHEDRON Newszine.)"
+        }
+      ],
+      "book": "Wizard’s Spell Compendium, Volume Two",
+      "edition": "2e",
+      "printing": "1997"
+    },
+    "published-spell:adnd2-spells-wizards-compendium-2:wizard-1-empathicseizure": {
+      "sections": [
+        {
+          "page": 308,
+          "title": "Empathic Seizure",
+          "text": "(Enchantment/Charm)\n(Mentalism)\n\nLevel: 1\nRange: 30 yds.\nComponents: V, S\nCasting Time: 1\nDuration: Special\nArea of Effect: 1 creature\nSaving Throw: Neg."
+        },
+        {
+          "page": 308,
+          "text": "This spell enables the caster to seize the mind of a single creature and hold its body rigid. Creatures of more than 6 Hit Dice or levels, mindless or sightless creatures, and those under the influence of a protection from evil spell (or its reverse) are immune to the effects of the spell. Elves and other creatures with immunity to charm spells are affected by this spell normally.\n\nTo establish the effect, the caster must meet the victim's gaze. A victim who fails a saving throw vs. spell is held immobile until the caster takes damage (other than empathic shock) or ceases to concentrate on maintaining the spell. If the immobilized creature is injured while in the caster's power, the caster suffers empathic shock damage equal to 25% of the damage inflicted upon the subject (round fractions down), and must make a successful saving throw vs. death magic to maintain the seizure.\n\nNotes: Common for mentalists; uncommon for enchanters and necromancers; otherwise rare. (Updated from POLYHEDRON Newszine.)"
+        }
+      ],
+      "book": "Wizard’s Spell Compendium, Volume Two",
+      "edition": "2e",
+      "printing": "1997"
+    },
+    "published-spell:adnd2-spells-wizards-compendium-2:wizard-4-empathicwoundtransfer": {
+      "sections": [
+        {
+          "page": 308,
+          "title": "Empathic Wound Transfer",
+          "text": "(Necromancy)\n\nLevel: 4\nRange: Touch\nComponents: V, S, M\nCasting Time: 1 rd.\nDuration: Instantaneous\nArea of Effect: Creature touched\nSaving Throw: None"
+        },
+        {
+          "page": 308,
+          "text": "By casting this spell, a necromancer transfers some of the wounds of another creature to himself, thereby partially curing the recipient. Up to 2 hit points per level of the caster can be transferred; an 8th-level necromancer could cure an ally of 16 points of damage (but takes 16 points of damage himself).\n\nThis spell cannot restore amputated limbs, drained life levels, or lost life. It cannot undo any continuously acting poison or disease. The spell only temporarily reverses such harm, which will then continue to affect the victim.\n\nThe caster cannot drain his or her own life. Normally, a wizard can transfer only his current hit points. However, if the DM uses the “hovering on death's door” rules, then a caster might voluntarily drain himself to the brink of death (−9 hit points). The caster immediately loses consciousness in this case (as noted in the DMG), but his condition does not deteriorate unless he is further wounded by another agent. At the DM's discretion, this spell enables the caster to immediately restore an incapacitated and dying victim.\n\nHit points lost by the wizard can be regained by normal healing or magic.\n\nAfter the transfer is complete, the wizard"
+        },
+        {
+          "page": 309,
+          "text": "temporarily loses 4 points of Constitution to extreme exhaustion; each point is recovered by one hour of complete rest. If the caster's Constitution drops below 3, unconsciousness results, and full Constitution is not regained for 24 hours.\n\nThe material components are hair and blood from both the recipient and the caster, two newt eyes, and two wolf teeth (each from a different animal). These components are consumed in the casting.\n\nNotes: Restricted to necromancers; rare."
+        }
+      ],
+      "book": "Wizard’s Spell Compendium, Volume Two",
+      "edition": "2e",
+      "printing": "1997"
+    },
+    "published-spell:adnd2-spells-wizards-compendium-2:wizard-8-endlessslumber": {
+      "sections": [
+        {
+          "page": 314,
+          "title": "Endless Slumber",
+          "text": "(Enchantment/Charm)\n(Alchemy)\nLevel: 8\nRange: Touch or special\nComponents: V, S,M\nCasting Time: 8\nDuration: Permanent\nArea of Effect: 1 creature or object\nSaving Throw: None\nThis powerful enchantment places its subject\ncreature in a permanent, unbreakable sleep. While\nsleeping, the creature remains in a state of suspended animation, requiring no air, food, or water.\nSubjects of this spell do not age, but they always\ndream. Even creatures normally resistant or\nimmune to sleep effects are affected by this spell.\nThe endless slumber spell must be cast either\ndirectly on the creature by touch, or else be cast\non an object that delivers the spell to its target. If\ncast on an unwilling, mobile subject, the caster\nmust make a successful attack roll. Failure means\nthe spell is lost.\nIf the spell is cast on an object, the subject\nmust eat the object (such as a fruit), be wounded\nby it (a dagger or arrow), or wear it (as a medallion or ring). Each method of delivering the\nspell has its own limitations. If cast on food, the\nspell dissipates if the object is not eaten within\none day of the enchantment. If cast on a weapon,\nthe enchantment fails if the first attack fails. If\ncast on a decorative object, the enchantment is\nbroken when the token is removed from the\nsleeper.\nDispel magic and limited wish spells do not\naffect this enchantment, but a full wish spell can\ncancel it. Otherwise, the only means of waking\nthe subject of an endless slumber spell is a single\nstrict condition chosen by the caster upon completing the spell. The most famous conditions\ninclude the sleeper’s return to the place of his\nbirth, a solar eclipse, the death of an immortal\ndragon, the kiss of a prince or princess, or even\nthe fall ofa great empire.\nThe material components of this spell are one\nentire, perfect, blue lotus flower and a pure chunk\nof amber.\nNotes: Uncommon for enchanters and Dream\nmages; otherwise rare. (Updated from DRAGON\nMagazine.)"
+        }
+      ],
+      "book": "Wizard’s Spell Compendium, Volume Two",
+      "edition": "2e",
+      "printing": "1997"
+    },
+    "published-spell:adnd2-spells-wizards-compendium-2:wizard-2-esp": {
+      "sections": [
+        {
+          "page": 324,
+          "title": "ESP",
+          "text": "(Divination)\n(Mentalism)\n\nLevel: 2\nRange: 0\nComponents: V, S, M\nCasting Time: 2\nDuration: 1 rd./level\nArea of Effect: 5 yds./level (90 yds. maximum)\nSaving Throw: None\n\nWhen an ESP spell is used, the caster is able to detect the surface thoughts of any creatures in range—except for those of undead and creatures without minds (as we know them). The ESP is stopped by 2 feet of rock, 2 inches of any metal other than lead, or a thin sheet of lead foil.\n\nThe wizard employing the spell is able to probe the surface thoughts of one creature per round, getting simple instinctual thoughts from lower order creatures. Probes can continue on the same creature from round to round or can move on to other creatures. The caster can use the spell to help determine if a creature lurks behind a door, for example, but the ESP does not always reveal what sort of creature it is. If used as part of a program of interrogation, an intelligent and wary subject receives an initial saving throw. Wisdom modifiers always apply, with a possible additional bonus up to +4 at the DM’s option. If successful, the creature successfully resists and the spell reveals no additional information. If the saving throw is failed, the caster can learn additional information, according to the DM’s ruling. The creature’s Wisdom adjustment applies, as may additional bonuses up to +4, based on the sensitivity of the information sought.\n\nThe material component of this spell is a copper piece.\n\nNotes: Common spell (PHB)."
+        }
+      ],
+      "book": "Wizard’s Spell Compendium, Volume Two",
+      "edition": "2e",
+      "printing": "1997"
+    },
+    "published-spell:adnd2-spells-wizards-compendium-2:wizard-3-erdluhide": {
+      "sections": [
+        {
+          "page": 324,
+          "title": "Erdlu Hide",
+          "text": "(Alteration)\n\nLevel: 3\nRange: Touch\nComponents: V, S, M\nCasting Time: 1 rd.\nDuration: Special\nArea of Effect: 1 creature\nSaving Throw: None\n\nThe wizards of elf nomad tribes of Athas developed this spell to provide an unarmored wizard with effective armor when he needs it the most. This spell causes the recipient’s skin to become as tough as the scaly hide of an erdlu, giving the equivalent of scale mail (AC 6). This armor adds no weight or encumbrance to the wearer, lasting until successfully dispelled or until the wearer sustains cumulative damage greater than 8 hit points, plus 1 hit point per level of the caster. A protected wizard can still cast spells. The erdlu hide spell is cumulative with Dexterity and shield bonuses, but not with any other protective spell, such as giant fur or armor.\n\nThe material components for this spell are a pair of scales from an erdlu.\n\nNotes: Uncommon in a DARK SUN setting; virtually unknown elsewhere."
+        }
+      ],
+      "book": "Wizard’s Spell Compendium, Volume Two",
+      "edition": "2e",
+      "printing": "1997"
+    },
+    "published-spell:adnd2-spells-wizards-compendium-2:wizard-3-eriksquills": {
+      "sections": [
+        {
+          "page": 324,
+          "title": "Erik’s Quills",
+          "text": "(Evocation)\n\nLevel: 3\nRange: 5 yds./level\nComponents: V, S, M\nCasting Time: 3\nDuration: 1 to 3 rds.\nArea of Effect: 1 or 2 creatures within 20 ft.\nSaving Throw: Special\n\nThis enchantment allows the caster to cause a number of magical quills (resembling porcupine quills) to fly from his hands and unerringly strike a chosen target. The quills reach their target even in a melee, and they seek chinks in armor and gaps in clothing when they strike.\n\nA wizard can conjure 2d4 quills, plus 1 quill for every two levels above 5th; thus a 7th-level caster can create 2d4+1 quills. The quills can be directed at no more than two opponents, who must be within 20 feet of each other.\n\nEach quill inflicts 1 point of damage on the initial round. In the second round, a saving throw vs. spell is allowed. Success ends the damage; failure means damage equal to that of the first round is taken.\n\nIn the third round, another saving throw vs. spell is required. Success ends the damage; failure means another round of identical damage is taken. At the end of the third round, all of the quills vanish.\n\nThe enchantment is especially effective against spellcasters, who cannot cast spells while suffering damage from quills. A shield spell requires the caster to make one attack roll for the burst of quills aimed at the protected individual. A miss means the shield spell stopped all of the quills aimed at that individual.\n\nThe material component is a porcupine quill.\n\nNotes: Uncommon or rare spell in Cerilia, the BIRTHRIGHT setting; virtually unknown elsewhere."
+        }
+      ],
+      "book": "Wizard’s Spell Compendium, Volume Two",
+      "edition": "2e",
+      "printing": "1997"
+    }
+  }
+}
