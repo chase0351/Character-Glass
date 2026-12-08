@@ -200,6 +200,58 @@
       "book": "Wizard’s Spell Compendium, Volume One",
       "edition": "2e",
       "printing": "1996"
+    },
+    "published-spell:adnd2-spells-wizards-compendium-1:wizard-3-animatezombies": {
+      "sections": [
+        {
+          "page": 51,
+          "title": "Animate Zombies",
+          "text": "(Necromancy)\nLevel: 3\nRange: 10 yds. + 5 yds./2 levels\nComponents: V, S, M\nCasting Time: 3\nDuration: Instantaneous\nArea of Effect: 1 zombie/2 levels, 10 ft./level\nSaving Throw: None\n\nThis variation of the animate dead spell produces one properly prepared zombie for each experience level of the necromancer. Only the bodies of humans, demihumans, and humanoids of 1 Hit Die or less can be animated by this spell. The experience levels of the slain are ignored—the newly animated zombies are treated exactly as the zombies described in the MONSTROUS MANUAL Tome. They obey the verbal commands of the necromancer, and remain animated until destroyed in combat or turned by a priest. The magic cannot be dispelled.\n\nPreparation: The necromancer must immerse the corpses in a bath of special salts for at least one full turn. The bath costs at least 200 gp to prepare, and can accommodate up to ten man-sized corpses, one at a time, before it is exhausted. The necromancer can create a bath large enough to soak two corpses at once for 400 gp, three for 600 gp, and so on. Once the corpses have been properly treated, the necromancer can animate them at any time within the next 24 hours.\n\nThe material component for this spell is a drop of blood and a pinch of bone powder or a shard of bone.\n\nNotes: Restricted to necromancers; common. (Updated from DRAGON Magazine.)"
+        }
+      ],
+      "book": "Wizard’s Spell Compendium, Volume One",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-wizards-compendium-1:wizard-5-articussdevolutionarywarrior": {
+      "sections": [
+        {
+          "page": 57,
+          "title": "Articus’s Devolutionary Warrior",
+          "text": "(Chronomancy)\nLevel: 5\nRange: 20 yds.\nComponents: V, S, M\nCasting Time: 5\nDuration: 5 rds. + 1 rd./level\nArea of Effect: 1 human, demihuman, or humanoid\nSaving Throw: Neg.\n\nWhen this spell is cast, the evolutionary clock of the affected being is reversed—its fighting ability increases at the cost of its mind. The recipient gains 1d6 in Strength, Dexterity, and Constitution (maximums of 19), while losing 3d6 in Intelligence, Wisdom, and Charisma (minimums of 1). Nails and teeth become sharper and usable as weapons. There is a marked increase in body hair, and body changes might be noticed (longer arms, hunched posture). At any Intelligence below 5, the creature shuns weapons for a claw/claw/bite attack (1d2/1d2/1d4; if a creature already has these attacks, add +1/+1/+2 damage). A saving throw vs. spell is granted if the subject is unwilling. When the spell ends, the subject must make a system shock check or remain in the devolved state (this condition is reversible with a limited wish or equivalent).\n\nFor an unknown reason, Articus’s devolutionary warrior does not work on elves. Most chronomancers believe elves were created whole without evolution, rather than with an innate resistance. Half-elves gain 1d3 in Strength, Dexterity, and Constitution and lose only 2d6 in Wisdom, Intelligence, and Charisma.\n\nThe material component for this spell is the tooth of a gorilla or carnivorous ape.\n\nNotes: Restricted to chronomancers; common."
+        }
+      ],
+      "book": "Wizard’s Spell Compendium, Volume One",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-wizards-compendium-1:wizard-1-barrieroldempire": {
+      "sections": [
+        {
+          "page": 73,
+          "title": "Barrier — Old Empire",
+          "text": "(Abjuration)\n(Force)\nLevel: 1\nRange: 0\nComponents: V, S, M\nCasting Time: 1\nDuration: 2 rds./level\nArea of Effect: 10-ft. radius, 10-ft. high\nSaving Throw: None\n\nThis spell enables the caster to create a transparent magical barrier that protects him from damage. This barrier is a solid magical wall that circles the wizard in a 10-foot radius to a height of 10 feet."
+        },
+        {
+          "page": 74,
+          "text": "This wall can withstand 5 points of damage per level of the caster, to a maximum of 25 points, before it shatters. The wizard cannot cast spells that cause hit points of damage through the barrier, nor can he physically attack through the barrier.\n\nThe barrier has an Armor Class of 5, and automatically suffers full damage from spells. If a damage-causing spell knocks down the barrier, the wizard within is entitled to any saving throw vs. spell to reduce the remaining damage that the incoming spell allows. The barrier is mobile with the caster (but awkward in confined spaces).\n\nThe material component for this spell is a piece of jade or amethyst worth 50 gp or more; this is consumed in the casting.\n\nNotes: Common in Empire; otherwise very rare. As a FORGOTTEN REALMS Old Empire spell, initial exposure requires a mentor or a read Southern magic spell."
+        }
+      ],
+      "book": "Wizard’s Spell Compendium, Volume One",
+      "edition": "2e",
+      "printing": "1996"
+    },
+    "published-spell:adnd2-spells-wizards-compendium-1:wizard-4-bloodlightning": {
+      "sections": [
+        {
+          "page": 98,
+          "title": "Blood Lightning",
+          "text": "(Alteration, Evocation, Necromancy)\nLevel: 4\nRange: Touch\nComponents: V, S, M\nCasting Time: 4\nDuration: Until triggered\nArea of Effect: Creature touched\nSaving Throw: Special\n\nThis spell can be cast on the caster or on any creature touched. The blood lightning spell doesn’t take effect until the creature next bleeds, and is virtually undetectable until activated. The only way to prevent the blood lightning from taking effect once cast is by the casting of a remove curse on the recipient.\n\nWithin a turn after the creature first bleeds, it can by silent act of will lash out, releasing the blood lightning. If it does not, the magic heals the creature of 1d4+1 points of damage and dissipates. (If the creature is a spellcaster, releasing the blood lightning does not count as casting a memorized spell; it can be released in addition to normal casting in the round.)\n\nThe spell manifests as a web of leaping and crackling blood-red lightning, raging out from any wounds the creature has, to cause all beings within 40 feet 6d6 points of damage, save vs. spell for half damage. A being unleashing blood lightning is never harmed by it and, furthermore, can prevent a being within range of the lightning from taking damage if able to directly touch the being as the lightning is released.\n\nIf not activated, the magic dissipates after 24 hours. Multiple castings of this spell on an individual are not cumulative.\n\nNotes: Restricted to the Seven Sisters, their apprentices, and select Harpers; uncommon."
+        }
+      ],
+      "book": "Wizard’s Spell Compendium, Volume One",
+      "edition": "2e",
+      "printing": "1996"
     }
   }
 }

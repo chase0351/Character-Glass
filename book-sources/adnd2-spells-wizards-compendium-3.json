@@ -612,6 +612,18 @@
       "book": "Wizard’s Spell Compendium, Volume Three",
       "edition": "2e",
       "printing": "February 1998, first printing"
+    },
+    "published-spell:adnd2-spells-wizards-compendium-3:wizard-7-neutralizegas": {
+      "sections": [
+        {
+          "page": 617,
+          "title": "Neutralize Gas",
+          "text": "(Abjuration)\n(Air, Alchemy)\nLevel: 7\nRange: 60 yds.\nComponents: V, S, M\nCasting Time: 1\nDuration: Instantaneous\nArea of Effect: One 10-ft. cube/level\nSaving Throw: None\n\nBy using this spell, the wizard renders inert and makes breathable any harmful vapors, gases, clouds, or fogs in the area of effect. This includes stinking cloud, cloudkill, solid fog, death fog, incendiary cloud, acid storm, gaseous breath weapons, spore or mold clouds, and similar spells and effects.\n\nHarmful gas or vapor is transformed into a common, harmless fog cloud of the same dimensions as the original effect, and then dissipates 1d3 rounds later. Creatures injured before the neutralize gas spell is cast continue to suffer any effects from their previous exposure—the spell does not heal or counter existing damage, so a creature currently choking and gagging from a stinking cloud receives no relief from this dweomer.\n\nIf cast in the same round of the effect’s appearance, neutralize gas can counter gaseous breath weapons, spores, and molds by allowing any creatures affected a +4 bonus to their saving throws and reducing any damage to one-half normal (save for one-quarter). Air-based or gaseous creatures are not affected by this spell; neutralize gas only clears the air of any harmful inhalants.\n\nThe material component is a bit of charcoal and some bark from a treant.\n\nNotes: Uncommon spell (PO:SM)."
+        }
+      ],
+      "book": "Wizard’s Spell Compendium, Volume Three",
+      "edition": "2e",
+      "printing": "February 1998, first printing"
     }
   }
 }

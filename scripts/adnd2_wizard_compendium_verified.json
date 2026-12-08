@@ -247,6 +247,70 @@
           "text": "(Divination)\nLevel: 7\nRange: 0\nComponents: S\nCasting Time: 1\nDuration: 1 rd.\nArea of Effect: 60-ft. radius\nSaving Throw: None\nThis powerful spell allows the caster to correctly know what attacks and other actions all\nbeings within 60 feet at the time of casting will\nattempt on the following round, so the caster can\nact accordingly. For each weapon attack to occur,\nthe information gained is the type of weapon to\nbe used, whether the weapon is magical (but not\nwhat magical power will be used), and the\nattacker’s intended target.\nIf the attack is to be a spell, the intended target\nor area of effect of the spell is revealed, but not\nthe type of spell. For activities involving items,\nthe precise item to be used is learned. Often this\nreveals the presence of hidden items to the caster.\nUndead beings and creatures from other planes\ncannot be “read” by this spell. Note that the spell\nreveals the presence (but not location) of invisible\nor disguised beings by communicating their\nintended activities to the caster.\nNotes: Restricted to the Seven Sisters, their\napprentices, selected Harpers, and diviners; rare."
         }
       ]
+    },
+    {
+      "name": "Animate Zombies",
+      "key": "wizard-3-animatezombies",
+      "type": "Wizard",
+      "page": 51,
+      "endPage": 51,
+      "level": 3,
+      "sections": [
+        {
+          "page": 51,
+          "title": "Animate Zombies",
+          "text": "(Necromancy)\nLevel: 3\nRange: 10 yds. + 5 yds./2 levels\nComponents: V, S, M\nCasting Time: 3\nDuration: Instantaneous\nArea of Effect: 1 zombie/2 levels, 10 ft./level\nSaving Throw: None\n\nThis variation of the animate dead spell produces one properly prepared zombie for each experience level of the necromancer. Only the bodies of humans, demihumans, and humanoids of 1 Hit Die or less can be animated by this spell. The experience levels of the slain are ignored—the newly animated zombies are treated exactly as the zombies described in the MONSTROUS MANUAL Tome. They obey the verbal commands of the necromancer, and remain animated until destroyed in combat or turned by a priest. The magic cannot be dispelled.\n\nPreparation: The necromancer must immerse the corpses in a bath of special salts for at least one full turn. The bath costs at least 200 gp to prepare, and can accommodate up to ten man-sized corpses, one at a time, before it is exhausted. The necromancer can create a bath large enough to soak two corpses at once for 400 gp, three for 600 gp, and so on. Once the corpses have been properly treated, the necromancer can animate them at any time within the next 24 hours.\n\nThe material component for this spell is a drop of blood and a pinch of bone powder or a shard of bone.\n\nNotes: Restricted to necromancers; common. (Updated from DRAGON Magazine.)"
+        }
+      ]
+    },
+    {
+      "name": "Articus’s Devolutionary Warrior",
+      "key": "wizard-5-articussdevolutionarywarrior",
+      "type": "Wizard",
+      "page": 57,
+      "endPage": 57,
+      "level": 5,
+      "sections": [
+        {
+          "page": 57,
+          "title": "Articus’s Devolutionary Warrior",
+          "text": "(Chronomancy)\nLevel: 5\nRange: 20 yds.\nComponents: V, S, M\nCasting Time: 5\nDuration: 5 rds. + 1 rd./level\nArea of Effect: 1 human, demihuman, or humanoid\nSaving Throw: Neg.\n\nWhen this spell is cast, the evolutionary clock of the affected being is reversed—its fighting ability increases at the cost of its mind. The recipient gains 1d6 in Strength, Dexterity, and Constitution (maximums of 19), while losing 3d6 in Intelligence, Wisdom, and Charisma (minimums of 1). Nails and teeth become sharper and usable as weapons. There is a marked increase in body hair, and body changes might be noticed (longer arms, hunched posture). At any Intelligence below 5, the creature shuns weapons for a claw/claw/bite attack (1d2/1d2/1d4; if a creature already has these attacks, add +1/+1/+2 damage). A saving throw vs. spell is granted if the subject is unwilling. When the spell ends, the subject must make a system shock check or remain in the devolved state (this condition is reversible with a limited wish or equivalent).\n\nFor an unknown reason, Articus’s devolutionary warrior does not work on elves. Most chronomancers believe elves were created whole without evolution, rather than with an innate resistance. Half-elves gain 1d3 in Strength, Dexterity, and Constitution and lose only 2d6 in Wisdom, Intelligence, and Charisma.\n\nThe material component for this spell is the tooth of a gorilla or carnivorous ape.\n\nNotes: Restricted to chronomancers; common."
+        }
+      ]
+    },
+    {
+      "name": "Barrier — Old Empire",
+      "key": "wizard-1-barrieroldempire",
+      "type": "Wizard",
+      "page": 73,
+      "endPage": 74,
+      "level": 1,
+      "sections": [
+        {
+          "page": 73,
+          "title": "Barrier — Old Empire",
+          "text": "(Abjuration)\n(Force)\nLevel: 1\nRange: 0\nComponents: V, S, M\nCasting Time: 1\nDuration: 2 rds./level\nArea of Effect: 10-ft. radius, 10-ft. high\nSaving Throw: None\n\nThis spell enables the caster to create a transparent magical barrier that protects him from damage. This barrier is a solid magical wall that circles the wizard in a 10-foot radius to a height of 10 feet."
+        },
+        {
+          "page": 74,
+          "text": "This wall can withstand 5 points of damage per level of the caster, to a maximum of 25 points, before it shatters. The wizard cannot cast spells that cause hit points of damage through the barrier, nor can he physically attack through the barrier.\n\nThe barrier has an Armor Class of 5, and automatically suffers full damage from spells. If a damage-causing spell knocks down the barrier, the wizard within is entitled to any saving throw vs. spell to reduce the remaining damage that the incoming spell allows. The barrier is mobile with the caster (but awkward in confined spaces).\n\nThe material component for this spell is a piece of jade or amethyst worth 50 gp or more; this is consumed in the casting.\n\nNotes: Common in Empire; otherwise very rare. As a FORGOTTEN REALMS Old Empire spell, initial exposure requires a mentor or a read Southern magic spell."
+        }
+      ]
+    },
+    {
+      "name": "Blood Lightning",
+      "key": "wizard-4-bloodlightning",
+      "type": "Wizard",
+      "page": 98,
+      "endPage": 98,
+      "level": 4,
+      "sections": [
+        {
+          "page": 98,
+          "title": "Blood Lightning",
+          "text": "(Alteration, Evocation, Necromancy)\nLevel: 4\nRange: Touch\nComponents: V, S, M\nCasting Time: 4\nDuration: Until triggered\nArea of Effect: Creature touched\nSaving Throw: Special\n\nThis spell can be cast on the caster or on any creature touched. The blood lightning spell doesn’t take effect until the creature next bleeds, and is virtually undetectable until activated. The only way to prevent the blood lightning from taking effect once cast is by the casting of a remove curse on the recipient.\n\nWithin a turn after the creature first bleeds, it can by silent act of will lash out, releasing the blood lightning. If it does not, the magic heals the creature of 1d4+1 points of damage and dissipates. (If the creature is a spellcaster, releasing the blood lightning does not count as casting a memorized spell; it can be released in addition to normal casting in the round.)\n\nThe spell manifests as a web of leaping and crackling blood-red lightning, raging out from any wounds the creature has, to cause all beings within 40 feet 6d6 points of damage, save vs. spell for half damage. A being unleashing blood lightning is never harmed by it and, furthermore, can prevent a being within range of the lightning from taking damage if able to directly touch the being as the lightning is released.\n\nIf not activated, the magic dissipates after 24 hours. Multiple castings of this spell on an individual are not cumulative.\n\nNotes: Restricted to the Seven Sisters, their apprentices, and select Harpers; uncommon."
+        }
+      ]
     }
   ],
   "2": [
@@ -620,6 +684,70 @@
           "text": "(Evocation)\n\nLevel: 3\nRange: 5 yds./level\nComponents: V, S, M\nCasting Time: 3\nDuration: 1 to 3 rds.\nArea of Effect: 1 or 2 creatures within 20 ft.\nSaving Throw: Special\n\nThis enchantment allows the caster to cause a number of magical quills (resembling porcupine quills) to fly from his hands and unerringly strike a chosen target. The quills reach their target even in a melee, and they seek chinks in armor and gaps in clothing when they strike.\n\nA wizard can conjure 2d4 quills, plus 1 quill for every two levels above 5th; thus a 7th-level caster can create 2d4+1 quills. The quills can be directed at no more than two opponents, who must be within 20 feet of each other.\n\nEach quill inflicts 1 point of damage on the initial round. In the second round, a saving throw vs. spell is allowed. Success ends the damage; failure means damage equal to that of the first round is taken.\n\nIn the third round, another saving throw vs. spell is required. Success ends the damage; failure means another round of identical damage is taken. At the end of the third round, all of the quills vanish.\n\nThe enchantment is especially effective against spellcasters, who cannot cast spells while suffering damage from quills. A shield spell requires the caster to make one attack roll for the burst of quills aimed at the protected individual. A miss means the shield spell stopped all of the quills aimed at that individual.\n\nThe material component is a porcupine quill.\n\nNotes: Uncommon or rare spell in Cerilia, the BIRTHRIGHT setting; virtually unknown elsewhere."
         }
       ]
+    },
+    {
+      "name": "Elminster’s Effulgent Epuration",
+      "key": "wizard-9-elminsterseffulgentepuration",
+      "type": "Wizard",
+      "level": 9,
+      "page": 303,
+      "sections": [
+        {
+          "page": 303,
+          "title": "Elminster’s Effulgent Epuration",
+          "text": "(Abjuration)\n\nLevel: 9\nRange: 10 ft./level\nComponents: V, S\nCasting Time: 1\nDuration: 1 turn/level\nArea of Effect: Special\nSaving Throw: None"
+        },
+        {
+          "page": 303,
+          "text": "This powerful spell calls into being a number of floating, silver spheres, up to as many spheres as the caster has levels. Each of these spheres has the ability to absorb a single spell, spell-like ability, or magical effect of any offensive type. After absorbing the spell the sphere fades out, taking the spell energy with it.\n\nOffensive spells can be generally considered those that inflict damage on the target or place the target under a baneful or harmful influence. Passive spells (such as walls) can sometimes be used in situations with harmful intent. Intent and situation are as important as spell effect for determining whether a spell is offensive or not for purposes of the epuration working. Various walls, spheres, some of Bigby's spells, and most abjurations will not affect the epuration spell. Those spells that have area effects in which a silver sphere exists (such as a fireball) will simply not function—the magical energy will be sucked into the sphere before the damage is inflicted.\n\nSpells that are already in effect when the silver spheres enter them are not affected by this spell, but they are automatically negated if cast within 10 feet of a silver sphere. Items with charges of offensive spells (such as wands) can be negated if the the sphere is placed on or in front of the wand. Otherwise, the spheres do not affect magical items or weapons, or potentially lethal items that are not activated, such as symbols.\n\nThe caster can direct the spheres to drift at a maximum movement rate of 60 feet per round, up to the limit of the spell range. The spheres created from a single epuration must move as a group, the caster cannot move them individually or split them up. The wizard creating them can cast other spells, but cannot move the spheres in the same round.\n\nThe caster can move and fight and move the spheres at the same time. If the caster leaves the area without the spheres, they remain until they absorb an offensive spell. Similarly, if the caster is slain, the silver spheres remain in the area, not moving, but not inflicting any damage.\n\nThe silvery spheres of epuration cannot be physically moved or attacked. They have no solid physical presence and can pass through magical"
+        },
+        {
+          "page": 304,
+          "text": "and physical barriers alike without harm.\n\nNeither the caster nor anyone else can harness the spell energy dissipated by the spheres. Even the spell-like abilities of powers and creatures from other planes can be affected by the silvery spheres of an epuration, though the beings themselves may not be.\n\nNotes: Very rare spell; known to Elminster."
+        }
+      ],
+      "endPage": 304
+    },
+    {
+      "name": "Elminster’s Evasion",
+      "key": "wizard-9-elminstersevasion",
+      "type": "Wizard",
+      "level": 9,
+      "page": 304,
+      "sections": [
+        {
+          "page": 304,
+          "title": "Elminster’s Evasion",
+          "text": "(Evocation)\n\nLevel: 9\nRange: 0\nComponents: V, S, M\nCasting Time: 1 turn + total casting times\nDuration: Instantaneous\nArea of Effect: The caster\nSaving Throw: None"
+        },
+        {
+          "page": 304,
+          "text": "A customized version of the contingency spell slanted toward the preservation of the caster, this spell will cause, under certain specific conditions, the caster's body, mind, and spirit to travel to another location. The transfer is automatic and transfers only the body and those items physically attached to it, but leaving behind any attached items weighing more than 50 lbs. individually. The spell brings together body, spirit, and mind, even if in different locations. When casting this spell, the wizard must detail six specific conditions that the evasion will function under. When any of these situations occurs, the caster's form is whisked away to the location. This location can be on the same plane or on any other known plane of existence or demiplane that the wizard has visited. Also when casting the spell, the wizard indicates two other spells (cast immediately after the evasion by the wizard) that will be cast once the wizard arrives at the location.\n\nThe material components of this spell are a pint of the caster's blood and a gem worth at least 5,000 gp. Both are consumed in the casting of the spell. The wizard also immediately loses 1–4 hit points, which remain lost until the evasion spell is triggered, at which point they are immediately recovered.\n\nThis spell was developed by Elminster of Shadowdale, with the intention of taking his form to a dimensional location he calls “Safehold” for cures and resurrection (if needed). As an example, the six clauses he says he uses are:\n\n1. Upon his own death;\n2. Upon loss of his mental faculties;\n3. Upon loss of his physical faculties;\n4. Upon destruction of both upper limbs;\n5. Upon destruction of total body volume;\n6. Upon his utterance of the word “Thaele.”\n\nSupposedly Safehold contains enough contingencies, spells, and magical items to effect a safe rescue of the sage of Shadowdale, should it be necessary.\n\nNotes: Rare or very rare spell from the FORGOTTEN REALMS setting."
+        }
+      ]
+    },
+    {
+      "name": "Elminster’s Multiple Mouths",
+      "key": "wizard-3-elminstersmultiplemouths",
+      "type": "Wizard",
+      "level": 3,
+      "page": 304,
+      "sections": [
+        {
+          "page": 304,
+          "title": "Elminster’s Multiple Mouths",
+          "text": "(Evocation)\n\nLevel: 3\nRange: Special\nComponents: V, S\nCasting Time: 1 rd.\nDuration: 1 rd./level\nArea of Effect: Special\nSaving Throw: None"
+        },
+        {
+          "page": 304,
+          "text": "This spell creates one magic mouth per level of the caster. These are akin to those created by the 2nd-level wizard spell of the same name. The mouths can appear on specific items or float in midair just above the head of a chosen recipient. A recipient must be personally known to the caster or met and clearly seen at least once; however, the being's current location need not be known. The multiple mouths even can be made to appear in a chorus in the same locale, usually in a ring around a specific point.\n\nThe mouths can speak any message uttered by the caster during casting, duplicating tone of voice, hesitations, volume, and the like, and can pass on magical words of activation and instructions. An actual spell incantation uttered by a multiple mouth would not function, nor can its utterances trigger magical items. Someone who heard the mouth and repeated its words could activate a magical item, however.\n\nThis spell has often been used to spread a warning—of an attack or fire, for example—in multiple locations throughout a castle or to share information between widely scattered beings (such as all of the Seven Sisters at once). The multiple mouths can appear anywhere on the same plane of existence, regardless of magical barriers or distance.\n\nA caster of this spell who possesses 10 or more experience levels can, by increasing the casting time of the spell by one round per message, cause the multiple mouths to each speak different messages. In doing so, the caster can also vary their speaking times so that those mouths that appear in the same place can be made to speak one after another in a particular sequence. A caster of this spell who is 10th level or greater can alternatively elect to create"
+        },
+        {
+          "page": 305,
+          "text": "only a single mouth, but have it repeat the same message once per round until the spell expires.\n\nThe duration of the spell determines how long the mouths remain visible if the caster wants them to wait before triggering their speech (each mouth vanishes after it has spoken once).\n\nThis spell is named for its creator, the famous Old Mage of Shadowdale. It is used by some senior Harpers and by the Seven Sisters, who usually change its manifestation from bearded mouths with Elminster's dry voice to ruby-red female lips accompanied by a husky voice.\n\nNotes: Restricted to the Elminster, the Seven Sisters, Khelben, and those trained by them; uncommon."
+        }
+      ],
+      "endPage": 305
     }
   ],
   "3": [
@@ -1212,6 +1340,21 @@
           "page": 637,
           "title": "Otiluke’s Bubbling Buoyancy",
           "text": "(Alteration)\n(Air, Alchemy)\n\nLevel: 1\nRange: 20 yds./level\nComponents: V, S, M\nCasting Time: 1\nDuration: 1 turn/level\nArea of Effect: 100 lbs./level\nSaving Throw: None\n\nThis spell allows normally non-buoyant objects to float upon a layer of small crystal bubbles filled with air. Up to 100 pounds of matter per level of the caster can be made to float, including gold, lead, stone, or a living creature. An object that has sunk can be raised to the surface if the object is within the spell’s range.\n\nThe material components are a small cork and a pinch of bromine salt.\n\nNotes: Uncommon or rare spell (WoG)."
+        }
+      ]
+    },
+    {
+      "name": "Neutralize Gas",
+      "key": "wizard-7-neutralizegas",
+      "type": "Wizard",
+      "page": 617,
+      "endPage": 617,
+      "level": 7,
+      "sections": [
+        {
+          "page": 617,
+          "title": "Neutralize Gas",
+          "text": "(Abjuration)\n(Air, Alchemy)\nLevel: 7\nRange: 60 yds.\nComponents: V, S, M\nCasting Time: 1\nDuration: Instantaneous\nArea of Effect: One 10-ft. cube/level\nSaving Throw: None\n\nBy using this spell, the wizard renders inert and makes breathable any harmful vapors, gases, clouds, or fogs in the area of effect. This includes stinking cloud, cloudkill, solid fog, death fog, incendiary cloud, acid storm, gaseous breath weapons, spore or mold clouds, and similar spells and effects.\n\nHarmful gas or vapor is transformed into a common, harmless fog cloud of the same dimensions as the original effect, and then dissipates 1d3 rounds later. Creatures injured before the neutralize gas spell is cast continue to suffer any effects from their previous exposure—the spell does not heal or counter existing damage, so a creature currently choking and gagging from a stinking cloud receives no relief from this dweomer.\n\nIf cast in the same round of the effect’s appearance, neutralize gas can counter gaseous breath weapons, spores, and molds by allowing any creatures affected a +4 bonus to their saving throws and reducing any damage to one-half normal (save for one-quarter). Air-based or gaseous creatures are not affected by this spell; neutralize gas only clears the air of any harmful inhalants.\n\nThe material component is a bit of charcoal and some bark from a treant.\n\nNotes: Uncommon spell (PO:SM)."
         }
       ]
     }

@@ -274,6 +274,301 @@
       "book": "Priest’s Spell Compendium, Volume One",
       "edition": "2e",
       "printing": "1999"
+    },
+    "published-spell:adnd2-spells-priest-compendium-1:priest-3-bestow-minor-curse": {
+      "sections": [
+        {
+          "page": 64,
+          "text": "Bestow Minor Curse\n(Abjuration)\nReversible"
+        },
+        {
+          "page": 64,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "All"
+              ],
+              [
+                "Level:",
+                "3"
+              ],
+              [
+                "Range:",
+                "Touch"
+              ],
+              [
+                "Components:",
+                "V, S"
+              ],
+              [
+                "Casting Time:",
+                "4"
+              ],
+              [
+                "Duration:",
+                "1 mo./level"
+              ],
+              [
+                "Area of Effect:",
+                "Creature touched"
+              ],
+              [
+                "Saving Throw:",
+                "Neg."
+              ]
+            ]
+          }
+        },
+        {
+          "page": 64,
+          "text": "By touching a creature, the caster bestows a minor curse upon it. The caster can choose any effect from the minor curse list. The creature is allowed a saving throw vs. spell; if successful, the curse is negated.\n\nThe reverse of the spell negates the effects of any minor curse.\n\nNotes: Very rare spell, used by evil priests. (Updated from DRAGON Magazine.)"
+        },
+        {
+          "page": 65,
+          "title": "Minor Curse Effects",
+          "table": {
+            "rows": [
+              [
+                "1.",
+                "Adherence"
+              ],
+              [
+                "2.",
+                "Animal Features"
+              ],
+              [
+                "3.",
+                "Appendage Growth"
+              ],
+              [
+                "4.",
+                "Appendage Shrinkage"
+              ],
+              [
+                "5.",
+                "Arthritis"
+              ],
+              [
+                "6.",
+                "Babbling"
+              ],
+              [
+                "7.",
+                "Baldness"
+              ],
+              [
+                "8.",
+                "Barkskin"
+              ],
+              [
+                "9.",
+                "Belching"
+              ],
+              [
+                "10.",
+                "Body Odor"
+              ],
+              [
+                "11.",
+                "Brooding"
+              ],
+              [
+                "12.",
+                "Casting Requirements"
+              ],
+              [
+                "13.",
+                "Change Skin Color"
+              ],
+              [
+                "14.",
+                "Chills"
+              ],
+              [
+                "15.",
+                "Continual Smiling"
+              ],
+              [
+                "16.",
+                "Dancing"
+              ],
+              [
+                "17.",
+                "Double Vision"
+              ],
+              [
+                "18.",
+                "Elasticity"
+              ],
+              [
+                "19.",
+                "Filthiness"
+              ],
+              [
+                "20.",
+                "Floral Hair"
+              ],
+              [
+                "21.",
+                "Forgetfulness"
+              ],
+              [
+                "22.",
+                "Generosity"
+              ],
+              [
+                "23.",
+                "Greed"
+              ],
+              [
+                "24.",
+                "Hair Growth"
+              ],
+              [
+                "25.",
+                "Halitosis"
+              ],
+              [
+                "26.",
+                "Hiccuping"
+              ],
+              [
+                "27.",
+                "Insatiable Appetite"
+              ],
+              [
+                "28.",
+                "Insatiable Thirst"
+              ],
+              [
+                "29.",
+                "Insomnia"
+              ],
+              [
+                "30.",
+                "Itching"
+              ],
+              [
+                "31.",
+                "Kleptomania"
+              ],
+              [
+                "32.",
+                "Lethargy"
+              ],
+              [
+                "33.",
+                "Metal Allergy"
+              ],
+              [
+                "34.",
+                "Myopia"
+              ],
+              [
+                "35.",
+                "Narcissism"
+              ],
+              [
+                "36.",
+                "Nausea"
+              ],
+              [
+                "37.",
+                "Pathological Lying"
+              ],
+              [
+                "38.",
+                "Profuse Sweating"
+              ],
+              [
+                "39.",
+                "Serpent Hair"
+              ],
+              [
+                "40.",
+                "Serpent Hand"
+              ],
+              [
+                "41.",
+                "Shaking"
+              ],
+              [
+                "42.",
+                "Slurred Speech"
+              ],
+              [
+                "43.",
+                "Smoldering"
+              ],
+              [
+                "44.",
+                "Sneezing"
+              ],
+              [
+                "45.",
+                "Spike Growth"
+              ],
+              [
+                "46.",
+                "Stumbling"
+              ],
+              [
+                "47.",
+                "Truth"
+              ],
+              [
+                "48.",
+                "Uncontrollable Laughter"
+              ],
+              [
+                "49.",
+                "Unintentional Insult"
+              ],
+              [
+                "50.",
+                "Vulgarity"
+              ],
+              [
+                "51.",
+                "Wart Growth"
+              ],
+              [
+                "52.",
+                "Weariness"
+              ],
+              [
+                "53.",
+                "Weight Gain"
+              ],
+              [
+                "54.",
+                "Weight Loss"
+              ],
+              [
+                "55.",
+                "Whistling"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 65,
+          "title": "Effect Explanations",
+          "text": "Adherence: The subject becomes very sticky. Items touched adhere to the fingers, preventing the use of material components. Alcohol topically applied can negate this effect for several rounds. The subject can pull away from solidly anchored objects with successful Strength check. The caster can affect either the victim’s whole body or just part of it.\n\nAnimal Features: This curse causes the subject’s features (ears, nose, etc.) to become animal-like. Which animal’s features are gained is entirely up to the caster.\n\nAppendage Growth: One of the victim’s appendages grows to a disproportionate size.\n\nAppendage Shrinkage: This curse effect is the opposite of appendage growth.\n\nArthritis: The victim suffers from painful arthritis. The Dexterity is reduced by 2 and somatic gestures are 25% likely to fail.\n\nBabbling: The cursed individual constantly talks and chatters unable to remain silent for more than a moment. This causes a 25% chance of spell failure.\n\nBaldness: In addition to affecting the subject, this can also be cast to cause those around the cursed one for any great length of time to suffer baldness as well.\n\nBarkskin: The subject’s skin takes on the texture and appearance of tree bark, increasing base Armor Class to 6. Fire saving throws are at a −2 penalty and fire-based damage is increased +2 per die of damage.\n\nBelching: Uncontrollable belching causes a 25% chance of spell failure while casting, and likewise reduces any chance to Move Silently or be quiet.\n\nBody Odor: The subject develops a repugnant body odor, lowering Charisma by 2 points.\n\nBrooding: The victim is continually downcast, lowering Charisma by 2 points.\n\nCasting Requirements: This establishes a short action (dancing a jig, knocking on wood, etc.) that a spellcaster must perform before or during spell casting for the spell to be effective. (The DM might require the player to actually perform the action)."
+        },
+        {
+          "page": 66,
+          "text": "Change Skin Color: The subject’s skin changes to any hue of the caster’s choice.\n\nChills: The subject suffers chills as with a fever, lowering reaction time and dropping overall Dexterity by 2 points.\n\nContinual Smiling: While not seeming much of a curse, this can result in many a skirmish. Many will be offended by the subject’s constant grin.\n\nDancing: The subject breaks into a dance, jig, or caper at the most inopportune moments. Armor Class and saving throws have a −2 penalty, while spellcasting has a 20% chance of spell failure.\n\nDouble Vision: The subject makes attack rolls at a −2 penalty; effective Dexterity is lowered by 2 points.\n\nElasticity: The subject can stretch his body beyond its normal shape. Unfortunately, the body takes 1d4 hours to return to its normal shape, during which time Dexterity is reduced by 4 points.\n\nFilthiness: The subject remains dirty no matter how many baths are taken. This filthiness extends to the clothing as well. Charisma is reduced by 2 points.\n\nFloral Hair: The subject’s hair becomes like weeds, grass, twigs, and flowers. While possibly improving the reaction of woodland creatures, it otherwise lowers Charisma by 2 points.\n\nForgetfulness: Lapses of memory triggered by certain events or contact with particular objects or creatures incur a 25% chance of spell failure. The effects on nonspellcasters is determined by the DM.\n\nGenerosity: The subject feels an irresistible need to give away everything of value that he owns.\n\nGreed: The subject covets anything of value that anyone else owns. Often this leads to theft.\n\nHair Growth: The subject is beset by rapid uncontrollable hair growth. The caster can choose to make this over the entire body or just the head.\n\nHalitosis: The subject develops breath so foul that all within 10 feet have a −2 penalty to attacks and a 20% chance of spell failure.\n\nHiccuping: This increases chances of spell failure by 25%. It is otherwise similar to belching.\n\nInsatiable Appetite: The subject can’t satisfy feelings of overwhelming hunger and suffers a −2 penalty to all actions when uneaten food is present.\n\nInsatiable Thirst: This curse has the same effect as insatiable hunger except that it causes a thirst that cannot be quenched.\n\nInsomnia: The subject is always tired, and has a 25% chance of spell failure during casting.\n\nItching: The caster chooses whether this is non-stop itching or triggered by an event or stress. The subject’s Dexterity and attack rolls are reduced by 2, and any spellcasting is 25% likely to fail\n\nKleptomania: The subject has an irresistible urge to pilfer from others (if not a thief, he won’t be very good at it).\n\nLethargy: The subject suffers extreme drowsiness either all the time or when under stress. Dexterity and attack rolls are reduced by 2, and any spellcasting is 25% likely to fail\n\nMetal Allergy: Every time the subject touches metal, his hand breaks out in hives and blisters. This gives a −2 (or −10%) penalty to any activity requiring the use of the hands.\n\nMyopia (extreme near-sightedness): The subject has a −2 penalty to missile attacks and uses the grenade-like missile table to determine the center of area attacks.\n\nNarcissism: The subject becomes extremely vain, and quick to point out his own looks to everyone, while pointing out their flaws. Those spending any time around the subject react as if his Charisma was 2 points lower than normal.\n\nNausea: This arises when conditions set by the caster are met (for example, entering a small room meeting a dwarf etc.). Attack rolls are at a −2 penalty and spellcasting failure is 25% likely.\n\nPathological Lying: No explanation is necessary to portray what an inability to tell the truth can cause.\n\nProfuse Sweating: While not causing any detrimental effects of a physical nature, this curse might have deleterious effects on Charisma. It might also make the hands slippery at inopportune times.\n\nSerpent Hair: The subject can be mistaken for a medusa by others who may be prone to attack first and examine the corpse later. The subject’s hair changes into locks of living serpents. These snakes are indeed poisonous to all but the victim, making them hazardous to those who are close to him.\n\nSerpent Hand: One or both of the victim’s hands becomes the maw of a living poisonous snake. The type of snake is decided by the caster of the curse. The snakes cannot harm the victim, but are not under his control, attacking any else who ventures too close.\n\nShaking: Body spasms reduce the subject’s Dexterity and attack rolls by 2 points and cause a 25% chance for error in casting spells with a somatic portion.\n\nSlurred Speech: Aside from making the subject hard to understand, a spellcaster has a 25% chance of spell failure if the spell has a verbal component."
+        },
+        {
+          "page": 67,
+          "text": "Smoldering: The subject constantly emits smoke from his skin and hair. This can cause some visual impairment, reducing attack rolls by 2 points and causing errors in distance judgment for spell casting. Furthermore, anyone suffering from this curse has no chance of going undetected unless he is standing downwind in a gale.\n\nSneezing: Sneezing fits occur when a particular event happens or the subject is under stress, causing a 25% chance of spell failure during casting.\n\nSpike Growth: Once cursed, the subject sprouts spikes all over his body. While the spikes are no danger to the accursed, they can cause serious damage to clothing and to others (1d4 points of damage per spike).\n\nStumbling: This affects Dexterity with regard to movement. Any walking or running requires a successful Dexterity check at a −2 penalty to avoid tripping over one’s own feet. This is in addition to a general penalty of −2 to the effective Dexterity score.\n\nTruth: This is the opposite of pathological lying.\n\nUncontrollable Laughter: Many people find being laughed at insulting. This can have serious repercussions when the accursed laughs at the wrong persons in the wrong places.\n\nUnintentional Insulting: The cursed individual has no control over his tongue when around others. It usually only takes a few curse-inspired insults to cause major problems.\n\nVulgarity: Insults can be forthcoming with this curse but unlike the unintentional insulting curse, profanity is uttered in some form with every breath.\n\nWart Growth: The cursed person becomes covered from head to toes with warts. This reduces Charisma by 4 points.\n\nWeariness: The accursed individual is always tired. This causes a −2 penalty to attack rolls. Furthermore, this curse reduces Constitution by 2 points. This makes wearing armor or equally heavy objects for long periods of time nearly impossible.\n\nWeight Gain: The subject immediately begins to gain weight at a rate of 5 pounds per day. The curse ultimately adds 100 pounds to the subject’s original weight. Of course, clothing and armor no longer fit.\n\nWeight Loss: The exact opposite of weight gain. However, the subject’s weight is not reduced below 1% of the original weight.\n\nWhistling: This curse appears at random times. When it does it has a 25% chance not only of interrupting the subject’s spellcasting, but also of interrupting the spellcasting of those in the immediate vicinity. It also makes hiding difficult."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume One",
+      "edition": "2e",
+      "printing": "1999"
     }
   }
 }

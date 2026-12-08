@@ -1853,6 +1853,142 @@
           "text": "Extreme Violins\n\nXP Value: 1,000    GP Value: 5,000\n\nPOLYHEDRON Newszine 23\n\nThese items appear identical to unnecessary violins, but when an attack roll of 20 occurs, the user flies into a battle rage, dropping any shield carried and gaining a +4 bonus on attack and damage rolls while suffering a +4 penalty to Armor Class. The victim will fight until slain, or until all enemies are slain, without thought of personal safety. There is no limit to the duration or frequency of the effect."
         }
       ]
+    },
+    {
+      "name": "Game Violin",
+      "key": "game-violin",
+      "type": "miscellaneous",
+      "page": 1333,
+      "endPage": 1334,
+      "sections": [
+        {
+          "page": 1333,
+          "text": "Game\n\nXP Value: 500    GP Value: 2,500\n\nPOLYHEDRON Newszine 23\n\nThese items cause their owners to become unable to explain any detailed action in combat. The victim cannot aim at a specific portion of a target (such as a tentacle); when any victim reaches 0 hit points, it quietly sits down and expires, without bleeding, moaning, or performing any other"
+        },
+        {
+          "page": 1334,
+          "text": "normal dying activity. These items appear normal but are exceptionally clean, as are all types of game violins."
+        },
+        {
+          "page": 1586,
+          "title": "Table O: Musical Instruments",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "578–581",
+                "Game Violin"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Saxon Violin",
+      "key": "saxon-violin",
+      "type": "miscellaneous",
+      "page": 1334,
+      "endPage": 1334,
+      "sections": [
+        {
+          "page": 1334,
+          "text": "Saxon\n\nXP Value: 1,000    GP Value: 5,000\n\nPOLYHEDRON Newszine 23\n\nThese violins are of an ornate design, but have no known effect. They are so rare that none have ever been found—that’s why no one has ever found Saxon violins in the AD&D game."
+        },
+        {
+          "page": 1586,
+          "title": "Table O: Musical Instruments",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "582–586",
+                "Saxon Violin"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Unnecessary Violin",
+      "key": "unnecessary-violin",
+      "type": "miscellaneous",
+      "page": 1334,
+      "endPage": 1334,
+      "sections": [
+        {
+          "page": 1334,
+          "text": "Unnecessary\n\nXP Value: 500    GP Value: 2,500\n\nPOLYHEDRON Newszine 23\n\nThese fiddles enable their owners to score critical hits whenever an attack roll of 20 occurs. (The DM must create a chart detailing critical hits, such as the severing of body parts, extra damage, and the like.)"
+        },
+        {
+          "page": 1586,
+          "title": "Table O: Musical Instruments",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "587–591",
+                "Unnecessary Violin"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Violin Rack",
+      "key": "violin-rack",
+      "type": "miscellaneous",
+      "page": 1334,
+      "endPage": 1334,
+      "sections": [
+        {
+          "page": 1334,
+          "text": "Rack\n\nXP Value: 100    GP Value: 500\n\nPOLYHEDRON Newszine 23\n\nThis item is a wall rack upon which two violins can be hung. The instruments may be easily removed from the rack, which then disappears. Each violin will affect the creature carrying it, and no other; each will vanish if put down, given away, sold, or if otherwise caused to leave the possession of the original owner. The violins should be rolled randomly."
+        },
+        {
+          "page": 1586,
+          "title": "Table O: Musical Instruments",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "573–577",
+                "Extreme Violin"
+              ],
+              [
+                "578–581",
+                "Game Violin"
+              ],
+              [
+                "582–586",
+                "Saxon Violin"
+              ],
+              [
+                "587–591",
+                "Unnecessary Violin"
+              ],
+              [
+                "592–595",
+                "Violin Rack"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ]
 }
