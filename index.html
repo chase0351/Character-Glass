@@ -38835,20 +38835,18 @@ function glassAcReferenceTable(name,columns,rows,style=""){
 }
 
 function glassGrappleArmorReference(){
- return '<section class="cg-armor-reference-section" aria-label="Armor against grappling, AD&D 1e">'+
-  '<h3>Armor against grappling · AD&D 1e</h3>'+
-  '<p class="cg-ac-reference-note">Roll percentile dice to attempt a hold, then roll again on success for the result.</p>'+
-  glassAcReferenceTable("1e armor modifiers for grappling",["Defender equipment","Attempt (p. 72)","Hold result (p. 73)"],[
-   ["No armor","0","0"],
-   ["Leather or padded armor","+10%","0"],
-   ["Chain, ring, or scale mail","+20%","0"],
-   ["Splint mail","+30%","0"],
-   ["Banded or plate mail","+30%","−10"],
-   ["Gorget and helmet","0","−10"],
-   ["Shield in use","0","−10"]
+ return '<section class="cg-armor-reference-section" aria-label="Armor against grappling, OD&D">'+
+  '<h3>Armor against grappling · OD&D</h3>'+
+  glassAcReferenceTable("OD&D Armor Class for grappling",["Defender armor","AC without cover","AC with shield"],[
+   ["Unarmored",9,8],
+   ["Leather armor",7,6],
+   ["Chain mail",5,4],
+   ["Plate armor",3,2]
   ],"cg-grapple-armor-grid")+
-  '<p class="cg-ac-reference-note">Add applicable hold modifiers. Attacks from behind bypass the shield.</p>'+
-  CharacterGlassRuleCitation("AD&D Dungeon Masters Guide (1e)","pp. 72–73 · Grapple and Grappling Modifiers")+'</section>';
+  '<p class="cg-ac-reference-note">Example (1-HD orc). Roll 15 against chain and shield (AC 4), 14 if the shield is bypassed (AC 5), or a natural 12 from behind with +2.</p>'+
+  CharacterGlassRuleCitation("Dungeons & Dragons, Book I: Men & Magic","pp. 19–20 · Attack Matrices I–II")+
+  '<p class="cg-ac-reference-note">Campaign AC is 10 unarmored or 9 with a shield. Rear choices include +2.</p>'+
+  CharacterGlassRuleCitation("Character Glass campaign rules","Unarmored and effective AC")+'</section>';
 }
 
 function glassShieldReference(){
@@ -38862,7 +38860,7 @@ function glassShieldReference(){
 }
 
 function glassGrappleRules(){
- return '<dl class="cg-grapple-rules"><div><dt>Establish a hold</dt><dd>Each grappler rolls to hit the defender’s AC. A rear attack gains +2 to hit. Omit the shield bonus when it cannot cover the attack.</dd></div>'+
+ return '<dl class="cg-grapple-rules"><div><dt>Establish a hold</dt><dd>Each grappler makes a d20 attack against the defender’s AC. A rear attack gains +2 to hit. Omit the shield bonus when it cannot cover the attack.</dd></div>'+
   '<div><dt>Control contest</dt><dd>Compare the defender’s dice total with the pooled total of grapplers who landed a hold. In the original example, two 1-HD orcs roll two dice against the 4-HD Hero’s four.</dd></div>'+
   '<div><dt>Grapplers win</dt><dd>The defender is pinned.</dd></div>'+
   '<div><dt>Tie</dt><dd>The defender remains upright and struggles without using their weapon to defend.</dd></div>'+
