@@ -282,4 +282,15 @@ def extract(book_id, doc, record, offset, context):
             if book_id == "adnd1-the-magister":
                 section["pageLabel"] = "Inside front cover (unpaginated)"
             sections.append(section)
+    if book_id == "adnd1-unearthed-arcana" and refs and not record.get("body"):
+        notes = []
+        if record["type"] == "armor":
+            notes.append(([88, 1, 634], [88, 1, 646]))
+            if re.search(r" \+[345]$", record["name"]):
+                notes.append(([104, 0, 505], [104, 0, 527]))
+        elif record["name"].startswith("Scimitar "):
+            notes.append(([89, 1, 681], [89, 1, 684]))
+        elif any(key == "III.G.2." for key, _ in refs):
+            notes.append(([89, 0, 478], [89, 0, 511]))
+        sections.extend(body_sections(book_id, doc, offset, {"body": notes}, context))
     return {"sections": sections, "incomplete": not sections}

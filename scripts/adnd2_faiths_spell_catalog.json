@@ -2513,7 +2513,7 @@
     "level": 7,
     "variant": "Tyr",
     "page": 171,
-    "endPage": 172,
+    "endPage": 171,
     "key": "tyr-priest-7-resplendenceofrenewedyouth",
     "start": [
       171,
@@ -2521,9 +2521,9 @@
       459.11
     ],
     "stop": [
-      173,
+      172,
       0,
-      33.54
+      0
     ]
   },
   {
@@ -2532,7 +2532,7 @@
     "level": 4,
     "variant": "Tempus",
     "page": 160,
-    "endPage": 161,
+    "endPage": 160,
     "key": "tempus-priest-4-reveal",
     "start": [
       160,
@@ -2540,9 +2540,9 @@
       299.07
     ],
     "stop": [
-      162,
+      161,
       0,
-      36.72
+      0
     ]
   },
   {

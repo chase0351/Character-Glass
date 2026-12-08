@@ -176,6 +176,7 @@ def _heading(line):
     variants = (
         "Scarab of Insanity", "Ebony fly", "Onyx Dog", "Marble Elephant",
         "2 Golden Lions", "3 Ivory Goats", "Sword +1. Cursed", "Sword -2. Cursed",
+        "Amulet vs. Crystal Balls and ESP",
     )
     for name in variants:
         if line.text.casefold().startswith(name.casefold() + " ") or line.text.startswith(name + ":"):
@@ -248,6 +249,7 @@ VARIANTS = {
     "Medallion of ESP, 3\u2033": ("Medallion of ESP, 3\" Range", "Medallions of ESP"),
     "Medallion of ESP, 9\u2033": ("Medallion of ESP, 9\" Range", "Medallions of ESP"),
     "Amulet against Crystal Balls and ESP": ("Amulet vs. Crystal Balls and ESP",),
+    "Jewel of Attacks upon the Owner": ("Jewels of Attacks Upon the Owner",),
     "Brazier Commanding Fire Elementals": ("Elemental Control Items",),
     "Bowl Commanding Water Elementals": ("Elemental Control Items",),
     "Holy Sword +5": ("Holy Sword, +5",),
@@ -330,8 +332,15 @@ def _matching_rolls(source, doc, offset, context, record):
 def _matches_segment(source, doc, offset, context, record):
     aliases = _aliases(record["name"])
     possibilities = []
+    group = None
+    category_heads = {
+        "POTIONS": "potions", "SCROLLS": "scrolls", "RINGS": "rings",
+        "WANDS AND STAVES": "wands", "WANDS, STAVES, AND RODS": "wands",
+    }
     for title, lines in _segments(source, doc, offset, context):
-        if not lines:
+        group = category_heads.get(title, group)
+        if not lines or (source in {MONSTERS, GREYHAWK} and record["type"] in {"potions", "rings"}
+                         and group != record["type"]):
             continue
         printed = lines[0].page
         if not record["page"] - 1 <= printed <= record["endPage"] + 1:

@@ -15,6 +15,7 @@ from urllib.parse import parse_qs, urlsplit
 
 import adnd_book_entries
 import adnd_book_tables
+from book_source_refs import with_references
 import odnd_book_entries
 import published_book_catalog
 import published_spell_catalog
@@ -157,17 +158,24 @@ class LocalBookLibrary:
         record = catalog[item_id]
         if record["readerBook"] != book_id:
             raise KeyError(item_id)
+        with PDF_LOCK:
+            def read_entry(entry_id):
+                return self._read_entry(catalog[entry_id], catalog, catalog_version)
+
+            return with_references(item_id, read_entry(item_id), read_entry)
+
+    def _read_entry(self, record, catalog, catalog_version):
+        book_id = record["readerBook"]
         book = BOOKS[book_id]
         path = self.path(book)
         stat = path.stat()
         version = stat.st_mtime_ns, stat.st_size, catalog_version
-        with PDF_LOCK:
-            current_version, context = self.contexts.get(book_id, (None, {}))
-            if current_version != version:
-                context = {"records": [row for row in catalog.values() if row["readerBook"] == book_id]}
-                self.contexts[book_id] = version, context
-            with PDF.open(path) as document:
-                return extract_source(book_id, book, document, record, context)
+        current_version, context = self.contexts.get(book_id, (None, {}))
+        if current_version != version:
+            context = {"records": [row for row in catalog.values() if row["readerBook"] == book_id]}
+            self.contexts[book_id] = version, context
+        with PDF.open(path) as document:
+            return extract_source(book_id, book, document, record, context)
 
 
 def source_request(target):

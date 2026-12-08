@@ -960,48 +960,38 @@
         {
           "page": 90,
           "table": {
+            "headers": [
+              "Field",
+              "Value"
+            ],
             "rows": [
               [
                 "Sphere:",
-                "Elemental Fire",
-                "",
-                "..."
+                "Elemental Fire"
               ],
               [
                 "Range:",
-                "10 yards/level",
-                "",
-                ""
+                "10 yards/level"
               ],
               [
                 "Components:",
-                "V, S",
-                "fs",
-                ".*."
+                "V, S"
               ],
               [
                 "Duration:",
-                "Instantaneous",
-                "",
-                ""
+                "Instantaneous"
               ],
               [
                 "Casting Time:",
-                "4",
-                "",
-                "«•.-"
+                "4"
               ],
               [
                 "Area of Effect:",
-                "size of 90 square feet on a side",
-                "",
-                "A cube 10 square feet on a side/level with a maximum"
+                "A cube 10 square feet on a side/level with a maximum size of 90 square feet on a side"
               ],
               [
                 "Saving Throw:",
-                "None",
-                "",
-                ""
+                "None"
               ]
             ]
           }
@@ -1974,41 +1964,38 @@
         {
           "page": 154,
           "table": {
+            "headers": [
+              "Field",
+              "Value"
+            ],
             "rows": [
               [
                 "Sphere:",
-                "Combat, Elemental Air",
-                "~."
+                "Combat, Elemental Air"
               ],
               [
                 "Range:",
-                "10 yards/level",
-                "'•"
+                "10 yards/level"
               ],
               [
                 "Components:",
-                "V, S",
-                ""
+                "V, S"
               ],
               [
                 "Duration:",
-                "4 rounds",
-                ""
+                "4 rounds"
               ],
               [
                 "Casting Time:",
-                "7",
-                ""
+                "7"
               ],
               [
                 "Area of Effect:",
-                "40-foot-wide, 20-foot-high, 20-foot-deep cloud (shape can be altered by narrow confines)",
-                ""
+                "40-foot-wide, 20-foot-high, 20-foot-deep cloud (shape can be altered by narrow confines)"
               ],
               [
                 "Saving Throw:",
-                "Special",
-                ""
+                "Special"
               ]
             ]
           }
@@ -2753,46 +2740,43 @@
       "sections": [
         {
           "page": 162,
-          "text": "Dance of the Fallen (Evocation, Necromantic"
+          "text": "Dance of the Fallen (Evocation, Necromantic)"
         },
         {
           "page": 162,
           "table": {
+            "headers": [
+              "Field",
+              "Value"
+            ],
             "rows": [
               [
                 "Sphere:",
-                "",
                 "Guardian, Necromantic"
               ],
               [
                 "Range:",
-                "30 yards",
-                ""
+                "30 yards"
               ],
               [
                 "Components:",
-                "V, S, M",
-                ""
+                "V, S, M"
               ],
               [
                 "Duration:",
-                "",
-                "3 roundj^level"
+                "3 rounds/level"
               ],
               [
                 "Casting Time:",
-                "9 5-foot- to 60-foot-diameter cylino1",
-                "\" * ^"
+                "9"
               ],
               [
                 "Area of Effect:",
-                "high",
-                "to 20 feet"
+                "5-foot- to 60-foot-diameter cylinder that is 5 to 20 feet high"
               ],
               [
                 "Saving Throw:",
-                "Special",
-                ""
+                "Special"
               ]
             ]
           }
@@ -3055,6 +3039,10 @@
         {
           "page": 145,
           "table": {
+            "headers": [
+              "Field",
+              "Value"
+            ],
             "rows": [
               [
                 "Components:",
@@ -3070,7 +3058,7 @@
               ],
               [
                 "Area of Effect:",
-                "A shimmering disc-shaped shield of force 2 feet in di-ameter"
+                "A shimmering disc-shaped shield of force 2 feet in diameter"
               ],
               [
                 "Saving Throw:",
@@ -3081,7 +3069,7 @@
         },
         {
           "page": 145,
-          "text": "This spell creates a shimmering disc-shaped shield of force 2 feet in diameter affixed to the left or right forearm of the caster as chosen during casting. If the caster is not wielding a weapon two-handed, carrying a shield, or casting a spell, the dead magic shield can be used to block magical attacks. If the caster wields a weapon in his or her other hand, the priest can attack with a melee weapon while employing the dead magic shield.\n\nA dead magic shield does not have any effect on Armor Class or physical attacks. However, if successfully interposed between the caster and a spell or a spell-like power, it harmlessly dissipates the spell. Area-of-effect spells can be blocked from affecting the caster and anyone physically shielded by him or her. Touch spells can be dissipated as well by forcing the attacker to bring his or her hand into contact with the dead magic shield.\n\nTo block a spell, the caster must make a successful saving throw vs. s] with a +1 bonus to the roll for every three experience levels of the spell-caster, rounding up, to a maximum of +5. Even if a spell is not blocked (in other words, the saving throw is failed), if the spell normally allows a saving throw against its effects, the dead magic shield wielder is still entitled to a sav-ing throw with a +2 bonus."
+          "text": "This spell creates a shimmering disc-shaped shield of force 2 feet in diameter affixed to the left or right forearm of the caster as chosen during casting. If the caster is not wielding a weapon two-handed, carrying a shield, or casting a spell, the dead magic shield can be used to block magical attacks. If the caster wields a weapon in his or her other hand, the priest can attack with a melee weapon while employing the dead magic shield.\n\nA dead magic shield does not have any effect on Armor Class or physical attacks. However, if successfully interposed between the caster and a spell or a spell-like power, it harmlessly dissipates the spell. Area-of-effect spells can be blocked from affecting the caster and anyone physically shielded by him or her. Touch spells can be dissipated as well by forcing the attacker to bring his or her hand into contact with the dead magic shield.\n\nTo block a spell, the caster must make a successful saving throw vs. spell with a +1 bonus to the roll for every three experience levels of the spell-caster, rounding up, to a maximum of +5. Even if a spell is not blocked (in other words, the saving throw is failed), if the spell normally allows a saving throw against its effects, the dead magic shield wielder is still entitled to a sav-ing throw with a +2 bonus."
         }
       ],
       "incomplete": false,
@@ -3191,7 +3179,7 @@
         },
         {
           "page": 100,
-          "text": "This spell affects the caster, another touched four-limbed bipedal creature\n\n(such as a human), or a touched creature currently using such a form. It fades, wasted, if used on another sort of creature or if the recipient being changes its form to something other than a four-limbed biped.\n\nRecipients of a deadly dance move with fluid grace. They find that re-maining still takes a conscious effort; their bodies want to move. For the du-ration of the deadly dance, the Dexterity of the recipient is increased by 2 points and his or her balance is perfect, allowing the recipient to leap about and land with pinpoint precision—for example, on tiny ledges—and cast spells, catch or throw things, or launch attacks in mid-leap. In each round of the deadly dance, she or he can choose to attack with a +3 bonus to attack rolls or to get double the usual number of attacks with the normal chance of striking their target.\n\nThe material components of this spell are a bit of rubber and a scrap of silk.\n\n. • • . ' • * ; • > •"
+          "text": "This spell affects the caster, another touched four-limbed bipedal creature\n\n(such as a human), or a touched creature currently using such a form. It fades, wasted, if used on another sort of creature or if the recipient being changes its form to something other than a four-limbed biped.\n\nRecipients of a deadly dance move with fluid grace. They find that re-maining still takes a conscious effort; their bodies want to move. For the du-ration of the deadly dance, the Dexterity of the recipient is increased by 2 points and his or her balance is perfect, allowing the recipient to leap about and land with pinpoint precision—for example, on tiny ledges—and cast spells, catch or throw things, or launch attacks in mid-leap. In each round of the deadly dance, she or he can choose to attack with a +3 bonus to attack rolls or to get double the usual number of attacks with the normal chance of striking their target.\n\nThe material components of this spell are a bit of rubber and a scrap of silk."
         }
       ],
       "incomplete": false,
@@ -3749,7 +3737,7 @@
         },
         {
           "page": 181,
-          "text": "This spell consumes a single coin or metal disc and replaces it with two iden-tical coins. The coins are absolutely identical, not just similar in type, and so scratches, special markings, and the like are reproduced. The spell destroys any dweomer that may be in existence on the coins. The spell is silent, but a faint, momentary glow accompanies the permanent change it causes. Each time the spells is cast, the caster must make a saving throw vs. spell. If the saving throw succeeds, the spell is executed as intended and nothing unto-ward occurs. If the saving throw fails, the caster suffers the permanent loss of 1 hit point, but gains 2dl2 additional exact duplicate coins out of thin air. Although this magic affects coinage of any size and value, it can only work on metal, not on gems, wood trade tokens, or coinage made of a combina-tion of materials where at least one component is nonmetallic.\n\nThe material component of this spell is a single coin or metal disc.\n\n'5th Level"
+          "text": "This spell consumes a single coin or metal disc and replaces it with two iden-tical coins. The coins are absolutely identical, not just similar in type, and so scratches, special markings, and the like are reproduced. The spell destroys any dweomer that may be in existence on the coins. The spell is silent, but a faint, momentary glow accompanies the permanent change it causes. Each time the spells is cast, the caster must make a saving throw vs. spell. If the saving throw succeeds, the spell is executed as intended and nothing unto-ward occurs. If the saving throw fails, the caster suffers the permanent loss of 1 hit point, but gains 2d12 additional exact duplicate coins out of thin air. Although this magic affects coinage of any size and value, it can only work on metal, not on gems, wood trade tokens, or coinage made of a combina-tion of materials where at least one component is nonmetallic.\n\nThe material component of this spell is a single coin or metal disc."
         }
       ],
       "incomplete": false,
@@ -4599,11 +4587,11 @@
               ],
               [
                 "Range:",
-                "0 .«,"
+                "0"
               ],
               [
                 "Components:",
-                "V, S, M ."
+                "V, S, M"
               ],
               [
                 "Duration:",
@@ -4611,11 +4599,11 @@
               ],
               [
                 "Casting Time:",
-                "8 j"
+                "8"
               ],
               [
                 "Area of Effect:",
-                "Sphere of 1 foot in diameter/level '"
+                "Sphere of 1 foot in diameter/level"
               ],
               [
                 "Saving Throw:",
@@ -4626,26 +4614,7 @@
         },
         {
           "page": 148,
-          "text": "This spell temporarily renders a spherical area fireproof, instantly extin-"
-        },
-        {
-          "page": 148,
-          "table": {
-            "rows": [
-              [
-                "guishing all fires and preventing the ignition of future conflagrations for the",
-                "J"
-              ],
-              [
-                "spell's duration. Despite its name, this magic does not ward away flames, but",
-                "I"
-              ]
-            ]
-          }
-        },
-        {
-          "page": 148,
-          "text": "rather drinks them in, destroying them. The sphere is centered on the caster but is stationary once created. The caster can move about, engage in other spellcasting activities, slumber, or even leave and reenter the sphere repeat- j edly without affecting it in any way.\n\nFireward is effective against red dragon breath, fire elementals (who can-not enter or be summoned into the sphere), natural fires of all sizes (includ-ing forest fires), and fiery magic. It prevents heat and vapor transfer between its protected area and the surroundings so that smoke cannot enter a fire-ward, a conflagration cannot roast its occupants, nor can a fire suck all the oxygen out of the ward to feed its own roaring flames.\n\nThe material components of this spell are a pinch of sand and a drop of"
+          "text": "This spell temporarily renders a spherical area fireproof, instantly extin-guishing all fires and preventing the ignition of future conflagrations for the spell's duration. Despite its name, this magic does not ward away flames, but rather drinks them in, destroying them. The sphere is centered on the caster but is stationary once created. The caster can move about, engage in other spellcasting activities, slumber, or even leave and reenter the sphere repeat-edly without affecting it in any way.\n\nFireward is effective against red dragon breath, fire elementals (who can-not enter or be summoned into the sphere), natural fires of all sizes (includ-ing forest fires), and fiery magic. It prevents heat and vapor transfer between its protected area and the surroundings so that smoke cannot enter a fire-ward, a conflagration cannot roast its occupants, nor can a fire suck all the oxygen out of the ward to feed its own roaring flames.\n\nThe material components of this spell are a pinch of sand and a drop of water."
         }
       ],
       "incomplete": false,
@@ -6107,11 +6076,11 @@
               ],
               [
                 "Range:",
-                "10 yatds/level"
+                "10 yards/level"
               ],
               [
                 "Components:",
-                "v,s"
+                "V, S"
               ],
               [
                 "Duration:",
@@ -6145,7 +6114,7 @@
         },
         {
           "page": 169,
-          "text": "This spell can be used by the caster directly or fired at a chosen creature as a silvery-blue bolt that cannot miss and can follow around corners, through teleports and the like, and so on to any location on the same plane. If the recipient being is not the caster, the recipient must be viewed by the caster, either directly or through some means of scrying, as the luck-bolt is cast. If a priest casts luckbok on himself or herself, it surrounds the ^ priest with a silvery-blue aura for 1 round. In addition, Utckbolt affects the\n\nspell recipient as follows:\n\nOn the round after contact, the affected being automatically strikes for maximum damage plus ldlO points in all attacks it launches that success-\n\nhit, and the spell recipient is successful in all ability checks, profi-ciency checks that can be completed in a round, and saving throws.\n\nOn the second round, the affected being receives a +6 bonus on all at-tack rolls and deals maximum damage plus Id8 points. The spell recipient also receives a +4 bonus to all saving throws, proficiency checks that can be completed in a round, and ability checks.\n\nOn the third round, the affected being receives a +3 bonus on all attack rolls, a Id6 bonus on all damage done, and receives a +2 bonus to all saving throws, proficiency checks that can be completed in a round, and ability checks.\n\nOn the fourth round, the affected being receives a +2 bonus on all attack rolls, a Id4 bonus on all damage done, and a +1 bonus to all saving throws, proficiency checks that can be completed in a round, and ability checks.\n\nIt is considered a sin for a priest of Tymora to use a luckbok as a personal M. aid when companions—particularly other worshipers of Tymora—are in J. greater danger"
+          "text": "This spell can be used by the caster directly or fired at a chosen creature as a silvery-blue bolt that cannot miss and can follow around corners, through teleports and the like, and so on to any location on the same plane. If the recipient being is not the caster, the recipient must be viewed by the caster, either directly or through some means of scrying, as the luck-bolt is cast. If a priest casts luckbolt on himself or herself, it surrounds the priest with a silvery-blue aura for 1 round. In addition, luckbolt affects the\n\nspell recipient as follows:\n\nOn the round after contact, the affected being automatically strikes for maximum damage plus 1d10 points in all attacks it launches that success-\n\nfully hit, and the spell recipient is successful in all ability checks, profi-ciency checks that can be completed in a round, and saving throws.\n\nOn the second round, the affected being receives a +6 bonus on all at-tack rolls and deals maximum damage plus 1d8 points. The spell recipient also receives a +4 bonus to all saving throws, proficiency checks that can be completed in a round, and ability checks.\n\nOn the third round, the affected being receives a +3 bonus on all attack rolls, a 1d6 bonus on all damage done, and receives a +2 bonus to all saving throws, proficiency checks that can be completed in a round, and ability checks.\n\nOn the fourth round, the affected being receives a +2 bonus on all attack rolls, a 1d4 bonus on all damage done, and a +1 bonus to all saving throws, proficiency checks that can be completed in a round, and ability checks.\n\nIt is considered a sin for a priest of Tymora to use a luckbolt as a personal aid when companions—particularly other worshipers of Tymora—are in greater danger."
         }
       ],
       "incomplete": false,
@@ -6162,41 +6131,38 @@
         {
           "page": 71,
           "table": {
+            "headers": [
+              "Field",
+              "Value"
+            ],
             "rows": [
               [
                 "Sphere:",
-                "Combat",
-                ""
+                "Combat"
               ],
               [
-                "Range: 0",
-                "",
-                ""
+                "Range:",
+                "0"
               ],
               [
                 "Components:",
-                "V, S, M",
-                ""
+                "V, S, M"
               ],
               [
                 "Duration:",
-                "Until it successfully strikes or 4 rounds, whichever comes first",
-                ""
+                "Until it successfully strikes or 4 rounds, whichever comes first"
               ],
               [
                 "Casting Time:",
-                "1 round",
-                ""
+                "1 round"
               ],
               [
                 "Area of Effect:",
-                "One magical macelike construct",
-                "fm^ymir •"
+                "One magical macelike construct"
               ],
               [
                 "Saving Throw:",
-                "Special",
-                ""
+                "Special"
               ]
             ]
           }
@@ -6561,6 +6527,10 @@
         {
           "page": 61,
           "table": {
+            "headers": [
+              "Field",
+              "Value"
+            ],
             "rows": [
               [
                 "Sphere:",
@@ -6584,7 +6554,7 @@
               ],
               [
                 "Area of Effect:",
-                "An inverted cone 30 feet high with a circular base with a maximum radius of 10 feet/level and a mini-mum radius of 5 feet"
+                "An inverted cone 30 feet high with a circular base with a maximum radius of 10 feet/level and a minimum radius of 5 feet"
               ],
               [
                 "Saving Throw:",
@@ -6772,15 +6742,19 @@
       "sections": [
         {
           "page": 138,
+          "text": "Moon Path (Alteration, Evocation)"
+        },
+        {
+          "page": 138,
           "table": {
+            "headers": [
+              "Field",
+              "Value"
+            ],
             "rows": [
               [
-                "Moon Path (Alteration, Evocation)",
-                "stf"
-              ],
-              [
                 "Sphere:",
-                "Sun, Travelers •«w^IJ\" •"
+                "Sun, Travelers"
               ],
               [
                 "Range:",
@@ -6800,14 +6774,18 @@
               ],
               [
                 "Area of Effect:",
-                "A variable-width, glowing white stair or bridge of"
+                "A variable-width, glowing white stair or bridge of translucent force a maximum of 15 feet/level long"
+              ],
+              [
+                "Saving Throw:",
+                "None"
               ]
             ]
           }
         },
         {
           "page": 138,
-          "text": "translucent force a maximum of 15 feet/level long Saving Throw: None This spell enables its caster to create a stair or bridge from one known, vi-sualized spot to another. The effect is a railless ribbon of glowing white translucent force like a glass strip that is from 3 to 20 feet wide as the caster decides (and able to vary in width over its length if the caster desires). It is a maximum of 15 feet per level of the caster long, though the caster may make it shorter if space is constricted. It can climb or descend and sticks to its endpoints unshakably, even if these endpoints are actually empty air above known ground features.\n\nBeings walking on a moon path are protected as follows: They cannot be drained of abilities or experience levels (life force), they cannot be harmed by normal missiles, they are immune to all enchantment/charm spells (al-though they can sense enough of a spell effect to identify it for what it does), and they cannot fall over or off the moon path, no matter what force strikes it or them.\n\nA moon path needs no supports, cannot be shattered or moved by any known force, and is stable enough to cast spells from. It vanishes if struck by a successful dispel magic, if the caster wills it to, or if it has been completely traversed by as many beings as the caster has experience levels. Otherwise, it persists for 1 turn/level of the caster. Beings on a moon path that expires or vanishes are subject to normal falling damage when they strike whatever hard surface is below. A magical barrier of the 6th or greater spell level stops a forming moon path or truncates an existing one where the two meet, but the caster cannot choose to banish only a part of his or her moon path in a similar manner. Loss of one part of a moon path has no effect on remaining parts, even if the loss cuts the path in two.\n\nThe material component of this spell is a handful of powdered moonstone."
+          "text": "This spell enables its caster to create a stair or bridge from one known, vi-sualized spot to another. The effect is a railless ribbon of glowing white translucent force like a glass strip that is from 3 to 20 feet wide as the caster decides (and able to vary in width over its length if the caster desires). It is a maximum of 15 feet per level of the caster long, though the caster may make it shorter if space is constricted. It can climb or descend and sticks to its endpoints unshakably, even if these endpoints are actually empty air above known ground features.\n\nBeings walking on a moon path are protected as follows: They cannot be drained of abilities or experience levels (life force), they cannot be harmed by normal missiles, they are immune to all enchantment/charm spells (al-though they can sense enough of a spell effect to identify it for what it does), and they cannot fall over or off the moon path, no matter what force strikes it or them.\n\nA moon path needs no supports, cannot be shattered or moved by any known force, and is stable enough to cast spells from. It vanishes if struck by a successful dispel magic, if the caster wills it to, or if it has been completely traversed by as many beings as the caster has experience levels. Otherwise, it persists for 1 turn/level of the caster. Beings on a moon path that expires or vanishes are subject to normal falling damage when they strike whatever hard surface is below. A magical barrier of the 6th or greater spell level stops a forming moon path or truncates an existing one where the two meet, but the caster cannot choose to banish only a part of his or her moon path in a similar manner. Loss of one part of a moon path has no effect on remaining parts, even if the loss cuts the path in two.\n\nThe material component of this spell is a handful of powdered moonstone."
         }
       ],
       "incomplete": false,
@@ -6883,48 +6861,45 @@
         {
           "page": 138,
           "table": {
+            "headers": [
+              "Field",
+              "Value"
+            ],
             "rows": [
               [
                 "Sphere:",
-                "Guardian, Sun",
-                ""
+                "Guardian, Sun"
               ],
               [
                 "Range:",
-                "Touch",
-                ""
+                "Touch"
               ],
               [
                 "Components:",
-                "V, S, M",
-                ""
+                "V, S, M"
               ],
               [
                 "Duration:",
-                "2 turns/level",
-                ""
+                "2 turns/level"
               ],
               [
                 "Casting Time:",
-                "8",
-                "\"\""
+                "8"
               ],
               [
                 "Area of Effect:",
-                "up to 1 square foot per level.",
-                "One touched creature or opening with a surface area of"
+                "One touched creature or opening with a surface area of up to 1 square foot per level."
               ],
               [
                 "Saving Throw:",
-                "None",
-                ""
+                "None"
               ]
             ]
           }
         },
         {
           "page": 138,
-          "text": "This spell creates a web of glowing, shimmering strands of silvery light. It affects one touched creature or opening (for example, a doorway or win-dow) with a surface area of up to 1 square foot per level. This moonweb can-not be seen through except by priests of Selune, the goddess herself, and the beings in its protected area, but it does not foil magical means of de-tecting or locating beings and objects.\n\nAny being, weapon, or spell striking a moonweb is forced, violently and immediately, back to its source. This includes beings trying to circumvent such a barrier by means of dimension dooT or tekportarion magics (which are drained and ruined by the moonweb). Weapon attacks directed at or through a moonweb rebound for full damage on their wielders.\n\nBefore rebounding, magical weapons do a moonweb 1 point of damage for each point of attack bonus (each \"plus\") possessed. A moonweb can be destroyed by inflicting 1 point of such magical melee damage per level of its caster upon it or by the application of a successful dispel magic.\n\nMoonwebs repel giobes of invulnerability and other magical barriers, but any contact between a moonweb and an anti-magic shell or any prismatic magic instantly destroys both spell effects in a spectacular burst of harmless blue sparks and crawling purple lightning bolts.\n\nif the caster of a moonweb is on the same plane of existence as the moon-web whenever any being or object destroys it or tries to pass it, the caster gains a clear, vivid mental image of the offending object or being.\n\nThe material components of this spell are a piece of gray or silver hair from any source and a drop of holy water."
+          "text": "This spell creates a web of glowing, shimmering strands of silvery light. It affects one touched creature or opening (for example, a doorway or win-dow) with a surface area of up to 1 square foot per level. This moonweb can-not be seen through except by priests of Selûne, the goddess herself, and the beings in its protected area, but it does not foil magical means of de-tecting or locating beings and objects.\n\nAny being, weapon, or spell striking a moonweb is forced, violently and immediately, back to its source. This includes beings trying to circumvent such a barrier by means of dimension dooT or tekportarion magics (which are drained and ruined by the moonweb). Weapon attacks directed at or through a moonweb rebound for full damage on their wielders.\n\nBefore rebounding, magical weapons do a moonweb 1 point of damage for each point of attack bonus (each \"plus\") possessed. A moonweb can be destroyed by inflicting 1 point of such magical melee damage per level of its caster upon it or by the application of a successful dispel magic.\n\nMoonwebs repel giobes of invulnerability and other magical barriers, but any contact between a moonweb and an anti-magic shell or any prismatic magic instantly destroys both spell effects in a spectacular burst of harmless blue sparks and crawling purple lightning bolts.\n\nif the caster of a moonweb is on the same plane of existence as the moon-web whenever any being or object destroys it or tries to pass it, the caster gains a clear, vivid mental image of the offending object or being.\n\nThe material components of this spell are a piece of gray or silver hair from any source and a drop of holy water."
         }
       ],
       "incomplete": false,
@@ -7665,10 +7640,6 @@
         {
           "page": 171,
           "text": "This spell allows a creature to tap into its spiritual strength in order to bring its body back to the peak strength of youth for one year. In a human, this would mean that the affected body would return to the shape it had when the recipient was around 25 years of age. Recipients of this spell lose all the negative aspects of old age, such as lost hit points, levels, or ability score points, and so on, as well as gaining immunity to all diseases for the duration of the spell only.\n\nThis spell functions only on characters who have shown exceptional wis-dom and piety during their lives, and then only if they have an exceptional focus that their current condition prevents them from completing. Casting a quest spell is thus mandatory before attempting this spell. Dropping this quest means forfeiting all advantages of the resplendence spell.\n\nCharacters can benefit from this spell only once in a lifetime. When the spell expires, the recipient's body returns to the state it would have normally for its years. The spell heavily drains the body of the recipient, and so adds an additional ldlO+3 years to the recipient's true age when it expires.\n\nThis spell is one of the secrets of the church of Tyr and is used sparingly, only when it needs the help of a great hero in dire circumstances. It is ru-mored that the church of Sune has many times tried to learn the secret of this spell."
-        },
-        {
-          "page": 172,
-          "text": "The Triad: Tyr, llmater, and Torm"
         }
       ],
       "incomplete": false,
@@ -7724,10 +7695,6 @@
         {
           "page": 160,
           "text": "Reveal allows the caster or another creature to which the ointment spell component is applied to see clearly the location and outline of symbols, glyphs of warding, magically concealed inscriptions, and dweomers existing upon surfaces that are viewed even if these are not yet activated (such as magic mouth, Mordenkainen's faithful hound, Leomund's trap, Nystul's magic aura, hallucinatory terrain, wall of force). No clue as to the precise nature of the magic is given by the spell, but protective circles, symbols, and glyphs can all be scrutinized in detail and might well be identified by someone familiar with them or recorded for later study. (Spellcraft proficiency checks might be applicable to determine that a marking is a glyph of warding and what its identity is, for instance.)\n\nReveal shows the presence of active or inactive gates or other links be-tween planes, including the presence of an astral silvery cord, but does not reveal astral, ethereal, or invisible creatures or things. Unlike true seeing, the auras of creatures are not shown; nor are polymorphed or magically changed things shown for what they truly are (although the dweomer of an illusion, for example, would be seen).\n\nThe spell requires an ointment composed of four drops of wine, two drops of water, two drops of giant squid sepia, a pinch of powdered eyebright (an herb), a large powdered blue sapphire worth at least 1,000 gp, and a pow-dered carbuncle (a deep-red gamet) worth at least 300 gp. The caster mixes these in a ceramic or stone bowl, speaks the words of the spell while holding his or her holy symbol over the paste, and then applies it to the eyes of the recipient.\n\nThe reverse of the spell, conceal, masks all the above things from any creature to whom a different ointment is applied for one turn per level of the caster. (This ointment is composed of a pinch of powdered monks-hood, six drops of onion juice, a pinch of dust, and seven drops of water, mixed and enspelled as above.) If during this time the affected being em-ploys true seeing, detect magic, or equivalent magic, these spells appear to work, but the phenomena listed above are simply not seen by the affected creature. Awake, mobile creatures unwilling to have the ointment for ei-ther version of the spell applied to their eyes must be touched by the caster twice (two successful attack rolls required), but washing out the eyes or any means short of dispel magic or a limited wish does not prevent the oint-ment from working."
-        },
-        {
-          "page": 161,
-          "text": "Tempus on Veiros and Deiros"
         }
       ],
       "incomplete": false,
@@ -9820,7 +9787,7 @@
         },
         {
           "page": 30,
-          "text": "damage. If a natural 20 is rolled on the attack roll, the sun scepter completely destroys the golem but is itself destroyed in the process. Against creatures of the Outer Planes, the sun scepter inflicts ld8+3 points of damage. If the at-tack roll is a natural 20, the scepter causes triple damage, but the spell is also immediately ended (though the golden scepter is not destroyed).\n\nThe material component of this spell is a solid gold scepter or mace worth at least 2,500 gp. It is not consumed in the casting of the spell except under the conditions described above. \"*\"\"»w"
+          "text": "damage. If a natural 20 is rolled on the attack roll, the sun scepter completely destroys the golem but is itself destroyed in the process. Against creatures of the Outer Planes, the sun scepter inflicts 1d8+3 points of damage. If the at-tack roll is a natural 20, the scepter causes triple damage, but the spell is also immediately ended (though the golden scepter is not destroyed).\n\nThe material component of this spell is a solid gold scepter or mace worth at least 2,500 gp. It is not consumed in the casting of the spell except under the conditions described above."
         }
       ],
       "incomplete": false,
@@ -9989,7 +9956,7 @@
         },
         {
           "page": 166,
-          "text": "A swordward cannot coexist with a blade bonier. If either spell is cast so as to come into contact with any part of the area of effect of the other, both spell effects vanish instantly in a thunderous explosion, and all beings in the former areas of effect of both spells take 6dl2 points of blast damage; this damage is halved if they make a successful saving throw vs. spell. All items in the same area in such an event must make successful item saving throws vs. magical fire or be destroyed. Any beings located in the overlap area where the two spells met are allowed no saving throw, and items in that area must make successful saving throws vs. disintegration, not magical fire.\n\nThe material components of a swordward are an edged weapon or a frag-ment of a blade from an edged weapon that has drawn blood in battle, a piece of lodestone, and an amethyst of at least 5 gp value. -"
+          "text": "A swordward cannot coexist with a blade barrier. If either spell is cast so as to come into contact with any part of the area of effect of the other, both spell effects vanish instantly in a thunderous explosion, and all beings in the former areas of effect of both spells take 6d12 points of blast damage; this damage is halved if they make a successful saving throw vs. spell. All items in the same area in such an event must make successful item saving throws vs. magical fire or be destroyed. Any beings located in the overlap area where the two spells met are allowed no saving throw, and items in that area must make successful saving throws vs. disintegration, not magical fire.\n\nThe material components of a swordward are an edged weapon or a frag-ment of a blade from an edged weapon that has drawn blood in battle, a piece of lodestone, and an amethyst of at least 5 gp value."
         }
       ],
       "incomplete": false,
@@ -10735,41 +10702,38 @@
         {
           "page": 138,
           "table": {
+            "headers": [
+              "Field",
+              "Value"
+            ],
             "rows": [
               [
                 "Sphere:",
-                "Protection, Sun",
-                ""
+                "Protection, Sun"
               ],
               [
                 "Range:",
-                "5 yards/level",
-                ""
+                "5 yards/level"
               ],
               [
-                "Components: V, S",
-                "",
-                ""
+                "Components:",
+                "V, S"
               ],
               [
                 "Duration:",
-                "1 round/level",
-                ""
+                "1 round/level"
               ],
               [
-                "Casting Time: 7",
-                "",
-                ""
+                "Casting Time:",
+                "7"
               ],
               [
                 "Area of Effect:",
-                "A 6-inch-thick vertical plane witfia fun square feet/level per side",
-                "area of 5"
+                "A 6-inch-thick vertical plane with a surface area of 5 square feet/level per side"
               ],
               [
-                "Saving Throw: None",
-                "",
-                ""
+                "Saving Throw:",
+                "None"
               ]
             ]
           }

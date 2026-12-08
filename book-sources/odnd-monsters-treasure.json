@@ -2082,9 +2082,9 @@
     "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:70": {
       "sections": [
         {
-          "page": 32,
-          "text": "Human Control: This potion has the same general effect as a Charm Person spell,\nbut it can effect from 1-12 persons with 3 or fewer Hit Dice, 2-8 with 4-6 Hit\nDice, 1-4 with 7-9 Hit Dice, and 1 with 10 or more Hit Dice. Saving throws are\napplicable.",
-          "title": "Human Control"
+          "page": 33,
+          "text": "RINGS: A ring must be worn to be employed, and only one ring may be worn on\neach hand if the ring is to be operable by the wearer. (The referee should be careful to enforce this in order to maintain some balance in the game.) Rings are usable\nby any type of character. Those rings which are not specifically noted below\nfunction as would a like spell or potion but on an unlimited basis regarding\nduration.",
+          "title": "RINGS"
         },
         {
           "page": 25,
@@ -2256,9 +2256,9 @@
     "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:76": {
       "sections": [
         {
-          "page": 32,
-          "text": "Fire Resistance: Normal fires will not have any effect on a person who has gained\nFire Resistance through drinking this potion. The Wall of Fire spell will not effect\nsuch a person. It gives a +2 for saving throws against Fire Balls and Dragon Fire,\nand it takes -1 away from damage caused by these and from Balrog immolation.",
-          "title": "Fire Resistance"
+          "page": 33,
+          "text": "RINGS: A ring must be worn to be employed, and only one ring may be worn on\neach hand if the ring is to be operable by the wearer. (The referee should be careful to enforce this in order to maintain some balance in the game.) Rings are usable\nby any type of character. Those rings which are not specifically noted below\nfunction as would a like spell or potion but on an unlimited basis regarding\nduration.",
+          "title": "RINGS"
         },
         {
           "page": 25,
@@ -3216,6 +3216,11 @@
     },
     "published-magic:od-d:dungeons-dragons-book-ii-monsters-treasure:109": {
       "sections": [
+        {
+          "page": 36,
+          "text": "Amulet vs. Crystal Balls and ESP: This device presents the location, sight, or\nthought waves pick-up by Crystal Ball or ESP. It is always effective.",
+          "title": "Amulet vs. Crystal Balls and ESP"
+        },
         {
           "page": 25,
           "table": {

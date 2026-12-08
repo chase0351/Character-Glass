@@ -328,6 +328,22 @@ def _body_sections(book_id, doc, record, offset, context):
 def extract(book_id, doc, record, offset, context):
     sections = _body_sections(book_id, doc, record, offset, context)
     note = None
+    if book_id == "adnd1-phb-spells" and record["name"] == "Holy (Unholy) Word":
+        for section in sections:
+            table = section.get("table", {})
+            headers = table.get("headers", [])
+            if not headers or headers[0] != "Creature’s Hit Dice or Level":
+                continue
+            rows = []
+            for cells in table["rows"]:
+                if cells[0]:
+                    rows.append(cells)
+                elif rows:
+                    rows[-1] = [" ".join(filter(None, (first, second)))
+                                for first, second in zip(rows[-1], cells)]
+            table["rows"] = rows
+            headers[3] = "Attack Dice"
+            section["title"] = "Effects"
     if book_id == "adnd1-phb-spells" and record["name"] in ("Prismatic Spray", "Prismatic Wall"):
         if any("prismatic sphere spell" in section.get("text", "").lower() for section in sections):
             chart = _prismatic_table(_pdf_columns(book_id, doc, offset, 93))

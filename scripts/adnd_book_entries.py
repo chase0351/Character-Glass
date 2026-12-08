@@ -23,7 +23,7 @@ BODY_HEADERS = {
     "armor and shield", "armor and shields", "miscellaneous weapons", "swords",
     "the sword", "use of rods staves and wands", "intelligent weapons",
     "notes regarding artifacts and relics", "possible destruction means for artifacts relics",
-    "artifacts and relics powers effects tables", "protection scrolls",
+    "artifacts and relics powers effects tables", "scrolls", "protection scrolls",
     "special note", "note", "appendices", "rods", "staves", "wands", "maps",
     "magical weapons", "miscellaneous", "miscellaneous magic", "light generation",
     "unknown or unusual qualities", "list of protection scrolls", "list of wands",
@@ -445,10 +445,47 @@ def extract(book_id, doc, record, offset, context=None):
     return result
 
 
+def _reference_sections(page, blocks, column, first, last="", title=None):
+    blocks = [block for block in blocks if block.page == page and block.column == column]
+    start = next((i for i, block in enumerate(blocks) if block.lines[0].text.startswith(first)), None)
+    if start is None:
+        return []
+    stop = next((i for i in range(start + 1, len(blocks))
+                 if last and blocks[i].lines[0].text.startswith(last)), len(blocks))
+    lines = [line for block in blocks[start:stop] for line in block.lines]
+    return _as_sections(page, lines, title)
+
+
+def _scroll_sections(book_id, doc, offset, context):
+    blocks, _, _, _ = _entry_index(book_id, doc, offset, context)
+    if book_id == "adnd1-dmg":
+        return (
+            _reference_sections(127, blocks, 1, "Scrolls will generally", title="SCROLLS (III.B.)")
+            + _reference_sections(128, blocks, 0, "Spell Level of Scroll Spells:", "Protection Scrolls:")
+        )
+    return (
+        _reference_sections(195, blocks, 1, "Scrolls are generally", "Scrolls", "Scrolls")
+        + _reference_sections(196, blocks, 0, "Reading a scroll")
+        + _reference_sections(196, blocks, 1, "Use of Scroll Spells", "Protection Scroll Effects")
+        + _reference_sections(196, blocks, 1, "Who Can Use Scroll Spells?", "Cursed Scrolls")
+    )
+
+
 def general_sections(book_id, doc, record, offset, context=None):
     """Provide the shared printed rule for a treasure-table-only item variant."""
     base = record["page"]
     kind = record["type"]
+    context = context if context is not None else {}
+    if kind == "scrolls" and record["name"].startswith("Spell Scroll ("):
+        return _scroll_sections(book_id, doc, offset, context)
+    if record["name"] == "Treasure Map":
+        if book_id == "adnd1-dmg":
+            _, _, title_font, y_min, y_max = EDITIONS[book_id]
+            blocks = _read_blocks(doc, offset, 120, title_font, y_min, y_max, book_id, set())
+            blocks = sorted(blocks, key=lambda block: (block.column, block.y, block.x))
+            return _reference_sections(120, blocks, 0, "If a map is indicated", title="II. MAP TABLE")
+        blocks, _, _, _ = _entry_index(book_id, doc, offset, context)
+        return _reference_sections(197, blocks, 0, "While not magical, maps", "List of Protection Scrolls", "Maps")
     rules = None
     is_armor = kind in {"armor", "shield", "shields"}
     if book_id == "adnd1-dmg" and base in (124, 125):
@@ -465,7 +502,6 @@ def general_sections(book_id, doc, record, offset, context=None):
             rules = (241, "Magical Weapons", "Magical weapons normally apply", "Most weapons are of")
     if rules is None:
         return []
-    context = context if context is not None else {}
     blocks, _, _, _ = _entry_index(book_id, doc, offset, context)
     page, section, first, next_paragraph = rules
     for block in blocks:

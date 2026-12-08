@@ -48,19 +48,23 @@ def _spell_index(doc):
     lines = page_lines(doc[128])
     entries = {}
     for low, high, margin in ((25, 200, 44), (200, 374, 215), (374, 575, 386)):
-        rows = sorted((line for line in lines if low <= line.x < high and 110 < line.y < 728),
-                      key=lambda value: (round(value.y / 2), value.x))
-        groups = []
-        for line in rows:
-            if abs(line.x - margin) < 3 and line.text[0].isalpha():
-                groups.append([])
-            if groups:
-                groups[-1].append(line.text)
-        for group in groups:
-            text = " ".join(group).translate(TRANSLATION)
-            match = re.match(r"^(.+?),\s*([1-9](?:st|nd|rd|th),?\s*\([^)]+\)).*?(\d{1,3})\s*$", text)
+        rows = [line for line in lines if low <= line.x < high and 110 < line.y < 728]
+        heads = sorted((line for line in rows if abs(line.x - margin) < 3 and line.text[0].isalpha()),
+                       key=lambda line: line.y)
+        for number, head in enumerate(heads):
+            next_y = heads[number + 1].y if number + 1 < len(heads) else 730
+            # Sort each printed line left to right, including detached figures
+            # that sit slightly above their title or continuation baseline.
+            parts = [line for line in rows if head.y - 2 <= line.y < next_y - 2]
+            parts.sort(key=lambda line: (round((line.y - head.y) / 8), line.x))
+            text = " ".join(line.text for line in parts).translate(TRANSLATION)
+            match = re.match(
+                r"^(.+?),\s*([1-9](?:st|nd|rd|th),?\s*\([^)]+\)).*?"
+                r"((?:\d\s*){1,3}(?:,\s*(?:\d\s*){1,3})*)$", text,
+            )
             if match:
-                entries[_key(match[1])] = match[1], match[2], match[3]
+                pages = re.sub(r"\s+", "", match[3])
+                entries[_key(match[1])] = match[1], match[2], pages
     return entries
 
 
@@ -100,22 +104,24 @@ def _reference_rows(book_id, doc, record, context):
 
 
 def extract(book_id, doc, record, offset, context):
-    start, stop = tuple(record["start"]), tuple(record["stop"])
     gutter = BOOKS[book_id]["gutter"]
     if "setting_spell_pages" not in context:
         context["setting_spell_pages"] = {}
     cache = context["setting_spell_pages"]
     sections = []
-    for physical in range(start[0], stop[0] + 1):
-        if (physical, 0, 0, 0) >= stop:
-            break
-        printed = physical - offset
-        if physical not in cache:
-            cache[physical] = _lines(doc[physical - 1], printed)
-        for column in (0, 1):
-            selected = [line for line in cache[physical] if int(line.x >= gutter) == column
-                        and start <= _location(physical, gutter, line) < stop]
-            sections.extend(_as_sections(printed, selected))
+    clips = record.get("clips", ((record["start"], record["stop"]),))
+    for first, last in clips:
+        start, stop = tuple(first), tuple(last)
+        for physical in range(start[0], stop[0] + 1):
+            if (physical, 0, 0, 0) >= stop:
+                break
+            printed = physical - offset
+            if physical not in cache:
+                cache[physical] = _lines(doc[physical - 1], printed)
+            for column in (0, 1):
+                selected = [line for line in cache[physical] if int(line.x >= gutter) == column
+                            and start <= _location(physical, gutter, line) < stop]
+                sections.extend(_as_sections(printed, selected))
     if sections:
         sections.extend(_reference_rows(book_id, doc, record, context))
     return {"sections": sections, "incomplete": not sections}

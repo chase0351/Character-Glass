@@ -18,6 +18,16 @@
             ]
           },
           "title": "SWORDS"
+        },
+        {
+          "page": 30,
+          "text": "SWORDS, DAMAGE BONUSES: The swords all receive bonuses as far as the\nprobability of hitting an opponent is concerned, but some also gain a damage\nbonus when they do hit. These swords are those with a +2 or +3 against specific\ncreatures, but not those with a general bonus of +2 or +3.",
+          "title": "SWORDS, DAMAGE BONUSES",
+          "source": {
+            "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+            "edition": "OD&D",
+            "printing": "1974"
+          }
         }
       ],
       "incomplete": false,
@@ -804,6 +814,16 @@
             ]
           },
           "title": "RINGS"
+        },
+        {
+          "page": 33,
+          "text": "Protection: A ring which serves as +1 armor would, giving this bonus to defensive\ncapabilities and to saving throws.",
+          "title": "Protection",
+          "source": {
+            "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+            "edition": "OD&D",
+            "printing": "1974"
+          }
         }
       ],
       "incomplete": false,
@@ -828,6 +848,16 @@
             ]
           },
           "title": "RINGS"
+        },
+        {
+          "page": 33,
+          "text": "Protection: A ring which serves as +1 armor would, giving this bonus to defensive\ncapabilities and to saving throws.",
+          "title": "Protection",
+          "source": {
+            "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+            "edition": "OD&D",
+            "printing": "1974"
+          }
         }
       ],
       "incomplete": false,
@@ -852,6 +882,16 @@
             ]
           },
           "title": "RINGS"
+        },
+        {
+          "page": 33,
+          "text": "RINGS: A ring must be worn to be employed, and only one ring may be worn on\neach hand if the ring is to be operable by the wearer. (The referee should be careful to enforce this in order to maintain some balance in the game.) Rings are usable\nby any type of character. Those rings which are not specifically noted below\nfunction as would a like spell or potion but on an unlimited basis regarding\nduration.",
+          "title": "RINGS",
+          "source": {
+            "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+            "edition": "OD&D",
+            "printing": "1974"
+          }
         }
       ],
       "incomplete": false,
@@ -876,6 +916,16 @@
             ]
           },
           "title": "RINGS"
+        },
+        {
+          "page": 33,
+          "text": "Regeneration: The wearer will recover damage at the rate of 1 point/turn. Even if\nhe is killed he will regenerate and live again unless treated as a troll and destroyed\nas explained thereunder.",
+          "title": "Regeneration",
+          "source": {
+            "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+            "edition": "OD&D",
+            "printing": "1974"
+          }
         }
       ],
       "incomplete": false,
@@ -900,6 +950,16 @@
             ]
           },
           "title": "RINGS"
+        },
+        {
+          "page": 34,
+          "text": "Spell Turning: The spells turned by this ring include those of Dragons and Clerics,\nbut excludes the \"Finger of Death\" used by Clerics. Any spell aimed directly at\nthe wearer of the ring will be partially turned. Roll percentile dice. The number\ngenerated is the percentage of the spell which returns to affect the character\ncasting the spell; the remainder is the part of the spell which affects the wearer\nof the ring. Note the ring does not function against Wands or Staves, only against\nspoken spells aimed at the ring wearer.",
+          "title": "Spell Turning",
+          "source": {
+            "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+            "edition": "OD&D",
+            "printing": "1974"
+          }
         }
       ],
       "incomplete": false,
@@ -924,6 +984,16 @@
             ]
           },
           "title": "RINGS"
+        },
+        {
+          "page": 34,
+          "text": "Spell Storing: A ring containing from 1-6 spells of from the 1st through the 6th\nlevels. Upon placing it on a finger and thinking of spells, the wearer will know\ntelepathically what spells are housed within the ring. This ring is usable by any\ntype of character, but the spells within it are restorable only by a Magic-User or a\nCleric. There is a 20% chance the ring has Clerical spells, and if it is Clerical, there\nis a 50% chance the spells therein are Chaotic in nature.",
+          "title": "Spell Storing",
+          "source": {
+            "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+            "edition": "OD&D",
+            "printing": "1974"
+          }
         }
       ],
       "incomplete": false,
@@ -948,6 +1018,16 @@
             ]
           },
           "title": "RINGS"
+        },
+        {
+          "page": 33,
+          "text": "Three Wishes: As with any wishes, the wishes granted by the ring must be of\nlimited power in order to maintain balance in the game. This requires the utmost\ndiscretion on the part of the referee. Typically, greedy characters will request\nmore wishes, for example, as one of their wishes. The referee should then put\nthat character into an endless closed time loop, moving him back to the time he\nfirst obtained the wish ring. Again, a wish for some powerful item could be fulfilled without benefit to the one wishing (\"I wish for a Mirror of Life Trapping!\",\nand the referee then places the character inside one which is all his own!). Wishes\nthat unfortunate adventures had never happened should be granted. Clues can be\ngiven when wishes for powerful items or great treasure are made.",
+          "title": "Three Wishes",
+          "source": {
+            "book": "Dungeons & Dragons, Book II: Monsters & Treasure",
+            "edition": "OD&D",
+            "printing": "1974"
+          }
         }
       ],
       "incomplete": false,
@@ -2603,6 +2683,11 @@
     },
     "published-magic:od-d:supplement-i-greyhawk:88": {
       "sections": [
+        {
+          "page": 54,
+          "text": "Jewels of Attacks Upon the Owner: Any person possessing this gem brings double\nthe chances for monsters, and if a monster comes it has a 50% greater probability of pursuit.",
+          "title": "Jewels of Attacks Upon the Owner"
+        },
         {
           "page": 45,
           "table": {

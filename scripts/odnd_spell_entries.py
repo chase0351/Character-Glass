@@ -91,6 +91,39 @@ def _effect_table(doc, offset, context, spec):
     return {"page": folio, "table": {"headers": headers, "rows": rows}}
 
 
+def _summoning_tables(doc, offset, context, level):
+    _, first = _layout(doc, 64, offset, context)
+    _, second = _layout(doc, 65, offset, context)
+    columns = (168, 216, 349)
+    tables = {
+        1: [(64, first, 35, 187, columns, 0, 12)],
+        2: [(64, first, 35, 187, columns, 2, 12)],
+        3: [(64, first, 198, 351, (280,), 0, 12)],
+        4: [(64, first, 362, 527, columns, 0, 13), (65, second, 20, 101, columns, 0, 7)],
+        5: [(64, first, 362, 527, columns, 2, 13), (65, second, 20, 101, columns, 2, 7)],
+        6: [(65, second, 112, 240, columns, 0, 10), (65, second, 124, 240, columns, 2, 10)],
+    }
+    sections = []
+    for folio, words, top, bottom, edges, start, count in tables[level]:
+        cells = _table_cells(words, top, bottom, edges)
+        rows = [row[start:start + 2] for row in cells if row[start + 1].isdigit()]
+        if len(rows) != count or any(not name for name, _ in rows):
+            raise ValueError(f"Invalid monster level {level} table on page {folio}")
+        if sections and sections[-1]["page"] == folio:
+            sections[-1]["table"]["rows"].extend(rows)
+        else:
+            sections.append({
+                "page": folio,
+                "title": "Monster Level Table",
+                "table": {"headers": [str(level), "Die"], "rows": rows},
+            })
+    if [int(row[1]) for section in sections for row in section["table"]["rows"]] != list(
+        range(1, 13 if level <= 3 else 21)
+    ):
+        raise ValueError(f"Missing rows for the monster level {level} table")
+    return sections
+
+
 def _list_row(doc, offset, context, record):
     folio, y, left, right, number = record["listRow"]
     _, words = _layout(doc, folio, offset, context)
@@ -170,6 +203,11 @@ def extract(book_id, doc, record, offset, context):
             sections.append(table)
             selection = [line for line in selection if line.y >= spec[2]]
         sections.extend(_as_sections(folio, selection))
+    if book_id == GREYHAWK:
+        match = re.fullmatch(r"Monster Summoning (I|II|III|IV|V|VI)", record["name"])
+        if match:
+            level = ("I", "II", "III", "IV", "V", "VI").index(match[1]) + 1
+            sections.extend(_summoning_tables(doc, offset, context, level))
     if sections and "listRow" in record:
         if entry := _list_row(doc, offset, context, record):
             sections.append(entry)

@@ -50,6 +50,15 @@
               ]
             ]
           }
+        },
+        {
+          "page": 24,
+          "text": "Locate Object: In order for this spell to be effective it must be cast with certain knowledge of what is to be located. Thus, the exact nature, dimensions, color-ing, etc. of some magical item would have to be known in order for the spell to work. Well known objects such as a ﬂight of stairs leading upwards can be de-tected with this spell however. The spell gives the user the direction of the object desired but not the distance. The desired object must be within range. Range: 6” + 1“/level of the Magic-User employing the spell, i.e. a “Necromancer” has a 16” range.",
+          "source": {
+            "book": "Dungeons & Dragons, Book I: Men & Magic",
+            "edition": "OD&D",
+            "printing": "Premium Edition"
+          }
         }
       ],
       "incomplete": false,
@@ -77,6 +86,15 @@
                 "Detect Snares & Pits"
               ]
             ]
+          }
+        },
+        {
+          "page": 31,
+          "text": "Find Traps: By means of this spell the Cleric will locate any mechanical or magical traps within a radius of 3”. The spell lasts 2 turns.",
+          "source": {
+            "book": "Dungeons & Dragons, Book I: Men & Magic",
+            "edition": "OD&D",
+            "printing": "Premium Edition"
           }
         }
       ],
@@ -106,6 +124,15 @@
               ]
             ]
           }
+        },
+        {
+          "page": 23,
+          "text": "Detect Magic: A spell to determine if there has been some enchantment laid on a person, place or thing. It has a limited range and short duration. It is useful, for example, to discover if some item is magical, a door has been “held” or “wizard locked,” etc.",
+          "source": {
+            "book": "Dungeons & Dragons, Book I: Men & Magic",
+            "edition": "OD&D",
+            "printing": "Premium Edition"
+          }
         }
       ],
       "incomplete": false,
@@ -133,6 +160,15 @@
                 "Purify Water"
               ]
             ]
+          }
+        },
+        {
+          "page": 31,
+          "text": "Purify Food & Water: This spell will make spoiled or poisoned food and water usable. The quantity subject to a single spell is approximately that which would serve a dozen people.",
+          "source": {
+            "book": "Dungeons & Dragons, Book I: Men & Magic",
+            "edition": "OD&D",
+            "printing": "Premium Edition"
           }
         }
       ],
@@ -218,6 +254,24 @@
               ]
             ]
           }
+        },
+        {
+          "page": 22,
+          "text": "Locate Animals: A spell similar to that used by magic-users to locate objects. It differs in that only the type of animal to be located must be known.",
+          "source": {
+            "book": "Supplement III: Eldritch Wizardry",
+            "edition": "OD&D",
+            "printing": "Premium Edition"
+          }
+        },
+        {
+          "page": 24,
+          "text": "Locate Object: In order for this spell to be effective it must be cast with certain knowledge of what is to be located. Thus, the exact nature, dimensions, color-ing, etc. of some magical item would have to be known in order for the spell to work. Well known objects such as a ﬂight of stairs leading upwards can be de-tected with this spell however. The spell gives the user the direction of the object desired but not the distance. The desired object must be within range. Range: 6” + 1“/level of the Magic-User employing the spell, i.e. a “Necromancer” has a 16” range.",
+          "source": {
+            "book": "Dungeons & Dragons, Book I: Men & Magic",
+            "edition": "OD&D",
+            "printing": "Premium Edition"
+          }
         }
       ],
       "incomplete": false,
@@ -246,6 +300,15 @@
               ]
             ]
           }
+        },
+        {
+          "page": 32,
+          "text": "Speak with Animals: This spell allows the Cleric to speak with any form of ani-mal life, understanding what they say in reply. There is a possibility that the animal(s) spoken with will perform services for the Cleric, and they will never attack the party the Cleric is with. (The manner of handling the probabilities of action by animals is discussed in the next book). Duration: 6 turns. Range: 3”.",
+          "source": {
+            "book": "Dungeons & Dragons, Book I: Men & Magic",
+            "edition": "OD&D",
+            "printing": "Premium Edition"
+          }
         }
       ],
       "incomplete": false,
@@ -273,6 +336,15 @@
                 "Cure Light Wounds"
               ]
             ]
+          }
+        },
+        {
+          "page": 31,
+          "text": "Cure Light Wounds: During the course of one full turn this spell will remove hits from a wounded character (including elves, dwarves, etc.). A die is rolled, one pip added, and the resultant total subtracted from the hit points the character has taken. Thus from 2–7 hit points of damage can be removed.",
+          "source": {
+            "book": "Dungeons & Dragons, Book I: Men & Magic",
+            "edition": "OD&D",
+            "printing": "Premium Edition"
           }
         }
       ],
@@ -329,6 +401,15 @@
                 "Create Water"
               ]
             ]
+          }
+        },
+        {
+          "page": 33,
+          "text": "Create Water: By means of this spell, the Cleric can create a supply of drinkable water sufﬁcient for a party of a dozen men and horses for one day. The quantity doubles for every level above the 8th the Cleric has attained.",
+          "source": {
+            "book": "Dungeons & Dragons, Book I: Men & Magic",
+            "edition": "OD&D",
+            "printing": "Premium Edition"
           }
         }
       ],
@@ -418,6 +499,15 @@
               ]
             ]
           }
+        },
+        {
+          "page": 22,
+          "text": "Pyrotechnics: A multi-purpose spell which requires some form of ﬁre (torch, brazier, bonﬁre, etc.) to make it work. When employing this spell the Magic-User can create either a great display of ﬂashing, ﬁery lights and colors which resemble ﬁreworks; or he can cause a great amount of smoke which will cover an area of not less than 20 cubic feet. The overall effects of this spell depend on the size of the ﬁre used to cause them, and when the spell is used the ﬁre-source is extinguished. Duration: 6 turns. Range 24”.",
+          "source": {
+            "book": "Supplement I: Greyhawk",
+            "edition": "OD&D",
+            "printing": "Premium Edition"
+          }
         }
       ],
       "incomplete": false,
@@ -502,6 +592,15 @@
               ]
             ]
           }
+        },
+        {
+          "page": 32,
+          "text": "Cure Disease: A spell which cures any form of disease. The spell is the only method to rid a character of a disease from a curse, for example.",
+          "source": {
+            "book": "Dungeons & Dragons, Book I: Men & Magic",
+            "edition": "OD&D",
+            "printing": "Premium Edition"
+          }
         }
       ],
       "incomplete": false,
@@ -529,6 +628,33 @@
                 "Hold Animal"
               ]
             ]
+          }
+        },
+        {
+          "page": 28,
+          "text": "Hold Monster: Same as Hold Person but applicable to Monsters.",
+          "source": {
+            "book": "Dungeons & Dragons, Book I: Men & Magic",
+            "edition": "OD&D",
+            "printing": "Premium Edition"
+          }
+        },
+        {
+          "page": 25,
+          "text": "Hold Person: A spell similar to a Charm Person, but which is of both limited dura-tion and greater effect. It will affect from 1–4 persons. If it is cast at only a single person it has the effect of reducing the target’s saving throw against magic by –2. Duration: 6 turns + level of the caster. Range: 12”.",
+          "source": {
+            "book": "Dungeons & Dragons, Book I: Men & Magic",
+            "edition": "OD&D",
+            "printing": "Premium Edition"
+          }
+        },
+        {
+          "page": 23,
+          "text": "Charm Person: This spell applies to all two-legged, generally mammalian ﬁgures near to or less than man-size, excluding all monsters in the “Undead” class but including Sprites, Pixies, Nixies, Kobolds, Goblins, Orcs, Hobgoblins and Gnolls. If the spell is successful it will cause the charmed entity to come completely under the inﬂuence of the Magic-User until such time as the “charm” is dispelled (Dispel Magic). Range: 12”.",
+          "source": {
+            "book": "Dungeons & Dragons, Book I: Men & Magic",
+            "edition": "OD&D",
+            "printing": "Premium Edition"
           }
         }
       ],
@@ -558,6 +684,15 @@
               ]
             ]
           }
+        },
+        {
+          "page": 27,
+          "text": "Growth of Plants: This spell causes normal brush or woods to become thickly overgrown and entangled with creepers, vines, thorns, briars and so on, so as to make the area virtually impassable. It will affect an area of up to 30 square inches, the dimensions decided by the caster of the spell. Duration: until the spell is negated by a Dispel Magic. Range: 12”.",
+          "source": {
+            "book": "Dungeons & Dragons, Book I: Men & Magic",
+            "edition": "OD&D",
+            "printing": "Premium Edition"
+          }
         }
       ],
       "incomplete": false,
@@ -586,6 +721,15 @@
               ]
             ]
           }
+        },
+        {
+          "page": 26,
+          "text": "Water Breathing: A spell whereby it is possible to breathe underwater without harm or difﬁculty. Duration: 12 turns. Range 3”.",
+          "source": {
+            "book": "Dungeons & Dragons, Book I: Men & Magic",
+            "edition": "OD&D",
+            "printing": "Premium Edition"
+          }
         }
       ],
       "incomplete": false,
@@ -613,6 +757,15 @@
                 "Neutralize Poison"
               ]
             ]
+          }
+        },
+        {
+          "page": 33,
+          "text": "Neutralize Poison: A spell to counter the harmful effects of poison. Note that it will not aid a character killed by poison, however. It will affect only one object. Duration: 1 turn.",
+          "source": {
+            "book": "Dungeons & Dragons, Book I: Men & Magic",
+            "edition": "OD&D",
+            "printing": "Premium Edition"
           }
         }
       ],
@@ -670,6 +823,15 @@
               ]
             ]
           }
+        },
+        {
+          "page": 23,
+          "text": "Protection from Fire: A very powerful spell which has a varying effect. If cast upon a per-son other than a druid it simply confers invulnerability from common ﬁre, as well as the effects of a ring of ﬁre resistance against magical ﬁres. If cast upon a druid it also gives complete protection from magical ﬁre (including ﬁre balls, meteor swarms, Type VI demon immolation, and dragon ﬁre), but exposure to such magical ﬁres will immediately cancel the spell as of the next turn. Otherwise, its duration is 3 turns + level of druid.",
+          "source": {
+            "book": "Supplement III: Eldritch Wizardry",
+            "edition": "OD&D",
+            "printing": "Premium Edition"
+          }
         }
       ],
       "incomplete": false,
@@ -697,6 +859,15 @@
                 "Speak with Plants"
               ]
             ]
+          }
+        },
+        {
+          "page": 33,
+          "text": "Speak with Plants: This spell allows the Cleric to speak with all forms of plant life, understanding what they say in reply. Plants so spoken to will obey com-mands of the Cleric, such as part to allow a passage and so on. This spell does not give the Cleric the power to command trees as Treants do. Duration: 6 turns. Range: 3”.",
+          "source": {
+            "book": "Dungeons & Dragons, Book I: Men & Magic",
+            "edition": "OD&D",
+            "printing": "Premium Edition"
           }
         }
       ],
@@ -754,6 +925,24 @@
               ]
             ]
           }
+        },
+        {
+          "page": 33,
+          "text": "Insect Plague: By means of this spell, the Cleric calls to him a vast cloud of in-sects and sends them where he will, within the spell range. They will obscure vision and drive creatures with less than three hit dice off in rout. The dimensions of the",
+          "source": {
+            "book": "Dungeons & Dragons, Book I: Men & Magic",
+            "edition": "OD&D",
+            "printing": "Premium Edition"
+          }
+        },
+        {
+          "page": 34,
+          "text": "Insect Plague are 36 square inches. Duration: 1 game day. Range: 48”. (Note: This spell is effective only above ground.)",
+          "source": {
+            "book": "Dungeons & Dragons, Book I: Men & Magic",
+            "edition": "OD&D",
+            "printing": "Premium Edition"
+          }
         }
       ],
       "incomplete": false,
@@ -810,6 +999,15 @@
               ]
             ]
           }
+        },
+        {
+          "page": 33,
+          "text": "Cure Serious Wounds: This spell is like a Light Wound spell, but the effects are double, so two dice are rolled and one pip is added to each die. Therefore, from 4 to 14 hit points will be removed by this spell.",
+          "source": {
+            "book": "Dungeons & Dragons, Book I: Men & Magic",
+            "edition": "OD&D",
+            "printing": "Premium Edition"
+          }
         }
       ],
       "incomplete": false,
@@ -837,6 +1035,15 @@
                 "Animal Summoning I"
               ]
             ]
+          }
+        },
+        {
+          "page": 31,
+          "text": "Conjure Animals: This spell allows the Cleric to conjure 1 large animal (ele-phant, hippo, rhino, etc.), 3 medium sized animals (lions, tigers, bears, etc.), or six small ones (wolves, wild dogs, lynx, etc.). The animals so brought will obey the Cleric. Duration: 10 turns. Range: 3”.",
+          "source": {
+            "book": "Supplement I: Greyhawk",
+            "edition": "OD&D",
+            "printing": "Premium Edition"
           }
         }
       ],
@@ -894,6 +1101,15 @@
               ]
             ]
           }
+        },
+        {
+          "page": 25,
+          "text": "Dispel Magic: Unless countered, this spell will be effective in dispelling enchant-ments of most kinds (referee’s option), except those on magical items and the like. This is modiﬁed by the following formula. The success of a Dispel Magic spell is a ratio of the dispeller over the original spell caster, so if a 5th-level Magic-User attempts to dispel the spell of a 10th-level Magic-User there is a 50% chance of suc-cess. Duration: 1 turn. Range: 12”.",
+          "source": {
+            "book": "Dungeons & Dragons, Book I: Men & Magic",
+            "edition": "OD&D",
+            "printing": "Premium Edition"
+          }
         }
       ],
       "incomplete": false,
@@ -921,6 +1137,15 @@
                 "Wall of Fire"
               ]
             ]
+          }
+        },
+        {
+          "page": 26,
+          "text": "Wall of Fire: The spell will create a wall of ﬁre which lasts until the Magic-User no longer concentrates to maintain it. The ﬁre wall is opaque. It prevents creatures with under four hit dice from entering/passing through. Undead will take two dice of damage (2–12) and other creatures one die (1–6) when breaking through the ﬁre. The shape of the wall can be either a plane of up to 6” width and 2” in height, or it can be cast in a circle of 3” diameter and 2” in height. Range: 6”.",
+          "source": {
+            "book": "Dungeons & Dragons, Book I: Men & Magic",
+            "edition": "OD&D",
+            "printing": "Premium Edition"
           }
         }
       ],
@@ -1006,6 +1231,33 @@
               ]
             ]
           }
+        },
+        {
+          "page": 28,
+          "text": "Hold Monster: Same as Hold Person but applicable to Monsters.",
+          "source": {
+            "book": "Dungeons & Dragons, Book I: Men & Magic",
+            "edition": "OD&D",
+            "printing": "Premium Edition"
+          }
+        },
+        {
+          "page": 25,
+          "text": "Hold Person: A spell similar to a Charm Person, but which is of both limited dura-tion and greater effect. It will affect from 1–4 persons. If it is cast at only a single person it has the effect of reducing the target’s saving throw against magic by –2. Duration: 6 turns + level of the caster. Range: 12”.",
+          "source": {
+            "book": "Dungeons & Dragons, Book I: Men & Magic",
+            "edition": "OD&D",
+            "printing": "Premium Edition"
+          }
+        },
+        {
+          "page": 23,
+          "text": "Charm Person: This spell applies to all two-legged, generally mammalian ﬁgures near to or less than man-size, excluding all monsters in the “Undead” class but including Sprites, Pixies, Nixies, Kobolds, Goblins, Orcs, Hobgoblins and Gnolls. If the spell is successful it will cause the charmed entity to come completely under the inﬂuence of the Magic-User until such time as the “charm” is dispelled (Dispel Magic). Range: 12”.",
+          "source": {
+            "book": "Dungeons & Dragons, Book I: Men & Magic",
+            "edition": "OD&D",
+            "printing": "Premium Edition"
+          }
         }
       ],
       "incomplete": false,
@@ -1033,6 +1285,15 @@
                 "Animal Growth"
               ]
             ]
+          }
+        },
+        {
+          "page": 30,
+          "text": "Growth of Animals: A spell which will cause from 1–6 normal-sized animals (not merely mammals) to grow to giant-size with proportionate attack capabilities. Duration: 12 turns. Range 12”.",
+          "source": {
+            "book": "Dungeons & Dragons, Book I: Men & Magic",
+            "edition": "OD&D",
+            "printing": "Premium Edition"
           }
         }
       ],
@@ -1090,6 +1351,15 @@
               ]
             ]
           }
+        },
+        {
+          "page": 31,
+          "text": "Anti-Magic Shell: A ﬁeld which surrounds the Magic-User and makes him totally impervious to all spells. It also prevents any spells from being sent through the shell by the Magic-User who conjured it. Duration: 12 turns.",
+          "source": {
+            "book": "Dungeons & Dragons, Book I: Men & Magic",
+            "edition": "OD&D",
+            "printing": "Premium Edition"
+          }
         }
       ],
       "incomplete": false,
@@ -1117,6 +1387,15 @@
                 "Transmute Rock-Mud"
               ]
             ]
+          }
+        },
+        {
+          "page": 28,
+          "text": "Transmute Rock to Mud: The spell takes effect in one turn, turning earth, sand, and, of course, rock to mud. The area affected is up to 30 square inches. Creatures moving into the mud will become mired, possibly sinking if heavy enough or losing 90% of movement otherwise, unless able to ﬂy or levitate. The spell can only be countered by reversing the incantation (requiring a Transmute Rock to Mud spell) or by normal process of evaporation (3–18 days as determined by rolling three six-sided dice). Range: 12”.",
+          "source": {
+            "book": "Dungeons & Dragons, Book I: Men & Magic",
+            "edition": "OD&D",
+            "printing": "Premium Edition"
           }
         }
       ],
@@ -1146,6 +1425,15 @@
               ]
             ]
           }
+        },
+        {
+          "page": 33,
+          "text": "Turn Sticks to Snakes: Anytime there are sticks nearby a Cleric can turn them into snakes, with a 50% chance that they will be poisonous. From 2–16 snakes can be conjured (roll two eight-sided dice). He can command these conjured snakes to perform as he orders. Duration: 6 turns. Range 12”.",
+          "source": {
+            "book": "Dungeons & Dragons, Book I: Men & Magic",
+            "edition": "OD&D",
+            "printing": "Premium Edition"
+          }
         }
       ],
       "incomplete": false,
@@ -1174,6 +1462,24 @@
               ]
             ]
           }
+        },
+        {
+          "page": 24,
+          "text": "Animal Summoning I: The equivalent of the clerical “Conjure Animals” spell.",
+          "source": {
+            "book": "Supplement III: Eldritch Wizardry",
+            "edition": "OD&D",
+            "printing": "Premium Edition"
+          }
+        },
+        {
+          "page": 31,
+          "text": "Conjure Animals: This spell allows the Cleric to conjure 1 large animal (ele-phant, hippo, rhino, etc.), 3 medium sized animals (lions, tigers, bears, etc.), or six small ones (wolves, wild dogs, lynx, etc.). The animals so brought will obey the Cleric. Duration: 10 turns. Range: 3”.",
+          "source": {
+            "book": "Supplement I: Greyhawk",
+            "edition": "OD&D",
+            "printing": "Premium Edition"
+          }
         }
       ],
       "incomplete": false,
@@ -1201,6 +1507,15 @@
                 "Conjure Fire Elemental"
               ]
             ]
+          }
+        },
+        {
+          "page": 28,
+          "text": "Conjure Elemental: A spell to conjure an Air, Water, Fire or Earth Elemental. Only one of each type can be conjured by a Magic-User during any one day. The Elemental will remain until dispelled, but the Magic-User must concentrate on con-trol or the elemental will turn upon its conjurer and attack him (see CHAINMAIL). Conjured elementals are the strongest, with 16 hit dice as is explained in Book II, MONSTERS & TREASURE. Range: 24”.",
+          "source": {
+            "book": "Dungeons & Dragons, Book I: Men & Magic",
+            "edition": "OD&D",
+            "printing": "Premium Edition"
           }
         }
       ],
@@ -1258,6 +1573,15 @@
               ]
             ]
           }
+        },
+        {
+          "page": 24,
+          "text": "Pass Plant: By means of this spell the druid is able to travel from a tree of one sort to another of the same species within a radius of 48”. Trees which can be used are: Oak (12” distance bonus), ash, yew, linden (12” penalty), elm (12” penalty), other deciduous trees (18” penalty), coniferous trees (24” penalty). The tree must be living and of a girth approximately equal to or greater than that of the druid concerned. If a like tree does not exist within the range then the spell fails, and on the next time period considered the druid emerges from the tree through which he intended to pass.",
+          "source": {
+            "book": "Supplement III: Eldritch Wizardry",
+            "edition": "OD&D",
+            "printing": "Premium Edition"
+          }
         }
       ],
       "incomplete": false,
@@ -1285,6 +1609,24 @@
                 "Anti-Animal Shell"
               ]
             ]
+          }
+        },
+        {
+          "page": 24,
+          "text": "Anti-Plant Shell: This spell is very similar to the anti-magic spell of a magic-user, its differ-ence being that it provides absolute protection from attacks by plants or similar living vegetable matter.",
+          "source": {
+            "book": "Supplement III: Eldritch Wizardry",
+            "edition": "OD&D",
+            "printing": "Premium Edition"
+          }
+        },
+        {
+          "page": 31,
+          "text": "Anti-Magic Shell: A ﬁeld which surrounds the Magic-User and makes him totally impervious to all spells. It also prevents any spells from being sent through the shell by the Magic-User who conjured it. Duration: 12 turns.",
+          "source": {
+            "book": "Dungeons & Dragons, Book I: Men & Magic",
+            "edition": "OD&D",
+            "printing": "Premium Edition"
           }
         }
       ],
@@ -1314,6 +1656,24 @@
               ]
             ]
           }
+        },
+        {
+          "page": 24,
+          "text": "Animal Summoning I: The equivalent of the clerical “Conjure Animals” spell.",
+          "source": {
+            "book": "Supplement III: Eldritch Wizardry",
+            "edition": "OD&D",
+            "printing": "Premium Edition"
+          }
+        },
+        {
+          "page": 31,
+          "text": "Conjure Animals: This spell allows the Cleric to conjure 1 large animal (ele-phant, hippo, rhino, etc.), 3 medium sized animals (lions, tigers, bears, etc.), or six small ones (wolves, wild dogs, lynx, etc.). The animals so brought will obey the Cleric. Duration: 10 turns. Range: 3”.",
+          "source": {
+            "book": "Supplement I: Greyhawk",
+            "edition": "OD&D",
+            "printing": "Premium Edition"
+          }
         }
       ],
       "incomplete": false,
@@ -1342,6 +1702,15 @@
               ]
             ]
           }
+        },
+        {
+          "page": 34,
+          "text": "The Finger of Death: Instead of raising the dead, this spell creates a “death ray” which will kill any creature unless a saving throw is made (where appli-cable). Range: 12”. (A Cleric-type may use this spell in a life-or-death situation, but misuse will immediately turn him into an Anti-Cleric.)",
+          "source": {
+            "book": "Dungeons & Dragons, Book I: Men & Magic",
+            "edition": "OD&D",
+            "printing": "Premium Edition"
+          }
         }
       ],
       "incomplete": false,
@@ -1369,6 +1738,15 @@
                 "Feeblemind"
               ]
             ]
+          }
+        },
+        {
+          "page": 30,
+          "text": "Feeblemind: A spell usable only against Magic-Users, it causes the recipient to become feeble-minded until the spell is countered with a Dispel Magic. Because of its specialized nature the Feeblemind spell has a 20% better chance of success, i.e. lowers the Magic-User’s saving throw against magic by 4, so that if normally a 12 or better were required to save against magic, a 16 would be required against a Feeblemind. Range: 24”.",
+          "source": {
+            "book": "Dungeons & Dragons, Book I: Men & Magic",
+            "edition": "OD&D",
+            "printing": "Premium Edition"
           }
         }
       ],
@@ -1454,6 +1832,15 @@
               ]
             ]
           }
+        },
+        {
+          "page": 31,
+          "text": "Control Weather: The Magic-User can perform any one of the following weather control operations with this spell: Rain, Stop Rain, Cold Wave, Heat Wave, Tor-nado, Stop Tornado, Deep Clouds, Clear Sky.",
+          "source": {
+            "book": "Dungeons & Dragons, Book I: Men & Magic",
+            "edition": "OD&D",
+            "printing": "Premium Edition"
+          }
         }
       ],
       "incomplete": false,
@@ -1481,6 +1868,15 @@
                 "Conjure Earth Elemental"
               ]
             ]
+          }
+        },
+        {
+          "page": 28,
+          "text": "Conjure Elemental: A spell to conjure an Air, Water, Fire or Earth Elemental. Only one of each type can be conjured by a Magic-User during any one day. The Elemental will remain until dispelled, but the Magic-User must concentrate on con-trol or the elemental will turn upon its conjurer and attack him (see CHAINMAIL). Conjured elementals are the strongest, with 16 hit dice as is explained in Book II, MONSTERS & TREASURE. Range: 24”.",
+          "source": {
+            "book": "Dungeons & Dragons, Book I: Men & Magic",
+            "edition": "OD&D",
+            "printing": "Premium Edition"
           }
         }
       ],
@@ -1510,6 +1906,24 @@
               ]
             ]
           }
+        },
+        {
+          "page": 30,
+          "text": "Animate Objects: A spell by which objects are animated for the purpose of attack/ defense. For example, stone statues may be animated, furniture may be animated,",
+          "source": {
+            "book": "Supplement I: Greyhawk",
+            "edition": "OD&D",
+            "printing": "Premium Edition"
+          }
+        },
+        {
+          "page": 31,
+          "text": "and so forth. The heavier the object the slower will be its movement, but the more deadly will be its blows. An animated statue would move 3”/turn, attack only every other melee round, have an armor value of 1, and do double damage (2–16 points), striking as an 8th-level creature for purposes of hit determination, assuming the statue was at least man-sized. A chair would do small damage, but it would move rapidly on its four legs; a rug would trip and smother; a tapestry would blind and smother. One large object (approximately twice as big as a man), two man-sized objects, or several small objects can be animated. Duration: 6 turns. Range: 6”.",
+          "source": {
+            "book": "Supplement I: Greyhawk",
+            "edition": "OD&D",
+            "printing": "Premium Edition"
+          }
         }
       ],
       "incomplete": false,
@@ -1537,6 +1951,15 @@
                 "Reincarnate"
               ]
             ]
+          }
+        },
+        {
+          "page": 30,
+          "text": "Reincarnation: A spell to bring a dead character back to life in some other form. The form in which the character is Reincarnated is dependent upon his former align-ment (Law, Neutrality or Chaos). Use a random determination on the Character Alignment table, and whatever the result is, the reincarnated character is that crea-ture and must play as it. If he comes back as a man, determine which class, and roll a six-sided die to determine which level in that class, and similarly check level for reincarnation as an elf or dwarf.",
+          "source": {
+            "book": "Dungeons & Dragons, Book I: Men & Magic",
+            "edition": "OD&D",
+            "printing": "Premium Edition"
           }
         }
       ],
@@ -1593,6 +2016,15 @@
                 "Confusion"
               ]
             ]
+          }
+        },
+        {
+          "page": 26,
+          "text": "Confusion: This spell will immediately affect creatures with two or fewer hit-dice. For creatures above two hit dice the following formula is used to determine when the spell takes effect: score of a twelve-sided die roll less the level of the Magic- User casting the spell = delay in effect, i.e. a positive difference means a turn delay, while a zero or negative difference means immediate effect. Creatures with four or more hit dice will have saving throws against magic, and on those turns they make their saving throws they are not confused; but this check must be made each turn the spell lasts, and failure means they are confused. The spell will affect as many creatures as indicated by the score rolled on two six-sided dice with the addition of +1 for each level above the 8th that the Magic-User casting the spell has attained. Confused creatures will attack the Magic-User’s party (dice score 2–5), stand around doing nothing (6–8), or attack each other (9–12). Roll each turn. Duration: 12 turns. Range: 12”.",
+          "source": {
+            "book": "Dungeons & Dragons, Book I: Men & Magic",
+            "edition": "OD&D",
+            "printing": "Premium Edition"
           }
         }
       ],

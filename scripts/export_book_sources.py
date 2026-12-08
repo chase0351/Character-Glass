@@ -10,6 +10,7 @@ from tempfile import TemporaryDirectory
 
 import published_book_catalog
 import published_spell_catalog
+from book_source_refs import with_references
 from serve_local import BOOKS, PROJECT, SPELL_CATALOG, LocalBookLibrary, extract_source, load_catalog
 
 
@@ -56,13 +57,19 @@ def check_source(record, result):
     if not isinstance(sections, (list, tuple)) or not sections:
         raise ValueError(result.get("sourceNote") or "No text or table sections found.")
     for section in sections:
-        if not isinstance(section, dict) or section.keys() - {"page", "pageLabel", "title", "text", "table"}:
+        if not isinstance(section, dict) or section.keys() - {"page", "pageLabel", "title", "text", "table", "source"}:
             raise ValueError("Unsupported section fields.")
         if type(section.get("page")) is not int or section["page"] < 1:
             raise ValueError("Invalid source page.")
         for field in ("pageLabel", "title", "text"):
             if section.get(field) is not None and not isinstance(section[field], str):
                 raise ValueError(f"Invalid section field: {field}.")
+        citation = section.get("source")
+        if citation is not None and (
+            not isinstance(citation, dict) or citation.keys() != {"book", "edition", "printing"}
+            or not all(isinstance(value, str) and value.strip() for value in citation.values())
+        ):
+            raise ValueError("Invalid referenced source citation.")
         table = section.get("table")
         if table is None:
             if not (section.get("text") or "").strip():
@@ -99,26 +106,31 @@ def export(archive, output, pdf):
         staging = Path(directory).resolve()
         if not staging.is_relative_to(output.parent):
             raise ValueError("The staging directory is outside the export's parent directory.")
+        original = {}
         for book_id, records in sorted(grouped.items()):
             if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", book_id):
                 raise ValueError(f"Invalid bundle ID: {book_id}")
             book = BOOKS[book_id]
-            entries = {}
             with pdf.open(library.path(book)) as document:
                 context = {"records": records}
                 for record in records:
-                    entry_id = record["id"]
-                    result = extract_source(book_id, book, document, record, context)
-                    try:
-                        check_source(record, result)
-                    except ValueError as error:
-                        raise ValueError(f"{book_id}, {entry_id}: {error}") from error
-                    entries[entry_id] = result
-                    note_count += bool(result.get("sourceNote"))
-                    for section in result["sections"]:
-                        if (table := section.get("table")) is not None:
-                            table_count += 1
-                            row_count += len(table["rows"])
+                    original[record["id"]] = extract_source(book_id, book, document, record, context)
+
+        for book_id, records in sorted(grouped.items()):
+            entries = {}
+            for record in records:
+                entry_id = record["id"]
+                result = with_references(entry_id, original[entry_id], original.__getitem__)
+                try:
+                    check_source(record, result)
+                except ValueError as error:
+                    raise ValueError(f"{book_id}, {entry_id}: {error}") from error
+                entries[entry_id] = result
+                note_count += bool(result.get("sourceNote"))
+                for section in result["sections"]:
+                    if (table := section.get("table")) is not None:
+                        table_count += 1
+                        row_count += len(table["rows"])
             with (staging / f"{book_id}.json").open("w", encoding="utf-8", newline="\n") as file:
                 json.dump({"bookId": book_id, "entries": entries}, file, ensure_ascii=False, indent=2)
                 file.write("\n")

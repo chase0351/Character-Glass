@@ -11838,6 +11838,84 @@
             ]
           },
           "title": "III.B. SCROLLS*"
+        },
+        {
+          "page": 127,
+          "text": "Scrolls will generally be found in cylinders — tubes of ivory, jade, leather, metal, or wood. You may require that players read certain magic runes/writings inscribed on tubes in order to open the container in some cases. This enables you to have read magic (or comprehend languages) spells taken and used, as well as giving the possibility for traps (symbols, explosive runes) and curses along with a powerful scroll.\n\nEach scroll is written in its own magical cypher, so to understand what sort of scroll has been found the ability to read magic must be available. Once a scroll is read to determine its contents, a read magic will not be needed at a subsequent time to invoke the magic. Note that even a map will appear magical until the proper spell is used. Reading a scroll to find its contents does not invoke its magic unless it is a specially triggered curse. The latter scroll appears to be a scroll of any sort. It radiates no evil or special aura beyond the magical.\n\nScrolls not read to determine contents immediately are from 5% to 30% likely to fade; it is your option to set the percentage or use a d6 to randomly determine it for each scroll.\n\nWhen scrolls are examined, the following table can be used to find their nature:",
+          "title": "SCROLLS (III.B.)"
+        },
+        {
+          "page": 127,
+          "table": {
+            "rows": [
+              [
+                "01-70 Magic-user",
+                "then 01-10 Illusionist"
+              ],
+              [
+                "71-00 Cleric",
+                "then 01-25 Druid"
+              ]
+            ],
+            "headers": [
+              "First Roll",
+              "Second Roll"
+            ]
+          }
+        },
+        {
+          "page": 127,
+          "text": "Only the indicated class of character can use the scroll, except thieves. Protection scrolls can be read by any class or race of character even without a magic spell."
+        },
+        {
+          "page": 128,
+          "text": "Spell Level of Scroll Spells: All scroll spells are assumed to be written so as to make it as easy and quick as possible for the writer. Thus, the level of the spell, its characteristics with respect to range, duration, area of effect, etc., where level is a factor, is typically but 1 level higher than that required to actually use the spell, but never below 6th level of experience. Thus, a sixth level magic-user spell is written at 13th level of ability, a seventh at 15th level, etc. A scroll fireball or lightning bolt spell is of 6 dice (6d6) in most cases, but as DM you may decide to make certain scroll spells more powerful by increasing the level at which they are written; however, this will certainly affect the chance of spell failure as given below:\n\nMagic Spell Failure: If a spell-user acquires a scroll with a spell(s) of a level(s) not yet usable by the character, the spell-user may still attempt to use the spell; the chance of failure, or other bad effect, is 5% per level difference between the character’s present level and the level of magic use at which the spell could be used. For example, a 1st level magic-user finds a scroll with a wish spell inscribed upon it. The chance of failure is 85%, as wish is a spell of 9th level magic attained at 18th level of magic use — 18 − 1 = 17 × 5% = 85%. Dice are rolled, and any score of 85 or less indicates failure of some sort, and the following table is consulted:"
+        },
+        {
+          "page": 128,
+          "table": {
+            "rows": [
+              [
+                "1-3",
+                "95%",
+                "5%"
+              ],
+              [
+                "4-6",
+                "85%",
+                "15%"
+              ],
+              [
+                "7-9",
+                "75%",
+                "25%"
+              ],
+              [
+                "10-12",
+                "65%",
+                "35%"
+              ],
+              [
+                "13-15",
+                "50%",
+                "50%"
+              ],
+              [
+                "16 and up",
+                "30%",
+                "70%"
+              ]
+            ],
+            "headers": [
+              "Level Difference",
+              "Total Failure",
+              "Reverse or Harmful Effect"
+            ]
+          }
+        },
+        {
+          "page": 128,
+          "text": "Use of Scroll Spells: When any given scroll is read for purposes of copying the spell’s formula (so as to be able to “know” it) or to release its magic, the writing completely and permanently disappears from the scroll. The magic content of the spell is bound up in the writing, and use releases and erases it. Thus, reading a spell from a scroll of 7 spells makes the thing a scroll of 6 spells. No matter what a player may attempt, a scroll spell is usable but once and once only. No exceptions should be made save in the case where you have a special magic item in mind — perhaps a scroll which can be read from once per week or whatever — and always only in rare finds.\n\nNote Regarding Use Of Scroll Spells: Those characters able to read and employ scroll spells may do so regardless of other restrictions, and once the spell is known, it is not necessary to use a special read magic in order to effect its powers. Reading of such scrolls is possible even to magic-users who are otherwise unable to employ such a spell for any reason whatsoever, be it inability to learn or above level of use — although in the latter case there is a chance of spell failure (q.v.). Ability to use scroll spells does not permit a cleric to use a druid spell, a magic-user spell, or a magic-user to use a cleric spell. Likewise, it does not extend the ability of spell use to non-spell-using characters except with respect to protection scrolls.\n\nSpell Level Range: This gives the parameters for random determination of spell level for those scrolls you do not set beforehand. When spell level is determined it is a simple matter to randomly find which particular spell it is by consulting the appropriate SPELL TABLES (Cf. PLAYER’S HANDBOOK)."
         }
       ],
       "incomplete": false,
@@ -11869,6 +11947,84 @@
             ]
           },
           "title": "III.B. SCROLLS*"
+        },
+        {
+          "page": 127,
+          "text": "Scrolls will generally be found in cylinders — tubes of ivory, jade, leather, metal, or wood. You may require that players read certain magic runes/writings inscribed on tubes in order to open the container in some cases. This enables you to have read magic (or comprehend languages) spells taken and used, as well as giving the possibility for traps (symbols, explosive runes) and curses along with a powerful scroll.\n\nEach scroll is written in its own magical cypher, so to understand what sort of scroll has been found the ability to read magic must be available. Once a scroll is read to determine its contents, a read magic will not be needed at a subsequent time to invoke the magic. Note that even a map will appear magical until the proper spell is used. Reading a scroll to find its contents does not invoke its magic unless it is a specially triggered curse. The latter scroll appears to be a scroll of any sort. It radiates no evil or special aura beyond the magical.\n\nScrolls not read to determine contents immediately are from 5% to 30% likely to fade; it is your option to set the percentage or use a d6 to randomly determine it for each scroll.\n\nWhen scrolls are examined, the following table can be used to find their nature:",
+          "title": "SCROLLS (III.B.)"
+        },
+        {
+          "page": 127,
+          "table": {
+            "rows": [
+              [
+                "01-70 Magic-user",
+                "then 01-10 Illusionist"
+              ],
+              [
+                "71-00 Cleric",
+                "then 01-25 Druid"
+              ]
+            ],
+            "headers": [
+              "First Roll",
+              "Second Roll"
+            ]
+          }
+        },
+        {
+          "page": 127,
+          "text": "Only the indicated class of character can use the scroll, except thieves. Protection scrolls can be read by any class or race of character even without a magic spell."
+        },
+        {
+          "page": 128,
+          "text": "Spell Level of Scroll Spells: All scroll spells are assumed to be written so as to make it as easy and quick as possible for the writer. Thus, the level of the spell, its characteristics with respect to range, duration, area of effect, etc., where level is a factor, is typically but 1 level higher than that required to actually use the spell, but never below 6th level of experience. Thus, a sixth level magic-user spell is written at 13th level of ability, a seventh at 15th level, etc. A scroll fireball or lightning bolt spell is of 6 dice (6d6) in most cases, but as DM you may decide to make certain scroll spells more powerful by increasing the level at which they are written; however, this will certainly affect the chance of spell failure as given below:\n\nMagic Spell Failure: If a spell-user acquires a scroll with a spell(s) of a level(s) not yet usable by the character, the spell-user may still attempt to use the spell; the chance of failure, or other bad effect, is 5% per level difference between the character’s present level and the level of magic use at which the spell could be used. For example, a 1st level magic-user finds a scroll with a wish spell inscribed upon it. The chance of failure is 85%, as wish is a spell of 9th level magic attained at 18th level of magic use — 18 − 1 = 17 × 5% = 85%. Dice are rolled, and any score of 85 or less indicates failure of some sort, and the following table is consulted:"
+        },
+        {
+          "page": 128,
+          "table": {
+            "rows": [
+              [
+                "1-3",
+                "95%",
+                "5%"
+              ],
+              [
+                "4-6",
+                "85%",
+                "15%"
+              ],
+              [
+                "7-9",
+                "75%",
+                "25%"
+              ],
+              [
+                "10-12",
+                "65%",
+                "35%"
+              ],
+              [
+                "13-15",
+                "50%",
+                "50%"
+              ],
+              [
+                "16 and up",
+                "30%",
+                "70%"
+              ]
+            ],
+            "headers": [
+              "Level Difference",
+              "Total Failure",
+              "Reverse or Harmful Effect"
+            ]
+          }
+        },
+        {
+          "page": 128,
+          "text": "Use of Scroll Spells: When any given scroll is read for purposes of copying the spell’s formula (so as to be able to “know” it) or to release its magic, the writing completely and permanently disappears from the scroll. The magic content of the spell is bound up in the writing, and use releases and erases it. Thus, reading a spell from a scroll of 7 spells makes the thing a scroll of 6 spells. No matter what a player may attempt, a scroll spell is usable but once and once only. No exceptions should be made save in the case where you have a special magic item in mind — perhaps a scroll which can be read from once per week or whatever — and always only in rare finds.\n\nNote Regarding Use Of Scroll Spells: Those characters able to read and employ scroll spells may do so regardless of other restrictions, and once the spell is known, it is not necessary to use a special read magic in order to effect its powers. Reading of such scrolls is possible even to magic-users who are otherwise unable to employ such a spell for any reason whatsoever, be it inability to learn or above level of use — although in the latter case there is a chance of spell failure (q.v.). Ability to use scroll spells does not permit a cleric to use a druid spell, a magic-user spell, or a magic-user to use a cleric spell. Likewise, it does not extend the ability of spell use to non-spell-using characters except with respect to protection scrolls.\n\nSpell Level Range: This gives the parameters for random determination of spell level for those scrolls you do not set beforehand. When spell level is determined it is a simple matter to randomly find which particular spell it is by consulting the appropriate SPELL TABLES (Cf. PLAYER’S HANDBOOK)."
         }
       ],
       "incomplete": false,
@@ -11900,6 +12056,84 @@
             ]
           },
           "title": "III.B. SCROLLS*"
+        },
+        {
+          "page": 127,
+          "text": "Scrolls will generally be found in cylinders — tubes of ivory, jade, leather, metal, or wood. You may require that players read certain magic runes/writings inscribed on tubes in order to open the container in some cases. This enables you to have read magic (or comprehend languages) spells taken and used, as well as giving the possibility for traps (symbols, explosive runes) and curses along with a powerful scroll.\n\nEach scroll is written in its own magical cypher, so to understand what sort of scroll has been found the ability to read magic must be available. Once a scroll is read to determine its contents, a read magic will not be needed at a subsequent time to invoke the magic. Note that even a map will appear magical until the proper spell is used. Reading a scroll to find its contents does not invoke its magic unless it is a specially triggered curse. The latter scroll appears to be a scroll of any sort. It radiates no evil or special aura beyond the magical.\n\nScrolls not read to determine contents immediately are from 5% to 30% likely to fade; it is your option to set the percentage or use a d6 to randomly determine it for each scroll.\n\nWhen scrolls are examined, the following table can be used to find their nature:",
+          "title": "SCROLLS (III.B.)"
+        },
+        {
+          "page": 127,
+          "table": {
+            "rows": [
+              [
+                "01-70 Magic-user",
+                "then 01-10 Illusionist"
+              ],
+              [
+                "71-00 Cleric",
+                "then 01-25 Druid"
+              ]
+            ],
+            "headers": [
+              "First Roll",
+              "Second Roll"
+            ]
+          }
+        },
+        {
+          "page": 127,
+          "text": "Only the indicated class of character can use the scroll, except thieves. Protection scrolls can be read by any class or race of character even without a magic spell."
+        },
+        {
+          "page": 128,
+          "text": "Spell Level of Scroll Spells: All scroll spells are assumed to be written so as to make it as easy and quick as possible for the writer. Thus, the level of the spell, its characteristics with respect to range, duration, area of effect, etc., where level is a factor, is typically but 1 level higher than that required to actually use the spell, but never below 6th level of experience. Thus, a sixth level magic-user spell is written at 13th level of ability, a seventh at 15th level, etc. A scroll fireball or lightning bolt spell is of 6 dice (6d6) in most cases, but as DM you may decide to make certain scroll spells more powerful by increasing the level at which they are written; however, this will certainly affect the chance of spell failure as given below:\n\nMagic Spell Failure: If a spell-user acquires a scroll with a spell(s) of a level(s) not yet usable by the character, the spell-user may still attempt to use the spell; the chance of failure, or other bad effect, is 5% per level difference between the character’s present level and the level of magic use at which the spell could be used. For example, a 1st level magic-user finds a scroll with a wish spell inscribed upon it. The chance of failure is 85%, as wish is a spell of 9th level magic attained at 18th level of magic use — 18 − 1 = 17 × 5% = 85%. Dice are rolled, and any score of 85 or less indicates failure of some sort, and the following table is consulted:"
+        },
+        {
+          "page": 128,
+          "table": {
+            "rows": [
+              [
+                "1-3",
+                "95%",
+                "5%"
+              ],
+              [
+                "4-6",
+                "85%",
+                "15%"
+              ],
+              [
+                "7-9",
+                "75%",
+                "25%"
+              ],
+              [
+                "10-12",
+                "65%",
+                "35%"
+              ],
+              [
+                "13-15",
+                "50%",
+                "50%"
+              ],
+              [
+                "16 and up",
+                "30%",
+                "70%"
+              ]
+            ],
+            "headers": [
+              "Level Difference",
+              "Total Failure",
+              "Reverse or Harmful Effect"
+            ]
+          }
+        },
+        {
+          "page": 128,
+          "text": "Use of Scroll Spells: When any given scroll is read for purposes of copying the spell’s formula (so as to be able to “know” it) or to release its magic, the writing completely and permanently disappears from the scroll. The magic content of the spell is bound up in the writing, and use releases and erases it. Thus, reading a spell from a scroll of 7 spells makes the thing a scroll of 6 spells. No matter what a player may attempt, a scroll spell is usable but once and once only. No exceptions should be made save in the case where you have a special magic item in mind — perhaps a scroll which can be read from once per week or whatever — and always only in rare finds.\n\nNote Regarding Use Of Scroll Spells: Those characters able to read and employ scroll spells may do so regardless of other restrictions, and once the spell is known, it is not necessary to use a special read magic in order to effect its powers. Reading of such scrolls is possible even to magic-users who are otherwise unable to employ such a spell for any reason whatsoever, be it inability to learn or above level of use — although in the latter case there is a chance of spell failure (q.v.). Ability to use scroll spells does not permit a cleric to use a druid spell, a magic-user spell, or a magic-user to use a cleric spell. Likewise, it does not extend the ability of spell use to non-spell-using characters except with respect to protection scrolls.\n\nSpell Level Range: This gives the parameters for random determination of spell level for those scrolls you do not set beforehand. When spell level is determined it is a simple matter to randomly find which particular spell it is by consulting the appropriate SPELL TABLES (Cf. PLAYER’S HANDBOOK)."
         }
       ],
       "incomplete": false,
@@ -11931,6 +12165,84 @@
             ]
           },
           "title": "III.B. SCROLLS*"
+        },
+        {
+          "page": 127,
+          "text": "Scrolls will generally be found in cylinders — tubes of ivory, jade, leather, metal, or wood. You may require that players read certain magic runes/writings inscribed on tubes in order to open the container in some cases. This enables you to have read magic (or comprehend languages) spells taken and used, as well as giving the possibility for traps (symbols, explosive runes) and curses along with a powerful scroll.\n\nEach scroll is written in its own magical cypher, so to understand what sort of scroll has been found the ability to read magic must be available. Once a scroll is read to determine its contents, a read magic will not be needed at a subsequent time to invoke the magic. Note that even a map will appear magical until the proper spell is used. Reading a scroll to find its contents does not invoke its magic unless it is a specially triggered curse. The latter scroll appears to be a scroll of any sort. It radiates no evil or special aura beyond the magical.\n\nScrolls not read to determine contents immediately are from 5% to 30% likely to fade; it is your option to set the percentage or use a d6 to randomly determine it for each scroll.\n\nWhen scrolls are examined, the following table can be used to find their nature:",
+          "title": "SCROLLS (III.B.)"
+        },
+        {
+          "page": 127,
+          "table": {
+            "rows": [
+              [
+                "01-70 Magic-user",
+                "then 01-10 Illusionist"
+              ],
+              [
+                "71-00 Cleric",
+                "then 01-25 Druid"
+              ]
+            ],
+            "headers": [
+              "First Roll",
+              "Second Roll"
+            ]
+          }
+        },
+        {
+          "page": 127,
+          "text": "Only the indicated class of character can use the scroll, except thieves. Protection scrolls can be read by any class or race of character even without a magic spell."
+        },
+        {
+          "page": 128,
+          "text": "Spell Level of Scroll Spells: All scroll spells are assumed to be written so as to make it as easy and quick as possible for the writer. Thus, the level of the spell, its characteristics with respect to range, duration, area of effect, etc., where level is a factor, is typically but 1 level higher than that required to actually use the spell, but never below 6th level of experience. Thus, a sixth level magic-user spell is written at 13th level of ability, a seventh at 15th level, etc. A scroll fireball or lightning bolt spell is of 6 dice (6d6) in most cases, but as DM you may decide to make certain scroll spells more powerful by increasing the level at which they are written; however, this will certainly affect the chance of spell failure as given below:\n\nMagic Spell Failure: If a spell-user acquires a scroll with a spell(s) of a level(s) not yet usable by the character, the spell-user may still attempt to use the spell; the chance of failure, or other bad effect, is 5% per level difference between the character’s present level and the level of magic use at which the spell could be used. For example, a 1st level magic-user finds a scroll with a wish spell inscribed upon it. The chance of failure is 85%, as wish is a spell of 9th level magic attained at 18th level of magic use — 18 − 1 = 17 × 5% = 85%. Dice are rolled, and any score of 85 or less indicates failure of some sort, and the following table is consulted:"
+        },
+        {
+          "page": 128,
+          "table": {
+            "rows": [
+              [
+                "1-3",
+                "95%",
+                "5%"
+              ],
+              [
+                "4-6",
+                "85%",
+                "15%"
+              ],
+              [
+                "7-9",
+                "75%",
+                "25%"
+              ],
+              [
+                "10-12",
+                "65%",
+                "35%"
+              ],
+              [
+                "13-15",
+                "50%",
+                "50%"
+              ],
+              [
+                "16 and up",
+                "30%",
+                "70%"
+              ]
+            ],
+            "headers": [
+              "Level Difference",
+              "Total Failure",
+              "Reverse or Harmful Effect"
+            ]
+          }
+        },
+        {
+          "page": 128,
+          "text": "Use of Scroll Spells: When any given scroll is read for purposes of copying the spell’s formula (so as to be able to “know” it) or to release its magic, the writing completely and permanently disappears from the scroll. The magic content of the spell is bound up in the writing, and use releases and erases it. Thus, reading a spell from a scroll of 7 spells makes the thing a scroll of 6 spells. No matter what a player may attempt, a scroll spell is usable but once and once only. No exceptions should be made save in the case where you have a special magic item in mind — perhaps a scroll which can be read from once per week or whatever — and always only in rare finds.\n\nNote Regarding Use Of Scroll Spells: Those characters able to read and employ scroll spells may do so regardless of other restrictions, and once the spell is known, it is not necessary to use a special read magic in order to effect its powers. Reading of such scrolls is possible even to magic-users who are otherwise unable to employ such a spell for any reason whatsoever, be it inability to learn or above level of use — although in the latter case there is a chance of spell failure (q.v.). Ability to use scroll spells does not permit a cleric to use a druid spell, a magic-user spell, or a magic-user to use a cleric spell. Likewise, it does not extend the ability of spell use to non-spell-using characters except with respect to protection scrolls.\n\nSpell Level Range: This gives the parameters for random determination of spell level for those scrolls you do not set beforehand. When spell level is determined it is a simple matter to randomly find which particular spell it is by consulting the appropriate SPELL TABLES (Cf. PLAYER’S HANDBOOK)."
         }
       ],
       "incomplete": false,
@@ -11962,6 +12274,84 @@
             ]
           },
           "title": "III.B. SCROLLS*"
+        },
+        {
+          "page": 127,
+          "text": "Scrolls will generally be found in cylinders — tubes of ivory, jade, leather, metal, or wood. You may require that players read certain magic runes/writings inscribed on tubes in order to open the container in some cases. This enables you to have read magic (or comprehend languages) spells taken and used, as well as giving the possibility for traps (symbols, explosive runes) and curses along with a powerful scroll.\n\nEach scroll is written in its own magical cypher, so to understand what sort of scroll has been found the ability to read magic must be available. Once a scroll is read to determine its contents, a read magic will not be needed at a subsequent time to invoke the magic. Note that even a map will appear magical until the proper spell is used. Reading a scroll to find its contents does not invoke its magic unless it is a specially triggered curse. The latter scroll appears to be a scroll of any sort. It radiates no evil or special aura beyond the magical.\n\nScrolls not read to determine contents immediately are from 5% to 30% likely to fade; it is your option to set the percentage or use a d6 to randomly determine it for each scroll.\n\nWhen scrolls are examined, the following table can be used to find their nature:",
+          "title": "SCROLLS (III.B.)"
+        },
+        {
+          "page": 127,
+          "table": {
+            "rows": [
+              [
+                "01-70 Magic-user",
+                "then 01-10 Illusionist"
+              ],
+              [
+                "71-00 Cleric",
+                "then 01-25 Druid"
+              ]
+            ],
+            "headers": [
+              "First Roll",
+              "Second Roll"
+            ]
+          }
+        },
+        {
+          "page": 127,
+          "text": "Only the indicated class of character can use the scroll, except thieves. Protection scrolls can be read by any class or race of character even without a magic spell."
+        },
+        {
+          "page": 128,
+          "text": "Spell Level of Scroll Spells: All scroll spells are assumed to be written so as to make it as easy and quick as possible for the writer. Thus, the level of the spell, its characteristics with respect to range, duration, area of effect, etc., where level is a factor, is typically but 1 level higher than that required to actually use the spell, but never below 6th level of experience. Thus, a sixth level magic-user spell is written at 13th level of ability, a seventh at 15th level, etc. A scroll fireball or lightning bolt spell is of 6 dice (6d6) in most cases, but as DM you may decide to make certain scroll spells more powerful by increasing the level at which they are written; however, this will certainly affect the chance of spell failure as given below:\n\nMagic Spell Failure: If a spell-user acquires a scroll with a spell(s) of a level(s) not yet usable by the character, the spell-user may still attempt to use the spell; the chance of failure, or other bad effect, is 5% per level difference between the character’s present level and the level of magic use at which the spell could be used. For example, a 1st level magic-user finds a scroll with a wish spell inscribed upon it. The chance of failure is 85%, as wish is a spell of 9th level magic attained at 18th level of magic use — 18 − 1 = 17 × 5% = 85%. Dice are rolled, and any score of 85 or less indicates failure of some sort, and the following table is consulted:"
+        },
+        {
+          "page": 128,
+          "table": {
+            "rows": [
+              [
+                "1-3",
+                "95%",
+                "5%"
+              ],
+              [
+                "4-6",
+                "85%",
+                "15%"
+              ],
+              [
+                "7-9",
+                "75%",
+                "25%"
+              ],
+              [
+                "10-12",
+                "65%",
+                "35%"
+              ],
+              [
+                "13-15",
+                "50%",
+                "50%"
+              ],
+              [
+                "16 and up",
+                "30%",
+                "70%"
+              ]
+            ],
+            "headers": [
+              "Level Difference",
+              "Total Failure",
+              "Reverse or Harmful Effect"
+            ]
+          }
+        },
+        {
+          "page": 128,
+          "text": "Use of Scroll Spells: When any given scroll is read for purposes of copying the spell’s formula (so as to be able to “know” it) or to release its magic, the writing completely and permanently disappears from the scroll. The magic content of the spell is bound up in the writing, and use releases and erases it. Thus, reading a spell from a scroll of 7 spells makes the thing a scroll of 6 spells. No matter what a player may attempt, a scroll spell is usable but once and once only. No exceptions should be made save in the case where you have a special magic item in mind — perhaps a scroll which can be read from once per week or whatever — and always only in rare finds.\n\nNote Regarding Use Of Scroll Spells: Those characters able to read and employ scroll spells may do so regardless of other restrictions, and once the spell is known, it is not necessary to use a special read magic in order to effect its powers. Reading of such scrolls is possible even to magic-users who are otherwise unable to employ such a spell for any reason whatsoever, be it inability to learn or above level of use — although in the latter case there is a chance of spell failure (q.v.). Ability to use scroll spells does not permit a cleric to use a druid spell, a magic-user spell, or a magic-user to use a cleric spell. Likewise, it does not extend the ability of spell use to non-spell-using characters except with respect to protection scrolls.\n\nSpell Level Range: This gives the parameters for random determination of spell level for those scrolls you do not set beforehand. When spell level is determined it is a simple matter to randomly find which particular spell it is by consulting the appropriate SPELL TABLES (Cf. PLAYER’S HANDBOOK)."
         }
       ],
       "incomplete": false,
@@ -11993,6 +12383,84 @@
             ]
           },
           "title": "III.B. SCROLLS*"
+        },
+        {
+          "page": 127,
+          "text": "Scrolls will generally be found in cylinders — tubes of ivory, jade, leather, metal, or wood. You may require that players read certain magic runes/writings inscribed on tubes in order to open the container in some cases. This enables you to have read magic (or comprehend languages) spells taken and used, as well as giving the possibility for traps (symbols, explosive runes) and curses along with a powerful scroll.\n\nEach scroll is written in its own magical cypher, so to understand what sort of scroll has been found the ability to read magic must be available. Once a scroll is read to determine its contents, a read magic will not be needed at a subsequent time to invoke the magic. Note that even a map will appear magical until the proper spell is used. Reading a scroll to find its contents does not invoke its magic unless it is a specially triggered curse. The latter scroll appears to be a scroll of any sort. It radiates no evil or special aura beyond the magical.\n\nScrolls not read to determine contents immediately are from 5% to 30% likely to fade; it is your option to set the percentage or use a d6 to randomly determine it for each scroll.\n\nWhen scrolls are examined, the following table can be used to find their nature:",
+          "title": "SCROLLS (III.B.)"
+        },
+        {
+          "page": 127,
+          "table": {
+            "rows": [
+              [
+                "01-70 Magic-user",
+                "then 01-10 Illusionist"
+              ],
+              [
+                "71-00 Cleric",
+                "then 01-25 Druid"
+              ]
+            ],
+            "headers": [
+              "First Roll",
+              "Second Roll"
+            ]
+          }
+        },
+        {
+          "page": 127,
+          "text": "Only the indicated class of character can use the scroll, except thieves. Protection scrolls can be read by any class or race of character even without a magic spell."
+        },
+        {
+          "page": 128,
+          "text": "Spell Level of Scroll Spells: All scroll spells are assumed to be written so as to make it as easy and quick as possible for the writer. Thus, the level of the spell, its characteristics with respect to range, duration, area of effect, etc., where level is a factor, is typically but 1 level higher than that required to actually use the spell, but never below 6th level of experience. Thus, a sixth level magic-user spell is written at 13th level of ability, a seventh at 15th level, etc. A scroll fireball or lightning bolt spell is of 6 dice (6d6) in most cases, but as DM you may decide to make certain scroll spells more powerful by increasing the level at which they are written; however, this will certainly affect the chance of spell failure as given below:\n\nMagic Spell Failure: If a spell-user acquires a scroll with a spell(s) of a level(s) not yet usable by the character, the spell-user may still attempt to use the spell; the chance of failure, or other bad effect, is 5% per level difference between the character’s present level and the level of magic use at which the spell could be used. For example, a 1st level magic-user finds a scroll with a wish spell inscribed upon it. The chance of failure is 85%, as wish is a spell of 9th level magic attained at 18th level of magic use — 18 − 1 = 17 × 5% = 85%. Dice are rolled, and any score of 85 or less indicates failure of some sort, and the following table is consulted:"
+        },
+        {
+          "page": 128,
+          "table": {
+            "rows": [
+              [
+                "1-3",
+                "95%",
+                "5%"
+              ],
+              [
+                "4-6",
+                "85%",
+                "15%"
+              ],
+              [
+                "7-9",
+                "75%",
+                "25%"
+              ],
+              [
+                "10-12",
+                "65%",
+                "35%"
+              ],
+              [
+                "13-15",
+                "50%",
+                "50%"
+              ],
+              [
+                "16 and up",
+                "30%",
+                "70%"
+              ]
+            ],
+            "headers": [
+              "Level Difference",
+              "Total Failure",
+              "Reverse or Harmful Effect"
+            ]
+          }
+        },
+        {
+          "page": 128,
+          "text": "Use of Scroll Spells: When any given scroll is read for purposes of copying the spell’s formula (so as to be able to “know” it) or to release its magic, the writing completely and permanently disappears from the scroll. The magic content of the spell is bound up in the writing, and use releases and erases it. Thus, reading a spell from a scroll of 7 spells makes the thing a scroll of 6 spells. No matter what a player may attempt, a scroll spell is usable but once and once only. No exceptions should be made save in the case where you have a special magic item in mind — perhaps a scroll which can be read from once per week or whatever — and always only in rare finds.\n\nNote Regarding Use Of Scroll Spells: Those characters able to read and employ scroll spells may do so regardless of other restrictions, and once the spell is known, it is not necessary to use a special read magic in order to effect its powers. Reading of such scrolls is possible even to magic-users who are otherwise unable to employ such a spell for any reason whatsoever, be it inability to learn or above level of use — although in the latter case there is a chance of spell failure (q.v.). Ability to use scroll spells does not permit a cleric to use a druid spell, a magic-user spell, or a magic-user to use a cleric spell. Likewise, it does not extend the ability of spell use to non-spell-using characters except with respect to protection scrolls.\n\nSpell Level Range: This gives the parameters for random determination of spell level for those scrolls you do not set beforehand. When spell level is determined it is a simple matter to randomly find which particular spell it is by consulting the appropriate SPELL TABLES (Cf. PLAYER’S HANDBOOK)."
         }
       ],
       "incomplete": false,
@@ -12029,6 +12497,84 @@
             ]
           },
           "title": "III.B. SCROLLS*"
+        },
+        {
+          "page": 127,
+          "text": "Scrolls will generally be found in cylinders — tubes of ivory, jade, leather, metal, or wood. You may require that players read certain magic runes/writings inscribed on tubes in order to open the container in some cases. This enables you to have read magic (or comprehend languages) spells taken and used, as well as giving the possibility for traps (symbols, explosive runes) and curses along with a powerful scroll.\n\nEach scroll is written in its own magical cypher, so to understand what sort of scroll has been found the ability to read magic must be available. Once a scroll is read to determine its contents, a read magic will not be needed at a subsequent time to invoke the magic. Note that even a map will appear magical until the proper spell is used. Reading a scroll to find its contents does not invoke its magic unless it is a specially triggered curse. The latter scroll appears to be a scroll of any sort. It radiates no evil or special aura beyond the magical.\n\nScrolls not read to determine contents immediately are from 5% to 30% likely to fade; it is your option to set the percentage or use a d6 to randomly determine it for each scroll.\n\nWhen scrolls are examined, the following table can be used to find their nature:",
+          "title": "SCROLLS (III.B.)"
+        },
+        {
+          "page": 127,
+          "table": {
+            "rows": [
+              [
+                "01-70 Magic-user",
+                "then 01-10 Illusionist"
+              ],
+              [
+                "71-00 Cleric",
+                "then 01-25 Druid"
+              ]
+            ],
+            "headers": [
+              "First Roll",
+              "Second Roll"
+            ]
+          }
+        },
+        {
+          "page": 127,
+          "text": "Only the indicated class of character can use the scroll, except thieves. Protection scrolls can be read by any class or race of character even without a magic spell."
+        },
+        {
+          "page": 128,
+          "text": "Spell Level of Scroll Spells: All scroll spells are assumed to be written so as to make it as easy and quick as possible for the writer. Thus, the level of the spell, its characteristics with respect to range, duration, area of effect, etc., where level is a factor, is typically but 1 level higher than that required to actually use the spell, but never below 6th level of experience. Thus, a sixth level magic-user spell is written at 13th level of ability, a seventh at 15th level, etc. A scroll fireball or lightning bolt spell is of 6 dice (6d6) in most cases, but as DM you may decide to make certain scroll spells more powerful by increasing the level at which they are written; however, this will certainly affect the chance of spell failure as given below:\n\nMagic Spell Failure: If a spell-user acquires a scroll with a spell(s) of a level(s) not yet usable by the character, the spell-user may still attempt to use the spell; the chance of failure, or other bad effect, is 5% per level difference between the character’s present level and the level of magic use at which the spell could be used. For example, a 1st level magic-user finds a scroll with a wish spell inscribed upon it. The chance of failure is 85%, as wish is a spell of 9th level magic attained at 18th level of magic use — 18 − 1 = 17 × 5% = 85%. Dice are rolled, and any score of 85 or less indicates failure of some sort, and the following table is consulted:"
+        },
+        {
+          "page": 128,
+          "table": {
+            "rows": [
+              [
+                "1-3",
+                "95%",
+                "5%"
+              ],
+              [
+                "4-6",
+                "85%",
+                "15%"
+              ],
+              [
+                "7-9",
+                "75%",
+                "25%"
+              ],
+              [
+                "10-12",
+                "65%",
+                "35%"
+              ],
+              [
+                "13-15",
+                "50%",
+                "50%"
+              ],
+              [
+                "16 and up",
+                "30%",
+                "70%"
+              ]
+            ],
+            "headers": [
+              "Level Difference",
+              "Total Failure",
+              "Reverse or Harmful Effect"
+            ]
+          }
+        },
+        {
+          "page": 128,
+          "text": "Use of Scroll Spells: When any given scroll is read for purposes of copying the spell’s formula (so as to be able to “know” it) or to release its magic, the writing completely and permanently disappears from the scroll. The magic content of the spell is bound up in the writing, and use releases and erases it. Thus, reading a spell from a scroll of 7 spells makes the thing a scroll of 6 spells. No matter what a player may attempt, a scroll spell is usable but once and once only. No exceptions should be made save in the case where you have a special magic item in mind — perhaps a scroll which can be read from once per week or whatever — and always only in rare finds.\n\nNote Regarding Use Of Scroll Spells: Those characters able to read and employ scroll spells may do so regardless of other restrictions, and once the spell is known, it is not necessary to use a special read magic in order to effect its powers. Reading of such scrolls is possible even to magic-users who are otherwise unable to employ such a spell for any reason whatsoever, be it inability to learn or above level of use — although in the latter case there is a chance of spell failure (q.v.). Ability to use scroll spells does not permit a cleric to use a druid spell, a magic-user spell, or a magic-user to use a cleric spell. Likewise, it does not extend the ability of spell use to non-spell-using characters except with respect to protection scrolls.\n\nSpell Level Range: This gives the parameters for random determination of spell level for those scrolls you do not set beforehand. When spell level is determined it is a simple matter to randomly find which particular spell it is by consulting the appropriate SPELL TABLES (Cf. PLAYER’S HANDBOOK)."
         }
       ],
       "incomplete": false,
@@ -12065,6 +12611,73 @@
             ]
           },
           "title": "II. MAP TABLE"
+        },
+        {
+          "page": 120,
+          "text": "If a map is indicated, you must generate a number between 01 and 00 to discover what the map leads to. However, the contents of the map itself are a problem, for how can it be possible to direct each DM properly considering the infinite number of possibilities under which the map will be located? The answer is that this writer can only suggest. A map should never list its treasure, only show its location.\n\nWhen a map is purposely placed by the DM it is obviously incumbent upon him or her to satisfy both its requirements — to what it leads and where it leads. Randomly discovered maps are not an overwhelming problem. In the dungeon they can show a route down, up or (if the lair is at an edge of the level map) off into an area you have not yet drawn. Use the RANDOM DUNGEON GENERATION tables to set out a course which their map will “show”. There is no reason why the treasure cannot be guarded, or why monsters cannot be encountered along the way, as long as the whole fits reasonably together, i.e. the map owner placed the guards or was unable to get the treasure because of these monsters. Generally, the whole route can be quite long or only a few hundred feet. If the treasure is particularly rich you might wish to have it hidden leagues away in another lost dungeon, along the course of a long underground river, or something similar. The direction of your campaign is strictly your own province.\n\nMaps found outdoors in a monster’s lair can lead into an underground labyrinth, a few miles in the wilderness to some hidey-hole, lair, ruins, or even in a town. Direction is easily determined by a quick roll of d8, basing the compass on 1 being north (or whatever) and simply counting round (2 is northeast, 3 is east, etc.). The table below may be used as a guide if you wish:",
+          "title": "II. MAP TABLE"
+        },
+        {
+          "page": 120,
+          "table": {
+            "rows": [
+              [
+                "01-20",
+                "labyrinth of caves found in the lair"
+              ],
+              [
+                "21-60*",
+                "outdoors, 5-8 miles distant"
+              ],
+              [
+                "61-90*",
+                "outdoors, 10-40 miles distant"
+              ],
+              [
+                "91-00*",
+                "outdoors, 50-500 miles distant"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 120,
+          "text": "* Treasure shown on the map is:"
+        },
+        {
+          "page": 120,
+          "table": {
+            "rows": [
+              [
+                "01-10",
+                "buried and unguarded"
+              ],
+              [
+                "11-20",
+                "hidden in water"
+              ],
+              [
+                "21-70",
+                "guarded in a lair"
+              ],
+              [
+                "71-80",
+                "somewhere in a ruins"
+              ],
+              [
+                "81-90",
+                "in a burial crypt"
+              ],
+              [
+                "91-00",
+                "secreted in a town"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 120,
+          "text": "Elaborate as you see fit. For containment, concealment and trapping, refer to the tables given with the RANDOM DUNGEON GENERATION.\n\nNote that relatively low-value treasures will not be as well guarded as those of great value."
         }
       ],
       "incomplete": false,
@@ -14991,6 +15604,15 @@
           "page": 165,
           "title": "Swords (III.G.)",
           "text": "All magic swords receive their stated bonus both for purposes of hitting (as a bonus to the “to hit” die) and for damage (as +1, +2, +3, etc. addition to hit points of damage scored). The special features of listed swords are described below. Thereafter, considerations of unusual aspects of swords are listed, i.e. intelligence, abilities, powers, purpose, alignment, languages, and ego. Finally, the effects of unusual swords are dealt with. Note that few swords will have any unusual aspects."
+        },
+        {
+          "page": 165,
+          "text": "Sword +4, Defender, gives its wielder the option of using all, some, or none of the +4 bonus in defense against any opponent using a hand held weapon such as a dagger, mace, spear (not hurled), sword, etc. For example, the wielder can on the 1st round of battle opt to use the sword as +2 and save the other 2 bonus factors to be added on to his or her armor class. This can be done each round.",
+          "source": {
+            "book": "Dungeon Masters Guide",
+            "edition": "1e",
+            "printing": "2012 Premium reprint of the 1979 first edition"
+          }
         }
       ],
       "incomplete": false,

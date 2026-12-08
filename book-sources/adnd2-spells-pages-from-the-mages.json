@@ -211,6 +211,19 @@
         {
           "page": 10,
           "text": "linked creature. Conversely, if the linked creature is damaged or hurt, the caster will be hurt as well.\n\nSaving throws, ability checks, and Armor Class are consid-ered those of the individual attackedùonly the effect is car-ried over to the partner in the death link. The only exception is that if the linked creature dies, the caster survives unless enough hit points of damage have been received through the link to prove fatal. Both curative and destructive spells cross the linkùhealing one party heals the other.\n\nOnce cast, the spell cannot be ended by either party until its duration runs out or one or the other party physically leaves the plane of existence the other occupies. Distance be-tween the parties (except at the initial casting) has no effect on this spell.\n\nThe death link is occasionally used as a tool of revenge by powerful mages against individuals weaker than themselves, but it is more often used as a vouchsafe to protect one side or the other in negotiationsùif both sides can be hurt by a single act of treachery, then both sides tend to negotiate in better faith."
+        },
+        {
+          "page": 128,
+          "title": "Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Death Link",
+                "8th (Nec)",
+                "10"
+              ]
+            ]
+          }
         }
       ],
       "incomplete": false,
@@ -406,7 +419,7 @@
               [
                 "Thunderlance",
                 "4th (Ev)",
-                "126"
+                "15"
               ]
             ]
           }
@@ -421,7 +434,32 @@
       "sections": [
         {
           "page": 16,
-          "text": "Censure (Priest Spell)\n\n(Conjuration/Summoning)\n\nLevel: 4 Sphere: All Range: Touch Components: V, S, M Duration: 12 hours/level Casting Time: 7 Area of Effect: 1 creature Saving Throw: Neg.\n\nTo enact this spell, the priest must touch the subject crea-ture with his or her holy symbol. If a successful attack roll in-dicates the priest has done so, the priest then by word and gesture “casts out” the creature, which is allowed a saving throw vs. spell. If this fails, the creature is marked by the spell. The mark is visible to the casting priest and all follow-ers of the same faith. Priests of the same alignment who wor-ship other deities instinctively react to a censured creature with fear, hatred, and aversion, and will not trust nor will-ingly aid it.\n\nThe followers of the faith (those able to see the mark) will refuse to aid or even approach the censured creature, ignoring it if it attempts to deal with them or driving it away if it tries to enter a building, a home, or even a territory controlled by one who can see the mark.\n\nThe mark shines clearly through clothing or disguises, but is invisible to the one bearing it. The bearer may not even know of its existence if it was bestowed in a battle or while the creature was asleep or unconscious. Worshipers can thus readily spy upon and follow those marked as enemies, even in crowds or busy city streets.\n\nThe mark will be revealed by a detect magic spell and can readily be removed by means of a dispel magic spell. Priests are warned that misuse of such a spell will bring about divine dis-favor.\n\nHold Vapor\n\n(Abjuration)\n\nLevel: 3 Range: 10 yards/level Components: V, S, M Duration: Special Casting Time: 3 Area of Effect: Globe with radius of 20 feet + 10 feet/level Saving Throw: Special\n\nThis spell allows a wizard to halt and prevent the further movement of any visible cloud or vapor within the spell’s range and area. Such clouds include gaseous breath weapons,"
+          "text": "Censure (Priest Spell)\n\n(Conjuration/Summoning)\n\nLevel: 4 Sphere: All Range: Touch Components: V, S, M Duration: 12 hours/level Casting Time: 7 Area of Effect: 1 creature Saving Throw: Neg.\n\nTo enact this spell, the priest must touch the subject crea-ture with his or her holy symbol. If a successful attack roll in-dicates the priest has done so, the priest then by word and gesture “casts out” the creature, which is allowed a saving throw vs. spell. If this fails, the creature is marked by the spell. The mark is visible to the casting priest and all follow-ers of the same faith. Priests of the same alignment who wor-ship other deities instinctively react to a censured creature with fear, hatred, and aversion, and will not trust nor will-ingly aid it.\n\nThe followers of the faith (those able to see the mark) will refuse to aid or even approach the censured creature, ignoring it if it attempts to deal with them or driving it away if it tries to enter a building, a home, or even a territory controlled by one who can see the mark.\n\nThe mark shines clearly through clothing or disguises, but is invisible to the one bearing it. The bearer may not even know of its existence if it was bestowed in a battle or while the creature was asleep or unconscious. Worshipers can thus readily spy upon and follow those marked as enemies, even in crowds or busy city streets.\n\nThe mark will be revealed by a detect magic spell and can readily be removed by means of a dispel magic spell. Priests are warned that misuse of such a spell will bring about divine dis-favor."
+        },
+        {
+          "page": 128,
+          "title": "Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Censure",
+                "4th (All)",
+                "16"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Pages from the Mages",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-spell:adnd2-spells-pages-from-the-mages:holdvapor-16-1-55279": {
+      "sections": [
+        {
+          "page": 16,
+          "text": "Hold Vapor\n\n(Abjuration)\n\nLevel: 3 Range: 10 yards/level Components: V, S, M Duration: Special Casting Time: 3 Area of Effect: Globe with radius of 20 feet + 10 feet/level Saving Throw: Special\n\nThis spell allows a wizard to halt and prevent the further movement of any visible cloud or vapor within the spell’s range and area. Such clouds include gaseous breath weapons,"
         },
         {
           "page": 17,
@@ -433,8 +471,8 @@
           "table": {
             "rows": [
               [
-                "Censure",
-                "4th (All)",
+                "Hold Vapor",
+                "3rd (Abj)",
                 "16"
               ]
             ]
@@ -489,7 +527,7 @@
               [
                 "Blade of Doom",
                 "6th (Ev)",
-                "112"
+                "17,112"
               ]
             ]
           }
@@ -644,18 +682,6 @@
           "text": "Bowgentle's Fleeting Journey\n\n(Alteration)\n\nLevel: 5 Range: Touch Components: V, S, M Duration: Special Casting Time: 5 Area of Effect: 1 creature Saving Throw: Neg.\n\nBy casting this spell and touching the target creature, the caster sends that individual to another location within sight. The individual remains at the location for one round, at the end of which time he is teleported back to his original loca-tion.\n\nThis teleportation must be to an area viewed and pointed at by the spellcaster when casting the spell. The range is up to 20 yards per level horizontally and 10 yards per level verti-cally. The teleportation operates as the 5th-level wizard spell of the same name, but the location will not be less familiar than “seen casually.” The individual might teleport high or low as listed, but if teleported into a solid object is not slain, but rather pushed into the Astral Plane. An individual pushed into the Astral Plane must get back to the Realms on his own, as the spell will not return him.\n\nShould the teleportation be successful, the individual can immediately act in the next round, performing any one-round action (most spell casting, moving, attacking, picking up an item, etc.). A maximum of 500 pounds of character and equipment can be teleported in this fashion. If the character is overloaded (or secured by chains, ropes, webs, or other ties), the teleportation fails.\n\nAt 15th level, the caster can send the recipient of the spell to a location for two full rounds instead of one. Regardless of level, the caster cannot send himself anywhere with this spell, or send dead bodies or inanimate objects alone.\n\nThe material component of this spell is a small ball of un-cured rubber."
         },
         {
-          "page": 26,
-          "text": "Briel’s Book of Shadows\n\nhis untitled volume is a large, leather-bound folio with 21 wrinkled, dog-eared sheets of parchment sewn in place. It has received heavy (though careful) handling and is obviously a workbook, full of scribbled notes and thoughts, rather than a formal compendium of spells. This untitled, an-cient volume has traditionally been known as Briel’s Book of Shadows, as it is thought to be the work of the Archmage Briel when he was but an apprentice under the tutelage of the great Aumvor the Undying (now believed to be a lich whose lair is somewhere in the vast mountain ranges of the North). The sage Ubergast of Amn points out that the informal hand-writing found in the book closely resembles that preserved in a letter in the archives of Baldur’s Gate, wherein Briel wrote of his intention to found a school of wizardry there. Certainly no other claimant to authorship has declared himself, nor has any name been advanced as more than speculation by sages.\n\nThe book’s inscriptions are rambling, and the pages are much stained with various liquids and powders used as ingre-dients in spells, spell inks, and in the making of a homuncu-lus. Its useful contents are as follows:\n\nA section about the cantrip spell. The complete spells affect normal fires, scatterspray (unique), shield, and write.\n\nThe magical and medicinal uses of alicorns (unicorn horns).\n\nA recipe, copied from another source, for the making of a homunculus (see the Monstrous ManualÖ tome).\n\nThe section about the cantrip spell covers four uses: elimi-nating natural vermin (fleas, lice, etc.) from a creature of up to man-size, causing natural plants or vegetable matter to wilt (as much as a small bouquet), knotting the end a rope (square knot, bowline, etc.), and creating smoke puffs (small rings or balls, the color of which can be varied at will). Each of these can be learned after one week of study by someone who knows the cantrip spell. Specifics of the other matters follow.\n\nScatterspray\n\n(Alteration)\n\nLevel: 1 Range: 10 yards/level Components: V, S, M Duration: 1 round Casting Time: 1 Area of Effect: 10-foot radius Saving Throw: Neg."
-        },
-        {
-          "page": 26,
-          "text": "Upon casting this spell, the mage can point to any collec-tion of small, unsecured items grouped together within the spell’s range and cause them to fly off in all directions simul-taneously. The items will fly 10 feet in random directions, re-bound against the limits of the spell, and bounce around in-side the area of effect for one round, damaging those caught in the area.\n\nNo less than six items or more than 14 can be affected. The items can be no larger than chicken eggs and are typically such things as coins, marbles, gems, dice, or sling bullets. Items that are in pouches or otherwise restrained are not af-fected, though those in an open pouch could be enchanted by this spell.\n\nCreatures of size S generally take 1d6 points of damage from the shrapnel while those of size M take 1d4 and those of size L and larger are unharmed. A successful saving throw vs. spell negates the damage. Small creatures flying into a scatterspray must successfully save vs. spell or be grounded, unable to fly, for 1d4 turns. Size M or larger flying creatures are unharmed. Magical protections such as shield, wall of force, Bigby’s hands, and protection from normal missiles will protect those within from the effects of the spray. The caster is always unharmed by the spray, even if within its area of effect.\n\nThe damage from the scatterspray spell assumes hard ob-jects are used for missiles. Eggs, fruit, and other soft objects can be used, but this reduces damage by 2 points in all cases\n\n(down to a minimum of 0). Spellcasting is not possible from inside a spray if the spellcasting opponent fails a saving throw vs. spell.\n\nThe material components of this spell are a flint and steel or tinderbox.\n\nThe Uses of Alicorns\n\nAlicorns, or the horns of unicorns, are rare and precious things, seldom gained by a user of magic, so it behooves one not to waste or misuse them if they are acquired. Often the\n\nhorns of other creatures will be sold or offered as alicorns; the powers and properties below are unique to alicorns, and test-ing will avoid deception.\n\nWhen a unicorn lives, its intact horn has strong magical powers, notably the ability to call upon Silverymoon (the “di-vine unicorn” of the Realms pantheon) for one priestly spell of any sort per day, something seldom done (some say Sil-vanus grants such magic). Unicorns cannot be coerced into such use of their hornsùnor do the horns retain this power if removed from the host, or if the unicorn is slain.\n\nOther powers do continue after the separation from the living beast, and these should be carefully noted; most im-portant, they are sovereign remedies against poison. Upon direct contact with any poisonùliquid, solid, or vaporùa unicorn’s horn turns from its usual ivory hue to purple, the intensity of the color (mauve through black) deepening ac-"
-        },
-        {
-          "page": 27,
-          "text": "cording to the efficacy of the poison. This effect fades 1d4 rounds after the cessation of contact. Some very rare al-icorns are naturally of a hue other than ivory, but they are never purple and only turn that color when poison is pre-sent. Powdered unicorn horn, taken internally (washed down with water or wine) is an antidote to all ingested poi-sons, neutralizing them immediately and preventing any fur-ther damage. Rubbing an envenomed blade, spearhead or arrow-tip with powdered or whole alicorn will remove and negate the poison so effectively that the process of removal itself is not dangerous. A unicorn horn carried next to the skin confers upon any creature a +7 bonus to all saving throws of any kind.\n\nDruids have found that a faerie fire spell cast upon a whole alicorn or piece of alicorn lasts for 44 rounds. The efficacy of a mending spell is increased by touching a part of the item to be mended with an alicorn during casting; magical items can be made wholeùalthough their dweomer is not restoredù and shattered items with many fractures (such as broken earthenware pots or crystal flasks) can be completely restored. A cantrip can be cast on an alicorn in hand such that a small blue glow can be centered upon the horn. The horn can be released by the caster, and the caster and horn separated by any distance without the light failing until the caster ceases concentration.\n\nOther powers of alicorns are rumored, but no more have yet been verified. Powdered alicorn is known to be a possible ingredient (there are herbal alternatives) in making a sweet water potion."
-        },
-        {
           "page": 128,
           "title": "Spell Index",
           "table": {
@@ -663,7 +689,36 @@
               [
                 "Bowgentle’s Fleeting Journey",
                 "5th (Alt)",
-                "28"
+                "25"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Pages from the Mages",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-spell:adnd2-spells-pages-from-the-mages:scatterspray-26-0-59915": {
+      "sections": [
+        {
+          "page": 26,
+          "text": "Scatterspray\n\n(Alteration)\n\nLevel: 1 Range: 10 yards/level Components: V, S, M Duration: 1 round Casting Time: 1 Area of Effect: 10-foot radius Saving Throw: Neg."
+        },
+        {
+          "page": 26,
+          "text": "Upon casting this spell, the mage can point to any collec-tion of small, unsecured items grouped together within the spell’s range and cause them to fly off in all directions simul-taneously. The items will fly 10 feet in random directions, re-bound against the limits of the spell, and bounce around in-side the area of effect for one round, damaging those caught in the area.\n\nNo less than six items or more than 14 can be affected. The items can be no larger than chicken eggs and are typically such things as coins, marbles, gems, dice, or sling bullets. Items that are in pouches or otherwise restrained are not af-fected, though those in an open pouch could be enchanted by this spell.\n\nCreatures of size S generally take 1d6 points of damage from the shrapnel while those of size M take 1d4 and those of size L and larger are unharmed. A successful saving throw vs. spell negates the damage. Small creatures flying into a scatterspray must successfully save vs. spell or be grounded, unable to fly, for 1d4 turns. Size M or larger flying creatures are unharmed. Magical protections such as shield, wall of force, Bigby’s hands, and protection from normal missiles will protect those within from the effects of the spray. The caster is always unharmed by the spray, even if within its area of effect.\n\nThe damage from the scatterspray spell assumes hard ob-jects are used for missiles. Eggs, fruit, and other soft objects can be used, but this reduces damage by 2 points in all cases\n\n(down to a minimum of 0). Spellcasting is not possible from inside a spray if the spellcasting opponent fails a saving throw vs. spell.\n\nThe material components of this spell are a flint and steel or tinderbox."
+        },
+        {
+          "page": 128,
+          "title": "Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Scatterspray",
+                "1st (Alt)",
+                "26"
               ]
             ]
           }
@@ -683,6 +738,19 @@
         {
           "page": 28,
           "text": "all held objects, trip or stumble if running or charging, fall if balanced on a ledge or climbing, and have any spellcasting ruined. Any missile attack launched by an affected creature will miss, and any physical attack will be at -2 to hit. Weap-ons are dropped and any weapon attack becomes a bare fists’ attack. Dropped items may well suffer damage. (The DM de-cides which saving throws, if any, apply.)\n\nThe material components for this spell are a banana peel or melon rind and a tallow candle or lump of animal fat."
+        },
+        {
+          "page": 128,
+          "title": "Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Caddelyn’s Catastrophe",
+                "5th (En/Ch)",
+                "28"
+              ]
+            ]
+          }
         }
       ],
       "incomplete": false,
@@ -757,6 +825,19 @@
         {
           "page": 32,
           "text": "of shielding or thunderlance, for example, gives the same pro-tection against both spells.)\n\nSnilloc’s snowball is considered by most mages to be a lesser form of magic missile, though it has the advantage in range at higher levels (as opposed to multiple strikes) and can be di-rected against an object as well as a creature. It is also more effective against fiery creatures.\n\nThe material component of this spell is a chunk of ice or a small bit of ivory.\n\nThere are reports of a 2nd-level variant of this spell with identical effects called Snilloc’s cream pie. These reports are unconfirmed."
+        },
+        {
+          "page": 128,
+          "title": "Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Snilloc’s Snowball",
+                "1st (Ev)",
+                "32"
+              ]
+            ]
+          }
         }
       ],
       "incomplete": false,
@@ -803,7 +884,7 @@
               [
                 "Vocalize",
                 "2nd (Alt)",
-                "119"
+                "33"
               ]
             ]
           }
@@ -882,7 +963,7 @@
               [
                 "Snilloc’s Major Missile",
                 "5th (Ev)",
-                "32"
+                "33"
               ]
             ]
           }
@@ -1077,7 +1158,7 @@
               [
                 "Shroud of Flame",
                 "5th (Ev)",
-                "104"
+                "37,104"
               ]
             ]
           }
@@ -1382,6 +1463,27 @@
           "text": "Darsson’s Eye in the Sky\n\n(Alteration)\n\nLevel: 4 Range: 5 yards/level Components: V, S, M Duration: Special Casting Time: 4 Area of Effect: 10-foot diameter circle Saving Throw: None\n\nBy use of this spell, a form of programmed levitation, a wiz-ard causes all people and loose objects within the area of ef-fect to move upwards to a desired height, rotate once, and re-turn to the ground. The maximum height is 10 yards per caster level, to a limit of 100 yards. The upward journey re-quires one round. Objects reaching that height then circle the vertical axis of the spell like a merry-go-round, taking one round for a full circle (any object or person at the center of the upper circle simply rotates in place). After one rotation, all affected objects descend and land gently by the end of the third round.\n\nAll affected objects rise and fall at the same rate and main-tain their relative positions to one another. If the height de-sired by the caster is solidly blocked, as by a ceiling, the ob-jects will rise as far as they can, and stop gently just before im-pact. Normally, to be affected, an object must fit entirely within the area of effect, but a single object larger than the area of effect can also be lifted by this spell.\n\nThe spell allows anyone in the area of effect to rise into the air, visually scout the area, and return safely to the ground.\n\nThe material component is the eye of a bird."
         },
         {
+          "page": 128,
+          "title": "Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Darsson’s Eye in the Sky",
+                "4th (Alt)",
+                "44"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Pages from the Mages",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-spell:adnd2-spells-pages-from-the-mages:darssonspotion-45-0-12223": {
+      "sections": [
+        {
           "page": 45,
           "text": "Darsson’s Potion\n\n(Enchantment)\n\nLevel: 4 Range: Touch Components: V, S, M Duration: 1 hour/level Casting Time: 4 Area of Effect: 1 vial of water Saving Throw: None\n\nThis spell prepares a vial of water to accept another spell, allowing the caster to make an “instant” and temporary po-tion without going through the steps normally associated with making one.\n\nThe spell’s material component is a vial containing at least one ounce of water; the water must be reasonably clean but need not be pure. The caster must touch the vial of water while casting Darsson’s potion. Immediately afterward, the wizard (or another spellcaster) must cast another spell, directed at the vial of water, using all that spell’s normal components. Rather than having its normal effect, this sec-ond spell is absorbed into the water, creating a temporary potion that can be imbibed any time during the duration of the Darsson’s potion spell. The second spell then takes effect on the imbiber as if the spell itself were cast on the imbiber (but never as if the imbiber were the caster).\n\nThe spell cast into Darsson’s potion must be 3rd level or lower in strength and must be one the caster could and would cast on himself or herself. For example, feather fall, shield, or cure light wounds could be cast into Darsson’s po-tion because they affect the caster directly. Spells like friends, identify, shocking grasp or fireball cannot be cast into Darsson’s potion because those are spells that the caster would always use to affect an object or another person. If a question arises, the DM decides whether or not the spell functions.\n\nThe secondary spell stored in Darsson’s potion has stan-dard effects according to the level and ability of the spell-caster who placed it into the elixir."
         },
@@ -1391,9 +1493,9 @@
           "table": {
             "rows": [
               [
-                "Darsson’s Eye in the Sky",
-                "4th (Alt)",
-                "44"
+                "Darsson’s Potion",
+                "4th (En)",
+                "45"
               ]
             ]
           }
@@ -1623,6 +1725,19 @@
         {
           "page": 52,
           "text": "Write\n\n(Evocation)\n\nLevel: 1 Range: 0 Components: V, S, M Duration: 1 hour/level Casting Time: 1 round Area of Effect: 1 magical spell Saving Throw: Special\n\nThis spell allows a wizard to inscribe a spell he cannot under-stand at the time (due to lack of level or Intelligence) into a tome or other compilation employed to maintain a library of spells. It in no way allows the use of the inscribed spell unless the other conditions for its use are met.\n\nThe wizard must make a successful saving throw vs. spell to carry out this procedure, with the following adjustments: +2 if the spell is up to one level greater than the highest spell level the caster currently uses; 0 if two levels higher; -1 if three or more levels higher.\n\nIf the saving throw fails, the wizard takes 1d4 points of dam-age for every level of the spell to be transcribed, and is knocked unconscious for one turn per spell level. The dam-age, if not fatal, can be healed only at the rate of 1d4 points per day, as it is damage to both the body and psyche.\n\nTranscribing the desired spell takes one hour per spell level; during this time, the wizard is in a trance state and can be sur-prised by any foe.\n\nIn addition to the writing surface upon which the spell is to be transcribed, the caster needs a fine ink composed of rare substances (a minimum cost of 200 gp per bottle, if available at all without manufacture by the wizard)."
+        },
+        {
+          "page": 128,
+          "title": "Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Write",
+                "1st (Ev)",
+                "52"
+              ]
+            ]
+          }
         }
       ],
       "incomplete": false,
@@ -1648,7 +1763,7 @@
               [
                 "Proof from Teleportation",
                 "3rd (Abj)",
-                "2"
+                "52"
               ]
             ]
           }
@@ -1853,7 +1968,7 @@
               [
                 "Worldwalk",
                 "9th (Alt)",
-                "52"
+                "56"
               ]
             ]
           }
@@ -1903,7 +2018,7 @@
               [
                 "Slumberward",
                 "2nd (Abj)",
-                "33"
+                "58"
               ]
             ]
           }
@@ -1968,11 +2083,49 @@
       "edition": "2e",
       "printing": "1995"
     },
+    "published-spell:adnd2-spells-pages-from-the-mages:melisandersharp-59-1-12431": {
+      "sections": [
+        {
+          "page": 59,
+          "text": "Melisander’s Harp\n\n(Alteration)\n\nLevel: 5 Range: 10 feet/level Components: V, S, M Duration: 1 round/level Casting Time: 5 Area of Effect: 60-foot radius Saving Throw: Neg.\n\nThe spell is named for its creator, the elven mage and Harper hero known to Realmslore as “The Last Lonely Harpist.” This spell brings into being the spectral, shadowy il-lusion of a harp that plays by itself, floating in midair. The caster has near total control over the initial position, move-ment, and playing of the harp. However, the powers of a harp cannot pass through magical barriers (such as a wall of force), and a spellcaster cannot cause the harp to come into being beyond or to move through such a barrier.\n\nThis aside, the harp can appear anywhere the caster de-sires, up to 10 feet per level distant. If the caster is within 10 feet per level of the harp, he can move it up to 10 feet per round as he wills. The harp’s playing can be turned on and off instantly and repeatedly by the silent will of the caster, and this does not affect spell duration. While the harp is playing, it has the following effects:\n\n$ All normal sound is hushed (but not negated) and avail-able light, even magical light, dims. $ All creatures and objects within 60 feet of the harp are af-fected as if by a feather fall spell with no saving throw (ren-dering most missiles useless). $ All creatures of 4+4 HD or less within 40 feet must make a saving throw vs. spell or be affected as if by a sleep spell. $ All creatures within 20 feet of the harp are slowed (no sav-ing throw).\n\nMelisander’s harp is unaffected by dispel magic or silence spells, nor can it be damaged by physical or magical attacks. A limited wish or stronger spell is required to dispel it.\n\nThe material components of this spell are a silver harp-string and at least three tears: the tears of an elf, of a maiden who sings, of a harpist (or other musician), or of the caster. Tears from different individuals can be combined in the casting."
+        },
+        {
+          "page": 128,
+          "title": "Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Melisander’s Harp",
+                "5th (Alt)",
+                "59"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Pages from the Mages",
+      "edition": "2e",
+      "printing": "1995"
+    },
     "published-spell:adnd2-spells-pages-from-the-mages:fellblade-60-0-12046": {
       "sections": [
         {
           "page": 60,
           "text": "Fellblade\n\n(Abjuration, Evocation, Necromancy)\n\nLevel: 6 Range: 0 Components: V, S, M Duration: 1 turn/level Casting Time: 1 round Area of Effect: Creates 1 blade Saving Throw: None\n\nThe casting of this spell brings into being a smoky gray, blade-shaped bar of force (up to 4 feet in length) in the caster’s grip. A fellblade passes into nothingness in an instant if it leaves the caster’s hand. (It cannot be given away or sheathed to be wielded later,) Its use therefore precludes spellcasting. It also vanishes instantly if the caster dies, becomes unconscious, or is feebleminded. Otherwise the blade can be wielded for one strike per round (normal attack roll required).\n\nThe fellblade’s strike can have one of three fell effects, se-lected by the caster prior to each attack.\n\n$ The fellblade can inflict 2d4 hit points damage, functioning as a weapon able to hit all creatures at normal chances. $ The fellblade can drain from any creature it hits the exact hit points necessary to heal all current damage to the sword-wielder, up to the maximum possessed by the target. Each time hit points are actually drained, the duration of the spell shortens by one full turn. $ The blade can inflict 1 hit point of physical damage and bestow curse (the reversed form of the 4th-level priest spell remove curse). This power can be used only thrice per day by any spellcaster, even if more than one fellblade spell is cast.\n\nThe magics used evoking this blade are potent and ex-tremely evil. Spellcasters of good or neutral alignment are at risk if they employ this spell.\n\nThe material components of this spell are a drop of the caster’s blood, a piece (any size) of cold-wrought iron, and a drop of unholy water."
+        },
+        {
+          "page": 128,
+          "title": "Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Fellblade",
+                "6th (Abj, Ev, Nec)",
+                "60"
+              ]
+            ]
+          }
         }
       ],
       "incomplete": false,
@@ -2014,14 +2167,6 @@
         {
           "page": 60,
           "text": "Immunity to Undeath\n\n(Abjuration, Necromancy)\n\nLevel: 9 Range: 0 Components: V, S, M Duration: 1 round/level Casting Time: 1 round Area of Effect: Sphere of 40-foot radius Saving Throw: None\n\nThis spell creates a globe that moves with and is centered on the caster. The perimeter of this protected area glows with a very faint blue-white radiance, visible only in gloomy or dark surroundings. All creatures can freely pass into and out of the globe.\n\nWithin the globe, all beings are rendered immune to en-ergy-draining attacks, strength-draining attacks, mental con-trol, and all undead powers that cause fear, paralyzation, aging, or death (such as a banshee wail). The undead can be turned as usual.\n\nA creature leaving the globe becomes normally vulnerable to undead attacks while it is outside the area. A being on the perimeter is protected as long as any part of its body is in con-tact with the globe.\n\nIn the globe, undead physical attacks inflict normal physi-cal damage. They cannot change form (e.g., a vampire can-not turn from gaseous to solid form or vice versa), nor can un-dead creatures be animated. Shadows and other hard-to-dis-cern undead are clearly outlined at all times while within the globe and are vulnerable to all weapons.\n\nThe caster cannot end the spell’s effects before the spell ex-pires. A successful dispel magic spell can destroy the globe. Spellcasting may be freely undertaken within the globe by any caster.\n\nThe material components of this spell are a drop of the caster’s blood, a seed from any plant, and a drop of holy water."
-        },
-        {
-          "page": 61,
-          "text": "Glanvyl’s W o r k b o o k G lanvyl’s Workbook is a small (one handspan in height,\n\nseven fingers wide, and two thick) volume constructed from two leather-covered boards held together by brass trian-gular-head nails, driven through a central spine of heavy hide to which are sewn a dozen parchment sheets. The outside front cover bears a personal rune.\n\nBeneath it, an inscription in Common reads, “Glan-vylùhis Workbook.” Both rune and inscription are burned into the leather, and the grooves are filled with molten copper which has hardened into rainbow-scarred, predominantly or-ange metal traceries. Glanvyl is an unknown mage who assembled this Work-book ù probably under the tutelage of one or more mages of greater powerùin the caravan-crossroads city of Scornubel some 300 years ago. It was hidden in a chest of silk gowns, behind a loose stone in a cellar wall of a house owned by the merchant Pentle, and before him by the illusionist and ad-venturer Alkunda Gar. After Pentle’s house was destroyed by a fire, one of the rebuilders found it and took it with stealth to the sage Bendulphin, who gave him 500 pieces of gold for it.\n\nBendulphin died of natural causes, shortly thereafter, and his son Tresk took the Workbook to Waterdeep, where he sold it to a conjurer, one Braszetor. This new owner disap-peared shortly thereafter, and his rooms were rifled by the master thief Nighteyeùor someone else who dared to use his mark. The whereabouts of the Workbook at present are un-known; Nighteye has probably traded or sold it, but he could have done either of these things with almost anyone, any-where.\n\nFrom Bendulphin’s notes, we learn that the Workbook’s 12 pages bear the following writings: cantrip and 3 pages of notes which detail how to mimic, with practice, a horn blast or sig-nal; how to catch the attention of a single individual within 60 feet; and how to make up to one pound of flammable ma-terial char and be consumed without sound, smell, or smokeùsubject to a saving throw vs. magical fire. Each effect can be learned with but a month of study. These pages pre-cede the spells write, detect magic, Leomund’s trap, and Nystul’s magic aura, one to a page, in the order given. These are fol-lowed by a page of notes on the intensities and hues of vari-ous dweomers viewed by detect magic (confused and subjec-tiveùof little practical use) and then a unique druid spell, smoke ghost (presumably copied by Glanvyl through use of a"
-        },
-        {
-          "page": 61,
-          "text": "write spell, and then found to be an untranslatable druidic prayerùor perhaps never identified by him at all). Particulars of this spell are given below. The last two pages of the Work-book contain spell-ink formulae for writing the spells haste and lightning bolt, respectively. (These are also reproduced below.)"
         },
         {
           "page": 128,
@@ -2079,149 +2224,7 @@
         },
         {
           "page": 63,
-          "text": "dragon or an explosion in the kitchen), the enchanting gourmet will seek the advice of its creator.\n\nThe enchanting gourmet can be dispelled by the caster at will, by a dispel magic spell, or by taking 6 points of damage from area effect attacks such as breath weapons, explosions, and the like.\n\nThe enchanting gourmet cannot be used to brew potions and other magical drinks, but has been used to generate sim-ple poisons and in one case to serve as a bartender. The cre-ator of this spell, Quimby of Procampur, was an impatient cook but a lover of fine food in quantity. The spell is not one normally studied by adventuring mages but is often used by retired sages and other sedentary types. The material compo-nents of this spell are a block of wood and some string.\n\nWaves of Weariness\n\n(Enchantment/Charm)\n\nLevel: 3 Range: 40 yards Components: V, S, M Duration: 1 round Casting Time: 3 Area of Effect: 1 creature Saving Throw: Special\n\nUpon casting this spell on a creature, that creature is sud-denly overcome with dizziness and exhaustion. A successful saving throw vs. spell negates this effect. Creatures of less than 12 Intelligence and Wisdom that fail this saving throw will immediately collapse for that round. They can get up again next round with no further ill effects.\n\nCreatures of 12 or greater Intelligence or Wisdom that fail the saving throw vs. spell are delayed in their actions. They attack last automatically the next round they have an action or attack.\n\nThis spell has no effect against creatures that do not sleep, such as undead and elementals. The material component is a small book of poetry, which is read aloud (a personal favorite is Translations from Kara-Tur Haiku by Lhaeo of Shadowdale)."
-        },
-        {
-          "page": 64,
-          "text": "Tome Guardian\n\nCLIMATE/TERRAIN:\n\nAny"
-        },
-        {
-          "page": 64,
-          "table": {
-            "rows": [
-              [
-                "FREQUENCY:",
-                "Very rare"
-              ],
-              [
-                "ORGANIZATION:",
-                "Solitary"
-              ]
-            ]
-          }
-        },
-        {
-          "page": 64,
-          "text": "ACTIVITY CYCLE:\n\nAny"
-        },
-        {
-          "page": 64,
-          "table": {
-            "rows": [
-              [
-                "DIET:",
-                "Fire, electricity, and heat"
-              ],
-              [
-                "INTELLIGENCE:",
-                "Average (8-10)"
-              ],
-              [
-                "TREASURE:",
-                "One guarded object"
-              ],
-              [
-                "ALIGNMENT:",
-                "Neutral"
-              ]
-            ]
-          }
-        },
-        {
-          "page": 64,
-          "table": {
-            "rows": [
-              [
-                "NO. APPEARING:",
-                "1"
-              ],
-              [
-                "ARMOR CLASS:",
-                "2"
-              ],
-              [
-                "MOVEMENT:",
-                "12 (or as guarded object moves)"
-              ]
-            ]
-          }
-        },
-        {
-          "page": 64,
-          "text": "HIT DICE: 4+4"
-        },
-        {
-          "page": 64,
-          "table": {
-            "rows": [
-              [
-                "THAC0:",
-                "15"
-              ],
-              [
-                "NO. OF ATTACKS:",
-                "1"
-              ]
-            ]
-          }
-        },
-        {
-          "page": 64,
-          "text": "DAMAGE/ATTACK: 1d4"
-        },
-        {
-          "page": 64,
-          "table": {
-            "rows": [
-              [
-                "SPECIAL ATTACKS:",
-                "Fireburst"
-              ],
-              [
-                "SPECIAL DEFENSES:",
-                "Spell immunities, healed by fire"
-              ]
-            ]
-          }
-        },
-        {
-          "page": 64,
-          "text": "MAGIC RESISTANCE: Nil"
-        },
-        {
-          "page": 64,
-          "table": {
-            "rows": [
-              [
-                "SIZE:",
-                "T (1 ’-2’ tall)"
-              ],
-              [
-                "MORALE:",
-                "Fearless (20) when bound Elite (13-14) when free"
-              ],
-              [
-                "XP VALUE:",
-                "3,000"
-              ]
-            ]
-          }
-        },
-        {
-          "page": 64,
-          "text": "The tome guardian (sometimes mistakenly heard and passed on as “tomb guardian”) is a creature of the Elemental Plane of Fire. Its na-ture and activities there are unknown, but it can be summoned to the Prime Material plane by magical means to serve as a guardian.\n\nThe tome guardian is typically bound to a magical tome (thus its name), but can also be found guarding another object instead. An object with a tome guardian can be protected by symbol or glyph as well. There are rare reports of two or more tome guardians being bound to the same item, but such reports have not been confirmed by reliable sources.\n\nTome guardians have never been known to attempt communica-tion with living beings, but can apparently hear and understand Common (and perhaps other languages).\n\nCombat: An object protected by a tome guardian typically shows no sign of being inhabited, except that it radiates a faint dweomer and a small amount of heat. The tome guardian shows its presence only when its object is touched, or when the object or the guardian itself is attacked. A tome guardian always uses this attack against a book-worm or any other creature attempting to consume or strike the ob-ject it is guarding. It never attacks a master for whom it guards an\n\nitem.\n\nThe tome guardian’s preferred method of attack, which it can use only three times per day, is a fireburst, a pencil-thin, white-hot flame; though the tome guardian can use the attack only three times per day, it cannot miss its target. Only one fireburst per round can be re-leased by a single tome guardian, and it can affect only one target per release. The fireburst can operate through clothing or armor, or even through weapons; thus, it can be used without fail against any crea-ture that touches or physically attacks the tome guardian or its pro-tected object. The fireburst can also be passed through a mental at-tack or attempt at mental communication of any kind, whether from spell, item, or natural ability, to the individual that launched the mental attack or communication.\n\nThe fireburst deals 6d4 points of internal damage (no saving throw) to any creature not immune to the effects of heat or fire. Human, demihuman, and humanoid beings who survive a fireburst attack are rendered unconscious for 1d4+1 turns unless they make a successful saving throw vs. poison, with a -3 to the roll, due to the"
-        },
-        {
-          "page": 64,
-          "text": "Pages From the Mages 9491\n\n®, Ö & ⌐ 1995 TSR, Inc. All Rights Reserved.\n\nshock of their blood boiling momentarily in the area affected by the fireburst.\n\nThe fireburst does not generate any incidental heat or flame that might damage surrounding creatures or objects (such as the item being guarded). If two or more creatures laid hands on a guarded ob-ject simultaneously, and the guardian generated a fireburst in one of them, the other(s) would not be affected or even feel it.\n\nIf the tome guardian or its object is attacked or touched, and the tome guardian is unable to launch a fireburst, it can attack normally by swiping a fiery tendril at an opponent. The attack causes only 1d4 points of damage, but sets fire to flammable materials that fail a sav-ing throw vs. magical fire. The tome guardian saves this attack for a last resort, because of its comparative weakness.\n\nA tome guardian can absorb fiery or electrical energy impinging upon it (when it guards an object, it envelops it, and thus absorbs all fire directed at the object), whether of natural or magical (fireball or lightning bolt) origin. It gains a number of hit points equal to the number of points of damage the fire(s) or shock(s) would deal to an unprotected creature; this replenishes any damage it has suffered and then increases the creature’s own hit points temporarily (for the fol-lowing 24 hours). During this time, the tome guardian can add any or all of this additional energy directly to the damage dealt by any fireburst attack(s) it makes. Heat energy, such as that caused by the\n\nheat metal spell, the guardian merely absorbs.\n\nA tome guardian is immune to the attacks of, but cannot itself harm, a fire elemental, salamander, will-o-wisp, and xag-ya. The tome guardian can also absorb and redirect any appropriate energies from these creatures’ attacks. On rare occasions, tome guardians have been known to cooperate with such creatures for mutual sur-vival and protection.\n\nCold inflicts double damage on the tome guardian; water-based at-"
-        },
-        {
-          "page": 65,
-          "text": "Tome Guardian\n\ntacks, it should be noted, do not. All physical attacks upon the ob-ject guarded do not harm the object until the guardian is destroyed, because it gathers its form into a rigid shell to ward off blows; how-ever, because of this, all such attacks inflict the maximum possible damage upon the guardian. When a guardian is in free form, physical attacks inflict normal damage.\n\nTome guardians can be affected by most spells normally, but are aided by fire, electrical, and heat attacks, and unaffected by enchant-ment/charm magic such as maze, sleep, and suggestion (although geas is an exception). Door spells (such as phase door or dimension door) do not affect guardians, and are viewed as attacks. Tome guardians can-not be psionically dominated, and anyone attempting ESP or similar mind-meeting magic, by spell, item, or natural ability, finds that at-tempts to attack, control, or change a guardian cause it to attack (and, as mentioned, that it can employ its fireburst attack through such a mental link).\n\nA tome guardian can be “driven out” of the object it is guarding by the casting of a dispel magic (the guardian receives a saving throw vs. spell; if the saving throw is successful, the creature is unaffected). Even the individual who bound the guardian to the object can dis-miss it only in this way. The guardian is seen leaving the object, even in darkness.\n\nHabitat/Society: Little is known of the tome guardian’s life on the Elemental Plane of Fire, but interactions observed on the Prime Ma-terial Plane indicate that they are on reasonably good terms with most other creatures of flame. Only fire elementals that meet the pa-rameters discussed here are summoned as tome guardians, so it is un-known if they have a weaker form (such as the lesser elemental sum-moned by a Daltim’s fiery protector spell) or develop into something else later.\n\nA mage summons the tome guardian by casting an ensnarement (sending or demand can work if the guardian’s name is known; they do have personal names), and compels it to service by the use of a bind-ing spell. The object to be guarded must be visible to the mage, who indicates it (by pointing and speaking) to the guardian. Tome guardians do not mind protecting an object, for unknown reasons of their own, and unless otherwise attacked are not hostile.\n\nThe guardian envelops, and appears to merge with, the object it has been bound to, becoming invisible. The object radiates a faint dweomer, and infravision detects the presence of the guardianùbut the creature cannot be telepathically contacted or in any way co-erced, tricked, or forced to leave its object except as described previ-ously (through the use of a dispel magic). A guardian can guard only one physical objectùand if the object is composed of readily separa-ble parts, only one part (for example, a sword or its scabbard, not both). The guarded object must be small (of less than four cubic feet volume), and nonliving. Usually magical tomes of lore are so guarded, hence the guardian’s name.\n\nAn individual can summon only one tome guardian per 24 hours. Normally, only one guardian can be bound to any object, though un-substantiated reports suggest the presence of one or more within a single item is possible. If so, the method for binding more than one tome guardian to a single object is a generally unknown process, available only through the most obscure of arcane lore.\n\nGuardians that are summoned to the Prime Material Plane but not successfully bound to an object, or who have been driven forth from the object they were guarding, assume what is known as their “free form,” and remain on the Prime Material Plane for 2d20 turns before “dwindling away,” returning to their own plane by natural means. They are not under any being’s control during this time, and attack any creature who attacks (or attempts to control) them. Oth-erwise, they are attracted to large fires, of natural origin (such as vol-canoes and forest fire) or manmade (like bonfires, forges, or even iso-"
-        },
-        {
-          "page": 65,
-          "text": "Pages From the Mages 9491\n\n®, Ö & ⌐ 1995 TSR. Inc. All Rights Reserved.\n\nlated campfires).\n\nA tome guardian can be bound to a magical item, serving as a pro-tector, or perhaps even being trained to release a fireburst if its guarded item is used in an attack (for example, if a tome guardian is bound to a sword, then that sword could be used to deliver three fire-bursts per day, in addition to any other powers it has). If attached to a magical item that produces flame or electricity (such as a ring of shocking grasp), the tome guardian absorbs such energies and pre-vents their function. However, at the DM’s discretion, such energies might be used to enhance the tome guardian’s fireburst ability.\n\nSymbols and glyphs cast upon a guarded object do not affect the guardian and function normally against others. Note that fiery or electrical protective spells such as explosive runes and fire trap can be cast upon a tome guarded by a guardian, but the creature absorbs the spell energy as it is being cast, so that the spell’s protection does not exist (and the guardian gains, for a day, hit points equal to the maxi-mum damage these spells would have dealt).\n\nTome guardians can coexist peacefully with guardian yugoloths, guardian familiars, homonculi, and the like, as well as with other creatures of elemental fire. If a guardian is brought into the presence of a xeg-yi, they attack each other at once. Otherwise, the tome guardian is peaceful and solitary, at least on the Prime Material Plane.\n\nEcology: Tome guardians might collect treasures on their home plane, but on the Prime Material Plane, a tome guardian is never found with more treasure than the item it guards and whatever might be lying nearby. They collect nothing, and they do not pursue prey of any kind. Sages who know about these creatures generally agree that they must feed on warmth, fire, and perhaps even light, and that they may even take nourishment from the heat of bodies they cause to burn. If killed, a tome guardian’s essence dissipates in a wave of heat and a dusting of ash. The ash has proven a viable ingredient for oil of fiery\n\nburning and smoke powder and would presumably serve well in other fire-related potions or magical items. The heat released by the death of a tome guardian has been suggested as a means to temper a ring of fire resistance. The creature’s fireburst might also be useful in igniting\n\nthe flame powers of certain items, like a flame tongue sword; however, touching an item to the tome guardian in hopes of this is a dangerous proposition, because the fireburst attack still affects the wielder of the item.\n\nIt is also possible, as hinted at before, to bind a tome guardian to an item specifically to make that item magical. In fact, a small num-ber of fireburst daggers, daggers with bound tome guardians, are known to exist. For the first three attacks each day with such an item, roll an attack roll against AC 10, adjusted only by Dexterity and any magical bonuses. If the attack is successful, the tome guardian propels a fireburst into the victim. The fireburst is not used if the item does not hit. Once the item has hit three times, it cannot use fireburst again until the next day, but it can still be used as a nor-\n\nmal item of its type,"
+          "text": "dragon or an explosion in the kitchen), the enchanting gourmet will seek the advice of its creator.\n\nThe enchanting gourmet can be dispelled by the caster at will, by a dispel magic spell, or by taking 6 points of damage from area effect attacks such as breath weapons, explosions, and the like.\n\nThe enchanting gourmet cannot be used to brew potions and other magical drinks, but has been used to generate sim-ple poisons and in one case to serve as a bartender. The cre-ator of this spell, Quimby of Procampur, was an impatient cook but a lover of fine food in quantity. The spell is not one normally studied by adventuring mages but is often used by retired sages and other sedentary types. The material compo-nents of this spell are a block of wood and some string."
         },
         {
           "page": 128,
@@ -2242,11 +2245,61 @@
       "edition": "2e",
       "printing": "1995"
     },
+    "published-spell:adnd2-spells-pages-from-the-mages:wavesofweariness-63-1-43063": {
+      "sections": [
+        {
+          "page": 63,
+          "text": "Waves of Weariness\n\n(Enchantment/Charm)\n\nLevel: 3 Range: 40 yards Components: V, S, M Duration: 1 round Casting Time: 3 Area of Effect: 1 creature Saving Throw: Special\n\nUpon casting this spell on a creature, that creature is sud-denly overcome with dizziness and exhaustion. A successful saving throw vs. spell negates this effect. Creatures of less than 12 Intelligence and Wisdom that fail this saving throw will immediately collapse for that round. They can get up again next round with no further ill effects.\n\nCreatures of 12 or greater Intelligence or Wisdom that fail the saving throw vs. spell are delayed in their actions. They attack last automatically the next round they have an action or attack.\n\nThis spell has no effect against creatures that do not sleep, such as undead and elementals. The material component is a small book of poetry, which is read aloud (a personal favorite is Translations from Kara-Tur Haiku by Lhaeo of Shadowdale)."
+        },
+        {
+          "page": 128,
+          "title": "Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Waves of Weariness",
+                "3rd (En/Ch)",
+                "63"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Pages from the Mages",
+      "edition": "2e",
+      "printing": "1995"
+    },
     "published-spell:adnd2-spells-pages-from-the-mages:undeadfamiliar-67-0-12470": {
       "sections": [
         {
           "page": 67,
-          "text": "Undead Familiar\n\n(Necromancy)\n\nLevel: 5 Range: Touch Components: V, S, M Duration: Permanent Casting Time: 1 turn Area of Effect: 1 corpse or skeleton Saving Throw: None\n\nUsing this spell, an evil wizard animates a corpse to act as his familiar. The “subject” can be in any stage of decay to the point of being nothing more than a skeleton. Any human, demihuman, or humanoid corpse can be animated.\n\nThe resulting zombie or skeleton has the same abilities and immunities as a normal undead creature of its type, but has 1d3 points of Intelligence. The wizard has an empathic link with the familiar and can issue mental commands at a dis-tance of up to one mile. Empathic responses from the familiar are basic and unemotional, and such a familiar is unlikely to be distracted from its task.\n\nIf separated from the caster, the familiar loses 1 hit point each day, and is destroyed when reduced to 0 hit points. When the fa-miliar is in physical contact with the wizard, it gains the wizard’s saving throw against special attacks; it suffers damage as normal, according to whether or not it makes its saving throw. If the famil-iar is destroyed, the caster must immediately make a successful sys-tem shock check or die. Even if he survives this check, the wizard loses 1 point from his Constitution when the familiar is destroyed.\n\nAn undead familiar can be turned normally, but cannot be destroyed by turning. If within sight of its master, it is turned as a wight.\n\nA wizard can have only one familiar of any type at any time. An undead familiar accepts more abuse than a normal familiar would.\n\nThe spell requires a corpse or skeleton and a silver ring that is placed on one of the familiar’s fingers.\n\nCreate Spectral Wizard\n\n(Necromancy)\n\nLevel: 8 Range: Touch Components: V, S, M Duration: Permanent Casting Time: 1 turn Area of Effect: 1 wizard Saving Throw: Special\n\nThis spell allows the caster to cause a human or elf wizard or a gnome illusionist to die and become a spectral wizard. If"
+          "text": "Undead Familiar\n\n(Necromancy)\n\nLevel: 5 Range: Touch Components: V, S, M Duration: Permanent Casting Time: 1 turn Area of Effect: 1 corpse or skeleton Saving Throw: None\n\nUsing this spell, an evil wizard animates a corpse to act as his familiar. The “subject” can be in any stage of decay to the point of being nothing more than a skeleton. Any human, demihuman, or humanoid corpse can be animated.\n\nThe resulting zombie or skeleton has the same abilities and immunities as a normal undead creature of its type, but has 1d3 points of Intelligence. The wizard has an empathic link with the familiar and can issue mental commands at a dis-tance of up to one mile. Empathic responses from the familiar are basic and unemotional, and such a familiar is unlikely to be distracted from its task.\n\nIf separated from the caster, the familiar loses 1 hit point each day, and is destroyed when reduced to 0 hit points. When the fa-miliar is in physical contact with the wizard, it gains the wizard’s saving throw against special attacks; it suffers damage as normal, according to whether or not it makes its saving throw. If the famil-iar is destroyed, the caster must immediately make a successful sys-tem shock check or die. Even if he survives this check, the wizard loses 1 point from his Constitution when the familiar is destroyed.\n\nAn undead familiar can be turned normally, but cannot be destroyed by turning. If within sight of its master, it is turned as a wight.\n\nA wizard can have only one familiar of any type at any time. An undead familiar accepts more abuse than a normal familiar would.\n\nThe spell requires a corpse or skeleton and a silver ring that is placed on one of the familiar’s fingers."
+        },
+        {
+          "page": 128,
+          "title": "Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Undead Familiar",
+                "5th (Nec)",
+                "67"
+              ]
+            ]
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Pages from the Mages",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-spell:adnd2-spells-pages-from-the-mages:createspectralwizard-67-0-56563": {
+      "sections": [
+        {
+          "page": 67,
+          "text": "Create Spectral Wizard\n\n(Necromancy)\n\nLevel: 8 Range: Touch Components: V, S, M Duration: Permanent Casting Time: 1 turn Area of Effect: 1 wizard Saving Throw: Special\n\nThis spell allows the caster to cause a human or elf wizard or a gnome illusionist to die and become a spectral wizard. If"
         },
         {
           "page": 67,
@@ -2258,8 +2311,8 @@
           "table": {
             "rows": [
               [
-                "Undead Familiar",
-                "5th (Nec)",
+                "Create Spectral Wizard",
+                "8th (Nec)",
                 "67"
               ]
             ]
@@ -2332,7 +2385,7 @@
               [
                 "Evolve",
                 "8th (Nec)",
-                "60"
+                "67"
               ]
             ]
           }
@@ -3041,7 +3094,7 @@
               [
                 "Power Word Silence",
                 "6th (Con)",
-                "114"
+                "95"
               ]
             ]
           }
@@ -3377,7 +3430,7 @@
               [
                 "Shroud of Flame",
                 "5th (Ev)",
-                "104"
+                "37,104"
               ]
             ]
           }
@@ -3836,7 +3889,7 @@
               [
                 "Blade of Doom",
                 "6th (Ev)",
-                "112"
+                "17,112"
               ]
             ]
           }
@@ -3935,6 +3988,19 @@
         {
           "page": 114,
           "text": "If a round passes where no moon motes are shot off at tar-gets, all moon motes (in orbit around the caster or in flight) wink out, even if they have been created by different spells. Similarly, if the caster is slain, rendered unconscious, or un-able to mentally direct the moon motes, the moon motes wink out of existence.\n\nThe moon motes can be physically attacked. They have an Armor Class of -6. If struck they immediately discharge and in-flict their damage to all targets within 10 feet. If the moon motes are struck by a lightning bolt they will discharge as well, inflicting their damage to all within 10 feet. A mage with a herd of moon motes around him could meet a quick end in this fashion, as un-used moon motes will always be within 10 feet of the caster.\n\nThe material components for this spell are a wisp of cob-web, an amber rod, and a scrap of fur."
+        },
+        {
+          "page": 128,
+          "title": "Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Presper’s Moonbow",
+                "5th (Ev)",
+                "114"
+              ]
+            ]
+          }
         }
       ],
       "incomplete": false,
@@ -3947,6 +4013,19 @@
         {
           "page": 114,
           "text": "Grimwald's Graymantle\n\n(Necromancy)\n\nLevel: 6 Range: 5 yards/level Components: V, S, M Duration: 1 round/level Casting Time: 6 Area of Effect: 1 creature Saving Throw: Neg.\n\nThe material component of this spell is a small skull or bone. On the turn of casting, the skull is imbued with a silvery-gray radiance. The skull or bone can then (in the next round) be touched to an opponent or thrown to the limit of the spell’s range against a target. In cases of touching the skull to an oppo-nent, the attack is +2 to hit. Otherwise the chances of hitting are normal, according to the mage’s normal THAC0.\n\nShould the gray-wrapped skull or bone miss the target or the target make a saving throw vs. spell (at -2 for those adminis-tered by touch) the graymantle fades and the spell has no effect.\n\nIf the skull or bone hits the target, the gray radiance is trans-ferred from the skull to the target, covering him entirely. For the duration of the spell, the target cannot regain hit points by any means. Natural regeneration (such as that of trolls) is stopped as are the effects of a ring of regeneration, potion of healing, or staff of curing. Spells that return lost hit points (cure light wounds, heal) will not work on that individual. Other necromantic spells will function normally, including those that cure other afflictions\n\n(disease, blindness) and those that remove hit points (cause light wounds) are unaffected by the spell.\n\nUpon the expiration of the spell, automatic healing abili-ties and items such as the ring of regeneration or the troll’s re-generative ability are restored and will regenerate hit points normally. Any healing attempted during the period is lost.\n\nThe material component of this spell is the skull or bone used."
+        },
+        {
+          "page": 128,
+          "title": "Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Grimwald’s Graymantle",
+                "6th (Nec)",
+                "114"
+              ]
+            ]
+          }
         }
       ],
       "incomplete": false,
@@ -4124,6 +4203,19 @@
         {
           "page": 119,
           "text": "The sand is thick and viscous. While movement is possible through the sand (at half speed), all creatures who rely on normal sight or infravision to see are blinded while they are within the wall, and in addition they suffer a -3 penalty to their Armor Class the round after they leave the wall of sand. Creatures needing to breathe air suffer one point of damage per round spent in the wall.\n\nOpen flames and fires are extinguished once thrust into the wall of sand. Speech and spellcasting are impossible while within the wall. The wall blocks all sight through the sand to areas beyond. Magic can pass through the sand normally, though spells that require a visible target will not pass through the wall of sand.\n\nThe caster can create a wall of sand of smaller dimensions than those listed, but once its dimensions cannot be changed. The wall of sand maintains itself with no concentration, but the caster can dispel it at will."
+        },
+        {
+          "page": 128,
+          "title": "Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Wall of Sand",
+                "4th (Ev)",
+                "119"
+              ]
+            ]
+          }
         }
       ],
       "incomplete": false,
@@ -4418,6 +4510,19 @@
         {
           "page": 126,
           "text": "Tulrun’s Tracer\n\n(Divination, Alteration)\n\nLevel: 4 Range: 0 Components: V, S, M Duration: 4 rounds/level Casting Time: 4 Area of Effect: Special Saving Throw: None\n\nWhen this spell is cast, the a continuous, luminescent pathway comes into being within 10 feet of the caster. It shows the most recent path of any single creature described verbally by the caster. If the creature hasn’t been in the initial\n\n10-foot radius within one day per caster level, the spell fails. If two or more identical creatures are indicated, the caster must focus on one path within a round or the tracer will fol-low all paths, with a proportionate decrease in spell duration.\n\nThe tracer shoots a luminous line at a rate of 60 feet per round along the route taken by the creature. Once beyond the initial 10-foot radius, the tracer only shows the path of the creature where the creature remained in physical contact with the ground, or rode a living mount that remained in contact with the ground. Pass without trace and similar spells of 4th level or less do not confuse the tracer, and it will follow the creature’s route through physical barriers and across gaps of up to 15 feet. It will not otherwise show aerial travel, but it will trace into and under water.\n\nThe tracer is intangibleùit can be passed through or trav-eled within without harm. It does not activate magic upon contact nor does it distort magical or physical phenomena passing through it.\n\nThe tracer path ends when the target creature is reached, the spell duration expires, or at any place from which the tar-get creature teleported, left the plane of the caster, or em-barked upon a conveyance such as a cart, ship, or carpet of fly-ing. In the case of teleportation or plane shifting, the caster, upon reaching the path’s end, receives a clear mental picture of the creature’s destination. If the creature took a con-veyance, the mental picture is only of that act and not of the eventual destination. When the spell expires, the path slowly fades into nothingness; if it has not reached the target crea-ture, there is no mental picture of the target’s destination.\n\nPortions of the revealed path can be destroyed or con-cealed by dispel magic, continual darkness, and the like, but the pathway cannot be physically disturbed (a gust of wind would not shift it).\n\nThe material component is a pinch of phosphorus or a glowing life form such as a fungus or glowworm, over which the caster verbally describes the creature to be traced."
+        },
+        {
+          "page": 128,
+          "title": "Spell Index",
+          "table": {
+            "rows": [
+              [
+                "Tulrun’s Tracer",
+                "4th (Div, Ah)",
+                "126"
+              ]
+            ]
+          }
         }
       ],
       "incomplete": false,
@@ -4455,6 +4560,10 @@
         {
           "page": 127,
           "text": "Dismind\n\n(Enchantment/Charm) Reversible\n\nLevel: 9 Range: Touch Components: V Duration: Special Casting Time: 5 Area of Effect: 1 creature Saving Throw: Neg.\n\nThis spell separates an individual’s mind from its body while cloaking the body in invulnerable armor of magical force. The body does not die, rather it is placed in a state of suspended animation. It cannot be harmed by magic or by physical force, or even moved. The body does not age, breathe, or eat and is not subject to disease, rot, infection, or poison, even if these states existed in it before it was dis-minded.\n\nThe mind itself is cast loose invisibly across the Prime Ma-terial Plane, where it drifts serenely, undetectable by any"
+        },
+        {
+          "page": 127,
+          "text": "means. Like the body, the mind cannot be harmed by any known process. It cannot control its movement or what it sees, and its memory is erratic. The DM should feel free to provide one to six small scenes, phrases, or situations for the disminded mind to witness in its flight, as seeds for future ad-ventures. While in its disminded state, the mind cannot think, pray, study or research spells, or even choose to observe any particular person or locale.\n\nMind and body can be linked together by a limited or full wish or by the reverse of this spell, restore mind. The restore mind spell must be cast on the body and the mind is immedi-ately brought back. Mind and body must be on the same plane in order for this spell to function.\n\nThe dismind spell in its original form is often used by high level wizards in life-or-death situations to preserve them-selves for future recovery and restoration.\n\nThe reversal, restore mind, has a number of other functions as well: it can cure insanity (both magical and otherwise), it can counter the effects of the feeblemind spell, and it can break all mental or magical controls, including geas, quests, and charms. The caster must make a saving throw vs. spell in order for the restore mind spell to work."
         },
         {
           "page": 128,

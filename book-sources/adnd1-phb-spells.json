@@ -3806,7 +3806,54 @@
         },
         {
           "page": 53,
-          "text": "Area of Effect: 3” radius\n\nExplanation/Description: The utterance of a holy (unholy) word has tremendous power. It drives off evil (good) creatures from other planes, forcing them to return to their own plane(s) of existence. It further affects other creatures of differing alignment as follows:\n\nCreature’s Effects Hit Dice or Attack"
+          "text": "Area of Effect: 3” radius\n\nExplanation/Description: The utterance of a holy (unholy) word has tremendous power. It drives off evil (good) creatures from other planes, forcing them to return to their own plane(s) of existence. It further affects other creatures of differing alignment as follows:"
+        },
+        {
+          "page": 53,
+          "table": {
+            "rows": [
+              [
+                "less than 4",
+                "kills",
+                "-",
+                "-",
+                "-"
+              ],
+              [
+                "4 to 7+",
+                "paralyzes 1-4 turns",
+                "-",
+                "-",
+                "-"
+              ],
+              [
+                "8 to 11+",
+                "stuns 2-8 rounds",
+                "-50%",
+                "-4",
+                "-"
+              ],
+              [
+                "12 or more",
+                "deafens 1-4 rounds",
+                "-25%",
+                "-2",
+                "50% chance of failure"
+              ]
+            ],
+            "headers": [
+              "Creature’s Hit Dice or Level",
+              "General",
+              "Move",
+              "Attack Dice",
+              "Spells"
+            ]
+          },
+          "title": "Effects"
+        },
+        {
+          "page": 53,
+          "text": "Affected creatures must be within the 6” diameter area of effect centering on the cleric casting the spell."
         },
         {
           "page": 40,
