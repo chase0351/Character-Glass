@@ -16862,6 +16862,12 @@ const Worship107=(()=>{
 })();
 /* SEPIA_WORSHIP107_MODEL_END */
 
+const CharacterGlassDemo=Object.freeze({
+ packId:"glass-demo-pack",
+ startingHP:7,
+ abilities:Object.freeze({str:10,dex:8,con:11,int:15,wis:12,cha:5})
+});
+
 const Rules = (() => {
 const D=typeof CampaignData!=='undefined'?CampaignData:require('./data.js');
 const TITLES=typeof ClassTitleData!=='undefined'?ClassTitleData:require('./class-titles.js');
@@ -17215,7 +17221,18 @@ function morale(c,r){const creatureRule=MonsterHenchmen25.policy(r);if(creatureR
 function extraNormalize(c){c.x.languageIds=c.x.languageIds.filter(id=>D.languageCatalog.some(l=>l.id===id));for(const a of ['proficiencyHistory12','ads','candidates','proficiencies','backgroundDevelopments','privateLog','migration','pixieSpellGrants'])if(!Array.isArray(c.x[a]))c.x[a]=[];for(const r of [...c.retainers,...c.x.candidates]){MonsterHenchmen25.normalizeRecruit(r);for(const a of ['gear','service','terror','offers','privateLog'])if(!Array.isArray(r[a]))r[a]=[];if(typeof r.giftWaiver!=='string')r.giftWaiver='';if(typeof r.interview!=='string')r.interview='';if(typeof r.terms!=='string')r.terms='';if(typeof r.wage!=='string')r.wage='';}c.x.styleOffers=c.x.styleOffers.slice(0,2).filter(p=>p&&D.styleTables[p.theme]?.some(t=>p.roll>=t.low&&p.roll<=t.high)).map(p=>({theme:p.theme,roll:p.roll,...copy(D.styleTables[p.theme].find(t=>p.roll>=t.low&&p.roll<=t.high))}));c.x.elf.abilities=c.x.elf.abilities.filter(x=>x&&typeof x.name==='string');return c;}
 
 function lockedPack(p){p=lockedPackBase(p);for(const id of ['fighter','mage','cleric','elf','dwarf','hobbit','orc'])p.classes[id]=copy(D.classes[id]);for(const id of ['elf','dwarf','hobbit','orc','pixie']){const senses=p.races[id]?.senses;p.races[id]=copy(D.races[id]);if(typeof senses==='string')p.races[id].senses=senses.slice(0,10000);}const ids=new Set(D.rules.filter(x=>x.status==='campaign 2.2').map(x=>x.id));p.rules=[...p.rules.filter(x=>!ids.has(x.id)),...D.rules.filter(x=>ids.has(x.id)).map(copy)];p.settings.trainedDualDie=4;return p;}
-function normalizeCharacter(v){v=SupplyUnits15.migrateCharacter(copy(v));v.workspace32=Workspace32.normalize(v.workspace32);v.places28=CampaignPlaces28.normalize(v.places28);v.packView27=PackPresentation27.normalize(v.packView27);v.trackers26=SheetTrackers26.normalize(v.trackers26);v.personal23=PersonalDetails23.normalize(v.personal23);v.culture=PersonalDetails23.validateField('culture',v.culture);const c=normalizeCharacterBase(v);if(v.creator97!=null){c.creator97=CreatorDraft97.normalize(v.creator97);c.x.styleChoices=CreatorDraft97.styleChoices(v.x?.styleChoices);}c.origins96=Origins96.normalize(v.origins96);if(v.worship107!=null)c.worship107=Worship107.normalize(v.worship107);if(v.x?.characterGlassLore!=null)c.x.characterGlassLore=CharacterGlassLore.normalize(v.x.characterGlassLore);if(typeof v.x?.characterGlassScratchpad==='string'&&v.x.characterGlassScratchpad)c.x.characterGlassScratchpad=v.x.characterGlassScratchpad.slice(0,8000);const regionalConditions=CharacterGlassBodyConditionRecords.normalize(v.x?.characterGlassBodyConditions);if(regionalConditions.length)c.x.characterGlassBodyConditions=regionalConditions;else delete c.x.characterGlassBodyConditions;assert(c.mechanics.saveLevel===null||Number.isInteger(c.mechanics.saveLevel)&&c.mechanics.saveLevel>=1&&c.mechanics.saveLevel<=100,'Save level must be 1–100 or blank.');StartingMagic37.restoreFields(c,v);if(v.magic?.spellDetails71!==undefined)c.magic.spellDetails71=SpellDetails71.normalize(v.magic.spellDetails71);c.workspace40=Workspace40.normalize(v.workspace40);c.workspace32=Workspace32.normalize(v.workspace32);SEP.normalize(c,v.sepia);JournalTools26.validate(c);Negotiation27.validateCharacter(c);AttackSheet28.validate(c);if(v.x?.styleResult&&typeof v.x.styleResult==='object'){const p=v.x.styleResult,base=D.styleTables[p.theme]?.find(x=>x.id===p.id);if(base&&Array.isArray(p.weapons)&&p.weapons.length===base.weapons.length&&p.weapons.every((w,i)=>base.weapons[i].split('/').includes(w)||['dwarf','hobbit'].includes(c.race)&&base.weapons[i]==='Long Bow'&&w==='Short Bow'))c.x.styleResult=copy(p);else review(c,'Imported style mechanics did not match a supplied table; retained name only.');}if(!v.x){if(c.race==='elf'){for(const k of ['fighter','mage']){const old=v.hpTracks?.[k];c.x.elf[k+'HP']=nullable(old?.max??old);c.x.elf[k+'XP']=n(v.xpTracks?.[k]);}c.x.elf[(c.mode||'fighter')+'XP']=c.xp;c.x.elf[(c.mode||'fighter')+'Level']=c.level;if(c.x.elf.fighterHP!==null&&c.x.elf.mageHP!==null)elfAverage(c);else review(c,'Enter both Elf class HP totals before applying the new averaged-HP rule. Original total kept for review.');}if(c.style)c.x.migration.push('Legacy free-text style retained. It has no automatic bonuses until the actual theme/table result is entered.');}c.checks23=CHECKS.normalize(v.checks23);CARGO.normalize(c,v.cargo);COM.normalize(c);if(v.textImport)SepiaTextIO.preserveAudit(c,v.textImport);CompanySheets29.restoreFields(c,v);Workspace32.hierarchy(c);return SupplyUnits15.reconcileQuotes(extraNormalize(enforceCampaign(c)),{hiringQuote});}
+function normalizeDemoHP(c,raw){
+ const alreadyReviewed=raw.x?.characterGlassDemoHPReviewed===true;
+ if(!alreadyReviewed&&!c.inventory.some(item=>item.id===CharacterGlassDemo.packId))return;
+ c.x.characterGlassDemoHPReviewed=true;
+ if(alreadyReviewed||raw.creator97||SEP.isMonster(c)||c.name!=="Teldryn"||c.race!=="human"||c.class!=="fighter"||c.level!==1||
+    c.hpMax!==17||c.hpCurrent!==17||c.mechanics.hpDice!=null||c.mechanics.hpBonus!=null||
+    !Object.entries(CharacterGlassDemo.abilities).every(([key,value])=>c.abilities[key]===value)||
+    c.log.some(entry=>/\b(?:HP|hit points)\b/i.test(entry?.text??"")))return;
+ c.hpMax=c.hpCurrent=CharacterGlassDemo.startingHP;
+ log(c,"Corrected legacy demo starting HP to 7 (maximum on 1d6 + 1).");
+}
+function normalizeCharacter(v){v=SupplyUnits15.migrateCharacter(copy(v));v.workspace32=Workspace32.normalize(v.workspace32);v.places28=CampaignPlaces28.normalize(v.places28);v.packView27=PackPresentation27.normalize(v.packView27);v.trackers26=SheetTrackers26.normalize(v.trackers26);v.personal23=PersonalDetails23.normalize(v.personal23);v.culture=PersonalDetails23.validateField('culture',v.culture);const c=normalizeCharacterBase(v);if(v.creator97!=null){c.creator97=CreatorDraft97.normalize(v.creator97);c.x.styleChoices=CreatorDraft97.styleChoices(v.x?.styleChoices);}c.origins96=Origins96.normalize(v.origins96);if(v.worship107!=null)c.worship107=Worship107.normalize(v.worship107);if(v.x?.characterGlassLore!=null)c.x.characterGlassLore=CharacterGlassLore.normalize(v.x.characterGlassLore);if(typeof v.x?.characterGlassScratchpad==='string'&&v.x.characterGlassScratchpad)c.x.characterGlassScratchpad=v.x.characterGlassScratchpad.slice(0,8000);const regionalConditions=CharacterGlassBodyConditionRecords.normalize(v.x?.characterGlassBodyConditions);if(regionalConditions.length)c.x.characterGlassBodyConditions=regionalConditions;else delete c.x.characterGlassBodyConditions;assert(c.mechanics.saveLevel===null||Number.isInteger(c.mechanics.saveLevel)&&c.mechanics.saveLevel>=1&&c.mechanics.saveLevel<=100,'Save level must be 1–100 or blank.');StartingMagic37.restoreFields(c,v);if(v.magic?.spellDetails71!==undefined)c.magic.spellDetails71=SpellDetails71.normalize(v.magic.spellDetails71);c.workspace40=Workspace40.normalize(v.workspace40);c.workspace32=Workspace32.normalize(v.workspace32);SEP.normalize(c,v.sepia);JournalTools26.validate(c);Negotiation27.validateCharacter(c);AttackSheet28.validate(c);if(v.x?.styleResult&&typeof v.x.styleResult==='object'){const p=v.x.styleResult,base=D.styleTables[p.theme]?.find(x=>x.id===p.id);if(base&&Array.isArray(p.weapons)&&p.weapons.length===base.weapons.length&&p.weapons.every((w,i)=>base.weapons[i].split('/').includes(w)||['dwarf','hobbit'].includes(c.race)&&base.weapons[i]==='Long Bow'&&w==='Short Bow'))c.x.styleResult=copy(p);else review(c,'Imported style mechanics did not match a supplied table; retained name only.');}if(!v.x){if(c.race==='elf'){for(const k of ['fighter','mage']){const old=v.hpTracks?.[k];c.x.elf[k+'HP']=nullable(old?.max??old);c.x.elf[k+'XP']=n(v.xpTracks?.[k]);}c.x.elf[(c.mode||'fighter')+'XP']=c.xp;c.x.elf[(c.mode||'fighter')+'Level']=c.level;if(c.x.elf.fighterHP!==null&&c.x.elf.mageHP!==null)elfAverage(c);else review(c,'Enter both Elf class HP totals before applying the new averaged-HP rule. Original total kept for review.');}if(c.style)c.x.migration.push('Legacy free-text style retained. It has no automatic bonuses until the actual theme/table result is entered.');}c.checks23=CHECKS.normalize(v.checks23);CARGO.normalize(c,v.cargo);COM.normalize(c);if(v.textImport)SepiaTextIO.preserveAudit(c,v.textImport);CompanySheets29.restoreFields(c,v);Workspace32.hierarchy(c);normalizeDemoHP(c,v);return SupplyUnits15.reconcileQuotes(extraNormalize(enforceCampaign(c)),{hiringQuote});}
 function warnings(c,s){if(SEP.isMonster(c))return [];const list=warningsBase(c,s);if(c.x.styleResult&&!styleResult(c))list.push('Recorded style is not eligible for the current class/track; its bonuses are inactive.');for(const k of c.magic.known){const e=spellEntry(k.sourceId||k.name);if(!e||spellLevel(c,e)!==k.level)list.push('Legacy spell requires review: '+k.name+' has no matching eligible OD&D profile at the recorded level. It cannot be automatically prepared/cast.');}if(c.race==='elf'&&(c.x.elf.fighterHP===null||c.x.elf.mageHP===null))list.push('Elf averaged HP requires both class totals.');if(c.class==='cleric'&&c.level===1)list.push('First-level Cleric: no spells yet; the full Cleric list is known from level 2.');if(classCap(c)&&c.level>classCap(c))list.push('Level exceeds the racial cap; XP may continue but class level must be reviewed.');return [...new Set(list)];}
 
 
@@ -20815,10 +20832,14 @@ function hpEditor77(c){
  const live=$('.hp-editor77');
  const amount=live?.dataset.hpOwner77===c.id?live.querySelector('#sheet-hp-amount13')?.value??'1':'1';
  const startingAllowed=S28.isMonster(c)||c.level===1&&(c.race!=='elf'||c.x.elf.fighterLevel===1&&c.x.elf.mageLevel===1);
+ const p=startingAllowed&&!S28.isMonster(c)&&c.race==='human'&&c.class==='fighter'?R.profile(c,state):null;
+ const startingRule=p?.hpDice===1&&p.hpBonus===1?
+  '<p class="small">Starting HP is 1d6 + 1, with the Constitution adjustment applied to the die.</p>'+
+  CharacterGlassRuleCitation('Dungeons & Dragons, Book I: Men & Magic','pp. 11, 17–18'):'';
  return `<div class="hp-editor77" data-hp-owner77="${esc(c.id)}">`+
   `<div class="hp-values77" role="group" aria-label="Current and maximum hit points">${fieldGroup('Current','hpCurrent','hp-current77')}<span class="hp-slash77" aria-hidden="true">/</span>${fieldGroup('Maximum','hpMax','hp-maximum77')}</div>`+
   `<div class="hp-amount-row77">${inp('Amount','sheet-hp-amount13',amount,'number','min="1" max="100000" step="1"')}<div class="hp-amount-actions77">${btn('Damage','s13-damage','primary')}${btn('Heal','s13-heal','ghost')}</div></div>`+
-  `<div class="actions hp-footer77">${btn('Roll Starting Hit Points',S28.isMonster(c)?'s28-monster-hp':'hp-roll','ghost',startingAllowed?'':'disabled title="Starting hit points cannot replace higher-level HP."')}</div></div>`;
+  `<div class="actions hp-footer77">${btn('Roll Starting Hit Points',S28.isMonster(c)?'s28-monster-hp':'hp-roll','ghost',startingAllowed?'':'disabled title="Starting hit points cannot replace higher-level HP."')}</div>${startingRule}</div>`;
 }
 function refreshHPControls77(){
  const wrap=$('.hp-editor77');if(!wrap||wrap.dataset.hpOwner77!==current().id)return;
@@ -25276,18 +25297,49 @@ function summary(c,clickable=true){
 /* Sepia 2.9.47 / checkpoint 1: Movement and Equipment presentation.
  * Existing rule functions, edit bindings, transaction handlers and save schema
  * remain authoritative. No artwork or reference payload is replaced. */
+
+function movementScales69(value){
+ const mv=typeof value==='number'?value:/^\s*\d+(?:\.\d+)?\s*[″"]?\s*$/.test(value)?parseFloat(value):NaN;
+ const numeric=Number.isFinite(mv)&&mv>=0;
+ const combat=numeric?num(mv*10)+' ft per round (10 ft per movement inch)':'10 ft per movement inch per round';
+ const normal=numeric?num(mv*2)+' miles per day (2 × current MV)':'2 × current MV in miles per day';
+ const forced=numeric?num(mv*2.5)+' miles per day (2½ × current MV)':'2½ × current MV in miles per day';
+ return '<section class="cg-movement-rules"><h3>Movement scale</h3><dl>'+
+  '<dt>Indoors</dt><dd>1″ = 10 feet</dd><dt>Outdoors</dt><dd>1″ = 10 yards</dd>'+
+  '<dt>Combat</dt><dd>1 round is 1 minute. Move '+esc(combat)+', indoors or outdoors.</dd></dl>'+
+  CharacterGlassRuleCitation('AD&D Players Handbook (1e)','pp. 39, 102 · Time and Distance, Movement')+
+  CharacterGlassRuleCitation('AD&D Player’s Handbook (2e, 1989)','p. 119 · Movement')+
+  '</section><section class="cg-movement-rules"><h3>Overland travel · AD&D 2e</h3><dl>'+
+  '<dt>Normal march</dt><dd>'+esc(normal)+' on clear ground. Allow 10 hours, including rests and meals.</dd>'+
+  '<dt>Forced march</dt><dd>'+esc(forced)+' on clear ground, with fatigue checks.</dd></dl>'+
+  CharacterGlassRuleCitation('AD&D Player’s Handbook (2e, 1989)','p. 120 · Cross-Country Movement')+
+  '<details class="cg-movement-detail" data-cg-movement-detail="travel"><summary>Forced march checks and terrain</summary>'+
+  '<p class="small">Check Constitution at day’s end, or save vs. death for creatures without Constitution. The check takes a cumulative −1 on consecutive forced days. Each forced day also gives −1 to attacks. On a failed check, rest half a day per forced day before resuming a forced march.</p>'+
+  CharacterGlassRuleCitation('AD&D Player’s Handbook (2e, 1989)','p. 120')+
+  '<p class="small">Terrain, roads, trails and weather change the distance. Trails generally halve the terrain cost. Roads through level or rolling country cost ½ movement point per mile.</p>'+
+  CharacterGlassRuleCitation('AD&D Dungeon Master Guide (2e, 1989)','p. 125 · Tables 74–75')+'</details></section>';
+}
 function movementDetails69(c){
  const monster=S28.isMonster(c),load=C27.ledger(c,state,R.bookWeight(c));
  const clone=R.copy(c);clone.mechanics.movementOverride=null;
  const value=R.movement(c,state),calculated=monster?null:R.movement(clone,state);
  const display=n=>n===null||n===undefined||n===''?'—':String(n)+(monster?'':'″');
  let html='<div class="mv-summary69" aria-live="polite">'+kv(monster?'Recorded MV':'Current MV',display(value));
- if(!monster)html+=kv('Calculated MV',display(calculated));
- html+='</div><section class="mv-bands82" aria-labelledby="mv-bands-title82"><h3 id="mv-bands-title82">Encumbrance bands</h3>'+encumbranceBands82(c,R.encumbrance(c,state).weight)+'</section><section class="mv-contributions69" aria-labelledby="mv-contributions-title69"><h3 id="mv-contributions-title69">Encumbrance contributions</h3>'+kv('Total carried weight',num(load.character)+' cn');
+ if(!monster){
+  const weight=R.encumbrance(c,state).weight,band=PackPresentation27.bands(weight).find(row=>row.active);
+  html+=kv('Unencumbered MV',display(R.movement(c,state,{unencumbered:true})))+
+   kv('Encumbrance',band?.name||'Unknown');
+  if(c.mechanics.movementOverride!=null)html+=kv('MV from carried weight',display(calculated));
+ }
+ html+='</div>'+
+  (monster?'':'<p class="small">Carried weight sets your encumbrance band and can reduce movement. Unencumbered MV shows your rate without the load.</p>')+
+  movementScales69(value)+'<details class="cg-movement-detail" data-cg-movement-detail="encumbrance"><summary>Encumbrance bands and carried weight</summary>'+
+  '<section class="mv-bands82" aria-label="Encumbrance bands">'+encumbranceBands82(c,R.encumbrance(c,state).weight)+
+  CharacterGlassRuleCitation('Dungeons & Dragons, Book I: Men & Magic','p. 15 · Encumbrance')+'</section><section class="mv-contributions69" aria-labelledby="mv-contributions-title69"><h3 id="mv-contributions-title69">Encumbrance contributions</h3>'+kv('Total carried weight',num(load.character)+' cn');
  html+=contextEncumbranceBase27(c).replace(
   '<p class="small">Coin weight is included in the main carried total. Its amounts, location and weight are managed only in Purse.</p>',
   '<p class="small">Coin-stack locations are managed by selecting the coins in Equipment. Stored and animal-carried loads do not count toward the character’s weight bands.</p>');
- return html+'</section>';
+ return html+'</section></details>';
 }
 function movementEditor69(c){
  const monster=S28.isMonster(c),path=monster?'sepia.monster.move':'mechanics.movementOverride';
@@ -25300,7 +25352,14 @@ function refreshMovement69(){
  const host=document.querySelector('#modal-root .mv-editor69');
  if(!host||host.dataset.mvOwner69!==current().id)return;
  const details=host.querySelector('[data-mv-details69]');
- if(details){const html=movementDetails69(current());if(details.innerHTML!==html)details.innerHTML=html;transformUnits40(details);}
+ if(!details)return;
+ const html=movementDetails69(current());
+ if(details.innerHTML!==html){
+  const expanded=new Set(Array.from(details.querySelectorAll('[data-cg-movement-detail][open]'),el=>el.dataset.cgMovementDetail));
+  details.innerHTML=html;
+  for(const el of details.querySelectorAll('[data-cg-movement-detail]'))el.open=expanded.has(el.dataset.cgMovementDetail);
+ }
+ transformUnits40(details);
 }
 const CheckpointMovementEquipment69=(()=>{
  'use strict';
@@ -25772,12 +25831,12 @@ window.addEventListener('keydown',e=>{if(e.key==='Escape'&&e.target?.matches?.('
  * Preserve <details> nodes/IDs for existing readers, source viewers and Back drafts.
  * Only presentation and disclosure behavior change; no fields or records are edited.
  */
-function subScreen95(el){return el instanceof Element&&!el.closest('.xp-grouped321')&&!!el.closest('#modal-root,.live-display64,#spell-popover71,.spell-full71');}
+function subScreen95(el){return el instanceof Element&&!el.closest('.xp-grouped321,[data-cg-movement-detail]')&&!!el.closest('#modal-root,.live-display64,#spell-popover71,.spell-full71');}
 function expandSubscreens95(scope=document){
  for(const card of scope.querySelectorAll('#modal-root .nested-collapsed67,#modal-root .collapsed65'))card.classList.remove('nested-collapsed67','collapsed65');
  for(const button of scope.querySelectorAll('#modal-root .nested-collapse67,#modal-root .card-collapse65'))button.remove();
  for(const d of scope.querySelectorAll('#modal-root details,.live-display64 details,#spell-popover71 details,.spell-full71 details')){
-  if(d.closest('.xp-grouped321'))continue;
+  if(!subScreen95(d))continue;
   if(d.hasAttribute('name'))d.removeAttribute('name');
   if(!d.open)d.open=true;
   if(!d.hasAttribute('data-static-section95'))d.dataset.staticSection95='';
@@ -36476,7 +36535,17 @@ body[data-cg-mode="glass"] :is(#main,#merged-empty-vault){display:none!important
 #character-glass .cg-region:is(:hover,:focus-visible,.cg-current){border-color:var(--cg-focus);box-shadow:0 0 0 2px #e1b26970;mix-blend-mode:normal}
 #character-glass .cg-figure-footer{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:clamp(3px,.8vw,9px);align-items:center;margin-block-start:3px;font-size:clamp(12px,1.42vw,19px)}
 #character-glass .cg-art-label{text-align:center;font-size:inherit;color:var(--cg-ink);margin:0}
-#character-glass .cg-figure-vital{display:flex;align-items:center;gap:.35em;min-width:0}
+#character-glass .cg-figure-vital{display:flex;align-items:center;gap:.35em;min-width:0;padding:0;background:none;border:0;color:inherit;font:inherit;cursor:pointer;text-align:start}
+#character-glass .cg-figure-vital:hover{color:var(--cg-accent)}
+.cg-movement-rules{margin:10px 0;padding-block-start:6px;border-top:1px solid var(--line)}
+.cg-movement-rules dl{display:grid;grid-template-columns:minmax(5.5em,1fr) 4fr;gap:4px 9px;margin:6px 0}
+.cg-movement-rules dt{font-weight:bold}
+.cg-movement-rules dd{margin:0;min-width:0}
+#modal-root .mv-editor69 .mv-summary69{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:0 12px}
+.cg-movement-rules h3{margin:0 0 6px}
+.cg-movement-detail{margin:8px 0}
+.cg-movement-detail summary{cursor:pointer}
+@media(min-width:600px){html body.register58 .modal .mv-editor69 .mv-input69 label{flex-direction:row;align-items:center;gap:10px}}
 #character-glass .cg-figure-vital:last-child{justify-self:end}
 #character-glass .cg-figure-vital-icon{display:grid;flex:none;color:var(--cg-accent)}
 #character-glass .cg-figure-vital-icon svg{display:block;width:1.15em;height:1.15em}
@@ -40228,7 +40297,7 @@ function bootstrapGlass(){
  const temporaryAbilities=createGlassTemporaryAbilities(app);
  const attributeEffects=createGlassAttributeEffects(root,app,model,temporaryAbilities,renderStats);
  let inspectorOpener=null,menuOpener=null;
- const demoPackId="glass-demo-pack";
+ const demoPackId=CharacterGlassDemo.packId;
  let back=false,hoverPart="",part="",item="",hoveredInventory="",containerView="",wear=false,menuItem="",scheduled=0,active="";
  let silhouetteDraft=null,silhouetteBack=false,silhouetteDrag=null;
  let figureExpanded=false;
@@ -40318,7 +40387,9 @@ function bootstrapGlass(){
   const hp=(character?.hpCurrent??character?.hp?.current??"\u2014")+" / "+(character?.hpMax??character?.hp?.max??"\u2014");
   const boot='<svg viewBox="0 0 24 24"><path fill="currentColor" d="M5.8 2.2h7.8a1 1 0 0 1 1 1.1l-.55 6.05c-.17 1.97 1.13 3.78 3 4.43l3.3 1.1a3 3 0 0 1 2.05 2.84v2.55a.9.9 0 0 1-.9.9H11l-1.7-1.85-1.6 1.85H3.6a1.1 1.1 0 0 1-1.1-1.1v-2.9c0-1.88.56-3.35 1.6-4.8l1.03-1.45c.49-.7.71-1.55.65-2.4L5 3.33a1 1 0 0 1 .8-1.13Z"/>'+
    '<path fill="none" stroke="#543819" stroke-width="1.5" stroke-linecap="round" d="M5.2 12.3c1.95.43 3.64 1.4 5.22 3.24m5.48 1.28c1.04-.7 2.36-.95 4.05-.7M12.1 18.85h8.75"/></svg>';
-  const vital=(key,label,icon,value)=>'<span class="cg-figure-vital" data-cg-vital="'+key+'" title="'+label+'"><span class="cg-figure-vital-icon" aria-hidden="true">'+icon+'</span><span><span class="sr-only">'+label+' </span>'+escapeGlass(value)+'</span></span>';
+  const vital=(key,label,icon,value)=>'<button type="button" class="cg-figure-vital" data-cg-vital="'+key+
+   '" data-cg-act="'+key+'" aria-haspopup="dialog" title="'+label+'"><span class="cg-figure-vital-icon" aria-hidden="true">'+icon+
+   '</span><span><span class="sr-only">'+label+' </span>'+escapeGlass(value)+'</span></button>';
   return '<div class="cg-figure-footer">'+vital("movement","Movement",boot,movement)+
    '<p class="cg-art-label">'+(back?"Back":"Front")+'</p>'+vital("hp","Hit Points",iconGlass("option:heart"),hp)+'</div>';
  }
@@ -41053,7 +41124,9 @@ function bootstrapGlass(){
   const catalog=window.SepiaInventory.catalog();
   const plate=catalog.find(row=>row.id==="plate"),sword=catalog.find(row=>row.id==="sword");
   const armorId="glass-demo-armor",swordId="glass-demo-sword";
-  Object.assign(c,{name:"Teldryn",hpCurrent:17,hpMax:17,abilities:{str:10,dex:8,con:11,int:15,wis:12,cha:5}});
+  Object.assign(c,{name:"Teldryn",hpCurrent:CharacterGlassDemo.startingHP,hpMax:CharacterGlassDemo.startingHP,abilities:{...CharacterGlassDemo.abilities}});
+  c.x.characterGlassDemoHPReviewed=true;
+  rules.log(c,"Demo starting HP: 7 (maximum on 1d6 + 1).");
   function gear(id,name,weight,cost,more={}){return {id,name,qty:1,weight,cost,category:"gear",placeId:"body",unitVersion15:1,carried:true,...more};}
   c.inventory=[
    gear(demoPackId,"Leather backpack",20,5,{container51:true,equipped:true,equippedAs:"Worn on back"}),
@@ -41176,6 +41249,8 @@ function bootstrapGlass(){
   },
   "floor-trash":()=>openFloorTrash(),
   sort:sortInventory,
+  movement:()=>app.panel("movement"),
+  hp:()=>app.panel("hp"),
   flip:()=>{back=!back;resetSelection();render();},
   "expand-figure":(_id,_item,event)=>{
    cancelFigureClick();
