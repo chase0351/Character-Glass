@@ -911,6 +911,630 @@
       "book": "Priest’s Spell Compendium, Volume Two",
       "edition": "2e",
       "printing": "1999"
+    },
+    "published-spell:adnd2-spells-priest-compendium-2:priest-3-glow": {
+      "sections": [
+        {
+          "page": 303,
+          "text": "Glow\n(Alteration)"
+        },
+        {
+          "page": 303,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Sun"
+              ],
+              [
+                "Level:",
+                "3"
+              ],
+              [
+                "Range:",
+                "30 yds."
+              ],
+              [
+                "Components:",
+                "V, M"
+              ],
+              [
+                "Casting Time:",
+                "5"
+              ],
+              [
+                "Duration:",
+                "1 rd./level"
+              ],
+              [
+                "Area of Effect:",
+                "1 creature"
+              ],
+              [
+                "Saving Throw:",
+                "Special"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 303,
+          "text": "The priest can cast this spell on any one creature. If used personally by the priest, his or her eyes project cones of light up to 15 yards with a 4-foot diameter at the base, and a +2 bonus to Charisma is gained.\n\nAny other creature affected is caused to glow brightly, shedding radiance as a light spell in a 100-foot radius for the duration of the spell (an unwilling creature is allowed a saving throw vs. spell to avoid the effect).\n\nThe material component is a holy symbol."
+        },
+        {
+          "page": 304,
+          "text": "Notes: Granted by the Pholtus of the Blinding Light of the GREYHAWK setting."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume Two",
+      "edition": "2e",
+      "printing": "1999"
+    },
+    "published-spell:adnd2-spells-priest-compendium-2:priest-3-glowglory-dwarf": {
+      "sections": [
+        {
+          "page": 304,
+          "text": "Glowglory — Dwarf\n(Alteration, Invocation/Evocation)"
+        },
+        {
+          "page": 304,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Combat, Creation"
+              ],
+              [
+                "Level:",
+                "3"
+              ],
+              [
+                "Range:",
+                "Touch"
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Casting Time:",
+                "3"
+              ],
+              [
+                "Duration:",
+                "Special"
+              ],
+              [
+                "Area of Effect:",
+                "1 glowstone or 1 sq. ft./level of normal stone"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 304,
+          "text": "This spell allows priests to unleash a beam of power from a glowstone or make normal stone (in a surface area of up to 1 square foot per level of the caster) radiate a continual light radiance, for 1 turn per level. If the priest desires, the radiance of normal stone can be accompanied by a gentle release of heat; that is, enough to warm chilled beings to prevent frostbite, death from exposure, and to ensure comfortable sleeping and activity in exposed or icy-cold conditions.\n\nWhen used on a glowstone touched by the caster, this magic unleashes a beam of power. A beam of power is a cutting beam of radiant force that rends stone, wood, and flesh alike. It is typically used as a weapon or as a tool to quarry stone or open passages in solid rock.\n\nA beam of power inflicts as much damage to wood or stone objects as a heavy catapult hit. It deals 6d6 points of damage per contact to living things. In either case, a beam of power is mentally aimed with the same THAC0 as if the priest were attacking directly. It lashes out to its furthest extent (30 feet) in a single round, and can be directed as a continuous stream or pulsed (interrupted and resumed). In either case, other spellcasting, death, or unconsciousness on the part of the caster ends the beam of power and the spell instantly. Beams of power can be tracked in any direction while cutting or to follow a moving target (at MV 15). A beam of power lasts for as long as the caster concentrates, to a maximum duration of 1 round per level of the caster.\n\nThe material component is a pinch of gold- or gem-dust, which is sprinkled on the glowstone or surface to be affected.\n\nNotes: Granted by the dwarven god Marthammor Duin."
+        },
+        {
+          "page": 304,
+          "text": "Glowstone\n\nA glowstone is a magical power source used by the dwarves. When created, a glowstone has 1,000 charges and cannot be recharged. It is a clear, faceted, oval, as long as a man’s hand, and radiates light equal to a continual light spell.\n\nThe stone can recharge magical items at the rate of one charge per turn. It can give an item with limited charges in a set time period (for example, a device usable twice per day) an additional use after it has been exhausted, at the cost of 7 charges and five rounds of contact with the glowstone. Unleashing a beam of power uses 20 charges per round. A fully drained glowstone fades silently and the stone crumbles to dust.\n\nA glowstone can be destroyed by disintegration or by receiving a total of 66 or more points of damage in a single round. The latter method causes the stone to explode for 1d10 points of damage per charge remaining to all creatures within 30 feet (save vs. spell for half damage).\n\nA glowstone attaches itself to magical items. The effect is similar to magnetism, but it can be pulled free with some effort. While attached to a charged item, the stone will not only recharge it, but any charges used are drawn from the glowstone instead of the item.\n\n*It is reputed that a creature holding two glowstones together and transferring their energy through its body will be purified of all poisons, diseases, parasitic infestations, and foreign materials embedded in its body."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume Two",
+      "edition": "2e",
+      "printing": "1999"
+    },
+    "published-spell:adnd2-spells-priest-compendium-2:priest-2-glyph-of-revealing": {
+      "sections": [
+        {
+          "page": 304,
+          "text": "Glyph of Revealing\n(Alteration, Evocation)"
+        },
+        {
+          "page": 304,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Divination"
+              ],
+              [
+                "Level:",
+                "2"
+              ],
+              [
+                "Range:",
+                "0"
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Casting Time:",
+                "5"
+              ],
+              [
+                "Duration:",
+                "1 hr./level"
+              ],
+              [
+                "Area of Effect:",
+                "120-ft.-diameter sphere"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 304,
+          "text": "To enact this magic, the priest draws a special glyph on any relatively horizontal surface (including a shield held out horizontally or the instep of a boot) with a special ink. When the glyph of revealing is complete, it glows and then vanishes, but it subsequently causes all dweomers within a 120-foot-diameter sphere of itself to glow with a clear white radiance the same brightness as faerie fire."
+        },
+        {
+          "page": 305,
+          "text": "The outlines of magically hidden inscriptions, invisible wizard marks, magically concealed secret pages, runes, glyphs, symbols, and the like within its area of effect are clearly shown so that they can be read or identified without being triggered. The glyph of revealing can be moved without damaging it once it is complete.\n\nThe material component is an ink made of the juice of crushed eyebright, white chalk, and crushed quartz.\n\nNotes: Granted by the god Deneir, Lord of Glyphs, of the FORGOTTEN REALMS setting."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume Two",
+      "edition": "2e",
+      "printing": "1999"
+    },
+    "published-spell:adnd2-spells-priest-compendium-2:priest-3-glyph-of-warding": {
+      "sections": [
+        {
+          "page": 305,
+          "text": "Glyph of Warding\n(Abjuration, Evocation)"
+        },
+        {
+          "page": 305,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Guardian"
+              ],
+              [
+                "Level:",
+                "3"
+              ],
+              [
+                "Range:",
+                "Touch"
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Casting Time:",
+                "Special"
+              ],
+              [
+                "Duration:",
+                "Until discharged"
+              ],
+              [
+                "Area of Effect:",
+                "Special"
+              ],
+              [
+                "Saving Throw:",
+                "Special"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 305,
+          "text": "A glyph of warding is a powerful inscription magically drawn to prevent unauthorized or hostile creatures from passing, entering, or opening. It can be used to guard a small bridge, to ward an entry, or as a trap on a chest or box.\n\nThe priest must set the conditions of the ward; typically any creature violating the warded area without speaking the name of the glyph is subject to the magic it stores. A successful saving throw vs. spell enables the creature to escape the effects of the glyph. Glyphs can be set according to physical characteristics, such as creature type, size, and weight. Glyphs can also be set with respect to good or evil, or to pass those of the caster’s religion. They cannot be set according to class, Hit Dice, or level. Multiple glyphs cannot be cast on the same area; although if a cabinet has three drawers, each can be separately warded.\n\nWhen the spell is cast, the priest weaves a tracery of faintly glowing lines around the warding sigil. For every five square feet of area to be protected, one round is required to trace the warding lines of the glyph. The caster can affect an area equal to a square the sides of which are the same as his level, in feet. The glyph can be placed to conform to any shape up to the limitations of the caster’s total square footage. Thus a 6th level caster could place a glyph on a 6-foot × 6-foot square, a 4-foot × 9-foot rectangle, a 2-foot × 18-foot band, or 1-foot × 36-foot strip. When the spell is completed, the glyph and tracery become invisible.\n\nThe priest traces the glyph with incense, which, if the area exceeds 50 square feet, must be sprinkled with powdered diamond (at least 2,000 gp worth).\n\nTypical glyphs shock for 1d4 points of electrical damage per level of the spellcaster, explode for a like amount of fire damage, paralyze, blind, deafen, and so forth. The DM may allow any harmful priest spell effect to be used as a glyph, provided the caster is of sufficient level to cast the spell. Successful saving throws either reduce effects by one-half or negate them, according to the glyph employed. Glyphs cannot be affected or bypassed by such means as physical or magical probing, though they can be dispelled by magic and foiled by high-level thieves using their find/remove traps skill.\n\nThe DM might decide that the exact glyphs available to priests depend on their religion, and might make new glyphs available according to the research rules for spells.\n\nNotes: Common for clerics (PHB)."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume Two",
+      "edition": "2e",
+      "printing": "1999"
+    },
+    "published-spell:adnd2-spells-priest-compendium-2:priest-3-glyph-of-warding-telatha": {
+      "sections": [
+        {
+          "page": 305,
+          "text": "Glyph of Warding: Telatha\n(Abjuration, Evocation)"
+        },
+        {
+          "page": 305,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Guardian"
+              ],
+              [
+                "Level:",
+                "3"
+              ],
+              [
+                "Range:",
+                "Touch"
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Casting Time:",
+                "Special"
+              ],
+              [
+                "Duration:",
+                "Permanent until discharged"
+              ],
+              [
+                "Area of Effect:",
+                "Special"
+              ],
+              [
+                "Saving Throw:",
+                "Special"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 305,
+          "text": "A glyph of warding is a powerful inscription magically drawn to prevent unauthorized or hostile creatures from passing, entering, or opening. The glyph of warding: Telatha, also known as “Morninglow,” is favored by priests and affiliated orders of the church of Lathander, who claim that the Morninglord taught it to them ages ago. Members of other faiths worshiping good-aligned deities can use it, however. The conditions, limitations, and material components for casting a glyph of warding: Telatha are the same as for a normal glyph of warding.\n\nWhen triggered, Telatha explodes with the intense brightness of the rising sun, automatically stunning the creature that triggered it for one round. The triggering creature is also permanently blinded unless it makes a successful saving throw vs. spell. If the saving throw is successful, the blindness lasts only 1d6 turns. (Creatures employing magical darkness at the time they trigger this glyph suffer only 1d4 rounds of blindness, as darkness and the glyph negate each other—but the darkness must already be operating. No known magic can trigger and unleash darkness quickly enough to withstand Telatha’s effects.)"
+        },
+        {
+          "page": 306,
+          "text": "Notes: Common for priests of Lathander; otherwise, uncommon in the FORGOTTEN REALMS setting. Barred to non-good priests."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume Two",
+      "edition": "2e",
+      "printing": "1999"
+    },
+    "published-spell:adnd2-spells-priest-compendium-2:priest-6-goad-of-misfortune": {
+      "sections": [
+        {
+          "page": 306,
+          "text": "Goad of Misfortune\n(Invocation/Evocation)"
+        },
+        {
+          "page": 306,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Combat"
+              ],
+              [
+                "Level:",
+                "6"
+              ],
+              [
+                "Range:",
+                "0 or 5 yds."
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Casting Time:",
+                "1 rd."
+              ],
+              [
+                "Duration:",
+                "15 rds."
+              ],
+              [
+                "Area of Effect:",
+                "Creature struck or the first being to enter a 10-ft. × 10-ft. × 20-ft. area"
+              ],
+              [
+                "Saving Throw:",
+                "½ or None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 306,
+          "text": "This spell creates a hooked metal rod 4 feet in length, similar in appearance to an elephant goad, although it has no blade or sharp point. A goad of misfortune functions in all respects as an iron footman’s mace, except that it inflicts 4d4 points of damage per blow (save for half).\n\nIt can be set aside to free the caster’s hands for doing other things (such as unrelated spellcasting), but vanishes instantly but if touched by a being other than the cater, it vanishes instantly unless the caster is also in direct contact with it.\n\nWhen a goad of misfortune is specifically used to strike against any armor, weapon, or item (that is, if its wielder tries to harm the item and not its wearer or carrier, or if the item is successfully used to parry a goad attack), the item must make a successful item saving throw vs. crushing blow or be destroyed. Whenever the goad deals damage to a creature, its wielder is healed of 2 points of damage (but cannot gain extra hit points in this fashion, even temporarily).\n\nAn attack that deals damage to a being also empowers the goad to dimension door itself and its wielder (as the wizard spell, but with a 90-yard maximum distance and no recovery time necessary). This power vanishes if not used within 1 turn of the attack that enabled it. Successful multiple attacks can build up multiple dimension door trips to a maximum of three, which the caster can use later or even in succession, so long as a full turn does not elapse between the strike and teleportation.\n\nWhen created, a goad of misfortune normally coalesces in the hand of its caster. The spell range refers to an alternative version of this spell in which the goad is rendered invisible and set above a specific spot (typically a doorway or over a chair). It hangs in midair, waiting to strike any being except the caster who enters its 10-foot by 10-foot by 20-foot high area of activation. It attacks only once, striking with the caster’s THAC0 and dealing 4d4 points of damage (no saving throw). This form of the goad has none of the additional powers possessed by the caster-wielded form.\n\nThe material component is an iron rod of at least the length of the caster’s arm and the thickness of a thumb. This rod must have been forged, shattered, and reformed. It is consumed in the casting.\n\nNotes: Granted by the evil goddess Beshaba, Maid of Misfortune, of the FORGOTTEN REALMS setting. This spell is found only in a few exceptionally rare tomes."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume Two",
+      "edition": "2e",
+      "printing": "1999"
+    },
+    "published-spell:adnd2-spells-priest-compendium-2:priest-5-golem": {
+      "sections": [
+        {
+          "page": 306,
+          "text": "Golem\n(Enchantment/Charm)"
+        },
+        {
+          "page": 306,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Guardian"
+              ],
+              [
+                "Level:",
+                "5"
+              ],
+              [
+                "Range:",
+                "10 ft."
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Casting Time:",
+                "8"
+              ],
+              [
+                "Duration:",
+                "Special (by type)"
+              ],
+              [
+                "Area of Effect:",
+                "Activates 1 golem"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 306,
+          "text": "The golem activated by this spell must be man-shaped and approximately man-sized, although it can be as short as 3 feet or as tall as 7 feet. The priest must first personally construct the golem’s"
+        },
+        {
+          "page": 307,
+          "text": "body, then place a prayer spell upon the construction to prepare it.\n\nThese magical constructs are collectively known as least golems. They have no minds, so spells such as charm, fear, hold, sleep, and the like have no effect on them. The construct has the saving throws of a priest of the creator’s level. A least golem cannot speak, but can comprehend and carry out simple instructions involving no more than a dozen words. The material used and the level of the creator determines the type of golem.\n\nThe golem can be destroyed in combat. A successful dispel magic spell cast directly against one will deactivate it. A damaged golem can be repaired by any spell that repairs or restores objects, at the rate of 1 hit point per spell level.\n\nAt 9th or higher level, the priest can create a straw golem.\n\nAt 11th or higher level, the priest can create a rope golem.\n\nAt 13th or higher level, the priest can create a leather golem.\n\nAt 15th or higher level, the priest can create a wood golem.\n\nA permanency spell used in the creation process makes the golem immune to dispel magic. The golem remains active until it is destroyed.\n\nNotes: Very rare spell."
+        },
+        {
+          "page": 307,
+          "text": "Straw Golem: AC 10; MV 12; HD 2+4; hp 20; #AT 2; Dmg 1d2/1d2; SD immune to piercing weapons, half damage from blunt weapons; SW flame inflicts double damage. Carries 30 lbs. Construction time 1 hour; Duration 1 hour per caster level.\n\nRope Golem AC 8; MV 9; HD 3+6; hp 30; #AT 1; Dmg 1d6 + strangulation (6 points per round after a hit until destroyed or caused to release its grip); SD immune to blunt weapons, half damage from piercing weapons. Carries 40 lbs. Construction time 3 hours; Duration 3 hours per caster level.\n\nLeather Golem: AC 6; MV 6; HD 4+8; hp 40; #AT 2; D 1d6/1d6; SD +1 or better magical weapons to hit, half damage from blunt weapons. Carries 50 lbs. Construction time 9 hours; Duration 6 hours per caster level.\n\nWood Golem: AC 4; MV 3; HD 5+10; hp 50; #AT 1; D 3d4; SD +1 or better magical weapon to hit, immune to blunt and piercing weapons. Carries 60 lbs. Construction time 27 hours; Duration 12 hours per caster level."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume Two",
+      "edition": "2e",
+      "printing": "1999"
+    },
+    "published-spell:adnd2-spells-priest-compendium-2:priest-5-good-weather": {
+      "sections": [
+        {
+          "page": 307,
+          "text": "Good Weather\n(Alteration)\nReversible"
+        },
+        {
+          "page": 307,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Elemental Air, Elemental Water"
+              ],
+              [
+                "Level:",
+                "5"
+              ],
+              [
+                "Range:",
+                "Touch"
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Casting Time:",
+                "8"
+              ],
+              [
+                "Duration:",
+                "1 hr./level"
+              ],
+              [
+                "Area of Effect:",
+                "10 ft./level radius around creature touched"
+              ],
+              [
+                "Saving Throw:",
+                "Neg."
+              ]
+            ]
+          }
+        },
+        {
+          "page": 307,
+          "text": "With this spell, a priest can create an area of moderate weather. The area affected is a sphere centered on and mobile with the subject. It has a radius equal to 10 feet per level of the caster—the sphere does not extend beneath the ground. The temperature and level of wind are moderated toward a more comfortable level for the subject. Temperature is adjusted by as much as 20 degrees, and wind speed by as much as 10 miles per hour. Note that “comfort” is subjective, varying from race to race. For instance, what a thri-kreen finds tolerable is sweltering for a halfling."
+        },
+        {
+          "page": 307,
+          "table": {
+            "headers": [
+              "Race",
+              "Preferred Temp (F)",
+              "Preferred Wind (mph)"
+            ],
+            "rows": [
+              [
+                "Human",
+                "80",
+                "0"
+              ],
+              [
+                "Dwarf",
+                "85",
+                "0"
+              ],
+              [
+                "Elf",
+                "100",
+                "20"
+              ],
+              [
+                "Half-elf",
+                "90",
+                "20"
+              ],
+              [
+                "Half-giant",
+                "70",
+                "30"
+              ],
+              [
+                "Halfling",
+                "70",
+                "0"
+              ],
+              [
+                "Mul",
+                "85",
+                "0"
+              ],
+              [
+                "Thri-kreen",
+                "120",
+                "20"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 307,
+          "text": "For example, if the spell was cast on a human while the temperature outside the radius is 100 degrees and the wind speed is 5 miles per hour, the good weather spell would adjust the temperature to 80 degrees and the wind speed to 0 within the area of effect. If the spell was cast on a thri-kreen, the temperature would be raised to 120 degrees and the wind speed to 15 miles per hour.\n\nEvery creature within the sphere that is made more comfortable by the spell receives a +2 bonus to all morale rolls. They can extend their marching time by up to half the spell’s duration in hours"
+        },
+        {
+          "page": 308,
+          "text": "every day (provided the spell’s duration covers the entire length of the march).\n\nThe material component is a piece of cloth from a casual garment.\n\nThe reverse of this spell, bad weather, has exactly the opposite effect, moving the outside temperature and wind speed away from the comfortable range. In the above example, the human’s sphere has a 120-degree temperature and a 15 mph wind speed. Wind speeds above 20 miles per hour cut visibility by half. Creatures made less comfortable receive a −2 penalty to all morale checks and have their marching speed cut to half for the duration of the spell. A successful saving throw vs. spell negates this effect.\n\nThe material component is a bleached bone.\n\nNotes: Uncommon for priests from the DARK SUN setting."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume Two",
+      "edition": "2e",
+      "printing": "1999"
+    },
+    "published-spell:adnd2-spells-priest-compendium-2:priest-2-goodberry": {
+      "sections": [
+        {
+          "page": 308,
+          "text": "Goodberry\n(Alteration, Evocation)\nReversible"
+        },
+        {
+          "page": 308,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Plant"
+              ],
+              [
+                "Level:",
+                "2"
+              ],
+              [
+                "Range:",
+                "Touch"
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Casting Time:",
+                "1 rd."
+              ],
+              [
+                "Duration:",
+                "1 day + 1 day/level"
+              ],
+              [
+                "Area of Effect:",
+                "2d4 fresh berries"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 308,
+          "text": "Casting a goodberry spell upon a handful of freshly picked berries makes 2d4 of them magical. The caster (as well as any other caster of the same faith and of 3rd or higher level) can immediately discern which berries are affected. A detect magic spell discovers this also. Berries with the magic either enable a hungry creature of approximately man-size to eat one and be as well nourished as if a full normal meal were eaten, or else cure 1 point of physical damage from wounds or other similar causes, subject to a maximum of 8 points of such curing in any 24-hour period.\n\nThe reverse, badberry, causes 2d4 rotten berries to appear wholesome, but each actually delivers 1 point of poison damage (no saving throw) if ingested.\n\nThe material is the caster’s holy symbol passed over the freshly picked, edible berries to be enspelled (blueberries, blackberries, raspberries, currants, gooseberries, and so on).\n\nNotes: Common for druids (PHB)."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume Two",
+      "edition": "2e",
+      "printing": "1999"
+    },
+    "published-spell:adnd2-spells-priest-compendium-2:priest-2-grassdart": {
+      "sections": [
+        {
+          "page": 308,
+          "text": "Grassdart\n(Alteration)"
+        },
+        {
+          "page": 308,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Plant"
+              ],
+              [
+                "Level:",
+                "2"
+              ],
+              [
+                "Range:",
+                "0"
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Casting Time:",
+                "5"
+              ],
+              [
+                "Duration:",
+                "1 turn"
+              ],
+              [
+                "Area of Effect:",
+                "1d6+1 blades of grass within 10 ft."
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 308,
+          "text": "This spell causes 1d6+1 blades of grass to become stiff and sharp. Taller varieties of grass, such as those found on savannahs, can be hurled as javelins for 1d6 points of damage. Smaller grasses, such as those found in the forest, can be thrown as darts for 1d3 points of damage. The grassdarts cannot be fired as arrows unless fletchings are added. If the blades are not plucked and hurled before the spell ends, they can damage (according to their size) any creature that falls on them. The grassdarts remain stiff for one turn.\n\nThe spell requires suitable blades of grass.\n\nNotes: Very rare spell for druids. (Updated from POLYHEDRON Newszine.)"
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume Two",
+      "edition": "2e",
+      "printing": "1999"
     }
   }
 }

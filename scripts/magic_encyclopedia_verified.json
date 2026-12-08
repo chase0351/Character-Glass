@@ -3087,6 +3087,1340 @@
               }
             }
           ]
+        },
+        {
+          "key": "index-1989-bag-of-holding-i",
+          "name": "Bag of Holding · Type I",
+          "type": "containers",
+          "distinct": true,
+          "page": 26,
+          "bag": {
+            "weight": 150,
+            "capacity": 2500,
+            "volume": 30
+          },
+          "sections": [
+            {
+              "page": 26,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Bag, Holding, 250 lbs.",
+                    "5,000",
+                    "25,000",
+                    "2100-159"
+                  ]
+                ]
+              }
+            },
+            {
+              "page": 159,
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              },
+              "text": "As with other magical bags, this one appears to be a common cloth sack of about 2' × 4' size. The bag of holding opens into a nondimensional space, and its inside is larger than its outside dimensions. Regardless of what is put into this item, the bag always weighs a fixed amount. This weight,"
+            },
+            {
+              "page": 160,
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              },
+              "text": "the bag's weight limit in contents, and its volume limit are determined by making a percentile roll and consulting the table below:"
+            },
+            {
+              "page": 160,
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              },
+              "table": {
+                "headers": [
+                  "D100",
+                  "Weight",
+                  "Weight Limit",
+                  "Volume Limit"
+                ],
+                "rows": [
+                  [
+                    "01-30",
+                    "15 lbs.",
+                    "250 lbs.",
+                    "30 cu. ft."
+                  ],
+                  [
+                    "31-70",
+                    "15 lbs.",
+                    "500 lbs.",
+                    "70 cu. ft."
+                  ],
+                  [
+                    "71-90",
+                    "35 lbs.",
+                    "1,000 lbs.",
+                    "150 cu. ft."
+                  ],
+                  [
+                    "91-00",
+                    "60 lbs.",
+                    "1,500 lbs.",
+                    "250 cu. ft."
+                  ]
+                ]
+              }
+            },
+            {
+              "page": 160,
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              },
+              "text": "If overloaded, or if sharp objects pierce it (from inside or outside), the bag will rupture and be ruined. The contents will be lost forever in the vortices of nilspace."
+            },
+            {
+              "page": 138,
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              },
+              "title": "Table 100: MISCELLANEOUS MAGIC: Bags, Bottles, Pouches, Containers",
+              "table": {
+                "headers": [
+                  "D20 Roll",
+                  "Item",
+                  "XP Value"
+                ],
+                "rows": [
+                  [
+                    "4-7",
+                    "Bag of Holding",
+                    "5,000"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "key": "index-1989-bag-of-holding-ii",
+          "name": "Bag of Holding · Type II",
+          "type": "containers",
+          "distinct": true,
+          "page": 26,
+          "bag": {
+            "weight": 150,
+            "capacity": 5000,
+            "volume": 70
+          },
+          "sections": [
+            {
+              "page": 26,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Bag, Holding, 500 lbs.",
+                    "7,500",
+                    "37,500",
+                    "2100-159"
+                  ]
+                ]
+              }
+            },
+            {
+              "page": 159,
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              },
+              "text": "As with other magical bags, this one appears to be a common cloth sack of about 2' × 4' size. The bag of holding opens into a nondimensional space, and its inside is larger than its outside dimensions. Regardless of what is put into this item, the bag always weighs a fixed amount. This weight,"
+            },
+            {
+              "page": 160,
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              },
+              "text": "the bag's weight limit in contents, and its volume limit are determined by making a percentile roll and consulting the table below:"
+            },
+            {
+              "page": 160,
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              },
+              "table": {
+                "headers": [
+                  "D100",
+                  "Weight",
+                  "Weight Limit",
+                  "Volume Limit"
+                ],
+                "rows": [
+                  [
+                    "01-30",
+                    "15 lbs.",
+                    "250 lbs.",
+                    "30 cu. ft."
+                  ],
+                  [
+                    "31-70",
+                    "15 lbs.",
+                    "500 lbs.",
+                    "70 cu. ft."
+                  ],
+                  [
+                    "71-90",
+                    "35 lbs.",
+                    "1,000 lbs.",
+                    "150 cu. ft."
+                  ],
+                  [
+                    "91-00",
+                    "60 lbs.",
+                    "1,500 lbs.",
+                    "250 cu. ft."
+                  ]
+                ]
+              }
+            },
+            {
+              "page": 160,
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              },
+              "text": "If overloaded, or if sharp objects pierce it (from inside or outside), the bag will rupture and be ruined. The contents will be lost forever in the vortices of nilspace."
+            },
+            {
+              "page": 138,
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              },
+              "title": "Table 100: MISCELLANEOUS MAGIC: Bags, Bottles, Pouches, Containers",
+              "table": {
+                "headers": [
+                  "D20 Roll",
+                  "Item",
+                  "XP Value"
+                ],
+                "rows": [
+                  [
+                    "4-7",
+                    "Bag of Holding",
+                    "5,000"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "key": "index-1989-bag-of-holding-iii",
+          "name": "Bag of Holding · Type III",
+          "type": "containers",
+          "distinct": true,
+          "page": 26,
+          "bag": {
+            "weight": 350,
+            "capacity": 10000,
+            "volume": 150
+          },
+          "sections": [
+            {
+              "page": 26,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Bag, Holding, 1,000 lbs.",
+                    "10,000",
+                    "50,000",
+                    "2100-159"
+                  ]
+                ]
+              }
+            },
+            {
+              "page": 159,
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              },
+              "text": "As with other magical bags, this one appears to be a common cloth sack of about 2' × 4' size. The bag of holding opens into a nondimensional space, and its inside is larger than its outside dimensions. Regardless of what is put into this item, the bag always weighs a fixed amount. This weight,"
+            },
+            {
+              "page": 160,
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              },
+              "text": "the bag's weight limit in contents, and its volume limit are determined by making a percentile roll and consulting the table below:"
+            },
+            {
+              "page": 160,
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              },
+              "table": {
+                "headers": [
+                  "D100",
+                  "Weight",
+                  "Weight Limit",
+                  "Volume Limit"
+                ],
+                "rows": [
+                  [
+                    "01-30",
+                    "15 lbs.",
+                    "250 lbs.",
+                    "30 cu. ft."
+                  ],
+                  [
+                    "31-70",
+                    "15 lbs.",
+                    "500 lbs.",
+                    "70 cu. ft."
+                  ],
+                  [
+                    "71-90",
+                    "35 lbs.",
+                    "1,000 lbs.",
+                    "150 cu. ft."
+                  ],
+                  [
+                    "91-00",
+                    "60 lbs.",
+                    "1,500 lbs.",
+                    "250 cu. ft."
+                  ]
+                ]
+              }
+            },
+            {
+              "page": 160,
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              },
+              "text": "If overloaded, or if sharp objects pierce it (from inside or outside), the bag will rupture and be ruined. The contents will be lost forever in the vortices of nilspace."
+            },
+            {
+              "page": 138,
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              },
+              "title": "Table 100: MISCELLANEOUS MAGIC: Bags, Bottles, Pouches, Containers",
+              "table": {
+                "headers": [
+                  "D20 Roll",
+                  "Item",
+                  "XP Value"
+                ],
+                "rows": [
+                  [
+                    "4-7",
+                    "Bag of Holding",
+                    "5,000"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "key": "index-1989-bag-of-holding-iv",
+          "name": "Bag of Holding · Type IV",
+          "type": "containers",
+          "distinct": true,
+          "page": 26,
+          "bag": {
+            "weight": 600,
+            "capacity": 15000,
+            "volume": 250
+          },
+          "sections": [
+            {
+              "page": 26,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Bag, Holding, 1,500 lbs.",
+                    "12,500",
+                    "65,200",
+                    "2100-159"
+                  ]
+                ]
+              }
+            },
+            {
+              "page": 159,
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              },
+              "text": "As with other magical bags, this one appears to be a common cloth sack of about 2' × 4' size. The bag of holding opens into a nondimensional space, and its inside is larger than its outside dimensions. Regardless of what is put into this item, the bag always weighs a fixed amount. This weight,"
+            },
+            {
+              "page": 160,
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              },
+              "text": "the bag's weight limit in contents, and its volume limit are determined by making a percentile roll and consulting the table below:"
+            },
+            {
+              "page": 160,
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              },
+              "table": {
+                "headers": [
+                  "D100",
+                  "Weight",
+                  "Weight Limit",
+                  "Volume Limit"
+                ],
+                "rows": [
+                  [
+                    "01-30",
+                    "15 lbs.",
+                    "250 lbs.",
+                    "30 cu. ft."
+                  ],
+                  [
+                    "31-70",
+                    "15 lbs.",
+                    "500 lbs.",
+                    "70 cu. ft."
+                  ],
+                  [
+                    "71-90",
+                    "35 lbs.",
+                    "1,000 lbs.",
+                    "150 cu. ft."
+                  ],
+                  [
+                    "91-00",
+                    "60 lbs.",
+                    "1,500 lbs.",
+                    "250 cu. ft."
+                  ]
+                ]
+              }
+            },
+            {
+              "page": 160,
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              },
+              "text": "If overloaded, or if sharp objects pierce it (from inside or outside), the bag will rupture and be ruined. The contents will be lost forever in the vortices of nilspace."
+            },
+            {
+              "page": 138,
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              },
+              "title": "Table 100: MISCELLANEOUS MAGIC: Bags, Bottles, Pouches, Containers",
+              "table": {
+                "headers": [
+                  "D20 Roll",
+                  "Item",
+                  "XP Value"
+                ],
+                "rows": [
+                  [
+                    "4-7",
+                    "Bag of Holding",
+                    "5,000"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "key": "index-1989-armor-of-blending",
+          "name": "Armor of Blending",
+          "type": "armor",
+          "page": 22,
+          "distinct": true,
+          "sections": [
+            {
+              "page": 22,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Armor, Blending",
+                    "500",
+                    "4,000",
+                    "2100-182"
+                  ]
+                ]
+              }
+            },
+            {
+              "page": 182,
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              },
+              "text": "This appears to be a normal suit of magical armor (determine type and AC modifier normally, ignoring negative results). However, upon command (a command word can be assigned if the DM desires), the armor changes shape and form, assuming the appearance of a normal set of clothing. The armor retains all its properties (including weight) when disguised. Only a true seeing spell will reveal the true nature of the armor when disguised."
+            },
+            {
+              "page": 139,
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              },
+              "title": "Table 107: SPECIAL ARMORS",
+              "table": {
+                "headers": [
+                  "D20 Roll",
+                  "Armor Type",
+                  "XP Value"
+                ],
+                "rows": [
+                  [
+                    "3-4",
+                    "Armor of Blending",
+                    "+500"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "key": "index-1989-armor-of-command",
+          "name": "Armor of Command",
+          "type": "armor",
+          "page": 22,
+          "distinct": true,
+          "sections": [
+            {
+              "page": 22,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Armor, Command",
+                    "1,000",
+                    "10,000",
+                    "2100-182"
+                  ]
+                ]
+              }
+            },
+            {
+              "page": 182,
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              },
+              "text": "This finely crafted plate mail radiates a powerful aura of magic. When worn, the armor bestows a dignified and commanding aura upon its owner. The wearer is treated as if he had a Charisma of 18 for all encounter reactions. Friendly troops within 360 feet of the user have their morale increased by +2. Otherwise, the armor functions as plate mail +1. Since the effect arises in great part from the distinctiveness of the armor, the wearer cannot hide or conceal himself in any way and still have the effect function."
+            },
+            {
+              "page": 139,
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              },
+              "title": "Table 107: SPECIAL ARMORS",
+              "table": {
+                "headers": [
+                  "D20 Roll",
+                  "Armor Type",
+                  "XP Value"
+                ],
+                "rows": [
+                  [
+                    "1-2",
+                    "Armor of Command",
+                    "+1,000"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "key": "index-1989-armor-of-rage",
+          "name": "Armor of Rage",
+          "type": "armor",
+          "page": 23,
+          "distinct": true,
+          "sections": [
+            {
+              "page": 23,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Armor, Rage",
+                    "—",
+                    "1,500",
+                    "2100-182"
+                  ]
+                ]
+              }
+            },
+            {
+              "page": 182,
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              },
+              "text": "This armor is identical in appearance to armor of command and functions as a suit of plate mail +1. However, when worn, the armor causes the character to suffer a -3 penalty to all encounter checks. All friendly troops within 360 feet have their morale lowered by -2. The effect is not noticeable to the wearer or those affected (i.e., characters will not immediately notice that donning the armor is the cause of their problems)."
+            },
+            {
+              "page": 139,
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              },
+              "title": "Table 107: SPECIAL ARMORS",
+              "table": {
+                "headers": [
+                  "D20 Roll",
+                  "Armor Type",
+                  "XP Value"
+                ],
+                "rows": [
+                  [
+                    "7-8",
+                    "Armor of Rage",
+                    "—*"
+                  ]
+                ]
+              }
+            },
+            {
+              "page": 139,
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              },
+              "text": "* No experience points are gained, regardless of the amount of additional AC protection the item provides."
+            }
+          ]
+        },
+        {
+          "key": "index-1989-plate-mail-etherealness",
+          "name": "Plate Mail of Etherealness",
+          "type": "armor",
+          "page": 22,
+          "distinct": true,
+          "sections": [
+            {
+              "page": 22,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Armor, Etherealness",
+                    "5,000",
+                    "30,000",
+                    "2100-182"
+                  ]
+                ]
+              }
+            },
+            {
+              "page": 182,
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              },
+              "text": "This is seemingly normal plate mail +5, but if a command word is spoken, the suit enables its wearer and all nonliving items he wears and carries to become ethereal, as if oil of etherealness had been used. While in the ethereal state the wearer cannot attack material creatures. A phase door spell will negate the ethereal state and prevent the armor from functioning for one day.\n\nThere are 20 charges placed upon plate mail of etherealness. Once used, these cannot be replaced or recharged. Furthermore, every five uses reduces the bonus of the armor by one: If five charges are used to become ethereal, the armor is +4, if 10 are used it is +3, +2 if 15 are used, and only +1 if all 20 are exhausted."
+            },
+            {
+              "page": 139,
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              },
+              "title": "Table 107: SPECIAL ARMORS",
+              "table": {
+                "headers": [
+                  "D20 Roll",
+                  "Armor Type",
+                  "XP Value"
+                ],
+                "rows": [
+                  [
+                    "11-12",
+                    "Plate Mail of Etherealness",
+                    "5,000"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "key": "index-1989-plate-mail-fear",
+          "name": "Plate Mail of Fear",
+          "type": "armor",
+          "page": 22,
+          "distinct": true,
+          "sections": [
+            {
+              "page": 22,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Armor, Fear",
+                    "4,000",
+                    "40,000",
+                    "2100 182"
+                  ]
+                ]
+              }
+            },
+            {
+              "page": 182,
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              },
+              "text": "This armor functions as normal plate mail +1. However, it is imbued with 2d2 fear charges. Upon uttering the command, a charge is spent and the wearer radiates a 30-foot aura of fear. All creatures (except the one wearing the armor) must save vs. spell or flee in panic for 1d4+1 rounds. When all charges are spent, the armor functions as normal plate mail +1. It cannot be recharged."
+            },
+            {
+              "page": 139,
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              },
+              "title": "Table 107: SPECIAL ARMORS",
+              "table": {
+                "headers": [
+                  "D20 Roll",
+                  "Armor Type",
+                  "XP Value"
+                ],
+                "rows": [
+                  [
+                    "13-14",
+                    "Plate Mail of Fear",
+                    "4,000"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "key": "index-1989-beads-of-force",
+          "name": "Beads of Force",
+          "type": "miscellaneous",
+          "page": 30,
+          "distinct": true,
+          "sections": [
+            {
+              "page": 30,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Bead, Force",
+                    "200",
+                    "1,000",
+                    "2100-160"
+                  ]
+                ]
+              }
+            },
+            {
+              "page": 160,
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              },
+              "text": "These small, black spheres might be mistaken for common beads, marbles, or unusually black but lusterless pearls. From 5-8 of these beads are usually found at one time. Each is about three-quarters of an inch in diameter and quite heavy, weighing almost an ounce. One can be hurled up to 30 yards.\n\nUpon impact, the bead sends forth a burst of force that inflicts 5d4 points of damage upon all creatures within a 10-foot radius of its center. Each victim is allowed a saving throw vs. spell. Those who save will be thrown out of the blast area, but those who fail to save will be encapsulated by a sphere of force after taking damage.\n\nThe sphere will form around any and all such creatures in the 10-foot-radius area, even those of large size, and will persist for 3d4 rounds. Victims will be unable to escape except by the same means used to bring down a wall of force spell."
+            },
+            {
+              "page": 137,
+              "title": "Table 96: MISCELLANEOUS MAGIC: Jewels, Jewelry, Phylacteries (D6), Subtable A (1-3)",
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              },
+              "table": {
+                "headers": [
+                  "D20 Roll",
+                  "Item",
+                  "XP Value"
+                ],
+                "rows": [
+                  [
+                    "6",
+                    "Beads of Force",
+                    "200 ea."
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "key": "index-1989-boat-folding",
+          "name": "Boat, Folding",
+          "type": "miscellaneous",
+          "page": 32,
+          "distinct": true,
+          "sections": [
+            {
+              "page": 32,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Boat, Folding",
+                    "10,000",
+                    "25,000",
+                    "2100-160"
+                  ]
+                ]
+              }
+            },
+            {
+              "page": 160,
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              },
+              "text": "A folding boat will always be discovered as a small wooden “box”—about one foot long, one-half foot wide, and one-half foot deep. It will, of course, radiate magic if subjected to magical detection. The “box” can be used to store items like any other box. If a command word is given, however, the box will unfold itself to form a boat of 10' length, four feet width and two feet depth. A second (different) command word will cause it to unfold to a 24-foot long, 8-foot wide, and 6-foot deep ship.\n\nIn its smaller form, the boat has one pair of oars, an anchor, a mast, and lateen sail. In its larger form, the boat is decked, has single rowing seats, five sets of oars, a steering oar, anchor, a deck cabin, a mast, and square sail. The first can hold three or four people comfortably, the second will carry fifteen with ease.\n\nA third word of command causes the boat to fold itself into a box once again. The words of command may be inscribed visibly or invisibly on the box, or they may be written elsewhere—perhaps on an item within the box. The words might have been lost, making the box useless (except as a small box) until the finder discovers the words himself (via legend lore, consulting a sage, physical search of a dungeon, etc.)."
+            },
+            {
+              "page": 139,
+              "title": "Table 104: MISCELLANEOUS MAGIC: The Weird Stuff (D6), Subtable A (1-3)",
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              },
+              "table": {
+                "headers": [
+                  "D20 Roll",
+                  "Item",
+                  "XP Value"
+                ],
+                "rows": [
+                  [
+                    "2-3",
+                    "Boat, Folding",
+                    "10,000"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "key": "index-1989-beaker-plentiful-potions",
+          "name": "Beaker of Plentiful Potions",
+          "type": "miscellaneous",
+          "page": 30,
+          "distinct": true,
+          "sections": [
+            {
+              "page": 30,
+              "title": "Magic item index",
+              "table": {
+                "headers": [
+                  "Name",
+                  "EP",
+                  "Cost",
+                  "Book/Page"
+                ],
+                "rows": [
+                  [
+                    "Beaker, Plentiful Potions",
+                    "1,500",
+                    "12,500",
+                    "2100-160"
+                  ]
+                ]
+              }
+            },
+            {
+              "page": 160,
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              },
+              "text": "This container resembles a jug or flask. It is a magical beaker with alchemical properties allowing it to create 1d4+1 doses of 1d4+1 potions. (The kinds of potions are determined by random selection. See Table 89, page 136.) Different potion sorts are layered in the container, and each pouring takes one round and results in one dose of one potion type.\n\nRoll 1d4 + 1, to find the number of potions the beaker contains. Roll again to determine which potions the beaker contains—delusion and poison are possible. Record each potion in order of occurrence—the potions are layered and are poured in order. Duplication is possible.\n\nIf the container holds only two potions, it will dispense them one each per day, three times per week; if three are contained, it will dispense them one each per day, two times per week; and if four or five are contained it will produce each just one time per week.\n\nOnce opened, the beaker gradually loses the ability to produce potions. This reduction in ability results in the permanent loss of one potion type per month, determined randomly."
+            },
+            {
+              "page": 135,
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              },
+              "title": "Table 89: POTIONS AND OILS (D6), Subtable A (1-2)",
+              "table": {
+                "headers": [
+                  "D20 Roll",
+                  "Item",
+                  "XP Value"
+                ],
+                "rows": [
+                  [
+                    "1",
+                    "Animal Control*",
+                    "250"
+                  ],
+                  [
+                    "2",
+                    "Clairaudience",
+                    "250"
+                  ],
+                  [
+                    "3",
+                    "Clairvoyance",
+                    "300"
+                  ],
+                  [
+                    "4",
+                    "Climbing",
+                    "300"
+                  ],
+                  [
+                    "5-6",
+                    "Delusion**",
+                    "—"
+                  ],
+                  [
+                    "7",
+                    "Diminution",
+                    "300"
+                  ],
+                  [
+                    "8",
+                    "Dragon Control*",
+                    "700"
+                  ],
+                  [
+                    "9",
+                    "Elixir of Health",
+                    "350"
+                  ],
+                  [
+                    "10-11",
+                    "Elixir of Madness**",
+                    "—"
+                  ],
+                  [
+                    "12",
+                    "Elixir of Youth",
+                    "500"
+                  ],
+                  [
+                    "13",
+                    "ESP",
+                    "500"
+                  ],
+                  [
+                    "14-15",
+                    "Extra-healing",
+                    "400"
+                  ],
+                  [
+                    "16",
+                    "Fire Breath",
+                    "400"
+                  ],
+                  [
+                    "17",
+                    "Fire Resistance",
+                    "250"
+                  ],
+                  [
+                    "18",
+                    "Flying",
+                    "500"
+                  ],
+                  [
+                    "19",
+                    "Gaseous Form",
+                    "300"
+                  ],
+                  [
+                    "20",
+                    "DM’s Choice",
+                    "—"
+                  ]
+                ]
+              }
+            },
+            {
+              "page": 135,
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              },
+              "title": "Table 89: POTIONS AND OILS (D6), Subtable B (3-4)",
+              "table": {
+                "headers": [
+                  "D20 Roll",
+                  "Item",
+                  "XP Value"
+                ],
+                "rows": [
+                  [
+                    "1",
+                    "Giant Control*",
+                    "600"
+                  ],
+                  [
+                    "2",
+                    "Giant Strength* (Warrior)",
+                    "550"
+                  ],
+                  [
+                    "3",
+                    "Growth",
+                    "250"
+                  ],
+                  [
+                    "4-5",
+                    "Healing",
+                    "200"
+                  ],
+                  [
+                    "6",
+                    "Heroism (Warrior)",
+                    "300"
+                  ],
+                  [
+                    "7",
+                    "Human Control*",
+                    "500"
+                  ],
+                  [
+                    "8",
+                    "Invisibility",
+                    "250"
+                  ],
+                  [
+                    "9",
+                    "Invulnerability (Warrior)",
+                    "350"
+                  ],
+                  [
+                    "10",
+                    "Levitation",
+                    "250"
+                  ],
+                  [
+                    "11",
+                    "Longevity",
+                    "500"
+                  ],
+                  [
+                    "12",
+                    "Oil of Acid Resistance",
+                    "500"
+                  ],
+                  [
+                    "13",
+                    "Oil of Disenchantment",
+                    "750"
+                  ],
+                  [
+                    "14",
+                    "Oil of Elemental Invulnerability*",
+                    "500"
+                  ],
+                  [
+                    "15",
+                    "Oil of Etherealness",
+                    "600"
+                  ],
+                  [
+                    "16",
+                    "Oil of Fiery Burning",
+                    "500"
+                  ],
+                  [
+                    "17",
+                    "Oil of Fumbling**",
+                    "—"
+                  ],
+                  [
+                    "18",
+                    "Oil of Impact",
+                    "750"
+                  ],
+                  [
+                    "19",
+                    "Oil of Slipperiness",
+                    "400"
+                  ],
+                  [
+                    "20",
+                    "DM’s Choice",
+                    "—"
+                  ]
+                ]
+              }
+            },
+            {
+              "page": 135,
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              },
+              "title": "Table 89: POTIONS AND OILS (D6), Subtable C (5-6)",
+              "table": {
+                "headers": [
+                  "D20 Roll",
+                  "Item",
+                  "XP Value"
+                ],
+                "rows": [
+                  [
+                    "1",
+                    "Oil of Timelessness",
+                    "500"
+                  ],
+                  [
+                    "2",
+                    "Philter of Glibness",
+                    "500"
+                  ],
+                  [
+                    "3",
+                    "Philter of Love",
+                    "200"
+                  ],
+                  [
+                    "4",
+                    "Philter of Persuasiveness",
+                    "400"
+                  ],
+                  [
+                    "5",
+                    "Philter of Stammering and Stuttering**",
+                    "—"
+                  ],
+                  [
+                    "6",
+                    "Plant Control",
+                    "250"
+                  ],
+                  [
+                    "7-8",
+                    "Poison**",
+                    "—"
+                  ],
+                  [
+                    "9",
+                    "Polymorph Self",
+                    "200"
+                  ],
+                  [
+                    "10",
+                    "Rainbow Hues",
+                    "200"
+                  ],
+                  [
+                    "11",
+                    "Speed",
+                    "200"
+                  ],
+                  [
+                    "12-13",
+                    "Super-heroism (Warrior)",
+                    "450"
+                  ],
+                  [
+                    "14",
+                    "Sweet Water",
+                    "200"
+                  ],
+                  [
+                    "15",
+                    "Treasure Finding",
+                    "600"
+                  ],
+                  [
+                    "16",
+                    "Undead Control*",
+                    "700"
+                  ],
+                  [
+                    "17",
+                    "Ventriloquism",
+                    "200"
+                  ],
+                  [
+                    "18",
+                    "Vitality",
+                    "300"
+                  ],
+                  [
+                    "19",
+                    "Water Breathing",
+                    "400"
+                  ],
+                  [
+                    "20",
+                    "DM’s Choice",
+                    "—"
+                  ]
+                ]
+              }
+            },
+            {
+              "page": 135,
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              },
+              "text": "* The type of creature affected can be determined by die roll (see the specific item description for more information).\n** The DM shouldn’t reveal the exact nature of the potion."
+            },
+            {
+              "page": 138,
+              "source": {
+                "book": "Dungeon Master's Guide",
+                "edition": "2e",
+                "printing": "1989"
+              },
+              "title": "Table 100: MISCELLANEOUS MAGIC: Bags, Bottles, Pouches, Containers",
+              "table": {
+                "headers": [
+                  "D20 Roll",
+                  "Item",
+                  "XP Value"
+                ],
+                "rows": [
+                  [
+                    "10",
+                    "Beaker of Plentiful Potions",
+                    "1,500"
+                  ]
+                ]
+              }
+            }
+          ]
         }
       ]
     },

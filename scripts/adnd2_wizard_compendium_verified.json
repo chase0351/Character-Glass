@@ -2099,6 +2099,651 @@
           "text": "Deadly Smog: AC 0; MV 9; HD 10+; THAC0 10; #AT Special; Dmg 1d6; SD +1or better weapons to hit, takes magical bonus damage only; SW if frozen can be shattered and damaged by normal weapons; AL N; Int 1; SZ L; ML 16; XP 2,000. Appearing as a noncorporeal 10-foot cloud of mist with a slight musty smell, the creature can exude up to 50 tentacles to a distance of 15 feet in search of warm-blooded prey. Regardless of the number of tentacles attacking, up to four per individual, a creature struck takes only 1d6 points of damage. For every 6 points of damage it inflicts, the smog gains 1 hit point permanently. For every 8 points gained, it gains a Hit Die (though THAC0 does not change). Attacks that displace or destroy fog will affect this creature as well. The creature drifts at ground level."
         }
       ]
+    },
+    {
+      "name": "Summon Equine Beings",
+      "key": "wizard-2-summonequinebeings",
+      "type": "Wizard",
+      "level": 2,
+      "page": 893,
+      "endPage": 893,
+      "sections": [
+        {
+          "page": 893,
+          "title": "Summon Equine Beings",
+          "text": "(Conjuration/Summoning)\n\nLevel: 2\nRange: 100 yds./level\nComponents: V, S, M\nCasting Time: Special\nDuration: Special\nArea of Effect: Special\nSaving Throw: Neg.\n\nThis spell summons horses or horselike beings to the caster’s location. The caster begins the incantation and continues uninterrupted until an equine creature appears or three turns have elapsed. Naturally, this spell doesn’t work indoors or in underground settings. The caster’s chance of success depends on the type of equine being summoned and current location. The table can be used if the local equine population is unknown.\n\nThe caster can call three times, attempting to summon a different type of creature each time. Each call requires one full turn. Once a call is successful, no more equines can be called without another casting of the spell. The DM may modify the chance of success based on his assessment of the area and whether or not the creature in question is likely to be within the spell’s range.\n\nA single known individual equine can be summoned at double range, but if so, it will be the only equine affected.\n\nThe creatures summoned by the spell are allowed a saving throw vs. spell to avoid the summons. Wild equines save at a −5 penalty; domestic horses, ponies, etc. save at a −4 penalty; war horses, pegasi, and other trained steeds save at a −1; and unicorns and paladins’ war horses save with no modifier. Any equine beings summoned are favorably disposed to the caster and give whatever aid they are capable of. However, if the caster or members of his party are evil, the summoned equines are allowed another saving throw vs. spell when they approach within 10 yards, this time with a +4 bonus. The equines immediately seek to escape if they succeed in this second saving throw.\n\nSummoned mules, riding and draft horses, or ponies are not willing to fight for the caster, although they will carry him and his friends as requested. Other equines (including war horses) fight on the caster’s behalf as long as the enemy is evil and not overpoweringly strong. The caster’s influence lasts until the equines complete one distinct task or mission for him, but no longer than one day per two levels of experience in any event.\n\nThe material component is a small cube of sugar.\n\nNotes: Restricted to those of gypsy blood; rare. (Updated from DRAGON Magazine.)"
+        },
+        {
+          "page": 893,
+          "text": "Chance of Success in...",
+          "title": "EQUINE SUMMONING TABLE"
+        },
+        {
+          "page": 893,
+          "table": {
+            "headers": [
+              "Creature Called",
+              "Plains/Hills",
+              "Forest",
+              "Coastal"
+            ],
+            "rows": [
+              [
+                "4d4 Ponies",
+                "30%*",
+                "25%",
+                "35%"
+              ],
+              [
+                "4d4 Mules",
+                "35%",
+                "30%",
+                "25%"
+              ],
+              [
+                "4d4 Horses",
+                "40%*",
+                "20%",
+                "30%"
+              ],
+              [
+                "4d2 Centaurs",
+                "20%",
+                "30%",
+                "10%"
+              ],
+              [
+                "1d4 Pegasi",
+                "10%",
+                "30%",
+                "10%"
+              ],
+              [
+                "1d4 Hippogriffs",
+                "30%**",
+                "10%",
+                "10%"
+              ],
+              [
+                "1d4 Hippocampi",
+                "–",
+                "–",
+                "30%"
+              ],
+              [
+                "1d2 Unicorns***",
+                "10%",
+                "30%",
+                "10%"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 893,
+          "text": "* In mountains, use half the plains’ chance\n** In mountains only; otherwise 5%\n*** Come to a female spellcaster only"
+        }
+      ]
+    },
+    {
+      "name": "Summon Fetish Spirit",
+      "key": "wizard-1-summonfetishspirit",
+      "type": "Wizard",
+      "level": 1,
+      "page": 893,
+      "endPage": 894,
+      "sections": [
+        {
+          "page": 893,
+          "title": "Summon Fetish Spirit",
+          "text": "(Conjuration/Summoning)\n\nLevel: 1\nRange: Touch\nComponents: V, M\nCasting Time: 5\nDuration: Special\nArea of Effect: Special\nSaving Throw: None\n\nThe casting of this spell awakens a spirit of the caster’s totem animal that which has been bound into a special item (called a fetish). The spirit then transforms a skeleton or model of the totem animal into a body it can use. The construct then tries to carry out one task required by the wizard, so long as it can finish the task before the next sunset or sunrise (whichever comes first). The physical construct has the abilities of an animal of its type, with Hit Dice according to the time the wizard spent constructing it (see below).\n\nAfter at least one round of bickering, the spirit tries fairly to fulfill the task’s meaning (for example, “Rescue me from these enemies” or “Guide me through the forest safety”).\n\nAfter the spirit completes the task, it tries to escape the wizard’s power. If the wizard makes a successful Charisma check (Charisma or less on 1d20), the spirit is forced back into the fetish, and the wizard can retrieve the fetish from the construct."
+        },
+        {
+          "page": 894,
+          "text": "Failure means the spirit is free and may attack the wizard or any companions, or simply escape. The spirit’s physical form wreaks great damage until the next sunset or sunrise, whichever comes first. Such damage works against the wizard’s interests. Then the spirit vanishes with the fetish, never to return.\n\nThe first time the wizard summons the spirit, the Charisma check takes no modifier. On each subsequent summoning, the wizard incurs a −3 cumulative penalty to the Charisma check. In addition, the spirit grows more quarrelsome, hostile to the wizard, and slower to fulfill its task. The DM may impose additional penalties if the wizard summons the spirit more often than once a year.\n\nA successful dispel magic or similar spell can destroy the fetish, but as long as it remains intact, the wizard can summon another totem spirit as early as a day later.\n\nThis spell requires a fetish containing a bound and sleeping spirit. Also, the wizard must build a skeleton or model of the totem animal and incorporate the fetish into it. This requires one turn per Hit Die the wizard wants the spirit fetish to have, from a minimum of the caster’s level plus four, to a maximum of 10 Hit Dice.\n\nNotes: Common for wizards of the Veiled Alliance in the DARK SUN setting, optionally common for Savage mages; virtually unknown elsewhere."
+        },
+        {
+          "page": 894,
+          "text": "Fetish Spirit: Use the appropriate animal statistics, with HD equal to 4 plus caster level, to a maximum of 10 HD. Unbound fetish spirits can become invisible at will to all eyes except the summoner’s, but cannot attack while invisible. The spirit can be hit only by +1 or better magical weapons; normal weapons inflict no damage. Typical spirits include the great cats, bears, rats, lizards, toads, bats, and so on."
+        }
+      ]
+    },
+    {
+      "name": "Summon Fiend",
+      "key": "wizard-8-summonfiend",
+      "type": "Wizard",
+      "level": 8,
+      "page": 894,
+      "endPage": 895,
+      "sections": [
+        {
+          "page": 894,
+          "title": "Summon Fiend",
+          "text": "(Conjuration/summoning)\n\nLevel: 8\nRange: 60 yds.\nComponents: V, S, M\nCasting Time: 1 turn\nDuration: 1 turn/level\nArea of Effect: Special\nSaving Throw: Special\n\nThis dangerous spell allows the wizard to summon a fiend of his choice and forces the creature to do his bidding for the duration of the spell, much like conjure elemental. Creatures that can be summoned through this spell include all varieties of baatezu, tanar’ri, yugoloth, gehreleth, plus fiendish creatures such as barghests, hordlings, and vaporighu. Unique creatures or fiends of demipower status cannot be called. The summoned creature is allowed a special saving throw to resist the summons; this is a percentage chance equal to twice the sum of its Intelligence score and its Hit Dice. If the creature succeeds in this check with a roll of less than half of its total score, it can choose to come if it wishes to, but is completely free of the caster’s will and can act in any manner it pleases for the duration of the spell.\n\nExample: A wizard attempts to summon a red abishai baatezu (6+3 HD, Int 8–10). The DM sets the monster’s Intelligence at 9, so the fiend has a 30% chance to resist the summons. If the roll comes up 01–15, the monster can either resist or answer the call, unbound by the caster’s will.\n\nThe conjured fiend must be always consciously controlled and directed by the wizard. It can employ any of its spells or powers at the wizard’s command, with the exception of gating in others of its kind or granting wishes. If the caster’s concentration is broken for some reason, the summoned fiend instantly returns to its home plane, ending the spell. While this spell is clearly useful in combat, the fiend can be commanded to perform almost any task the wizard desires. It is dangerous to allow the fiend too much latitude in interpreting its directions when possible, the creature will usually attempt to twist its instructions to produce unpleasant results.\n\nThe caster can drastically increase the margin of safety in summoning a fiend by employing a protection from evil (or good) spell or by burning a special blue candle that requires 500 gp worth of rare materials. Either of these measures reduces the chance to resist the call and rebel against the caster’s will by one-half, so in the example above, the abishai would only have a 15% chance to ignore the summons and a 7% chance to arrive under its own free will.\n\nIf the summoned creature has an Intelligence score of Average (8–10) or better, it can claim a service from the caster in the future. The wizard must obey the creature and undertake its task, or"
+        },
+        {
+          "page": 895,
+          "text": "risk being carried off to the creature’s home plane as its slave. The exact nature of the task or the risk of retribution is left to the DM, but it’s highly dangerous to go back on a bargain with a fiend. Employing summon fiend is not a good act. The material component for this spell is a chip of stone or pinch of earth from the home plane of the creature to be called.\n\nNotes: Uncommon for evil wizards, rare for conjurers; otherwise, very rare. Seeking this knowledge is an evil act."
+        }
+      ]
+    },
+    {
+      "name": "Summon Fire Dragons",
+      "key": "wizard-6-summonfiredragons",
+      "type": "Wizard",
+      "level": 6,
+      "page": 895,
+      "endPage": 895,
+      "sections": [
+        {
+          "page": 895,
+          "title": "Summon Fire Dragons",
+          "text": "(Evocation)\n(Province: Flame)\n\nLevel: 6\nRange: 10 yds./level\nComponents: V, M\nCasting Time: 6\nDuration: 1 rd./level\nArea of Effect: Special\nSaving Throw: ½\n\nDespite its name, this spell does not summon any sort of creature. Instead, it enables the caster to create 1 to 10 fiery tongues of snaking flame, called fire dragons. These roaring, flickering presences are 6 feet in diameter and move according to the mental direction of the caster. They dissipate harmlessly if the caster is struck in combat or ceases to concentrate on them.\n\nFire dragons flicker along the ground at 180 feet per round, and can reach up to 30 feet vertically. They cannot attack airborne targets higher than 30 feet, or targets standing in water. They otherwise strike targets as directed by the caster, with a THAC0 of 9. Each flame tongue strikes once per round, inflicting 4d6 points of damage if it hits. Any creature struck is allowed a saving throw vs. spell for half damage.\n\nThe material component is a strip of paper soaked with saltpeter, coal oil, and sulphur that catches fire as the spell is cast.\n\nNotes: Common for spellcasters from an arabian setting; otherwise, very rare."
+        }
+      ]
+    },
+    {
+      "name": "Summon Least Yugoloth",
+      "key": "wizard-6-summonleastyugoloth",
+      "type": "Wizard",
+      "level": 6,
+      "page": 895,
+      "endPage": 895,
+      "sections": [
+        {
+          "page": 895,
+          "title": "Summon Least Yugoloth",
+          "text": "(Conjuration/Summoning)\n\nLevel: 6\nRange: 5 yds.\nComponents: V, S, M\nCasting Time: 2 turns\nDuration: Special\nArea of Effect: 1 least yugoloth\nSaving Throw: Neg.\n\nUsing this spell, a wizard can summon a least yugoloth guardian to protect something of importance. The yugoloth is under the wizard’s complete control, and will obey commands of its master even after the master’s death. The yugoloth must stay within 90 yards of the charge or be subject to fits of searing—ultimately lethal—pain.\n\nThe most important component for the spell is the true name of the individual yugoloth to be summoned. Finding such a name is a difficult task, and only through exacting research or dark pacts with other fell creatures can a wizard obtain a least yugoloth’s name.\n\nThe material component is a ruby worth at least 500 gp, which is destroyed in the casting.\n\nThe reverse, banish least yugoloth, will send a least yugoloth back to its home plane. If the creature’s true name is used, the banishment is automatic. If the true name is not used, the creature receives a saving throw vs. spell at a −2 penalty against the banishment.\n\nThe material component for the banishment is a pinch of powdered silver mixed with holy water.\n\nNotes: Uncommon spell for evil spellcasters; otherwise, very rare. Seeking this knowledge is an evil act."
+        },
+        {
+          "page": 895,
+          "text": "Typical Least Yugoloth: AC 3; MV 9; HD 6; THAC0 15; #AT 3; Dmg 1d10/1d10/1d4; SA fire breath cone (30′ × 10′, 3/day, 3d6 damage, save for half); SD immunities (charm, hold, sleep, polymorph, fear), 50% likely immune to one other weapon type or spell type (possible reflection or weapon breakage), 30% chance of thief abilities (move silently, hide in shadows, climb walls); Int Ave (8–10); SZ S (4′); ML Steady (12); XP 2,000."
+        }
+      ]
+    },
+    {
+      "name": "Summon Lycanthrope",
+      "key": "wizard-4-summonlycanthrope",
+      "type": "Wizard",
+      "level": 4,
+      "page": 896,
+      "endPage": 896,
+      "sections": [
+        {
+          "page": 896,
+          "title": "Summon Lycanthrope",
+          "text": "(Conjuration/Summoning)\n\nLevel: 4\nRange: Special\nComponents: V, S, M\nCasting Time: 1 turn\nDuration: Special\nArea of Effect: 1 creature\nSaving Throw: Neg.\n\nThis spell is effective only on the night of a full moon and one night immediately preceding and following it. The caster frequently inscribes a special warding circle before beginning the spell.\n\nFor the spell to be effective, the caster and the lycanthrope must be on the same plane of existence; there is no other range limitation. When the spell is cast, the nearest lycanthrope (as determined by the DM) of the chosen species is allowed a saving throw. If successful, the creature is unaffected. Failure means the lycanthrope instantly appears near the caster.\n\nUpon arrival, the creature can freely attack the wizard unless the caster has created a warding circle. If a circle is present, the lycanthrope appears in the circle; otherwise, it appears 1d10 feet away from the caster in a random direction (the DM can use the scatter diagram for grenade-like missiles found in the DMG to determine direction).\n\nThe warding circle is a temporary prison drawn with specially prepared pigments laced with silver filings. These pigments cost 100 gp for each foot of diameter of the circle (thus, a circle 10 feet across costs 1,000 gp). The circle must be at least 5 feet in diameter; if smaller, the lycanthrope is automatically freed. Preparing the circle takes one turn per foot of diameter.\n\nEven with such protection, the lycanthrope can break out of the circle and wreak vengeance upon the summoner. The creature’s base chance is 20%, modified by the difference between its Hit Dice and the wizard’s experience level. If the spellcaster is of a higher level, the difference is subtracted from the creature’s chance of escaping the circle. If the lycanthrope is of higher Hit Dice than the wizard’s level, the difference is added to its chance. Each creature is allowed only one attempt to escape.\n\nAny break in the circle spoils the power of the spell and enables the lycanthrope to break free. Even a straw dropped across the line of a magic circle destroys its power. However, the trapped creature cannot act against any portion of the ward, for the magic of the barrier absolutely prevents this.\n\nOnce safely ensnared, the lycanthrope can be held for as long as the summoner dares. The creature cannot leave the circle, nor can any of its attacks or powers penetrate the magical barrier. When the full moon sets, the lycanthrope reverts to its human form. At this time, it is free of the spell and can leave the circle.\n\nThe material components are a drop of blood from any animal, a human hair, and a moonstone worth at least 150 gp. If the caster elects to create the warding circle, the components described above are also required.\n\nNotes: Uncommon spell (ToM)."
+        },
+        {
+          "page": 63,
+          "source": {
+            "book": "Dungeon Master Guide",
+            "edition": "2e",
+            "printing": "3rd printing, November 1992"
+          },
+          "text": "First roll 1d10 and consult the Scatter Diagram."
+        },
+        {
+          "page": 63,
+          "source": {
+            "book": "Dungeon Master Guide",
+            "edition": "2e",
+            "printing": "3rd printing, November 1992"
+          },
+          "title": "Scatter Diagram",
+          "table": {
+            "rows": [
+              [
+                "",
+                "",
+                "",
+                "8–10",
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                "6",
+                "",
+                "7",
+                "",
+                ""
+              ],
+              [
+                "",
+                "4",
+                "",
+                "",
+                "",
+                "5",
+                ""
+              ],
+              [
+                "2",
+                "",
+                "",
+                "INTENDED TARGET",
+                "",
+                "",
+                "3"
+              ],
+              [
+                "",
+                "",
+                "",
+                "1",
+                "",
+                "",
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Summon Modron I",
+      "key": "wizard-3-summonmodroni",
+      "type": "Wizard",
+      "level": 3,
+      "page": 896,
+      "endPage": 896,
+      "sections": [
+        {
+          "page": 896,
+          "title": "Summon Modron I",
+          "text": "(Conjuration/Summoning)\n\nLevel: 3\nRange: Special\nComponents: V, S, M\nCasting Time: 3\nDuration: 2 rds. + 1 rd./level\nArea of Effect: 30-ft. radius\nSaving Throw: None\n\nWithin one round of casting this spell, the wizard magically conjures 2d4 monodrone modrons (extraplanar creatures from the Outer Plane called Mechanus). The modrons appear anywhere within the spell’s area of effect, as desired by the wizard. They attack the spell user’s opponents to the best of their ability until either he commands that the attacks cease, the spell duration expires, or the monsters are slain. These creatures do not check morale, but they vanish when slain. Note that if no opponent exists to fight, the modrons can, if the wizard can communicate with them and if they are physically able, perform other services.\n\nThe material component of this spell is a tiny bag containing eight marbles.\n\nNotes: Known to the wizard Argramund of the Rock, whose current whereabouts are unknown. (Updated from POLYHEDRON Newszine.)"
+        },
+        {
+          "page": 896,
+          "text": "Monodrone Modron: AC 7; MV 6, fl 18 (D); HD 1+1; THAC0 19; #AT 1; Dmg 1d4 or by weapon; SD Immune to fear, emotions, illusions, mind-affecting magic, Positive and Negative energy (including energy drains); also save at +1 and take −1 point of damage per die from fire, cold, and acid; AL LN; SZ S; ML Fearless (20); XP 120."
+        }
+      ]
+    },
+    {
+      "name": "Summon Shadow",
+      "key": "wizard-5-summonshadow",
+      "type": "Wizard",
+      "level": 5,
+      "page": 897,
+      "endPage": 897,
+      "sections": [
+        {
+          "page": 897,
+          "title": "Summon Shadow",
+          "text": "(Conjuration/Summoning, Necromancy)\n\nLevel: 5\nRange: 10 yds.\nComponents: V, S, M\nCasting Time: 5\nDuration: 1 rd. + 1 rd./level\nArea of Effect: 10-ft. cube\nSaving Throw: None\n\nWhen this spell is cast, the wizard conjures up one shadow (see the MONSTROUS COMPENDIUM tome) for every three levels of experience he has attained. These monsters are under the control of the spellcaster and attack his enemies on command. The shadows remain until slain, turned, or until the spell duration expires.\n\nThe material component for this spell is a bit of smoky quartz.\n\nNotes: Common spell (PHB)."
+        }
+      ]
+    },
+    {
+      "name": "Summon Sha’ir — Genie",
+      "key": "wizard-7-summonshairgenie",
+      "type": "Wizard",
+      "level": 7,
+      "page": 897,
+      "endPage": 897,
+      "sections": [
+        {
+          "page": 897,
+          "title": "Summon Sha’ir — Genie",
+          "text": "(Conjuration/Summoning)\n\nLevel: 7\nRange: 10 yds./level\nComponents: V, S, M\nCasting Time: 7\nDuration: 1 day/level\nArea of Effect: 1 sha’ir\nSaving Throw: Neg.\n\nWhen a sha’ir has abused his gen, bound genies, or powers to create magical items, a genie sorcerer can use this spell to compel service from the sha’ir. It cannot be used on those of other classes, there must have been actual abuses, and several warning signs must be given before the spell takes effect. The genie must have a personal item of the sha’ir to cast the spell, usually obtained by intimidating the sha’ir’s gen when it comes to the elemental plane in search of magic on its master’s behalf. The gen will be missing for 1 to 6 hours while the genie browbeats it into compliance. If the gen makes a morale check at −2, it remains faithful to its master. Otherwise, it agrees to the genie sorcerer’s demands, and when the sha’ir next sends it off to fetch a spell, the gen takes a personal item of the sha’ir’s with it to the genie. The item need not be valuable; for example, a shoe, a razor, or a comb is sufficient. The gen is again absent for 1 to 2 hours while it makes its way to the genie’s location on the elemental planes.\n\nIf the sorcerer genie has the required item, the spell can be cast successfully. The sha’ir is allowed a saving throw without bonuses, and with a −1 penalty for each gen he has lost, a −2 for each bound genie he has mistreated, and a −3 for each magical item he has created beyond the first, all in the last decade. If the saving throw fails, the sha’ir is whisked away to the elemental plane of the caster and must serve as if under the influence of a charm person spell for a number of weeks equal to the sorcerer’s level.\n\nNotes: Restricted to genie sorcerers; common."
+        }
+      ]
+    },
+    {
+      "name": "Summon Spider — Drow",
+      "key": "wizard-6-summonspiderdrow",
+      "type": "Wizard",
+      "level": 6,
+      "page": 898,
+      "endPage": 898,
+      "sections": [
+        {
+          "page": 898,
+          "title": "Summon Spider — Drow",
+          "text": "(Summoning)\n\nLevel: 6\nRange: 60 yds.\nComponents: V, S, M\nCasting Time: 6\nDuration: 6 rds. + 1 rd./level\nArea of Effect: Special\nSaving Throw: None\n\nThis spell calls 1 Hit Die of spiders per level of the caster, of any type the caster desires. The spiders may have from 1+1 Hit Die to 5+5 Hit Dice each (the most common sorts of spiders are detailed in the MONSTROUS COMPENDIUM tome). Thus, a 12th-level caster could summon twelve 1+1 Hit Die spiders, six 2+2 HD spiders, four 3+3 Hit Die spiders, and so on. The spell brings the nearest spiders of the type closest to the caster’s desire, so if multiple spiders are summoned, they may be of various types (the DM decides the type and number of spiders that answer the summoning). The arachnids appear within spell range and attack creatures indicated by the caster until the spell expires, the caster commands them to cease, or they are slain.\n\nThe spiders never attack the caster, and do not check morale. If commanded to attack each other, slain in battle, or if another being attempts to usurp control of them by magical means, the summoned spiders vanish into thin air. If no opponent exists to fight, the spiders can perform other services. They obey only the caster.\n\nThe material components of this spell are a bag (of any size), a small candle, taper, or lamp (not necessarily lit), and a spider leg or entire spider corpse.\n\nNotes: Known to the drow; uncommon."
+        }
+      ]
+    },
+    {
+      "name": "Summon Spirit",
+      "key": "wizard-4-summonspirit",
+      "type": "Wizard",
+      "level": 4,
+      "page": 898,
+      "endPage": 899,
+      "sections": [
+        {
+          "page": 898,
+          "title": "Summon Spirit",
+          "text": "(Necromancy)\n\nLevel: 4\nRange: 10 yds.\nComponents: V\nCasting Time: 1 turn\nDuration: 1 rd./level\nArea of Effect: 1 dead human or demihuman\nSaving Throw: Special\n\nThe wizard can use this spell to raise up the spirit of a dead human or demihuman, which may then answer questions put to it by those present at the summoning. Of course, the questioners must speak the same language as the dead creature. Extensive preparations are required (see below).\n\nSummoning a dead spirit is far from a certain enterprise. The base chance that a spirit will answer the summons is 50% + 1% for each experience level of the wizard casting the spell. The chance also depends on the authority of the caster in the spirit world, the length of time the subject has been dead, and the specific time of the casting (see table).\n\nRegardless of actual penalties or bonuses, the chance of success never drops below 5% or rises above 95%. If the spell fails, the summoning may attract the attention of some other (potentially hostile) spirit or undead creature, either from the netherworld or the general vicinity of the caster. The chances of summoning a malicious undead are 5%, cumulative with every failed attempt by the same caster. The DM may roll on the table for the priest spell, summon undead. Note that this spell in no way protects the wizard or those present at the casting from the attacks of inadvertently summoned undead.\n\nIf the summoning is successful, the desired spirit slowly rises from the ground before the caster. The spirit’s willingness to answer questions will first determine the effectiveness of the spell. If the spirit is a different alignment than the caster or formerly had more Hit Dice than the caster’s current level of experience, the shade is allowed a saving throw vs. spell to resist the interrogation.\n\nIf the spirit is agreeable, it can answer no more than one question for every three levels of the caster. Summoned spirits tend to be evasive and cryptic when questioned by the living. In general, their knowledge is limited to what they knew while alive. A spirit can also be called upon to answer specific questions about the near future, regarding actions undertaken before the next nightfall. Questions and predictions about future events are subject to the same conditions and limitations as the priest spell augury.\n\nThis spell may also attract hostile undead (if the summoning fails). The DM might modify this spell so that it always summons a host of spirits (numbering 1–20) who must be individually questioned and placated before the desired shade arrives. The DM might increase the chances of summoning a hostile undead (even if the spell succeeds) to reflect the caster’s location and the tone of the campaign. Obviously, calling a beneficial spirit near the burial mound of a wraith may bring both creatures to investigate the unusual summons.\n\nNotes: Restricted to necromancers and witches; uncommon. Optionally, rare for diviners and very rare for others."
+        },
+        {
+          "page": 899,
+          "table": {
+            "headers": [
+              "Modifier",
+              "Condition"
+            ],
+            "rows": [
+              [
+                "+5%",
+                "Caster is a necromancer"
+              ],
+              [
+                "+5%",
+                "Caster has spirit lore proficiency"
+              ],
+              [
+                "+10%",
+                "Caster’s kit is Witch"
+              ],
+              [
+                "None",
+                "Subject dead for up to 1 week"
+              ],
+              [
+                "−5%",
+                "Subject dead for up to 1 month"
+              ],
+              [
+                "−10%",
+                "Subject dead up to 1 year"
+              ],
+              [
+                "−15%",
+                "Subject dead up to 10 years"
+              ],
+              [
+                "−20%",
+                "Subject dead up to 100 years"
+              ],
+              [
+                "−30%",
+                "Subject dead up to 1,000 years"
+              ],
+              [
+                "−50%",
+                "Subject dead over 1,000 years"
+              ],
+              [
+                "−25%",
+                "Spell cast by day"
+              ],
+              [
+                "None",
+                "Spell cast by night"
+              ],
+              [
+                "+10%",
+                "Spell cast at full moon"
+              ],
+              [
+                "+25%",
+                "Spell cast on a holy day associated with the dead"
+              ],
+              [
+                "+10%",
+                "Subject’s relative at summoning"
+              ],
+              [
+                "−10%",
+                "Spirit previously summoned within one month"
+              ]
+            ]
+          },
+          "title": "SPIRIT SUMMONING MODIFIERS"
+        },
+        {
+          "page": 620,
+          "source": {
+            "book": "Priest’s Spell Compendium, Volume Three",
+            "edition": "2e",
+            "printing": "2000"
+          },
+          "title": "Summon Undead",
+          "table": {
+            "headers": [
+              "1d20 Roll",
+              "Undead (Number Appearing)"
+            ],
+            "rows": [
+              [
+                "1–8",
+                "Ghouls (4d4)"
+              ],
+              [
+                "9–12",
+                "Ghasts (2d4)"
+              ],
+              [
+                "13–14",
+                "Shadows or Wights (1d4+1)"
+              ],
+              [
+                "15",
+                "Wraiths or Mummy (1d3)"
+              ],
+              [
+                "16",
+                "Spectre, Ghost, or Banshee (1)"
+              ],
+              [
+                "17",
+                "Special (1)"
+              ],
+              [
+                "18–20",
+                "No undead in range (0)"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 620,
+          "source": {
+            "book": "Priest’s Spell Compendium, Volume Three",
+            "edition": "2e",
+            "printing": "2000"
+          },
+          "text": "Special undead might include sons of Kyuss, apparitions, crypt things, eyes of fear and flame, and any other unusual undead creature the DM may wish to introduce. In truly rare circumstances (for instance, if the spell is cast near a creature’s lair), this spell might attract the attention of a more powerful undead, such as a death knight, vampire, or even a lich. These beings will seldom arrive in a predictable fashion and are most likely to demand some form of nasty retribution or lavish sacrifice to appease."
+        }
+      ]
+    },
+    {
+      "name": "Summon Spirit — Wu Jen",
+      "key": "wizard-9-summonspiritwujen",
+      "type": "Wizard",
+      "level": 9,
+      "page": 899,
+      "endPage": 899,
+      "sections": [
+        {
+          "page": 899,
+          "title": "Summon Spirit — Wu Jen",
+          "text": "(Conjuration/Summoning, Necromancy)\n\nLevel: 9\nRange: 0\nComponents: V, S, M\nCasting Time: 1 turn\nDuration: 1 turn\nArea of Effect: Summons one spirit\nSaving Throw: Neg.\n\nThis spell allows the wu jen to summon any type of spirit. The caster must have a particular spirit in mind when the spell is cast and the spirit is allowed a saving throw vs. spell to avoid the effect. The spirit can be the ghost of a long dead ancestor, a spirit of nature, or any greater spirit that occupies the Prime Material Plane. Once summoned, the spirit appears before the caster, remaining for one turn. It is cooperative and friendly, considering the caster to be a helpful or needy person. However, aside from appearing and remaining for the turn, it is not under any obligation to the caster. It freely answers questions, provides guidance, and assists the caster within the scope of its abilities at that moment. The DM may adjust or disallow the spirit’s saving throw based on the material components used, the urgency with which the spirit might consider the matter, or campaign plot considerations.\n\nThe material components for this spell are a stick of incense and an offering appropriate to the nature and power of the spirit summoned.\n\nNotes: Uncommon for other necromancers."
+        }
+      ]
+    },
+    {
+      "name": "Summon Swarm",
+      "key": "wizard-2-summonswarm",
+      "type": "Wizard",
+      "level": 2,
+      "page": 899,
+      "endPage": 899,
+      "sections": [
+        {
+          "page": 899,
+          "title": "Summon Swarm",
+          "text": "(Conjuration/Summoning)\n(Song)\n\nLevel: 2\nRange: 60 yds.\nComponents: V, S, M\nCasting Time: 2\nDuration: Special\nArea of Effect: 10-ft. cube\nSaving Throw: Neg.\n\nThe swarm of small animals (roll on following table to determine type, or the DM can assign an appropriate creature) drawn by the summon swarm spell will viciously attack all creatures in the area chosen by the caster. Creatures actively defending against the swarm to the exclusion of other activities suffer 1 point of damage for each round spent in the swarm. Those taking other actions, including leaving the swarm, receive damage equal to 1d4 points + 1 point per three levels of the caster, every round. Note that spellcasting within the swarm is impossible."
+        },
+        {
+          "page": 899,
+          "table": {
+            "headers": [
+              "Dice Roll",
+              "Swarm Type"
+            ],
+            "rows": [
+              [
+                "01–40",
+                "Rats"
+              ],
+              [
+                "41–70",
+                "Bats"
+              ],
+              [
+                "71–80",
+                "Spiders"
+              ],
+              [
+                "81–90",
+                "Centipedes/beetles"
+              ],
+              [
+                "91–00",
+                "Flying insects"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 899,
+          "text": "The swarm cannot be fought effectively with weapons, but fire and area effects can force it to disperse by inflicting damage. The swarm disperses when it has taken a total of 2 points of damage per caster level from these attacks. A protection from evil spell keeps the swarm at bay, and certain area effect spells, such as gust of wind and stinking cloud, disperse a swarm immediately, if appropriate to the swarm summoned (e.g., only flyers are affected by a gust of wind). The caster must remain stationary and undisturbed to control the swarm; if his concentration lapses or is broken, the swarm disperses in two rounds. The swarm is stationary once conjured.\n\nThe material component is a square of red cloth.\n\nNotes: Common spell (PHB)."
+        }
+      ]
+    },
+    {
+      "name": "Summon Undead — Red Wizard",
+      "key": "wizard-1-summonundeadredwizard",
+      "type": "Wizard",
+      "level": 1,
+      "page": 900,
+      "endPage": 900,
+      "sections": [
+        {
+          "page": 900,
+          "title": "Summon Undead — Red Wizard",
+          "text": "(Conjuration, Necromancy)\n\nLevel: 1\nRange: 0\nComponents: V, S, M\nCasting Time: 1 turn\nDuration: 1–8 turns + 1 turn/level\nArea of Effect: 100 ft. radius/level\nSaving Throw: None\n\nThe nearest 2–12 undead of Hit Dice equal to or less than the level of the caster, and within 100 feet per level of the wizard, travel to the summoner at normal pace. The summoned undead are not hostile, nor are they under the control of the summoner. They may act as they wish.\n\nOnce they have reached the summoner, the undead may turn around and go back where they came from, attack anyone in their way, talk to the summoner, or perform any other action that seems reasonable to them. Unthinking undead (such as zombies and skeletons) with a purpose immediately return to their station. Wandering unthinking undead stay and wait for orders (for which the caster needs charm undead, a potion of undead control, or something similar) unless there are obvious foes besides the summoner to attack.\n\nThe material component is bone dust, which is scattered to the wind during the casting.\n\nNotes: Common for necromancers of the Red Wizards of Thay, but not taught to conjurers."
+        }
+      ]
+    },
+    {
+      "name": "Summon Wind",
+      "key": "wizard-7-summonwind",
+      "type": "Wizard",
+      "level": 7,
+      "page": 900,
+      "endPage": 900,
+      "sections": [
+        {
+          "page": 900,
+          "title": "Summon Wind",
+          "text": "(Conjuration/Summoning)\n(Air, Artifice)\n\nLevel: 7\nRange: Special\nComponents: V, S, M\nCasting Time: 1 turn\nDuration: Special\nArea of Effect: 1 ship\nSaving Throw: None\n\nWith this spell, the wizard calls up a steady wind to fill the sails and blow a ship in the desired direction. The wind never blows harder than required for a moderate rate of travel, but is completely reliable for as long as it lasts. It is unaffected by prevailing winds. To cast this spell, the wizard must know the true name of a wind elemental, whose help he calls upon to direct the magical winds. If the same elemental has been called previously, there is a 5% cumulative chance per summoning that the elemental refuses to serve. If this happens, the elemental arrives, but is uncontrollable.\n\nOnce the spell is successfully cast, the duration of the resulting wind must be determined. The wizard makes an Intelligence check. Failure means the wind blows for one hour and then dies out. Success means the wind lasts all day or until dismissed by the wizard. At the end of each day of sailing, another Intelligence check must be made. When the check fails, the wind ceases. The wizard can cast other spells while the wind blows, but once it stops it does not start again unless magically summoned once more.\n\nThe material component is a flask of air captured and sealed in a bottle on the Elemental Plane of Air. The spell takes effect when the bottle is opened and the air released.\n\nNotes: Common for Sea mages, uncommon for air mages and artificers; otherwise, very rare. (Updated from DRAGON Magazine.)"
+        }
+      ]
+    },
+    {
+      "name": "Summon Wind Dragons",
+      "key": "wizard-6-summonwinddragons",
+      "type": "Wizard",
+      "level": 6,
+      "page": 900,
+      "endPage": 901,
+      "sections": [
+        {
+          "page": 900,
+          "title": "Summon Wind Dragons",
+          "text": "(Evocation)\n(Province: Wind)\n\nLevel: 6\nRange: 10 yds./level\nComponents: V, S, M\nCasting Time: 6\nDuration: 1 rd./level\nArea of Effect: Special\nSaving Throw: ½\n\nDespite its name, this spell does not summon any sort of creature. Instead, it enables the caster to create 1 to 10 small whirlwinds or vortices, dubbed “wind dragons.” These whirling, shadowy presences measure 6 feet in diameter, and move according to the mental direction of the caster. They dissipate harmlessly if the caster is struck in combat or ceases to concentrate on them.\n\nWind dragons whirl through the air at 210 feet per round, with maneuverability class A. They strike targets as directed by the caster, with a THAC0 of 10. Each whirlwind can strike once per round, inflicting 4d4 points of damage. The target creature is allowed a saving throw vs. spell; success halves the damage. The caster can direct each whirlwind against a different target, but no more than two can attack any single creature at once. Although the wind dragons cannot actually lift or move solid objects, they can rake and shake"
+        },
+        {
+          "page": 901,
+          "text": "living (and undead) bodies effectively. A spellcaster struck by a whirlwind cannot cast spells the same round, though his or her fighting ability is otherwise unaffected.\n\nThe material component of this spell is a cup of any sort. When casting, the wizard must blow into the cup while twirling it. The spell fails if cast in a place without air (for example, it won’t work underwater).\n\nNotes: Common for spellcasters from an arabian setting; otherwise, very rare."
+        }
+      ]
+    },
+    {
+      "name": "Summoning Wind",
+      "key": "wizard-8-summoningwind",
+      "type": "Wizard",
+      "level": 8,
+      "page": 901,
+      "endPage": 901,
+      "sections": [
+        {
+          "page": 901,
+          "title": "Summoning Wind",
+          "text": "(Conjuration/Summoning)\n\nLevel: 8\nRange: 0\nComponents: V, S\nCasting Time: 1 turn\nDuration: Instantaneous\nArea of Effect: Special\nSaving Throw: None\n\nThis spell causes a magical wind to carry an urgent message to one or more creatures. When cast, the wu jen can phrase any message of 25 words or less. This message can then be sent to any creature or creatures. The number of creatures that can be contacted is 10 times the level of the caster. The specific identity of each creature need not be known, but some type of common identifier must be provided. This must be more specific than the creature’s race or character class. It must be some identifier of the position of the creature or creatures called. The wu jen could send the message to the soldiers of his palace guard or to the governors of all the provinces of a single land. The message is delivered on a gentle breeze, whispering its secrets into the ears of those it is intended for. The spell does not compel the receiver to respond or act. It only informs them of the message sent. This spell is commonly used to rally troops, send warnings, or disseminate proclamations.\n\nNotes: Common in oriental settings; otherwise, very rare."
+        }
+      ]
+    },
+    {
+      "name": "Sun Stone",
+      "key": "wizard-7-sunstone",
+      "type": "Wizard",
+      "level": 7,
+      "page": 901,
+      "endPage": 902,
+      "sections": [
+        {
+          "page": 901,
+          "title": "Sun Stone",
+          "text": "(Evocation)\n(Province: Flame)\n\nLevel: 7\nRange: 5 yds./level\nComponents: V, S, M\nCasting Time: 7\nDuration: 2 rds.\nArea of Effect: Special\nSaving Throw: Special\n\nA small stone, held in the sunlight by the caster, becomes a magical incendiary missile when this spell is cast upon it. The sun stone becomes so hot that it glows fiery red, but the caster can handle it safely. It must be thrown the same round the spell is cast or it loses its power.\n\nLike a magic missile, a sun stone must be aimed at a target that the caster can see or detect. Its range is 5 yards per experience level. The stone streaks through the air, swooping around corners as needed to follow a moving target. The stone strikes with a THAC0 of 9, and is considered a +3 magical weapon for purposes of what it can hit. The stone burns its way into whatever it strikes, setting flammable items afire. The target creature suffers 4d4 points of fire damage, with no saving throw allowed. After that, the stone returns to normal.\n\nIf a stone that misses its target—that is, if its attack roll fails—it falls to the ground. Beings"
+        },
+        {
+          "page": 902,
+          "text": "touching the stone in the round after casting take half damage. A successful saving throw vs. spell reduces the damage to 1 hit point (per stone). After that, the stone returns to its original state and becomes harmless.\n\nA wizard can evoke one stone for every three levels of experience. (Hence, a 15th-level wizard can cast five stones simultaneously.) Each stone has its own target—either the same individual or a different one, as desired by the caster.\n\nNotes: Common for spellcasters from an arabian setting; otherwise, very rare."
+        }
+      ]
+    },
+    {
+      "name": "Sunbolt — Elf",
+      "key": "wizard-4-sunboltelf",
+      "type": "Wizard",
+      "level": 4,
+      "page": 902,
+      "endPage": 902,
+      "sections": [
+        {
+          "page": 902,
+          "title": "Sunbolt — Elf",
+          "text": "(Invocation/Evocation)\n\nLevel: 4\nRange: 10 yds. + 10 yds./level\nComponents: V, S, M\nCasting Time: 4\nDuration: Instantaneous\nArea of Effect: 30-ft. radius\nSaving Throw: Special\n\nThis spell creates a blinding discharge of sunlight energy, which strikes living targets for 1d4 points of damage per level of the caster. The target creature, and all that observe the sunbolt except the caster, must successfully save vs. spell or be blinded for 2d4 rounds.\n\nThe sunbolt is most effective against undead creatures. Damage against the undead is doubled, with no saving throw. Self-willed undead, such as liches, vampires, or mummies must successfully save vs. death magic or be blinded for 2d4 turns. The blinding effect is not effective against mindless undead such as skeletons and zombies.\n\nThe material component is a small sunstone, worth at least 25 gp.\n\nNotes: Known to the elves of Evermeet in the FORGOTTEN REALMS setting; uncommon."
+        }
+      ]
+    },
+    {
+      "name": "Sunburst",
+      "key": "wizard-4-sunburst",
+      "type": "Wizard",
+      "level": 4,
+      "page": 902,
+      "endPage": 902,
+      "sections": [
+        {
+          "page": 902,
+          "title": "Sunburst",
+          "text": "(Invocation/Evocation)\n\nLevel: 4\nRange: 120 yds.\nComponents: V, S, M\nCasting Time: 4\nDuration: Instantaneous\nArea of Effect: 40-ft. diameter sphere\nSaving Throw: Special\n\nThis spell creates a brilliant flash of greenish-white light with blazing golden rays. Undead within the area of effect suffer 6d6 damage with no saving throw. Other creatures in the area of effect, or those outside the flash but looking in that direction, must make a successful saving throw vs. spell or be blinded for one full round. Creatures without eyes are immune to this effect.\n\nThe sunburst also negates any darkness spell within the area of effect, if the caster of the sunburst is of equal or higher level than the creator of the darkness effect.\n\nThe material component is a sunflower seed.\n\nNotes: Very rare spell. (Updated from POLYHEDRON Newszine.)"
+        }
+      ]
+    },
+    {
+      "name": "Sunburst",
+      "key": "wizard-8-sunburst",
+      "type": "Wizard",
+      "level": 8,
+      "page": 902,
+      "endPage": 902,
+      "sections": [
+        {
+          "page": 902,
+          "title": "Sunburst",
+          "text": "(Evocation)\n\nLevel: 8\nRange: 0\nComponents: V, S, M\nCasting Time: 4\nDuration: Instantaneous\nArea of Effect: 10-ft./level radius\nSaving Throw: Special\n\nThe sunburst spell causes a globe of radiance to explode silently from the caster’s form, instantaneously reaching its limit of 10 feet per level of the caster. The sunburst has the following effects (use the greatest effect that applies).\n\n• Most Creatures: Creatures looking at the caster and within the area of effect must successfully save vs. spell or be blinded for 1d3 rounds.\n• Creatures With Infravision: All creatures looking at the caster and within the area of effect that use infravision must successfully save vs. spell or be blinded for 2d4 rounds.\n• Creatures To Which Sunlight Is Harmful: All creatures in the area to which sunlight is harmful must make a saving throw vs. spell. Success blinds them for 2d6 rounds; otherwise, they are blinded for 1d100 days.\n• Undead Creatures: Undead within the radius, including vampires, suffer 8d6 points of damage. Those making a successful saving throw vs. spell take half damage.\n• Fungoid Life: All fungoid life within the radius takes 8d6 points of damage from the light with no saving throw.\n\nThe material components of this spell are a piece of sunstone and a naked flame.\n\nNotes: Rare spell, originally from the FORGOTTEN REALMS setting. Known to be in the tome Against the Undead."
+        }
+      ]
     }
   ]
 }

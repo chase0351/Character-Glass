@@ -1558,6 +1558,580 @@
       "text": "The recipient of this spell gains the benefit of a bless spell (+1 to attack rolls and saving throws) and a special bonus of 1d8 additional hit points for the duration of the spell. The aid spell enables the recipient to actually have more bit points than his full normal total. The bonus hit points are lost first when the recipient takes damage; they cannot be regained by curative magic. Example: A 1st-level fighter has 8 hit points, suffers 2 points of damage (8 − 2 = 6), and then receives an aid spell that gives 5 additional hit points. The fighter now has 11 hit points, 5 of which are temporary. If he is then hit for 7 points of damage, 2 normal hit points and all 5 temporary hit points are lost. He then receives a cure light wounds spell that heals 4 points of damage, restoring him to his original 8 hit points.\n\nNote that the operation of the spell is unaffected by permanent hit point losses due to energy drain, Hit Die losses, the loss of a familiar, or the operation of certain artifacts; the temporary hit point gain is figured from the new, lower total.\n\nThe material components of this spell are a tiny strip of white cloth with a sticky substance (such as tree sap) on the ends, plus the priest’s holy symbol.\n\nNotes: Common for clerics (PHB)."
      }
     ]
+   },
+   {
+    "key": "priest-3-air-lens",
+    "name": "Air Lens",
+    "type": "Priest",
+    "level": 3,
+    "page": 17,
+    "endPage": 18,
+    "proofreadSections": [
+     {
+      "page": 17,
+      "text": "Air Lens\n(Alteration)"
+     },
+     {
+      "page": 17,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Elemental Air"
+        ],
+        [
+         "Level:",
+         "3"
+        ],
+        [
+         "Range:",
+         "90 yds."
+        ],
+        [
+         "Components:",
+         "V, S, M"
+        ],
+        [
+         "Casting Time:",
+         "3"
+        ],
+        [
+         "Duration:",
+         "3 rds. + 1 rd./level"
+        ],
+        [
+         "Area of Effect:",
+         "Special"
+        ],
+        [
+         "Saving Throw:",
+         "None"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 18,
+      "text": "By means of this spell, the priest creates a magical lens high in the air, with which he can direct intensified rays of the sun against his enemies. The caster must be in the sunlight for the duration of the spell. Once cast, the priest can attack with the lens twice per round, against one or two creatures within range of the spell. Attack rolls are made for each attack, and the priest suffers no nonproficiency penalty. Targets under cover receive benefits for both cover and concealment. Each hit inflicts 2d6 points of damage. Creatures resistant to heat or fire take only half damage.\n\nThe spell can be used to ignite flammable materials. When doing so against non-mobile targets, no attack roll is necessary—any normally combustible materials (cloth, wood, paper, and so on) ignite. Personal equipment can be targeted, but the priest must, make a successful attack roll with a −4 penalty. If hit, the article of equipment ignites; burning clothing inflicts 1d6 points of damage for 1d6 rounds or until discarded. Burning shields become useless. The flames so created are not magical and can be extinguished normally. Magical darkness can negate the effects of this spell, magical shade reduces damage by half.\n\nThe material component for this spell is a small, round piece of glass.\n\nNotes: Common for priests from the DARK SUN setting; otherwise, very rare."
+     }
+    ]
+   },
+   {
+    "key": "priest-6-air-tread-drow",
+    "name": "Air Tread — Drow",
+    "type": "Priest",
+    "level": 6,
+    "page": 18,
+    "endPage": 18,
+    "proofreadSections": [
+     {
+      "page": 18,
+      "text": "Air Tread — Drow\n(Alteration)"
+     },
+     {
+      "page": 18,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Necromantic"
+        ],
+        [
+         "Level:",
+         "6"
+        ],
+        [
+         "Range:",
+         "Touch"
+        ],
+        [
+         "Components:",
+         "V, S, M"
+        ],
+        [
+         "Casting Time:",
+         "9"
+        ],
+        [
+         "Duration:",
+         "1 rd. + 1 rd./level"
+        ],
+        [
+         "Area of Effect:",
+         "Creature touched"
+        ],
+        [
+         "Saving Throw:",
+         "None"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 18,
+      "text": "This spell, a more powerful version of the air walk spell, temporarily alters the body weight of the priest or a touched being (of large size or less), so that the creature can walk upon liquid or air with normal balance and at normal movement rate. Unlike the 3rd-level spell, water walk, the being’s feet do contact any liquid walked upon.\n\nIf cast upon a falling creature, this spell stops the descent within a further drop of one body length of the creature. If any surface is struck during this time, base falling damage is halved. Using the spell duration to walk straight downwards and lessen the height of a remaining unavoidable fall can lessen damage from long falls. When the spell ends, normal descent (with possible falling damage) occurs.\n\nThis spell is often used to walk across chasms, or from one rooftop to another, but can be used to cast a single spell while stationary in midair. This use of the air tread spell exhausts it immediately upon the completion of casting the other spell, so the caster immediately begins to fall.\n\nThe material components are a feather, a pinch of dust, and a sandal or shoe of any size.\n\nNotes: Granted by the drow god Vhaeroon."
+     }
+    ]
+   },
+   {
+    "key": "priest-5-air-walk",
+    "name": "Air Walk",
+    "type": "Priest",
+    "level": 5,
+    "page": 19,
+    "endPage": 19,
+    "proofreadSections": [
+     {
+      "page": 19,
+      "text": "Air Walk\n(Alteration)"
+     },
+     {
+      "page": 19,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Elemental Air"
+        ],
+        [
+         "Level:",
+         "5"
+        ],
+        [
+         "Range:",
+         "Touch"
+        ],
+        [
+         "Components:",
+         "V, S, M"
+        ],
+        [
+         "Casting Time:",
+         "8"
+        ],
+        [
+         "Duration:",
+         "1 hr. + 1 turn/level"
+        ],
+        [
+         "Area of Effect:",
+         "Creature touched"
+        ],
+        [
+         "Saving Throw:",
+         "None"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 19,
+      "text": "This spell enables a creature, which can be as large as the largest giant, to tread upon air can just as if it were walking on solid ground. Moving upward is similar to walking up a hill; a maximum upward angle of 45 degrees is possible at one-half the creature’s movement rate, as is a maximum downward angle of 45 degrees at the normal movement rate is possible. An air-walking creature is in control of its movement rate, except when a strong wind is blowing. In this case the creature gains or loses 10 feet of movement for every 10 miles per hour of wind velocity. The creature may be, subject to additional penalties in exceptionally strong or turbulent winds, such as loss of control of movement or suffering physical damage.\n\nThe spell can be placed upon a trained mount, so it can be ridden through the air. Of course, a mount not accustomed to such movement would certainly need careful and lengthy training, the details for which are up to the DM.\n\nThe material components for the spell are the priest’s holy symbol and a bit of thistledown.\n\nNotes: Common for druids (PHB)."
+     }
+    ]
+   },
+   {
+    "key": "priest-7-akadis-vortex",
+    "name": "Akadi’s Vortex",
+    "type": "Priest",
+    "level": 7,
+    "page": 19,
+    "endPage": 19,
+    "proofreadSections": [
+     {
+      "page": 19,
+      "text": "Akadi’s Vortex\n(Alteration, Invocation/Evocation)"
+     },
+     {
+      "page": 19,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Elemental Air"
+        ],
+        [
+         "Level:",
+         "7"
+        ],
+        [
+         "Range:",
+         "100 yds."
+        ],
+        [
+         "Components:",
+         "V, S"
+        ],
+        [
+         "Casting Time:",
+         "1 rd."
+        ],
+        [
+         "Duration:",
+         "1 turn"
+        ],
+        [
+         "Area of Effect:",
+         "Special"
+        ],
+        [
+         "Saving Throw:",
+         "½"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 19,
+      "text": "This spell is similar to the winds of Akadi spell, except it emits chain lightning every third round as the 6th-level wizard spell. A 30-foot-diameter sphere of whirling air comes into existence at a point indicated by the caster. Creatures in the area of effect, or entering while the spell is in effect, must make a successful saving throw vs. spell or suffer 1d4 points of damage from the winds.\n\nEvery third round (3rd, 6th, and 9th), the cloud releases one chain lightning bolt in a manner and at a target selected by the caster. While directing the initial strike of the bolt, the priest loses his or her normal action for the round.\n\nThe chain lightning stroke inflicts 1d6 points of damage per level of the caster to a maximum of 12d6 points. The bolt initially inflicts 1d6 points of damage per level of the caster, to a maximum of 12d6 (half damage if the object or creature rolls a successful saving throw vs. spell). After the first strike, the lightning arcs to the next nearest object or creature. Each jump reduces the strength of the lightning by 1d6. Each creature or magical object hit receives a saving throw vs. spell. Success on this save indicates the creature suffers only half damage from the bolt.\n\nThe lightning can strike as many times (including the first object or creature) as the spellcaster has levels, although each creature or object can be struck only once. Thus, a bolt cast by a 12th-level wizard strikes up to 12 times, causing less damage with each strike. The bolt continues to arc until it has struck the appropriate number of objects or creatures, until it strikes an object that grounds it (interconnecting iron bars of a large cell or cage, a large pool of liquid, etc.), or until there are no more objects or creatures to strike.\n\nDirection is not a consideration when plotting chain lightning arcs. Distance is a factor—an arc cannot exceed 40 yards, plus 5 yards per caster level. If the only possible arc is greater than the this, the stroke fades into nothingness. Creatures immune to electrical attack can be struck, though no damage is taken. It is possible for the chain to arc back to the caster!\n\nAffected creatures are allowed a saving throw vs. spell for half damage. Creatures within the cloud in a round when lightning is projected make their saving throws with a −4 penalty.\n\nOn the tenth round, the spell expires abruptly in a normal lightning bolt (1d6 points of damage per level of the caster to a maximum of 10d6 points, save vs. spell for half damage).\n\nNotes: Granted by the elven air god Akadi."
+     }
+    ]
+   },
+   {
+    "key": "priest-2-alert-allies-dwarf-gnome",
+    "name": "Alert Allies — Dwarf, Gnome",
+    "type": "Priest",
+    "level": 2,
+    "page": 20,
+    "endPage": 20,
+    "proofreadSections": [
+     {
+      "page": 20,
+      "text": "Alert Allies — Dwarf, Gnome\n(Divination, Alteration)"
+     },
+     {
+      "page": 20,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Thought"
+        ],
+        [
+         "Level:",
+         "2"
+        ],
+        [
+         "Range:",
+         "Touch"
+        ],
+        [
+         "Components:",
+         "V, S"
+        ],
+        [
+         "Casting Time:",
+         "1 rd. + 1 rd. per creature touched"
+        ],
+        [
+         "Duration:",
+         "8 hrs. maximum"
+        ],
+        [
+         "Area of Effect:",
+         "90-ft. radius"
+        ],
+        [
+         "Saving Throw:",
+         "None"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 20,
+      "text": "This spell enables the priest to send an instantaneous mental missive to his comrades alerting them to a dangerous situation. It is not possible to send any message other than “Alert” by means of this spell, nor is two-way communication of any sort possible, but the true meaning of the mental missive, other than the fact that a dangerous situation exists, can be prearranged if so desired.\n\nAlert allies can be cast only on awake, living, and sentient creatures (Animal Intelligence or higher). The somatic component involves the priest physically touching foreheads for one full round with each recipient. One ally per level of the spellcaster, up to a maximum of ten individuals, can be linked by means of this spell.\n\nOnce cast, the mental links forged by means of this spell last until the alert is broadcast or for at most eight hours. An alert has a maximum range of 90 feet around the priest. Anyone beyond that range won’t hear the alert, although the spell effect (and the mental link) ends nonetheless.\n\nLikewise, anyone maintaining a psionic defense shield, wearing a ring of mind shielding, or employing similar magics won’t receive the mental warning. However, if a recipient is asleep and that condition is not maintained by chemical or magical means (although it may have been induced by such), he or she immediately awakens and is aware that an alert has been issued.\n\nIt is possible to issue a mental missive and then perform another action aside from spell casting in the same round. The alert broadcast effectively imposes an initiative penalty of 1 on any other course of action attempted in the same round.\n\nNotes: Granted by the dwarven god Gorm Gulthyn. Granted by the gnome god Gaerdal Ironhand."
+     }
+    ]
+   },
+   {
+    "key": "priest-1-alert-vigil",
+    "name": "Alert Vigil",
+    "type": "Priest",
+    "level": 1,
+    "page": 20,
+    "endPage": 20,
+    "proofreadSections": [
+     {
+      "page": 20,
+      "text": "Alert Vigil\n(Enchantment/Charm, Necromancy)"
+     },
+     {
+      "page": 20,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Charm, Necromantic"
+        ],
+        [
+         "Level:",
+         "1"
+        ],
+        [
+         "Range:",
+         "Touch"
+        ],
+        [
+         "Components:",
+         "V, S"
+        ],
+        [
+         "Casting Time:",
+         "1 rd."
+        ],
+        [
+         "Duration:",
+         "7 turns + 1 turn/level"
+        ],
+        [
+         "Area of Effect:",
+         "Creature touched"
+        ],
+        [
+         "Saving Throw:",
+         "None"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 20,
+      "text": "This spell causes the creature touched to remain awake and alert for the spell’s duration (determined by the caster’s level). Even an exhausted creature won’t doze or fall asleep, and all of its senses perform at peak ability (tired eyes keep focus and so on). A creature under the effects of an alert vigil is not “resting” (healing), but the magic does not make the recipient more weary when it expires.\n\nNotes: Granted by the war god Torm in the FORGOTTEN REALMS setting. This spell is found only in a few exceptionally rare tomes."
+     }
+    ]
+   },
+   {
+    "key": "priest-2-alicorn-lance",
+    "name": "Alicorn Lance",
+    "type": "Priest",
+    "level": 2,
+    "page": 20,
+    "endPage": 21,
+    "proofreadSections": [
+     {
+      "page": 20,
+      "text": "Alicorn Lance\n(Invocation/Evocation)"
+     },
+     {
+      "page": 20,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Combat"
+        ],
+        [
+         "Level:",
+         "2"
+        ],
+        [
+         "Range:",
+         "0"
+        ],
+        [
+         "Components:",
+         "V, S, M"
+        ],
+        [
+         "Casting Time:",
+         "5"
+        ],
+        [
+         "Duration:",
+         "1 rd./level maximum"
+        ],
+        [
+         "Area of Effect:",
+         "The caster"
+        ],
+        [
+         "Saving Throw:",
+         "½"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 20,
+      "text": "This spell creates a silver-hued, partially ethereal lance shaped in the form of an alicorn (a unicorn horn). The alicorn lance hovers above the brow of the spellcaster for a maximum of 1 round per level of the spellcaster. By a silent act of will, any time before the spell expires, the spellcaster can choose a target within 40 yards. The alicorn lance instantaneously fires at it. For the purpose of the types of creatures it can damage, the lance is +1 if the caster is less than 7th level and +2 if the caster is of 7th level or greater. The alicorn lance inflicts 3d6 points of piercing damage. It never misses, but a target creature can partially avoid its effects (taking only half damage) by making a successful saving throw vs. spell.\n\nAfter striking, the lance dissipates into nothingness, leaving only a silvery faerie fire radiance outlining the creature, with all the combat penalties of"
+     },
+     {
+      "page": 21,
+      "text": "that spell, for 1d4 rounds.\n\nThe material components for this spell are the priestess’s holy symbol and a lock of unicorn mane.\n\nNotes: Granted by the sylvan deity Luru the Unicorn Queen of the FORGOTTEN REALMS setting."
+     }
+    ]
+   },
+   {
+    "key": "priest-6-all-seeing-crystal-ball",
+    "name": "All-Seeing Crystal Ball",
+    "type": "Priest",
+    "level": 6,
+    "page": 21,
+    "endPage": 21,
+    "proofreadSections": [
+     {
+      "page": 21,
+      "text": "All-Seeing Crystal Ball\n(Divination, Alteration)"
+     },
+     {
+      "page": 21,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Divination"
+        ],
+        [
+         "Level:",
+         "6"
+        ],
+        [
+         "Range:",
+         "0"
+        ],
+        [
+         "Components:",
+         "V, S, M"
+        ],
+        [
+         "Casting Time:",
+         "1 turn"
+        ],
+        [
+         "Duration:",
+         "1 day/level"
+        ],
+        [
+         "Area of Effect:",
+         "Special"
+        ],
+        [
+         "Saving Throw:",
+         "Special"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 21,
+      "text": "This spell enables the priest to create a temporary crystal sphere about 6 inches in diameter with all of the powers of a crystal ball, as described in the DUNGEON MASTER Guide. In addition, the priest can cast any memorized spell that is solely from the school of divination or the sphere of divination through the all-seeing crystal ball. All other strictures associated with normal crystal balls apply.\n\nPriests of 15th level or above can create an all-seeing crystal ball with clairaudience. Spellcasters who are 17th level or above can create an all-seeing crystal ball with ESP. Spellcasters who are 19th level or above can create an all-seeing crystal ball with telepathy (communication only). These creations have the same abilities as the magical items of the same name, as well as the improved capability for casting divination spells through them mentioned above.\n\nThe material components of this spell are the priest’s holy symbol and a ball of snow and ice or a pile of fine sand of the volume of a 6-inch sphere.\n\nNotes: Granted by the divinational deity Savrath in the FORGOTTEN REALMS setting."
+     }
+    ]
+   },
+   {
+    "key": "priest-1-allergy-field",
+    "name": "Allergy Field",
+    "type": "Priest",
+    "level": 1,
+    "page": 21,
+    "endPage": 21,
+    "proofreadSections": [
+     {
+      "page": 21,
+      "text": "Allergy Field\n(Alteration)"
+     },
+     {
+      "page": 21,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Plant"
+        ],
+        [
+         "Level:",
+         "1"
+        ],
+        [
+         "Range:",
+         "10 yds. /level"
+        ],
+        [
+         "Components:",
+         "V, S, M"
+        ],
+        [
+         "Casting Time:",
+         "4"
+        ],
+        [
+         "Duration:",
+         "3 rds. + 1 rd./level"
+        ],
+        [
+         "Area of Effect:",
+         "Cube, 5-ft./level"
+        ],
+        [
+         "Saving Throw:",
+         "Neg."
+        ]
+       ]
+      }
+     },
+     {
+      "page": 21,
+      "text": "This spell can be cast on any field, meadow, forest, or other outdoor area with an abundance of plant life. It causes the plants to produce pollen, antigens, or similar allergens. Creatures in or entering with the affected area must make a successful saving throw vs. spell. A creature failing the save experiences swelling of the eyes, fits of sneezing, and dull headaches for the next 1d4+1 turns. All attack rolls and ability checks for this time suffer a −1 penalty.\n\nThe spell affects a cubic volume whose sides are 5 feet long per level of the caster; thus, a 9th-level caster could affect a 45-foot cube. The spell lasts for the given duration, or until the first frost, whichever comes first.\n\nThe material component is a pinch of ragweed.\n\nNotes: Uncommon for rangers, rare for druids and other nature priests."
+     }
+    ]
+   },
+   {
+    "key": "priest-6-alter-luck",
+    "name": "Alter Luck",
+    "type": "Priest",
+    "level": 6,
+    "page": 21,
+    "endPage": 21,
+    "proofreadSections": [
+     {
+      "page": 21,
+      "text": "Alter Luck\n(Abjuration, Divination)"
+     },
+     {
+      "page": 21,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Divination"
+        ],
+        [
+         "Level:",
+         "6"
+        ],
+        [
+         "Range:",
+         "Touch"
+        ],
+        [
+         "Components:",
+         "V, M"
+        ],
+        [
+         "Casting Time:",
+         "1 turn"
+        ],
+        [
+         "Duration:",
+         "Special"
+        ],
+        [
+         "Area of Effect:",
+         "1 creature"
+        ],
+        [
+         "Saving Throw:",
+         "None"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 21,
+      "text": "This spell alters the luck of the recipient, allowing three chances to avoid bad luck. At any time within the next month of campaign time, the character’s player can reroll a total three failed dice rolls, in effect getting a second chance at success. Typical rolls include: attack rolls, saving throws, system shock or resurrection survival rolls, damage rolls that inflict less than maximum damage, treasure distribution rolls, and the like. Only one reroll per event is allowed, and the creature must abide by the result, whatever it is. This protection lasts for up to a full month, but any benefit not used within that time is lost. The spell itself can be cast only once per month, lest an unspecified doom strike the caster.\n\nNotes: Very rare spell. (Updated from DRAGON magazine.)"
+     }
+    ]
    }
   ]
  },
@@ -2526,6 +3100,660 @@
       "text": "Usually reserved as punishment for transgressions, this spell causes a drizzling gray cloud to form over the head of a single creature. The cloud appears 4 feet above the creature’s head and moves with it. The cloud is unaffected by wind or fire. The creature feels despair as if affected by the 4th-level wizard spell emotion unless it makes a successful saving throw vs. spell at a −2 penalty. No benefit can be gained from the gloomcloud’s drizzle; thirst is not quenched and fire is not put out by it.\n\nThe enchantment can be canceled by dispel magic. However, the creature is too dispirited to cast dispel magic on itself.\n\nThose viewing the affected creature might also be affected by the dismal sight—causing them to laugh, take pity, or simply distrust the wet individual (causing a −3 penalty to reaction rolls).\n\nThe material component is a drop of dirty water.\n\nNotes: Very rare spell. (Updated from the POLYHEDRON® Newszine.)"
      }
     ]
+   },
+   {
+    "key": "priest-3-glow",
+    "name": "Glow",
+    "type": "Priest",
+    "level": 3,
+    "page": 303,
+    "endPage": 304,
+    "proofreadSections": [
+     {
+      "page": 303,
+      "text": "Glow\n(Alteration)"
+     },
+     {
+      "page": 303,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Sun"
+        ],
+        [
+         "Level:",
+         "3"
+        ],
+        [
+         "Range:",
+         "30 yds."
+        ],
+        [
+         "Components:",
+         "V, M"
+        ],
+        [
+         "Casting Time:",
+         "5"
+        ],
+        [
+         "Duration:",
+         "1 rd./level"
+        ],
+        [
+         "Area of Effect:",
+         "1 creature"
+        ],
+        [
+         "Saving Throw:",
+         "Special"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 303,
+      "text": "The priest can cast this spell on any one creature. If used personally by the priest, his or her eyes project cones of light up to 15 yards with a 4-foot diameter at the base, and a +2 bonus to Charisma is gained.\n\nAny other creature affected is caused to glow brightly, shedding radiance as a light spell in a 100-foot radius for the duration of the spell (an unwilling creature is allowed a saving throw vs. spell to avoid the effect).\n\nThe material component is a holy symbol."
+     },
+     {
+      "page": 304,
+      "text": "Notes: Granted by the Pholtus of the Blinding Light of the GREYHAWK setting."
+     }
+    ]
+   },
+   {
+    "key": "priest-3-glowglory-dwarf",
+    "name": "Glowglory — Dwarf",
+    "type": "Priest",
+    "level": 3,
+    "page": 304,
+    "endPage": 304,
+    "proofreadSections": [
+     {
+      "page": 304,
+      "text": "Glowglory — Dwarf\n(Alteration, Invocation/Evocation)"
+     },
+     {
+      "page": 304,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Combat, Creation"
+        ],
+        [
+         "Level:",
+         "3"
+        ],
+        [
+         "Range:",
+         "Touch"
+        ],
+        [
+         "Components:",
+         "V, S, M"
+        ],
+        [
+         "Casting Time:",
+         "3"
+        ],
+        [
+         "Duration:",
+         "Special"
+        ],
+        [
+         "Area of Effect:",
+         "1 glowstone or 1 sq. ft./level of normal stone"
+        ],
+        [
+         "Saving Throw:",
+         "None"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 304,
+      "text": "This spell allows priests to unleash a beam of power from a glowstone or make normal stone (in a surface area of up to 1 square foot per level of the caster) radiate a continual light radiance, for 1 turn per level. If the priest desires, the radiance of normal stone can be accompanied by a gentle release of heat; that is, enough to warm chilled beings to prevent frostbite, death from exposure, and to ensure comfortable sleeping and activity in exposed or icy-cold conditions.\n\nWhen used on a glowstone touched by the caster, this magic unleashes a beam of power. A beam of power is a cutting beam of radiant force that rends stone, wood, and flesh alike. It is typically used as a weapon or as a tool to quarry stone or open passages in solid rock.\n\nA beam of power inflicts as much damage to wood or stone objects as a heavy catapult hit. It deals 6d6 points of damage per contact to living things. In either case, a beam of power is mentally aimed with the same THAC0 as if the priest were attacking directly. It lashes out to its furthest extent (30 feet) in a single round, and can be directed as a continuous stream or pulsed (interrupted and resumed). In either case, other spellcasting, death, or unconsciousness on the part of the caster ends the beam of power and the spell instantly. Beams of power can be tracked in any direction while cutting or to follow a moving target (at MV 15). A beam of power lasts for as long as the caster concentrates, to a maximum duration of 1 round per level of the caster.\n\nThe material component is a pinch of gold- or gem-dust, which is sprinkled on the glowstone or surface to be affected.\n\nNotes: Granted by the dwarven god Marthammor Duin."
+     },
+     {
+      "page": 304,
+      "text": "Glowstone\n\nA glowstone is a magical power source used by the dwarves. When created, a glowstone has 1,000 charges and cannot be recharged. It is a clear, faceted, oval, as long as a man’s hand, and radiates light equal to a continual light spell.\n\nThe stone can recharge magical items at the rate of one charge per turn. It can give an item with limited charges in a set time period (for example, a device usable twice per day) an additional use after it has been exhausted, at the cost of 7 charges and five rounds of contact with the glowstone. Unleashing a beam of power uses 20 charges per round. A fully drained glowstone fades silently and the stone crumbles to dust.\n\nA glowstone can be destroyed by disintegration or by receiving a total of 66 or more points of damage in a single round. The latter method causes the stone to explode for 1d10 points of damage per charge remaining to all creatures within 30 feet (save vs. spell for half damage).\n\nA glowstone attaches itself to magical items. The effect is similar to magnetism, but it can be pulled free with some effort. While attached to a charged item, the stone will not only recharge it, but any charges used are drawn from the glowstone instead of the item.\n\n*It is reputed that a creature holding two glowstones together and transferring their energy through its body will be purified of all poisons, diseases, parasitic infestations, and foreign materials embedded in its body."
+     }
+    ]
+   },
+   {
+    "key": "priest-2-glyph-of-revealing",
+    "name": "Glyph of Revealing",
+    "type": "Priest",
+    "level": 2,
+    "page": 304,
+    "endPage": 305,
+    "proofreadSections": [
+     {
+      "page": 304,
+      "text": "Glyph of Revealing\n(Alteration, Evocation)"
+     },
+     {
+      "page": 304,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Divination"
+        ],
+        [
+         "Level:",
+         "2"
+        ],
+        [
+         "Range:",
+         "0"
+        ],
+        [
+         "Components:",
+         "V, S, M"
+        ],
+        [
+         "Casting Time:",
+         "5"
+        ],
+        [
+         "Duration:",
+         "1 hr./level"
+        ],
+        [
+         "Area of Effect:",
+         "120-ft.-diameter sphere"
+        ],
+        [
+         "Saving Throw:",
+         "None"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 304,
+      "text": "To enact this magic, the priest draws a special glyph on any relatively horizontal surface (including a shield held out horizontally or the instep of a boot) with a special ink. When the glyph of revealing is complete, it glows and then vanishes, but it subsequently causes all dweomers within a 120-foot-diameter sphere of itself to glow with a clear white radiance the same brightness as faerie fire."
+     },
+     {
+      "page": 305,
+      "text": "The outlines of magically hidden inscriptions, invisible wizard marks, magically concealed secret pages, runes, glyphs, symbols, and the like within its area of effect are clearly shown so that they can be read or identified without being triggered. The glyph of revealing can be moved without damaging it once it is complete.\n\nThe material component is an ink made of the juice of crushed eyebright, white chalk, and crushed quartz.\n\nNotes: Granted by the god Deneir, Lord of Glyphs, of the FORGOTTEN REALMS setting."
+     }
+    ]
+   },
+   {
+    "key": "priest-3-glyph-of-warding",
+    "name": "Glyph of Warding",
+    "type": "Priest",
+    "level": 3,
+    "page": 305,
+    "endPage": 305,
+    "proofreadSections": [
+     {
+      "page": 305,
+      "text": "Glyph of Warding\n(Abjuration, Evocation)"
+     },
+     {
+      "page": 305,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Guardian"
+        ],
+        [
+         "Level:",
+         "3"
+        ],
+        [
+         "Range:",
+         "Touch"
+        ],
+        [
+         "Components:",
+         "V, S, M"
+        ],
+        [
+         "Casting Time:",
+         "Special"
+        ],
+        [
+         "Duration:",
+         "Until discharged"
+        ],
+        [
+         "Area of Effect:",
+         "Special"
+        ],
+        [
+         "Saving Throw:",
+         "Special"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 305,
+      "text": "A glyph of warding is a powerful inscription magically drawn to prevent unauthorized or hostile creatures from passing, entering, or opening. It can be used to guard a small bridge, to ward an entry, or as a trap on a chest or box.\n\nThe priest must set the conditions of the ward; typically any creature violating the warded area without speaking the name of the glyph is subject to the magic it stores. A successful saving throw vs. spell enables the creature to escape the effects of the glyph. Glyphs can be set according to physical characteristics, such as creature type, size, and weight. Glyphs can also be set with respect to good or evil, or to pass those of the caster’s religion. They cannot be set according to class, Hit Dice, or level. Multiple glyphs cannot be cast on the same area; although if a cabinet has three drawers, each can be separately warded.\n\nWhen the spell is cast, the priest weaves a tracery of faintly glowing lines around the warding sigil. For every five square feet of area to be protected, one round is required to trace the warding lines of the glyph. The caster can affect an area equal to a square the sides of which are the same as his level, in feet. The glyph can be placed to conform to any shape up to the limitations of the caster’s total square footage. Thus a 6th level caster could place a glyph on a 6-foot × 6-foot square, a 4-foot × 9-foot rectangle, a 2-foot × 18-foot band, or 1-foot × 36-foot strip. When the spell is completed, the glyph and tracery become invisible.\n\nThe priest traces the glyph with incense, which, if the area exceeds 50 square feet, must be sprinkled with powdered diamond (at least 2,000 gp worth).\n\nTypical glyphs shock for 1d4 points of electrical damage per level of the spellcaster, explode for a like amount of fire damage, paralyze, blind, deafen, and so forth. The DM may allow any harmful priest spell effect to be used as a glyph, provided the caster is of sufficient level to cast the spell. Successful saving throws either reduce effects by one-half or negate them, according to the glyph employed. Glyphs cannot be affected or bypassed by such means as physical or magical probing, though they can be dispelled by magic and foiled by high-level thieves using their find/remove traps skill.\n\nThe DM might decide that the exact glyphs available to priests depend on their religion, and might make new glyphs available according to the research rules for spells.\n\nNotes: Common for clerics (PHB)."
+     }
+    ]
+   },
+   {
+    "key": "priest-3-glyph-of-warding-telatha",
+    "name": "Glyph of Warding: Telatha",
+    "type": "Priest",
+    "level": 3,
+    "page": 305,
+    "endPage": 306,
+    "proofreadSections": [
+     {
+      "page": 305,
+      "text": "Glyph of Warding: Telatha\n(Abjuration, Evocation)"
+     },
+     {
+      "page": 305,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Guardian"
+        ],
+        [
+         "Level:",
+         "3"
+        ],
+        [
+         "Range:",
+         "Touch"
+        ],
+        [
+         "Components:",
+         "V, S, M"
+        ],
+        [
+         "Casting Time:",
+         "Special"
+        ],
+        [
+         "Duration:",
+         "Permanent until discharged"
+        ],
+        [
+         "Area of Effect:",
+         "Special"
+        ],
+        [
+         "Saving Throw:",
+         "Special"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 305,
+      "text": "A glyph of warding is a powerful inscription magically drawn to prevent unauthorized or hostile creatures from passing, entering, or opening. The glyph of warding: Telatha, also known as “Morninglow,” is favored by priests and affiliated orders of the church of Lathander, who claim that the Morninglord taught it to them ages ago. Members of other faiths worshiping good-aligned deities can use it, however. The conditions, limitations, and material components for casting a glyph of warding: Telatha are the same as for a normal glyph of warding.\n\nWhen triggered, Telatha explodes with the intense brightness of the rising sun, automatically stunning the creature that triggered it for one round. The triggering creature is also permanently blinded unless it makes a successful saving throw vs. spell. If the saving throw is successful, the blindness lasts only 1d6 turns. (Creatures employing magical darkness at the time they trigger this glyph suffer only 1d4 rounds of blindness, as darkness and the glyph negate each other—but the darkness must already be operating. No known magic can trigger and unleash darkness quickly enough to withstand Telatha’s effects.)"
+     },
+     {
+      "page": 306,
+      "text": "Notes: Common for priests of Lathander; otherwise, uncommon in the FORGOTTEN REALMS setting. Barred to non-good priests."
+     }
+    ]
+   },
+   {
+    "key": "priest-6-goad-of-misfortune",
+    "name": "Goad of Misfortune",
+    "type": "Priest",
+    "level": 6,
+    "page": 306,
+    "endPage": 306,
+    "proofreadSections": [
+     {
+      "page": 306,
+      "text": "Goad of Misfortune\n(Invocation/Evocation)"
+     },
+     {
+      "page": 306,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Combat"
+        ],
+        [
+         "Level:",
+         "6"
+        ],
+        [
+         "Range:",
+         "0 or 5 yds."
+        ],
+        [
+         "Components:",
+         "V, S, M"
+        ],
+        [
+         "Casting Time:",
+         "1 rd."
+        ],
+        [
+         "Duration:",
+         "15 rds."
+        ],
+        [
+         "Area of Effect:",
+         "Creature struck or the first being to enter a 10-ft. × 10-ft. × 20-ft. area"
+        ],
+        [
+         "Saving Throw:",
+         "½ or None"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 306,
+      "text": "This spell creates a hooked metal rod 4 feet in length, similar in appearance to an elephant goad, although it has no blade or sharp point. A goad of misfortune functions in all respects as an iron footman’s mace, except that it inflicts 4d4 points of damage per blow (save for half).\n\nIt can be set aside to free the caster’s hands for doing other things (such as unrelated spellcasting), but vanishes instantly but if touched by a being other than the cater, it vanishes instantly unless the caster is also in direct contact with it.\n\nWhen a goad of misfortune is specifically used to strike against any armor, weapon, or item (that is, if its wielder tries to harm the item and not its wearer or carrier, or if the item is successfully used to parry a goad attack), the item must make a successful item saving throw vs. crushing blow or be destroyed. Whenever the goad deals damage to a creature, its wielder is healed of 2 points of damage (but cannot gain extra hit points in this fashion, even temporarily).\n\nAn attack that deals damage to a being also empowers the goad to dimension door itself and its wielder (as the wizard spell, but with a 90-yard maximum distance and no recovery time necessary). This power vanishes if not used within 1 turn of the attack that enabled it. Successful multiple attacks can build up multiple dimension door trips to a maximum of three, which the caster can use later or even in succession, so long as a full turn does not elapse between the strike and teleportation.\n\nWhen created, a goad of misfortune normally coalesces in the hand of its caster. The spell range refers to an alternative version of this spell in which the goad is rendered invisible and set above a specific spot (typically a doorway or over a chair). It hangs in midair, waiting to strike any being except the caster who enters its 10-foot by 10-foot by 20-foot high area of activation. It attacks only once, striking with the caster’s THAC0 and dealing 4d4 points of damage (no saving throw). This form of the goad has none of the additional powers possessed by the caster-wielded form.\n\nThe material component is an iron rod of at least the length of the caster’s arm and the thickness of a thumb. This rod must have been forged, shattered, and reformed. It is consumed in the casting.\n\nNotes: Granted by the evil goddess Beshaba, Maid of Misfortune, of the FORGOTTEN REALMS setting. This spell is found only in a few exceptionally rare tomes."
+     }
+    ]
+   },
+   {
+    "key": "priest-5-golem",
+    "name": "Golem",
+    "type": "Priest",
+    "level": 5,
+    "page": 306,
+    "endPage": 307,
+    "proofreadSections": [
+     {
+      "page": 306,
+      "text": "Golem\n(Enchantment/Charm)"
+     },
+     {
+      "page": 306,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Guardian"
+        ],
+        [
+         "Level:",
+         "5"
+        ],
+        [
+         "Range:",
+         "10 ft."
+        ],
+        [
+         "Components:",
+         "V, S, M"
+        ],
+        [
+         "Casting Time:",
+         "8"
+        ],
+        [
+         "Duration:",
+         "Special (by type)"
+        ],
+        [
+         "Area of Effect:",
+         "Activates 1 golem"
+        ],
+        [
+         "Saving Throw:",
+         "None"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 306,
+      "text": "The golem activated by this spell must be man-shaped and approximately man-sized, although it can be as short as 3 feet or as tall as 7 feet. The priest must first personally construct the golem’s"
+     },
+     {
+      "page": 307,
+      "text": "body, then place a prayer spell upon the construction to prepare it.\n\nThese magical constructs are collectively known as least golems. They have no minds, so spells such as charm, fear, hold, sleep, and the like have no effect on them. The construct has the saving throws of a priest of the creator’s level. A least golem cannot speak, but can comprehend and carry out simple instructions involving no more than a dozen words. The material used and the level of the creator determines the type of golem.\n\nThe golem can be destroyed in combat. A successful dispel magic spell cast directly against one will deactivate it. A damaged golem can be repaired by any spell that repairs or restores objects, at the rate of 1 hit point per spell level.\n\nAt 9th or higher level, the priest can create a straw golem.\n\nAt 11th or higher level, the priest can create a rope golem.\n\nAt 13th or higher level, the priest can create a leather golem.\n\nAt 15th or higher level, the priest can create a wood golem.\n\nA permanency spell used in the creation process makes the golem immune to dispel magic. The golem remains active until it is destroyed.\n\nNotes: Very rare spell."
+     },
+     {
+      "page": 307,
+      "text": "Straw Golem: AC 10; MV 12; HD 2+4; hp 20; #AT 2; Dmg 1d2/1d2; SD immune to piercing weapons, half damage from blunt weapons; SW flame inflicts double damage. Carries 30 lbs. Construction time 1 hour; Duration 1 hour per caster level.\n\nRope Golem AC 8; MV 9; HD 3+6; hp 30; #AT 1; Dmg 1d6 + strangulation (6 points per round after a hit until destroyed or caused to release its grip); SD immune to blunt weapons, half damage from piercing weapons. Carries 40 lbs. Construction time 3 hours; Duration 3 hours per caster level.\n\nLeather Golem: AC 6; MV 6; HD 4+8; hp 40; #AT 2; D 1d6/1d6; SD +1 or better magical weapons to hit, half damage from blunt weapons. Carries 50 lbs. Construction time 9 hours; Duration 6 hours per caster level.\n\nWood Golem: AC 4; MV 3; HD 5+10; hp 50; #AT 1; D 3d4; SD +1 or better magical weapon to hit, immune to blunt and piercing weapons. Carries 60 lbs. Construction time 27 hours; Duration 12 hours per caster level."
+     }
+    ]
+   },
+   {
+    "key": "priest-5-good-weather",
+    "name": "Good Weather",
+    "type": "Priest",
+    "level": 5,
+    "page": 307,
+    "endPage": 308,
+    "proofreadSections": [
+     {
+      "page": 307,
+      "text": "Good Weather\n(Alteration)\nReversible"
+     },
+     {
+      "page": 307,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Elemental Air, Elemental Water"
+        ],
+        [
+         "Level:",
+         "5"
+        ],
+        [
+         "Range:",
+         "Touch"
+        ],
+        [
+         "Components:",
+         "V, S, M"
+        ],
+        [
+         "Casting Time:",
+         "8"
+        ],
+        [
+         "Duration:",
+         "1 hr./level"
+        ],
+        [
+         "Area of Effect:",
+         "10 ft./level radius around creature touched"
+        ],
+        [
+         "Saving Throw:",
+         "Neg."
+        ]
+       ]
+      }
+     },
+     {
+      "page": 307,
+      "text": "With this spell, a priest can create an area of moderate weather. The area affected is a sphere centered on and mobile with the subject. It has a radius equal to 10 feet per level of the caster—the sphere does not extend beneath the ground. The temperature and level of wind are moderated toward a more comfortable level for the subject. Temperature is adjusted by as much as 20 degrees, and wind speed by as much as 10 miles per hour. Note that “comfort” is subjective, varying from race to race. For instance, what a thri-kreen finds tolerable is sweltering for a halfling."
+     },
+     {
+      "page": 307,
+      "table": {
+       "headers": [
+        "Race",
+        "Preferred Temp (F)",
+        "Preferred Wind (mph)"
+       ],
+       "rows": [
+        [
+         "Human",
+         "80",
+         "0"
+        ],
+        [
+         "Dwarf",
+         "85",
+         "0"
+        ],
+        [
+         "Elf",
+         "100",
+         "20"
+        ],
+        [
+         "Half-elf",
+         "90",
+         "20"
+        ],
+        [
+         "Half-giant",
+         "70",
+         "30"
+        ],
+        [
+         "Halfling",
+         "70",
+         "0"
+        ],
+        [
+         "Mul",
+         "85",
+         "0"
+        ],
+        [
+         "Thri-kreen",
+         "120",
+         "20"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 307,
+      "text": "For example, if the spell was cast on a human while the temperature outside the radius is 100 degrees and the wind speed is 5 miles per hour, the good weather spell would adjust the temperature to 80 degrees and the wind speed to 0 within the area of effect. If the spell was cast on a thri-kreen, the temperature would be raised to 120 degrees and the wind speed to 15 miles per hour.\n\nEvery creature within the sphere that is made more comfortable by the spell receives a +2 bonus to all morale rolls. They can extend their marching time by up to half the spell’s duration in hours"
+     },
+     {
+      "page": 308,
+      "text": "every day (provided the spell’s duration covers the entire length of the march).\n\nThe material component is a piece of cloth from a casual garment.\n\nThe reverse of this spell, bad weather, has exactly the opposite effect, moving the outside temperature and wind speed away from the comfortable range. In the above example, the human’s sphere has a 120-degree temperature and a 15 mph wind speed. Wind speeds above 20 miles per hour cut visibility by half. Creatures made less comfortable receive a −2 penalty to all morale checks and have their marching speed cut to half for the duration of the spell. A successful saving throw vs. spell negates this effect.\n\nThe material component is a bleached bone.\n\nNotes: Uncommon for priests from the DARK SUN setting."
+     }
+    ]
+   },
+   {
+    "key": "priest-2-goodberry",
+    "name": "Goodberry",
+    "type": "Priest",
+    "level": 2,
+    "page": 308,
+    "endPage": 308,
+    "proofreadSections": [
+     {
+      "page": 308,
+      "text": "Goodberry\n(Alteration, Evocation)\nReversible"
+     },
+     {
+      "page": 308,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Plant"
+        ],
+        [
+         "Level:",
+         "2"
+        ],
+        [
+         "Range:",
+         "Touch"
+        ],
+        [
+         "Components:",
+         "V, S, M"
+        ],
+        [
+         "Casting Time:",
+         "1 rd."
+        ],
+        [
+         "Duration:",
+         "1 day + 1 day/level"
+        ],
+        [
+         "Area of Effect:",
+         "2d4 fresh berries"
+        ],
+        [
+         "Saving Throw:",
+         "None"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 308,
+      "text": "Casting a goodberry spell upon a handful of freshly picked berries makes 2d4 of them magical. The caster (as well as any other caster of the same faith and of 3rd or higher level) can immediately discern which berries are affected. A detect magic spell discovers this also. Berries with the magic either enable a hungry creature of approximately man-size to eat one and be as well nourished as if a full normal meal were eaten, or else cure 1 point of physical damage from wounds or other similar causes, subject to a maximum of 8 points of such curing in any 24-hour period.\n\nThe reverse, badberry, causes 2d4 rotten berries to appear wholesome, but each actually delivers 1 point of poison damage (no saving throw) if ingested.\n\nThe material is the caster’s holy symbol passed over the freshly picked, edible berries to be enspelled (blueberries, blackberries, raspberries, currants, gooseberries, and so on).\n\nNotes: Common for druids (PHB)."
+     }
+    ]
+   },
+   {
+    "key": "priest-2-grassdart",
+    "name": "Grassdart",
+    "type": "Priest",
+    "level": 2,
+    "page": 308,
+    "endPage": 308,
+    "proofreadSections": [
+     {
+      "page": 308,
+      "text": "Grassdart\n(Alteration)"
+     },
+     {
+      "page": 308,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Plant"
+        ],
+        [
+         "Level:",
+         "2"
+        ],
+        [
+         "Range:",
+         "0"
+        ],
+        [
+         "Components:",
+         "V, S, M"
+        ],
+        [
+         "Casting Time:",
+         "5"
+        ],
+        [
+         "Duration:",
+         "1 turn"
+        ],
+        [
+         "Area of Effect:",
+         "1d6+1 blades of grass within 10 ft."
+        ],
+        [
+         "Saving Throw:",
+         "None"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 308,
+      "text": "This spell causes 1d6+1 blades of grass to become stiff and sharp. Taller varieties of grass, such as those found on savannahs, can be hurled as javelins for 1d6 points of damage. Smaller grasses, such as those found in the forest, can be thrown as darts for 1d3 points of damage. The grassdarts cannot be fired as arrows unless fletchings are added. If the blades are not plucked and hurled before the spell ends, they can damage (according to their size) any creature that falls on them. The grassdarts remain stiff for one turn.\n\nThe spell requires suitable blades of grass.\n\nNotes: Very rare spell for druids. (Updated from POLYHEDRON Newszine.)"
+     }
+    ]
    }
   ]
  },
@@ -3388,6 +4616,933 @@
         ]
        ]
       }
+     }
+    ]
+   },
+   {
+    "key": "priest-3-spliffs-wonder-bubbles",
+    "name": "Spliff’s Wonder Bubbles",
+    "type": "Priest",
+    "level": 3,
+    "page": 592,
+    "endPage": 592,
+    "proofreadSections": [
+     {
+      "page": 592,
+      "text": "Spliff’s Wonder Bubbles\n(Conjuration)"
+     },
+     {
+      "page": 592,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Chaos"
+        ],
+        [
+         "Level:",
+         "3"
+        ],
+        [
+         "Range:",
+         "0"
+        ],
+        [
+         "Components:",
+         "V, S, M"
+        ],
+        [
+         "Casting Time:",
+         "5"
+        ],
+        [
+         "Duration:",
+         "1d4 rds. + 1 rd./level"
+        ],
+        [
+         "Area of Effect:",
+         "10-ft. stream, 3 ft./level long"
+        ],
+        [
+         "Saving Throw:",
+         "None"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 592,
+      "text": "By means of this enchantment, a priest calls forth 1d4 bubbles, plus one bubble for every level he or she has attained. The bubbles shoot forth from the priest’s fingertips in a 10-foot-wide stream that is 3 feet long per level of the caster. For example, a 6th-level priest releases 1d4 + 6 bubbles in a stream 10 feet wide and 18 feet long. The priest makes an attack roll against the Armor Class of each creature caught in the stream. A bubble that strikes releases a variable spell effect (see table). Bubbles that do not strike a creature pop for no effect.\n\nNotes: Very rare spell. (Updated from POLYHEDRON Newzine)."
+     },
+     {
+      "page": 592,
+      "text": "Wonder Bubble Effects"
+     },
+     {
+      "page": 592,
+      "table": {
+       "headers": [
+        "1d6 Roll",
+        "Effect"
+       ],
+       "rows": [
+        [
+         "1",
+         "Cures 1d3 points of damage"
+        ],
+        [
+         "2",
+         "Cures 1d4 points of damage"
+        ],
+        [
+         "3",
+         "Cures 1d6 points of damage"
+        ],
+        [
+         "4",
+         "Releases a slow poison spell"
+        ],
+        [
+         "5",
+         "Releases an aid spell"
+        ],
+        [
+         "6",
+         "Releases a bless spell"
+        ]
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "key": "priest-3-splinter-wood",
+    "name": "Splinter Wood",
+    "type": "Priest",
+    "level": 3,
+    "page": 592,
+    "endPage": 592,
+    "proofreadSections": [
+     {
+      "page": 592,
+      "text": "Splinter Wood\n(Alteration)"
+     },
+     {
+      "page": 592,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Plant"
+        ],
+        [
+         "Level:",
+         "3"
+        ],
+        [
+         "Range:",
+         "60 yds."
+        ],
+        [
+         "Components:",
+         "V, S, M"
+        ],
+        [
+         "Casting Time:",
+         "6"
+        ],
+        [
+         "Duration:",
+         "Instantaneous"
+        ],
+        [
+         "Area of Effect:",
+         "1 wooden item"
+        ],
+        [
+         "Saving Throw:",
+         "Neg."
+        ]
+       ]
+      }
+     },
+     {
+      "page": 592,
+      "text": "This spell causes one wooden object to explode violently into thousands of splinters. The druid can affect up to one spear shaft in volume per level (one axe handle, seven arrow shafts, or 7 pounds of wood). An item with a volume greater than the caster can affect suffers no harm. Otherwise, the item is allowed an item saving throw vs. crushing blow with a −1 penalty for every four levels of the druid (magical items have bonuses as noted in the DMG).\n\nAny creature within a certain distance takes damage from the flying splinters. The affected area depends on the size of the splintered object: 2 feet, plus 1 additional foot per 20 pounds mass. The splinters cause damage equal to 1 hit point per 7 pounds of wood. Thus, a spear shaft inflicts 1 point of damage to any creature holding it or within 2 feet.\n\nDamage caused by the splinters is reduced by a value equal to the Armor Class of the creature subtracted from 10. Thus, a creature with AC −1 is protected from 11 points of damage.\n\nA creature’s Dexterity is reduced by 1 point for every 5 points of damage inflicted by this spell until such time as all splinters are removed. This takes one round per point of damage received. (Splinters inflicting less than 5 points of damage need not be removed.)\n\nAdditionally, creatures without great helms or eye protection have a 5% chance of being blinded for 2d4 rounds.\n\nNotes: Very rare spell for druids. (Updated from DRAGON Magazine.)"
+     }
+    ]
+   },
+   {
+    "key": "priest-2-spring",
+    "name": "Spring",
+    "type": "Priest",
+    "level": 2,
+    "page": 593,
+    "endPage": 593,
+    "proofreadSections": [
+     {
+      "page": 593,
+      "text": "Spring\n(Alteration)"
+     },
+     {
+      "page": 593,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Elemental Water"
+        ],
+        [
+         "Level:",
+         "2"
+        ],
+        [
+         "Range:",
+         "3 yds./level"
+        ],
+        [
+         "Components:",
+         "V, S, M"
+        ],
+        [
+         "Casting Time:",
+         "1 rd."
+        ],
+        [
+         "Duration:",
+         "24 hrs. maximum"
+        ],
+        [
+         "Area of Effect:",
+         "Creates 1 spring"
+        ],
+        [
+         "Saving Throw:",
+         "None"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 593,
+      "text": "The druid can use this spell to create a temporary spring of water with a flow rate of 2 to 12 gallons a minute, depending on the relative dryness of the region. If the DM determines that underground water exists within range, it is detected and drawn to the surface at the spot chosen unless its path is blocked by solid rock. The appearance of the water is delayed one round for every 10 feet it must travel. In arid country, the spring may last for as little as 1 hour and flow at a lower rate.\n\nThe material component is a small forked stick, which is thrust into the ground.\n\nNotes: Very rare for druids. (Updated from DRAGON Magazine.)"
+     }
+    ]
+   },
+   {
+    "key": "priest-6-spring-mastery",
+    "name": "Spring Mastery",
+    "type": "Priest",
+    "level": 6,
+    "page": 593,
+    "endPage": 593,
+    "proofreadSections": [
+     {
+      "page": 593,
+      "text": "Spring Mastery\n(Alteration, Evocation)"
+     },
+     {
+      "page": 593,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Creation, Elemental Water"
+        ],
+        [
+         "Level:",
+         "6"
+        ],
+        [
+         "Range:",
+         "Special"
+        ],
+        [
+         "Components:",
+         "V, S, M"
+        ],
+        [
+         "Casting Time:",
+         "1 rd."
+        ],
+        [
+         "Duration:",
+         "Special"
+        ],
+        [
+         "Area of Effect:",
+         "Special"
+        ],
+        [
+         "Saving Throw:",
+         "None"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 593,
+      "text": "This spell can be employed in three ways: If cast on a spot where there is no running watercourse, it causes water to spring up from the earth. If cast on an existing spring, it purifies the water and makes it totally transparent and nondistorting to the caster’s eyes. If the caster is in contact with a spring, the magic can be used to perform a limited sort of teleport.\n\nThe first function of the spell causes water to flow up from a spot on the ground forever if enough subterranean groundwater is present to feed a spring. If there is no water around, it causes a steady flow of water of Eldath for one turn per level of the caster. One creature per round can drink of the flow, but if it is used to fill leather canteen flasks, potion bottles, or other containers permitting transportation away for later imbibing, the spell is exhausted after 1 container per level of the caster is filled. Any container larger in volume than the caster’s two hands placed together counts as two or more containers, depending on its size.\n\nThe second function of the spell allows the caster to clearly see through the spring’s water to find creatures therein and examine submerged objects or the streambed itself. Normally invisible creatures such as water weirds or water elementals in the spring affected by spring mastery are made evident to the caster even if they are merged. Spring mastery used in this fashion permanently banishes all taints, poisons, waterborne diseases, and corrosive substances, including monster secretions. An aquatic monster employing such fluid-based attacks discovers that they simply do not function within a 70-foot spherical radius of where the spell was cast for one full year after the round of casting.\n\nThe third function of spring mastery permits instantaneous travel for the caster and all nonliving worn, carried, or held items only (to whatever limits the caster can normally carry) from the place of casting to either a known, previously visited spot in or on the bank of any other spring in Faerûn (including subterranean watercourses) or to the nearest junction with another watercourse either upstream or downstream (which need not be a locale known to the caster), as the caster chooses.\n\nThe material components are three drops of water blessed by Eldath, blessed by one of her personal servants (her servitor creatures) in her name, or consecrated to her by an Exalted of Eldath. These must be poured upon the spot where the priest desires a spring to issue from in the first spell use, introduced into the existing spring in the second, or poured in the hand of the casting priest in the third.\n\nNotes: Granted by Eldath, the Green Goddess of the FORGOTTEN REALMS setting."
+     }
+    ]
+   },
+   {
+    "key": "priest-3-sprite-venom-elf",
+    "name": "Sprite Venom — Elf",
+    "type": "Priest",
+    "level": 3,
+    "page": 594,
+    "endPage": 594,
+    "proofreadSections": [
+     {
+      "page": 594,
+      "text": "Sprite Venom — Elf\n(Alteration)"
+     },
+     {
+      "page": 594,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Combat"
+        ],
+        [
+         "Level:",
+         "3"
+        ],
+        [
+         "Range:",
+         "Touch"
+        ],
+        [
+         "Components:",
+         "V, S, M"
+        ],
+        [
+         "Casting Time:",
+         "5"
+        ],
+        [
+         "Duration:",
+         "1 rd./level"
+        ],
+        [
+         "Area of Effect:",
+         "1 arrow/level"
+        ],
+        [
+         "Saving Throw:",
+         "None"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 594,
+      "text": "By means of this spell, the caster can create an ointment similar to that employed by sprites to coat the tips of their arrows. For every level of the caster, the caster can create enough sprite venom to coat the tip of a single arrow, dart, needle, or quarrel. (Sling bullets and other missile weapons that inflict bludgeoning damage do not benefit from the application of sprite venom.)\n\nAny creature struck by an arrow treated with sprite venom must make a saving throw vs. poison or fall into a deep sleep lasting 1d6 turns. Unlike the ointment created by sprites, magic resistance protects against the ointment created by this spell.\n\nThe material components are the priest’s holy symbol and a pinch of sand from a sandman, a type of elemental from the Elemental Plane of Earth.\n\nNotes: Granted by the elven god Erevan Ilesere."
+     }
+    ]
+   },
+   {
+    "key": "priest-3-squeaking-floor",
+    "name": "Squeaking Floor",
+    "type": "Priest",
+    "level": 3,
+    "page": 594,
+    "endPage": 594,
+    "proofreadSections": [
+     {
+      "page": 594,
+      "text": "Squeaking Floor\n(Evocation)"
+     },
+     {
+      "page": 594,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Wards"
+        ],
+        [
+         "Level:",
+         "3"
+        ],
+        [
+         "Range:",
+         "30 yds."
+        ],
+        [
+         "Components:",
+         "V, S, M"
+        ],
+        [
+         "Casting Time:",
+         "6"
+        ],
+        [
+         "Duration:",
+         "1 hr./level"
+        ],
+        [
+         "Area of Effect:",
+         "10-ft./level square"
+        ],
+        [
+         "Saving Throw:",
+         "None"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 594,
+      "text": "The squeaking floor spell squeaks loudly when any creature larger than a normal rat (larger than one-half cubic foot or weighing more than three pounds) steps on or touches the warded area. The spell affects a square whose sides equal the caster’s level times 10 feet (a 9th-level priest could affect a square whose sides are 90 feet long).\n\nThe squeaks can be heard in a 100-foot radius, regardless of interposing barriers such as walls and doors. The squeaks occur regardless of the surface, whether wood, stone, dirt, or any other solid material. Listeners automatically know the direction of the sounds.\n\nThose who successfully Move Silently reduce the radius of the noise to 50 feet. Those able to fly or otherwise avoid direct contact with the affected surface do not activate the squeaking floor. A magical silence effect suppresses the squeaking originating within its area.\n\nThe material component is a rusty iron hinge that squeaks when moved.\n\nNotes: Uncommon for priests with access to the sphere of Wards (ToM)."
+     }
+    ]
+   },
+   {
+    "key": "priest-2-stalk",
+    "name": "Stalk",
+    "type": "Priest",
+    "level": 2,
+    "page": 594,
+    "endPage": 594,
+    "proofreadSections": [
+     {
+      "page": 594,
+      "text": "Stalk\n(Alteration)"
+     },
+     {
+      "page": 594,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Animal, Traveler"
+        ],
+        [
+         "Level:",
+         "2"
+        ],
+        [
+         "Range:",
+         "Touch"
+        ],
+        [
+         "Components:",
+         "V, M"
+        ],
+        [
+         "Casting Time:",
+         "5"
+        ],
+        [
+         "Duration:",
+         "1 turn/level"
+        ],
+        [
+         "Area of Effect:",
+         "Creature touched"
+        ],
+        [
+         "Saving Throw:",
+         "None"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 594,
+      "text": "This spell makes the affected creature nearly invisible in rural surroundings (99% undetectable visually, as if hiding in shadows). The creature also becomes almost totally silent (as if moving silently with a 99% skill), and both its natural scent and its heat signature are masked by the spell (making infravisual or scent detection of the creature also 99% unlikely). A stationary creature under the effect of stalk is impossible to detect by nonmagical means at a range of greater than 10 yards.\n\nMovement does not negate the spell, but it renders nonmagical detection possible by keen observation. In this case, the affected creature still can Move Silently with a base 50% chance for success and remain undetected with a base 65% chance for success with respect to vision and infravision. If the creature’s normal Hide in Shadows or Move Silently skills are higher than these percentages, then they are used instead, although the infravision-masking chance while moving remains 65%. Scent masking is always at 99% for the duration of the spell.\n\nThe spell effect ends when the duration expires or when the creature attacks.\n\nThe material components are a piece of dried chameleon or lizard skin and the holy symbol of Mielikki.\n\nNotes: Granted by the nature gods Mielikki and Gwaeron Windstrom of the FORGOTTEN REALMS setting. Granted by Ehlonna in the GREYHAWK setting."
+     }
+    ]
+   },
+   {
+    "key": "priest-3-starflight",
+    "name": "Starflight",
+    "type": "Priest",
+    "level": 3,
+    "page": 595,
+    "endPage": 595,
+    "proofreadSections": [
+     {
+      "page": 595,
+      "text": "Starflight*\n(Alteration)"
+     },
+     {
+      "page": 595,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Elemental Air, Travelers"
+        ],
+        [
+         "Level:",
+         "3"
+        ],
+        [
+         "Range:",
+         "10 yds."
+        ],
+        [
+         "Components:",
+         "V, S"
+        ],
+        [
+         "Casting Time:",
+         "2 turns"
+        ],
+        [
+         "Duration:",
+         "Special"
+        ],
+        [
+         "Area of Effect:",
+         "1 to 3 worshipers of Mystra"
+        ],
+        [
+         "Saving Throw:",
+         "None"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 595,
+      "text": "This cooperative spell requires at least two Mystran priests casting the spell simultaneously. For every two additional Mystran clergy members (of any class) who participate in the ceremony, another Mystran worshiper can be affected, to a maximum of three worshipers. Other participating clergy must either cast starflight or donate three spell levels of magical energy to the spell. Clergy who donate energy lose three spell levels of spells from memory as if they had been cast. Portions of a spell donated result in the loss of the whole spell as if it were cast. This spell bestows on its recipient the capability of magical flight. If empowers a worshiper of Mystra to move vertically and horizontally at MV 24 (A), and at MV 12 (A) if ascending and MV 36 (B) if diving sharply. The spell recipient can swoop and rise with a mere thought and can carry up to his or her own body weight along in flight. It lasts as long as stars are visible in the sky, normally ending with sunrise, but possibly terminating earlier because of a storm or heavy fog.\n\nNotes: Restricted to priests of Mystra of the FORGOTTEN REALMS setting."
+     }
+    ]
+   },
+   {
+    "key": "priest-6-starharp",
+    "name": "Starharp",
+    "type": "Priest",
+    "level": 6,
+    "page": 595,
+    "endPage": 595,
+    "proofreadSections": [
+     {
+      "page": 595,
+      "text": "Starharp\n(Alteration, Necromancy)"
+     },
+     {
+      "page": 595,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Healing, Protection"
+        ],
+        [
+         "Level:",
+         "6"
+        ],
+        [
+         "Range:",
+         "0"
+        ],
+        [
+         "Components:",
+         "V, S, M"
+        ],
+        [
+         "Casting Time:",
+         "9"
+        ],
+        [
+         "Duration:",
+         "1 rd./level"
+        ],
+        [
+         "Area of Effect:",
+         "2-ft./level diameter sphere"
+        ],
+        [
+         "Saving Throw:",
+         "None"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 595,
+      "text": "Starharp creates a blue-white, glowing image of a harp floating in the air above the caster’s head. The harp plays by itself, echoing and elaborating on whatever tune the caster sang or hummed during the casting, and emits little stars of twinkling radiance as it does so.\n\nAll creatures within a sphere 2 feet in diameter per level of the caster centered on the harp (an area of effect that moves with the caster) are instantly freed from any existing natural or magical pain, nausea, charm spells or effects, hold spells or effects, fear, stunning, and repulsion spell effects. These effects do not return after the starharp fades away. In addition, the caster can concentrate on any one being within a 2-foot-diameter sphere per level of himself or herself during spellcasting. That being is magically cured of 2d4 points of damage as soon as the starharp appears. If no being is chosen, this healing power is lost; it cannot be saved for later.\n\nThis spell cannot be disrupted by attacks against the caster or the harp image. Magical darkness of any sort cannot form or persist within the starharp’s area of effect.\n\nOnce the spell is cast, the creator of a starharp is free to fight, sleep, cast spells, and engage in other activities without affecting the starharp. If the caster is slain, the starharp continues to function but turns blood-red in color, its tune becoming sad.\n\nThis spell has been customarily known only by Harpers, but it is now known also by the clergy of Finder Wyvernspur.\n\nThe spell’s material components are a tear from the caster and a tiny carved harp of wood, bone, or ivory.\n\nNotes: Granted by Finder Wyvernspur of the FORGOTTEN REALMS setting. Uncommon for Harper priests."
+     }
+    ]
+   },
+   {
+    "key": "priest-3-starshine",
+    "name": "Starshine",
+    "type": "Priest",
+    "level": 3,
+    "page": 595,
+    "endPage": 596,
+    "proofreadSections": [
+     {
+      "page": 595,
+      "text": "Starshine\n(Evocation, Illusion/Phantasm)"
+     },
+     {
+      "page": 595,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Sun"
+        ],
+        [
+         "Level:",
+         "3"
+        ],
+        [
+         "Range:",
+         "10 yd/level"
+        ],
+        [
+         "Components:",
+         "V, S, M"
+        ],
+        [
+         "Casting Time:",
+         "6"
+        ],
+        [
+         "Duration:",
+         "1 turn/level"
+        ],
+        [
+         "Area of Effect:",
+         "10-ft square/level"
+        ],
+        [
+         "Saving Throw:",
+         "None"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 595,
+      "text": "A starshine spell enables the caster to softly illuminate an area as if it was exposed to a clear night sky filled with stars. Regardless of the height of the open area in which the spell is cast, the area immediately beneath it is lit by starshine. Vision ranges are the same as those for a bright moonlit night—movement noted out to 100 yards; stationary creatures seen up to 50 yards; general identifications made at 30 yards; recognition at 10 yards. The spell creates shadows and has no effect on infravision. The area of effect actually appears to be a night sky, but disbelief of the illusion merely enables the"
+     },
+     {
+      "page": 596,
+      "text": "disbeliever to note that the stars are actually evoked lights. This spell does not function under water.\n\nThe material components are several stalks from an amaryllis plant (especially Hypoxis) and several holly berries.\n\nNotes: Common for druids (PHB)."
+     }
+    ]
+   },
+   {
+    "key": "priest-2-steal-breath",
+    "name": "Steal Breath",
+    "type": "Priest",
+    "level": 2,
+    "page": 596,
+    "endPage": 596,
+    "proofreadSections": [
+     {
+      "page": 596,
+      "text": "Steal Breath\n(Evocation)"
+     },
+     {
+      "page": 596,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Elemental Air"
+        ],
+        [
+         "Level:",
+         "2"
+        ],
+        [
+         "Range:",
+         "120 yds."
+        ],
+        [
+         "Components:",
+         "V, S, M"
+        ],
+        [
+         "Casting Time:",
+         "1"
+        ],
+        [
+         "Duration:",
+         "3 rds."
+        ],
+        [
+         "Area of Effect:",
+         "1 creature"
+        ],
+        [
+         "Saving Throw:",
+         "Neg."
+        ]
+       ]
+      }
+     },
+     {
+      "page": 596,
+      "text": "This spell forces the air out of an opponent’s lungs. Nonbreathing creatures are unaffected by this spell, but any other creature that fails a saving throw vs. spell loses one round of actions and suffers a −3 initiative modifier for the next three rounds. Steal breath can disrupt spellcasting. The steal breath spell counters and can be countered by the 1st-level spell deep breath.\n\nNotes: Uncommon for priests from the DARK SUN setting; otherwise, very rare."
+     }
+    ]
+   },
+   {
+    "key": "priest-1-steal-psionic-strength-duergar",
+    "name": "Steal Psionic Strength — Duergar",
+    "type": "Priest",
+    "level": 1,
+    "page": 596,
+    "endPage": 596,
+    "proofreadSections": [
+     {
+      "page": 596,
+      "text": "Steal Psionic Strength — Duergar\n(Alteration)"
+     },
+     {
+      "page": 596,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Thought"
+        ],
+        [
+         "Level:",
+         "1"
+        ],
+        [
+         "Range:",
+         "10 yds./level"
+        ],
+        [
+         "Components:",
+         "V, S, M"
+        ],
+        [
+         "Casting Time:",
+         "4"
+        ],
+        [
+         "Duration:",
+         "Instantaneous"
+        ],
+        [
+         "Area of Effect:",
+         "1 creature"
+        ],
+        [
+         "Saving Throw:",
+         "Neg."
+        ]
+       ]
+      }
+     },
+     {
+      "page": 596,
+      "text": "This spell steals 1d8 PSPs per level of the caster (to a maximum of 10d8 PSPs) from a being with psionic abilities and transfers them to the priest casting the spell. The target creature receives a saving throw vs. spell to avoid the effect. If the creature has fewer PSPs than are stolen, then the priest receives all the creature’s remaining PSPs. The bonus PSPs are used first when the priest engages in psionic activity, whether it be a psionic attack, defense, or power. Stolen PSPs that are not used before the spell ends dissipate without effect.\n\nThe spell dissipates without effect if the target creature and/or the caster has no psionic ability or if the creature has 0 (zero) PSPs. Psionic defense modes cannot block the theft of PSPs by this spell, but magical defenses such as a ring of mind shielding or certain spells granting impervious mind shielding block the effect.\n\nThe material component is the priestess’s holy symbol, which is touched to her brow during the casting of the spell.\n\nNotes: Granted by the duergar goddess Deep Duerra."
+     }
+    ]
+   },
+   {
+    "key": "priest-6-summon-undead",
+    "name": "Summon Undead",
+    "type": "Priest",
+    "level": 6,
+    "page": 619,
+    "endPage": 620,
+    "proofreadSections": [
+     {
+      "page": 619,
+      "text": "Summon Undead\n(Necromancy, Summoning)"
+     },
+     {
+      "page": 619,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Necromantic, Summoning"
+        ],
+        [
+         "Level:",
+         "6"
+        ],
+        [
+         "Range:",
+         "60 yds."
+        ],
+        [
+         "Components:",
+         "V, S"
+        ],
+        [
+         "Casting Time:",
+         "9"
+        ],
+        [
+         "Duration:",
+         "1 turn/level"
+        ],
+        [
+         "Area of Effect:",
+         "Special"
+        ],
+        [
+         "Saving Throw:",
+         "None"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 619,
+      "text": "This spell summons one or more undead into the general vicinity of the priest. The creatures answer the summons within 1d6+6 rounds. Upon their arrival, lesser undead will usually seek to eliminate the priest at once unless he (or she) is suitably fortified behind protection from evil. More powerful, intelligent undead may attempt to parley with the priest, but they will invariably end the conversation and attack once their initial curiosity has been satisfied. A priest must be prepared to command, cajole, entice, or destroy whatever creature has been called into his service.\n\nWhenever possible, the DM should choose what kind of undead answers the priest’s summoning, based on the caste’s current surroundings, level of ability, and alignment. Alternatively, the DM can roll 1d20 and consult the table."
+     },
+     {
+      "page": 620,
+      "table": {
+       "headers": [
+        "1d20 Roll",
+        "Undead (Number Appearing)"
+       ],
+       "rows": [
+        [
+         "1–8",
+         "Ghouls (4d4)"
+        ],
+        [
+         "9–12",
+         "Ghasts (2d4)"
+        ],
+        [
+         "13–14",
+         "Shadows or Wights (1d4+1)"
+        ],
+        [
+         "15",
+         "Wraiths or Mummy (1d3)"
+        ],
+        [
+         "16",
+         "Spectre, Ghost, or Banshee (1)"
+        ],
+        [
+         "17",
+         "Special (1)"
+        ],
+        [
+         "18–20",
+         "No undead in range (0)"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 620,
+      "text": "Special undead might include sons of Kyuss, apparitions, crypt things, eyes of fear and flame, and any other unusual undead creature the DM may wish to introduce. In truly rare circumstances (for instance, if the spell is cast near a creature’s lair), this spell might attract the attention of a more powerful undead, such as a death knight, vampire, or even a lich. These beings will seldom arrive in a predictable fashion and are most likely to demand some form of nasty retribution or lavish sacrifice to appease.\n\nThe summoned undead remain in the vicinity of the priest for at least one turn per level and can be commanded to assist the priest in his or her endeavors (including, possibly, attacking the caster’s opponents). Unless fortified with resist turning, the undead summoned by this spell can be turned (or commanded) by priests other than the caster. Because it enlists the service of powerful and malicious undead, summon undead is granted only to priests serving evil deities.\n\nNotes: Uncommon for necromancer-priests."
+     }
+    ]
+   },
+   {
+    "key": "priest-6-summon-varrangoin",
+    "name": "Summon Varrangoin",
+    "type": "Priest",
+    "level": 6,
+    "page": 620,
+    "endPage": 620,
+    "proofreadSections": [
+     {
+      "page": 620,
+      "text": "Summon Varrangoin\n(Conjuration/Summoning)"
+     },
+     {
+      "page": 620,
+      "table": {
+       "rows": [
+        [
+         "Sphere:",
+         "Summoning"
+        ],
+        [
+         "Level:",
+         "6"
+        ],
+        [
+         "Range:",
+         "60 yds."
+        ],
+        [
+         "Components:",
+         "V, S, M"
+        ],
+        [
+         "Casting Time:",
+         "Special"
+        ],
+        [
+         "Duration:",
+         "Special"
+        ],
+        [
+         "Area of Effect:",
+         "1 creature"
+        ],
+        [
+         "Saving Throw:",
+         "None"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 620,
+      "text": "This spell allows a priest to summon one abyss bat (varrangoin) as a servant. The priest can specify which type (I–VI) of varrangoin he wishes to summon. The casting time is 1 round per “type level” (a Type II varrangoin can be summoned in 2 rounds, a Type V takes 5 rounds, etc.). However, because of the chaotic nature of the Abyssal planes, there is always some chance that the summoning will bring forth a randomly selected varrangoin type. This chance is 50%, less 2% per level of experience of the priest. If a randomly selected type appears, use the table to determine the type appearing:"
+     },
+     {
+      "page": 620,
+      "table": {
+       "headers": [
+        "d100",
+        "Varrangoin Appearing"
+       ],
+       "rows": [
+        [
+         "01–30",
+         "Type I"
+        ],
+        [
+         "31–50",
+         "Type II"
+        ],
+        [
+         "51–66",
+         "Type III"
+        ],
+        [
+         "67–80",
+         "Type IV"
+        ],
+        [
+         "81–88",
+         "Type V"
+        ],
+        [
+         "89–92",
+         "Type VI"
+        ],
+        [
+         "93–00",
+         "Spell failure: no varrangoin appear"
+        ]
+       ]
+      }
+     },
+     {
+      "page": 620,
+      "text": "Lesser varrangoin summoned will do the priest’s bidding to the best of their abilities, save that they will not behave in any obviously self-destructive manner. Greater varrangoin, however, have to be negotiated with and offered some reward or sacrifice for their services before they will serve the priest.\n\nThis specialized and limited form of gating draws forth an abyssal bat for a limited time only. At each dawn following its summons, the varrangoin is permitted a saving throw vs. spell and, if this is failed, it returns to its home plane. Saving throws must be made in the same manner each dawn following the summons in order for the varrangoin to remain on the Prime Material. Varrangoin do not have true names or individual identities, so it is not necessary for the casting priest to be familiar with the details of the creature being summoned.\n\nThe material component is a small quartz prism crafted with asymmetric facets, contained within a brass sphere. It is consumed during the summons.\n\nNotes: Granted by Iuz the Evil of the GREYHAWK setting."
      }
     ]
    }

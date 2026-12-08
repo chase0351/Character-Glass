@@ -1122,6 +1122,65 @@
               ]
             ]
           }
+        },
+        {
+          "page": 186,
+          "source": {
+            "book": "Dungeon Master's Guide",
+            "edition": "2e",
+            "printing": "1989"
+          },
+          "title": "Table 113: WEAPON INTELLIGENCE AND CAPABILITIES",
+          "table": {
+            "headers": [
+              "D100 Roll",
+              "Intelligence",
+              "Communication",
+              "Capabilities"
+            ],
+            "rows": [
+              [
+                "35-59",
+                "13",
+                "Empathy",
+                "2 primary abilities"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 188,
+          "source": {
+            "book": "Dungeon Master's Guide",
+            "edition": "2e",
+            "printing": "1989"
+          },
+          "title": "Table 119: WEAPON EGO",
+          "table": {
+            "headers": [
+              "Attribute of Weapon",
+              "Ego Points"
+            ],
+            "rows": [
+              [
+                "Each + of weapon*",
+                "1"
+              ],
+              [
+                "Each primary ability**",
+                "1"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 188,
+          "source": {
+            "book": "Dungeon Master's Guide",
+            "edition": "2e",
+            "printing": "1989"
+          },
+          "text": "* Thus, a sword +1 has one ego point, but if it has another (higher) plus, these are also counted. For example, a flame tongue +1 has a maximum plus of 4, so it is +1/+4 for five ego points. In addition, weapons that have no extra pluses but extra powers (holy avenger, sharpness, etc.) add double their + rating for ego.\n** If double ability, double ego points."
         }
       ],
       "incomplete": false,
