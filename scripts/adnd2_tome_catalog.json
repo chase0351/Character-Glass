@@ -1,0 +1,1731 @@
+[
+ {
+  "name": "Aroma of Dreams",
+  "type": "potions",
+  "page": 125,
+  "endPage": 125,
+  "key": "aroma-of-dreams",
+  "start": [
+   125,
+   0,
+   320.89,
+   62.51
+  ],
+  "stop": [
+   125,
+   0,
+   462.98,
+   62.98
+  ]
+ },
+ {
+  "name": "Curdled Death",
+  "type": "potions",
+  "page": 125,
+  "endPage": 125,
+  "key": "curdled-death",
+  "start": [
+   125,
+   0,
+   462.98,
+   62.98
+  ],
+  "stop": [
+   125,
+   0,
+   670.57,
+   63.23
+  ]
+ },
+ {
+  "name": "Murdock's Insect Ward",
+  "type": "potions",
+  "page": 125,
+  "endPage": 125,
+  "key": "murdock-s-insect-ward",
+  "start": [
+   125,
+   0,
+   670.57,
+   63.23
+  ],
+  "stop": [
+   125,
+   1,
+   211.94,
+   294.82
+  ]
+ },
+ {
+  "name": "Starella's Aphrodisiac",
+  "type": "potions",
+  "page": 125,
+  "endPage": 125,
+  "key": "starella-s-aphrodisiac",
+  "start": [
+   125,
+   1,
+   211.94,
+   294.82
+  ],
+  "stop": [
+   125,
+   1,
+   497.99,
+   295.54
+  ]
+ },
+ {
+  "name": "Potion of Elemental Control",
+  "type": "potions",
+  "page": 125,
+  "endPage": 127,
+  "key": "potion-of-elemental-control",
+  "start": [
+   125,
+   1,
+   517.93,
+   295.06
+  ],
+  "stop": [
+   127,
+   0,
+   206.23,
+   58.2
+  ]
+ },
+ {
+  "name": "Oil of Elemental Plane Invulnerability",
+  "type": "potions",
+  "page": 127,
+  "endPage": 127,
+  "key": "oil-of-elemental-plane-invulnerability",
+  "start": [
+   127,
+   0,
+   206.23,
+   58.2
+  ],
+  "stop": [
+   127,
+   0,
+   648.31,
+   59.14
+  ]
+ },
+ {
+  "name": "Oil of Preservation",
+  "type": "potions",
+  "page": 127,
+  "endPage": 127,
+  "key": "oil-of-preservation",
+  "start": [
+   127,
+   0,
+   648.31,
+   59.14
+  ],
+  "stop": [
+   127,
+   1,
+   180.46,
+   291.24
+  ]
+ },
+ {
+  "name": "Powder of the Black Veil",
+  "type": "miscellaneous magic",
+  "page": 127,
+  "endPage": 127,
+  "key": "powder-of-the-black-veil",
+  "start": [
+   127,
+   1,
+   386.95,
+   291.47
+  ],
+  "stop": [
+   127,
+   1,
+   517.75,
+   291.24
+  ]
+ },
+ {
+  "name": "Powder of Coagulation",
+  "type": "miscellaneous magic",
+  "page": 127,
+  "endPage": 127,
+  "key": "powder-of-coagulation",
+  "start": [
+   127,
+   1,
+   517.75,
+   291.24
+  ],
+  "stop": [
+   127,
+   1,
+   605.35,
+   291.24
+  ]
+ },
+ {
+  "name": "Powder of the Hero's Heart",
+  "type": "miscellaneous magic",
+  "page": 127,
+  "endPage": 127,
+  "key": "powder-of-the-hero-s-heart",
+  "start": [
+   127,
+   1,
+   605.35,
+   291.24
+  ],
+  "stop": [
+   127,
+   1,
+   692.71,
+   291.48
+  ]
+ },
+ {
+  "name": "Powder of Magic Detection",
+  "type": "miscellaneous magic",
+  "page": 127,
+  "endPage": 128,
+  "key": "powder-of-magic-detection",
+  "start": [
+   127,
+   1,
+   692.71,
+   291.48
+  ],
+  "stop": [
+   128,
+   0,
+   247.5,
+   78.34
+  ]
+ },
+ {
+  "name": "Ring of Affliction",
+  "type": "rings",
+  "page": 128,
+  "endPage": 128,
+  "key": "ring-of-affliction",
+  "start": [
+   128,
+   0,
+   266.42,
+   77.86
+  ],
+  "stop": [
+   128,
+   0,
+   588.26,
+   78.82
+  ]
+ },
+ {
+  "name": "Ring of Armoring",
+  "type": "rings",
+  "page": 128,
+  "endPage": 128,
+  "key": "ring-of-armoring",
+  "start": [
+   128,
+   0,
+   588.26,
+   78.82
+  ],
+  "stop": [
+   128,
+   1,
+   112.83,
+   311.38
+  ]
+ },
+ {
+  "name": "Ring of Bureaucratic Wizardry",
+  "type": "rings",
+  "page": 128,
+  "endPage": 128,
+  "key": "ring-of-bureaucratic-wizardry",
+  "start": [
+   128,
+   1,
+   112.83,
+   311.38
+  ],
+  "stop": [
+   128,
+   1,
+   331.74,
+   312.1
+  ]
+ },
+ {
+  "name": "Ring of Elemental Metamorphosis",
+  "type": "rings",
+  "page": 128,
+  "endPage": 129,
+  "key": "ring-of-elemental-metamorphosis",
+  "start": [
+   128,
+   1,
+   331.74,
+   312.1
+  ],
+  "stop": [
+   129,
+   0,
+   288.63,
+   58.42
+  ]
+ },
+ {
+  "name": "Ring of Fortitude",
+  "type": "rings",
+  "page": 129,
+  "endPage": 129,
+  "key": "ring-of-fortitude",
+  "start": [
+   129,
+   0,
+   288.63,
+   58.42
+  ],
+  "stop": [
+   129,
+   0,
+   485.43,
+   58.89
+  ]
+ },
+ {
+  "name": "Ring of Randomness",
+  "type": "rings",
+  "page": 129,
+  "endPage": 129,
+  "key": "ring-of-randomness",
+  "start": [
+   129,
+   0,
+   485.43,
+   58.89
+  ],
+  "stop": [
+   129,
+   1,
+   310.47,
+   290.98
+  ]
+ },
+ {
+  "name": "Ring of Resistance",
+  "type": "rings",
+  "page": 129,
+  "endPage": 129,
+  "key": "ring-of-resistance",
+  "start": [
+   129,
+   1,
+   310.47,
+   290.98
+  ],
+  "stop": [
+   130,
+   0,
+   117.26,
+   78.84
+  ]
+ },
+ {
+  "name": "Rod of Distortion",
+  "type": "rods, staves and wands",
+  "page": 130,
+  "endPage": 130,
+  "key": "rod-of-distortion",
+  "start": [
+   130,
+   0,
+   136.5,
+   78.12
+  ],
+  "stop": [
+   130,
+   0,
+   368.06,
+   78.36
+  ]
+ },
+ {
+  "name": "Staff of the Elements",
+  "type": "rods, staves and wands",
+  "page": 130,
+  "endPage": 130,
+  "key": "staff-of-the-elements",
+  "start": [
+   130,
+   0,
+   388.02,
+   78.12
+  ],
+  "stop": [
+   131,
+   0,
+   117.29,
+   55.79
+  ]
+ },
+ {
+  "name": "Wand of Corridors",
+  "type": "rods, staves and wands",
+  "page": 131,
+  "endPage": 131,
+  "key": "wand-of-corridors",
+  "start": [
+   131,
+   0,
+   135.72,
+   54.84
+  ],
+  "stop": [
+   131,
+   0,
+   300.43,
+   55.56
+  ]
+ },
+ {
+  "name": "Wand of Element Transmogrification",
+  "type": "rods, staves and wands",
+  "page": 131,
+  "endPage": 131,
+  "key": "wand-of-element-transmogrification",
+  "start": [
+   131,
+   0,
+   300.43,
+   55.56
+  ],
+  "stop": [
+   131,
+   1,
+   146.58,
+   287.88
+  ]
+ },
+ {
+  "name": "Wand of Misplaced Objects",
+  "type": "rods, staves and wands",
+  "page": 131,
+  "endPage": 131,
+  "key": "wand-of-misplaced-objects",
+  "start": [
+   131,
+   1,
+   146.58,
+   287.88
+  ],
+  "stop": [
+   131,
+   1,
+   628.51,
+   288.6
+  ]
+ },
+ {
+  "name": "Wand of Prime Material Pocket",
+  "type": "rods, staves and wands",
+  "page": 131,
+  "endPage": 132,
+  "key": "wand-of-prime-material-pocket",
+  "start": [
+   131,
+   1,
+   628.51,
+   288.6
+  ],
+  "stop": [
+   132,
+   0,
+   356.37,
+   74.34
+  ]
+ },
+ {
+  "name": "Air Spores",
+  "type": "miscellaneous magic",
+  "page": 132,
+  "endPage": 132,
+  "key": "air-spores",
+  "start": [
+   132,
+   0,
+   375.84,
+   74.1
+  ],
+  "stop": [
+   132,
+   0,
+   594.5,
+   73.86
+  ]
+ },
+ {
+  "name": "Amulet of Extension",
+  "type": "miscellaneous magic",
+  "page": 132,
+  "endPage": 132,
+  "key": "amulet-of-extension",
+  "start": [
+   132,
+   0,
+   594.5,
+   73.86
+  ],
+  "stop": [
+   132,
+   1,
+   201.9,
+   308.34
+  ]
+ },
+ {
+  "name": "Amulet of Far Reaching",
+  "type": "miscellaneous magic",
+  "page": 132,
+  "endPage": 132,
+  "key": "amulet-of-far-reaching",
+  "start": [
+   132,
+   1,
+   201.9,
+   308.34
+  ],
+  "stop": [
+   132,
+   1,
+   354.49,
+   308.34
+  ]
+ },
+ {
+  "name": "Amulet of Leadership",
+  "type": "miscellaneous magic",
+  "page": 132,
+  "endPage": 132,
+  "key": "amulet-of-leadership",
+  "start": [
+   132,
+   1,
+   354.49,
+   308.34
+  ],
+  "stop": [
+   132,
+   1,
+   616.57,
+   308.57
+  ]
+ },
+ {
+  "name": "Amulet of Magic Resistance",
+  "type": "miscellaneous magic",
+  "page": 132,
+  "endPage": 133,
+  "key": "amulet-of-magic-resistance",
+  "start": [
+   132,
+   1,
+   616.57,
+   308.57
+  ],
+  "stop": [
+   133,
+   0,
+   247.76,
+   56.64
+  ]
+ },
+ {
+  "name": "Amulet of Metaspell Influence",
+  "type": "miscellaneous magic",
+  "page": 133,
+  "endPage": 133,
+  "key": "amulet-of-metaspell-influence",
+  "start": [
+   133,
+   0,
+   247.76,
+   56.64
+  ],
+  "stop": [
+   133,
+   0,
+   378.81,
+   56.64
+  ]
+ },
+ {
+  "name": "Amulet of Perpetual Youth",
+  "type": "miscellaneous magic",
+  "page": 133,
+  "endPage": 133,
+  "key": "amulet-of-perpetual-youth",
+  "start": [
+   133,
+   0,
+   378.81,
+   56.64
+  ],
+  "stop": [
+   133,
+   0,
+   488.27,
+   56.64
+  ]
+ },
+ {
+  "name": "Bag of Bones",
+  "type": "miscellaneous magic",
+  "page": 133,
+  "endPage": 133,
+  "key": "bag-of-bones",
+  "start": [
+   133,
+   0,
+   488.27,
+   56.64
+  ],
+  "stop": [
+   133,
+   1,
+   269.59,
+   289.2
+  ]
+ },
+ {
+  "name": "Bell's Palette of Identity",
+  "type": "miscellaneous magic",
+  "page": 133,
+  "endPage": 133,
+  "key": "bell-s-palette-of-identity",
+  "start": [
+   133,
+   1,
+   269.59,
+   289.2
+  ],
+  "stop": [
+   134,
+   0,
+   111.66,
+   78.12
+  ]
+ },
+ {
+  "name": "Bracers of Brandishing",
+  "type": "miscellaneous magic",
+  "page": 134,
+  "endPage": 134,
+  "key": "bracers-of-brandishing",
+  "start": [
+   134,
+   0,
+   111.66,
+   78.12
+  ],
+  "stop": [
+   134,
+   0,
+   319.26,
+   78.6
+  ]
+ },
+ {
+  "name": "Brooch of Number Numbing",
+  "type": "miscellaneous magic",
+  "page": 134,
+  "endPage": 134,
+  "key": "brooch-of-number-numbing",
+  "start": [
+   134,
+   0,
+   319.26,
+   78.6
+  ],
+  "stop": [
+   134,
+   1,
+   111.42,
+   312.36
+  ]
+ },
+ {
+  "name": "Candle of Propitiousness",
+  "type": "miscellaneous magic",
+  "page": 134,
+  "endPage": 134,
+  "key": "candle-of-propitiousness",
+  "start": [
+   134,
+   1,
+   111.42,
+   312.36
+  ],
+  "stop": [
+   134,
+   1,
+   471.9,
+   313.32
+  ]
+ },
+ {
+  "name": "Claw of Magic Stealing",
+  "type": "miscellaneous magic",
+  "page": 134,
+  "endPage": 134,
+  "key": "claw-of-magic-stealing",
+  "start": [
+   134,
+   1,
+   471.9,
+   313.32
+  ],
+  "stop": [
+   135,
+   0,
+   115.04,
+   61.44
+  ]
+ },
+ {
+  "name": "Contracts of Nepthas",
+  "type": "miscellaneous magic",
+  "page": 135,
+  "endPage": 135,
+  "key": "contracts-of-nepthas",
+  "start": [
+   135,
+   0,
+   115.04,
+   61.44
+  ],
+  "stop": [
+   135,
+   0,
+   596.0,
+   62.42
+  ]
+ },
+ {
+  "name": "Crucible of Melting",
+  "type": "miscellaneous magic",
+  "page": 135,
+  "endPage": 135,
+  "key": "crucible-of-melting",
+  "start": [
+   135,
+   0,
+   596.0,
+   62.42
+  ],
+  "stop": [
+   135,
+   1,
+   311.84,
+   294.72
+  ]
+ },
+ {
+  "name": "Crystal Parrot",
+  "type": "miscellaneous magic",
+  "page": 135,
+  "endPage": 136,
+  "key": "crystal-parrot",
+  "start": [
+   135,
+   1,
+   311.84,
+   294.72
+  ],
+  "stop": [
+   136,
+   0,
+   222.08,
+   76.42
+  ]
+ },
+ {
+  "name": "Dimensional Mine",
+  "type": "miscellaneous magic",
+  "page": 136,
+  "endPage": 136,
+  "key": "dimensional-mine",
+  "start": [
+   136,
+   0,
+   222.08,
+   76.42
+  ],
+  "stop": [
+   136,
+   0,
+   374.72,
+   76.42
+  ]
+ },
+ {
+  "name": "Disintegration Chamber",
+  "type": "miscellaneous magic",
+  "page": 136,
+  "endPage": 136,
+  "key": "disintegration-chamber",
+  "start": [
+   136,
+   0,
+   374.72,
+   76.42
+  ],
+  "stop": [
+   136,
+   1,
+   167.61,
+   310.65
+  ]
+ },
+ {
+  "name": "Dust of Mind Dulling",
+  "type": "miscellaneous magic",
+  "page": 136,
+  "endPage": 136,
+  "key": "dust-of-mind-dulling",
+  "start": [
+   136,
+   1,
+   167.61,
+   310.65
+  ],
+  "stop": [
+   136,
+   1,
+   375.19,
+   310.9
+  ]
+ },
+ {
+  "name": "Elemental Compass",
+  "type": "miscellaneous magic",
+  "page": 136,
+  "endPage": 136,
+  "key": "elemental-compass",
+  "start": [
+   136,
+   1,
+   375.19,
+   310.9
+  ],
+  "stop": [
+   137,
+   0,
+   110.19,
+   60.18
+  ]
+ },
+ {
+  "name": "Everbountiful Soup Kettle",
+  "type": "miscellaneous magic",
+  "page": 137,
+  "endPage": 137,
+  "key": "everbountiful-soup-kettle",
+  "start": [
+   137,
+   0,
+   110.19,
+   60.18
+  ],
+  "stop": [
+   137,
+   0,
+   219.41,
+   60.18
+  ]
+ },
+ {
+  "name": "Flatbox",
+  "type": "miscellaneous magic",
+  "page": 137,
+  "endPage": 137,
+  "key": "flatbox",
+  "start": [
+   137,
+   0,
+   219.41,
+   60.18
+  ],
+  "stop": [
+   137,
+   0,
+   569.09,
+   61.14
+  ]
+ },
+ {
+  "name": "Forge of Metal Protection",
+  "type": "miscellaneous magic",
+  "page": 137,
+  "endPage": 137,
+  "key": "forge-of-metal-protection",
+  "start": [
+   137,
+   0,
+   569.09,
+   61.14
+  ],
+  "stop": [
+   137,
+   1,
+   284.91,
+   292.98
+  ]
+ },
+ {
+  "name": "Fur of Warmth",
+  "type": "miscellaneous magic",
+  "page": 137,
+  "endPage": 137,
+  "key": "fur-of-warmth",
+  "start": [
+   137,
+   1,
+   284.91,
+   292.98
+  ],
+  "stop": [
+   137,
+   1,
+   481.73,
+   293.69
+  ]
+ },
+ {
+  "name": "Gem of Retaliation",
+  "type": "miscellaneous magic",
+  "page": 137,
+  "endPage": 138,
+  "key": "gem-of-retaliation",
+  "start": [
+   137,
+   1,
+   481.73,
+   293.69
+  ],
+  "stop": [
+   138,
+   0,
+   211.14,
+   72.26
+  ]
+ },
+ {
+  "name": "Glass of Preserved Words",
+  "type": "miscellaneous magic",
+  "page": 138,
+  "endPage": 138,
+  "key": "glass-of-preserved-words",
+  "start": [
+   138,
+   0,
+   211.14,
+   72.26
+  ],
+  "stop": [
+   138,
+   0,
+   396.44,
+   72.74
+  ]
+ },
+ {
+  "name": "Globe of Purification",
+  "type": "miscellaneous magic",
+  "page": 138,
+  "endPage": 138,
+  "key": "globe-of-purification",
+  "start": [
+   138,
+   0,
+   396.44,
+   72.74
+  ],
+  "stop": [
+   138,
+   0,
+   505.88,
+   72.98
+  ]
+ },
+ {
+  "name": "Globe of Serenity",
+  "type": "miscellaneous magic",
+  "page": 138,
+  "endPage": 138,
+  "key": "globe-of-serenity",
+  "start": [
+   138,
+   0,
+   505.88,
+   72.98
+  ],
+  "stop": [
+   138,
+   1,
+   221.7,
+   306.5
+  ]
+ },
+ {
+  "name": "Horn of Valor",
+  "type": "miscellaneous magic",
+  "page": 138,
+  "endPage": 138,
+  "key": "horn-of-valor",
+  "start": [
+   138,
+   1,
+   221.7,
+   306.5
+  ],
+  "stop": [
+   138,
+   1,
+   604.8,
+   307.22
+  ]
+ },
+ {
+  "name": "Hourglass of Fire and Ice",
+  "type": "miscellaneous magic",
+  "page": 138,
+  "endPage": 139,
+  "key": "hourglass-of-fire-and-ice",
+  "start": [
+   138,
+   1,
+   604.8,
+   307.22
+  ],
+  "stop": [
+   139,
+   0,
+   322.93,
+   59.15
+  ]
+ },
+ {
+  "name": "Jar of Preserving",
+  "type": "miscellaneous magic",
+  "page": 139,
+  "endPage": 139,
+  "key": "jar-of-preserving",
+  "start": [
+   139,
+   0,
+   322.93,
+   59.15
+  ],
+  "stop": [
+   139,
+   0,
+   442.93,
+   60.11
+  ]
+ },
+ {
+  "name": "Law's Banner",
+  "type": "miscellaneous magic",
+  "page": 139,
+  "endPage": 139,
+  "key": "law-s-banner",
+  "start": [
+   139,
+   0,
+   442.93,
+   60.11
+  ],
+  "stop": [
+   139,
+   0,
+   672.37,
+   60.6
+  ]
+ },
+ {
+  "name": "Lens of Speed Reading",
+  "type": "miscellaneous magic",
+  "page": 139,
+  "endPage": 139,
+  "key": "lens-of-speed-reading",
+  "start": [
+   139,
+   0,
+   672.37,
+   60.6
+  ],
+  "stop": [
+   139,
+   1,
+   202.21,
+   292.69
+  ]
+ },
+ {
+  "name": "Liquid Road",
+  "type": "miscellaneous magic",
+  "page": 139,
+  "endPage": 139,
+  "key": "liquid-road",
+  "start": [
+   139,
+   1,
+   202.21,
+   292.69
+  ],
+  "stop": [
+   139,
+   1,
+   322.93,
+   292.7
+  ]
+ },
+ {
+  "name": "Lorloveim's Obsidian Mortar and Pestle",
+  "type": "miscellaneous magic",
+  "page": 139,
+  "endPage": 139,
+  "key": "lorloveim-s-obsidian-mortar-and-pestle",
+  "start": [
+   139,
+   1,
+   322.93,
+   292.7
+  ],
+  "stop": [
+   139,
+   1,
+   486.61,
+   292.92
+  ]
+ },
+ {
+  "name": "Manual of Dogmatic Methods",
+  "type": "miscellaneous magic",
+  "page": 139,
+  "endPage": 140,
+  "key": "manual-of-dogmatic-methods",
+  "start": [
+   139,
+   1,
+   486.61,
+   292.92
+  ],
+  "stop": [
+   140,
+   0,
+   542.36,
+   82.9
+  ]
+ },
+ {
+  "name": "Medallion of Spell Exchange",
+  "type": "miscellaneous magic",
+  "page": 140,
+  "endPage": 140,
+  "key": "medallion-of-spell-exchange",
+  "start": [
+   140,
+   0,
+   542.36,
+   82.9
+  ],
+  "stop": [
+   140,
+   1,
+   116.14,
+   318.35
+  ]
+ },
+ {
+  "name": "Mirror of Retention",
+  "type": "miscellaneous magic",
+  "page": 140,
+  "endPage": 140,
+  "key": "mirror-of-retention",
+  "start": [
+   140,
+   1,
+   116.14,
+   318.35
+  ],
+  "stop": [
+   140,
+   1,
+   400.28,
+   317.86
+  ]
+ },
+ {
+  "name": "Mirror of Simple Order",
+  "type": "miscellaneous magic",
+  "page": 140,
+  "endPage": 141,
+  "key": "mirror-of-simple-order",
+  "start": [
+   140,
+   1,
+   400.28,
+   317.86
+  ],
+  "stop": [
+   141,
+   0,
+   169.5,
+   61.55
+  ]
+ },
+ {
+  "name": "Mist Tent",
+  "type": "miscellaneous magic",
+  "page": 141,
+  "endPage": 141,
+  "key": "mist-tent",
+  "start": [
+   141,
+   0,
+   169.5,
+   61.55
+  ],
+  "stop": [
+   141,
+   1,
+   115.26,
+   293.89
+  ]
+ },
+ {
+  "name": "Mordom's Cauldron of Air",
+  "type": "miscellaneous magic",
+  "page": 141,
+  "endPage": 141,
+  "key": "mordom-s-cauldron-of-air",
+  "start": [
+   141,
+   1,
+   115.26,
+   293.89
+  ],
+  "stop": [
+   141,
+   1,
+   377.58,
+   294.61
+  ]
+ },
+ {
+  "name": "Mouse Cart",
+  "type": "miscellaneous magic",
+  "page": 141,
+  "endPage": 141,
+  "key": "mouse-cart",
+  "start": [
+   141,
+   1,
+   377.58,
+   294.61
+  ],
+  "stop": [
+   141,
+   1,
+   595.75,
+   294.36
+  ]
+ },
+ {
+  "name": "Necklace of Memory Enhancement",
+  "type": "miscellaneous magic",
+  "page": 141,
+  "endPage": 142,
+  "key": "necklace-of-memory-enhancement",
+  "start": [
+   141,
+   1,
+   595.75,
+   294.36
+  ],
+  "stop": [
+   142,
+   0,
+   147.64,
+   73.98
+  ]
+ },
+ {
+  "name": "Nefradina's Identifier",
+  "type": "miscellaneous magic",
+  "page": 142,
+  "endPage": 142,
+  "key": "nefradina-s-identifier",
+  "start": [
+   142,
+   0,
+   147.64,
+   73.98
+  ],
+  "stop": [
+   142,
+   0,
+   556.12,
+   74.22
+  ]
+ },
+ {
+  "name": "Philosopher's Egg",
+  "type": "miscellaneous magic",
+  "page": 142,
+  "endPage": 142,
+  "key": "philosopher-s-egg",
+  "start": [
+   142,
+   0,
+   556.12,
+   74.22
+  ],
+  "stop": [
+   142,
+   1,
+   114.52,
+   307.74
+  ]
+ },
+ {
+  "name": "Pick of Earth Parting",
+  "type": "miscellaneous magic",
+  "page": 142,
+  "endPage": 142,
+  "key": "pick-of-earth-parting",
+  "start": [
+   142,
+   1,
+   114.52,
+   307.74
+  ],
+  "stop": [
+   142,
+   1,
+   234.76,
+   308.22
+  ]
+ },
+ {
+  "name": "Portable Canoe",
+  "type": "miscellaneous magic",
+  "page": 142,
+  "endPage": 142,
+  "key": "portable-canoe",
+  "start": [
+   142,
+   1,
+   234.76,
+   308.22
+  ],
+  "stop": [
+   142,
+   1,
+   354.76,
+   308.21
+  ]
+ },
+ {
+  "name": "Prism of Light Splitting",
+  "type": "miscellaneous magic",
+  "page": 142,
+  "endPage": 142,
+  "key": "prism-of-light-splitting",
+  "start": [
+   142,
+   1,
+   354.76,
+   308.21
+  ],
+  "stop": [
+   142,
+   1,
+   589.24,
+   308.7
+  ]
+ },
+ {
+  "name": "Puchezma's Powder of Edible Objects",
+  "type": "miscellaneous magic",
+  "page": 142,
+  "endPage": 143,
+  "key": "puchezma-s-powder-of-edible-objects",
+  "start": [
+   142,
+   1,
+   589.24,
+   308.7
+  ],
+  "stop": [
+   143,
+   0,
+   265.93,
+   58.6
+  ]
+ },
+ {
+  "name": "Quill of Law",
+  "type": "miscellaneous magic",
+  "page": 143,
+  "endPage": 143,
+  "key": "quill-of-law",
+  "start": [
+   143,
+   0,
+   265.93,
+   58.6
+  ],
+  "stop": [
+   143,
+   0,
+   528.49,
+   59.08
+  ]
+ },
+ {
+  "name": "Reglar's Gloves of Freedom",
+  "type": "miscellaneous magic",
+  "page": 143,
+  "endPage": 143,
+  "key": "reglar-s-gloves-of-freedom",
+  "start": [
+   143,
+   0,
+   528.49,
+   59.08
+  ],
+  "stop": [
+   143,
+   0,
+   681.14,
+   59.3
+  ]
+ },
+ {
+  "name": "Robe of Repetition",
+  "type": "miscellaneous magic",
+  "page": 143,
+  "endPage": 143,
+  "key": "robe-of-repetition",
+  "start": [
+   143,
+   0,
+   681.14,
+   59.3
+  ],
+  "stop": [
+   143,
+   1,
+   576.97,
+   291.87
+  ]
+ },
+ {
+  "name": "Saddle of Flying",
+  "type": "miscellaneous magic",
+  "page": 143,
+  "endPage": 144,
+  "key": "saddle-of-flying",
+  "start": [
+   143,
+   1,
+   576.97,
+   291.87
+  ],
+  "stop": [
+   144,
+   0,
+   149.77,
+   75.24
+  ]
+ },
+ {
+  "name": "Salves of Far Seeing",
+  "type": "miscellaneous magic",
+  "page": 144,
+  "endPage": 144,
+  "key": "salves-of-far-seeing",
+  "start": [
+   144,
+   0,
+   149.77,
+   75.24
+  ],
+  "stop": [
+   144,
+   0,
+   576.47,
+   75.0
+  ]
+ },
+ {
+  "name": "Scarab of Uncertainty",
+  "type": "miscellaneous magic",
+  "page": 144,
+  "endPage": 144,
+  "key": "scarab-of-uncertainty",
+  "start": [
+   144,
+   0,
+   576.47,
+   75.0
+  ],
+  "stop": [
+   144,
+   1,
+   106.3,
+   309.24
+  ]
+ },
+ {
+  "name": "School Cap",
+  "type": "miscellaneous magic",
+  "page": 144,
+  "endPage": 144,
+  "key": "school-cap",
+  "start": [
+   144,
+   1,
+   106.3,
+   309.24
+  ],
+  "stop": [
+   144,
+   1,
+   395.52,
+   309.72
+  ]
+ },
+ {
+  "name": "Skie's Locks and Bolts",
+  "type": "miscellaneous magic",
+  "page": 144,
+  "endPage": 144,
+  "key": "skie-s-locks-and-bolts",
+  "start": [
+   144,
+   1,
+   395.52,
+   309.72
+  ],
+  "stop": [
+   144,
+   1,
+   548.41,
+   309.48
+  ]
+ },
+ {
+  "name": "Talisman of Memorization",
+  "type": "miscellaneous magic",
+  "page": 144,
+  "endPage": 144,
+  "key": "talisman-of-memorization",
+  "start": [
+   144,
+   1,
+   548.41,
+   309.48
+  ],
+  "stop": [
+   145,
+   0,
+   103.95,
+   65.88
+  ]
+ },
+ {
+  "name": "Tapestry of Disease Warding",
+  "type": "miscellaneous magic",
+  "page": 145,
+  "endPage": 145,
+  "key": "tapestry-of-disease-warding",
+  "start": [
+   145,
+   0,
+   103.95,
+   65.88
+  ],
+  "stop": [
+   145,
+   0,
+   311.55,
+   66.6
+  ]
+ },
+ {
+  "name": "Teleportation Chamber",
+  "type": "miscellaneous magic",
+  "page": 145,
+  "endPage": 145,
+  "key": "teleportation-chamber",
+  "start": [
+   145,
+   0,
+   311.55,
+   66.6
+  ],
+  "stop": [
+   145,
+   1,
+   147.64,
+   298.92
+  ]
+ },
+ {
+  "name": "Tenser's Portmanteau of Frugality",
+  "type": "miscellaneous magic",
+  "page": 145,
+  "endPage": 145,
+  "key": "tenser-s-portmanteau-of-frugality",
+  "start": [
+   145,
+   1,
+   147.64,
+   298.92
+  ],
+  "stop": [
+   145,
+   1,
+   507.66,
+   299.65
+  ]
+ },
+ {
+  "name": "Thought Bottle",
+  "type": "miscellaneous magic",
+  "page": 145,
+  "endPage": 146,
+  "key": "thought-bottle",
+  "start": [
+   145,
+   1,
+   507.66,
+   299.65
+  ],
+  "stop": [
+   146,
+   0,
+   496.64,
+   90.18
+  ]
+ },
+ {
+  "name": "Time Bomb",
+  "type": "miscellaneous magic",
+  "page": 146,
+  "endPage": 146,
+  "key": "time-bomb",
+  "start": [
+   146,
+   0,
+   496.64,
+   90.18
+  ],
+  "stop": [
+   146,
+   1,
+   114.6,
+   323.46
+  ]
+ },
+ {
+  "name": "Tome of Mystical Equations",
+  "type": "miscellaneous magic",
+  "page": 146,
+  "endPage": 146,
+  "key": "tome-of-mystical-equations",
+  "start": [
+   146,
+   1,
+   114.6,
+   323.46
+  ],
+  "stop": [
+   146,
+   1,
+   234.84,
+   323.7
+  ]
+ },
+ {
+  "name": "Trimia's Catalogue of Outer Plane Artifacts",
+  "type": "miscellaneous magic",
+  "page": 146,
+  "endPage": 148,
+  "key": "trimia-s-catalogue-of-outer-plane-artifacts",
+  "start": [
+   146,
+   1,
+   234.84,
+   323.7
+  ],
+  "stop": [
+   148,
+   0,
+   284.72,
+   69.7
+  ]
+ },
+ {
+  "name": "Warp Marble",
+  "type": "miscellaneous magic",
+  "page": 148,
+  "endPage": 148,
+  "key": "warp-marble",
+  "start": [
+   148,
+   0,
+   284.72,
+   69.7
+  ],
+  "stop": [
+   148,
+   1,
+   252.98,
+   303.94
+  ]
+ },
+ {
+  "name": "Zwann's Watering Can",
+  "type": "miscellaneous magic",
+  "page": 148,
+  "endPage": 148,
+  "key": "zwann-s-watering-can",
+  "start": [
+   148,
+   1,
+   252.98,
+   303.94
+  ],
+  "stop": [
+   149,
+   0,
+   0,
+   0
+  ]
+ }
+]

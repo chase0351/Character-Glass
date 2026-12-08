@@ -1,0 +1,6232 @@
+{
+ "adnd2-spells-netheril": {
+  "filename": "2nd Edition (AD&D)/Forgotten Realms/Netheril Empire of Magic Boxed Set.pdf",
+  "book": "Netheril: Encyclopedia Arcana",
+  "edition": "2e",
+  "printing": "1996",
+  "offset": 132,
+  "gutter": 268,
+  "items": [
+   {
+    "name": "Karsus's Avatar",
+    "type": "Arcanist",
+    "level": 12,
+    "page": 10,
+    "key": "karsussavatar-10-0-44175",
+    "start": [
+     142,
+     0,
+     441.75,
+     83.68
+    ],
+    "stop": [
+     142,
+     1,
+     192.39,
+     328.24
+    ],
+    "endPage": 10
+   },
+   {
+    "name": "Lefeber's Weave Mythal",
+    "type": "Arcanist",
+    "level": 10,
+    "page": 10,
+    "key": "lefebersweavemythal-10-1-19239",
+    "start": [
+     142,
+     1,
+     192.39,
+     328.24
+    ],
+    "stop": [
+     142,
+     1,
+     626.55,
+     329.92
+    ],
+    "endPage": 10
+   },
+   {
+    "name": "Mavin's Create Volcano",
+    "type": "Arcanist",
+    "level": 10,
+    "page": 10,
+    "key": "mavinscreatevolcano-10-1-62655",
+    "start": [
+     142,
+     1,
+     626.55,
+     329.92
+    ],
+    "stop": [
+     143,
+     0,
+     200.73,
+     47.44
+    ],
+    "endPage": 11
+   },
+   {
+    "name": "Mavin's Earthfast",
+    "type": "Arcanist",
+    "level": 10,
+    "page": 11,
+    "key": "mavinsearthfast-11-0-20073",
+    "start": [
+     143,
+     0,
+     200.73,
+     47.44
+    ],
+    "stop": [
+     143,
+     0,
+     444.09,
+     46.72
+    ],
+    "endPage": 11
+   },
+   {
+    "name": "Mavin's Worldweave",
+    "type": "Arcanist",
+    "level": 11,
+    "page": 11,
+    "key": "mavinsworldweave-11-0-44409",
+    "start": [
+     143,
+     0,
+     444.09,
+     46.72
+    ],
+    "stop": [
+     143,
+     1,
+     32.49,
+     321.04
+    ],
+    "endPage": 11
+   },
+   {
+    "name": "Proctiv's Breach Crystal Sphere",
+    "type": "Arcanist",
+    "level": 11,
+    "page": 11,
+    "key": "proctivsbreachcrystalsphere-11-1-3249",
+    "start": [
+     143,
+     1,
+     32.49,
+     321.04
+    ],
+    "stop": [
+     143,
+     1,
+     289.53,
+     321.04
+    ],
+    "endPage": 11
+   },
+   {
+    "name": "Proctiv's Move Mountain",
+    "type": "Arcanist",
+    "level": 10,
+    "page": 11,
+    "key": "proctivsmovemountain-11-1-28953",
+    "start": [
+     143,
+     1,
+     289.53,
+     321.04
+    ],
+    "stop": [
+     143,
+     1,
+     533.13,
+     324.4
+    ],
+    "endPage": 11
+   },
+   {
+    "name": "Tolodine's Killing Wind",
+    "type": "Arcanist",
+    "level": 10,
+    "page": 11,
+    "key": "tolodineskillingwind-11-1-53313",
+    "start": [
+     143,
+     1,
+     533.13,
+     324.4
+    ],
+    "stop": [
+     144,
+     0,
+     208.02,
+     28.96
+    ],
+    "endPage": 12
+   },
+   {
+    "name": "Valdick's Spheresail",
+    "type": "Arcanist",
+    "level": 10,
+    "page": 12,
+    "key": "valdicksspheresail-12-0-20802",
+    "start": [
+     144,
+     0,
+     208.02,
+     28.96
+    ],
+    "stop": [
+     145,
+     0,
+     31.14,
+     43.84
+    ],
+    "endPage": 12
+   },
+   {
+    "name": "Detect Living",
+    "type": "Priest",
+    "level": 1,
+    "page": 13,
+    "key": "detectliving-13-0-16876",
+    "start": [
+     145,
+     0,
+     168.76,
+     41.44
+    ],
+    "stop": [
+     145,
+     0,
+     540.28,
+     43.12
+    ],
+    "endPage": 13
+   },
+   {
+    "name": "Precipitation",
+    "type": "Priest",
+    "level": 1,
+    "page": 13,
+    "key": "precipitation-13-0-54028",
+    "start": [
+     145,
+     0,
+     540.28,
+     43.12
+    ],
+    "stop": [
+     145,
+     1,
+     190.79,
+     316.72
+    ],
+    "endPage": 13
+   },
+   {
+    "name": "Amaunator's Uncertainty",
+    "type": "Priest",
+    "level": 2,
+    "page": 13,
+    "key": "amaunatorsuncertainty-13-1-21196",
+    "start": [
+     145,
+     1,
+     211.96,
+     318.4
+    ],
+    "stop": [
+     145,
+     1,
+     495.4,
+     316.0
+    ],
+    "endPage": 13
+   },
+   {
+    "name": "Determine Final Rest",
+    "type": "Priest",
+    "level": 2,
+    "page": 13,
+    "key": "determinefinalrest-13-1-49540",
+    "start": [
+     145,
+     1,
+     495.4,
+     316.0
+    ],
+    "stop": [
+     146,
+     0,
+     32.93,
+     29.44
+    ],
+    "endPage": 13
+   },
+   {
+    "name": "Favor of the Goddess",
+    "type": "Priest",
+    "level": 2,
+    "page": 14,
+    "key": "favorofthegoddess-14-0-3293",
+    "start": [
+     146,
+     0,
+     32.93,
+     29.44
+    ],
+    "stop": [
+     146,
+     0,
+     303.89,
+     32.8
+    ],
+    "endPage": 14
+   },
+   {
+    "name": "H a n d f a n g",
+    "type": "Priest",
+    "level": 2,
+    "page": 14,
+    "key": "handfang-14-0-30389",
+    "start": [
+     146,
+     0,
+     303.89,
+     32.8
+    ],
+    "stop": [
+     146,
+     1,
+     31.73,
+     304.0
+    ],
+    "endPage": 14
+   },
+   {
+    "name": "Tyche's Touch",
+    "type": "Priest",
+    "level": 2,
+    "page": 14,
+    "key": "tychestouch-14-1-3173",
+    "start": [
+     146,
+     1,
+     31.73,
+     304.0
+    ],
+    "stop": [
+     146,
+     1,
+     535.73,
+     305.2
+    ],
+    "endPage": 14
+   },
+   {
+    "name": "Wind Lash",
+    "type": "Priest",
+    "level": 2,
+    "page": 14,
+    "key": "windlash-14-1-53573",
+    "start": [
+     146,
+     1,
+     535.73,
+     305.2
+    ],
+    "stop": [
+     147,
+     0,
+     204.13,
+     50.56
+    ],
+    "endPage": 15
+   },
+   {
+    "name": "Armor of Darkness",
+    "type": "Priest",
+    "level": 3,
+    "page": 15,
+    "key": "armorofdarkness-15-0-22410",
+    "start": [
+     147,
+     0,
+     224.1,
+     48.88
+    ],
+    "stop": [
+     147,
+     0,
+     568.5,
+     51.28
+    ],
+    "endPage": 15
+   },
+   {
+    "name": "Cloudburst",
+    "type": "Priest",
+    "level": 3,
+    "page": 15,
+    "key": "cloudburst-15-0-56850",
+    "start": [
+     147,
+     0,
+     568.5,
+     51.28
+    ],
+    "stop": [
+     147,
+     1,
+     205.38,
+     326.32
+    ],
+    "endPage": 15
+   },
+   {
+    "name": "Moon Blade",
+    "type": "Priest",
+    "level": 3,
+    "page": 15,
+    "key": "moonblade-15-1-20538",
+    "start": [
+     147,
+     1,
+     205.38,
+     326.32
+    ],
+    "stop": [
+     147,
+     1,
+     556.5,
+     326.32
+    ],
+    "endPage": 15
+   },
+   {
+    "name": "Phantom Plow",
+    "type": "Priest",
+    "level": 3,
+    "page": 15,
+    "key": "phantomplow-15-1-55650",
+    "start": [
+     147,
+     1,
+     556.5,
+     326.32
+    ],
+    "stop": [
+     148,
+     0,
+     215.17,
+     31.12
+    ],
+    "endPage": 16
+   },
+   {
+    "name": "Speed Rot",
+    "type": "Priest",
+    "level": 3,
+    "page": 16,
+    "key": "speedrot-16-0-21517",
+    "start": [
+     148,
+     0,
+     215.17,
+     31.12
+    ],
+    "stop": [
+     148,
+     0,
+     466.93,
+     31.12
+    ],
+    "endPage": 16
+   },
+   {
+    "name": "Starflight*",
+    "type": "Priest",
+    "level": 3,
+    "page": 16,
+    "key": "starflight-16-0-46693",
+    "start": [
+     148,
+     0,
+     466.93,
+     31.12
+    ],
+    "stop": [
+     148,
+     1,
+     92.53,
+     304.0
+    ],
+    "endPage": 16
+   },
+   {
+    "name": "Storm Shield",
+    "type": "Priest",
+    "level": 3,
+    "page": 16,
+    "key": "stormshield-16-1-9253",
+    "start": [
+     148,
+     1,
+     92.53,
+     304.0
+    ],
+    "stop": [
+     148,
+     1,
+     479.89,
+     304.72
+    ],
+    "endPage": 16
+   },
+   {
+    "name": "Whip of Shar",
+    "type": "Priest",
+    "level": 3,
+    "page": 16,
+    "key": "whipofshar-16-1-47989",
+    "start": [
+     148,
+     1,
+     479.89,
+     304.72
+    ],
+    "stop": [
+     149,
+     1,
+     178.6,
+     325.84
+    ],
+    "endPage": 17
+   },
+   {
+    "name": "Advanced Sunshine",
+    "type": "Priest",
+    "level": 4,
+    "page": 17,
+    "key": "advancedsunshine-17-1-19977",
+    "start": [
+     149,
+     1,
+     199.77,
+     324.64
+    ],
+    "stop": [
+     149,
+     1,
+     597.21,
+     324.4
+    ],
+    "endPage": 17
+   },
+   {
+    "name": "Blood Mantle",
+    "type": "Priest",
+    "level": 4,
+    "page": 17,
+    "key": "bloodmantle-17-1-59721",
+    "start": [
+     149,
+     1,
+     597.21,
+     324.4
+    ],
+    "stop": [
+     150,
+     0,
+     323.61,
+     38.32
+    ],
+    "endPage": 18
+   },
+   {
+    "name": "Blood Rage",
+    "type": "Priest",
+    "level": 4,
+    "page": 18,
+    "key": "bloodrage-18-0-32361",
+    "start": [
+     150,
+     0,
+     323.61,
+     38.32
+    ],
+    "stop": [
+     150,
+     1,
+     420.57,
+     311.2
+    ],
+    "endPage": 18
+   },
+   {
+    "name": "Creature of Darkness",
+    "type": "Priest",
+    "level": 4,
+    "page": 18,
+    "key": "creatureofdarkness-18-1-42057",
+    "start": [
+     150,
+     1,
+     420.57,
+     311.2
+    ],
+    "stop": [
+     151,
+     0,
+     182.41,
+     41.44
+    ],
+    "endPage": 19
+   },
+   {
+    "name": "Darkbolt",
+    "type": "Priest",
+    "level": 4,
+    "page": 19,
+    "key": "darkbolt-19-0-18241",
+    "start": [
+     151,
+     0,
+     182.41,
+     41.44
+    ],
+    "stop": [
+     151,
+     0,
+     435.61,
+     41.2
+    ],
+    "endPage": 19
+   },
+   {
+    "name": "Feat",
+    "type": "Priest",
+    "level": 4,
+    "page": 19,
+    "key": "feat-19-0-43561",
+    "start": [
+     151,
+     0,
+     435.61,
+     41.2
+    ],
+    "stop": [
+     151,
+     1,
+     33.13,
+     314.8
+    ],
+    "endPage": 19
+   },
+   {
+    "name": "Magefire*",
+    "type": "Priest",
+    "level": 4,
+    "page": 19,
+    "key": "magefire-19-1-3313",
+    "start": [
+     151,
+     1,
+     33.13,
+     314.8
+    ],
+    "stop": [
+     151,
+     1,
+     346.33,
+     314.8
+    ],
+    "endPage": 19
+   },
+   {
+    "name": "Mind Probe",
+    "type": "Priest",
+    "level": 4,
+    "page": 19,
+    "key": "mindprobe-19-1-34633",
+    "start": [
+     151,
+     1,
+     346.33,
+     314.8
+    ],
+    "stop": [
+     152,
+     0,
+     576.13,
+     38.32
+    ],
+    "endPage": 20
+   },
+   {
+    "name": "Misfire",
+    "type": "Priest",
+    "level": 4,
+    "page": 20,
+    "key": "misfire-20-0-57613",
+    "start": [
+     152,
+     0,
+     576.13,
+     38.32
+    ],
+    "stop": [
+     152,
+     1,
+     489.01,
+     309.28
+    ],
+    "endPage": 20
+   },
+   {
+    "name": "Mystrylan Anyspell",
+    "type": "Priest",
+    "level": 4,
+    "page": 20,
+    "key": "mystrylananyspell-20-1-48901",
+    "start": [
+     152,
+     1,
+     489.01,
+     309.28
+    ],
+    "stop": [
+     153,
+     0,
+     165.89,
+     39.04
+    ],
+    "endPage": 21
+   },
+   {
+    "name": "Plant Lance",
+    "type": "Priest",
+    "level": 4,
+    "page": 21,
+    "key": "plantlance-21-0-16589",
+    "start": [
+     153,
+     0,
+     165.89,
+     39.04
+    ],
+    "stop": [
+     153,
+     0,
+     554.21,
+     37.84
+    ],
+    "endPage": 21
+   },
+   {
+    "name": "Wall of Moonlight",
+    "type": "Priest",
+    "level": 4,
+    "page": 21,
+    "key": "wallofmoonlight-21-0-55421",
+    "start": [
+     153,
+     0,
+     554.21,
+     37.84
+    ],
+    "stop": [
+     153,
+     1,
+     351.41,
+     311.92
+    ],
+    "endPage": 21
+   },
+   {
+    "name": "Whirlwind of Steel",
+    "type": "Priest",
+    "level": 4,
+    "page": 21,
+    "key": "whirlwindofsteel-21-1-35141",
+    "start": [
+     153,
+     1,
+     351.41,
+     311.92
+    ],
+    "stop": [
+     154,
+     0,
+     75.32,
+     31.12
+    ],
+    "endPage": 22
+   },
+   {
+    "name": "Illumination",
+    "type": "Priest",
+    "level": 5,
+    "page": 22,
+    "key": "illumination-22-0-9457",
+    "start": [
+     154,
+     0,
+     94.57,
+     30.64
+    ],
+    "stop": [
+     154,
+     0,
+     570.01,
+     29.92
+    ],
+    "endPage": 22
+   },
+   {
+    "name": "Misfortune",
+    "type": "Priest",
+    "level": 5,
+    "page": 22,
+    "key": "misfortune-22-0-57001",
+    "start": [
+     154,
+     0,
+     570.01,
+     29.92
+    ],
+    "stop": [
+     154,
+     1,
+     107.77,
+     303.76
+    ],
+    "endPage": 22
+   },
+   {
+    "name": "Moon Path",
+    "type": "Priest",
+    "level": 5,
+    "page": 22,
+    "key": "moonpath-22-1-10777",
+    "start": [
+     154,
+     1,
+     107.77,
+     303.76
+    ],
+    "stop": [
+     154,
+     1,
+     605.05,
+     304.48
+    ],
+    "endPage": 22
+   },
+   {
+    "name": "Moonweb",
+    "type": "Priest",
+    "level": 5,
+    "page": 22,
+    "key": "moonweb-22-1-60505",
+    "start": [
+     154,
+     1,
+     605.05,
+     304.48
+    ],
+    "stop": [
+     155,
+     0,
+     364.37,
+     40.72
+    ],
+    "endPage": 23
+   },
+   {
+    "name": "Rising Rot",
+    "type": "Priest",
+    "level": 5,
+    "page": 23,
+    "key": "risingrot-23-0-36437",
+    "start": [
+     155,
+     0,
+     364.37,
+     40.72
+    ],
+    "stop": [
+     155,
+     1,
+     26.69,
+     316.72
+    ],
+    "endPage": 23
+   },
+   {
+    "name": "Seed of Moander",
+    "type": "Priest",
+    "level": 5,
+    "page": 23,
+    "key": "seedofmoander-23-1-2669",
+    "start": [
+     155,
+     1,
+     26.69,
+     316.72
+    ],
+    "stop": [
+     156,
+     0,
+     313.98,
+     28.48
+    ],
+    "endPage": 24
+   },
+   {
+    "name": "Seek Eternal Rest",
+    "type": "Priest",
+    "level": 5,
+    "page": 24,
+    "key": "seeketernalrest-24-0-31398",
+    "start": [
+     156,
+     0,
+     313.98,
+     28.48
+    ],
+    "stop": [
+     156,
+     0,
+     617.05,
+     28.0
+    ],
+    "endPage": 24
+   },
+   {
+    "name": "Spirit Trap of the Darkbringer",
+    "type": "Priest",
+    "level": 5,
+    "page": 24,
+    "key": "spirittrapofthedarkbringer-24-0-61705",
+    "start": [
+     156,
+     0,
+     617.05,
+     28.0
+    ],
+    "stop": [
+     157,
+     0,
+     332.65,
+     40.96
+    ],
+    "endPage": 25
+   },
+   {
+    "name": "Storm Cone",
+    "type": "Priest",
+    "level": 5,
+    "page": 25,
+    "key": "stormcone-25-0-33265",
+    "start": [
+     157,
+     0,
+     332.65,
+     40.96
+    ],
+    "stop": [
+     157,
+     1,
+     32.36,
+     317.68
+    ],
+    "endPage": 25
+   },
+   {
+    "name": "Conjure Water Elemental",
+    "type": "Priest",
+    "level": 6,
+    "page": 25,
+    "key": "conjurewaterelemental-25-1-5401",
+    "start": [
+     157,
+     1,
+     54.01,
+     315.52
+    ],
+    "stop": [
+     157,
+     1,
+     357.85,
+     316.96
+    ],
+    "endPage": 25
+   },
+   {
+    "name": "Luckbolt",
+    "type": "Priest",
+    "level": 6,
+    "page": 25,
+    "key": "luckbolt-25-1-35785",
+    "start": [
+     157,
+     1,
+     357.85,
+     316.96
+    ],
+    "stop": [
+     158,
+     0,
+     132.17,
+     34.24
+    ],
+    "endPage": 26
+   },
+   {
+    "name": "Roots of the Assassin",
+    "type": "Priest",
+    "level": 6,
+    "page": 26,
+    "key": "rootsoftheassassin-26-0-13217",
+    "start": [
+     158,
+     0,
+     132.17,
+     34.24
+    ],
+    "stop": [
+     159,
+     0,
+     128.45,
+     47.2
+    ],
+    "endPage": 27
+   },
+   {
+    "name": "Sun Scepter",
+    "type": "Priest",
+    "level": 6,
+    "page": 27,
+    "key": "sunscepter-27-0-12845",
+    "start": [
+     159,
+     0,
+     128.45,
+     47.2
+    ],
+    "stop": [
+     159,
+     0,
+     590.93,
+     46.24
+    ],
+    "endPage": 27
+   },
+   {
+    "name": "Tentacle of Withering",
+    "type": "Priest",
+    "level": 6,
+    "page": 27,
+    "key": "tentacleofwithering-27-0-59093",
+    "start": [
+     159,
+     0,
+     590.93,
+     46.24
+    ],
+    "stop": [
+     159,
+     1,
+     391.01,
+     322.24
+    ],
+    "endPage": 27
+   },
+   {
+    "name": "Conjure Air Elemental",
+    "type": "Priest",
+    "level": 7,
+    "page": 27,
+    "key": "conjureairelemental-27-1-39101",
+    "start": [
+     159,
+     1,
+     391.01,
+     322.24
+    ],
+    "stop": [
+     159,
+     1,
+     613.01,
+     322.72
+    ],
+    "endPage": 27
+   },
+   {
+    "name": "Gate of Doom",
+    "type": "Priest",
+    "level": 7,
+    "page": 27,
+    "key": "gateofdoom-27-1-61301",
+    "start": [
+     159,
+     1,
+     613.01,
+     322.72
+    ],
+    "stop": [
+     160,
+     1,
+     30.4,
+     306.64
+    ],
+    "endPage": 28
+   },
+   {
+    "name": "Spell Ward",
+    "type": "Priest",
+    "level": 7,
+    "page": 28,
+    "key": "spellward-28-1-3040",
+    "start": [
+     160,
+     1,
+     30.4,
+     306.64
+    ],
+    "stop": [
+     161,
+     0,
+     0,
+     0
+    ],
+    "endPage": 28
+   }
+  ]
+ },
+ "adnd2-spells-seven-sisters": {
+  "filename": "2nd Edition (AD&D)/Forgotten Realms/FOR6 - The Seven Sisters.pdf",
+  "book": "The Seven Sisters",
+  "edition": "2e",
+  "printing": "1995",
+  "offset": 1,
+  "gutter": 275,
+  "items": [
+   {
+    "name": "Blacksteel",
+    "type": "Wizard",
+    "level": 1,
+    "page": 63,
+    "key": "blacksteel-63-0-13940",
+    "start": [
+     64,
+     0,
+     139.4,
+     59.52
+    ],
+    "stop": [
+     64,
+     0,
+     518.84,
+     59.52
+    ],
+    "endPage": 63
+   },
+   {
+    "name": "Blackthorns",
+    "type": "Wizard",
+    "level": 1,
+    "page": 63,
+    "key": "blackthorns-63-0-51884",
+    "start": [
+     64,
+     0,
+     518.84,
+     59.52
+    ],
+    "stop": [
+     64,
+     1,
+     340.52,
+     306.0
+    ],
+    "endPage": 63
+   },
+   {
+    "name": "Fire Quill",
+    "type": "Wizard",
+    "level": 1,
+    "page": 63,
+    "key": "firequill-63-1-34052",
+    "start": [
+     64,
+     1,
+     340.52,
+     306.0
+    ],
+    "stop": [
+     65,
+     0,
+     168.2,
+     59.52
+    ],
+    "endPage": 64
+   },
+   {
+    "name": "Flamespin",
+    "type": "Wizard",
+    "level": 1,
+    "page": 64,
+    "key": "flamespin-64-0-16820",
+    "start": [
+     65,
+     0,
+     168.2,
+     59.52
+    ],
+    "stop": [
+     65,
+     0,
+     628.28,
+     59.76
+    ],
+    "endPage": 64
+   },
+   {
+    "name": "Gauntlet",
+    "type": "Wizard",
+    "level": 1,
+    "page": 64,
+    "key": "gauntlet-64-0-62828",
+    "start": [
+     65,
+     0,
+     628.28,
+     59.76
+    ],
+    "stop": [
+     65,
+     1,
+     524.6,
+     306.24
+    ],
+    "endPage": 64
+   },
+   {
+    "name": "Ghostharp",
+    "type": "Wizard",
+    "level": 1,
+    "page": 64,
+    "key": "ghostharp-64-1-52460",
+    "start": [
+     65,
+     1,
+     524.6,
+     306.24
+    ],
+    "stop": [
+     66,
+     0,
+     318.44,
+     57.84
+    ],
+    "endPage": 65
+   },
+   {
+    "name": "Laeral\u2019s Dancing Whip",
+    "type": "Wizard",
+    "level": 1,
+    "page": 65,
+    "key": "laeralsdancingwhip-65-0-31844",
+    "start": [
+     66,
+     0,
+     318.44,
+     57.84
+    ],
+    "stop": [
+     66,
+     1,
+     238.76,
+     304.56
+    ],
+    "endPage": 65
+   },
+   {
+    "name": "Moonglow",
+    "type": "Wizard",
+    "level": 1,
+    "page": 65,
+    "key": "moonglow-65-1-23876",
+    "start": [
+     66,
+     1,
+     238.76,
+     304.56
+    ],
+    "stop": [
+     66,
+     1,
+     526.28,
+     303.84
+    ],
+    "endPage": 65
+   },
+   {
+    "name": "Storm\u2019s Frozen Moment",
+    "type": "Wizard",
+    "level": 1,
+    "page": 65,
+    "key": "stormsfrozenmoment-65-1-52628",
+    "start": [
+     66,
+     1,
+     526.28,
+     303.84
+    ],
+    "stop": [
+     67,
+     0,
+     365.0,
+     59.76
+    ],
+    "endPage": 66
+   },
+   {
+    "name": "Turtle Soup",
+    "type": "Wizard",
+    "level": 1,
+    "page": 66,
+    "key": "turtlesoup-66-0-36500",
+    "start": [
+     67,
+     0,
+     365.0,
+     59.76
+    ],
+    "stop": [
+     67,
+     1,
+     249.8,
+     306.72
+    ],
+    "endPage": 66
+   },
+   {
+    "name": "Wardaway",
+    "type": "Wizard",
+    "level": 1,
+    "page": 66,
+    "key": "wardaway-66-1-24980",
+    "start": [
+     67,
+     1,
+     249.8,
+     306.72
+    ],
+    "stop": [
+     67,
+     1,
+     612.54,
+     306.72
+    ],
+    "endPage": 66
+   },
+   {
+    "name": "Alustriel\u2019s Banner",
+    "type": "Wizard",
+    "level": 2,
+    "page": 66,
+    "key": "alustrielsbanner-66-1-62900",
+    "start": [
+     67,
+     1,
+     629.0,
+     306.72
+    ],
+    "stop": [
+     68,
+     1,
+     527.24,
+     306.24
+    ],
+    "endPage": 67
+   },
+   {
+    "name": "Alustriel\u2019s Fang",
+    "type": "Wizard",
+    "level": 2,
+    "page": 67,
+    "key": "alustrielsfang-67-1-52724",
+    "start": [
+     68,
+     1,
+     527.24,
+     306.24
+    ],
+    "stop": [
+     69,
+     0,
+     365.24,
+     58.32
+    ],
+    "endPage": 68
+   },
+   {
+    "name": "Bendal\u2019s Swoop",
+    "type": "Wizard",
+    "level": 2,
+    "page": 68,
+    "key": "bendalsswoop-68-0-36524",
+    "start": [
+     69,
+     0,
+     365.24,
+     58.32
+    ],
+    "stop": [
+     69,
+     1,
+     353.72,
+     304.8
+    ],
+    "endPage": 68
+   },
+   {
+    "name": "Bladeleap",
+    "type": "Wizard",
+    "level": 2,
+    "page": 68,
+    "key": "bladeleap-68-1-35372",
+    "start": [
+     69,
+     1,
+     353.72,
+     304.8
+    ],
+    "stop": [
+     69,
+     1,
+     629.48,
+     304.8
+    ],
+    "endPage": 68
+   },
+   {
+    "name": "Breath of Bewilderment",
+    "type": "Wizard",
+    "level": 2,
+    "page": 68,
+    "key": "breathofbewilderment-68-1-62948",
+    "start": [
+     69,
+     1,
+     629.48,
+     304.8
+    ],
+    "stop": [
+     70,
+     0,
+     262.76,
+     61.44
+    ],
+    "endPage": 69
+   },
+   {
+    "name": "Circle of Flame",
+    "type": "Wizard",
+    "level": 2,
+    "page": 69,
+    "key": "circleofflame-69-0-26276",
+    "start": [
+     70,
+     0,
+     262.76,
+     61.44
+    ],
+    "stop": [
+     70,
+     0,
+     573.32,
+     61.92
+    ],
+    "endPage": 69
+   },
+   {
+    "name": "Ghost Blade",
+    "type": "Wizard",
+    "level": 2,
+    "page": 69,
+    "key": "ghostblade-69-0-57332",
+    "start": [
+     70,
+     0,
+     573.32,
+     61.92
+    ],
+    "stop": [
+     70,
+     1,
+     331.4,
+     308.16
+    ],
+    "endPage": 69
+   },
+   {
+    "name": "Laeral\u2019s Cutting Hand",
+    "type": "Wizard",
+    "level": 2,
+    "page": 69,
+    "key": "laeralscuttinghand-69-1-33140",
+    "start": [
+     70,
+     1,
+     331.4,
+     308.16
+    ],
+    "stop": [
+     70,
+     1,
+     618.68,
+     308.64
+    ],
+    "endPage": 69
+   },
+   {
+    "name": "Magic Missile Reflection",
+    "type": "Wizard",
+    "level": 2,
+    "page": 69,
+    "key": "magicmissilereflection-69-1-61868",
+    "start": [
+     70,
+     1,
+     618.68,
+     308.64
+    ],
+    "stop": [
+     71,
+     0,
+     410.88,
+     58.32
+    ],
+    "endPage": 70
+   },
+   {
+    "name": "Threestones",
+    "type": "Wizard",
+    "level": 2,
+    "page": 70,
+    "key": "threestones-70-0-41088",
+    "start": [
+     71,
+     0,
+     410.88,
+     58.32
+    ],
+    "stop": [
+     71,
+     1,
+     123.84,
+     305.04
+    ],
+    "endPage": 70
+   },
+   {
+    "name": "Wings",
+    "type": "Wizard",
+    "level": 2,
+    "page": 70,
+    "key": "wings-70-1-12384",
+    "start": [
+     71,
+     1,
+     123.84,
+     305.04
+    ],
+    "stop": [
+     72,
+     0,
+     445.64,
+     59.04
+    ],
+    "endPage": 71
+   },
+   {
+    "name": "Words of Fire",
+    "type": "Wizard",
+    "level": 2,
+    "page": 71,
+    "key": "wordsoffire-71-0-44564",
+    "start": [
+     72,
+     0,
+     445.64,
+     59.04
+    ],
+    "stop": [
+     72,
+     1,
+     290.7,
+     306.24
+    ],
+    "endPage": 71
+   },
+   {
+    "name": "Acid Lash",
+    "type": "Wizard",
+    "level": 3,
+    "page": 71,
+    "key": "acidlash-71-1-30740",
+    "start": [
+     72,
+     1,
+     307.4,
+     305.76
+    ],
+    "stop": [
+     73,
+     0,
+     552.2,
+     58.8
+    ],
+    "endPage": 72
+   },
+   {
+    "name": "Cloak of Adeamozs",
+    "type": "Wizard",
+    "level": 3,
+    "page": 72,
+    "key": "cloakofadeamozs-72-0-55220",
+    "start": [
+     73,
+     0,
+     552.2,
+     58.8
+    ],
+    "stop": [
+     73,
+     1,
+     575.72,
+     305.52
+    ],
+    "endPage": 72
+   },
+   {
+    "name": "Elminster\u2019s Multiple Mouths",
+    "type": "Wizard",
+    "level": 3,
+    "page": 72,
+    "key": "elminstersmultiplemouths-72-1-57572",
+    "start": [
+     73,
+     1,
+     575.72,
+     305.52
+    ],
+    "stop": [
+     74,
+     0,
+     639.32,
+     61.2
+    ],
+    "endPage": 73
+   },
+   {
+    "name": "Jalartan\u2019s Miraculum",
+    "type": "Wizard",
+    "level": 3,
+    "page": 73,
+    "key": "jalartansmiraculum-73-0-63932",
+    "start": [
+     74,
+     0,
+     639.32,
+     61.2
+    ],
+    "stop": [
+     74,
+     1,
+     328.76,
+     308.16
+    ],
+    "endPage": 73
+   },
+   {
+    "name": "Laeral\u2019s Dancing Dweomer",
+    "type": "Wizard",
+    "level": 3,
+    "page": 73,
+    "key": "laeralsdancingdweomer-73-1-32876",
+    "start": [
+     74,
+     1,
+     328.76,
+     308.16
+    ],
+    "stop": [
+     75,
+     0,
+     178.76,
+     59.76
+    ],
+    "endPage": 74
+   },
+   {
+    "name": "Laeral\u2019s Raging Griffon",
+    "type": "Wizard",
+    "level": 3,
+    "page": 74,
+    "key": "laeralsraginggriffon-74-0-17876",
+    "start": [
+     75,
+     0,
+     178.76,
+     59.76
+    ],
+    "stop": [
+     75,
+     0,
+     616.04,
+     59.28
+    ],
+    "endPage": 74
+   },
+   {
+    "name": "Lightning Reflection",
+    "type": "Wizard",
+    "level": 3,
+    "page": 74,
+    "key": "lightningreflection-74-0-61604",
+    "start": [
+     75,
+     0,
+     616.04,
+     59.28
+    ],
+    "stop": [
+     75,
+     1,
+     259.64,
+     306.0
+    ],
+    "endPage": 74
+   },
+   {
+    "name": "Manyjaws",
+    "type": "Wizard",
+    "level": 3,
+    "page": 74,
+    "key": "manyjaws-74-1-25964",
+    "start": [
+     75,
+     1,
+     259.64,
+     306.0
+    ],
+    "stop": [
+     75,
+     1,
+     639.08,
+     305.76
+    ],
+    "endPage": 74
+   },
+   {
+    "name": "Steeldance",
+    "type": "Wizard",
+    "level": 3,
+    "page": 74,
+    "key": "steeldance-74-1-63908",
+    "start": [
+     75,
+     1,
+     639.08,
+     305.76
+    ],
+    "stop": [
+     76,
+     0,
+     421.88,
+     59.04
+    ],
+    "endPage": 75
+   },
+   {
+    "name": "Storm\u2019s Swordfire",
+    "type": "Wizard",
+    "level": 3,
+    "page": 75,
+    "key": "stormsswordfire-75-0-42188",
+    "start": [
+     76,
+     0,
+     421.88,
+     59.04
+    ],
+    "stop": [
+     76,
+     1,
+     238.28,
+     305.76
+    ],
+    "endPage": 75
+   },
+   {
+    "name": "Sylun\u00e9\u2019s Viper",
+    "type": "Wizard",
+    "level": 3,
+    "page": 75,
+    "key": "sylunesviper-75-1-23828",
+    "start": [
+     76,
+     1,
+     238.28,
+     305.76
+    ],
+    "stop": [
+     77,
+     0,
+     157.88,
+     72.48
+    ],
+    "endPage": 76
+   },
+   {
+    "name": "Wylunde's Ward",
+    "type": "Wizard",
+    "level": 3,
+    "page": 76,
+    "key": "wylundesward-76-0-15788",
+    "start": [
+     77,
+     0,
+     157.88,
+     72.48
+    ],
+    "stop": [
+     77,
+     0,
+     519.18,
+     73.2
+    ],
+    "endPage": 76
+   },
+   {
+    "name": "Alustriel\u2019s Mantle",
+    "type": "Wizard",
+    "level": 4,
+    "page": 76,
+    "key": "alustrielsmantle-76-0-53756",
+    "start": [
+     77,
+     0,
+     537.56,
+     72.96
+    ],
+    "stop": [
+     77,
+     1,
+     387.8,
+     315.84
+    ],
+    "endPage": 76
+   },
+   {
+    "name": "Blood Lightning",
+    "type": "Wizard",
+    "level": 4,
+    "page": 76,
+    "key": "bloodlightning-76-1-38780",
+    "start": [
+     77,
+     1,
+     387.8,
+     315.84
+    ],
+    "stop": [
+     78,
+     0,
+     457.88,
+     59.04
+    ],
+    "endPage": 77
+   },
+   {
+    "name": "Galather\u2019s Gnostic Chain",
+    "type": "Wizard",
+    "level": 4,
+    "page": 77,
+    "key": "galathersgnosticchain-77-0-45788",
+    "start": [
+     78,
+     0,
+     457.88,
+     59.04
+    ],
+    "stop": [
+     79,
+     0,
+     192.44,
+     60.96
+    ],
+    "endPage": 78
+   },
+   {
+    "name": "Galkyn\u2019s Bolt",
+    "type": "Wizard",
+    "level": 4,
+    "page": 78,
+    "key": "galkynsbolt-78-0-19244",
+    "start": [
+     79,
+     0,
+     192.44,
+     60.96
+    ],
+    "stop": [
+     79,
+     0,
+     456.92,
+     60.96
+    ],
+    "endPage": 78
+   },
+   {
+    "name": "Iron Maiden",
+    "type": "Wizard",
+    "level": 4,
+    "page": 78,
+    "key": "ironmaiden-78-0-45692",
+    "start": [
+     79,
+     0,
+     456.92,
+     60.96
+    ],
+    "stop": [
+     79,
+     1,
+     434.12,
+     307.44
+    ],
+    "endPage": 78
+   },
+   {
+    "name": "Laeral\u2019s Aqueous Column",
+    "type": "Wizard",
+    "level": 4,
+    "page": 78,
+    "key": "laeralsaqueouscolumn-78-1-43412",
+    "start": [
+     79,
+     1,
+     434.12,
+     307.44
+    ],
+    "stop": [
+     80,
+     0,
+     389.72,
+     59.28
+    ],
+    "endPage": 79
+   },
+   {
+    "name": "Laeral\u2019s Gesture",
+    "type": "Wizard",
+    "level": 4,
+    "page": 79,
+    "key": "laeralsgesture-79-0-38972",
+    "start": [
+     80,
+     0,
+     389.72,
+     59.28
+    ],
+    "stop": [
+     80,
+     0,
+     631.4,
+     59.04
+    ],
+    "endPage": 79
+   },
+   {
+    "name": "Ottar\u2019s Mask",
+    "type": "Wizard",
+    "level": 4,
+    "page": 79,
+    "key": "ottarsmask-79-0-63140",
+    "start": [
+     80,
+     0,
+     631.4,
+     59.04
+    ],
+    "stop": [
+     80,
+     1,
+     551.24,
+     306.0
+    ],
+    "endPage": 79
+   },
+   {
+    "name": "Rainbow Shield",
+    "type": "Wizard",
+    "level": 4,
+    "page": 79,
+    "key": "rainbowshield-79-1-55124",
+    "start": [
+     80,
+     1,
+     551.24,
+     306.0
+    ],
+    "stop": [
+     81,
+     0,
+     376.76,
+     59.52
+    ],
+    "endPage": 80
+   },
+   {
+    "name": "Shadow Dance",
+    "type": "Wizard",
+    "level": 4,
+    "page": 80,
+    "key": "shadowdance-80-0-37676",
+    "start": [
+     81,
+     0,
+     376.76,
+     59.52
+    ],
+    "stop": [
+     81,
+     1,
+     238.52,
+     306.0
+    ],
+    "endPage": 80
+   },
+   {
+    "name": "Swordshun",
+    "type": "Wizard",
+    "level": 4,
+    "page": 80,
+    "key": "swordshun-80-1-23852",
+    "start": [
+     81,
+     1,
+     238.52,
+     306.0
+    ],
+    "stop": [
+     81,
+     1,
+     629.48,
+     306.24
+    ],
+    "endPage": 80
+   },
+   {
+    "name": "Whisper Blade",
+    "type": "Wizard",
+    "level": 4,
+    "page": 80,
+    "key": "whisperblade-80-1-62948",
+    "start": [
+     81,
+     1,
+     629.48,
+     306.24
+    ],
+    "stop": [
+     82,
+     0,
+     382.14,
+     60.48
+    ],
+    "endPage": 81
+   },
+   {
+    "name": "Fleshshiver",
+    "type": "Wizard",
+    "level": 5,
+    "page": 81,
+    "key": "fleshshiver-81-0-39884",
+    "start": [
+     82,
+     0,
+     398.84,
+     60.0
+    ],
+    "stop": [
+     82,
+     1,
+     123.56,
+     306.48
+    ],
+    "endPage": 81
+   },
+   {
+    "name": "Laeral\u2019s Disrobement",
+    "type": "Wizard",
+    "level": 5,
+    "page": 81,
+    "key": "laeralsdisrobement-81-1-12356",
+    "start": [
+     82,
+     1,
+     123.56,
+     306.48
+    ],
+    "stop": [
+     83,
+     0,
+     468.92,
+     59.04
+    ],
+    "endPage": 82
+   },
+   {
+    "name": "Melisander\u2019s Harp",
+    "type": "Wizard",
+    "level": 5,
+    "page": 82,
+    "key": "melisandersharp-82-0-46892",
+    "start": [
+     83,
+     0,
+     468.92,
+     59.04
+    ],
+    "stop": [
+     83,
+     1,
+     594.92,
+     305.52
+    ],
+    "endPage": 82
+   },
+   {
+    "name": "Mooncloak",
+    "type": "Wizard",
+    "level": 5,
+    "page": 82,
+    "key": "mooncloak-82-1-59492",
+    "start": [
+     83,
+     1,
+     594.92,
+     305.52
+    ],
+    "stop": [
+     84,
+     0,
+     490.76,
+     60.72
+    ],
+    "endPage": 83
+   },
+   {
+    "name": "Muirara\u2019s Map",
+    "type": "Wizard",
+    "level": 5,
+    "page": 83,
+    "key": "muirarasmap-83-0-49076",
+    "start": [
+     84,
+     0,
+     490.76,
+     60.72
+    ],
+    "stop": [
+     84,
+     1,
+     237.32,
+     307.2
+    ],
+    "endPage": 83
+   },
+   {
+    "name": "Phantom Blade",
+    "type": "Wizard",
+    "level": 5,
+    "page": 83,
+    "key": "phantomblade-83-1-23732",
+    "start": [
+     84,
+     1,
+     237.32,
+     307.2
+    ],
+    "stop": [
+     85,
+     0,
+     123.08,
+     57.36
+    ],
+    "endPage": 83
+   },
+   {
+    "name": "Shadow Head",
+    "type": "Wizard",
+    "level": 5,
+    "page": 84,
+    "key": "shadowhead-84-0-12308",
+    "start": [
+     85,
+     0,
+     123.08,
+     57.36
+    ],
+    "stop": [
+     85,
+     0,
+     594.68,
+     56.4
+    ],
+    "endPage": 84
+   },
+   {
+    "name": "Shoondal\u2019s Seeking",
+    "type": "Wizard",
+    "level": 5,
+    "page": 84,
+    "key": "shoondalsseeking-84-0-59468",
+    "start": [
+     85,
+     0,
+     594.68,
+     56.4
+    ],
+    "stop": [
+     85,
+     1,
+     364.04,
+     302.88
+    ],
+    "endPage": 84
+   },
+   {
+    "name": "The Sighing Chain",
+    "type": "Wizard",
+    "level": 5,
+    "page": 84,
+    "key": "thesighingchain-84-1-36404",
+    "start": [
+     85,
+     1,
+     364.04,
+     302.88
+    ],
+    "stop": [
+     86,
+     0,
+     376.52,
+     64.08
+    ],
+    "endPage": 85
+   },
+   {
+    "name": "Stealweb",
+    "type": "Wizard",
+    "level": 5,
+    "page": 85,
+    "key": "stealweb-85-0-37652",
+    "start": [
+     86,
+     0,
+     376.52,
+     64.08
+    ],
+    "stop": [
+     86,
+     1,
+     272.6,
+     310.56
+    ],
+    "endPage": 85
+   },
+   {
+    "name": "Storm\u2019s Spell Thrust",
+    "type": "Wizard",
+    "level": 5,
+    "page": 85,
+    "key": "stormsspellthrust-85-1-27260",
+    "start": [
+     86,
+     1,
+     272.6,
+     310.56
+    ],
+    "stop": [
+     86,
+     1,
+     577.98,
+     310.8
+    ],
+    "endPage": 85
+   },
+   {
+    "name": "Brightsong",
+    "type": "Wizard",
+    "level": 6,
+    "page": 85,
+    "key": "brightsong-85-1-59468",
+    "start": [
+     86,
+     1,
+     594.68,
+     310.56
+    ],
+    "stop": [
+     87,
+     0,
+     318.2,
+     58.08
+    ],
+    "endPage": 86
+   },
+   {
+    "name": "Cathala\u2019s Compulsion",
+    "type": "Wizard",
+    "level": 6,
+    "page": 86,
+    "key": "cathalascompulsion-86-0-31820",
+    "start": [
+     87,
+     0,
+     318.2,
+     58.08
+    ],
+    "stop": [
+     87,
+     1,
+     168.92,
+     304.8
+    ],
+    "endPage": 86
+   },
+   {
+    "name": "Double Steel",
+    "type": "Wizard",
+    "level": 6,
+    "page": 86,
+    "key": "doublesteel-86-1-16892",
+    "start": [
+     87,
+     1,
+     168.92,
+     304.8
+    ],
+    "stop": [
+     87,
+     1,
+     571.4,
+     304.56
+    ],
+    "endPage": 86
+   },
+   {
+    "name": "Fire Eyes",
+    "type": "Wizard",
+    "level": 6,
+    "page": 86,
+    "key": "fireeyes-86-1-57140",
+    "start": [
+     87,
+     1,
+     571.4,
+     304.56
+    ],
+    "stop": [
+     88,
+     1,
+     434.84,
+     308.64
+    ],
+    "endPage": 87
+   },
+   {
+    "name": "Gauntlet of Teeth",
+    "type": "Wizard",
+    "level": 6,
+    "page": 87,
+    "key": "gauntletofteeth-87-1-43484",
+    "start": [
+     88,
+     1,
+     434.84,
+     308.64
+    ],
+    "stop": [
+     89,
+     0,
+     352.04,
+     59.04
+    ],
+    "endPage": 88
+   },
+   {
+    "name": "Ghostgrail",
+    "type": "Wizard",
+    "level": 6,
+    "page": 88,
+    "key": "ghostgrail-88-0-35204",
+    "start": [
+     89,
+     0,
+     352.04,
+     59.04
+    ],
+    "stop": [
+     89,
+     1,
+     123.08,
+     305.52
+    ],
+    "endPage": 88
+   },
+   {
+    "name": "The Howling Chain",
+    "type": "Wizard",
+    "level": 6,
+    "page": 88,
+    "key": "thehowlingchain-88-1-12308",
+    "start": [
+     89,
+     1,
+     123.08,
+     305.52
+    ],
+    "stop": [
+     90,
+     0,
+     282.0,
+     63.6
+    ],
+    "endPage": 89
+   },
+   {
+    "name": "Obold\u2019s Brightness",
+    "type": "Wizard",
+    "level": 6,
+    "page": 89,
+    "key": "oboldsbrightness-89-0-28200",
+    "start": [
+     90,
+     0,
+     282.0,
+     63.6
+    ],
+    "stop": [
+     90,
+     0,
+     593.04,
+     63.12
+    ],
+    "endPage": 89
+   },
+   {
+    "name": "Shadowsteal",
+    "type": "Wizard",
+    "level": 6,
+    "page": 89,
+    "key": "shadowsteal-89-0-59304",
+    "start": [
+     90,
+     0,
+     593.04,
+     63.12
+    ],
+    "stop": [
+     90,
+     1,
+     466.56,
+     309.6
+    ],
+    "endPage": 89
+   },
+   {
+    "name": "Skeletal Bride",
+    "type": "Wizard",
+    "level": 6,
+    "page": 89,
+    "key": "skeletalbride-89-1-46656",
+    "start": [
+     90,
+     1,
+     466.56,
+     309.6
+    ],
+    "stop": [
+     91,
+     0,
+     478.04,
+     60.0
+    ],
+    "endPage": 90
+   },
+   {
+    "name": "Spell Mirror",
+    "type": "Wizard",
+    "level": 6,
+    "page": 90,
+    "key": "spellmirror-90-0-47804",
+    "start": [
+     91,
+     0,
+     478.04,
+     60.0
+    ],
+    "stop": [
+     91,
+     1,
+     300.3,
+     307.2
+    ],
+    "endPage": 90
+   },
+   {
+    "name": "Alustriel\u2019s improved Mantle",
+    "type": "Wizard",
+    "level": 7,
+    "page": 90,
+    "key": "alustrielsimprovedmantle-90-1-31700",
+    "start": [
+     91,
+     1,
+     317.0,
+     306.72
+    ],
+    "stop": [
+     92,
+     0,
+     238.04,
+     61.2
+    ],
+    "endPage": 91
+   },
+   {
+    "name": "Alustriel\u2019s Sword of Stars",
+    "type": "Wizard",
+    "level": 7,
+    "page": 91,
+    "key": "alustrielsswordofstars-91-0-23804",
+    "start": [
+     92,
+     0,
+     238.04,
+     61.2
+    ],
+    "stop": [
+     92,
+     0,
+     640.52,
+     61.92
+    ],
+    "endPage": 91
+   },
+   {
+    "name": "Anticipation",
+    "type": "Wizard",
+    "level": 7,
+    "page": 91,
+    "key": "anticipation-91-0-64052",
+    "start": [
+     92,
+     0,
+     640.52,
+     61.92
+    ],
+    "stop": [
+     92,
+     1,
+     375.8,
+     307.92
+    ],
+    "endPage": 91
+   },
+   {
+    "name": "Basilisk Glare",
+    "type": "Wizard",
+    "level": 7,
+    "page": 91,
+    "key": "basiliskglare-91-1-37580",
+    "start": [
+     92,
+     1,
+     375.8,
+     307.92
+    ],
+    "stop": [
+     93,
+     0,
+     619.16,
+     60.0
+    ],
+    "endPage": 92
+   },
+   {
+    "name": "Hold Golem",
+    "type": "Wizard",
+    "level": 7,
+    "page": 92,
+    "key": "holdgolem-92-0-61916",
+    "start": [
+     93,
+     0,
+     619.16,
+     60.0
+    ],
+    "stop": [
+     93,
+     1,
+     642.44,
+     306.48
+    ],
+    "endPage": 92
+   },
+   {
+    "name": "Ongeldyn\u2019s Fist",
+    "type": "Wizard",
+    "level": 7,
+    "page": 92,
+    "key": "ongeldynsfist-92-1-64244",
+    "start": [
+     93,
+     1,
+     642.44,
+     306.48
+    ],
+    "stop": [
+     94,
+     0,
+     386.84,
+     57.6
+    ],
+    "endPage": 93
+   },
+   {
+    "name": "The Simbul\u2019s Spell Sequencer",
+    "type": "Wizard",
+    "level": 7,
+    "page": 93,
+    "key": "thesimbulsspellsequencer-93-0-38684",
+    "start": [
+     94,
+     0,
+     386.84,
+     57.6
+    ],
+    "stop": [
+     94,
+     1,
+     168.2,
+     303.84
+    ],
+    "endPage": 93
+   },
+   {
+    "name": "The Simbul\u2019s Spell Supremacy",
+    "type": "Wizard",
+    "level": 7,
+    "page": 93,
+    "key": "thesimbulsspellsupremacy-93-1-16820",
+    "start": [
+     94,
+     1,
+     168.2,
+     303.84
+    ],
+    "stop": [
+     94,
+     1,
+     386.84,
+     304.32
+    ],
+    "endPage": 93
+   },
+   {
+    "name": "The Simbul\u2019s Synostodweomer",
+    "type": "Wizard",
+    "level": 7,
+    "page": 93,
+    "key": "thesimbulssynostodweomer-93-1-38684",
+    "start": [
+     94,
+     1,
+     386.84,
+     304.32
+    ],
+    "stop": [
+     95,
+     0,
+     260.36,
+     62.16
+    ],
+    "endPage": 94
+   },
+   {
+    "name": "Sylun\u00e9\u2019s Secret",
+    "type": "Wizard",
+    "level": 7,
+    "page": 94,
+    "key": "sylunessecret-94-0-26036",
+    "start": [
+     95,
+     0,
+     260.36,
+     62.16
+    ],
+    "stop": [
+     95,
+     1,
+     294.92,
+     308.64
+    ],
+    "endPage": 94
+   },
+   {
+    "name": "Sylun\u00e9\u2019s Streaking Meteor",
+    "type": "Wizard",
+    "level": 7,
+    "page": 94,
+    "key": "sylunesstreakingmeteor-94-1-29492",
+    "start": [
+     95,
+     1,
+     294.92,
+     308.64
+    ],
+    "stop": [
+     96,
+     0,
+     237.8,
+     58.32
+    ],
+    "endPage": 95
+   },
+   {
+    "name": "Wandweird",
+    "type": "Wizard",
+    "level": 7,
+    "page": 95,
+    "key": "wandweird-95-0-23780",
+    "start": [
+     96,
+     0,
+     237.8,
+     58.32
+    ],
+    "stop": [
+     96,
+     1,
+     123.18,
+     304.8
+    ],
+    "endPage": 95
+   },
+   {
+    "name": "Afterclap",
+    "type": "Wizard",
+    "level": 8,
+    "page": 95,
+    "key": "afterclap-95-1-14012",
+    "start": [
+     96,
+     1,
+     140.12,
+     304.8
+    ],
+    "stop": [
+     96,
+     1,
+     347.0,
+     304.56
+    ],
+    "endPage": 95
+   },
+   {
+    "name": "Air Spiral",
+    "type": "Wizard",
+    "level": 8,
+    "page": 95,
+    "key": "airspiral-95-1-34700",
+    "start": [
+     96,
+     1,
+     347.0,
+     304.56
+    ],
+    "stop": [
+     97,
+     0,
+     502.04,
+     59.28
+    ],
+    "endPage": 96
+   },
+   {
+    "name": "Brain Spider",
+    "type": "Wizard",
+    "level": 8,
+    "page": 96,
+    "key": "brainspider-96-0-50204",
+    "start": [
+     97,
+     0,
+     502.04,
+     59.28
+    ],
+    "stop": [
+     97,
+     1,
+     410.36,
+     306.0
+    ],
+    "endPage": 96
+   },
+   {
+    "name": "Dweomerdeny",
+    "type": "Wizard",
+    "level": 8,
+    "page": 96,
+    "key": "dweomerdeny-96-1-41036",
+    "start": [
+     97,
+     1,
+     410.36,
+     306.0
+    ],
+    "stop": [
+     98,
+     0,
+     284.12,
+     61.2
+    ],
+    "endPage": 97
+   },
+   {
+    "name": "Laeral\u2019s Invisible Blade",
+    "type": "Wizard",
+    "level": 8,
+    "page": 97,
+    "key": "laeralsinvisibleblade-97-0-28412",
+    "start": [
+     98,
+     0,
+     284.12,
+     61.2
+    ],
+    "stop": [
+     98,
+     1,
+     422.12,
+     307.44
+    ],
+    "endPage": 97
+   },
+   {
+    "name": "Lightning Ring",
+    "type": "Wizard",
+    "level": 8,
+    "page": 97,
+    "key": "lightningring-97-1-42212",
+    "start": [
+     98,
+     1,
+     422.12,
+     307.44
+    ],
+    "stop": [
+     99,
+     0,
+     226.28,
+     59.04
+    ],
+    "endPage": 98
+   },
+   {
+    "name": "Net of Stars",
+    "type": "Wizard",
+    "level": 8,
+    "page": 98,
+    "key": "netofstars-98-0-22628",
+    "start": [
+     99,
+     0,
+     226.28,
+     59.04
+    ],
+    "stop": [
+     99,
+     1,
+     191.48,
+     305.52
+    ],
+    "endPage": 98
+   },
+   {
+    "name": "Presper\u2019s Double Wizardry",
+    "type": "Wizard",
+    "level": 8,
+    "page": 98,
+    "key": "prespersdoublewizardry-98-1-19148",
+    "start": [
+     99,
+     1,
+     191.48,
+     305.52
+    ],
+    "stop": [
+     99,
+     1,
+     640.04,
+     305.76
+    ],
+    "endPage": 98
+   },
+   {
+    "name": "Rising Colossus",
+    "type": "Wizard",
+    "level": 8,
+    "page": 98,
+    "key": "risingcolossus-98-1-64004",
+    "start": [
+     99,
+     1,
+     640.04,
+     305.76
+    ],
+    "stop": [
+     100,
+     1,
+     124.04,
+     307.68
+    ],
+    "endPage": 99
+   },
+   {
+    "name": "The Simbul\u2019s Skeletal Deliquescence",
+    "type": "Wizard",
+    "level": 8,
+    "page": 99,
+    "key": "thesimbulsskeletaldeliquescence-99-1-12404",
+    "start": [
+     100,
+     1,
+     124.04,
+     307.68
+    ],
+    "stop": [
+     100,
+     1,
+     549.8,
+     309.12
+    ],
+    "endPage": 99
+   },
+   {
+    "name": "Sylun\u00e9\u2019s Absolute Immunity",
+    "type": "Wizard",
+    "level": 8,
+    "page": 99,
+    "key": "sylunesabsoluteimmunity-99-1-54980",
+    "start": [
+     100,
+     1,
+     549.8,
+     309.12
+    ],
+    "stop": [
+     101,
+     0,
+     383.1,
+     59.04
+    ],
+    "endPage": 100
+   },
+   {
+    "name": "Alamanther\u2019s Return",
+    "type": "Wizard",
+    "level": 9,
+    "page": 100,
+    "key": "alamanthersreturn-100-0-39980",
+    "start": [
+     101,
+     0,
+     399.8,
+     59.04
+    ],
+    "stop": [
+     101,
+     1,
+     238.52,
+     305.28
+    ],
+    "endPage": 100
+   },
+   {
+    "name": "Algarth\u2019s Embattlement",
+    "type": "Wizard",
+    "level": 9,
+    "page": 100,
+    "key": "algarthsembattlement-100-1-23852",
+    "start": [
+     101,
+     1,
+     238.52,
+     305.28
+    ],
+    "stop": [
+     102,
+     0,
+     122.88,
+     65.04
+    ],
+    "endPage": 100
+   },
+   {
+    "name": "Blade in the Soul",
+    "type": "Wizard",
+    "level": 9,
+    "page": 101,
+    "key": "bladeinthesoul-101-0-12288",
+    "start": [
+     102,
+     0,
+     122.88,
+     65.04
+    ],
+    "stop": [
+     102,
+     1,
+     387.12,
+     310.56
+    ],
+    "endPage": 101
+   },
+   {
+    "name": "Eye of Mystra",
+    "type": "Wizard",
+    "level": 9,
+    "page": 101,
+    "key": "eyeofmystra-101-1-38712",
+    "start": [
+     102,
+     1,
+     387.12,
+     310.56
+    ],
+    "stop": [
+     103,
+     0,
+     249.08,
+     58.8
+    ],
+    "endPage": 102
+   },
+   {
+    "name": "Eye of Power",
+    "type": "Wizard",
+    "level": 9,
+    "page": 102,
+    "key": "eyeofpower-102-0-24908",
+    "start": [
+     103,
+     0,
+     249.08,
+     58.8
+    ],
+    "stop": [
+     103,
+     0,
+     594.2,
+     58.8
+    ],
+    "endPage": 102
+   },
+   {
+    "name": "Juggernaut",
+    "type": "Wizard",
+    "level": 9,
+    "page": 102,
+    "key": "juggernaut-102-0-59420",
+    "start": [
+     103,
+     0,
+     594.2,
+     58.8
+    ],
+    "stop": [
+     104,
+     0,
+     123.56,
+     63.12
+    ],
+    "endPage": 102
+   },
+   {
+    "name": "Maw of Chaos",
+    "type": "Wizard",
+    "level": 9,
+    "page": 103,
+    "key": "mawofchaos-103-0-12356",
+    "start": [
+     104,
+     0,
+     123.56,
+     63.12
+    ],
+    "stop": [
+     104,
+     1,
+     226.04,
+     309.6
+    ],
+    "endPage": 103
+   },
+   {
+    "name": "Ring of Swords",
+    "type": "Wizard",
+    "level": 9,
+    "page": 103,
+    "key": "ringofswords-103-1-22604",
+    "start": [
+     104,
+     1,
+     226.04,
+     309.6
+    ],
+    "stop": [
+     105,
+     0,
+     545.88,
+     58.56
+    ],
+    "endPage": 104
+   },
+   {
+    "name": "Ringweave",
+    "type": "Wizard",
+    "level": 9,
+    "page": 104,
+    "key": "ringweave-104-0-54588",
+    "start": [
+     105,
+     0,
+     545.88,
+     58.56
+    ],
+    "stop": [
+     105,
+     1,
+     350.28,
+     304.56
+    ],
+    "endPage": 104
+   },
+   {
+    "name": "The Simbul\u2019s Spell Trigger",
+    "type": "Wizard",
+    "level": 9,
+    "page": 104,
+    "key": "thesimbulsspelltrigger-104-1-35028",
+    "start": [
+     105,
+     1,
+     350.28,
+     304.56
+    ],
+    "stop": [
+     106,
+     0,
+     123.08,
+     61.68
+    ],
+    "endPage": 104
+   },
+   {
+    "name": "Spellstorm",
+    "type": "Wizard",
+    "level": 9,
+    "page": 105,
+    "key": "spellstorm-105-0-12308",
+    "start": [
+     106,
+     0,
+     123.08,
+     61.68
+    ],
+    "stop": [
+     106,
+     0,
+     514.04,
+     60.72
+    ],
+    "endPage": 105
+   },
+   {
+    "name": "Sphere of Wonder",
+    "type": "Wizard",
+    "level": 9,
+    "page": 105,
+    "key": "sphereofwonder-105-0-51404",
+    "start": [
+     106,
+     0,
+     514.04,
+     60.72
+    ],
+    "stop": [
+     106,
+     1,
+     226.28,
+     307.44
+    ],
+    "endPage": 105
+   },
+   {
+    "name": "Tyranteyes",
+    "type": "Wizard",
+    "level": 9,
+    "page": 105,
+    "key": "tyranteyes-105-1-22628",
+    "start": [
+     106,
+     1,
+     226.28,
+     307.44
+    ],
+    "stop": [
+     107,
+     0,
+     0,
+     0
+    ],
+    "endPage": 105
+   }
+  ]
+ },
+ "adnd2-spells-pages-from-the-mages": {
+  "filename": "2nd Edition (AD&D)/Forgotten Realms/FOR8 - Pages from the Mages.pdf",
+  "book": "Pages from the Mages",
+  "edition": "2e",
+  "printing": "1995",
+  "offset": 1,
+  "gutter": 273,
+  "items": [
+   {
+    "name": "Corpselight",
+    "type": "Wizard",
+    "level": 1,
+    "page": 7,
+    "key": "corpselight-7-0-53543",
+    "start": [
+     8,
+     0,
+     535.43,
+     49.6
+    ],
+    "stop": [
+     8,
+     1,
+     304.79,
+     307.12
+    ],
+    "endPage": 7
+   },
+   {
+    "name": "Cloak From Undead",
+    "type": "Wizard",
+    "level": 2,
+    "page": 7,
+    "key": "cloakfromundead-7-1-30479",
+    "start": [
+     8,
+     1,
+     304.79,
+     307.12
+    ],
+    "stop": [
+     9,
+     0,
+     126.47,
+     39.76
+    ],
+    "endPage": 7
+   },
+   {
+    "name": "Ward Against Undead",
+    "type": "Wizard",
+    "level": 3,
+    "page": 8,
+    "key": "wardagainstundead-8-0-12647",
+    "start": [
+     9,
+     0,
+     126.47,
+     39.76
+    ],
+    "stop": [
+     9,
+     0,
+     478.55,
+     39.76
+    ],
+    "endPage": 8
+   },
+   {
+    "name": "Teleport Dead",
+    "type": "Wizard",
+    "level": 6,
+    "page": 8,
+    "key": "teleportdead-8-0-47855",
+    "start": [
+     9,
+     0,
+     478.55,
+     39.76
+    ],
+    "stop": [
+     9,
+     1,
+     379.19,
+     296.8
+    ],
+    "endPage": 8
+   },
+   {
+    "name": "Sunburst",
+    "type": "Wizard",
+    "level": 8,
+    "page": 8,
+    "key": "sunburst-8-1-37919",
+    "start": [
+     9,
+     1,
+     379.19,
+     296.8
+    ],
+    "stop": [
+     10,
+     0,
+     125.46,
+     51.04
+    ],
+    "endPage": 8
+   },
+   {
+    "name": "Reconstruction",
+    "type": "Wizard",
+    "level": 6,
+    "page": 10,
+    "key": "reconstruction-10-0-12459",
+    "start": [
+     11,
+     0,
+     124.59,
+     45.52
+    ],
+    "stop": [
+     11,
+     0,
+     520.59,
+     45.52
+    ],
+    "endPage": 10
+   },
+   {
+    "name": "Death Link",
+    "type": "Wizard",
+    "level": 8,
+    "page": 10,
+    "key": "deathlink-10-0-52059",
+    "start": [
+     11,
+     0,
+     520.59,
+     45.52
+    ],
+    "stop": [
+     11,
+     1,
+     355.23,
+     302.8
+    ],
+    "endPage": 10
+   },
+   {
+    "name": "Dark Mirror",
+    "type": "Wizard",
+    "level": 2,
+    "page": 11,
+    "key": "darkmirror-11-1-12047",
+    "start": [
+     12,
+     1,
+     120.47,
+     309.28
+    ],
+    "stop": [
+     12,
+     1,
+     494.39,
+     309.76
+    ],
+    "endPage": 11
+   },
+   {
+    "name": "Shadow Hand",
+    "type": "Wizard",
+    "level": 5,
+    "page": 11,
+    "key": "shadowhand-11-1-49439",
+    "start": [
+     12,
+     1,
+     494.39,
+     309.76
+    ],
+    "stop": [
+     13,
+     1,
+     486.83,
+     298.96
+    ],
+    "endPage": 12
+   },
+   {
+    "name": "Prismatic Eye",
+    "type": "Wizard",
+    "level": 6,
+    "page": 12,
+    "key": "prismaticeye-12-1-48683",
+    "start": [
+     13,
+     1,
+     486.83,
+     298.96
+    ],
+    "stop": [
+     14,
+     0,
+     385.03,
+     49.84
+    ],
+    "endPage": 13
+   },
+   {
+    "name": "Shadow Gauntlet",
+    "type": "Wizard",
+    "level": 6,
+    "page": 13,
+    "key": "shadowgauntlet-13-0-38503",
+    "start": [
+     14,
+     0,
+     385.03,
+     49.84
+    ],
+    "stop": [
+     15,
+     0,
+     126.74,
+     43.6
+    ],
+    "endPage": 13
+   },
+   {
+    "name": "Hailcone",
+    "type": "Wizard",
+    "level": 4,
+    "page": 14,
+    "key": "hailcone-14-1-24611",
+    "start": [
+     15,
+     1,
+     246.11,
+     300.4
+    ],
+    "stop": [
+     15,
+     1,
+     565.31,
+     299.68
+    ],
+    "endPage": 14
+   },
+   {
+    "name": "Phase Trap",
+    "type": "Wizard",
+    "level": 4,
+    "page": 14,
+    "key": "phasetrap-14-1-56531",
+    "start": [
+     15,
+     1,
+     565.31,
+     299.68
+    ],
+    "stop": [
+     16,
+     0,
+     406.51,
+     49.6
+    ],
+    "endPage": 15
+   },
+   {
+    "name": "Thunderlance",
+    "type": "Wizard",
+    "level": 4,
+    "page": 15,
+    "key": "thunderlance-15-0-40651",
+    "start": [
+     16,
+     0,
+     406.51,
+     49.6
+    ],
+    "stop": [
+     17,
+     0,
+     124.78,
+     45.28
+    ],
+    "endPage": 15
+   },
+   {
+    "name": "Censure (Priest Spell)",
+    "type": "Priest",
+    "level": 4,
+    "page": 16,
+    "key": "censurepriestspell-16-1-12343",
+    "start": [
+     17,
+     1,
+     123.43,
+     302.32
+    ],
+    "stop": [
+     18,
+     0,
+     387.07,
+     49.84
+    ],
+    "endPage": 17
+   },
+   {
+    "name": "Beltyn\u2019s Burning Blood",
+    "type": "Wizard",
+    "level": 4,
+    "page": 17,
+    "key": "beltynsburningblood-17-0-38707",
+    "start": [
+     18,
+     0,
+     387.07,
+     49.84
+    ],
+    "stop": [
+     18,
+     1,
+     277.15,
+     307.6
+    ],
+    "endPage": 17
+   },
+   {
+    "name": "Blade of Doom",
+    "type": "Wizard",
+    "level": 6,
+    "page": 17,
+    "key": "bladeofdoom-17-1-27715",
+    "start": [
+     18,
+     1,
+     277.15,
+     307.6
+    ],
+    "stop": [
+     19,
+     0,
+     123.09,
+     45.28
+    ],
+    "endPage": 17
+   },
+   {
+    "name": "Bone Javelin",
+    "type": "Wizard",
+    "level": 7,
+    "page": 18,
+    "key": "bonejavelin-18-1-40787",
+    "start": [
+     19,
+     1,
+     407.87,
+     302.32
+    ],
+    "stop": [
+     20,
+     0,
+     178.51,
+     44.08
+    ],
+    "endPage": 19
+   },
+   {
+    "name": "Negative Plane Protection",
+    "type": "Wizard",
+    "level": 7,
+    "page": 19,
+    "key": "negativeplaneprotection-19-0-17851",
+    "start": [
+     20,
+     0,
+     178.51,
+     44.08
+    ],
+    "stop": [
+     20,
+     0,
+     530.83,
+     43.36
+    ],
+    "endPage": 19
+   },
+   {
+    "name": "Repel Undead",
+    "type": "Wizard",
+    "level": 7,
+    "page": 19,
+    "key": "repelundead-19-0-53083",
+    "start": [
+     20,
+     0,
+     530.83,
+     43.36
+    ],
+    "stop": [
+     20,
+     1,
+     321.79,
+     300.88
+    ],
+    "endPage": 19
+   },
+   {
+    "name": "Bone Blade",
+    "type": "Wizard",
+    "level": 8,
+    "page": 19,
+    "key": "boneblade-19-1-32179",
+    "start": [
+     20,
+     1,
+     321.79,
+     300.88
+    ],
+    "stop": [
+     21,
+     0,
+     124.26,
+     45.04
+    ],
+    "endPage": 19
+   },
+   {
+    "name": "Dispel Silence",
+    "type": "Wizard",
+    "level": 3,
+    "page": 24,
+    "key": "dispelsilence-24-1-59670",
+    "start": [
+     25,
+     1,
+     596.7,
+     301.6
+    ],
+    "stop": [
+     26,
+     0,
+     243.86,
+     47.44
+    ],
+    "endPage": 25
+   },
+   {
+    "name": "Bowgentle's Fleeting Journey",
+    "type": "Wizard",
+    "level": 5,
+    "page": 25,
+    "key": "bowgentlesfleetingjourney-25-0-24386",
+    "start": [
+     26,
+     0,
+     243.86,
+     47.44
+    ],
+    "stop": [
+     28,
+     0,
+     452.38,
+     46.72
+    ],
+    "endPage": 27
+   },
+   {
+    "name": "Caddelyn\u2019s Catastrophe",
+    "type": "Wizard",
+    "level": 5,
+    "page": 28,
+    "key": "caddelynscatastrophe-28-0-49730",
+    "start": [
+     29,
+     0,
+     497.3,
+     41.68
+    ],
+    "stop": [
+     29,
+     1,
+     353.54,
+     298.96
+    ],
+    "endPage": 28
+   },
+   {
+    "name": "Spell Invulnerability",
+    "type": "Wizard",
+    "level": 9,
+    "page": 28,
+    "key": "spellinvulnerability-28-1-35354",
+    "start": [
+     29,
+     1,
+     353.54,
+     298.96
+    ],
+    "stop": [
+     30,
+     1,
+     166.58,
+     306.4
+    ],
+    "endPage": 29
+   },
+   {
+    "name": "Frost Fingers",
+    "type": "Wizard",
+    "level": 1,
+    "page": 31,
+    "key": "frostfingers-31-1-41622",
+    "start": [
+     32,
+     1,
+     416.22,
+     300.64
+    ],
+    "stop": [
+     33,
+     0,
+     121.33,
+     44.08
+    ],
+    "endPage": 31
+   },
+   {
+    "name": "Snilloc\u2019s Snowball",
+    "type": "Wizard",
+    "level": 1,
+    "page": 32,
+    "key": "snillocssnowball-32-0-51550",
+    "start": [
+     33,
+     0,
+     515.5,
+     42.64
+    ],
+    "stop": [
+     33,
+     1,
+     372.94,
+     300.4
+    ],
+    "endPage": 32
+   },
+   {
+    "name": "Snilloc\u2019s Snowball Swarm",
+    "type": "Wizard",
+    "level": 2,
+    "page": 32,
+    "key": "snillocssnowballswarm-32-1-37294",
+    "start": [
+     33,
+     1,
+     372.94,
+     300.4
+    ],
+    "stop": [
+     34,
+     0,
+     123.02,
+     46.96
+    ],
+    "endPage": 32
+   },
+   {
+    "name": "Vocalize",
+    "type": "Wizard",
+    "level": 2,
+    "page": 33,
+    "key": "vocalize-33-0-12302",
+    "start": [
+     34,
+     0,
+     123.02,
+     46.96
+    ],
+    "stop": [
+     34,
+     0,
+     386.78,
+     46.72
+    ],
+    "endPage": 33
+   },
+   {
+    "name": "Ghost Armor",
+    "type": "Wizard",
+    "level": 3,
+    "page": 33,
+    "key": "ghostarmor-33-0-38678",
+    "start": [
+     34,
+     0,
+     386.78,
+     46.72
+    ],
+    "stop": [
+     34,
+     1,
+     122.78,
+     304.0
+    ],
+    "endPage": 33
+   },
+   {
+    "name": "Spectral Wings",
+    "type": "Wizard",
+    "level": 4,
+    "page": 33,
+    "key": "spectralwings-33-1-12278",
+    "start": [
+     34,
+     1,
+     122.78,
+     304.0
+    ],
+    "stop": [
+     34,
+     1,
+     540.86,
+     303.52
+    ],
+    "endPage": 33
+   },
+   {
+    "name": "Snilloc\u2019s Major Missile",
+    "type": "Wizard",
+    "level": 5,
+    "page": 33,
+    "key": "snillocsmajormissile-33-1-54086",
+    "start": [
+     34,
+     1,
+     540.86,
+     303.52
+    ],
+    "stop": [
+     35,
+     0,
+     220.78,
+     41.92
+    ],
+    "endPage": 34
+   },
+   {
+    "name": "Spectral Guard",
+    "type": "Wizard",
+    "level": 7,
+    "page": 34,
+    "key": "spectralguard-34-0-22078",
+    "start": [
+     35,
+     0,
+     220.78,
+     41.92
+    ],
+    "stop": [
+     36,
+     0,
+     124.73,
+     49.36
+    ],
+    "endPage": 34
+   },
+   {
+    "name": "Daltim\u2019s Flaming Fist",
+    "type": "Wizard",
+    "level": 4,
+    "page": 35,
+    "key": "daltimsflamingfist-35-1-17762",
+    "start": [
+     36,
+     1,
+     177.62,
+     306.16
+    ],
+    "stop": [
+     37,
+     0,
+     123.82,
+     41.2
+    ],
+    "endPage": 35
+   },
+   {
+    "name": "Everlasting Fire",
+    "type": "Wizard",
+    "level": 4,
+    "page": 36,
+    "key": "everlastingfire-36-0-12382",
+    "start": [
+     37,
+     0,
+     123.82,
+     41.2
+    ],
+    "stop": [
+     37,
+     0,
+     519.58,
+     40.72
+    ],
+    "endPage": 36
+   },
+   {
+    "name": "Fire Gate",
+    "type": "Wizard",
+    "level": 4,
+    "page": 36,
+    "key": "firegate-36-0-51958",
+    "start": [
+     37,
+     0,
+     519.58,
+     40.72
+    ],
+    "stop": [
+     37,
+     1,
+     266.62,
+     297.76
+    ],
+    "endPage": 36
+   },
+   {
+    "name": "Unburn",
+    "type": "Wizard",
+    "level": 4,
+    "page": 36,
+    "key": "unburn-36-1-26662",
+    "start": [
+     37,
+     1,
+     266.62,
+     297.76
+    ],
+    "stop": [
+     38,
+     0,
+     243.18,
+     49.6
+    ],
+    "endPage": 37
+   },
+   {
+    "name": "Daltim\u2019s Fiery Protector",
+    "type": "Wizard",
+    "level": 5,
+    "page": 37,
+    "key": "daltimsfieryprotector-37-0-24318",
+    "start": [
+     38,
+     0,
+     243.18,
+     49.6
+    ],
+    "stop": [
+     38,
+     1,
+     594.54,
+     306.88
+    ],
+    "endPage": 37
+   },
+   {
+    "name": "Shroud of Flame",
+    "type": "Wizard",
+    "level": 5,
+    "page": 37,
+    "key": "shroudofflame-37-1-59454",
+    "start": [
+     38,
+     1,
+     594.54,
+     306.88
+    ],
+    "stop": [
+     39,
+     0,
+     377.06,
+     42.64
+    ],
+    "endPage": 38
+   },
+   {
+    "name": "Flameproof",
+    "type": "Wizard",
+    "level": 6,
+    "page": 38,
+    "key": "flameproof-38-0-37706",
+    "start": [
+     39,
+     0,
+     377.06,
+     42.64
+    ],
+    "stop": [
+     39,
+     1,
+     123.62,
+     298.96
+    ],
+    "endPage": 38
+   },
+   {
+    "name": "Daltim\u2019s Proof Against Fire",
+    "type": "Wizard",
+    "level": 7,
+    "page": 38,
+    "key": "daltimsproofagainstfire-38-1-12362",
+    "start": [
+     39,
+     1,
+     123.62,
+     298.96
+    ],
+    "stop": [
+     39,
+     1,
+     453.62,
+     299.44
+    ],
+    "endPage": 38
+   },
+   {
+    "name": "Detect Psionics",
+    "type": "Wizard",
+    "level": 2,
+    "page": 40,
+    "key": "detectpsionics-40-1-16654",
+    "start": [
+     41,
+     1,
+     166.54,
+     297.76
+    ],
+    "stop": [
+     42,
+     0,
+     121.61,
+     43.36
+    ],
+    "endPage": 40
+   },
+   {
+    "name": "Amplify",
+    "type": "Wizard",
+    "level": 1,
+    "page": 42,
+    "key": "amplify-42-0-45022",
+    "start": [
+     43,
+     0,
+     450.22,
+     46.0
+    ],
+    "stop": [
+     43,
+     1,
+     120.22,
+     303.28
+    ],
+    "endPage": 42
+   },
+   {
+    "name": "Distort",
+    "type": "Wizard",
+    "level": 1,
+    "page": 42,
+    "key": "distort-42-1-12022",
+    "start": [
+     43,
+     1,
+     120.22,
+     303.28
+    ],
+    "stop": [
+     43,
+     1,
+     373.18,
+     302.8
+    ],
+    "endPage": 42
+   },
+   {
+    "name": "Know School",
+    "type": "Wizard",
+    "level": 1,
+    "page": 42,
+    "key": "knowschool-42-1-37318",
+    "start": [
+     43,
+     1,
+     373.18,
+     302.8
+    ],
+    "stop": [
+     43,
+     1,
+     593.02,
+     302.8
+    ],
+    "endPage": 42
+   },
+   {
+    "name": "Darsson\u2019s Cooling Breeze",
+    "type": "Wizard",
+    "level": 2,
+    "page": 42,
+    "key": "darssonscoolingbreeze-42-1-59302",
+    "start": [
+     43,
+     1,
+     593.02,
+     302.8
+    ],
+    "stop": [
+     44,
+     0,
+     267.66,
+     46.48
+    ],
+    "endPage": 43
+   },
+   {
+    "name": "Darsson\u2019s Fiery Cube",
+    "type": "Wizard",
+    "level": 2,
+    "page": 43,
+    "key": "darssonsfierycube-43-0-26766",
+    "start": [
+     44,
+     0,
+     267.66,
+     46.48
+    ],
+    "stop": [
+     44,
+     1,
+     124.14,
+     303.28
+    ],
+    "endPage": 43
+   },
+   {
+    "name": "Portrait",
+    "type": "Wizard",
+    "level": 2,
+    "page": 43,
+    "key": "portrait-43-1-12414",
+    "start": [
+     44,
+     1,
+     124.14,
+     303.28
+    ],
+    "stop": [
+     44,
+     1,
+     421.02,
+     304.0
+    ],
+    "endPage": 43
+   },
+   {
+    "name": "Safe Fall",
+    "type": "Wizard",
+    "level": 2,
+    "page": 43,
+    "key": "safefall-43-1-42102",
+    "start": [
+     44,
+     1,
+     421.02,
+     304.0
+    ],
+    "stop": [
+     45,
+     0,
+     430.34,
+     44.08
+    ],
+    "endPage": 44
+   },
+   {
+    "name": "Lessen Gravity",
+    "type": "Wizard",
+    "level": 3,
+    "page": 44,
+    "key": "lessengravity-44-0-43034",
+    "start": [
+     45,
+     0,
+     430.34,
+     44.08
+    ],
+    "stop": [
+     45,
+     1,
+     320.42,
+     301.6
+    ],
+    "endPage": 44
+   },
+   {
+    "name": "Darsson\u2019s Eye in the Sky",
+    "type": "Wizard",
+    "level": 4,
+    "page": 44,
+    "key": "darssonseyeinthesky-44-1-32042",
+    "start": [
+     45,
+     1,
+     320.42,
+     301.6
+    ],
+    "stop": [
+     46,
+     0,
+     583.22,
+     40.48
+    ],
+    "endPage": 45
+   },
+   {
+    "name": "Darsson\u2019s Music Box",
+    "type": "Wizard",
+    "level": 5,
+    "page": 45,
+    "key": "darssonsmusicbox-45-0-58322",
+    "start": [
+     46,
+     0,
+     583.22,
+     40.48
+    ],
+    "stop": [
+     46,
+     1,
+     528.74,
+     297.52
+    ],
+    "endPage": 45
+   },
+   {
+    "name": "Summon Darsson",
+    "type": "Wizard",
+    "level": 5,
+    "page": 45,
+    "key": "summondarsson-45-1-52874",
+    "start": [
+     46,
+     1,
+     528.74,
+     297.52
+    ],
+    "stop": [
+     47,
+     1,
+     253.66,
+     302.56
+    ],
+    "endPage": 46
+   },
+   {
+    "name": "Suspension",
+    "type": "Wizard",
+    "level": 5,
+    "page": 46,
+    "key": "suspension-46-1-25366",
+    "start": [
+     47,
+     1,
+     253.66,
+     302.56
+    ],
+    "stop": [
+     48,
+     0,
+     120.02,
+     45.28
+    ],
+    "endPage": 46
+   },
+   {
+    "name": "Catapult",
+    "type": "Wizard",
+    "level": 1,
+    "page": 50,
+    "key": "catapult-50-0-41854",
+    "start": [
+     51,
+     0,
+     418.54,
+     43.6
+    ],
+    "stop": [
+     51,
+     1,
+     121.18,
+     300.64
+    ],
+    "endPage": 50
+   },
+   {
+    "name": "Detho\u2019s Delirium",
+    "type": "Wizard",
+    "level": 1,
+    "page": 50,
+    "key": "dethosdelirium-50-1-12118",
+    "start": [
+     51,
+     1,
+     121.18,
+     300.64
+    ],
+    "stop": [
+     51,
+     1,
+     440.14,
+     300.88
+    ],
+    "endPage": 50
+   },
+   {
+    "name": "Decastave",
+    "type": "Wizard",
+    "level": 2,
+    "page": 50,
+    "key": "decastave-50-1-44014",
+    "start": [
+     51,
+     1,
+     440.14,
+     300.88
+    ],
+    "stop": [
+     52,
+     0,
+     236.58,
+     47.68
+    ],
+    "endPage": 51
+   },
+   {
+    "name": "Flying Fist",
+    "type": "Wizard",
+    "level": 2,
+    "page": 51,
+    "key": "flyingfist-51-0-23658",
+    "start": [
+     52,
+     0,
+     236.58,
+     47.68
+    ],
+    "stop": [
+     53,
+     0,
+     125.69,
+     46.24
+    ],
+    "endPage": 51
+   },
+   {
+    "name": "Write",
+    "type": "Wizard",
+    "level": 1,
+    "page": 52,
+    "key": "write-52-1-12362",
+    "start": [
+     53,
+     1,
+     123.62,
+     304.0
+    ],
+    "stop": [
+     53,
+     1,
+     508.34,
+     303.28
+    ],
+    "endPage": 52
+   },
+   {
+    "name": "Proof from Teleportation",
+    "type": "Wizard",
+    "level": 3,
+    "page": 52,
+    "key": "prooffromteleportation-52-1-50834",
+    "start": [
+     53,
+     1,
+     508.34,
+     303.28
+    ],
+    "stop": [
+     54,
+     0,
+     329.02,
+     41.92
+    ],
+    "endPage": 53
+   },
+   {
+    "name": "Gemjump",
+    "type": "Wizard",
+    "level": 7,
+    "page": 53,
+    "key": "gemjump-53-0-32902",
+    "start": [
+     54,
+     0,
+     329.02,
+     41.92
+    ],
+    "stop": [
+     54,
+     1,
+     240.46,
+     299.2
+    ],
+    "endPage": 53
+   },
+   {
+    "name": "Gateway",
+    "type": "Wizard",
+    "level": 8,
+    "page": 53,
+    "key": "gateway-53-1-24046",
+    "start": [
+     54,
+     1,
+     240.46,
+     299.2
+    ],
+    "stop": [
+     55,
+     0,
+     160.34,
+     47.2
+    ],
+    "endPage": 54
+   },
+   {
+    "name": "Effulgent Epuration",
+    "type": "Wizard",
+    "level": 9,
+    "page": 54,
+    "key": "effulgentepuration-54-0-17498",
+    "start": [
+     55,
+     0,
+     174.98,
+     47.2
+    ],
+    "stop": [
+     56,
+     0,
+     232.38,
+     44.32
+    ],
+    "endPage": 55
+   },
+   {
+    "name": "Elminster\u2019s Evasion",
+    "type": "Wizard",
+    "level": 9,
+    "page": 55,
+    "key": "elminstersevasion-55-0-23238",
+    "start": [
+     56,
+     0,
+     232.38,
+     44.32
+    ],
+    "stop": [
+     56,
+     1,
+     166.38,
+     301.84
+    ],
+    "endPage": 55
+   },
+   {
+    "name": "Phezult\u2019s Sleep of Ages",
+    "type": "Wizard",
+    "level": 9,
+    "page": 55,
+    "key": "phezultssleepofages-55-1-16638",
+    "start": [
+     56,
+     1,
+     166.38,
+     301.84
+    ],
+    "stop": [
+     57,
+     1,
+     152.18,
+     301.6
+    ],
+    "endPage": 56
+   },
+   {
+    "name": "Worldwalk",
+    "type": "Wizard",
+    "level": 9,
+    "page": 56,
+    "key": "worldwalk-56-1-15218",
+    "start": [
+     57,
+     1,
+     152.18,
+     301.6
+    ],
+    "stop": [
+     58,
+     0,
+     119.17,
+     47.2
+    ],
+    "endPage": 56
+   },
+   {
+    "name": "Firestaff",
+    "type": "Wizard",
+    "level": 2,
+    "page": 57,
+    "key": "firestaff-57-1-41374",
+    "start": [
+     58,
+     1,
+     413.74,
+     304.0
+    ],
+    "stop": [
+     59,
+     0,
+     118.78,
+     40.48
+    ],
+    "endPage": 57
+   },
+   {
+    "name": "Slumberward",
+    "type": "Wizard",
+    "level": 2,
+    "page": 58,
+    "key": "slumberward-58-0-11878",
+    "start": [
+     59,
+     0,
+     118.78,
+     40.48
+    ],
+    "stop": [
+     59,
+     0,
+     360.22,
+     40.0
+    ],
+    "endPage": 58
+   },
+   {
+    "name": "Geirdorn\u2019s Grappling Grasp",
+    "type": "Wizard",
+    "level": 4,
+    "page": 58,
+    "key": "geirdornsgrapplinggrasp-58-0-36022",
+    "start": [
+     59,
+     0,
+     360.22,
+     40.0
+    ],
+    "stop": [
+     59,
+     1,
+     206.14,
+     296.8
+    ],
+    "endPage": 58
+   },
+   {
+    "name": "Morgannaver\u2019s Sting",
+    "type": "Wizard",
+    "level": 5,
+    "page": 58,
+    "key": "morgannaverssting-58-1-20614",
+    "start": [
+     59,
+     1,
+     206.14,
+     296.8
+    ],
+    "stop": [
+     60,
+     0,
+     126.38,
+     52.72
+    ],
+    "endPage": 58
+   },
+   {
+    "name": "Fellblade",
+    "type": "Wizard",
+    "level": 6,
+    "page": 60,
+    "key": "fellblade-60-0-12046",
+    "start": [
+     61,
+     0,
+     120.46,
+     40.48
+    ],
+    "stop": [
+     61,
+     0,
+     593.02,
+     39.76
+    ],
+    "endPage": 60
+   },
+   {
+    "name": "Disruption",
+    "type": "Wizard",
+    "level": 9,
+    "page": 60,
+    "key": "disruption-60-0-59302",
+    "start": [
+     61,
+     0,
+     593.02,
+     39.76
+    ],
+    "stop": [
+     61,
+     1,
+     296.14,
+     297.52
+    ],
+    "endPage": 60
+   },
+   {
+    "name": "Immunity to Undeath",
+    "type": "Wizard",
+    "level": 9,
+    "page": 60,
+    "key": "immunitytoundeath-60-1-29614",
+    "start": [
+     61,
+     1,
+     296.14,
+     297.52
+    ],
+    "stop": [
+     62,
+     1,
+     519.62,
+     302.56
+    ],
+    "endPage": 61
+   },
+   {
+    "name": "Smoke Ghost (Priest Spell)",
+    "type": "Priest",
+    "level": 4,
+    "page": 61,
+    "key": "smokeghostpriestspell-61-1-51962",
+    "start": [
+     62,
+     1,
+     519.62,
+     302.56
+    ],
+    "stop": [
+     63,
+     1,
+     125.1,
+     299.68
+    ],
+    "endPage": 62
+   },
+   {
+    "name": "Quimby\u2019s Enchanting Gourmet",
+    "type": "Wizard",
+    "level": 2,
+    "page": 63,
+    "key": "quimbysenchantinggourmet-63-0-46226",
+    "start": [
+     64,
+     0,
+     462.26,
+     43.36
+    ],
+    "stop": [
+     67,
+     0,
+     123.25,
+     46.0
+    ],
+    "endPage": 65
+   },
+   {
+    "name": "Undead Familiar",
+    "type": "Wizard",
+    "level": 5,
+    "page": 67,
+    "key": "undeadfamiliar-67-0-12470",
+    "start": [
+     68,
+     0,
+     124.7,
+     49.12
+    ],
+    "stop": [
+     68,
+     1,
+     333.26,
+     306.88
+    ],
+    "endPage": 67
+   },
+   {
+    "name": "Evolve",
+    "type": "Wizard",
+    "level": 8,
+    "page": 67,
+    "key": "evolve-67-1-33326",
+    "start": [
+     68,
+     1,
+     333.26,
+     306.88
+    ],
+    "stop": [
+     69,
+     1,
+     288.54,
+     299.68
+    ],
+    "endPage": 68
+   },
+   {
+    "name": "Lifeblend",
+    "type": "Wizard",
+    "level": 9,
+    "page": 68,
+    "key": "lifeblend-68-1-28854",
+    "start": [
+     69,
+     1,
+     288.54,
+     299.68
+    ],
+    "stop": [
+     70,
+     0,
+     620.58,
+     50.08
+    ],
+    "endPage": 69
+   },
+   {
+    "name": "Forcewave",
+    "type": "Wizard",
+    "level": 2,
+    "page": 71,
+    "key": "forcewave-71-0-47230",
+    "start": [
+     72,
+     0,
+     472.3,
+     43.12
+    ],
+    "stop": [
+     72,
+     1,
+     285.58,
+     300.4
+    ],
+    "endPage": 71
+   },
+   {
+    "name": "Laeral\u2019s Aqueous Column",
+    "type": "Wizard",
+    "level": 4,
+    "page": 71,
+    "key": "laeralsaqueouscolumn-71-1-28558",
+    "start": [
+     72,
+     1,
+     285.58,
+     300.4
+    ],
+    "stop": [
+     73,
+     0,
+     165.62,
+     44.8
+    ],
+    "endPage": 72
+   },
+   {
+    "name": "Jhanifer\u2019s Deliquescence",
+    "type": "Wizard",
+    "level": 5,
+    "page": 72,
+    "key": "jhanifersdeliquescence-72-0-16562",
+    "start": [
+     73,
+     0,
+     165.62,
+     44.8
+    ],
+    "stop": [
+     73,
+     0,
+     551.06,
+     43.6
+    ],
+    "endPage": 72
+   },
+   {
+    "name": "Blackstaff",
+    "type": "Wizard",
+    "level": 8,
+    "page": 72,
+    "key": "blackstaff-72-0-55106",
+    "start": [
+     73,
+     0,
+     551.06,
+     43.6
+    ],
+    "stop": [
+     74,
+     0,
+     121.37,
+     46.48
+    ],
+    "endPage": 72
+   },
+   {
+    "name": "Spidereyes",
+    "type": "Wizard",
+    "level": 1,
+    "page": 73,
+    "key": "spidereyes-73-0-44978",
+    "start": [
+     74,
+     0,
+     449.78,
+     46.24
+    ],
+    "stop": [
+     74,
+     1,
+     449.54,
+     303.28
+    ],
+    "endPage": 73
+   },
+   {
+    "name": "Ghost Pipes",
+    "type": "Wizard",
+    "level": 3,
+    "page": 73,
+    "key": "ghostpipes-73-1-44954",
+    "start": [
+     74,
+     1,
+     449.54,
+     303.28
+    ],
+    "stop": [
+     75,
+     1,
+     251.02,
+     299.44
+    ],
+    "endPage": 74
+   },
+   {
+    "name": "Hover",
+    "type": "Wizard",
+    "level": 3,
+    "page": 74,
+    "key": "hover-74-1-25102",
+    "start": [
+     75,
+     1,
+     251.02,
+     299.44
+    ],
+    "stop": [
+     76,
+     0,
+     130.61,
+     43.12
+    ],
+    "endPage": 74
+   },
+   {
+    "name": "Color",
+    "type": "Wizard",
+    "level": 1,
+    "page": 82,
+    "key": "color-82-0-51842",
+    "start": [
+     83,
+     0,
+     518.42,
+     46.72
+    ],
+    "stop": [
+     83,
+     1,
+     254.18,
+     304.0
+    ],
+    "endPage": 82
+   },
+   {
+    "name": "FLash",
+    "type": "Wizard",
+    "level": 2,
+    "page": 82,
+    "key": "flash-82-1-25418",
+    "start": [
+     83,
+     1,
+     254.18,
+     304.0
+    ],
+    "stop": [
+     84,
+     0,
+     124.3,
+     44.56
+    ],
+    "endPage": 82
+   },
+   {
+    "name": "Paralyze",
+    "type": "Wizard",
+    "level": 3,
+    "page": 83,
+    "key": "paralyze-83-0-12430",
+    "start": [
+     84,
+     0,
+     124.3,
+     44.56
+    ],
+    "stop": [
+     84,
+     0,
+     342.46,
+     44.32
+    ],
+    "endPage": 83
+   },
+   {
+    "name": "Skywrite",
+    "type": "Wizard",
+    "level": 3,
+    "page": 83,
+    "key": "skywrite-83-0-34246",
+    "start": [
+     84,
+     0,
+     342.46,
+     44.32
+    ],
+    "stop": [
+     85,
+     0,
+     123.49,
+     42.88
+    ],
+    "endPage": 83
+   },
+   {
+    "name": "Nchaser's Glowing Globe",
+    "type": "Wizard",
+    "level": 3,
+    "page": 87,
+    "key": "nchasersglowingglobe-87-1-12518",
+    "start": [
+     88,
+     1,
+     125.18,
+     298.96
+    ],
+    "stop": [
+     88,
+     1,
+     444.14,
+     297.76
+    ],
+    "endPage": 87
+   },
+   {
+    "name": "NuLathoe's Ninemen",
+    "type": "Wizard",
+    "level": 5,
+    "page": 87,
+    "key": "nulathoesninemen-87-1-44414",
+    "start": [
+     88,
+     1,
+     444.14,
+     297.76
+    ],
+    "stop": [
+     89,
+     0,
+     121.33,
+     45.52
+    ],
+    "endPage": 87
+   },
+   {
+    "name": "Encrypt",
+    "type": "Wizard",
+    "level": 4,
+    "page": 88,
+    "key": "encrypt-88-1-41638",
+    "start": [
+     89,
+     1,
+     416.38,
+     302.56
+    ],
+    "stop": [
+     90,
+     0,
+     233.98,
+     51.52
+    ],
+    "endPage": 89
+   },
+   {
+    "name": "Secure",
+    "type": "Wizard",
+    "level": 5,
+    "page": 89,
+    "key": "secure-89-0-23398",
+    "start": [
+     90,
+     0,
+     233.98,
+     51.52
+    ],
+    "stop": [
+     91,
+     0,
+     120.13,
+     41.92
+    ],
+    "endPage": 89
+   },
+   {
+    "name": "Bladethirst",
+    "type": "Wizard",
+    "level": 2,
+    "page": 90,
+    "key": "bladethirst-90-1-11878",
+    "start": [
+     91,
+     1,
+     118.78,
+     298.96
+    ],
+    "stop": [
+     91,
+     1,
+     404.62,
+     298.24
+    ],
+    "endPage": 90
+   },
+   {
+    "name": "Merald's Murderous Mist",
+    "type": "Wizard",
+    "level": 4,
+    "page": 90,
+    "key": "meraldsmurderousmist-90-1-40462",
+    "start": [
+     91,
+     1,
+     404.62,
+     298.24
+    ],
+    "stop": [
+     92,
+     0,
+     229.94,
+     43.36
+    ],
+    "endPage": 91
+   },
+   {
+    "name": "Spell Engine",
+    "type": "Wizard",
+    "level": 8,
+    "page": 91,
+    "key": "spellengine-91-0-22994",
+    "start": [
+     92,
+     0,
+     229.94,
+     43.36
+    ],
+    "stop": [
+     93,
+     0,
+     122.05,
+     44.08
+    ],
+    "endPage": 91
+   },
+   {
+    "name": "Blacklight",
+    "type": "Wizard",
+    "level": 3,
+    "page": 94,
+    "key": "blacklight-94-1-12286",
+    "start": [
+     95,
+     1,
+     122.86,
+     301.6
+    ],
+    "stop": [
+     95,
+     1,
+     528.94,
+     301.84
+    ],
+    "endPage": 94
+   },
+   {
+    "name": "Mailed Might",
+    "type": "Wizard",
+    "level": 3,
+    "page": 94,
+    "key": "mailedmight-94-1-52894",
+    "start": [
+     95,
+     1,
+     528.94,
+     301.84
+    ],
+    "stop": [
+     96,
+     0,
+     376.1,
+     46.72
+    ],
+    "endPage": 95
+   },
+   {
+    "name": "Plague",
+    "type": "Wizard",
+    "level": 4,
+    "page": 95,
+    "key": "plague-95-0-37610",
+    "start": [
+     96,
+     0,
+     376.1,
+     46.72
+    ],
+    "stop": [
+     96,
+     1,
+     177.62,
+     304.0
+    ],
+    "endPage": 95
+   },
+   {
+    "name": "Power Ward, Silence",
+    "type": "Wizard",
+    "level": 6,
+    "page": 95,
+    "key": "powerwardsilence-95-1-17762",
+    "start": [
+     96,
+     1,
+     177.62,
+     304.0
+    ],
+    "stop": [
+     96,
+     1,
+     474.74,
+     304.0
+    ],
+    "endPage": 95
+   },
+   {
+    "name": "Turnshadow",
+    "type": "Wizard",
+    "level": 6,
+    "page": 95,
+    "key": "turnshadow-95-1-47474",
+    "start": [
+     96,
+     1,
+     474.74,
+     304.0
+    ],
+    "stop": [
+     97,
+     0,
+     232.06,
+     42.16
+    ],
+    "endPage": 96
+   },
+   {
+    "name": "Khelben\u2019s Warding Whip",
+    "type": "Wizard",
+    "level": 7,
+    "page": 96,
+    "key": "khelbenswardingwhip-96-0-23206",
+    "start": [
+     97,
+     0,
+     232.06,
+     42.16
+    ],
+    "stop": [
+     99,
+     0,
+     119.17,
+     46.72
+    ],
+    "endPage": 96
+   },
+   {
+    "name": "Nightscar",
+    "type": "Wizard",
+    "level": 3,
+    "page": 98,
+    "key": "nightscar-98-0-57958",
+    "start": [
+     99,
+     0,
+     579.58,
+     46.24
+    ],
+    "stop": [
+     100,
+     0,
+     119.02,
+     38.56
+    ],
+    "endPage": 98
+   },
+   {
+    "name": "Backlash",
+    "type": "Wizard",
+    "level": 4,
+    "page": 99,
+    "key": "backlash-99-0-11902",
+    "start": [
+     100,
+     0,
+     119.02,
+     38.56
+    ],
+    "stop": [
+     100,
+     0,
+     525.82,
+     39.28
+    ],
+    "endPage": 99
+   },
+   {
+    "name": "Missile Mastery",
+    "type": "Wizard",
+    "level": 4,
+    "page": 99,
+    "key": "missilemastery-99-0-52582",
+    "start": [
+     100,
+     0,
+     525.82,
+     39.28
+    ],
+    "stop": [
+     100,
+     1,
+     260.14,
+     296.08
+    ],
+    "endPage": 99
+   },
+   {
+    "name": "Ironguard",
+    "type": "Wizard",
+    "level": 5,
+    "page": 99,
+    "key": "ironguard-99-1-26014",
+    "start": [
+     100,
+     1,
+     260.14,
+     296.08
+    ],
+    "stop": [
+     101,
+     0,
+     119.25,
+     50.32
+    ],
+    "endPage": 99
+   },
+   {
+    "name": "Circle Dance",
+    "type": "Wizard",
+    "level": 2,
+    "page": 100,
+    "key": "circledance-100-1-25254",
+    "start": [
+     101,
+     1,
+     252.54,
+     306.64
+    ],
+    "stop": [
+     102,
+     0,
+     277.7,
+     39.52
+    ],
+    "endPage": 101
+   },
+   {
+    "name": "Skyhook",
+    "type": "Wizard",
+    "level": 2,
+    "page": 101,
+    "key": "skyhook-101-0-27770",
+    "start": [
+     102,
+     0,
+     277.7,
+     39.52
+    ],
+    "stop": [
+     102,
+     1,
+     123.14,
+     296.8
+    ],
+    "endPage": 101
+   },
+   {
+    "name": "Firebrand",
+    "type": "Wizard",
+    "level": 4,
+    "page": 101,
+    "key": "firebrand-101-1-12314",
+    "start": [
+     102,
+     1,
+     123.14,
+     296.8
+    ],
+    "stop": [
+     103,
+     0,
+     385.18,
+     49.6
+    ],
+    "endPage": 102
+   },
+   {
+    "name": "Shandaril's Tracer",
+    "type": "Wizard",
+    "level": 5,
+    "page": 102,
+    "key": "shandarilstracer-102-0-38518",
+    "start": [
+     103,
+     0,
+     385.18,
+     49.6
+    ],
+    "stop": [
+     103,
+     1,
+     320.62,
+     305.92
+    ],
+    "endPage": 102
+   },
+   {
+    "name": "Watchware",
+    "type": "Wizard",
+    "level": 4,
+    "page": 103,
+    "key": "watchware-103-1-59950",
+    "start": [
+     104,
+     1,
+     599.5,
+     305.2
+    ],
+    "stop": [
+     105,
+     0,
+     410.22,
+     46.24
+    ],
+    "endPage": 104
+   },
+   {
+    "name": "Shroud of Flame",
+    "type": "Wizard",
+    "level": 5,
+    "page": 104,
+    "key": "shroudofflame-104-0-41022",
+    "start": [
+     105,
+     0,
+     410.22,
+     46.24
+    ],
+    "stop": [
+     105,
+     1,
+     212.7,
+     303.52
+    ],
+    "endPage": 104
+   },
+   {
+    "name": "Great Shout",
+    "type": "Wizard",
+    "level": 8,
+    "page": 104,
+    "key": "greatshout-104-1-21270",
+    "start": [
+     105,
+     1,
+     212.7,
+     303.52
+    ],
+    "stop": [
+     106,
+     0,
+     124.37,
+     48.64
+    ],
+    "endPage": 104
+   },
+   {
+    "name": "Cloak Undead",
+    "type": "Wizard",
+    "level": 2,
+    "page": 105,
+    "key": "cloakundead-105-0-48566",
+    "start": [
+     106,
+     0,
+     485.66,
+     48.16
+    ],
+    "stop": [
+     106,
+     1,
+     177.5,
+     305.44
+    ],
+    "endPage": 105
+   },
+   {
+    "name": "Revenance",
+    "type": "Wizard",
+    "level": 3,
+    "page": 105,
+    "key": "revenance-105-1-17750",
+    "start": [
+     106,
+     1,
+     177.5,
+     305.44
+    ],
+    "stop": [
+     106,
+     1,
+     507.26,
+     305.44
+    ],
+    "endPage": 105
+   },
+   {
+    "name": "Disguise Undead",
+    "type": "Wizard",
+    "level": 5,
+    "page": 105,
+    "key": "disguiseundead-105-1-50726",
+    "start": [
+     106,
+     1,
+     507.26,
+     305.44
+    ],
+    "stop": [
+     107,
+     1,
+     122.38,
+     304.24
+    ],
+    "endPage": 106
+   },
+   {
+    "name": "Imbue Undead with Spell Ability",
+    "type": "Wizard",
+    "level": 6,
+    "page": 106,
+    "key": "imbueundeadwithspellability-106-1-12238",
+    "start": [
+     107,
+     1,
+     122.38,
+     304.24
+    ],
+    "stop": [
+     107,
+     1,
+     518.14,
+     299.68
+    ],
+    "endPage": 106
+   },
+   {
+    "name": "Lich Touch",
+    "type": "Wizard",
+    "level": 6,
+    "page": 106,
+    "key": "lichtouch-106-1-51814",
+    "start": [
+     107,
+     1,
+     518.14,
+     299.68
+    ],
+    "stop": [
+     108,
+     0,
+     265.9,
+     46.96
+    ],
+    "endPage": 107
+   },
+   {
+    "name": "Master Undead",
+    "type": "Wizard",
+    "level": 9,
+    "page": 107,
+    "key": "masterundead-107-0-26590",
+    "start": [
+     108,
+     0,
+     265.9,
+     46.96
+    ],
+    "stop": [
+     109,
+     0,
+     127.41,
+     41.2
+    ],
+    "endPage": 107
+   },
+   {
+    "name": "Tasso\u2019s Shriek",
+    "type": "Wizard",
+    "level": 1,
+    "page": 108,
+    "key": "tassosshriek-108-1-12582",
+    "start": [
+     109,
+     1,
+     125.82,
+     298.24
+    ],
+    "stop": [
+     109,
+     1,
+     422.94,
+     297.76
+    ],
+    "endPage": 108
+   },
+   {
+    "name": "Shadow Bolt",
+    "type": "Wizard",
+    "level": 3,
+    "page": 108,
+    "key": "shadowbolt-108-1-42294",
+    "start": [
+     109,
+     1,
+     422.94,
+     297.76
+    ],
+    "stop": [
+     110,
+     0,
+     255.18,
+     49.12
+    ],
+    "endPage": 109
+   },
+   {
+    "name": "Shadow Skeleton",
+    "type": "Wizard",
+    "level": 4,
+    "page": 109,
+    "key": "shadowskeleton-109-0-25518",
+    "start": [
+     110,
+     0,
+     255.18,
+     49.12
+    ],
+    "stop": [
+     110,
+     1,
+     121.98,
+     306.16
+    ],
+    "endPage": 109
+   },
+   {
+    "name": "Chromatic Blade",
+    "type": "Wizard",
+    "level": 5,
+    "page": 109,
+    "key": "chromaticblade-109-1-12198",
+    "start": [
+     110,
+     1,
+     121.98,
+     306.16
+    ],
+    "stop": [
+     111,
+     0,
+     121.33,
+     41.68
+    ],
+    "endPage": 109
+   },
+   {
+    "name": "Undead Mount",
+    "type": "Wizard",
+    "level": 2,
+    "page": 110,
+    "key": "undeadmount-110-0-47158",
+    "start": [
+     111,
+     0,
+     471.58,
+     40.72
+    ],
+    "stop": [
+     111,
+     1,
+     438.94,
+     298.24
+    ],
+    "endPage": 110
+   },
+   {
+    "name": "Mummy Touch",
+    "type": "Wizard",
+    "level": 3,
+    "page": 110,
+    "key": "mummytouch-110-1-43894",
+    "start": [
+     111,
+     1,
+     438.94,
+     298.24
+    ],
+    "stop": [
+     112,
+     0,
+     293.5,
+     43.84
+    ],
+    "endPage": 111
+   },
+   {
+    "name": "Skull Watch",
+    "type": "Wizard",
+    "level": 3,
+    "page": 111,
+    "key": "skullwatch-111-0-29350",
+    "start": [
+     112,
+     0,
+     293.5,
+     43.84
+    ],
+    "stop": [
+     112,
+     1,
+     437.02,
+     300.64
+    ],
+    "endPage": 111
+   },
+   {
+    "name": "Improved Skull Watch",
+    "type": "Wizard",
+    "level": 5,
+    "page": 111,
+    "key": "improvedskullwatch-111-1-43702",
+    "start": [
+     112,
+     1,
+     437.02,
+     300.64
+    ],
+    "stop": [
+     113,
+     0,
+     294.94,
+     43.36
+    ],
+    "endPage": 112
+   },
+   {
+    "name": "Blade Of Doom",
+    "type": "Wizard",
+    "level": 6,
+    "page": 112,
+    "key": "bladeofdoom-112-0-29494",
+    "start": [
+     113,
+     0,
+     294.94,
+     43.36
+    ],
+    "stop": [
+     113,
+     1,
+     118.78,
+     300.88
+    ],
+    "endPage": 112
+   },
+   {
+    "name": "Virus Charm",
+    "type": "Wizard",
+    "level": 9,
+    "page": 112,
+    "key": "viruscharm-112-1-11878",
+    "start": [
+     113,
+     1,
+     118.78,
+     300.88
+    ],
+    "stop": [
+     114,
+     0,
+     125.97,
+     40.24
+    ],
+    "endPage": 112
+   },
+   {
+    "name": "Agannazar's Scorcher",
+    "type": "Wizard",
+    "level": 2,
+    "page": 113,
+    "key": "agannazarsscorcher-113-1-12438",
+    "start": [
+     114,
+     1,
+     124.38,
+     296.8
+    ],
+    "stop": [
+     114,
+     1,
+     476.46,
+     296.32
+    ],
+    "endPage": 113
+   },
+   {
+    "name": "ILyykur's Mantle",
+    "type": "Wizard",
+    "level": 4,
+    "page": 113,
+    "key": "ilyykursmantle-113-1-47646",
+    "start": [
+     114,
+     1,
+     476.46,
+     296.32
+    ],
+    "stop": [
+     115,
+     0,
+     234.78,
+     51.52
+    ],
+    "endPage": 114
+   },
+   {
+    "name": "Presper\u2019s Moonbow",
+    "type": "Wizard",
+    "level": 5,
+    "page": 114,
+    "key": "prespersmoonbow-114-0-23478",
+    "start": [
+     115,
+     0,
+     234.78,
+     51.52
+    ],
+    "stop": [
+     115,
+     1,
+     300.54,
+     308.32
+    ],
+    "endPage": 114
+   },
+   {
+    "name": "Grimwald's Graymantle",
+    "type": "Wizard",
+    "level": 6,
+    "page": 114,
+    "key": "grimwaldsgraymantle-114-1-30054",
+    "start": [
+     115,
+     1,
+     300.54,
+     308.32
+    ],
+    "stop": [
+     116,
+     0,
+     125.41,
+     40.48
+    ],
+    "endPage": 114
+   },
+   {
+    "name": "Ray of Ondovir",
+    "type": "Wizard",
+    "level": 2,
+    "page": 115,
+    "key": "rayofondovir-115-0-46462",
+    "start": [
+     116,
+     0,
+     464.62,
+     39.52
+    ],
+    "stop": [
+     116,
+     1,
+     311.26,
+     297.04
+    ],
+    "endPage": 115
+   },
+   {
+    "name": "Icelance",
+    "type": "Wizard",
+    "level": 3,
+    "page": 115,
+    "key": "icelance-115-1-31126",
+    "start": [
+     116,
+     1,
+     311.26,
+     297.04
+    ],
+    "stop": [
+     116,
+     1,
+     597.1,
+     296.32
+    ],
+    "endPage": 115
+   },
+   {
+    "name": "Xult\u2019s Magical Doom",
+    "type": "Wizard",
+    "level": 5,
+    "page": 115,
+    "key": "xultsmagicaldoom-115-1-59710",
+    "start": [
+     116,
+     1,
+     597.1,
+     296.32
+    ],
+    "stop": [
+     118,
+     0,
+     120.13,
+     40.24
+    ],
+    "endPage": 116
+   },
+   {
+    "name": "Wall Of Sand",
+    "type": "Wizard",
+    "level": 4,
+    "page": 119,
+    "key": "wallofsand-119-0-53786",
+    "start": [
+     120,
+     0,
+     537.86,
+     41.68
+    ],
+    "stop": [
+     120,
+     1,
+     317.78,
+     298.24
+    ],
+    "endPage": 119
+   },
+   {
+    "name": "Ruby Ray of Reversal",
+    "type": "Wizard",
+    "level": 7,
+    "page": 119,
+    "key": "rubyrayofreversal-119-1-31778",
+    "start": [
+     120,
+     1,
+     317.78,
+     298.24
+    ],
+    "stop": [
+     121,
+     0,
+     307.26,
+     49.36
+    ],
+    "endPage": 120
+   },
+   {
+    "name": "Spelltrap",
+    "type": "Wizard",
+    "level": 7,
+    "page": 120,
+    "key": "spelltrap-120-0-30726",
+    "start": [
+     121,
+     0,
+     307.26,
+     49.36
+    ],
+    "stop": [
+     122,
+     1,
+     117.58,
+     301.84
+    ],
+    "endPage": 121
+   },
+   {
+    "name": "Spellstrike",
+    "type": "Wizard",
+    "level": 9,
+    "page": 121,
+    "key": "spellstrike-121-1-11758",
+    "start": [
+     122,
+     1,
+     117.58,
+     301.84
+    ],
+    "stop": [
+     123,
+     0,
+     124.21,
+     45.04
+    ],
+    "endPage": 121
+   },
+   {
+    "name": "Dire Charm",
+    "type": "Wizard",
+    "level": 3,
+    "page": 122,
+    "key": "direcharm-122-0-49606",
+    "start": [
+     123,
+     0,
+     496.06,
+     44.32
+    ],
+    "stop": [
+     123,
+     1,
+     298.06,
+     301.12
+    ],
+    "endPage": 122
+   },
+   {
+    "name": "Vipergout",
+    "type": "Wizard",
+    "level": 7,
+    "page": 122,
+    "key": "vipergout-122-1-29806",
+    "start": [
+     123,
+     1,
+     298.06,
+     301.12
+    ],
+    "stop": [
+     124,
+     0,
+     283.66,
+     46.24
+    ],
+    "endPage": 123
+   },
+   {
+    "name": "The Simbul\u2019s Synostodweomer",
+    "type": "Wizard",
+    "level": 7,
+    "page": 123,
+    "key": "thesimbulssynostodweomer-123-0-28366",
+    "start": [
+     124,
+     0,
+     283.66,
+     46.24
+    ],
+    "stop": [
+     125,
+     0,
+     121.09,
+     42.64
+    ],
+    "endPage": 123
+   },
+   {
+    "name": "Laeral\u2019s Dancing Dweomer",
+    "type": "Wizard",
+    "level": 3,
+    "page": 124,
+    "key": "laeralsdancingdweomer-124-1-11950",
+    "start": [
+     125,
+     1,
+     119.5,
+     299.69
+    ],
+    "stop": [
+     125,
+     1,
+     383.26,
+     299.2
+    ],
+    "endPage": 124
+   },
+   {
+    "name": "Tasirin\u2019s Haunted Sleep",
+    "type": "Wizard",
+    "level": 3,
+    "page": 124,
+    "key": "tasirinshauntedsleep-124-1-38326",
+    "start": [
+     125,
+     1,
+     383.26,
+     299.2
+    ],
+    "stop": [
+     126,
+     0,
+     331.66,
+     47.44
+    ],
+    "endPage": 125
+   },
+   {
+    "name": "Caligarde\u2019s Claw",
+    "type": "Wizard",
+    "level": 4,
+    "page": 125,
+    "key": "caligardesclaw-125-0-33166",
+    "start": [
+     126,
+     0,
+     331.66,
+     47.44
+    ],
+    "stop": [
+     126,
+     1,
+     287.26,
+     304.72
+    ],
+    "endPage": 125
+   },
+   {
+    "name": "Spendelarde\u2019s Chaser",
+    "type": "Wizard",
+    "level": 4,
+    "page": 125,
+    "key": "spendelardeschaser-125-1-28726",
+    "start": [
+     126,
+     1,
+     287.26,
+     304.72
+    ],
+    "stop": [
+     127,
+     0,
+     123.58,
+     40.96
+    ],
+    "endPage": 125
+   },
+   {
+    "name": "Tulrun\u2019s Tracer",
+    "type": "Wizard",
+    "level": 4,
+    "page": 126,
+    "key": "tulrunstracer-126-0-12358",
+    "start": [
+     127,
+     0,
+     123.58,
+     40.96
+    ],
+    "stop": [
+     127,
+     1,
+     123.34,
+     298.48
+    ],
+    "endPage": 126
+   },
+   {
+    "name": "Archveult\u2019s Skybolt",
+    "type": "Wizard",
+    "level": 6,
+    "page": 126,
+    "key": "archveultsskybolt-126-1-12334",
+    "start": [
+     127,
+     1,
+     123.34,
+     298.48
+    ],
+    "stop": [
+     128,
+     0,
+     123.1,
+     51.28
+    ],
+    "endPage": 126
+   },
+   {
+    "name": "Dismind",
+    "type": "Wizard",
+    "level": 9,
+    "page": 127,
+    "key": "dismind-127-0-12310",
+    "start": [
+     128,
+     0,
+     123.1,
+     51.28
+    ],
+    "stop": [
+     128,
+     0,
+     387.87,
+     57.76
+    ],
+    "endPage": 127
+   }
+  ]
+ }
+}

@@ -1,0 +1,3992 @@
+[
+  {
+    "name": "Advanced Sunshine",
+    "type": "Priest",
+    "level": 4,
+    "variant": "Amaunator",
+    "page": 29,
+    "endPage": 29,
+    "key": "amaunator-priest-4-advancedsunshine",
+    "start": [
+      29,
+      0,
+      542.84
+    ],
+    "stop": [
+      29,
+      1,
+      130.56
+    ]
+  },
+  {
+    "name": "Akadi's Vortex",
+    "type": "Priest",
+    "level": 7,
+    "variant": "Akadi",
+    "page": 26,
+    "endPage": 26,
+    "key": "akadi-priest-7-akadisvortex",
+    "start": [
+      26,
+      1,
+      265.31
+    ],
+    "stop": [
+      26,
+      1,
+      427.31
+    ]
+  },
+  {
+    "name": "Amanuensis",
+    "type": "Priest",
+    "level": 3,
+    "variant": "Deneir",
+    "page": 56,
+    "endPage": 56,
+    "key": "deneir-priest-3-amanuensis",
+    "start": [
+      56,
+      1,
+      263.11
+    ],
+    "stop": [
+      56,
+      1,
+      603.85
+    ]
+  },
+  {
+    "name": "Amaunator's Uncertainty",
+    "type": "Priest",
+    "level": 2,
+    "variant": "Amaunator",
+    "page": 29,
+    "endPage": 29,
+    "key": "amaunator-priest-2-amaunatorsuncertainty",
+    "start": [
+      29,
+      0,
+      353.72
+    ],
+    "stop": [
+      29,
+      0,
+      533.19
+    ]
+  },
+  {
+    "name": "Animal Sight",
+    "type": "Priest",
+    "level": 4,
+    "variant": "Malar",
+    "page": 107,
+    "endPage": 108,
+    "key": "malar-priest-4-animalsight",
+    "start": [
+      107,
+      1,
+      634.97
+    ],
+    "stop": [
+      108,
+      0,
+      130.67
+    ]
+  },
+  {
+    "name": "Animal Transfer",
+    "type": "Priest",
+    "level": 6,
+    "variant": "Malar",
+    "page": 108,
+    "endPage": 108,
+    "key": "malar-priest-6-animaltransfer",
+    "start": [
+      108,
+      1,
+      155.74
+    ],
+    "stop": [
+      108,
+      1,
+      488.62
+    ]
+  },
+  {
+    "name": "Anyspell",
+    "type": "Priest",
+    "level": 4,
+    "variant": "Mystra",
+    "page": 130,
+    "endPage": 131,
+    "key": "mystra-priest-4-anyspell",
+    "start": [
+      130,
+      1,
+      588.92
+    ],
+    "stop": [
+      131,
+      0,
+      155.82
+    ]
+  },
+  {
+    "name": "Armor of Darkness",
+    "type": "Priest",
+    "level": 3,
+    "variant": "Shar",
+    "page": 142,
+    "endPage": 142,
+    "key": "shar-priest-3-armorofdarkness",
+    "start": [
+      142,
+      0,
+      210.24
+    ],
+    "stop": [
+      142,
+      0,
+      434.41
+    ]
+  },
+  {
+    "name": "Attraction",
+    "type": "Priest",
+    "level": 2,
+    "variant": "Bhaal",
+    "page": 47,
+    "endPage": 47,
+    "key": "bhaal-priest-2-attraction",
+    "start": [
+      47,
+      0,
+      562.89
+    ],
+    "stop": [
+      47,
+      1,
+      164.43
+    ]
+  },
+  {
+    "name": "Azuth's Exalted Triad",
+    "type": "Priest",
+    "level": 5,
+    "variant": "Azuth",
+    "page": 36,
+    "endPage": 36,
+    "key": "azuth-priest-5-azuthsexaltedtriad",
+    "start": [
+      36,
+      0,
+      316.34
+    ],
+    "stop": [
+      36,
+      0,
+      568.79
+    ]
+  },
+  {
+    "name": "Azuth's Exalted Triad",
+    "type": "Wizard",
+    "level": 5,
+    "variant": "Azuth",
+    "page": 36,
+    "endPage": 36,
+    "key": "azuth-wizard-5-azuthsexaltedtriad",
+    "start": [
+      36,
+      0,
+      316.34
+    ],
+    "stop": [
+      36,
+      0,
+      568.79
+    ]
+  },
+  {
+    "name": "Azuth's Fedensor",
+    "type": "Priest",
+    "level": 4,
+    "variant": "Azuth",
+    "page": 36,
+    "endPage": 36,
+    "key": "azuth-priest-4-azuthsfedensor",
+    "start": [
+      36,
+      0,
+      144.74
+    ],
+    "stop": [
+      36,
+      0,
+      305.66
+    ]
+  },
+  {
+    "name": "Azuth's Fedensor",
+    "type": "Wizard",
+    "level": 4,
+    "variant": "Azuth",
+    "page": 36,
+    "endPage": 36,
+    "key": "azuth-wizard-4-azuthsfedensor",
+    "start": [
+      36,
+      0,
+      144.74
+    ],
+    "stop": [
+      36,
+      0,
+      305.66
+    ]
+  },
+  {
+    "name": "Azuth's Spell Shield",
+    "type": "Priest",
+    "level": 7,
+    "variant": "Azuth",
+    "page": 36,
+    "endPage": 36,
+    "key": "azuth-priest-7-azuthsspellshield",
+    "start": [
+      36,
+      0,
+      577.46
+    ],
+    "stop": [
+      36,
+      1,
+      38.0
+    ]
+  },
+  {
+    "name": "Azuth's Spell Shield",
+    "type": "Wizard",
+    "level": 7,
+    "variant": "Azuth",
+    "page": 36,
+    "endPage": 36,
+    "key": "azuth-wizard-7-azuthsspellshield",
+    "start": [
+      36,
+      0,
+      577.46
+    ],
+    "stop": [
+      36,
+      1,
+      38.0
+    ]
+  },
+  {
+    "name": "Bane of Beshaba",
+    "type": "Priest",
+    "level": 2,
+    "variant": "Beshaba",
+    "page": 44,
+    "endPage": 44,
+    "key": "beshaba-priest-2-baneofbeshaba",
+    "start": [
+      44,
+      1,
+      66.53
+    ],
+    "stop": [
+      44,
+      1,
+      354.94
+    ]
+  },
+  {
+    "name": "Banish Blight",
+    "type": "Priest",
+    "level": 2,
+    "variant": "Mielikki",
+    "page": 115,
+    "endPage": 115,
+    "key": "mielikki-priest-2-banishblight",
+    "start": [
+      115,
+      0,
+      266.31
+    ],
+    "stop": [
+      115,
+      0,
+      545.85
+    ]
+  },
+  {
+    "name": "Banish Flame",
+    "type": "Priest",
+    "level": 1,
+    "variant": "Kossuth",
+    "page": 90,
+    "endPage": 90,
+    "key": "kossuth-priest-1-banishflame",
+    "start": [
+      90,
+      1,
+      67.53
+    ],
+    "stop": [
+      90,
+      1,
+      232.23
+    ]
+  },
+  {
+    "name": "Battle Song",
+    "type": "Priest",
+    "level": 2,
+    "variant": "Milil",
+    "page": 118,
+    "endPage": 118,
+    "key": "milil-priest-2-battlesong",
+    "start": [
+      118,
+      0,
+      607.49
+    ],
+    "stop": [
+      118,
+      1,
+      129.05
+    ]
+  },
+  {
+    "name": "Battletide",
+    "type": "Priest",
+    "level": 5,
+    "variant": "Iyachtu Xvim",
+    "page": 84,
+    "endPage": 84,
+    "key": "iyachtuxvim-priest-5-battletide",
+    "start": [
+      84,
+      1,
+      299.77
+    ],
+    "stop": [
+      84,
+      1,
+      555.8
+    ]
+  },
+  {
+    "name": "Beast Claw",
+    "type": "Priest",
+    "level": 2,
+    "variant": "Malar",
+    "page": 107,
+    "endPage": 107,
+    "key": "malar-priest-2-beastclaw",
+    "start": [
+      107,
+      1,
+      373.13
+    ],
+    "stop": [
+      107,
+      1,
+      624.94
+    ]
+  },
+  {
+    "name": "Black Talon",
+    "type": "Priest",
+    "level": 2,
+    "variant": "Cyric",
+    "page": 53,
+    "endPage": 53,
+    "key": "cyric-priest-2-blacktalon",
+    "start": [
+      53,
+      1,
+      65.56
+    ],
+    "stop": [
+      53,
+      1,
+      219.34
+    ]
+  },
+  {
+    "name": "Blacklight",
+    "type": "Priest",
+    "level": 3,
+    "variant": "Ibrandul",
+    "page": 74,
+    "endPage": 74,
+    "key": "ibrandul-priest-3-blacklight",
+    "start": [
+      74,
+      1,
+      48.07
+    ],
+    "stop": [
+      74,
+      1,
+      318.46
+    ]
+  },
+  {
+    "name": "Bladebless",
+    "type": "Priest",
+    "level": 7,
+    "variant": "Tempus",
+    "page": 162,
+    "endPage": 162,
+    "key": "tempus-priest-7-bladebless",
+    "start": [
+      162,
+      0,
+      478.32
+    ],
+    "stop": [
+      162,
+      1,
+      39.25
+    ]
+  },
+  {
+    "name": "BlastofPain",
+    "type": "Priest",
+    "level": 5,
+    "variant": "Ilmater",
+    "page": 77,
+    "endPage": 78,
+    "key": "ilmater-priest-5-blastofpain",
+    "start": [
+      77,
+      1,
+      679.95
+    ],
+    "stop": [
+      78,
+      0,
+      359.08
+    ]
+  },
+  {
+    "name": "Bliss",
+    "type": "Priest",
+    "level": 2,
+    "variant": "Lliira",
+    "page": 100,
+    "endPage": 100,
+    "key": "lliira-priest-2-bliss",
+    "start": [
+      100,
+      0,
+      563.33
+    ],
+    "stop": [
+      100,
+      1,
+      112.01
+    ]
+  },
+  {
+    "name": "BoltofGlory",
+    "type": "Priest",
+    "level": 6,
+    "variant": "Torm",
+    "page": 166,
+    "endPage": 166,
+    "key": "torm-priest-6-boltofglory",
+    "start": [
+      166,
+      0,
+      303.15
+    ],
+    "stop": [
+      166,
+      0,
+      554.67
+    ]
+  },
+  {
+    "name": "Bone Bite",
+    "type": "Priest",
+    "level": 2,
+    "variant": "Myrkul",
+    "page": 127,
+    "endPage": 127,
+    "key": "myrkul-priest-2-bonebite",
+    "start": [
+      127,
+      0,
+      652.8
+    ],
+    "stop": [
+      127,
+      1,
+      238.02
+    ]
+  },
+  {
+    "name": "Boon of Lathander",
+    "type": "Priest",
+    "level": 4,
+    "variant": "Lathander",
+    "page": 93,
+    "endPage": 93,
+    "key": "lathander-priest-4-boonoflathander",
+    "start": [
+      93,
+      0,
+      48.5
+    ],
+    "stop": [
+      93,
+      0,
+      192.44
+    ]
+  },
+  {
+    "name": "Briartangle",
+    "type": "Priest",
+    "level": 4,
+    "variant": "Silvanus",
+    "page": 147,
+    "endPage": 147,
+    "key": "silvanus-priest-4-briartangle",
+    "start": [
+      147,
+      1,
+      68.81
+    ],
+    "stop": [
+      147,
+      1,
+      471.53
+    ]
+  },
+  {
+    "name": "Calm Winds",
+    "type": "Priest",
+    "level": 4,
+    "variant": "Akadi",
+    "page": 26,
+    "endPage": 26,
+    "key": "akadi-priest-4-calmwinds",
+    "start": [
+      26,
+      0,
+      363.95
+    ],
+    "stop": [
+      26,
+      0,
+      534.83
+    ]
+  },
+  {
+    "name": "Candle of Calm",
+    "type": "Priest",
+    "level": 5,
+    "variant": "Lliira",
+    "page": 100,
+    "endPage": 100,
+    "key": "lliira-priest-5-candleofcalm",
+    "start": [
+      100,
+      1,
+      347.33
+    ],
+    "stop": [
+      100,
+      1,
+      624.13
+    ]
+  },
+  {
+    "name": "Chilling Scythe",
+    "type": "Priest",
+    "level": 2,
+    "variant": "Kelemvor",
+    "page": 87,
+    "endPage": 87,
+    "key": "kelemvor-priest-2-chillingscythe",
+    "start": [
+      87,
+      0,
+      634.78
+    ],
+    "stop": [
+      87,
+      1,
+      201.78
+    ]
+  },
+  {
+    "name": "Clear Air",
+    "type": "Priest",
+    "level": 4,
+    "variant": "Akadi",
+    "page": 26,
+    "endPage": 26,
+    "key": "akadi-priest-4-clearair",
+    "start": [
+      26,
+      0,
+      534.83
+    ],
+    "stop": [
+      26,
+      0,
+      678.83
+    ]
+  },
+  {
+    "name": "Cloud of Pestilence",
+    "type": "Priest",
+    "level": 4,
+    "variant": "Talona",
+    "page": 154,
+    "endPage": 155,
+    "key": "talona-priest-4-cloudofpestilence",
+    "start": [
+      154,
+      1,
+      398.12
+    ],
+    "stop": [
+      155,
+      0,
+      203.66
+    ]
+  },
+  {
+    "name": "Cloudburst",
+    "type": "Priest",
+    "level": 3,
+    "variant": "Istishia",
+    "page": 81,
+    "endPage": 81,
+    "key": "istishia-priest-3-cloudburst",
+    "start": [
+      81,
+      0,
+      265.53
+    ],
+    "stop": [
+      81,
+      0,
+      472.65
+    ]
+  },
+  {
+    "name": "Compel",
+    "type": "Priest",
+    "level": 3,
+    "variant": "Torm",
+    "page": 165,
+    "endPage": 165,
+    "key": "torm-priest-3-compel",
+    "start": [
+      165,
+      1,
+      311.35
+    ],
+    "stop": [
+      165,
+      1,
+      581.59
+    ]
+  },
+  {
+    "name": "Conjure Air Elemental",
+    "type": "Priest",
+    "level": 7,
+    "variant": "Akadi",
+    "page": 26,
+    "endPage": 26,
+    "key": "akadi-priest-7-conjureairelemental",
+    "start": [
+      26,
+      1,
+      427.31
+    ],
+    "stop": [
+      26,
+      1,
+      579.95
+    ]
+  },
+  {
+    "name": "Conjure Nature Elemental",
+    "type": "Priest",
+    "level": 7,
+    "variant": "Chauntea",
+    "page": 51,
+    "endPage": 51,
+    "key": "chauntea-priest-7-conjurenatureelemental",
+    "start": [
+      51,
+      0,
+      89.67
+    ],
+    "stop": [
+      51,
+      0,
+      494.25
+    ]
+  },
+  {
+    "name": "Conjure Water Elemental",
+    "type": "Priest",
+    "level": 6,
+    "variant": "Istishia",
+    "page": 81,
+    "endPage": 81,
+    "key": "istishia-priest-6-conjurewaterelemental",
+    "start": [
+      81,
+      1,
+      444.65
+    ],
+    "stop": [
+      81,
+      1,
+      625.44
+    ]
+  },
+  {
+    "name": "Control Vapor",
+    "type": "Priest",
+    "level": 5,
+    "variant": "Eldath",
+    "page": 60,
+    "endPage": 61,
+    "key": "eldath-priest-5-controlvapor",
+    "start": [
+      60,
+      1,
+      659.31
+    ],
+    "stop": [
+      61,
+      0,
+      258.01
+    ]
+  },
+  {
+    "name": "Corrupt",
+    "type": "Priest",
+    "level": 4,
+    "variant": "Myrkul",
+    "page": 127,
+    "endPage": 127,
+    "key": "myrkul-priest-4-corrupt",
+    "start": [
+      127,
+      1,
+      246.73
+    ],
+    "stop": [
+      127,
+      1,
+      589.14
+    ]
+  },
+  {
+    "name": "Create Baneguard",
+    "type": "Priest",
+    "level": 6,
+    "variant": "Bane",
+    "page": 40,
+    "endPage": 40,
+    "key": "bane-priest-6-createbaneguard",
+    "start": [
+      40,
+      1,
+      498.53
+    ],
+    "stop": [
+      40,
+      1,
+      660.77
+    ]
+  },
+  {
+    "name": "Create Direguard",
+    "type": "Priest",
+    "level": 7,
+    "variant": "Cyric",
+    "page": 54,
+    "endPage": 54,
+    "key": "cyric-priest-7-createdireguard",
+    "start": [
+      54,
+      0,
+      81.54
+    ],
+    "stop": [
+      54,
+      0,
+      248.4
+    ]
+  },
+  {
+    "name": "Create Ibrandlin",
+    "type": "Priest",
+    "level": 6,
+    "variant": "Ibrandul",
+    "page": 75,
+    "endPage": 75,
+    "key": "ibrandul-priest-6-createibrandlin",
+    "start": [
+      75,
+      0,
+      49.23
+    ],
+    "stop": [
+      75,
+      0,
+      602.86
+    ]
+  },
+  {
+    "name": "Create Treant",
+    "type": "Priest",
+    "level": 7,
+    "variant": "Mietikki",
+    "page": 116,
+    "endPage": 116,
+    "key": "mietikki-priest-7-createtreant",
+    "start": [
+      116,
+      0,
+      229.23
+    ],
+    "stop": [
+      116,
+      0,
+      385.37
+    ]
+  },
+  {
+    "name": "Creature of Darkness",
+    "type": "Priest",
+    "level": 4,
+    "variant": "Shar",
+    "page": 142,
+    "endPage": 142,
+    "key": "shar-priest-4-creatureofdarkness",
+    "start": [
+      142,
+      1,
+      48.01
+    ],
+    "stop": [
+      142,
+      1,
+      345.19
+    ]
+  },
+  {
+    "name": "Dance of Pain",
+    "type": "Priest",
+    "level": 3,
+    "variant": "Loviatar",
+    "page": 104,
+    "endPage": 104,
+    "key": "loviatar-priest-3-danceofpain",
+    "start": [
+      104,
+      1,
+      326.49
+    ],
+    "stop": [
+      104,
+      1,
+      561.21
+    ]
+  },
+  {
+    "name": "Dance of the Fallen",
+    "type": "Priest",
+    "level": 6,
+    "variant": "Tempus",
+    "page": 162,
+    "endPage": 162,
+    "key": "tempus-priest-6-danceofthefallen",
+    "start": [
+      162,
+      0,
+      48.13
+    ],
+    "stop": [
+      162,
+      0,
+      469.2
+    ]
+  },
+  {
+    "name": "Dark Aura",
+    "type": "Priest",
+    "level": 4,
+    "variant": "Cyric",
+    "page": 53,
+    "endPage": 53,
+    "key": "cyric-priest-4-darkaura",
+    "start": [
+      53,
+      1,
+      228.05
+    ],
+    "stop": [
+      53,
+      1,
+      479.81
+    ]
+  },
+  {
+    "name": "Dark Path",
+    "type": "Priest",
+    "level": 1,
+    "variant": "Ibrandul",
+    "page": 74,
+    "endPage": 74,
+    "key": "ibrandul-priest-1-darkpath",
+    "start": [
+      74,
+      0,
+      326.17
+    ],
+    "stop": [
+      74,
+      1,
+      39.1
+    ]
+  },
+  {
+    "name": "Dark Promise",
+    "type": "Priest",
+    "level": 5,
+    "variant": "Bane",
+    "page": 40,
+    "endPage": 40,
+    "key": "bane-priest-5-darkpromise",
+    "start": [
+      40,
+      0,
+      381.89
+    ],
+    "stop": [
+      40,
+      0,
+      669.89
+    ]
+  },
+  {
+    "name": "Darkbolt",
+    "type": "Priest",
+    "level": 4,
+    "variant": "Shar",
+    "page": 142,
+    "endPage": 142,
+    "key": "shar-priest-4-darkbolt",
+    "start": [
+      142,
+      1,
+      345.19
+    ],
+    "stop": [
+      142,
+      1,
+      503.57
+    ]
+  },
+  {
+    "name": "Dead Magic Shield",
+    "type": "Priest",
+    "level": 5,
+    "variant": "Shaundakul",
+    "page": 145,
+    "endPage": 145,
+    "key": "shaundakul-priest-5-deadmagicshield",
+    "start": [
+      145,
+      0,
+      679.45
+    ],
+    "stop": [
+      145,
+      1,
+      261.84
+    ]
+  },
+  {
+    "name": "Dead March",
+    "type": "Priest",
+    "level": 4,
+    "variant": "Kelemvor",
+    "page": 87,
+    "endPage": 87,
+    "key": "kelemvor-priest-4-deadmarch",
+    "start": [
+      87,
+      1,
+      212.51
+    ],
+    "stop": [
+      87,
+      1,
+      482.66
+    ]
+  },
+  {
+    "name": "Deadly Dance",
+    "type": "Priest",
+    "level": 4,
+    "variant": "Lliira",
+    "page": 100,
+    "endPage": 100,
+    "key": "lliira-priest-4-deadlydance",
+    "start": [
+      100,
+      1,
+      120.94
+    ],
+    "stop": [
+      100,
+      1,
+      338.14
+    ]
+  },
+  {
+    "name": "Death Chariot",
+    "type": "Priest",
+    "level": 7,
+    "variant": "Silvanus",
+    "page": 149,
+    "endPage": 149,
+    "key": "silvanus-priest-7-deathchariot",
+    "start": [
+      149,
+      0,
+      194.51
+    ],
+    "stop": [
+      149,
+      1,
+      87.54
+    ]
+  },
+  {
+    "name": "Death Symbol of Bane",
+    "type": "Priest",
+    "level": 7,
+    "variant": "Bane",
+    "page": 41,
+    "endPage": 41,
+    "key": "bane-priest-7-deathsymbolofbane",
+    "start": [
+      41,
+      0,
+      581.35
+    ],
+    "stop": [
+      41,
+      1,
+      337.99
+    ]
+  },
+  {
+    "name": "Decay",
+    "type": "Priest",
+    "level": 3,
+    "variant": "Bhaal",
+    "page": 47,
+    "endPage": 47,
+    "key": "bhaal-priest-3-decay",
+    "start": [
+      47,
+      1,
+      173.31
+    ],
+    "stop": [
+      47,
+      1,
+      389.55
+    ]
+  },
+  {
+    "name": "Deny Death",
+    "type": "Priest",
+    "level": 5,
+    "variant": "Kelemvor",
+    "page": 87,
+    "endPage": 87,
+    "key": "kelemvor-priest-5-denydeath",
+    "start": [
+      87,
+      1,
+      491.39
+    ],
+    "stop": [
+      88,
+      0,
+      34.56
+    ]
+  },
+  {
+    "name": "Destroy Magedoom",
+    "type": "Priest",
+    "level": 7,
+    "variant": "Azuth",
+    "page": 36,
+    "endPage": 36,
+    "key": "azuth-priest-7-destroymagedoom",
+    "start": [
+      36,
+      1,
+      38.0
+    ],
+    "stop": [
+      36,
+      1,
+      239.77
+    ]
+  },
+  {
+    "name": "Destroy Magedoom",
+    "type": "Wizard",
+    "level": 7,
+    "variant": "Azuth",
+    "page": 36,
+    "endPage": 36,
+    "key": "azuth-wizard-7-destroymagedoom",
+    "start": [
+      36,
+      1,
+      38.0
+    ],
+    "stop": [
+      36,
+      1,
+      239.77
+    ]
+  },
+  {
+    "name": "Dispel Silence",
+    "type": "Priest",
+    "level": 3,
+    "variant": "Milil",
+    "page": 118,
+    "endPage": 118,
+    "key": "milil-priest-3-dispelsilence",
+    "start": [
+      118,
+      1,
+      137.98
+    ],
+    "stop": [
+      118,
+      1,
+      309.1
+    ]
+  },
+  {
+    "name": "Dolorous Decay",
+    "type": "Priest",
+    "level": 6,
+    "variant": "Myrkul",
+    "page": 128,
+    "endPage": 128,
+    "key": "myrkul-priest-6-dolorousdecay",
+    "start": [
+      128,
+      0,
+      220.91
+    ],
+    "stop": [
+      128,
+      0,
+      471.89
+    ]
+  },
+  {
+    "name": "The Doom of Bane",
+    "type": "Priest",
+    "level": 4,
+    "variant": "Bane",
+    "page": 40,
+    "endPage": 40,
+    "key": "bane-priest-4-thedoomofbane",
+    "start": [
+      40,
+      0,
+      65.68
+    ],
+    "stop": [
+      40,
+      0,
+      373.18
+    ]
+  },
+  {
+    "name": "Doublecoin",
+    "type": "Priest",
+    "level": 4,
+    "variant": "Waukeen",
+    "page": 180,
+    "endPage": 181,
+    "key": "waukeen-priest-4-doublecoin",
+    "start": [
+      180,
+      1,
+      631.4
+    ],
+    "stop": [
+      181,
+      0,
+      175.51
+    ]
+  },
+  {
+    "name": "Duplicate",
+    "type": "Priest",
+    "level": 4,
+    "variant": "Oghma",
+    "page": 134,
+    "endPage": 134,
+    "key": "oghma-priest-4-duplicate",
+    "start": [
+      134,
+      0,
+      562.11
+    ],
+    "stop": [
+      134,
+      1,
+      247.16
+    ]
+  },
+  {
+    "name": "Earthenair",
+    "type": "Priest",
+    "level": 3,
+    "variant": "Grumbar",
+    "page": 68,
+    "endPage": 68,
+    "key": "grumbar-priest-3-earthenair",
+    "start": [
+      68,
+      0,
+      255.49
+    ],
+    "stop": [
+      68,
+      0,
+      454.76
+    ]
+  },
+  {
+    "name": "Earthenport",
+    "type": "Priest",
+    "level": 5,
+    "variant": "Grumbar",
+    "page": 68,
+    "endPage": 68,
+    "key": "grumbar-priest-5-earthenport",
+    "start": [
+      68,
+      0,
+      463.64
+    ],
+    "stop": [
+      68,
+      1,
+      34.16
+    ]
+  },
+  {
+    "name": "Endurance of Ilmater",
+    "type": "Priest",
+    "level": 4,
+    "variant": "llmater",
+    "page": 77,
+    "endPage": 77,
+    "key": "llmater-priest-4-enduranceofilmater",
+    "start": [
+      77,
+      1,
+      491.61
+    ],
+    "stop": [
+      77,
+      1,
+      670.59
+    ]
+  },
+  {
+    "name": "Exaltation",
+    "type": "Priest",
+    "level": 3,
+    "variant": "Helm",
+    "page": 70,
+    "endPage": 70,
+    "key": "helm-priest-3-exaltation",
+    "start": [
+      70,
+      1,
+      372.47
+    ],
+    "stop": [
+      70,
+      1,
+      678.23
+    ]
+  },
+  {
+    "name": "Faithful Mount",
+    "type": "Priest",
+    "level": 7,
+    "variant": "Malar",
+    "page": 108,
+    "endPage": 108,
+    "key": "malar-priest-7-faithfulmount",
+    "start": [
+      108,
+      1,
+      497.98
+    ],
+    "stop": [
+      109,
+      0,
+      38.24
+    ]
+  },
+  {
+    "name": "False Dawn",
+    "type": "Priest",
+    "level": 6,
+    "variant": "Lathander",
+    "page": 93,
+    "endPage": 93,
+    "key": "lathander-priest-6-falsedawn",
+    "start": [
+      93,
+      0,
+      390.75
+    ],
+    "stop": [
+      93,
+      0,
+      643.2
+    ]
+  },
+  {
+    "name": "Fantastic Machine",
+    "type": "Priest",
+    "level": 6,
+    "variant": "Gond",
+    "page": 65,
+    "endPage": 66,
+    "key": "gond-priest-6-fantasticmachine",
+    "start": [
+      65,
+      1,
+      256.33
+    ],
+    "stop": [
+      66,
+      0,
+      132.72
+    ]
+  },
+  {
+    "name": "Favor of Ilmater",
+    "type": "Priest",
+    "level": 3,
+    "variant": "Ilmater",
+    "page": 77,
+    "endPage": 77,
+    "key": "ilmater-priest-3-favorofilmater",
+    "start": [
+      77,
+      1,
+      104.01
+    ],
+    "stop": [
+      77,
+      1,
+      482.4
+    ]
+  },
+  {
+    "name": "Favor of Shaundakul",
+    "type": "Priest",
+    "level": 2,
+    "variant": "Shaundakul",
+    "page": 144,
+    "endPage": 145,
+    "key": "shaundakul-priest-2-favorofshaundakul",
+    "start": [
+      144,
+      1,
+      659.55
+    ],
+    "stop": [
+      145,
+      0,
+      212.62
+    ]
+  },
+  {
+    "name": "Favor of the Goddess",
+    "type": "Priest",
+    "level": 2,
+    "variant": "Chauntea",
+    "page": 50,
+    "endPage": 50,
+    "key": "chauntea-priest-2-favorofthegoddess",
+    "start": [
+      50,
+      1,
+      67.48
+    ],
+    "stop": [
+      50,
+      1,
+      238.85
+    ]
+  },
+  {
+    "name": "Favor of Tymora",
+    "type": "Priest",
+    "level": 2,
+    "variant": "Tymora",
+    "page": 168,
+    "endPage": 168,
+    "key": "tymora-priest-2-favoroftymora",
+    "start": [
+      168,
+      1,
+      111.12
+    ],
+    "stop": [
+      168,
+      1,
+      435.37
+    ]
+  },
+  {
+    "name": "Feat",
+    "type": "Priest",
+    "level": 4,
+    "variant": "Tymora",
+    "page": 168,
+    "endPage": 168,
+    "key": "tymora-priest-4-feat",
+    "start": [
+      168,
+      1,
+      444.25
+    ],
+    "stop": [
+      168,
+      1,
+      651.37
+    ]
+  },
+  {
+    "name": "Find Companion",
+    "type": "Priest",
+    "level": 4,
+    "variant": "Malar",
+    "page": 108,
+    "endPage": 108,
+    "key": "malar-priest-4-findcompanion",
+    "start": [
+      108,
+      0,
+      130.67
+    ],
+    "stop": [
+      108,
+      0,
+      588.17
+    ]
+  },
+  {
+    "name": "Fireward",
+    "type": "Priest",
+    "level": 5,
+    "variant": "Silvanus",
+    "page": 148,
+    "endPage": 148,
+    "key": "silvanus-priest-5-fireward",
+    "start": [
+      148,
+      1,
+      329.63
+    ],
+    "stop": [
+      148,
+      1,
+      545.15
+    ]
+  },
+  {
+    "name": "Flame Shield",
+    "type": "Priest",
+    "level": 3,
+    "variant": "Eldath",
+    "page": 60,
+    "endPage": 60,
+    "key": "eldath-priest-3-flameshield",
+    "start": [
+      60,
+      0,
+      183.21
+    ],
+    "stop": [
+      60,
+      0,
+      480.09
+    ]
+  },
+  {
+    "name": "Forceward",
+    "type": "Priest",
+    "level": 3,
+    "variant": "Helm",
+    "page": 70,
+    "endPage": 71,
+    "key": "helm-priest-3-forceward",
+    "start": [
+      70,
+      1,
+      678.23
+    ],
+    "stop": [
+      71,
+      0,
+      328.54
+    ]
+  },
+  {
+    "name": "Forgotten Melody",
+    "type": "Priest",
+    "level": 5,
+    "variant": "Milil",
+    "page": 119,
+    "endPage": 119,
+    "key": "milil-priest-5-forgottenmelody",
+    "start": [
+      119,
+      0,
+      338.01
+    ],
+    "stop": [
+      119,
+      0,
+      627.12
+    ]
+  },
+  {
+    "name": "Frost Fingers",
+    "type": "Priest",
+    "level": 1,
+    "variant": "Auril",
+    "page": 33,
+    "endPage": 33,
+    "key": "auril-priest-1-frostfingers",
+    "start": [
+      33,
+      0,
+      635.5
+    ],
+    "stop": [
+      33,
+      1,
+      121.42
+    ]
+  },
+  {
+    "name": "Frost Whip",
+    "type": "Priest",
+    "level": 2,
+    "variant": "Auril",
+    "page": 33,
+    "endPage": 33,
+    "key": "auril-priest-2-frostwhip",
+    "start": [
+      33,
+      1,
+      130.87
+    ],
+    "stop": [
+      33,
+      1,
+      337.66
+    ]
+  },
+  {
+    "name": "Gauntlet of Winds",
+    "type": "Priest",
+    "level": 4,
+    "variant": "Shaundakul",
+    "page": 145,
+    "endPage": 145,
+    "key": "shaundakul-priest-4-gauntletofwinds",
+    "start": [
+      145,
+      0,
+      499.45
+    ],
+    "stop": [
+      145,
+      0,
+      670.57
+    ]
+  },
+  {
+    "name": "Glyph of Revealing",
+    "type": "Priest",
+    "level": 2,
+    "variant": "Deneir",
+    "page": 56,
+    "endPage": 56,
+    "key": "deneir-priest-2-glyphofrevealing",
+    "start": [
+      56,
+      1,
+      64.87
+    ],
+    "stop": [
+      56,
+      1,
+      254.23
+    ]
+  },
+  {
+    "name": "Greater Shield of Lathander",
+    "type": "Priest",
+    "level": 7,
+    "variant": "Lathander",
+    "page": 93,
+    "endPage": 93,
+    "key": "lathander-priest-7-greatershieldoflathander",
+    "start": [
+      93,
+      0,
+      651.87
+    ],
+    "stop": [
+      93,
+      1,
+      187.66
+    ]
+  },
+  {
+    "name": "Greater Touchsickle",
+    "type": "Priest",
+    "level": 5,
+    "variant": "Eldath",
+    "page": 61,
+    "endPage": 61,
+    "key": "eldath-priest-5-greatertouchsickle",
+    "start": [
+      61,
+      0,
+      258.01
+    ],
+    "stop": [
+      61,
+      0,
+      411.13
+    ]
+  },
+  {
+    "name": "Greenwood",
+    "type": "Priest",
+    "level": 3,
+    "variant": "Eldath",
+    "page": 60,
+    "endPage": 60,
+    "key": "eldath-priest-3-greenwood",
+    "start": [
+      60,
+      0,
+      480.09
+    ],
+    "stop": [
+      60,
+      1,
+      91.47
+    ]
+  },
+  {
+    "name": "Hammer of Justice",
+    "type": "Priest",
+    "level": 5,
+    "variant": "Tyr",
+    "page": 171,
+    "endPage": 171,
+    "key": "tyr-priest-5-hammerofjustice",
+    "start": [
+      171,
+      0,
+      539.75
+    ],
+    "stop": [
+      171,
+      1,
+      180.92
+    ]
+  },
+  {
+    "name": "Hand of Torm",
+    "type": "Priest",
+    "level": 4,
+    "variant": "Torm",
+    "page": 165,
+    "endPage": 166,
+    "key": "torm-priest-4-handoftorm",
+    "start": [
+      165,
+      1,
+      590.47
+    ],
+    "stop": [
+      166,
+      0,
+      293.31
+    ]
+  },
+  {
+    "name": "Handfang",
+    "type": "Priest",
+    "level": 2,
+    "variant": "Moander",
+    "page": 122,
+    "endPage": 122,
+    "key": "moander-priest-2-handfang",
+    "start": [
+      122,
+      1,
+      174.02
+    ],
+    "stop": [
+      122,
+      1,
+      417.39
+    ]
+  },
+  {
+    "name": "Harp of War",
+    "type": "Priest",
+    "level": 7,
+    "variant": "Milil",
+    "page": 119,
+    "endPage": 119,
+    "key": "milil-priest-7-harpofwar",
+    "start": [
+      119,
+      0,
+      634.35
+    ],
+    "stop": [
+      119,
+      1,
+      377.02
+    ]
+  },
+  {
+    "name": "Heart of Ice",
+    "type": "Priest",
+    "level": 7,
+    "variant": "Auril",
+    "page": 33,
+    "endPage": 33,
+    "key": "auril-priest-7-heartofice",
+    "start": [
+      33,
+      1,
+      518.23
+    ],
+    "stop": [
+      34,
+      0,
+      30.32
+    ]
+  },
+  {
+    "name": "Holy Flail",
+    "type": "Priest",
+    "level": 3,
+    "variant": "Tempus",
+    "page": 160,
+    "endPage": 160,
+    "key": "tempus-priest-3-holyflail",
+    "start": [
+      160,
+      0,
+      650.19
+    ],
+    "stop": [
+      160,
+      1,
+      290.19
+    ]
+  },
+  {
+    "name": "Ice Blade",
+    "type": "Priest",
+    "level": 4,
+    "variant": "Auril",
+    "page": 33,
+    "endPage": 33,
+    "key": "auril-priest-4-iceblade",
+    "start": [
+      33,
+      1,
+      347.11
+    ],
+    "stop": [
+      33,
+      1,
+      508.78
+    ]
+  },
+  {
+    "name": "Illumination",
+    "type": "Priest",
+    "level": 5,
+    "variant": "Amaunator",
+    "page": 29,
+    "endPage": 29,
+    "key": "amaunator-priest-5-illumination",
+    "start": [
+      29,
+      1,
+      139.77
+    ],
+    "stop": [
+      29,
+      1,
+      454.32
+    ]
+  },
+  {
+    "name": "Impart Knowledge",
+    "type": "Priest",
+    "level": 2,
+    "variant": "Oghma",
+    "page": 134,
+    "endPage": 134,
+    "key": "oghma-priest-2-impartknowledge",
+    "start": [
+      134,
+      0,
+      383.13
+    ],
+    "stop": [
+      134,
+      0,
+      553.4
+    ]
+  },
+  {
+    "name": "Impenetrable Falsehood",
+    "type": "Priest",
+    "level": 2,
+    "variant": "Leira",
+    "page": 95,
+    "endPage": 96,
+    "key": "leira-priest-2-impenetrablefalsehood",
+    "start": [
+      95,
+      1,
+      632.77
+    ],
+    "stop": [
+      96,
+      0,
+      139.09
+    ]
+  },
+  {
+    "name": "Istishia's Port",
+    "type": "Priest",
+    "level": 7,
+    "variant": "Istishia",
+    "page": 81,
+    "endPage": 82,
+    "key": "istishia-priest-7-istishiasport",
+    "start": [
+      81,
+      1,
+      633.76
+    ],
+    "stop": [
+      82,
+      0,
+      147.47
+    ]
+  },
+  {
+    "name": "Kiss of Torment",
+    "type": "Priest",
+    "level": 4,
+    "variant": "Loviatar",
+    "page": 105,
+    "endPage": 105,
+    "key": "loviatar-priest-4-kissoftorment",
+    "start": [
+      105,
+      0,
+      173.35
+    ],
+    "stop": [
+      105,
+      0,
+      394.62
+    ]
+  },
+  {
+    "name": "Listening Shadow",
+    "type": "Priest",
+    "level": 3,
+    "variant": "Mask",
+    "page": 111,
+    "endPage": 111,
+    "key": "mask-priest-3-listeningshadow",
+    "start": [
+      111,
+      0,
+      588.53
+    ],
+    "stop": [
+      111,
+      1,
+      372.05
+    ]
+  },
+  {
+    "name": "Love Bite",
+    "type": "Priest",
+    "level": 2,
+    "variant": "Sune",
+    "page": 151,
+    "endPage": 151,
+    "key": "sune-priest-2-lovebite",
+    "start": [
+      151,
+      1,
+      58.39
+    ],
+    "stop": [
+      151,
+      1,
+      201.84
+    ]
+  },
+  {
+    "name": "Loviatar's Caress",
+    "type": "Priest",
+    "level": 2,
+    "variant": "Loviatar",
+    "page": 104,
+    "endPage": 104,
+    "key": "loviatar-priest-2-loviatarscaress",
+    "start": [
+      104,
+      0,
+      587.07
+    ],
+    "stop": [
+      104,
+      1,
+      36.99
+    ]
+  },
+  {
+    "name": "Luckbolt",
+    "type": "Priest",
+    "level": 6,
+    "variant": "Tymora",
+    "page": 168,
+    "endPage": 169,
+    "key": "tymora-priest-6-luckbolt",
+    "start": [
+      168,
+      1,
+      661.2
+    ],
+    "stop": [
+      169,
+      0,
+      318
+    ]
+  },
+  {
+    "name": "Mace of Odo",
+    "type": "Priest",
+    "level": 3,
+    "variant": "Helm",
+    "page": 71,
+    "endPage": 71,
+    "key": "helm-priest-3-maceofodo",
+    "start": [
+      71,
+      0,
+      328.54
+    ],
+    "stop": [
+      71,
+      0,
+      563.63
+    ]
+  },
+  {
+    "name": "Maelstrom",
+    "type": "Priest",
+    "level": 7,
+    "variant": "Umberlee",
+    "page": 176,
+    "endPage": 176,
+    "key": "umberlee-priest-7-maelstrom",
+    "start": [
+      176,
+      0,
+      281.79
+    ],
+    "stop": [
+      176,
+      1,
+      123.56
+    ]
+  },
+  {
+    "name": "Magefire*",
+    "type": "Priest",
+    "level": 4,
+    "variant": "Mystra",
+    "page": 131,
+    "endPage": 131,
+    "key": "mystra-priest-4-magefire",
+    "start": [
+      131,
+      0,
+      155.82
+    ],
+    "stop": [
+      131,
+      0,
+      372.4
+    ]
+  },
+  {
+    "name": "Merge with Nature",
+    "type": "Priest",
+    "level": 6,
+    "variant": "Sune",
+    "page": 151,
+    "endPage": 152,
+    "key": "sune-priest-6-mergewithnature",
+    "start": [
+      151,
+      1,
+      607.02
+    ],
+    "stop": [
+      152,
+      0,
+      216.5
+    ]
+  },
+  {
+    "name": "Minor Wealthtwist",
+    "type": "Priest",
+    "level": 5,
+    "variant": "Waukeen",
+    "page": 181,
+    "endPage": 181,
+    "key": "waukeen-priest-5-minorwealthtwist",
+    "start": [
+      181,
+      0,
+      175.51
+    ],
+    "stop": [
+      181,
+      0,
+      374.16
+    ]
+  },
+  {
+    "name": "Misfire",
+    "type": "Priest",
+    "level": 4,
+    "variant": "Beshaba",
+    "page": 44,
+    "endPage": 44,
+    "key": "beshaba-priest-4-misfire",
+    "start": [
+      44,
+      1,
+      363.65
+    ],
+    "stop": [
+      44,
+      1,
+      490.06
+    ]
+  },
+  {
+    "name": "Misfortune",
+    "type": "Priest",
+    "level": 5,
+    "variant": "Beshaba",
+    "page": 44,
+    "endPage": 44,
+    "key": "beshaba-priest-5-misfortune",
+    "start": [
+      44,
+      1,
+      498.77
+    ],
+    "stop": [
+      44,
+      1,
+      638.16
+    ]
+  },
+  {
+    "name": "Mist of the Goddess",
+    "type": "Priest",
+    "level": 7,
+    "variant": "Eldath",
+    "page": 61,
+    "endPage": 61,
+    "key": "eldath-priest-7-mistofthegoddess",
+    "start": [
+      61,
+      1,
+      411.12
+    ],
+    "stop": [
+      62,
+      0,
+      35.95
+    ]
+  },
+  {
+    "name": "Mold Touch",
+    "type": "Priest",
+    "level": 3,
+    "variant": "Eldath",
+    "page": 60,
+    "endPage": 60,
+    "key": "eldath-priest-3-moldtouch",
+    "start": [
+      60,
+      1,
+      91.47
+    ],
+    "stop": [
+      60,
+      1,
+      388.83
+    ]
+  },
+  {
+    "name": "Monstrous Illusion",
+    "type": "Priest",
+    "level": 4,
+    "variant": "Leira",
+    "page": 96,
+    "endPage": 96,
+    "key": "leira-priest-4-monstrousillusion",
+    "start": [
+      96,
+      0,
+      147.97
+    ],
+    "stop": [
+      96,
+      0,
+      346.69
+    ]
+  },
+  {
+    "name": "Moon Blade",
+    "type": "Priest",
+    "level": 3,
+    "variant": "Selune",
+    "page": 137,
+    "endPage": 137,
+    "key": "selune-priest-3-moonblade",
+    "start": [
+      137,
+      1,
+      461.23
+    ],
+    "stop": [
+      138,
+      0,
+      39.37
+    ]
+  },
+  {
+    "name": "Moon Path",
+    "type": "Priest",
+    "level": 5,
+    "variant": "Selune",
+    "page": 138,
+    "endPage": 138,
+    "key": "selune-priest-5-moonpath",
+    "start": [
+      138,
+      0,
+      381.61
+    ],
+    "stop": [
+      138,
+      1,
+      39.13
+    ]
+  },
+  {
+    "name": "Moonveil",
+    "type": "Priest",
+    "level": 7,
+    "variant": "Bane",
+    "page": 41,
+    "endPage": 42,
+    "key": "bane-priest-7-moonveil",
+    "start": [
+      41,
+      1,
+      337.99
+    ],
+    "stop": [
+      42,
+      0,
+      111.29
+    ]
+  },
+  {
+    "name": "Moonweb",
+    "type": "Priest",
+    "level": 5,
+    "variant": "Selune",
+    "page": 138,
+    "endPage": 138,
+    "key": "selune-priest-5-moonweb",
+    "start": [
+      138,
+      1,
+      39.13
+    ],
+    "stop": [
+      138,
+      1,
+      342.77
+    ]
+  },
+  {
+    "name": "Mulch",
+    "type": "Priest",
+    "level": 5,
+    "variant": "Silvanus",
+    "page": 148,
+    "endPage": 149,
+    "key": "silvanus-priest-5-mulch",
+    "start": [
+      148,
+      1,
+      545.15
+    ],
+    "stop": [
+      149,
+      0,
+      184.58
+    ]
+  },
+  {
+    "name": "Mystic Lash",
+    "type": "Priest",
+    "level": 5,
+    "variant": "Bane",
+    "page": 40,
+    "endPage": 40,
+    "key": "bane-priest-5-mysticlash",
+    "start": [
+      40,
+      0,
+      669.89
+    ],
+    "stop": [
+      40,
+      1,
+      488.99
+    ]
+  },
+  {
+    "name": "Oars to Snakes",
+    "type": "Priest",
+    "level": 4,
+    "variant": "Umberlee",
+    "page": 175,
+    "endPage": 175,
+    "key": "umberlee-priest-4-oarstosnakes",
+    "start": [
+      175,
+      0,
+      632.69
+    ],
+    "stop": [
+      175,
+      1,
+      326.21
+    ]
+  },
+  {
+    "name": "Plant Lance",
+    "type": "Priest",
+    "level": 4,
+    "variant": "Chauntea",
+    "page": 50,
+    "endPage": 51,
+    "key": "chauntea-priest-4-plantlance",
+    "start": [
+      50,
+      1,
+      491.08
+    ],
+    "stop": [
+      51,
+      0,
+      80.7
+    ]
+  },
+  {
+    "name": "Poison Touch",
+    "type": "Priest",
+    "level": 2,
+    "variant": "Talona",
+    "page": 154,
+    "endPage": 154,
+    "key": "talona-priest-2-poisontouch",
+    "start": [
+      154,
+      1,
+      65.0
+    ],
+    "stop": [
+      154,
+      1,
+      388.76
+    ]
+  },
+  {
+    "name": "Precipitation",
+    "type": "Priest",
+    "level": 1,
+    "variant": "Istishia",
+    "page": 81,
+    "endPage": 81,
+    "key": "istishia-priest-1-precipitation",
+    "start": [
+      81,
+      0,
+      66.16
+    ],
+    "stop": [
+      81,
+      0,
+      256.56
+    ]
+  },
+  {
+    "name": "Probing Arm",
+    "type": "Priest",
+    "level": 5,
+    "variant": "Gond",
+    "page": 65,
+    "endPage": 65,
+    "key": "gond-priest-5-probingarm",
+    "start": [
+      65,
+      0,
+      508.32
+    ],
+    "stop": [
+      65,
+      1,
+      247.14
+    ]
+  },
+  {
+    "name": "Quench the Spirit",
+    "type": "Priest",
+    "level": 6,
+    "variant": "Myrkul",
+    "page": 128,
+    "endPage": 128,
+    "key": "myrkul-priest-6-quenchthespirit",
+    "start": [
+      128,
+      0,
+      471.89
+    ],
+    "stop": [
+      128,
+      1,
+      33.54
+    ]
+  },
+  {
+    "name": "Rage",
+    "type": "Priest",
+    "level": 5,
+    "variant": "Malar",
+    "page": 108,
+    "endPage": 108,
+    "key": "malar-priest-5-rage",
+    "start": [
+      108,
+      0,
+      599.02
+    ],
+    "stop": [
+      108,
+      1,
+      146.38
+    ]
+  },
+  {
+    "name": "Rapture",
+    "type": "Priest",
+    "level": 3,
+    "variant": "Sune",
+    "page": 151,
+    "endPage": 151,
+    "key": "sune-priest-3-rapture",
+    "start": [
+      151,
+      1,
+      211.03
+    ],
+    "stop": [
+      151,
+      1,
+      444.96
+    ]
+  },
+  {
+    "name": "Reaving Blades",
+    "type": "Priest",
+    "level": 4,
+    "variant": "Iyachtu Xvim",
+    "page": 84,
+    "endPage": 84,
+    "key": "iyachtuxvim-priest-4-reavingblades",
+    "start": [
+      84,
+      1,
+      102.01
+    ],
+    "stop": [
+      84,
+      1,
+      291.06
+    ]
+  },
+  {
+    "name": "Resplendence of Renewed Youth",
+    "type": "Priest",
+    "level": 7,
+    "variant": "Tyr",
+    "page": 171,
+    "endPage": 172,
+    "key": "tyr-priest-7-resplendenceofrenewedyouth",
+    "start": [
+      171,
+      1,
+      459.11
+    ],
+    "stop": [
+      173,
+      0,
+      33.54
+    ]
+  },
+  {
+    "name": "Reveal",
+    "type": "Priest",
+    "level": 4,
+    "variant": "Tempus",
+    "page": 160,
+    "endPage": 161,
+    "key": "tempus-priest-4-reveal",
+    "start": [
+      160,
+      1,
+      299.07
+    ],
+    "stop": [
+      162,
+      0,
+      36.72
+    ]
+  },
+  {
+    "name": "Rising Rot",
+    "type": "Priest",
+    "level": 5,
+    "variant": "Moander",
+    "page": 122,
+    "endPage": 123,
+    "key": "moander-priest-5-risingrot",
+    "start": [
+      122,
+      1,
+      598.41
+    ],
+    "stop": [
+      123,
+      0,
+      193.58
+    ]
+  },
+  {
+    "name": "Rites of Istishia",
+    "type": "Priest",
+    "level": 3,
+    "variant": "Istishia",
+    "page": 81,
+    "endPage": 81,
+    "key": "istishia-priest-3-ritesofistishia",
+    "start": [
+      81,
+      0,
+      472.65
+    ],
+    "stop": [
+      81,
+      1,
+      40.41
+    ]
+  },
+  {
+    "name": "Roots of the Assassin",
+    "type": "Priest",
+    "level": 6,
+    "variant": "Moander",
+    "page": 123,
+    "endPage": 124,
+    "key": "moander-priest-6-rootsoftheassassin",
+    "start": [
+      123,
+      1,
+      499.82
+    ],
+    "stop": [
+      124,
+      0,
+      292.15
+    ]
+  },
+  {
+    "name": "Rosemantle",
+    "type": "Priest",
+    "level": 1,
+    "variant": "Lathander",
+    "page": 92,
+    "endPage": 92,
+    "key": "lathander-priest-1-rosemantle",
+    "start": [
+      92,
+      0,
+      624.72
+    ],
+    "stop": [
+      92,
+      1,
+      113.8
+    ]
+  },
+  {
+    "name": "Rosetouch",
+    "type": "Priest",
+    "level": 2,
+    "variant": "Lathander",
+    "page": 92,
+    "endPage": 92,
+    "key": "lathander-priest-2-rosetouch",
+    "start": [
+      92,
+      1,
+      122.77
+    ],
+    "stop": [
+      92,
+      1,
+      373.68
+    ]
+  },
+  {
+    "name": "Sacred Link",
+    "type": "Priest",
+    "level": 7,
+    "variant": "Tempus",
+    "page": 162,
+    "endPage": 162,
+    "key": "tempus-priest-7-sacredlink",
+    "start": [
+      162,
+      1,
+      39.25
+    ],
+    "stop": [
+      162,
+      1,
+      330.26
+    ]
+  },
+  {
+    "name": "Sanctify Sacred Site",
+    "type": "Priest",
+    "level": 7,
+    "variant": "Chauntea",
+    "page": 51,
+    "endPage": 51,
+    "key": "chauntea-priest-7-sanctifysacredsite",
+    "start": [
+      51,
+      0,
+      494.25
+    ],
+    "stop": [
+      51,
+      1,
+      237.16
+    ]
+  },
+  {
+    "name": "Seed of Moander",
+    "type": "Priest",
+    "level": 5,
+    "variant": "Moander",
+    "page": 123,
+    "endPage": 123,
+    "key": "moander-priest-5-seedofmoander",
+    "start": [
+      123,
+      0,
+      193.58
+    ],
+    "stop": [
+      123,
+      1,
+      220.46
+    ]
+  },
+  {
+    "name": "Seeking Sword",
+    "type": "Priest",
+    "level": 4,
+    "variant": "Helm",
+    "page": 71,
+    "endPage": 71,
+    "key": "helm-priest-4-seekingsword",
+    "start": [
+      71,
+      0,
+      571.49
+    ],
+    "stop": [
+      71,
+      1,
+      203.15
+    ]
+  },
+  {
+    "name": "Sentry of Helm",
+    "type": "Priest",
+    "level": 1,
+    "variant": "Helm",
+    "page": 70,
+    "endPage": 70,
+    "key": "helm-priest-1-sentryofhelm",
+    "start": [
+      70,
+      1,
+      65.98
+    ],
+    "stop": [
+      70,
+      1,
+      363.59
+    ]
+  },
+  {
+    "name": "Shadow Sword",
+    "type": "Priest",
+    "level": 3,
+    "variant": "Shaundakul",
+    "page": 145,
+    "endPage": 145,
+    "key": "shaundakul-priest-3-shadowsword",
+    "start": [
+      145,
+      0,
+      221.35
+    ],
+    "stop": [
+      145,
+      0,
+      490.57
+    ]
+  },
+  {
+    "name": "Shadowcloak",
+    "type": "Priest",
+    "level": 3,
+    "variant": "Mask",
+    "page": 111,
+    "endPage": 111,
+    "key": "mask-priest-3-shadowcloak",
+    "start": [
+      111,
+      1,
+      372.05
+    ],
+    "stop": [
+      112,
+      0,
+      37.81
+    ]
+  },
+  {
+    "name": "Shield of Lathander",
+    "type": "Priest",
+    "level": 5,
+    "variant": "Lathander",
+    "page": 93,
+    "endPage": 93,
+    "key": "lathander-priest-5-shieldoflathander",
+    "start": [
+      93,
+      0,
+      201.87
+    ],
+    "stop": [
+      93,
+      0,
+      381.32
+    ]
+  },
+  {
+    "name": "Shift Glyph",
+    "type": "Priest",
+    "level": 3,
+    "variant": "Deneir",
+    "page": 56,
+    "endPage": 57,
+    "key": "deneir-priest-3-shiftglyph",
+    "start": [
+      56,
+      1,
+      603.85
+    ],
+    "stop": [
+      57,
+      0,
+      222.94
+    ]
+  },
+  {
+    "name": "Singing Stone",
+    "type": "Priest",
+    "level": 4,
+    "variant": "Milil",
+    "page": 118,
+    "endPage": 119,
+    "key": "milil-priest-4-singingstone",
+    "start": [
+      118,
+      1,
+      588.22
+    ],
+    "stop": [
+      119,
+      0,
+      329.13
+    ]
+  },
+  {
+    "name": "Skulk",
+    "type": "Priest",
+    "level": 4,
+    "variant": "Ibrandul",
+    "page": 74,
+    "endPage": 74,
+    "key": "ibrandul-priest-4-skulk",
+    "start": [
+      74,
+      1,
+      326.41
+    ],
+    "stop": [
+      75,
+      0,
+      40.35
+    ]
+  },
+  {
+    "name": "Skull of Secrets",
+    "type": "Priest",
+    "level": 4,
+    "variant": "Cyric",
+    "page": 53,
+    "endPage": 54,
+    "key": "cyric-priest-4-skullofsecrets",
+    "start": [
+      53,
+      1,
+      479.81
+    ],
+    "stop": [
+      54,
+      0,
+      72.18
+    ]
+  },
+  {
+    "name": "Smoke Ghost",
+    "type": "Priest",
+    "level": 4,
+    "variant": "Silvanus",
+    "page": 148,
+    "endPage": 148,
+    "key": "silvanus-priest-4-smokeghost",
+    "start": [
+      148,
+      0,
+      86.03
+    ],
+    "stop": [
+      148,
+      1,
+      40.91
+    ]
+  },
+  {
+    "name": "Song of Compulsion",
+    "type": "Priest",
+    "level": 3,
+    "variant": "Milil",
+    "page": 118,
+    "endPage": 118,
+    "key": "milil-priest-3-songofcompulsion",
+    "start": [
+      118,
+      1,
+      309.1
+    ],
+    "stop": [
+      118,
+      1,
+      579.34
+    ]
+  },
+  {
+    "name": "Speak with the Drowned Dead",
+    "type": "Priest",
+    "level": 3,
+    "variant": "Umberlee",
+    "page": 174,
+    "endPage": 175,
+    "key": "umberlee-priest-3-speakwiththedrowneddead",
+    "start": [
+      174,
+      1,
+      658.81
+    ],
+    "stop": [
+      175,
+      0,
+      209.02
+    ]
+  },
+  {
+    "name": "Speed Rot",
+    "type": "Priest",
+    "level": 3,
+    "variant": "Moander",
+    "page": 122,
+    "endPage": 122,
+    "key": "moander-priest-3-speedrot",
+    "start": [
+      122,
+      1,
+      427.29
+    ],
+    "stop": [
+      122,
+      1,
+      589.68
+    ]
+  },
+  {
+    "name": "Spell Ward",
+    "type": "Priest",
+    "level": 7,
+    "variant": "Mystra",
+    "page": 131,
+    "endPage": 131,
+    "key": "mystra-priest-7-spellward",
+    "start": [
+      131,
+      0,
+      633.84
+    ],
+    "stop": [
+      131,
+      1,
+      177.65
+    ]
+  },
+  {
+    "name": "Spellbind",
+    "type": "Priest",
+    "level": 7,
+    "variant": "Oghma",
+    "page": 134,
+    "endPage": 134,
+    "key": "oghma-priest-7-spellbind",
+    "start": [
+      134,
+      1,
+      255.87
+    ],
+    "stop": [
+      134,
+      1,
+      549.38
+    ]
+  },
+  {
+    "name": "Spirit Annihilation",
+    "type": "Priest",
+    "level": 6,
+    "variant": "Bane",
+    "page": 40,
+    "endPage": 41,
+    "key": "bane-priest-6-spiritannihilation",
+    "start": [
+      40,
+      1,
+      660.77
+    ],
+    "stop": [
+      41,
+      0,
+      228.97
+    ]
+  },
+  {
+    "name": "Spirit Trap of the Darkbringer",
+    "type": "Priest",
+    "level": 5,
+    "variant": "Moander",
+    "page": 123,
+    "endPage": 123,
+    "key": "moander-priest-5-spirittrapofthedarkbringer",
+    "start": [
+      123,
+      1,
+      220.46
+    ],
+    "stop": [
+      123,
+      1,
+      490.7
+    ]
+  },
+  {
+    "name": "Spring Mastery",
+    "type": "Priest",
+    "level": 6,
+    "variant": "Eldath",
+    "page": 61,
+    "endPage": 61,
+    "key": "eldath-priest-6-springmastery",
+    "start": [
+      61,
+      0,
+      636.24
+    ],
+    "stop": [
+      61,
+      1,
+      401.29
+    ]
+  },
+  {
+    "name": "Stalk",
+    "type": "Priest",
+    "level": 2,
+    "variant": "Mielikki",
+    "page": 115,
+    "endPage": 115,
+    "key": "mielikki-priest-2-stalk",
+    "start": [
+      115,
+      0,
+      545.85
+    ],
+    "stop": [
+      115,
+      1,
+      131.37
+    ]
+  },
+  {
+    "name": "Starflight*",
+    "type": "Priest",
+    "level": 3,
+    "variant": "Mystra",
+    "page": 130,
+    "endPage": 130,
+    "key": "mystra-priest-3-starflight",
+    "start": [
+      130,
+      1,
+      372.68
+    ],
+    "stop": [
+      130,
+      1,
+      579.56
+    ]
+  },
+  {
+    "name": "Stone Walk",
+    "type": "Priest",
+    "level": 7,
+    "variant": "Bane",
+    "page": 42,
+    "endPage": 42,
+    "key": "bane-priest-7-stonewalk",
+    "start": [
+      42,
+      0,
+      111.29
+    ],
+    "stop": [
+      42,
+      0,
+      560.73
+    ]
+  },
+  {
+    "name": "Storm Cone",
+    "type": "Priest",
+    "level": 5,
+    "variant": "Talos",
+    "page": 158,
+    "endPage": 158,
+    "key": "talos-priest-5-stormcone",
+    "start": [
+      158,
+      0,
+      355.79
+    ],
+    "stop": [
+      158,
+      0,
+      629.04
+    ]
+  },
+  {
+    "name": "Storm Shield",
+    "type": "Priest",
+    "level": 3,
+    "variant": "Talos",
+    "page": 158,
+    "endPage": 158,
+    "key": "talos-priest-3-stormshield",
+    "start": [
+      158,
+      0,
+      94.43
+    ],
+    "stop": [
+      158,
+      0,
+      347.06
+    ]
+  },
+  {
+    "name": "Stormcloak",
+    "type": "Priest",
+    "level": 4,
+    "variant": "Umberlee",
+    "page": 175,
+    "endPage": 175,
+    "key": "umberlee-priest-4-stormcloak",
+    "start": [
+      175,
+      1,
+      326.21
+    ],
+    "stop": [
+      175,
+      1,
+      496.85
+    ]
+  },
+  {
+    "name": "Striking Shadows",
+    "type": "Priest",
+    "level": 6,
+    "variant": "Mask",
+    "page": 112,
+    "endPage": 112,
+    "key": "mask-priest-6-strikingshadows",
+    "start": [
+      112,
+      0,
+      381.37
+    ],
+    "stop": [
+      112,
+      0,
+      538.52
+    ]
+  },
+  {
+    "name": "Striking Wave",
+    "type": "Priest",
+    "level": 4,
+    "variant": "Umberlee",
+    "page": 175,
+    "endPage": 175,
+    "key": "umberlee-priest-4-strikingwave",
+    "start": [
+      175,
+      0,
+      218.46
+    ],
+    "stop": [
+      175,
+      0,
+      632.69
+    ]
+  },
+  {
+    "name": "Summon Lock Lurker",
+    "type": "Priest",
+    "level": 3,
+    "variant": "Waukeen",
+    "page": 180,
+    "endPage": 180,
+    "key": "waukeen-priest-3-summonlocklurker",
+    "start": [
+      180,
+      1,
+      434.18
+    ],
+    "stop": [
+      180,
+      1,
+      624.24
+    ]
+  },
+  {
+    "name": "Summon Spectator",
+    "type": "Priest",
+    "level": 5,
+    "variant": "Helm",
+    "page": 71,
+    "endPage": 71,
+    "key": "helm-priest-5-summonspectator",
+    "start": [
+      71,
+      1,
+      203.15
+    ],
+    "stop": [
+      71,
+      1,
+      611.76
+    ]
+  },
+  {
+    "name": "Sun Scepter",
+    "type": "Priest",
+    "level": 6,
+    "variant": "Amaunator",
+    "page": 29,
+    "endPage": 30,
+    "key": "amaunator-priest-6-sunscepter",
+    "start": [
+      29,
+      1,
+      463.77
+    ],
+    "stop": [
+      30,
+      0,
+      115.9
+    ]
+  },
+  {
+    "name": "Sunrise",
+    "type": "Priest",
+    "level": 3,
+    "variant": "Lathander",
+    "page": 92,
+    "endPage": 92,
+    "key": "lathander-priest-3-sunrise",
+    "start": [
+      92,
+      1,
+      382.87
+    ],
+    "stop": [
+      93,
+      0,
+      39.56
+    ]
+  },
+  {
+    "name": "Sword and Hammer",
+    "type": "Priest",
+    "level": 6,
+    "variant": "Tyr",
+    "page": 171,
+    "endPage": 171,
+    "key": "tyr-priest-6-swordandhammer",
+    "start": [
+      171,
+      1,
+      188.63
+    ],
+    "stop": [
+      171,
+      1,
+      450.4
+    ]
+  },
+  {
+    "name": "Swordward",
+    "type": "Priest",
+    "level": 6,
+    "variant": "Torm",
+    "page": 166,
+    "endPage": 166,
+    "key": "torm-priest-6-swordward",
+    "start": [
+      166,
+      0,
+      554.67
+    ],
+    "stop": [
+      166,
+      1,
+      155.3
+    ]
+  },
+  {
+    "name": "Talona's Blessing",
+    "type": "Priest",
+    "level": 5,
+    "variant": "Talona",
+    "page": 155,
+    "endPage": 155,
+    "key": "talona-priest-5-talonasblessing",
+    "start": [
+      155,
+      0,
+      599.78
+    ],
+    "stop": [
+      155,
+      1,
+      89.25
+    ]
+  },
+  {
+    "name": "Tentacle of Withering",
+    "type": "Priest",
+    "level": 6,
+    "variant": "Moander",
+    "page": 124,
+    "endPage": 124,
+    "key": "moander-priest-6-tentacleofwithering",
+    "start": [
+      124,
+      0,
+      292.15
+    ],
+    "stop": [
+      124,
+      0,
+      602.66
+    ]
+  },
+  {
+    "name": "Thorn Spray",
+    "type": "Priest",
+    "level": 4,
+    "variant": "Silvanus",
+    "page": 148,
+    "endPage": 148,
+    "key": "silvanus-priest-4-thornspray",
+    "start": [
+      148,
+      1,
+      40.91
+    ],
+    "stop": [
+      148,
+      1,
+      320.9
+    ]
+  },
+  {
+    "name": "Touch of the Talontar",
+    "type": "Priest",
+    "level": 4,
+    "variant": "Talona",
+    "page": 155,
+    "endPage": 155,
+    "key": "talona-priest-4-touchofthetalontar",
+    "start": [
+      155,
+      0,
+      203.66
+    ],
+    "stop": [
+      155,
+      0,
+      590.57
+    ]
+  },
+  {
+    "name": "Touchsickle",
+    "type": "Priest",
+    "level": 2,
+    "variant": "Eldath",
+    "page": 59,
+    "endPage": 60,
+    "key": "eldath-priest-2-touchsickle",
+    "start": [
+      59,
+      1,
+      677.53
+    ],
+    "stop": [
+      60,
+      0,
+      174.48
+    ]
+  },
+  {
+    "name": "Tree Healing",
+    "type": "Priest",
+    "level": 5,
+    "variant": "Mielikki",
+    "page": 115,
+    "endPage": 116,
+    "key": "mielikki-priest-5-treehealing",
+    "start": [
+      115,
+      1,
+      545.61
+    ],
+    "stop": [
+      116,
+      0,
+      220.35
+    ]
+  },
+  {
+    "name": "Triple Mask",
+    "type": "Priest",
+    "level": 5,
+    "variant": "Leira",
+    "page": 96,
+    "endPage": 96,
+    "key": "leira-priest-5-triplemask",
+    "start": [
+      96,
+      0,
+      354.55
+    ],
+    "stop": [
+      96,
+      1,
+      33.86
+    ]
+  },
+  {
+    "name": "Truemetal",
+    "type": "Priest",
+    "level": 1,
+    "variant": "Waukeen",
+    "page": 180,
+    "endPage": 180,
+    "key": "waukeen-priest-1-truemetal",
+    "start": [
+      180,
+      1,
+      246.33
+    ],
+    "stop": [
+      180,
+      1,
+      424.52
+    ]
+  },
+  {
+    "name": "Tsunami",
+    "type": "Priest",
+    "level": 7,
+    "variant": "Istishia",
+    "page": 82,
+    "endPage": 82,
+    "key": "istishia-priest-7-tsunami",
+    "start": [
+      82,
+      0,
+      147.47
+    ],
+    "stop": [
+      82,
+      0,
+      340.36
+    ]
+  },
+  {
+    "name": "Undeath After Death",
+    "type": "Priest",
+    "level": 6,
+    "variant": "Bane",
+    "page": 41,
+    "endPage": 41,
+    "key": "bane-priest-6-undeathafterdeath",
+    "start": [
+      41,
+      0,
+      228.97
+    ],
+    "stop": [
+      41,
+      0,
+      572.62
+    ]
+  },
+  {
+    "name": "Veil of Djalice",
+    "type": "Priest",
+    "level": 4,
+    "variant": "Sune",
+    "page": 151,
+    "endPage": 151,
+    "key": "sune-priest-4-veilofdjalice",
+    "start": [
+      151,
+      1,
+      454.15
+    ],
+    "stop": [
+      151,
+      1,
+      598.08
+    ]
+  },
+  {
+    "name": "Wailing Wind",
+    "type": "Priest",
+    "level": 1,
+    "variant": "Eldath",
+    "page": 59,
+    "endPage": 59,
+    "key": "eldath-priest-1-wailingwind",
+    "start": [
+      59,
+      1,
+      354.31
+    ],
+    "stop": [
+      59,
+      1,
+      668.65
+    ]
+  },
+  {
+    "name": "Wall of Moonlight",
+    "type": "Priest",
+    "level": 4,
+    "variant": "Selune",
+    "page": 138,
+    "endPage": 138,
+    "key": "selune-priest-4-wallofmoonlight",
+    "start": [
+      138,
+      0,
+      48.25
+    ],
+    "stop": [
+      138,
+      0,
+      372.9
+    ]
+  },
+  {
+    "name": "Watching Shadow",
+    "type": "Priest",
+    "level": 4,
+    "variant": "Mask",
+    "page": 112,
+    "endPage": 112,
+    "key": "mask-priest-4-watchingshadow",
+    "start": [
+      112,
+      0,
+      48.01
+    ],
+    "stop": [
+      112,
+      0,
+      371.77
+    ]
+  },
+  {
+    "name": "Water of Eldath",
+    "type": "Priest",
+    "level": 5,
+    "variant": "Eldath",
+    "page": 61,
+    "endPage": 61,
+    "key": "eldath-priest-5-waterofeldath",
+    "start": [
+      61,
+      0,
+      411.13
+    ],
+    "stop": [
+      61,
+      0,
+      626.58
+    ]
+  },
+  {
+    "name": "Waterspout",
+    "type": "Priest",
+    "level": 6,
+    "variant": "Umberlee",
+    "page": 175,
+    "endPage": 176,
+    "key": "umberlee-priest-6-waterspout",
+    "start": [
+      175,
+      1,
+      506.46
+    ],
+    "stop": [
+      176,
+      0,
+      273.08
+    ]
+  },
+  {
+    "name": "Waterwall",
+    "type": "Priest",
+    "level": 4,
+    "variant": "Istishia",
+    "page": 81,
+    "endPage": 81,
+    "key": "istishia-priest-4-waterwall",
+    "start": [
+      81,
+      1,
+      49.53
+    ],
+    "stop": [
+      81,
+      1,
+      435.46
+    ]
+  },
+  {
+    "name": "Wealthtwist",
+    "type": "Priest",
+    "level": 7,
+    "variant": "Waukeen",
+    "page": 181,
+    "endPage": 181,
+    "key": "waukeen-priest-7-wealthtwist",
+    "start": [
+      181,
+      0,
+      384.07
+    ],
+    "stop": [
+      181,
+      1,
+      176.77
+    ]
+  },
+  {
+    "name": "Wealthword",
+    "type": "Priest",
+    "level": 7,
+    "variant": "Waukeen",
+    "page": 181,
+    "endPage": 181,
+    "key": "waukeen-priest-7-wealthword",
+    "start": [
+      181,
+      1,
+      176.77
+    ],
+    "stop": [
+      181,
+      1,
+      715
+    ]
+  },
+  {
+    "name": "Wheel of Bones",
+    "type": "Priest",
+    "level": 3,
+    "variant": "Eldath",
+    "page": 60,
+    "endPage": 60,
+    "key": "eldath-priest-3-wheelofbones",
+    "start": [
+      60,
+      1,
+      388.83
+    ],
+    "stop": [
+      60,
+      1,
+      650.6
+    ]
+  },
+  {
+    "name": "Whip of Flame",
+    "type": "Priest",
+    "level": 2,
+    "variant": "Loviatar",
+    "page": 104,
+    "endPage": 104,
+    "key": "loviatar-priest-2-whipofflame",
+    "start": [
+      104,
+      1,
+      36.99
+    ],
+    "stop": [
+      104,
+      1,
+      317.76
+    ]
+  },
+  {
+    "name": "Whip of Pain",
+    "type": "Priest",
+    "level": 3,
+    "variant": "Loviatar",
+    "page": 104,
+    "endPage": 105,
+    "key": "loviatar-priest-3-whipofpain",
+    "start": [
+      104,
+      1,
+      561.21
+    ],
+    "stop": [
+      105,
+      0,
+      165.64
+    ]
+  },
+  {
+    "name": "Whip of Shar",
+    "type": "Priest",
+    "level": 3,
+    "variant": "Shar",
+    "page": 142,
+    "endPage": 142,
+    "key": "shar-priest-3-whipofshar",
+    "start": [
+      142,
+      0,
+      434.41
+    ],
+    "stop": [
+      142,
+      1,
+      36.9
+    ]
+  },
+  {
+    "name": "Whirlwind",
+    "type": "Priest",
+    "level": 7,
+    "variant": "Akadi",
+    "page": 26,
+    "endPage": 27,
+    "key": "akadi-priest-7-whirlwind",
+    "start": [
+      26,
+      1,
+      579.95
+    ],
+    "stop": [
+      27,
+      0,
+      170.62
+    ]
+  },
+  {
+    "name": "Wieldskill",
+    "type": "Priest",
+    "level": 2,
+    "variant": "Gond",
+    "page": 65,
+    "endPage": 65,
+    "key": "gond-priest-2-wieldskill",
+    "start": [
+      65,
+      0,
+      256.33
+    ],
+    "stop": [
+      65,
+      0,
+      499.38
+    ]
+  },
+  {
+    "name": "Wind Lash",
+    "type": "Priest",
+    "level": 2,
+    "variant": "Talos",
+    "page": 157,
+    "endPage": 158,
+    "key": "talos-priest-2-windlash",
+    "start": [
+      157,
+      1,
+      518.08
+    ],
+    "stop": [
+      158,
+      0,
+      85.7
+    ]
+  },
+  {
+    "name": "Windbearer",
+    "type": "Priest",
+    "level": 3,
+    "variant": "Akadi",
+    "page": 26,
+    "endPage": 26,
+    "key": "akadi-priest-3-windbearer",
+    "start": [
+      26,
+      0,
+      191.81
+    ],
+    "stop": [
+      26,
+      0,
+      354.59
+    ]
+  },
+  {
+    "name": "Winds of Akadi",
+    "type": "Priest",
+    "level": 4,
+    "variant": "Akadi",
+    "page": 26,
+    "endPage": 26,
+    "key": "akadi-priest-4-windsofakadi",
+    "start": [
+      26,
+      0,
+      678.83
+    ],
+    "stop": [
+      26,
+      1,
+      255.71
+    ]
+  },
+  {
+    "name": "Wither",
+    "type": "Priest",
+    "level": 5,
+    "variant": "Myrkul",
+    "page": 127,
+    "endPage": 128,
+    "key": "myrkul-priest-5-wither",
+    "start": [
+      127,
+      1,
+      598.08
+    ],
+    "stop": [
+      128,
+      0,
+      220.91
+    ]
+  },
+  {
+    "name": "Wolfjaws",
+    "type": "Priest",
+    "level": 2,
+    "variant": "Tyr",
+    "page": 171,
+    "endPage": 171,
+    "key": "tyr-priest-2-wolfjaws",
+    "start": [
+      171,
+      0,
+      288.53
+    ],
+    "stop": [
+      171,
+      0,
+      530.87
+    ]
+  },
+  {
+    "name": "Wondrous Recall",
+    "type": "Priest",
+    "level": 6,
+    "variant": "Mystra",
+    "page": 131,
+    "endPage": 131,
+    "key": "mystra-priest-6-wondrousrecall",
+    "start": [
+      131,
+      0,
+      381.13
+    ],
+    "stop": [
+      131,
+      0,
+      626.07
+    ]
+  },
+  {
+    "name": "Wood Sword",
+    "type": "Priest",
+    "level": 2,
+    "variant": "Mielikki",
+    "page": 115,
+    "endPage": 115,
+    "key": "mielikki-priest-2-woodsword",
+    "start": [
+      115,
+      1,
+      131.37
+    ],
+    "stop": [
+      115,
+      1,
+      536.64
+    ]
+  },
+  {
+    "name": "Wound",
+    "type": "Priest",
+    "level": 5,
+    "variant": "Bhaal",
+    "page": 47,
+    "endPage": 47,
+    "key": "bhaal-priest-5-wound",
+    "start": [
+      47,
+      1,
+      399.63
+    ],
+    "stop": [
+      47,
+      1,
+      501.82
+    ]
+  },
+  {
+    "name": "Mace of Xvim",
+    "type": "Priest",
+    "level": 2,
+    "variant": "Iyachtu Xvim",
+    "page": 84,
+    "endPage": 84,
+    "key": "iyachtuxvim-priest-2-maceofxvim",
+    "start": [
+      84,
+      0,
+      542.65
+    ],
+    "stop": [
+      84,
+      1,
+      92.82
+    ]
+  },
+  {
+    "name": "Oakheart",
+    "type": "Priest",
+    "level": 4,
+    "variant": "Silvanus",
+    "page": 147,
+    "endPage": 148,
+    "key": "silvanus-priest-4-oakheart",
+    "start": [
+      147,
+      1,
+      471.53
+    ],
+    "stop": [
+      148,
+      0,
+      86.03
+    ]
+  },
+  {
+    "name": "Phantom Plow",
+    "type": "Priest",
+    "level": 3,
+    "variant": "Chauntea",
+    "page": 50,
+    "endPage": 50,
+    "key": "chauntea-priest-3-phantomplow",
+    "start": [
+      50,
+      1,
+      247.73
+    ],
+    "stop": [
+      50,
+      1,
+      482.14
+    ]
+  }
+]

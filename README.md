@@ -4,7 +4,17 @@ Character Glass is a standalone tabletop character app forked from [Sepia](https
 
 ## Test the development branch
 
-Run this from the checkout with Python 3.
+Run this from the checkout with Python 3 and PyMuPDF to read verbatim magic-item and spell entries and relevant table rows from a local D&D book archive.
+
+The magic-item and spell catalogs filter by edition and book. The spell catalog also filters by tradition and level. The preview reads original entries from the local archive when opened.
+
+```sh
+python -B scripts/serve_local.py --archive "D:/path/to/Dungeons & Dragons [multi]"
+```
+
+The app listens on port 4189 and the book reader listens on port 4213. Both bind to `127.0.0.1`. The archive path is the folder containing `1st Edition (ODD, D&D Basic, AD&D)` and `Premium Editions`. Add `--books-only` if the preview is already running on port 4189.
+
+For the character sheet without the book reader, start a static preview.
 
 ```sh
 python -B -m http.server 4189 --bind 127.0.0.1
