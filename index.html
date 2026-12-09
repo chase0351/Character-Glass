@@ -27850,7 +27850,7 @@ function mergedRecords(){
  extra('calendar',shChoose13('Campaign rules & definitions','campaign-menu'));
  return records;
 }
-window.SepiaMerged={current,state:()=>state,rules:R,attackMatrix:c=>AttackSheet28.current(c,state),applyUnits315:transformUnits40,ui310:{commit:(trial,expected)=>{const now=R.copy(current());delete now.updated;R.assert(JSON.stringify(now)===expected,'The character changed while this edit was pending.');const before=R.copy(state),index=state.characters.findIndex(x=>x.id===trial.id);R.assert(index>=0,'Character no longer exists.');try{state.characters[index]=R.copy(trial);mergeSyncing=true;if(!persist())throw Error(storageError||'Not saved. Retry the same pending result.');}catch(e){state=before;throw e;}finally{mergeSyncing=false;}},worship:()=>Worship107.total(current()),raceName:()=>raceName(current()),alignment:()=>alignment(current()),books:()=>SpellbookEquipment15.list(current()),languages:()=>V40.languageRows(current()),xp:()=>ExperienceView29.rows(current(),state),journal:()=>JournalTools26.recent(current(),1000),date:()=>S28.dateLabel(current().sepia.calendar),xpHistory:()=>W32.xpRows(current()),renderPanel:(kind,id='')=>sheetPanelBody13(kind,id),floorTrash:(ids,selected)=>bulkEditor53({ids,selected})},catalog:()=>D.items,sections:mergedRecords,panel:(kind,id='')=>sheetPanel13(kind,id),persist:()=>{mergeSyncing=true;try{return persist();}finally{mergeSyncing=false;}},render:mergeRender,
+window.SepiaMerged={current,state:()=>state,rules:R,attackMatrix:c=>AttackSheet28.current(c,state),weaponProficiency:WeaponClassification35.info,applyUnits315:transformUnits40,ui310:{commit:(trial,expected)=>{const now=R.copy(current());delete now.updated;R.assert(JSON.stringify(now)===expected,'The character changed while this edit was pending.');const before=R.copy(state),index=state.characters.findIndex(x=>x.id===trial.id);R.assert(index>=0,'Character no longer exists.');try{state.characters[index]=R.copy(trial);mergeSyncing=true;if(!persist())throw Error(storageError||'Not saved. Retry the same pending result.');}catch(e){state=before;throw e;}finally{mergeSyncing=false;}},worship:()=>Worship107.total(current()),raceName:()=>raceName(current()),alignment:()=>alignment(current()),books:()=>SpellbookEquipment15.list(current()),languages:()=>V40.languageRows(current()),xp:()=>ExperienceView29.rows(current(),state),journal:()=>JournalTools26.recent(current(),1000),date:()=>S28.dateLabel(current().sepia.calendar),xpHistory:()=>W32.xpRows(current()),renderPanel:(kind,id='')=>sheetPanelBody13(kind,id),floorTrash:(ids,selected)=>bulkEditor53({ids,selected})},catalog:()=>D.items,sections:mergedRecords,panel:(kind,id='')=>sheetPanel13(kind,id),persist:()=>{mergeSyncing=true;try{return persist();}finally{mergeSyncing=false;}},render:mergeRender,
  select(id){if(!state.characters.some(c=>c.id===id))throw Error('Character not found');state.active=id;sheetActive13=id;persist();mergeRender(false);},
  className:()=>className(current()),riderOptions:animal=>RiderLoad50.resolve(current(),animal,0),
  action(name){const b=document.createElement('button');b.dataset.act=name;document.body.append(b);b.click();b.remove();},
@@ -37694,6 +37694,21 @@ body.register58[data-cg-mode="glass"]{zoom:1}
 #character-glass .cg-sort-heading{display:inline-flex;align-items:center;gap:.18em;max-width:100%;padding:0;border:0;background:none;color:inherit;font:inherit;cursor:pointer;white-space:nowrap}
 #character-glass .cg-sort-heading:is(:hover,:focus-visible),#character-glass th[aria-sort] .cg-sort-heading{color:var(--cg-accent)}
 #character-glass .cg-location-link{max-width:100%;padding:0;border:0;background:none;color:inherit;font:inherit;text-align:left;overflow-wrap:anywhere;cursor:pointer}
+#character-glass .cg-grid-table tbody tr[data-cg-unidentified]:not(.cg-row-needs-placement,.cg-row-in-arms)>td{background-color:color-mix(in srgb,#257bc7 27%,var(--cg-inset))}
+#character-glass .cg-grid-table tbody tr[data-cg-unidentified] .cg-gear-item{color:#b4ddff}
+#character-glass .cg-grid-table tbody tr[data-cg-unidentified]>td:first-child{box-shadow:inset 2px 0 #70bcff}
+#character-glass .cg-pack-item[data-cg-unidentified]{background:color-mix(in srgb,#257bc7 26%,var(--cg-inset))!important;box-shadow:inset 0 0 0 1px #70bcff}
+#character-glass .cg-body-slot[data-cg-unidentified]{box-shadow:0 0 7px #57a9ffb0;border-color:#70bcff}
+#character-glass .cg-body-slot[data-cg-nonproficient]{outline:1px solid #ff7979;outline-offset:1px}
+#character-glass .cg-contour-stage .cg-contour-svg [data-cg-held-item][data-cg-nonproficient]{filter:brightness(1.1) drop-shadow(0 0 2px #ff7373) drop-shadow(0 0 5px #e43144)}
+#character-glass .cg-contour-stage .cg-contour-svg [data-cg-held-item][data-cg-unidentified]{filter:brightness(1.1) drop-shadow(0 0 2px #8dd3ff) drop-shadow(0 0 5px #327dff)}
+#character-glass .cg-contour-stage .cg-contour-svg [data-cg-held-item][data-cg-unidentified][data-cg-nonproficient]{filter:brightness(1.1) drop-shadow(0 0 2px #8dd3ff) drop-shadow(0 0 5px #ef374a)}
+#character-glass .cg-contour-stage [data-cg-held-item][data-cg-nonproficient] :is(image,foreignObject){pointer-events:visiblePainted}
+#character-glass .cg-contour-stage :is(.cg-armor-paint,.cg-contour-paint)[data-cg-unidentified],
+#character-glass .cg-contour-stage [data-cg-visual-item][data-cg-unidentified] .cg-gear-outline{fill:#287edf66!important;stroke:#75bcff!important}
+#character-glass .cg-contour-stage img[data-cg-unidentified]{filter:drop-shadow(0 0 2px #6dbdff) drop-shadow(0 0 5px #317cf5)}
+#character-glass #cg-proficiency-tooltip{position:fixed;z-index:1200;pointer-events:none;max-inline-size:min(260px,calc(100vw - 16px));padding:5px 8px;
+ border:1px solid #ce6269;background:var(--cg-inset);color:#ffd0d2;font-size:.88em;line-height:1.25}
 #character-glass .cg-location-link:is(:hover,:focus-visible){color:var(--cg-accent);text-decoration:none}
 #character-glass .cg-sort-arrow{font-size:.72em;line-height:1}
 #character-glass .cg-container-grid-scroll{max-block-size:min(58dvh,32rem);overflow:auto;overscroll-behavior:contain;scrollbar-gutter:stable}
@@ -39095,6 +39110,25 @@ const GLASS_MANNEQUIN_CSS =
  ).join('')+
  '@media(max-width:760px){#character-glass .cg-art-box.cg-contour-stage{width:min(100%,163px)}}';
 
+function glassUnidentified(model,item){
+ return CharacterGlassLore.knowledgeOf(item,model.model().state.settings)?.unidentified===true;
+}
+
+function glassNonproficiencyPenalty(model,item){
+ if(item.category!=="weapon"||!model.isEquipped(item)||!model.heldHandRegions(item).length)return null;
+ const character=model.character();
+ const source=model.model().state.settings?.sepiaBridge?.maps?.items?.[item.id]?.original??item;
+ const training=window.SepiaMerged.weaponProficiency(character,source);
+ return training.resolved&&!training.proficient?training.penalty:null;
+}
+
+const glassUnidentifiedAttribute=state=>state?' data-cg-unidentified':"";
+const glassPenaltyAttribute=penalty=>penalty===null?"":' data-cg-nonproficient="'+penalty+'"';
+function glassPenaltyLabel(penalty){
+ const signed=penalty<0?"−"+Math.abs(penalty):String(penalty);
+ return "Nonproficiency penalty "+signed+" to hit";
+}
+
 function glassWornHelmet(model){
  return model.equippedAt("head").find(row=>row.catalogId==="helmet"||/\b(?:helmet|helm|coif|sallet|bascinet)\b/i.test(row.name));
 }
@@ -39102,11 +39136,11 @@ function glassWornHelmet(model){
 // Outlines trace the alpha silhouettes of the two existing backpack assets.
 const GLASS_PACK_OUTLINES={"front":{"width":160,"height":201,"path":"M27 1L33 1L37 5L40 11L42 21L43 21L43 27L44 27L45 46L44 46L44 58L43 58L39 85L38 85L35 100L34 100L34 104L32 107L31 116L30 116L31 125L30 125L29 136L26 139L26 145L24 149L24 154L23 154L22 197L18 200L12 200L12 199L5 198L2 195L1 184L0 184L2 160L4 156L5 147L6 147L5 145L6 125L7 125L7 120L10 117L11 104L12 104L12 98L13 98L15 80L16 80L16 71L17 71L16 37L15 37L15 32L14 32L12 22L10 18L8 17L8 15L6 14L6 10L12 7L15 7L17 5L20 5L24 2L27 2ZM128 1L136 2L140 5L143 5L147 8L154 10L154 15L149 20L147 28L146 28L144 44L143 44L144 80L145 80L145 86L146 86L147 98L148 98L148 104L149 104L150 118L153 120L153 124L154 124L155 150L156 150L157 160L158 160L158 167L159 167L158 194L156 197L149 199L149 200L140 200L138 198L137 153L136 153L135 146L134 146L134 140L131 137L130 126L129 126L130 116L129 116L127 105L126 105L122 85L121 85L118 64L117 64L117 57L116 57L117 23L118 23L120 12L123 6L125 5L125 3Z"},"back":{"width":170,"height":388,"path":"M58 58L60 58L62 62L66 62L69 73L75 77L88 77L88 76L96 74L102 67L103 63L106 62L107 60L116 59L118 61L117 66L110 77L110 82L112 84L113 90L115 87L116 100L115 100L114 110L111 109L108 112L109 116L105 118L99 119L98 117L96 117L96 120L91 120L83 124L76 124L76 126L80 128L88 122L93 122L97 124L101 122L101 120L103 119L109 119L111 117L118 117L120 119L120 129L122 132L120 136L122 140L121 140L121 145L119 149L114 154L106 156L106 157L100 157L100 158L98 157L92 160L77 160L77 159L61 158L59 151L57 151L54 155L51 155L44 151L42 147L42 137L44 135L43 132L46 130L47 120L51 116L49 110L52 106L53 101L50 100L50 96L53 93L53 90L52 90L53 83L56 78L56 73L49 61L52 59L58 59Z"}};
 
-function glassPackOutline(back,id,style="") {
+function glassPackOutline(back,id,style,unidentified) {
  const {width,height,path}=GLASS_PACK_OUTLINES[back?"back":"front"];
  return '<svg class="cg-pack-outline '+(back?'cg-backpack-outline':'cg-strap-outline')+'" viewBox="0 0 '+width+' '+height+
   '" aria-hidden="true" focusable="false"'+(style?' style="'+style+'"':'')+'><path class="cg-contour-paint" data-cg-pack-id="'+
-  escapeGlass(id)+'" d="'+path+'"/></svg>';
+  escapeGlass(id)+'"'+glassUnidentifiedAttribute(unidentified)+' d="'+path+'"/></svg>';
 }
 
 const GLASS_ARMOR_CUFF_Y={
@@ -39163,24 +39197,24 @@ function glassDollImage(back,armorKind,pack,model,decorative=false) {
   const head=helmet?GLASS_ARMOR_ART.plate[side]:GLASS_ART[side];
   image+='<img class="cg-doll-head '+(helmet?"cg-equipped-helmet":"cg-felt-head")+'" alt="" src="'+head+'" draggable="false">';
  }
- if(pack)image+=glassPackArtwork(back,pack,model.appearance(pack.id,back),!decorative);
+ if(pack)image+=glassPackArtwork(back,pack,model.appearance(pack.id,back),!decorative,glassUnidentified(model,pack));
  return image;
 }
 
-function glassPackArtwork(back,pack,look,outline){
+function glassPackArtwork(back,pack,look,outline,unidentified){
  const {x,y,rotation,mirrored}=look;
  const source=back?GLASS_DESIGN_ART.wornBackpack:GLASS_DESIGN_ART.packStraps;
  if(!source)return "";
  const layer=back?"cg-worn-pack":"cg-backpack-straps";
  const style="transform:translate("+x/2+"px,"+y/2+"px)"+(mirrored?" scaleX(-1)":"")+" rotate("+rotation+"deg)";
- return '<img class="'+layer+'" alt="" src="'+source+'" style="'+style+'" draggable="false">'+
-  (outline?glassPackOutline(back,pack.id,style):"");
+ return '<img class="'+layer+'" alt="" src="'+source+'" style="'+style+'" draggable="false"'+
+  glassUnidentifiedAttribute(unidentified)+'>'+ (outline?glassPackOutline(back,pack.id,style,unidentified):"");
 }
 
 function glassPackPlanes(back,pack,model,anchor,preview){
  if(!pack)return ["",""];
  const look=model.appearance(pack.id,back);
- const artwork=glassPackArtwork(back,pack,{...look,x:0,y:0},!preview);
+ const artwork=glassPackArtwork(back,pack,{...look,x:0,y:0},!preview,glassUnidentified(model,pack));
  const offset="left:"+look.x/(2*GLASS_MANNEQUIN_WIDTH)*100+"%;top:"+look.y/(2*GLASS_MANNEQUIN_HEIGHT)*100+"%";
  const points=anchor.map(([x,y])=>x/GLASS_MANNEQUIN_WIDTH*100+"% "+y/GLASS_MANNEQUIN_HEIGHT*100+"%");
  return glassSilhouetteLayers(look,"front",(mask,rear)=>{
@@ -39252,7 +39286,7 @@ function glassHeldStockItem(item) {
  return entries.find(([pattern])=>pattern.test(label))?.[1]||(/\bblunt\b/.test(label)?"club31":"sword");
 }
 
-function glassHeldWeapon(item,hand,points,clipId,look) {
+function glassHeldWeapon(item,hand,points,clipId,look,status) {
  const catalogId=glassHeldStockItem(item);
  const art=window.SepiaIcons313?.stockItemArtwork?.(catalogId);
  if(!art?.frame)return null;
@@ -39277,12 +39311,12 @@ function glassHeldWeapon(item,hand,points,clipId,look) {
   " rotate("+rotation+") scale("+scale+") translate("+(-pivotX)+" "+(-pivotY)+")";
  const fingers=glassContourSection(points,[.10,.40,.90,.69]);
  const header='<g class="cg-held-weapon'+(/sword$/.test(catalogId)?' cg-held-sword':'')+'" data-cg-held-item="'+escapeGlass(item.id)+
-  '" data-cg-weapon-art="'+catalogId+'" data-cg-hand="'+hand+'">';
+  '" data-cg-weapon-art="'+catalogId+'" data-cg-hand="'+hand+'"'+status+'>';
  const artwork='<image href="'+art.source+'" width="'+width+'" height="'+height+'" transform="'+transform+'"/>';
  return glassSvgSilhouette(look,shield?"front":"behind",fingers,clipId,header,artwork);
 }
 
-function glassHeldObject(item,hand,points,clipId,look) {
+function glassHeldObject(item,hand,points,clipId,look,status) {
  const grip=glassContourSection(points,[.10,.40,.90,.69]);
  const [x,y,width,height]=glassContourBounds(grip);
  const art=itemImageGlass(item);
@@ -39296,7 +39330,7 @@ function glassHeldObject(item,hand,points,clipId,look) {
  const centerY=y+height/2+size*(handwear ? .49 : .30)+(Number(look.y)||0)/2;
  const transform="translate("+centerX+" "+centerY+")"+(look.mirrored?" scale(-1 1)":"")+
   " rotate("+(outward*(handwear?-104:20)+(Number(look.rotation)||0))+")";
- const header='<g class="cg-held-object" data-cg-held-item="'+escapeGlass(item.id)+'" data-cg-hand="'+hand+'">';
+ const header='<g class="cg-held-object" data-cg-held-item="'+escapeGlass(item.id)+'" data-cg-hand="'+hand+'"'+status+'>';
  const drop=-size/2;
  const artwork='<foreignObject transform="'+transform+'" x="'+drop+'" y="'+drop+
   '" width="'+size+'" height="'+size+'"><div xmlns="http://www.w3.org/1999/xhtml" class="cg-held-object-image">'+art+
@@ -39322,22 +39356,26 @@ function renderGlassMannequin(back,selectedPart,model,preview=false) {
  const armorPaint=glassBodyArmorItems(model).map(row=>{
   const pieces=glassArmorPieces(row);
   const path=glassCoverageRegions(coarse,zones,pieces,back).map(glassContourPath).join("");
-  return path?'<path class="cg-armor-paint'+(pieces?' cg-piecemeal-paint':'')+'" data-cg-armor-item="'+escapeGlass(row.id)+'" d="'+path+'"/>':"";
+  return path?'<path class="cg-armor-paint'+(pieces?' cg-piecemeal-paint':'')+'" data-cg-armor-item="'+escapeGlass(row.id)+'"'+
+   glassUnidentifiedAttribute(glassUnidentified(model,row))+' d="'+path+'"/>':"";
  }).join("");
  const paints=[],markers=[],hits=[],held=[],rear=[];
  const serial=preview?"cg-silhouette-grip-":"cg-weapon-grip-";
  let clipIndex=0;
- const heldIds=new Set(),carriedIds=new Set(),dominantHand=glassDominantHand(model.character());
+ const heldIds=new Set(),carriedIds=new Set(),penalties=new Map(),dominantHand=glassDominantHand(model.character());
  for(const item of model.items()){
   const placed=model.partsFor(item);
   const hand=[dominantHand,dominantHand==="rightHand"?"leftHand":"rightHand"].find(id=>
    zones[id]&&placed.some(slot=>glassRegionContains(id,slot)));
   if(!hand)continue;
   const look=model.appearance(item.id,back),clipId=serial+clipIndex++;
-  let artwork=glassHeldWeapon(item,hand,zones[hand],clipId,look);
+  const penalty=glassNonproficiencyPenalty(model,item);
+  if(penalty!==null)penalties.set(item.id,penalty);
+  const status=glassUnidentifiedAttribute(glassUnidentified(model,item))+glassPenaltyAttribute(penalty);
+  let artwork=glassHeldWeapon(item,hand,zones[hand],clipId,look,status);
   if(!artwork&&model.heldHandRegions(item).includes(hand)){
    carriedIds.add(item.id);
-   artwork=glassHeldObject(item,hand,zones[hand],clipId,look);
+   artwork=glassHeldObject(item,hand,zones[hand],clipId,look,status);
   }
   if(!artwork)continue;
   if(artwork[0])rear.push(artwork[0]);
@@ -39354,7 +39392,9 @@ function renderGlassMannequin(back,selectedPart,model,preview=false) {
   const shape=points.map(([xx,yy])=>percent(xx-x,w)+' '+percent(yy-y,h)).join(",");
   const style="left:"+percent(x,GLASS_MANNEQUIN_WIDTH)+";top:"+percent(y,GLASS_MANNEQUIN_HEIGHT)+";width:"+percent(w,GLASS_MANNEQUIN_WIDTH)+";height:"+percent(h,GLASS_MANNEQUIN_HEIGHT)+";clip-path:polygon("+shape+")";
   const worn=equipped.filter(row=>!carriedIds.has(row.id));
-   paints.push('<path class="cg-contour-paint'+(worn.some(row=>row.id!==pack?.id)?' cg-contour-worn':'')+'" data-cg-zone="'+key+'" d="'+glassContourPath(points)+'"/>');
+  const unknownWear=worn.some(row=>(row.id===helmet?.id||glassHandwear(row))&&glassUnidentified(model,row));
+  paints.push('<path class="cg-contour-paint'+(worn.some(row=>row.id!==pack?.id)?' cg-contour-worn':'')+'" data-cg-zone="'+key+'"'+
+   glassUnidentifiedAttribute(unknownWear)+' d="'+glassContourPath(points)+'"/>');
   const outlines=new Set();
   const ordered=equipped.sort((a,b)=>Number(b.category==="armor")-Number(a.category==="armor"));
   for(const item of ordered){
@@ -39365,11 +39405,15 @@ function renderGlassMannequin(back,selectedPart,model,preview=false) {
    outlines.add(gear);
    const look=model.appearance(item.id,back);
    const [behind,front]=glassSvgSilhouette(look,"front",points,serial+clipIndex++,
-    '<g data-cg-visual-item="'+escapeGlass(item.id)+'">',glassOutlineEquipment(item,key,points,look));
+    '<g data-cg-visual-item="'+escapeGlass(item.id)+'"'+glassUnidentifiedAttribute(glassUnidentified(model,item))+'>',glassOutlineEquipment(item,key,points,look));
    if(behind)rear.push(behind);
    if(front)markers.push(front);
   }
-  if(!preview)hits.push('<button type="button" class="cg-region cg-contour-hit'+(worn.length?' cg-worn':'')+(key===selectedPart?' cg-current':'')+'" style="'+style+'"'+(spec.area?' tabindex="-1"':'')+' data-cg-act="part" data-cg-id="'+key+'" aria-label="'+escapeGlass(label+(worn.length?', equipped gear':equipped.length?', carried gear':''))+'" aria-pressed="'+(key===selectedPart)+'" title="'+escapeGlass(label)+'"></button>');
+  if(!preview){
+   const item=equipped.find(row=>penalties.has(row.id)),penalty=penalties.get(item?.id)??null;
+   hits.push('<button type="button" class="cg-region cg-contour-hit'+(worn.length?' cg-worn':'')+(key===selectedPart?' cg-current':'')+'" style="'+style+'"'+(spec.area?' tabindex="-1"':'')+' data-cg-act="part" data-cg-id="'+key+'" aria-label="'+escapeGlass(label+(worn.length?', equipped gear':equipped.length?', carried gear':''))+'" aria-pressed="'+(key===selectedPart)+'"'+
+    (penalty===null?' title="'+escapeGlass(label)+'"':glassPenaltyAttribute(penalty)+' aria-description="'+glassPenaltyLabel(penalty)+'"')+'></button>');
+  }
  }
  const [packRear,packFront]=glassPackPlanes(back,pack,model,zones[back?"back":"chest"]||zones.torso||[],preview);
  const stageSvg=(body,rearClass="")=>'<svg class="cg-contour-svg'+rearClass+
@@ -41682,7 +41726,14 @@ function bootstrapGlass(){
   if(target.hidden){target.innerHTML="";return;}
   const equipped=glassSlotItems(model,activePart);
   target.setAttribute("aria-label",label+" equipment slot");
-  target.innerHTML=equipped.length?equipped.map(row=>'<button class="cg-button cg-body-slot" type="button" data-cg-act="slot-item" draggable="true" data-cg-item="'+escapeGlass(row.id)+'" data-cg-id="'+escapeGlass(row.id)+'" title="'+escapeGlass(row.name)+'" aria-label="'+escapeGlass(row.name)+'">'+itemImageGlass(row)+'</button>').join(""):
+  target.innerHTML=equipped.length?equipped.map(row=>{
+   const id=escapeGlass(row.id),name=escapeGlass(row.name);
+   const unidentified=glassUnidentified(model,row),penalty=glassNonproficiencyPenalty(model,row);
+   const description=[unidentified?"Unidentified":"",penalty===null?"":glassPenaltyLabel(penalty)].filter(Boolean).join(" · ");
+   return '<button class="cg-button cg-body-slot" type="button" data-cg-act="slot-item" draggable="true" data-cg-item="'+id+'" data-cg-id="'+id+'" aria-label="'+name+'"'+
+    glassUnidentifiedAttribute(unidentified)+glassPenaltyAttribute(penalty)+
+    (description?' aria-description="'+description+'"':'')+(penalty===null?' title="'+name+'"':'')+'>'+itemImageGlass(row)+'</button>';
+  }).join(""):
    '<span class="cg-body-slot cg-slot-placeholder" aria-hidden="true">'+slotPlaceholder(activePart)+'</span>';
   positionBodySlots();
  }
@@ -41968,8 +42019,9 @@ function bootstrapGlass(){
   const picture=itemImageGlass(row);
   const art=picture?'<span class="cg-grid-artwork" aria-hidden="true"><span class="cg-grid-artwork-body">'+picture+'</span></span>':'';
   const name='<span class="cg-grid-item-name'+(picture?'':' cg-grid-item-name-visible')+'" aria-hidden="true">'+escapeGlass(row.name)+'</span>';
-  const id=escapeGlass(row.id);
-  return '<button type="button" class="cg-pack-item" draggable="true" data-cg-item="'+id+'" data-cg-act="item" data-cg-id="'+id+'" title="'+escapeGlass(label)+'" aria-label="'+escapeGlass(label)+'"'+attributes+'>'+art+name+(badge==null?"":'<small class="cg-bulk-badge" aria-hidden="true">'+escapeGlass(badge)+'</small>')+'</button>';
+  const id=escapeGlass(row.id),unidentified=glassUnidentified(model,row);
+  const title=escapeGlass(label+(unidentified?" · Unidentified":""));
+  return '<button type="button" class="cg-pack-item" draggable="true" data-cg-item="'+id+'" data-cg-act="item" data-cg-id="'+id+'" title="'+title+'" aria-label="'+title+'"'+glassUnidentifiedAttribute(unidentified)+attributes+'>'+art+name+(badge==null?"":'<small class="cg-bulk-badge" aria-hidden="true">'+escapeGlass(badge)+'</small>')+'</button>';
  }
 
 
@@ -42322,9 +42374,11 @@ function bootstrapGlass(){
    const locationAction=opensContainer?"open-owning-container":onBody?"show-body-location":"edit-location";
    const locationLabel=opensContainer?"Open "+container:onBody?"Show "+name+" on the body":"Change location for "+name+": "+(container??"unassigned");
    const artwork=itemImageGlass(row),equipped=model.isEquipped(row);
+   const unidentified=glassUnidentified(model,row),penalty=glassNonproficiencyPenalty(model,row);
+   const description=[equipped?"Equipped":"",unidentified?"Unidentified":"",penalty===null?"":glassPenaltyLabel(penalty)].filter(Boolean).join(" · ");
    const icon=artwork?'<span class="cg-inventory-item-art" aria-hidden="true"'+(equipped?' data-cg-equipped':'')+'>'+artwork+'</span>':"";
-   return '<tr'+(rowClasses.length?' class="'+rowClasses.join(" ")+'"':'')+' data-cg-item="'+id+'" draggable="true"><td><button type="button" class="cg-gear-item" draggable="true" data-cg-act="item" data-cg-id="'+id+'" aria-pressed="'+picked+'"'+
-    (equipped?' aria-description="Equipped"':'')+'>'+icon+escapeGlass(name)+'</button></td>'+
+   return '<tr'+(rowClasses.length?' class="'+rowClasses.join(" ")+'"':'')+' data-cg-item="'+id+'"'+glassUnidentifiedAttribute(unidentified)+' draggable="true"><td><button type="button" class="cg-gear-item" draggable="true" data-cg-act="item" data-cg-id="'+id+'" aria-pressed="'+picked+'"'+
+    glassPenaltyAttribute(penalty)+(description?' aria-description="'+description+'"':'')+'>'+icon+escapeGlass(name)+'</button></td>'+
     '<td data-label="Body part">'+escapeGlass(part??"—")+'</td><td data-label="Container"><button type="button" class="cg-location-link" data-cg-act="'+locationAction+'" data-cg-id="'+id+'"'+
      (opensContainer?' aria-controls="cg-container" aria-expanded="'+String(containerView===row.location)+'"':onBody?' aria-controls="cg-figure"':'')+
      ' title="'+escapeGlass(placementProblem||(opensContainer||onBody?locationLabel:"Change item location"))+'" aria-label="'+escapeGlass(locationLabel)+'">'+escapeGlass(container??"\u2014")+'</button></td>'+
@@ -42645,6 +42699,7 @@ function bootstrapGlass(){
  }
 
  function render(){
+  proficiencyTip.hidden=true;
   const c=model.character(),id=String(c?.id||"");
   if(id!==active){
    active=id;bodyToolbar.close();bodyConditions.close();resetSelection();
@@ -42953,7 +43008,23 @@ function bootstrapGlass(){
  dragPreview.className="cg-drag-preview";
  dragPreview.hidden=true;
  dragPreview.setAttribute("aria-hidden","true");
- root.append(dropOptions,dragImage,dragPreview);
+ const proficiencyTip=document.createElement("div");
+ proficiencyTip.id="cg-proficiency-tooltip";
+ proficiencyTip.setAttribute("role","tooltip");
+ proficiencyTip.hidden=true;
+ root.append(dropOptions,dragImage,dragPreview,proficiencyTip);
+
+ function updateProficiencyTip(target,x,y){
+  const source=target instanceof Element&&root.contains(target)?target.closest("[data-cg-nonproficient]"):null;
+  proficiencyTip.hidden=!source;
+  if(!source)return;
+  proficiencyTip.textContent=glassPenaltyLabel(Number(source.dataset.cgNonproficient));
+  const height=proficiencyTip.offsetHeight,width=proficiencyTip.offsetWidth;
+  const anchor=source.getBoundingClientRect();
+  const left=x??anchor.left,top=y??anchor.bottom;
+  proficiencyTip.style.left=Math.max(8,Math.min(left+10,document.documentElement.clientWidth-width-8))+"px";
+  proficiencyTip.style.top=Math.max(8,top+14+height<=innerHeight-8?top+14:top-height-8)+"px";
+ }
  let dragged="", dropHover=null;
 
  function clearDrag(){
@@ -43123,6 +43194,7 @@ function bootstrapGlass(){
    if(bodyMenu.matches(":popover-open")){event.preventDefault();event.stopPropagation();closeBodyMenu(true);return;}
    if(!get("menu").hidden){event.preventDefault();event.stopPropagation();closeMenu();return;}
    if(get("inspector").open)return;
+   if(!proficiencyTip.hidden){proficiencyTip.hidden=true;event.stopPropagation();return;}
    if(attributeEffects.dismissTooltip()){event.stopPropagation();return;}
    if(part||item||containerView){clear();return;}
   }
@@ -43135,7 +43207,13 @@ function bootstrapGlass(){
   const id=gear?.dataset.cgItem||"";
   if(id!==hoveredInventory)highlightInventoryItem(id);
  }
- root.addEventListener("pointermove",event=>{if(event.pointerType!=="touch")updateItemHover(event.target);});
+ root.addEventListener("pointermove",event=>{
+  if(event.pointerType==="touch")return;
+  updateItemHover(event.target);
+  updateProficiencyTip(event.target,event.clientX,event.clientY);
+ });
+ root.addEventListener("focusin",event=>updateProficiencyTip(event.target));
+ root.addEventListener("focusout",event=>updateProficiencyTip(event.relatedTarget));
  root.addEventListener("pointerover",event=>{
   if(event.pointerType==="touch")return;
   updateItemHover(event.target);
@@ -43153,6 +43231,7 @@ function bootstrapGlass(){
  }
  function clearTransientHover(){
   updateItemHover(null);
+  updateProficiencyTip(null);
   endPartHover();
  }
  get("figure").addEventListener("pointerleave",endPartHover);
@@ -43161,7 +43240,10 @@ function bootstrapGlass(){
  window.addEventListener("blur",clearTransientHover);
  root.addEventListener("pointerout",event=>{
   const related=event.relatedTarget;
-  if(event.pointerType!=="touch")updateItemHover(related);
+  if(event.pointerType!=="touch"){
+   updateItemHover(related);
+   updateProficiencyTip(related,event.clientX,event.clientY);
+  }
   const partTarget=event.target.closest("[data-cg-act='part']");
   if(partTarget&&!(related instanceof Element&&related.closest("[data-cg-act='part'],#cg-context")))endPartHover();
  });
