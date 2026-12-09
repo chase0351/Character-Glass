@@ -813,6 +813,891 @@
       "book": "Priest’s Spell Compendium, Volume Three",
       "edition": "2e",
       "printing": "2000"
+    },
+    "published-spell:adnd2-spells-priest-compendium-3:priest-3-spliffs-wonder-bubbles": {
+      "sections": [
+        {
+          "page": 592,
+          "text": "Spliff’s Wonder Bubbles\n(Conjuration)"
+        },
+        {
+          "page": 592,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Chaos"
+              ],
+              [
+                "Level:",
+                "3"
+              ],
+              [
+                "Range:",
+                "0"
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Casting Time:",
+                "5"
+              ],
+              [
+                "Duration:",
+                "1d4 rds. + 1 rd./level"
+              ],
+              [
+                "Area of Effect:",
+                "10-ft. stream, 3 ft./level long"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 592,
+          "text": "By means of this enchantment, a priest calls forth 1d4 bubbles, plus one bubble for every level he or she has attained. The bubbles shoot forth from the priest’s fingertips in a 10-foot-wide stream that is 3 feet long per level of the caster. For example, a 6th-level priest releases 1d4 + 6 bubbles in a stream 10 feet wide and 18 feet long. The priest makes an attack roll against the Armor Class of each creature caught in the stream. A bubble that strikes releases a variable spell effect (see table). Bubbles that do not strike a creature pop for no effect.\n\nNotes: Very rare spell. (Updated from POLYHEDRON Newzine)."
+        },
+        {
+          "page": 592,
+          "text": "Wonder Bubble Effects"
+        },
+        {
+          "page": 592,
+          "table": {
+            "headers": [
+              "1d6 Roll",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "1",
+                "Cures 1d3 points of damage"
+              ],
+              [
+                "2",
+                "Cures 1d4 points of damage"
+              ],
+              [
+                "3",
+                "Cures 1d6 points of damage"
+              ],
+              [
+                "4",
+                "Releases a slow poison spell"
+              ],
+              [
+                "5",
+                "Releases an aid spell"
+              ],
+              [
+                "6",
+                "Releases a bless spell"
+              ]
+            ]
+          }
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume Three",
+      "edition": "2e",
+      "printing": "2000"
+    },
+    "published-spell:adnd2-spells-priest-compendium-3:priest-3-splinter-wood": {
+      "sections": [
+        {
+          "page": 592,
+          "text": "Splinter Wood\n(Alteration)"
+        },
+        {
+          "page": 592,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Plant"
+              ],
+              [
+                "Level:",
+                "3"
+              ],
+              [
+                "Range:",
+                "60 yds."
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Casting Time:",
+                "6"
+              ],
+              [
+                "Duration:",
+                "Instantaneous"
+              ],
+              [
+                "Area of Effect:",
+                "1 wooden item"
+              ],
+              [
+                "Saving Throw:",
+                "Neg."
+              ]
+            ]
+          }
+        },
+        {
+          "page": 592,
+          "text": "This spell causes one wooden object to explode violently into thousands of splinters. The druid can affect up to one spear shaft in volume per level (one axe handle, seven arrow shafts, or 7 pounds of wood). An item with a volume greater than the caster can affect suffers no harm. Otherwise, the item is allowed an item saving throw vs. crushing blow with a −1 penalty for every four levels of the druid (magical items have bonuses as noted in the DMG).\n\nAny creature within a certain distance takes damage from the flying splinters. The affected area depends on the size of the splintered object: 2 feet, plus 1 additional foot per 20 pounds mass. The splinters cause damage equal to 1 hit point per 7 pounds of wood. Thus, a spear shaft inflicts 1 point of damage to any creature holding it or within 2 feet.\n\nDamage caused by the splinters is reduced by a value equal to the Armor Class of the creature subtracted from 10. Thus, a creature with AC −1 is protected from 11 points of damage.\n\nA creature’s Dexterity is reduced by 1 point for every 5 points of damage inflicted by this spell until such time as all splinters are removed. This takes one round per point of damage received. (Splinters inflicting less than 5 points of damage need not be removed.)\n\nAdditionally, creatures without great helms or eye protection have a 5% chance of being blinded for 2d4 rounds.\n\nNotes: Very rare spell for druids. (Updated from DRAGON Magazine.)"
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume Three",
+      "edition": "2e",
+      "printing": "2000"
+    },
+    "published-spell:adnd2-spells-priest-compendium-3:priest-2-spring": {
+      "sections": [
+        {
+          "page": 593,
+          "text": "Spring\n(Alteration)"
+        },
+        {
+          "page": 593,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Elemental Water"
+              ],
+              [
+                "Level:",
+                "2"
+              ],
+              [
+                "Range:",
+                "3 yds./level"
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Casting Time:",
+                "1 rd."
+              ],
+              [
+                "Duration:",
+                "24 hrs. maximum"
+              ],
+              [
+                "Area of Effect:",
+                "Creates 1 spring"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 593,
+          "text": "The druid can use this spell to create a temporary spring of water with a flow rate of 2 to 12 gallons a minute, depending on the relative dryness of the region. If the DM determines that underground water exists within range, it is detected and drawn to the surface at the spot chosen unless its path is blocked by solid rock. The appearance of the water is delayed one round for every 10 feet it must travel. In arid country, the spring may last for as little as 1 hour and flow at a lower rate.\n\nThe material component is a small forked stick, which is thrust into the ground.\n\nNotes: Very rare for druids. (Updated from DRAGON Magazine.)"
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume Three",
+      "edition": "2e",
+      "printing": "2000"
+    },
+    "published-spell:adnd2-spells-priest-compendium-3:priest-6-spring-mastery": {
+      "sections": [
+        {
+          "page": 593,
+          "text": "Spring Mastery\n(Alteration, Evocation)"
+        },
+        {
+          "page": 593,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Creation, Elemental Water"
+              ],
+              [
+                "Level:",
+                "6"
+              ],
+              [
+                "Range:",
+                "Special"
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Casting Time:",
+                "1 rd."
+              ],
+              [
+                "Duration:",
+                "Special"
+              ],
+              [
+                "Area of Effect:",
+                "Special"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 593,
+          "text": "This spell can be employed in three ways: If cast on a spot where there is no running watercourse, it causes water to spring up from the earth. If cast on an existing spring, it purifies the water and makes it totally transparent and nondistorting to the caster’s eyes. If the caster is in contact with a spring, the magic can be used to perform a limited sort of teleport.\n\nThe first function of the spell causes water to flow up from a spot on the ground forever if enough subterranean groundwater is present to feed a spring. If there is no water around, it causes a steady flow of water of Eldath for one turn per level of the caster. One creature per round can drink of the flow, but if it is used to fill leather canteen flasks, potion bottles, or other containers permitting transportation away for later imbibing, the spell is exhausted after 1 container per level of the caster is filled. Any container larger in volume than the caster’s two hands placed together counts as two or more containers, depending on its size.\n\nThe second function of the spell allows the caster to clearly see through the spring’s water to find creatures therein and examine submerged objects or the streambed itself. Normally invisible creatures such as water weirds or water elementals in the spring affected by spring mastery are made evident to the caster even if they are merged. Spring mastery used in this fashion permanently banishes all taints, poisons, waterborne diseases, and corrosive substances, including monster secretions. An aquatic monster employing such fluid-based attacks discovers that they simply do not function within a 70-foot spherical radius of where the spell was cast for one full year after the round of casting.\n\nThe third function of spring mastery permits instantaneous travel for the caster and all nonliving worn, carried, or held items only (to whatever limits the caster can normally carry) from the place of casting to either a known, previously visited spot in or on the bank of any other spring in Faerûn (including subterranean watercourses) or to the nearest junction with another watercourse either upstream or downstream (which need not be a locale known to the caster), as the caster chooses.\n\nThe material components are three drops of water blessed by Eldath, blessed by one of her personal servants (her servitor creatures) in her name, or consecrated to her by an Exalted of Eldath. These must be poured upon the spot where the priest desires a spring to issue from in the first spell use, introduced into the existing spring in the second, or poured in the hand of the casting priest in the third.\n\nNotes: Granted by Eldath, the Green Goddess of the FORGOTTEN REALMS setting."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume Three",
+      "edition": "2e",
+      "printing": "2000"
+    },
+    "published-spell:adnd2-spells-priest-compendium-3:priest-3-sprite-venom-elf": {
+      "sections": [
+        {
+          "page": 594,
+          "text": "Sprite Venom — Elf\n(Alteration)"
+        },
+        {
+          "page": 594,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Combat"
+              ],
+              [
+                "Level:",
+                "3"
+              ],
+              [
+                "Range:",
+                "Touch"
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Casting Time:",
+                "5"
+              ],
+              [
+                "Duration:",
+                "1 rd./level"
+              ],
+              [
+                "Area of Effect:",
+                "1 arrow/level"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 594,
+          "text": "By means of this spell, the caster can create an ointment similar to that employed by sprites to coat the tips of their arrows. For every level of the caster, the caster can create enough sprite venom to coat the tip of a single arrow, dart, needle, or quarrel. (Sling bullets and other missile weapons that inflict bludgeoning damage do not benefit from the application of sprite venom.)\n\nAny creature struck by an arrow treated with sprite venom must make a saving throw vs. poison or fall into a deep sleep lasting 1d6 turns. Unlike the ointment created by sprites, magic resistance protects against the ointment created by this spell.\n\nThe material components are the priest’s holy symbol and a pinch of sand from a sandman, a type of elemental from the Elemental Plane of Earth.\n\nNotes: Granted by the elven god Erevan Ilesere."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume Three",
+      "edition": "2e",
+      "printing": "2000"
+    },
+    "published-spell:adnd2-spells-priest-compendium-3:priest-3-squeaking-floor": {
+      "sections": [
+        {
+          "page": 594,
+          "text": "Squeaking Floor\n(Evocation)"
+        },
+        {
+          "page": 594,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Wards"
+              ],
+              [
+                "Level:",
+                "3"
+              ],
+              [
+                "Range:",
+                "30 yds."
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Casting Time:",
+                "6"
+              ],
+              [
+                "Duration:",
+                "1 hr./level"
+              ],
+              [
+                "Area of Effect:",
+                "10-ft./level square"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 594,
+          "text": "The squeaking floor spell squeaks loudly when any creature larger than a normal rat (larger than one-half cubic foot or weighing more than three pounds) steps on or touches the warded area. The spell affects a square whose sides equal the caster’s level times 10 feet (a 9th-level priest could affect a square whose sides are 90 feet long).\n\nThe squeaks can be heard in a 100-foot radius, regardless of interposing barriers such as walls and doors. The squeaks occur regardless of the surface, whether wood, stone, dirt, or any other solid material. Listeners automatically know the direction of the sounds.\n\nThose who successfully Move Silently reduce the radius of the noise to 50 feet. Those able to fly or otherwise avoid direct contact with the affected surface do not activate the squeaking floor. A magical silence effect suppresses the squeaking originating within its area.\n\nThe material component is a rusty iron hinge that squeaks when moved.\n\nNotes: Uncommon for priests with access to the sphere of Wards (ToM)."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume Three",
+      "edition": "2e",
+      "printing": "2000"
+    },
+    "published-spell:adnd2-spells-priest-compendium-3:priest-2-stalk": {
+      "sections": [
+        {
+          "page": 594,
+          "text": "Stalk\n(Alteration)"
+        },
+        {
+          "page": 594,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Animal, Traveler"
+              ],
+              [
+                "Level:",
+                "2"
+              ],
+              [
+                "Range:",
+                "Touch"
+              ],
+              [
+                "Components:",
+                "V, M"
+              ],
+              [
+                "Casting Time:",
+                "5"
+              ],
+              [
+                "Duration:",
+                "1 turn/level"
+              ],
+              [
+                "Area of Effect:",
+                "Creature touched"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 594,
+          "text": "This spell makes the affected creature nearly invisible in rural surroundings (99% undetectable visually, as if hiding in shadows). The creature also becomes almost totally silent (as if moving silently with a 99% skill), and both its natural scent and its heat signature are masked by the spell (making infravisual or scent detection of the creature also 99% unlikely). A stationary creature under the effect of stalk is impossible to detect by nonmagical means at a range of greater than 10 yards.\n\nMovement does not negate the spell, but it renders nonmagical detection possible by keen observation. In this case, the affected creature still can Move Silently with a base 50% chance for success and remain undetected with a base 65% chance for success with respect to vision and infravision. If the creature’s normal Hide in Shadows or Move Silently skills are higher than these percentages, then they are used instead, although the infravision-masking chance while moving remains 65%. Scent masking is always at 99% for the duration of the spell.\n\nThe spell effect ends when the duration expires or when the creature attacks.\n\nThe material components are a piece of dried chameleon or lizard skin and the holy symbol of Mielikki.\n\nNotes: Granted by the nature gods Mielikki and Gwaeron Windstrom of the FORGOTTEN REALMS setting. Granted by Ehlonna in the GREYHAWK setting."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume Three",
+      "edition": "2e",
+      "printing": "2000"
+    },
+    "published-spell:adnd2-spells-priest-compendium-3:priest-3-starflight": {
+      "sections": [
+        {
+          "page": 595,
+          "text": "Starflight*\n(Alteration)"
+        },
+        {
+          "page": 595,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Elemental Air, Travelers"
+              ],
+              [
+                "Level:",
+                "3"
+              ],
+              [
+                "Range:",
+                "10 yds."
+              ],
+              [
+                "Components:",
+                "V, S"
+              ],
+              [
+                "Casting Time:",
+                "2 turns"
+              ],
+              [
+                "Duration:",
+                "Special"
+              ],
+              [
+                "Area of Effect:",
+                "1 to 3 worshipers of Mystra"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 595,
+          "text": "This cooperative spell requires at least two Mystran priests casting the spell simultaneously. For every two additional Mystran clergy members (of any class) who participate in the ceremony, another Mystran worshiper can be affected, to a maximum of three worshipers. Other participating clergy must either cast starflight or donate three spell levels of magical energy to the spell. Clergy who donate energy lose three spell levels of spells from memory as if they had been cast. Portions of a spell donated result in the loss of the whole spell as if it were cast. This spell bestows on its recipient the capability of magical flight. If empowers a worshiper of Mystra to move vertically and horizontally at MV 24 (A), and at MV 12 (A) if ascending and MV 36 (B) if diving sharply. The spell recipient can swoop and rise with a mere thought and can carry up to his or her own body weight along in flight. It lasts as long as stars are visible in the sky, normally ending with sunrise, but possibly terminating earlier because of a storm or heavy fog.\n\nNotes: Restricted to priests of Mystra of the FORGOTTEN REALMS setting."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume Three",
+      "edition": "2e",
+      "printing": "2000"
+    },
+    "published-spell:adnd2-spells-priest-compendium-3:priest-6-starharp": {
+      "sections": [
+        {
+          "page": 595,
+          "text": "Starharp\n(Alteration, Necromancy)"
+        },
+        {
+          "page": 595,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Healing, Protection"
+              ],
+              [
+                "Level:",
+                "6"
+              ],
+              [
+                "Range:",
+                "0"
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Casting Time:",
+                "9"
+              ],
+              [
+                "Duration:",
+                "1 rd./level"
+              ],
+              [
+                "Area of Effect:",
+                "2-ft./level diameter sphere"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 595,
+          "text": "Starharp creates a blue-white, glowing image of a harp floating in the air above the caster’s head. The harp plays by itself, echoing and elaborating on whatever tune the caster sang or hummed during the casting, and emits little stars of twinkling radiance as it does so.\n\nAll creatures within a sphere 2 feet in diameter per level of the caster centered on the harp (an area of effect that moves with the caster) are instantly freed from any existing natural or magical pain, nausea, charm spells or effects, hold spells or effects, fear, stunning, and repulsion spell effects. These effects do not return after the starharp fades away. In addition, the caster can concentrate on any one being within a 2-foot-diameter sphere per level of himself or herself during spellcasting. That being is magically cured of 2d4 points of damage as soon as the starharp appears. If no being is chosen, this healing power is lost; it cannot be saved for later.\n\nThis spell cannot be disrupted by attacks against the caster or the harp image. Magical darkness of any sort cannot form or persist within the starharp’s area of effect.\n\nOnce the spell is cast, the creator of a starharp is free to fight, sleep, cast spells, and engage in other activities without affecting the starharp. If the caster is slain, the starharp continues to function but turns blood-red in color, its tune becoming sad.\n\nThis spell has been customarily known only by Harpers, but it is now known also by the clergy of Finder Wyvernspur.\n\nThe spell’s material components are a tear from the caster and a tiny carved harp of wood, bone, or ivory.\n\nNotes: Granted by Finder Wyvernspur of the FORGOTTEN REALMS setting. Uncommon for Harper priests."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume Three",
+      "edition": "2e",
+      "printing": "2000"
+    },
+    "published-spell:adnd2-spells-priest-compendium-3:priest-3-starshine": {
+      "sections": [
+        {
+          "page": 595,
+          "text": "Starshine\n(Evocation, Illusion/Phantasm)"
+        },
+        {
+          "page": 595,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Sun"
+              ],
+              [
+                "Level:",
+                "3"
+              ],
+              [
+                "Range:",
+                "10 yd/level"
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Casting Time:",
+                "6"
+              ],
+              [
+                "Duration:",
+                "1 turn/level"
+              ],
+              [
+                "Area of Effect:",
+                "10-ft square/level"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 595,
+          "text": "A starshine spell enables the caster to softly illuminate an area as if it was exposed to a clear night sky filled with stars. Regardless of the height of the open area in which the spell is cast, the area immediately beneath it is lit by starshine. Vision ranges are the same as those for a bright moonlit night—movement noted out to 100 yards; stationary creatures seen up to 50 yards; general identifications made at 30 yards; recognition at 10 yards. The spell creates shadows and has no effect on infravision. The area of effect actually appears to be a night sky, but disbelief of the illusion merely enables the"
+        },
+        {
+          "page": 596,
+          "text": "disbeliever to note that the stars are actually evoked lights. This spell does not function under water.\n\nThe material components are several stalks from an amaryllis plant (especially Hypoxis) and several holly berries.\n\nNotes: Common for druids (PHB)."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume Three",
+      "edition": "2e",
+      "printing": "2000"
+    },
+    "published-spell:adnd2-spells-priest-compendium-3:priest-2-steal-breath": {
+      "sections": [
+        {
+          "page": 596,
+          "text": "Steal Breath\n(Evocation)"
+        },
+        {
+          "page": 596,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Elemental Air"
+              ],
+              [
+                "Level:",
+                "2"
+              ],
+              [
+                "Range:",
+                "120 yds."
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Casting Time:",
+                "1"
+              ],
+              [
+                "Duration:",
+                "3 rds."
+              ],
+              [
+                "Area of Effect:",
+                "1 creature"
+              ],
+              [
+                "Saving Throw:",
+                "Neg."
+              ]
+            ]
+          }
+        },
+        {
+          "page": 596,
+          "text": "This spell forces the air out of an opponent’s lungs. Nonbreathing creatures are unaffected by this spell, but any other creature that fails a saving throw vs. spell loses one round of actions and suffers a −3 initiative modifier for the next three rounds. Steal breath can disrupt spellcasting. The steal breath spell counters and can be countered by the 1st-level spell deep breath.\n\nNotes: Uncommon for priests from the DARK SUN setting; otherwise, very rare."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume Three",
+      "edition": "2e",
+      "printing": "2000"
+    },
+    "published-spell:adnd2-spells-priest-compendium-3:priest-1-steal-psionic-strength-duergar": {
+      "sections": [
+        {
+          "page": 596,
+          "text": "Steal Psionic Strength — Duergar\n(Alteration)"
+        },
+        {
+          "page": 596,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Thought"
+              ],
+              [
+                "Level:",
+                "1"
+              ],
+              [
+                "Range:",
+                "10 yds./level"
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Casting Time:",
+                "4"
+              ],
+              [
+                "Duration:",
+                "Instantaneous"
+              ],
+              [
+                "Area of Effect:",
+                "1 creature"
+              ],
+              [
+                "Saving Throw:",
+                "Neg."
+              ]
+            ]
+          }
+        },
+        {
+          "page": 596,
+          "text": "This spell steals 1d8 PSPs per level of the caster (to a maximum of 10d8 PSPs) from a being with psionic abilities and transfers them to the priest casting the spell. The target creature receives a saving throw vs. spell to avoid the effect. If the creature has fewer PSPs than are stolen, then the priest receives all the creature’s remaining PSPs. The bonus PSPs are used first when the priest engages in psionic activity, whether it be a psionic attack, defense, or power. Stolen PSPs that are not used before the spell ends dissipate without effect.\n\nThe spell dissipates without effect if the target creature and/or the caster has no psionic ability or if the creature has 0 (zero) PSPs. Psionic defense modes cannot block the theft of PSPs by this spell, but magical defenses such as a ring of mind shielding or certain spells granting impervious mind shielding block the effect.\n\nThe material component is the priestess’s holy symbol, which is touched to her brow during the casting of the spell.\n\nNotes: Granted by the duergar goddess Deep Duerra."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume Three",
+      "edition": "2e",
+      "printing": "2000"
+    },
+    "published-spell:adnd2-spells-priest-compendium-3:priest-6-summon-undead": {
+      "sections": [
+        {
+          "page": 619,
+          "text": "Summon Undead\n(Necromancy, Summoning)"
+        },
+        {
+          "page": 619,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Necromantic, Summoning"
+              ],
+              [
+                "Level:",
+                "6"
+              ],
+              [
+                "Range:",
+                "60 yds."
+              ],
+              [
+                "Components:",
+                "V, S"
+              ],
+              [
+                "Casting Time:",
+                "9"
+              ],
+              [
+                "Duration:",
+                "1 turn/level"
+              ],
+              [
+                "Area of Effect:",
+                "Special"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 619,
+          "text": "This spell summons one or more undead into the general vicinity of the priest. The creatures answer the summons within 1d6+6 rounds. Upon their arrival, lesser undead will usually seek to eliminate the priest at once unless he (or she) is suitably fortified behind protection from evil. More powerful, intelligent undead may attempt to parley with the priest, but they will invariably end the conversation and attack once their initial curiosity has been satisfied. A priest must be prepared to command, cajole, entice, or destroy whatever creature has been called into his service.\n\nWhenever possible, the DM should choose what kind of undead answers the priest’s summoning, based on the caste’s current surroundings, level of ability, and alignment. Alternatively, the DM can roll 1d20 and consult the table."
+        },
+        {
+          "page": 620,
+          "table": {
+            "headers": [
+              "1d20 Roll",
+              "Undead (Number Appearing)"
+            ],
+            "rows": [
+              [
+                "1–8",
+                "Ghouls (4d4)"
+              ],
+              [
+                "9–12",
+                "Ghasts (2d4)"
+              ],
+              [
+                "13–14",
+                "Shadows or Wights (1d4+1)"
+              ],
+              [
+                "15",
+                "Wraiths or Mummy (1d3)"
+              ],
+              [
+                "16",
+                "Spectre, Ghost, or Banshee (1)"
+              ],
+              [
+                "17",
+                "Special (1)"
+              ],
+              [
+                "18–20",
+                "No undead in range (0)"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 620,
+          "text": "Special undead might include sons of Kyuss, apparitions, crypt things, eyes of fear and flame, and any other unusual undead creature the DM may wish to introduce. In truly rare circumstances (for instance, if the spell is cast near a creature’s lair), this spell might attract the attention of a more powerful undead, such as a death knight, vampire, or even a lich. These beings will seldom arrive in a predictable fashion and are most likely to demand some form of nasty retribution or lavish sacrifice to appease.\n\nThe summoned undead remain in the vicinity of the priest for at least one turn per level and can be commanded to assist the priest in his or her endeavors (including, possibly, attacking the caster’s opponents). Unless fortified with resist turning, the undead summoned by this spell can be turned (or commanded) by priests other than the caster. Because it enlists the service of powerful and malicious undead, summon undead is granted only to priests serving evil deities.\n\nNotes: Uncommon for necromancer-priests."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume Three",
+      "edition": "2e",
+      "printing": "2000"
+    },
+    "published-spell:adnd2-spells-priest-compendium-3:priest-6-summon-varrangoin": {
+      "sections": [
+        {
+          "page": 620,
+          "text": "Summon Varrangoin\n(Conjuration/Summoning)"
+        },
+        {
+          "page": 620,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Summoning"
+              ],
+              [
+                "Level:",
+                "6"
+              ],
+              [
+                "Range:",
+                "60 yds."
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Casting Time:",
+                "Special"
+              ],
+              [
+                "Duration:",
+                "Special"
+              ],
+              [
+                "Area of Effect:",
+                "1 creature"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 620,
+          "text": "This spell allows a priest to summon one abyss bat (varrangoin) as a servant. The priest can specify which type (I–VI) of varrangoin he wishes to summon. The casting time is 1 round per “type level” (a Type II varrangoin can be summoned in 2 rounds, a Type V takes 5 rounds, etc.). However, because of the chaotic nature of the Abyssal planes, there is always some chance that the summoning will bring forth a randomly selected varrangoin type. This chance is 50%, less 2% per level of experience of the priest. If a randomly selected type appears, use the table to determine the type appearing:"
+        },
+        {
+          "page": 620,
+          "table": {
+            "headers": [
+              "d100",
+              "Varrangoin Appearing"
+            ],
+            "rows": [
+              [
+                "01–30",
+                "Type I"
+              ],
+              [
+                "31–50",
+                "Type II"
+              ],
+              [
+                "51–66",
+                "Type III"
+              ],
+              [
+                "67–80",
+                "Type IV"
+              ],
+              [
+                "81–88",
+                "Type V"
+              ],
+              [
+                "89–92",
+                "Type VI"
+              ],
+              [
+                "93–00",
+                "Spell failure: no varrangoin appear"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 620,
+          "text": "Lesser varrangoin summoned will do the priest’s bidding to the best of their abilities, save that they will not behave in any obviously self-destructive manner. Greater varrangoin, however, have to be negotiated with and offered some reward or sacrifice for their services before they will serve the priest.\n\nThis specialized and limited form of gating draws forth an abyssal bat for a limited time only. At each dawn following its summons, the varrangoin is permitted a saving throw vs. spell and, if this is failed, it returns to its home plane. Saving throws must be made in the same manner each dawn following the summons in order for the varrangoin to remain on the Prime Material. Varrangoin do not have true names or individual identities, so it is not necessary for the casting priest to be familiar with the details of the creature being summoned.\n\nThe material component is a small quartz prism crafted with asymmetric facets, contained within a brass sphere. It is consumed during the summons.\n\nNotes: Granted by Iuz the Evil of the GREYHAWK setting."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume Three",
+      "edition": "2e",
+      "printing": "2000"
     }
   }
 }

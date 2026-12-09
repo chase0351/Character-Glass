@@ -1490,6 +1490,550 @@
       "book": "Priest’s Spell Compendium, Volume One",
       "edition": "2e",
       "printing": "1999"
+    },
+    "published-spell:adnd2-spells-priest-compendium-1:priest-3-air-lens": {
+      "sections": [
+        {
+          "page": 17,
+          "text": "Air Lens\n(Alteration)"
+        },
+        {
+          "page": 17,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Elemental Air"
+              ],
+              [
+                "Level:",
+                "3"
+              ],
+              [
+                "Range:",
+                "90 yds."
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Casting Time:",
+                "3"
+              ],
+              [
+                "Duration:",
+                "3 rds. + 1 rd./level"
+              ],
+              [
+                "Area of Effect:",
+                "Special"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 18,
+          "text": "By means of this spell, the priest creates a magical lens high in the air, with which he can direct intensified rays of the sun against his enemies. The caster must be in the sunlight for the duration of the spell. Once cast, the priest can attack with the lens twice per round, against one or two creatures within range of the spell. Attack rolls are made for each attack, and the priest suffers no nonproficiency penalty. Targets under cover receive benefits for both cover and concealment. Each hit inflicts 2d6 points of damage. Creatures resistant to heat or fire take only half damage.\n\nThe spell can be used to ignite flammable materials. When doing so against non-mobile targets, no attack roll is necessary—any normally combustible materials (cloth, wood, paper, and so on) ignite. Personal equipment can be targeted, but the priest must, make a successful attack roll with a −4 penalty. If hit, the article of equipment ignites; burning clothing inflicts 1d6 points of damage for 1d6 rounds or until discarded. Burning shields become useless. The flames so created are not magical and can be extinguished normally. Magical darkness can negate the effects of this spell, magical shade reduces damage by half.\n\nThe material component for this spell is a small, round piece of glass.\n\nNotes: Common for priests from the DARK SUN setting; otherwise, very rare."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume One",
+      "edition": "2e",
+      "printing": "1999"
+    },
+    "published-spell:adnd2-spells-priest-compendium-1:priest-6-air-tread-drow": {
+      "sections": [
+        {
+          "page": 18,
+          "text": "Air Tread — Drow\n(Alteration)"
+        },
+        {
+          "page": 18,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Necromantic"
+              ],
+              [
+                "Level:",
+                "6"
+              ],
+              [
+                "Range:",
+                "Touch"
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Casting Time:",
+                "9"
+              ],
+              [
+                "Duration:",
+                "1 rd. + 1 rd./level"
+              ],
+              [
+                "Area of Effect:",
+                "Creature touched"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 18,
+          "text": "This spell, a more powerful version of the air walk spell, temporarily alters the body weight of the priest or a touched being (of large size or less), so that the creature can walk upon liquid or air with normal balance and at normal movement rate. Unlike the 3rd-level spell, water walk, the being’s feet do contact any liquid walked upon.\n\nIf cast upon a falling creature, this spell stops the descent within a further drop of one body length of the creature. If any surface is struck during this time, base falling damage is halved. Using the spell duration to walk straight downwards and lessen the height of a remaining unavoidable fall can lessen damage from long falls. When the spell ends, normal descent (with possible falling damage) occurs.\n\nThis spell is often used to walk across chasms, or from one rooftop to another, but can be used to cast a single spell while stationary in midair. This use of the air tread spell exhausts it immediately upon the completion of casting the other spell, so the caster immediately begins to fall.\n\nThe material components are a feather, a pinch of dust, and a sandal or shoe of any size.\n\nNotes: Granted by the drow god Vhaeroon."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume One",
+      "edition": "2e",
+      "printing": "1999"
+    },
+    "published-spell:adnd2-spells-priest-compendium-1:priest-5-air-walk": {
+      "sections": [
+        {
+          "page": 19,
+          "text": "Air Walk\n(Alteration)"
+        },
+        {
+          "page": 19,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Elemental Air"
+              ],
+              [
+                "Level:",
+                "5"
+              ],
+              [
+                "Range:",
+                "Touch"
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Casting Time:",
+                "8"
+              ],
+              [
+                "Duration:",
+                "1 hr. + 1 turn/level"
+              ],
+              [
+                "Area of Effect:",
+                "Creature touched"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 19,
+          "text": "This spell enables a creature, which can be as large as the largest giant, to tread upon air can just as if it were walking on solid ground. Moving upward is similar to walking up a hill; a maximum upward angle of 45 degrees is possible at one-half the creature’s movement rate, as is a maximum downward angle of 45 degrees at the normal movement rate is possible. An air-walking creature is in control of its movement rate, except when a strong wind is blowing. In this case the creature gains or loses 10 feet of movement for every 10 miles per hour of wind velocity. The creature may be, subject to additional penalties in exceptionally strong or turbulent winds, such as loss of control of movement or suffering physical damage.\n\nThe spell can be placed upon a trained mount, so it can be ridden through the air. Of course, a mount not accustomed to such movement would certainly need careful and lengthy training, the details for which are up to the DM.\n\nThe material components for the spell are the priest’s holy symbol and a bit of thistledown.\n\nNotes: Common for druids (PHB)."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume One",
+      "edition": "2e",
+      "printing": "1999"
+    },
+    "published-spell:adnd2-spells-priest-compendium-1:priest-7-akadis-vortex": {
+      "sections": [
+        {
+          "page": 19,
+          "text": "Akadi’s Vortex\n(Alteration, Invocation/Evocation)"
+        },
+        {
+          "page": 19,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Elemental Air"
+              ],
+              [
+                "Level:",
+                "7"
+              ],
+              [
+                "Range:",
+                "100 yds."
+              ],
+              [
+                "Components:",
+                "V, S"
+              ],
+              [
+                "Casting Time:",
+                "1 rd."
+              ],
+              [
+                "Duration:",
+                "1 turn"
+              ],
+              [
+                "Area of Effect:",
+                "Special"
+              ],
+              [
+                "Saving Throw:",
+                "½"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 19,
+          "text": "This spell is similar to the winds of Akadi spell, except it emits chain lightning every third round as the 6th-level wizard spell. A 30-foot-diameter sphere of whirling air comes into existence at a point indicated by the caster. Creatures in the area of effect, or entering while the spell is in effect, must make a successful saving throw vs. spell or suffer 1d4 points of damage from the winds.\n\nEvery third round (3rd, 6th, and 9th), the cloud releases one chain lightning bolt in a manner and at a target selected by the caster. While directing the initial strike of the bolt, the priest loses his or her normal action for the round.\n\nThe chain lightning stroke inflicts 1d6 points of damage per level of the caster to a maximum of 12d6 points. The bolt initially inflicts 1d6 points of damage per level of the caster, to a maximum of 12d6 (half damage if the object or creature rolls a successful saving throw vs. spell). After the first strike, the lightning arcs to the next nearest object or creature. Each jump reduces the strength of the lightning by 1d6. Each creature or magical object hit receives a saving throw vs. spell. Success on this save indicates the creature suffers only half damage from the bolt.\n\nThe lightning can strike as many times (including the first object or creature) as the spellcaster has levels, although each creature or object can be struck only once. Thus, a bolt cast by a 12th-level wizard strikes up to 12 times, causing less damage with each strike. The bolt continues to arc until it has struck the appropriate number of objects or creatures, until it strikes an object that grounds it (interconnecting iron bars of a large cell or cage, a large pool of liquid, etc.), or until there are no more objects or creatures to strike.\n\nDirection is not a consideration when plotting chain lightning arcs. Distance is a factor—an arc cannot exceed 40 yards, plus 5 yards per caster level. If the only possible arc is greater than the this, the stroke fades into nothingness. Creatures immune to electrical attack can be struck, though no damage is taken. It is possible for the chain to arc back to the caster!\n\nAffected creatures are allowed a saving throw vs. spell for half damage. Creatures within the cloud in a round when lightning is projected make their saving throws with a −4 penalty.\n\nOn the tenth round, the spell expires abruptly in a normal lightning bolt (1d6 points of damage per level of the caster to a maximum of 10d6 points, save vs. spell for half damage).\n\nNotes: Granted by the elven air god Akadi."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume One",
+      "edition": "2e",
+      "printing": "1999"
+    },
+    "published-spell:adnd2-spells-priest-compendium-1:priest-2-alert-allies-dwarf-gnome": {
+      "sections": [
+        {
+          "page": 20,
+          "text": "Alert Allies — Dwarf, Gnome\n(Divination, Alteration)"
+        },
+        {
+          "page": 20,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Thought"
+              ],
+              [
+                "Level:",
+                "2"
+              ],
+              [
+                "Range:",
+                "Touch"
+              ],
+              [
+                "Components:",
+                "V, S"
+              ],
+              [
+                "Casting Time:",
+                "1 rd. + 1 rd. per creature touched"
+              ],
+              [
+                "Duration:",
+                "8 hrs. maximum"
+              ],
+              [
+                "Area of Effect:",
+                "90-ft. radius"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 20,
+          "text": "This spell enables the priest to send an instantaneous mental missive to his comrades alerting them to a dangerous situation. It is not possible to send any message other than “Alert” by means of this spell, nor is two-way communication of any sort possible, but the true meaning of the mental missive, other than the fact that a dangerous situation exists, can be prearranged if so desired.\n\nAlert allies can be cast only on awake, living, and sentient creatures (Animal Intelligence or higher). The somatic component involves the priest physically touching foreheads for one full round with each recipient. One ally per level of the spellcaster, up to a maximum of ten individuals, can be linked by means of this spell.\n\nOnce cast, the mental links forged by means of this spell last until the alert is broadcast or for at most eight hours. An alert has a maximum range of 90 feet around the priest. Anyone beyond that range won’t hear the alert, although the spell effect (and the mental link) ends nonetheless.\n\nLikewise, anyone maintaining a psionic defense shield, wearing a ring of mind shielding, or employing similar magics won’t receive the mental warning. However, if a recipient is asleep and that condition is not maintained by chemical or magical means (although it may have been induced by such), he or she immediately awakens and is aware that an alert has been issued.\n\nIt is possible to issue a mental missive and then perform another action aside from spell casting in the same round. The alert broadcast effectively imposes an initiative penalty of 1 on any other course of action attempted in the same round.\n\nNotes: Granted by the dwarven god Gorm Gulthyn. Granted by the gnome god Gaerdal Ironhand."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume One",
+      "edition": "2e",
+      "printing": "1999"
+    },
+    "published-spell:adnd2-spells-priest-compendium-1:priest-1-alert-vigil": {
+      "sections": [
+        {
+          "page": 20,
+          "text": "Alert Vigil\n(Enchantment/Charm, Necromancy)"
+        },
+        {
+          "page": 20,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Charm, Necromantic"
+              ],
+              [
+                "Level:",
+                "1"
+              ],
+              [
+                "Range:",
+                "Touch"
+              ],
+              [
+                "Components:",
+                "V, S"
+              ],
+              [
+                "Casting Time:",
+                "1 rd."
+              ],
+              [
+                "Duration:",
+                "7 turns + 1 turn/level"
+              ],
+              [
+                "Area of Effect:",
+                "Creature touched"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 20,
+          "text": "This spell causes the creature touched to remain awake and alert for the spell’s duration (determined by the caster’s level). Even an exhausted creature won’t doze or fall asleep, and all of its senses perform at peak ability (tired eyes keep focus and so on). A creature under the effects of an alert vigil is not “resting” (healing), but the magic does not make the recipient more weary when it expires.\n\nNotes: Granted by the war god Torm in the FORGOTTEN REALMS setting. This spell is found only in a few exceptionally rare tomes."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume One",
+      "edition": "2e",
+      "printing": "1999"
+    },
+    "published-spell:adnd2-spells-priest-compendium-1:priest-2-alicorn-lance": {
+      "sections": [
+        {
+          "page": 20,
+          "text": "Alicorn Lance\n(Invocation/Evocation)"
+        },
+        {
+          "page": 20,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Combat"
+              ],
+              [
+                "Level:",
+                "2"
+              ],
+              [
+                "Range:",
+                "0"
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Casting Time:",
+                "5"
+              ],
+              [
+                "Duration:",
+                "1 rd./level maximum"
+              ],
+              [
+                "Area of Effect:",
+                "The caster"
+              ],
+              [
+                "Saving Throw:",
+                "½"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 20,
+          "text": "This spell creates a silver-hued, partially ethereal lance shaped in the form of an alicorn (a unicorn horn). The alicorn lance hovers above the brow of the spellcaster for a maximum of 1 round per level of the spellcaster. By a silent act of will, any time before the spell expires, the spellcaster can choose a target within 40 yards. The alicorn lance instantaneously fires at it. For the purpose of the types of creatures it can damage, the lance is +1 if the caster is less than 7th level and +2 if the caster is of 7th level or greater. The alicorn lance inflicts 3d6 points of piercing damage. It never misses, but a target creature can partially avoid its effects (taking only half damage) by making a successful saving throw vs. spell.\n\nAfter striking, the lance dissipates into nothingness, leaving only a silvery faerie fire radiance outlining the creature, with all the combat penalties of"
+        },
+        {
+          "page": 21,
+          "text": "that spell, for 1d4 rounds.\n\nThe material components for this spell are the priestess’s holy symbol and a lock of unicorn mane.\n\nNotes: Granted by the sylvan deity Luru the Unicorn Queen of the FORGOTTEN REALMS setting."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume One",
+      "edition": "2e",
+      "printing": "1999"
+    },
+    "published-spell:adnd2-spells-priest-compendium-1:priest-6-all-seeing-crystal-ball": {
+      "sections": [
+        {
+          "page": 21,
+          "text": "All-Seeing Crystal Ball\n(Divination, Alteration)"
+        },
+        {
+          "page": 21,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Divination"
+              ],
+              [
+                "Level:",
+                "6"
+              ],
+              [
+                "Range:",
+                "0"
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Casting Time:",
+                "1 turn"
+              ],
+              [
+                "Duration:",
+                "1 day/level"
+              ],
+              [
+                "Area of Effect:",
+                "Special"
+              ],
+              [
+                "Saving Throw:",
+                "Special"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 21,
+          "text": "This spell enables the priest to create a temporary crystal sphere about 6 inches in diameter with all of the powers of a crystal ball, as described in the DUNGEON MASTER Guide. In addition, the priest can cast any memorized spell that is solely from the school of divination or the sphere of divination through the all-seeing crystal ball. All other strictures associated with normal crystal balls apply.\n\nPriests of 15th level or above can create an all-seeing crystal ball with clairaudience. Spellcasters who are 17th level or above can create an all-seeing crystal ball with ESP. Spellcasters who are 19th level or above can create an all-seeing crystal ball with telepathy (communication only). These creations have the same abilities as the magical items of the same name, as well as the improved capability for casting divination spells through them mentioned above.\n\nThe material components of this spell are the priest’s holy symbol and a ball of snow and ice or a pile of fine sand of the volume of a 6-inch sphere.\n\nNotes: Granted by the divinational deity Savrath in the FORGOTTEN REALMS setting."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume One",
+      "edition": "2e",
+      "printing": "1999"
+    },
+    "published-spell:adnd2-spells-priest-compendium-1:priest-1-allergy-field": {
+      "sections": [
+        {
+          "page": 21,
+          "text": "Allergy Field\n(Alteration)"
+        },
+        {
+          "page": 21,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Plant"
+              ],
+              [
+                "Level:",
+                "1"
+              ],
+              [
+                "Range:",
+                "10 yds. /level"
+              ],
+              [
+                "Components:",
+                "V, S, M"
+              ],
+              [
+                "Casting Time:",
+                "4"
+              ],
+              [
+                "Duration:",
+                "3 rds. + 1 rd./level"
+              ],
+              [
+                "Area of Effect:",
+                "Cube, 5-ft./level"
+              ],
+              [
+                "Saving Throw:",
+                "Neg."
+              ]
+            ]
+          }
+        },
+        {
+          "page": 21,
+          "text": "This spell can be cast on any field, meadow, forest, or other outdoor area with an abundance of plant life. It causes the plants to produce pollen, antigens, or similar allergens. Creatures in or entering with the affected area must make a successful saving throw vs. spell. A creature failing the save experiences swelling of the eyes, fits of sneezing, and dull headaches for the next 1d4+1 turns. All attack rolls and ability checks for this time suffer a −1 penalty.\n\nThe spell affects a cubic volume whose sides are 5 feet long per level of the caster; thus, a 9th-level caster could affect a 45-foot cube. The spell lasts for the given duration, or until the first frost, whichever comes first.\n\nThe material component is a pinch of ragweed.\n\nNotes: Uncommon for rangers, rare for druids and other nature priests."
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume One",
+      "edition": "2e",
+      "printing": "1999"
+    },
+    "published-spell:adnd2-spells-priest-compendium-1:priest-6-alter-luck": {
+      "sections": [
+        {
+          "page": 21,
+          "text": "Alter Luck\n(Abjuration, Divination)"
+        },
+        {
+          "page": 21,
+          "table": {
+            "rows": [
+              [
+                "Sphere:",
+                "Divination"
+              ],
+              [
+                "Level:",
+                "6"
+              ],
+              [
+                "Range:",
+                "Touch"
+              ],
+              [
+                "Components:",
+                "V, M"
+              ],
+              [
+                "Casting Time:",
+                "1 turn"
+              ],
+              [
+                "Duration:",
+                "Special"
+              ],
+              [
+                "Area of Effect:",
+                "1 creature"
+              ],
+              [
+                "Saving Throw:",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 21,
+          "text": "This spell alters the luck of the recipient, allowing three chances to avoid bad luck. At any time within the next month of campaign time, the character’s player can reroll a total three failed dice rolls, in effect getting a second chance at success. Typical rolls include: attack rolls, saving throws, system shock or resurrection survival rolls, damage rolls that inflict less than maximum damage, treasure distribution rolls, and the like. Only one reroll per event is allowed, and the creature must abide by the result, whatever it is. This protection lasts for up to a full month, but any benefit not used within that time is lost. The spell itself can be cast only once per month, lest an unspecified doom strike the caster.\n\nNotes: Very rare spell. (Updated from DRAGON magazine.)"
+        }
+      ],
+      "book": "Priest’s Spell Compendium, Volume One",
+      "edition": "2e",
+      "printing": "1999"
     }
   }
 }

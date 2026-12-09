@@ -1933,6 +1933,521 @@
       "book": "Encyclopedia Magica, Volume III",
       "edition": "2e",
       "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-3:dimensional-pool": {
+      "sections": [
+        {
+          "page": 847,
+          "text": "XP Value: 2,000\nGP Value: 10,000\nEscape from Thunder Rift\n\nA dimensional pool can appear as a small pond, an ornate reflecting pool, or anything in between. The pool’s form is decided by the wizard who creates it. These pools can be used to travel from one dimension to another. The pool reflects some far-off scene in a shimmering image on its surface, and any creature submerging itself in the pool finds itself transported to that scene (immersion must be complete for the magic to work).\n\nTo control the destination of the pool requires a magical talisman that the wizard enchants at the same time that the pool is created. The pool talisman is made of nixie, merman, and nuckalavee hairs magically encased in a large diamond. The process ruins the diamond’s value as a precious stone but creates a powerful tool for traveling the dimensions.\n\nTo change the pool’s destination, the bearer of the pool talisman simply stares at the water and concentrates, and the pool’s image shifts to the place or dimension the user has in mind. The pool remains fixed on that location, and may transport anyone submerged in its waters, until the pool talisman holder changes the destination again.\n\nUnless an individual holds the talisman, however, the journey is one-way; the talisman-bearer may return to the pool (with up to six comrades) by simply concentrating upon it while immersed in a normal body of water.",
+          "title": "Dimensional"
+        },
+        {
+          "page": 1588,
+          "title": "Table P: Weird Stuff",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "738–740",
+                "Dimensional"
+              ]
+            ]
+          },
+          "source": {
+            "book": "Encyclopedia Magica, Volume IV",
+            "edition": "2e",
+            "printing": "1995"
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume III",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-3:golden-pool": {
+      "sections": [
+        {
+          "page": 847,
+          "text": "XP Value: 1,000\nGP Value: 5,00\nThe Hidden Shrine of Tamoachan\n\nThe fluid in this basin is magical as long as it remains in the basin. If it is removed, it is just colored water. Anything stuck into the liquid reacts with the fluid so that the second time that the item or an item of the same material is stuck into the pool, it will turn to gold. The item remains gold for only two turns.",
+          "title": "Golden"
+        },
+        {
+          "page": 1588,
+          "title": "Table P: Weird Stuff",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "741–742",
+                "Golden"
+              ]
+            ]
+          },
+          "source": {
+            "book": "Encyclopedia Magica, Volume IV",
+            "edition": "2e",
+            "printing": "1995"
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume III",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-3:melleneas-pool-portal": {
+      "sections": [
+        {
+          "page": 847,
+          "text": "XP Value: 4,000\nGP Value: 20,000\nRogue’s Gallery\n\nThe magical pool portal is the favored mode of planar travel for psionicist Mellenea, but hers is not the only one known to exist. Rumors persist of one somewhere in a Sla-mori beneath Qualinost, Ansalon, and on other worlds as well. Methods of activating the portal vary from merely touching the magical liquid to placing astrally-linked material in it and performing an incantation, but the result is the same as invoking the Psychoportive Discipline, Probability Travel—sending the traveler, including his or her physical body, into the Astral Plane.",
+          "title": "Mellenea’s Pool Portal"
+        },
+        {
+          "page": 1588,
+          "title": "Table P: Weird Stuff",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "743–744",
+                "Mellenea’s Portal"
+              ]
+            ]
+          },
+          "source": {
+            "book": "Encyclopedia Magica, Volume IV",
+            "edition": "2e",
+            "printing": "1995"
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume III",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-3:pool-of-tears": {
+      "sections": [
+        {
+          "page": 848,
+          "text": "XP Value: 2,000\nGP Value: 10,000\nDungeonland\n\nThe water falls down a surface of rocks and undergoes a brief magical change. At its beginning it is merely water, and when it falls into the pool, it becomes normal once more. If taken during the course of its fall, however, the liquid is magical. A draft of one pint volume has some effect, similar to a potion. To determine the results, use the table below. Note that the Potion Miscibility Table must be used if more than one such drink is taken. Storage of the liquid in any sort of container causes it to lose all of its magical properties instantly.\n\nTen feet from its edge, the water is 10 feet deep. It is 30 feet deep in the center. Visibility is 3 feet clearly, 6 feet dimly.",
+          "title": "of Tears"
+        },
+        {
+          "page": 848,
+          "title": "Pool of Tears",
+          "table": {
+            "headers": [
+              "Roll",
+              "Magical Effects"
+            ],
+            "rows": [
+              [
+                "1",
+                "Baldness: Hair regrows naturally in time."
+              ],
+              [
+                "2",
+                "Color Change: Any bright color covers skin for 1d6+6 turns."
+              ],
+              [
+                "3",
+                "Diminution: As the potion of the same name."
+              ],
+              [
+                "4",
+                "Divisibility: Can become two exact duplicates for 1d6+6 rounds."
+              ],
+              [
+                "5",
+                "Dragonfly Control: Ability to control normal insects of this sort for 1d6+6 turns."
+              ],
+              [
+                "6",
+                "Gaseous Form: As the potion of the same name."
+              ],
+              [
+                "7",
+                "Gaseousness: Belching for 1d6+6 hours."
+              ],
+              [
+                "8",
+                "Giant Feet: Feet grow one foot or more in length for 1d6+6 rounds."
+              ],
+              [
+                "9",
+                "Growth: As the potion of the same name."
+              ],
+              [
+                "10",
+                "Hairiness: All hair grows longer, thicker, and quite bristly, remaining until trimmed or shaved."
+              ],
+              [
+                "11",
+                "Human Controlled: The speech of any human will act as suggestion spell for 2d6+6 turns."
+              ],
+              [
+                "12",
+                "Invisibility to Self: Unable to see any part of self or possessions for 1d6+6 rounds."
+              ],
+              [
+                "13",
+                "Levity: Overcome by urge to be witty, tell jokes and puns, and laugh at others for 1d6+6 rounds."
+              ],
+              [
+                "14",
+                "Philter of Loaf: Sit with feet up or lie around 1d6+6 turns."
+              ],
+              [
+                "15",
+                "Plumpness: Immediate weight gain of 1d10+20% for 1d6+6 turns."
+              ],
+              [
+                "16",
+                "Spud: Tuberous growth pops out of ear every round for 1d6+6 rounds."
+              ],
+              [
+                "17",
+                "Super Hedonism: Relax, smell flowers, enjoy scene, and seek pleasure for 1d6+6 turns."
+              ],
+              [
+                "18",
+                "Sweat Water: Perspire very freely for 1d6+6 rounds, and must drink 1d4 quarts of liquid after that."
+              ],
+              [
+                "19",
+                "Water Breathe: Must inhale water for 1d6+6 rounds."
+              ],
+              [
+                "20",
+                "Yodeling: Overcome with desire to climb atop anything and yodel as loudly as possible for 1d6+6 turns."
+              ]
+            ]
+          }
+        },
+        {
+          "page": 852,
+          "text": "Combining Potions: The magical mixtures and compounds that make up potions are not always compatible. The compatibility of potions is tested whenever two potions are actually intermingled, or a potion is consumed by a creature while another such liquid, already consumed, is in effect.\n\nPermanent potions have an effective duration of one turn for mixing purposes. If you drink another potion within one turn of drinking one with Permanent duration, check on the Potion Compatibility Table. The exact effects of combining potions can’t be calculated, because of differences in formulae, fabrication methods, and component quality employed by various wizards. Therefore, it is suggested that the following table be used, with the following exceptions:\n• Delusion potions mix with anything.\n• Treasure finding potions always yield a lethal poison.\n\nSecretly roll 1d100 for potion compatibility giving no clues until necessary. The effects of combining specific potions can be preset as a plot device at your option."
+        },
+        {
+          "page": 852,
+          "title": "Potion Compatibility Table",
+          "table": {
+            "headers": [
+              "Roll",
+              "Result"
+            ],
+            "rows": [
+              [
+                "01",
+                "Explosion. If two or more potions are swallowed together, internal damage is 6d10 points. Anyone within a 5′ radius takes 1d10 points of damage. If the potions are mixed externally (in a beaker, say), all within 10′ radius suffer 4d6 points of damage, no saving throw."
+              ],
+              [
+                "02–03",
+                "Lethal poison results. Imbiber is dead. If externally mixed, a poison gas cloud of 10′ diameter results. All within the cloud must roll successful saving throws vs. poison or die. (A treasure finding potion always creates a lethal poison when combined with another potion.)"
+              ],
+              [
+                "04–08",
+                "Mild poison causes nausea and the loss of 1 point each of Strength and Dexterity, no saving throw. One potion is canceled and the other is at half strength and duration. (Randomly decide which is canceled.)"
+              ],
+              [
+                "09–15",
+                "Potions can’t be mixed. Both potions are totally destroyed—one cancels the other"
+              ],
+              [
+                "16–25",
+                "Potions can’t be mixed. One potion is canceled, but the other remains normal (random selection)."
+              ],
+              [
+                "26–35",
+                "Potions can’t be mixed. Both potions function at half normal efficacy."
+              ]
+            ]
+          }
+        },
+        {
+          "page": 853,
+          "title": "Potion Compatibility Table",
+          "table": {
+            "headers": [
+              "Roll",
+              "Result"
+            ],
+            "rows": [
+              [
+                "36–90",
+                "Potions can be mixed and work normally, unless their effects are contradictory (diminution and growth, for example, simply cancel each other). (A delusion potion can be mixed with all other potions.)"
+              ],
+              [
+                "91–99",
+                "Compatible result. One potion (randomly selected) has 150% its normal efficacy. The DM can rule that only the duration of the augmented potion is extended."
+              ],
+              [
+                "00",
+                "Discovery. The mixing of the potions creates a special effect—only one of the potions functions, but its effects upon the imbiber are permanent. (Note that some harmful side effects could well result from this, at the DM’s discretion.)"
+              ]
+            ]
+          }
+        },
+        {
+          "page": 1588,
+          "title": "Table P: Weird Stuff",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "745–746",
+                "of Tears"
+              ]
+            ]
+          },
+          "source": {
+            "book": "Encyclopedia Magica, Volume IV",
+            "edition": "2e",
+            "printing": "1995"
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume III",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-3:portable-bridge": {
+      "sections": [
+        {
+          "page": 850,
+          "text": "XP Value: 10,000\nGP Value: 50,000\nThe Complete Wizard’s Handbook\n\nThis is a bridge that can be folded up and carried in a pocket. When unfolded, the bridge can span a river or chasm without the use of pillars or other supports. The portable bridge is as strong as a bridge made of stone.",
+          "title": "Portable Bridge"
+        },
+        {
+          "page": 1588,
+          "title": "Table P: Weird Stuff",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "747–749",
+                "Portable Bridge"
+              ]
+            ]
+          },
+          "source": {
+            "book": "Encyclopedia Magica, Volume IV",
+            "edition": "2e",
+            "printing": "1995"
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume III",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-3:portable-hole": {
+      "sections": [
+        {
+          "page": 851,
+          "text": "XP Value: 5,000\nGP Value: 50,000\nDUNGEON MASTER Guide\n\nA portable hole is a circle of magical cloth spun from the webs of a phase spider and interwoven with strands of ether and beams of Astral Plane luminaries. When opened fully, a portable hole is 6 feet in diameter, but it can be folded as small as a pocket handkerchief. When spread upon any surface, it causes an extradimensional hole 10 feet deep to come into being. This hole can be “picked up” from inside or out simply by taking hold of the edges of the magical cloth and folding it up. Either way, the entrance disappears, but anything inside the hole remains.\n\nThe only oxygen in the hole is that allowed by creation of the space, so creatures requiring the gas cannot remain inside for more than a turn or so without opening the space again by means of the magical cloth. The cloth does not accumulate weight even if its hole is filled (with gold, for example). Each portable hole opens on its own particular nondimensional space. If a bag of holding is placed within a portable hole, a rift to the Astral Plane is torn in the space, and the bag and the cloth are sucked into the void and forever lost. If a portable hole is placed within a bag of holding, it opens a gate to another plane, and the hole, bag, and any creatures within a 10-foot radius are drawn to the plane, the portable hole and bag of holding are destroyed in the process.",
+          "title": "Portable Hole"
+        },
+        {
+          "page": 1581,
+          "title": "Table L: Bags, Barrels, Bottles, and Basins",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "900–903",
+                "Portable Hole"
+              ]
+            ]
+          },
+          "source": {
+            "book": "Encyclopedia Magica, Volume IV",
+            "edition": "2e",
+            "printing": "1995"
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume III",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-3:portable-shadow": {
+      "sections": [
+        {
+          "page": 851,
+          "text": "XP Value: 1,000\nGP Value: 7,000\nThe Complete Ranger’s Handbook\n\nSimilar in appearance to a portable hole, a portable shadow resembles a gauzy black circle about 10 feet in diameter that can be folded up into a packet about 6 inches square. When unfolded and laid on any horizontal surface, the portable shadow looks like any normal area of shade, as dark as a shadow cast by a tree or another solid object under a midday sun. This magical item is useful for concealment and makes as good a hiding place as any naturally shaded area; rangers, thieves, and others have their normal chance of hiding in shadows when standing in a portable shadow. The shadow can be picked up by lifting the edge and folding it like a tablecloth.\n\nDungeon Masters should use common sense adjudicating the use of a portable shadow. If a character attempts to use it to hide in shadow while crossing a featureless plain, the presence of a “black hole” attached to nothing is more likely to attract attention than to divert it. However, it can provide a shady place to cool off, away from the desert sun.",
+          "title": "Portable Shadow"
+        },
+        {
+          "page": 1588,
+          "title": "Table P: Weird Stuff",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "750–751",
+                "Portable Shadow"
+              ]
+            ]
+          },
+          "source": {
+            "book": "Encyclopedia Magica, Volume IV",
+            "edition": "2e",
+            "printing": "1995"
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume III",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-3:portable-spring": {
+      "sections": [
+        {
+          "page": 851,
+          "text": "XP Value: 2,500\nGP Value: 12,500\nSecrets of the Lamp\n\nThis blue piece of cloth becomes a bubbling spring, pouring forth 100 gallons of water a day whenever it is placed on the ground. Like a portable hole, the spring can be picked up and moved as a piece of cloth, allowing the spring to travel with the owner.",
+          "title": "Portable Spring"
+        },
+        {
+          "page": 1588,
+          "title": "Table P: Weird Stuff",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "752–753",
+                "Portable Spring"
+              ]
+            ]
+          },
+          "source": {
+            "book": "Encyclopedia Magica, Volume IV",
+            "edition": "2e",
+            "printing": "1995"
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume III",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-3:pot-of-plant-protection": {
+      "sections": [
+        {
+          "page": 851,
+          "text": "XP Value: 200\nGP Value: 1,000\nDRAGON Magazine 73\n\nThis is a simple clay plant pot (size varies). Any insect entering the pot, or alighting on a plant",
+          "title": "Pot of Plant Protection"
+        },
+        {
+          "page": 852,
+          "text": "growing in the pot, dies if it is of a species harmful to that plant. Pots of plant protection are usually found in groups of 1d4, never singly."
+        },
+        {
+          "page": 1585,
+          "title": "Table N: Household Items",
+          "table": {
+            "headers": [
+              "Roll",
+              "Item Discovered"
+            ],
+            "rows": [
+              [
+                "688–689",
+                "Pot of Plant Protection"
+              ]
+            ]
+          },
+          "source": {
+            "book": "Encyclopedia Magica, Volume IV",
+            "edition": "2e",
+            "printing": "1995"
+          }
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume III",
+      "edition": "2e",
+      "printing": "1995"
+    },
+    "published-magic:extra:adnd2-encyclopedia-magica-3:porpherios-garden": {
+      "sections": [
+        {
+          "page": 848,
+          "text": "XP Value: 6,000\nGP Value: 45,000\nBeyond the Crystal Cave\n\nThe garden stands atop a small hill. It is in the shape of an ellipse about 2,600 feet long and 1,900 feet wide at its widest place. It is entirely surrounded by an impenetrable force wall created by Porpherio. The wall is a complete ellipsoid (a solid oval-shaped body)—thus tunneling or flying gain invaders nothing if they attempt to enter the garden. In addition to being impenetrable, the wall has strange properties. When viewed from a distance, it is transparent—the garden is visible from afar, from inside the garden there is an excellent view of the surrounding countryside. When approached, the wall gradually becomes opaque. It begins to mist over when the viewer is 30 feet away and, as someone begins to approach, the opacity increases until about 10 feet away, when vision through the walls becomes impossible.\n\nJust prior to his death, Porpherio laid five great enchantments on the entire garden area that are still in effect.\n• The flow of time in the garden has been slowed in relation to the outside world so that all that dwell inside age very slowly. This may pose a problem for the adventurers since, when they return to the outside world, they may have been absent some time. They will not, however, suffer any ill effects on their return (like unnatural aging), apart from a partial loss of memory. This enchantment also means that from the inside of the garden the passing of time (the passage of the sun and other time effects) on the outside appears to be going at the expected rate.",
+          "title": "Porpherio’s Garden"
+        },
+        {
+          "page": 849,
+          "text": "Thus, characters are not aware of the slowing of time within the garden.\n• No fire, natural or magical, can be made to burn in the garden.\n• Magical or psionic flying, and levitation cannot be performed in the garden.\n• No matter what the season outside the garden, inside it is always summer. During the garden’s nights, a little light rain (from small, magically produced clouds) provides whatever moisture the plants need.\n\nBecause of Porpherio’s first enchantment, time within the garden moves about 700% slower than that on the outside. For each day spent in the garden, two years pass in the outside world; for each hour spent in the garden, one month passes. The DM must therefore take care recording time.\n\nIt is possible that characters will try to destroy the force field. Physical assault cannot harm it, though a magical assault may cause a temporary weakening of the field. For this to occur, a spell cast by a wizard of 20th level or above is required. Any weakening of the field, however, causes a temporal wind to sweep the caster into a time vortex. The DM may choose to have the caster arrive in a random dimension, at a random time.\n\nAs a consequence of the enchantments Porpherio cast, the entire garden and all its contents and inhabitants show a strong dweomer if detect magic is cast. Further, such detection indicates all possible forms of magic—conjuration, alteration, abjuration, and others are present, thus making the use of detect magic spells and even artifacts useless. Because the garden has a highly magical nature, there are other interesting side effects.\n\nFirst, druids operate within the confines of the garden at one level higher than normal. This affects their spell abilities, hit points and saving throws. Druids gradually become aware of their new powers during the first six turns spent in the garden. The advancement is temporary, lost when the druid returns to the outside world. As the advancement of druids represents their greater oneness with the garden, the loss of the benefits should not cause the druids injury. Thus, the loss of the hit points never reduces a druid to 0 or less.\n\nThen too, many spells do not operate or have different effects:\n• Spells that do not operate: animal summoning I, animal summoning II, animal summoning III, burning hands, call lightning, charm monster, charm person, charm person or mammal, charm plant, conjure fire elemental, control weather, control winds, creeping doom, delayed blast fireball, earthquake, entangle, explosive runes, find familiar, fire charm, fire seeds, fire shield, fire storm, fire trap, fireball, flame arrow, flame strike, fly, hallucinatory forest, hallucinatory terrain, hypnotism, incendiary cloud, insect plague, jump, levitate, mass charm, produce fire, produce flame, pyrotechnics, reverse gravity, summon insects, wall of fire, and weather summoning.\n• Spells that do not have their usual effects: A chariot of Sustarre cannot operate through the time barrier. Command operates, but creatures do not obey (this may confuse the caster as he or she will be of the opinion that command operates normally). Conjure elemental does not conjure a fire elemental, though other elementals may be conjured as normal. Dimension door takes the traveler through the time barrier, but only to the Astral Plane. Dispel magic only works on a single, specific item; it cannot be used on areas of the garden. Drawmij’s instant summons works, but articles called from outside the barrier are lost in time. A glyph of warding will not produce a fire glyph. Predict weather works, but the forecast is always “fine.” Snake charm would work, but there are no snakes in the garden. Snare operates, but not against the interests of the garden. Suggestion and mass suggestion have the same limitation as snare. Trip is also subject to the snare limitation.\n\nThe only entrance to the garden (apart from planar travel) is through a cave complex under the southwestern side of the hill on which the garden stands. These caves were formed by the river that once flowed freely from the garden but which now, due to the time change, no longer reaches the cave opening. Over the eons, the original river bed in the surrounding countryside was refilled and covered without trace. If the area is searched, the entrance to the cave complex may easily be found.\n\nThe garden grounds, portions of which can be seen through the barrier, are extremely well maintained and beautifully ordered, as if by a team of expert gardeners. The grounds fall into two distinct categories: woodland and lawn.\n\nThe woodlands are pleasant, sunny, open places with the trees well spaced and a rich greensward studded with a multitude of flowers. Unless otherwise indicated, there is a generous collection of tree species and other plants includ-"
+        },
+        {
+          "page": 850,
+          "text": "ing tropical, subtropical and temperate. Tree species present include almond, ash, beech, birch, box, cedar, chestnut, cypress, elm, holly, mahogany, maple, olive, poplar, redwood, rowan, willow, and yew—oak is present but not common. Pundits among the players may complain about the mixture of species (for example, shrubbery and grass growing beneath a beech tree), the DM should remind the players that the area is magical and almost anything can happen.\n\nThe woodlands are threaded with pathways, they are obvious when trod upon or crossed, slight depressions in the turf that bear no flowers. But, once abandoned, a path may only be found by crossing it. When not on a path, a party cannot follow a planned route, as the woods are confusing. On each turn roll 1d6:"
+        },
+        {
+          "page": 850,
+          "title": "Porpherio’s Garden",
+          "table": {
+            "headers": [
+              "Roll",
+              "Direction"
+            ],
+            "rows": [
+              [
+                "1–2",
+                "The party wanders at 45° to the left of their chosen route."
+              ],
+              [
+                "3–4",
+                "They go where they intend."
+              ],
+              [
+                "5–6",
+                "They wander at 45° to the right of their chosen route."
+              ]
+            ]
+          }
+        },
+        {
+          "page": 850,
+          "text": "The lawns are not difficult to cross; characters may go anywhere on them without difficulty and without becoming lost. As in the woodland, the paths cannot be seen unless followed or crossed. Despite their neat appearance, the lawns are never cut, but, like all else here, grow under the direction of the songs of the Green Man persuaded by to become the keeper of the garden.\n\nThe garden inhabitants, including a pair of rarely seen lovers, are potentially hostile to any intruders. If the party does no harm, they meet nothing worse than extreme indifference—though some inhabitants attack on sight or under certain circumstances (left to the DM’s imagination). Any form of aggression (physical or verbal) or any hint that the party has come to take away the two lovers results in an assault by the inhabitants. Under no circumstances can the garden’s inhabitants (including those charmed by the fountain All Heal) be persuaded, charmed, hypnotized, or controlled into betraying the two lovers they believe to be Caerwyn and Porpherio reborn. During conversation with some of the more garrulous creatures (for example the leprechauns), hints may be dropped that somewhere there is a palace. The Palace of Spires once stood as the residence of Caerwyn and Porpherio in the garden, but now exists as their tomb in a parallel dimension. It may only be reached via the teleport mechanism in the garden maze.\n\nNot all the garden denizens were present in Porpherio’s time. A treant has made a home here (although how it managed to gain access to the garden is a mystery to the other inhabitants) and the Green Man now tends the plants and animals at Porpherio’s behest. Two human adventurers, Hamish and Argus, managed to enter the garden, drank from the fountain All Heal and so resolved to remain.\n\nShould the party indulge in combat in the garden, there is a chance that the Green Man will appear. If the party kills anything, the odds of his appearance are one in six.\n\nGenerally, the garden inhabitants will not attack druids or nonevil elves unless attacked by them. Though the various creatures refrain from attacking, certain other classes are less restrained."
+        }
+      ],
+      "incomplete": false,
+      "book": "Encyclopedia Magica, Volume III",
+      "edition": "2e",
+      "printing": "1995"
     }
   }
 }
