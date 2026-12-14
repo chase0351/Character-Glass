@@ -18276,6 +18276,117 @@ const MonsterCatalogue21=(()=>{
  return {groups:GROUPS,template,preview,apply,restore};
 })();
 
+// Both sides use the same signed matchup. A positive change raises descending AC
+// for the defender or adds to the attacker's roll, never both in the same roll.
+const CombatMatchups=(()=>{
+ const table={rows:GreyhawkMelee20.ROWS,prone:GreyhawkMelee20.PRONE,columns:GreyhawkMelee20.COLUMNS.map(([ac,label])=>({ac,label}))};
+ // Greyhawk p. 14 lists each cell in short, medium, long range order.
+const glassGreyhawkMissiles=[
+ ["Short Bow",15,[[-3,-5,-7],[-2,-3,-5],[0,-1,-2],[0,0,-1],[1,0,0],[2,1,0],[2,1,0],[2,1,0]]],
+ ["Horse Bow",18,[[-3,-4,-7],[-2,-3,-5],[0,-1,-2],[0,0,-1],[1,0,0],[2,1,0],[2,1,0],[3,2,1]]],
+ ["Light Crossbow",18,[[-3,-5,-7],[-2,-3,-5],[0,-1,-4],[0,0,-1],[2,1,0],[3,1,0],[3,1,0],[3,2,1]]],
+ ["Longbow",21,[[-2,-3,-5],[0,-2,-4],[0,0,-1],[2,1,0],[3,2,1],[3,2,1],[3,2,1],[3,2,1]]],
+ ["Composite Bow",24,[[-3,-4,-5],[0,-3,-4],[0,-1,-2],[2,0,-1],[3,1,0],[3,2,1],[3,2,1],[3,2,1]]],
+ ["Heavy Crossbow",24,[[-1,-2,-3],[0,-1,-3],[1,0,-1],[2,0,0],[3,1,0],[4,2,1],[4,2,1],[4,3,2]]],
+ ["Arquebus",18,[[0,-1,-3],[1,0,-1],[2,0,0],[2,1,0],[3,2,0],[3,2,0],[3,2,0],[3,2,0]]]
+];
+const glassAcPages=[["melee","Melee"],["prone","Dismounted & Prone"],["missile","Ranged"],["grapple","Grappling"]];
+const glassMissileRanges=["Short","Medium","Long"];
+function glassMeleeAdjustment(table,row,column,prone){
+ const index=table.columns.findIndex(entry=>entry.ac===column);
+ const weaponModifier=row.values[index];
+ const proneModifier=prone&&row.starred?(table.prone[column]??0):0;
+ return {weaponModifier,proneModifier,modifier:Number.isFinite(weaponModifier)?weaponModifier+proneModifier:weaponModifier};
+}
+ function baseChoices(page,armor,column,band){
+  const index=table.columns.findIndex(entry=>entry.ac===column);
+  if(page==="missile"){
+   const shieldDelta=armor.missileShieldAdjustment;
+   const shieldDetail=shieldDelta?" · Extra −1 AC from "+armor.shield.name:"";
+   const choices=glassGreyhawkMissiles.map(([name,max,values])=>{
+    const weaponModifier=values[index]?.[band];
+    return {id:"missile:"+band+":"+name.toLowerCase().replaceAll(" ","-"),name,
+     modifier:weaponModifier==null?null:weaponModifier+shieldDelta,situation:glassMissileRanges[band].toLowerCase(),
+     detail:"Greyhawk weapon vs. armor · "+glassMissileRanges[band].toLowerCase()+" range · "+max+"″ maximum"+shieldDetail};
+   });
+   if(shieldDelta)choices.unshift({id:"missile:"+band+":shield",name:"Shield vs small missiles",modifier:shieldDelta,
+    detail:"Extra −1 AC from "+armor.shield.name+" before the Greyhawk weapon-vs-armor adjustment"});
+   return choices;
+  }
+  if(page==="grapple"){
+   const choices=[
+    {id:"grapple:front",name:"Front hold",modifier:0},
+    {id:"grapple:rear",name:"Rear hold",modifier:2,detail:"+2 to the attacker’s roll"}
+   ];
+   if(armor.shield){
+    const shieldLoss=armor.overridden?null:-armor.shieldAdjustment-armor.styleAdjustment;
+    const note=shieldLoss==null?"The shield’s contribution to the AC override is unrecorded":null;
+    choices.push(
+     {id:"grapple:unshielded",name:"Shield bypassed",modifier:shieldLoss,detail:note||"Loss of the shield’s AC benefit"},
+     {id:"grapple:rear-unshielded",name:"Rear hold · shield bypassed",modifier:shieldLoss==null?null:2+shieldLoss,
+      detail:note||"Rear attack and loss of the shield’s AC benefit"}
+    );
+   }
+   return choices;
+  }
+  const prone=page==="prone";
+  return table.rows.map(row=>{
+   const adjustment=glassMeleeAdjustment(table,row,column,prone);
+   const {weaponModifier,proneModifier}=adjustment;
+   const detail=proneModifier?"Melee "+(weaponModifier>0?"+":"")+weaponModifier+" · Prone +"+proneModifier:"";
+   return {id:prone?"prone:"+row.id:row.id,name:row.label,situation:prone?"prone":"",...adjustment,detail};
+  });
+ }
+ function exposure(armor,column,rear){
+  if(!rear)return {armor,column,bonus:0,detail:""};
+  const loss=!armor.shield?0:armor.overridden?null:-armor.shieldAdjustment-armor.styleAdjustment;
+  const exposed=armor.shield&&column!=null&&column%2===0?column+1:column;
+  return {armor:{...armor,shield:null,shieldAdjustment:0,missileShieldAdjustment:0,styleAdjustment:0},
+   column:exposed,bonus:loss==null?null:2+loss,
+   detail:"Rear attack +2"+(loss==null?" · Shield benefit unknown for the AC override":loss?" · Shield bypassed +"+loss:"")};
+ }
+ function options(page,armor,column,band,rear){
+  const view=exposure(armor,column,rear);
+  const rows=baseChoices(page,view.armor,view.column,band);
+  if(!rear)return rows;
+  // The rear hold already includes the attack bonus in the original grapple options.
+  if(page==="grapple")return [{id:"grapple:front",name:"Rear hold",modifier:view.bonus,detail:view.detail}];
+  return rows.map(row=>({...row,modifier:view.bonus==null||row.modifier==null?null:row.modifier+view.bonus,
+   detail:[row.detail,view.detail].filter(Boolean).join(" · ")}));
+ }
+ function targetArmor(column){
+  const shield=column!=null&&column%2===0;
+  return {shield:shield?{name:"Shield"}:null,shieldAdjustment:shield?-1:0,missileShieldAdjustment:shield?-1:0,styleAdjustment:0};
+ }
+ function context(c,ranged,o){
+  // A comparison belongs to one equipped weapon, attack mode and physical target.
+  return JSON.stringify([Rules.equipped(c,"weapon")?.id||"",ranged?(o.thrown?"throw":"ranged"):"melee",o.armor,GreyhawkMelee20.column(o)]);
+ }
+ function selected(c,ranged,o){
+  const pick=c.combat?.glassMatchup;
+  if(pick?.context!==context(c,ranged,o)||typeof pick.rear!=="boolean"||
+     !Number.isInteger(pick.column)||pick.column<2||pick.column>9||
+     !Number.isInteger(pick.band)||!glassMissileRanges[pick.band]||!glassAcPages.some(([id])=>id===pick.page))return null;
+  if(!ranged||pick.page!=="missile")return pick;
+  const band=glassMissileRanges.findIndex(name=>name.toLowerCase()===o.range);
+  return band<0?pick:{...pick,band,key:String(pick.key).replace(/^missile:[012]:/,"missile:"+band+":")};
+ }
+ function resolve(c,ranged,o){
+  const pick=selected(c,ranged,o);
+  if(!pick)return GreyhawkMelee20.resolve(c,ranged,o);
+  const {column,page,rear,band,key}=pick;
+  const armor=targetArmor(column);
+  const row=options(page,armor,column,band,rear).find(entry=>entry.id===key);
+  if(!row||!Number.isFinite(row.modifier))return GreyhawkMelee20.resolve(c,ranged,o);
+  const description=[row.name,page==="prone"?"prone":page==="missile"?glassMissileRanges[band]+" range":"",
+   rear?"rear +2"+(armor.shield?" · shield bypassed +1":""):""].filter(Boolean).join(" · ");
+  return {applied:true,status:"applied",explicit:true,modifier:row.modifier,rowId:row.id,rowLabel:description,
+   column,columnLabel:table.columns.find(entry=>entry.ac===column).label,proneApplied:!!row.proneModifier,note:row.detail||""};
+ }
+ return {glassGreyhawkMissiles,glassMissileRanges,glassAcPages,glassMeleeAdjustment,options,exposure,targetArmor,
+  context,selected,resolve,column:GreyhawkMelee20.column};
+})();
+
 const EncounterTools18=(()=>{
  'use strict';
  const copy=v=>JSON.parse(JSON.stringify(v));
@@ -18313,7 +18424,7 @@ const EncounterTools18=(()=>{
   if(ranged)entries.unshift(['Dexterity (missile)',Rules.dexMod(c.abilities.dex)],['Extra missile adjustment',n(c.mechanics.missileExtra)],['Range · '+o.range,bands[o.range]],['Hobbit sling',!thrown&&c.race==='hobbit'&&w?.catalogId==='sling'?3:0]);
   if(thrown&&!thrown.small)entries.push(['Improvised throw · above Small',-1]);
   if(thrown?.rock)entries.push(['Improvised throw · rock',-1]);
-  const greyhawk=GreyhawkMelee20.resolve(c,ranged,o);
+  const greyhawk=CombatMatchups.resolve(c,ranged,o);
   if(greyhawk.applied)entries.push(['Weapon vs armor · '+greyhawk.rowLabel,greyhawk.modifier]);
   entries.push(['Additional adjustment'+(o.reason?' · '+o.reason:''),Number(o.other)]);
   const mod=entries.reduce((v,[,x])=>v+x,0),target=Math.max(1,Number(th)-def.ac),needed=Math.ceil(target-mod);
@@ -19254,6 +19365,7 @@ const AttackChoice42=(()=>{
   const choice=choices(c,s).find(x=>x.id===selected);assert(choice,'Weapon is no longer in this inventory.');assert(choice.available,choice.reason+' — choose an available weapon.');
   const trial=Rules.copy(c),previous=id(trial);
   if(options)EncounterTools18.saveAttack(trial,options); // belongs to the outgoing weapon
+  if(previous!==selected)delete trial.combat.glassMatchup;
   if(selected==='@unarmed'){trial.equipped.weapon='';trial.combat.attackModeWeapon28='@unarmed';}
   else {if(previous!==selected)Rules.equip(trial,s,selected);}
   const w=Rules.equipped(trial,'weapon');
@@ -22118,7 +22230,10 @@ function refreshAttackBeforeCP48(save=false){if(!$('#attack-preview18'))return;c
  if($('#greyhawk-options20'))$('#greyhawk-options20').hidden=ranged;
  if($('#attack-gh-custom20'))$('#attack-gh-custom20').hidden=o.armor!=='custom';
  let saveError='';
- if(save){try{E18.saveAttack(c,o);AttackChoice42.setMode(c,mode);c.combat.targetDistance28=val('attack-distance28');lastAttack18=null;persist();sheetRender13(false);$('#attack-result18')?.remove();}catch(e){saveError=e.message;}}
+ if(save){try{
+  E18.saveAttack(c,o);AttackChoice42.setMode(c,mode);
+  if(!CombatMatchups.selected(c,ranged,o))delete c.combat.glassMatchup;
+  c.combat.targetDistance28=val('attack-distance28');lastAttack18=null;persist();sheetRender13(false);$('#attack-result18')?.remove();}catch(e){saveError=e.message;}}
  $('#attack-preview18').innerHTML=saveError?`<div class="attack-error42" role="status">${esc(saveError)}</div>`:attackPreview18(c,o);
  const b=$('#attack-roll42');if(b){b.dataset.act=ranged?'missile':'attack';b.textContent='Roll '+(ranged?'ranged':'melee')+' attack';try{if(saveError)throw Error(saveError);AttackChoice42.preview(c,state,ranged,o);b.disabled=false;}catch{b.disabled=true;}}
 }
@@ -27981,7 +28096,14 @@ function mergedRecords(){
  extra('calendar',shChoose13('Campaign rules & definitions','campaign-menu'));
  return records;
 }
-window.SepiaMerged={current,state:()=>state,rules:R,attackMatrix:c=>AttackSheet28.current(c,state),weaponProficiency:WeaponClassification35.info,applyUnits315:transformUnits40,ui310:{commit:(trial,expected)=>{const now=R.copy(current());delete now.updated;R.assert(JSON.stringify(now)===expected,'The character changed while this edit was pending.');const before=R.copy(state),index=state.characters.findIndex(x=>x.id===trial.id);R.assert(index>=0,'Character no longer exists.');try{state.characters[index]=R.copy(trial);mergeSyncing=true;if(!persist())throw Error(storageError||'Not saved. Retry the same pending result.');}catch(e){state=before;throw e;}finally{mergeSyncing=false;}},worship:()=>Worship107.total(current()),raceName:()=>raceName(current()),alignment:()=>alignment(current()),books:()=>SpellbookEquipment15.list(current()),languages:()=>V40.languageRows(current()),xp:()=>ExperienceView29.rows(current(),state),journal:()=>JournalTools26.recent(current(),1000),date:()=>S28.dateLabel(current().sepia.calendar),xpHistory:()=>W32.xpRows(current()),renderPanel:(kind,id='')=>sheetPanelBody13(kind,id),floorTrash:(ids,selected)=>bulkEditor53({ids,selected})},catalog:()=>D.items,sections:mergedRecords,panel:(kind,id='')=>sheetPanel13(kind,id),persist:()=>{mergeSyncing=true;try{return persist();}finally{mergeSyncing=false;}},render:mergeRender,
+window.SepiaMerged={current,state:()=>state,rules:R,matchups:CombatMatchups,attackFields:attackRead18,
+ setMatchup(pick){
+  const c=current(),o=attackRead18(),ranged=val('attack-mode28')!=='melee';
+  if(pick)c.combat.glassMatchup={...pick,context:CombatMatchups.context(c,ranged,o)};
+  else delete c.combat.glassMatchup;
+  refreshAttack18(true);
+ },
+ attackMatrix:c=>AttackSheet28.current(c,state),weaponProficiency:WeaponClassification35.info,applyUnits315:transformUnits40,ui310:{commit:(trial,expected)=>{const now=R.copy(current());delete now.updated;R.assert(JSON.stringify(now)===expected,'The character changed while this edit was pending.');const before=R.copy(state),index=state.characters.findIndex(x=>x.id===trial.id);R.assert(index>=0,'Character no longer exists.');try{state.characters[index]=R.copy(trial);mergeSyncing=true;if(!persist())throw Error(storageError||'Not saved. Retry the same pending result.');}catch(e){state=before;throw e;}finally{mergeSyncing=false;}},worship:()=>Worship107.total(current()),raceName:()=>raceName(current()),alignment:()=>alignment(current()),books:()=>SpellbookEquipment15.list(current()),languages:()=>V40.languageRows(current()),xp:()=>ExperienceView29.rows(current(),state),journal:()=>JournalTools26.recent(current(),1000),date:()=>S28.dateLabel(current().sepia.calendar),xpHistory:()=>W32.xpRows(current()),renderPanel:(kind,id='')=>sheetPanelBody13(kind,id),floorTrash:(ids,selected)=>bulkEditor53({ids,selected})},catalog:()=>D.items,sections:mergedRecords,panel:(kind,id='')=>sheetPanel13(kind,id),persist:()=>{mergeSyncing=true;try{return persist();}finally{mergeSyncing=false;}},render:mergeRender,
  select(id){if(!state.characters.some(c=>c.id===id))throw Error('Character not found');state.active=id;sheetActive13=id;persist();mergeRender(false);},
  className:()=>className(current()),riderOptions:animal=>RiderLoad50.resolve(current(),animal,0),
  action(name){const b=document.createElement('button');b.dataset.act=name;document.body.append(b);b.click();b.remove();},
@@ -30526,7 +30648,6 @@ try { model=new InventoryCore(mergeRead()); startupWeightUpdate={stampedCount:0,
 catch(e){ startupError='The saved inventory could not be loaded: '+e.message+' Export or import a backup before making changes.'; model=new InventoryCore(); }
 let saveBlocked=!!startupError, modalHooks={}, lastFocus=null, lastFocusKey=null, toastTimer, dragEntry=null, dragScroll=0, pendingPurchase=null, backdropPress=false;
 let search='',scope='all',catSearch='',catCategory='all',catMode='add',loadoutClass='fighter';
-let catalogPages=[],catalogPage=0;
 const inventoryView = () => ['location','type','flat'].includes(model.state.settings.inventoryView)?model.state.settings.inventoryView:'location';
 function equipmentType(entry){
  if(entry.kind==='coin')return EQUIPMENT_TYPES.coin;
@@ -31138,15 +31259,10 @@ function openPublishedMagicEntry(id,mode){
 
 function openCatalog(mode='add'){
  catMode=mode;
- catalogPage=0;
- const pager=document.body.dataset.cgMode==='glass'?'<nav id="catalog-pager" aria-label="Equipment pages" hidden>'+
-  '<button type="button" data-action="catalog-prev">Previous</button><span role="status">Page 1 of 1</span>'+
-  '<button type="button" data-action="catalog-next">Next</button></nav>':'';
  openModal(mode==='purchase'?'Purchase equipment':'Add Item',
- (mode==='purchase'?'<p class="dialog-intro">Choose equipment, set a quantity and pay from carried coins.</p>':'')+'<div class="catalog-tools">'+input('catalog-search',catSearch,'type="search" placeholder="Search all equipment…" data-focus')+'<button type="button" data-action="custom-item">＋ Custom item</button><button type="button" data-action="book-magic">'+(mode==='purchase'?'Book magic items':'+ Magic Items')+'</button></div><div class="catalog-tabs">'+[['all','All'],['weapon','Weapons'],['armor-shield','Armor & shields'],['gear','Gear'],['containers','Containers'],['transport','Transport'],['spellbook','Spellbooks']].map(([v,l])=>'<button type="button" data-action="catalog-category" data-category="'+v+'" aria-pressed="'+(catCategory===v)+'">'+l+'</button>').join('')+'</div><div class="catalog-results"><table class="catalog-table" data-no-fit315><thead><tr><th scope="col">Equipment</th><th scope="col" class="numeric">Price</th><th scope="col" class="numeric" aria-label="Quantity already owned">Owned</th><th scope="col" class="numeric">Weight</th><th scope="col"><span class="sr-only">Choose</span></th></tr></thead><tbody id="catalog-rows"></tbody></table></div>'+pager+errorBox(),{
- wide:true,input(e){if(e.target.id==='catalog-search'){catSearch=e.target.value;catalogPage=0;renderCatalog();}},actions:{
-  'catalog-prev':()=>showCatalogPage(catalogPage-1),'catalog-next':()=>showCatalogPage(catalogPage+1),
-  'catalog-category':b=>{catCategory=b.dataset.category;catalogPage=0;renderCatalog();document.querySelectorAll('[data-action="catalog-category"]').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.category===catCategory)));},'custom-item':()=>openItemEditor(null,mode),'book-magic':()=>openPublishedMagic(mode),'choose-catalog':b=>openItemEditor(catalog.find(x=>x.id===b.dataset.id),mode),'choose-package':b=>openPackage(b.dataset.id,mode),'buy-kit':()=>openKit(mode)}
+ (mode==='purchase'?'<p class="dialog-intro">Choose equipment, set a quantity and pay from carried coins.</p>':'')+'<div class="catalog-tools">'+input('catalog-search',catSearch,'type="search" placeholder="Search equipment" aria-label="Search all equipment" data-focus')+'<button type="button" data-action="custom-item">＋ Custom item</button><button type="button" data-action="book-magic">'+(mode==='purchase'?'Book magic items':'+ Magic Items')+'</button></div><div class="catalog-tabs">'+[['all','All'],['weapon','Weapons'],['armor-shield','Armor & shields'],['gear','Gear'],['containers','Containers'],['transport','Transport'],['spellbook','Spellbooks']].map(([v,l])=>'<button type="button" data-action="catalog-category" data-category="'+v+'" aria-pressed="'+(catCategory===v)+'">'+l+'</button>').join('')+'</div><div class="catalog-results"><table class="catalog-table" data-no-fit315><thead><tr><th scope="col">Equipment</th><th scope="col" class="numeric">Price</th><th scope="col" class="numeric" aria-label="Quantity already owned">Owned</th><th scope="col" class="numeric">Weight</th><th scope="col"><span class="sr-only">Choose</span></th></tr></thead><tbody id="catalog-rows"></tbody></table></div>'+errorBox(),{
+ wide:true,input(e){if(e.target.id==='catalog-search'){catSearch=e.target.value;renderCatalog();}},actions:{
+  'catalog-category':b=>{catCategory=b.dataset.category;renderCatalog();document.querySelectorAll('[data-action="catalog-category"]').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.category===catCategory)));},'custom-item':()=>openItemEditor(null,mode),'book-magic':()=>openPublishedMagic(mode),'choose-catalog':b=>openItemEditor(catalog.find(x=>x.id===b.dataset.id),mode),'choose-package':b=>openPackage(b.dataset.id,mode),'buy-kit':()=>openKit(mode)}
  });renderCatalog();
 }
 function catalogPrice(x){
@@ -31178,44 +31294,6 @@ function ownedCatalogPackages(id){
  }
  return model.state.items.filter(item=>item.catalogId===id&&item.container&&ammunition.get(item.id)>=ammoQty).length;
 }
-function showCatalogPage(index){
- if(index<0||index>=catalogPages.length)return;
- const pager=$('catalog-pager');
- catalogPage=index;
- $('catalog-rows').replaceChildren(...catalogPages[index]);
- pager.querySelector('[role=status]').textContent='Page '+(index+1)+' of '+catalogPages.length;
- pager.querySelector('[data-action=catalog-prev]').setAttribute('aria-disabled',String(index===0));
- pager.querySelector('[data-action=catalog-next]').setAttribute('aria-disabled',String(index===catalogPages.length-1));
- $('dialog').scrollTop=0;
-}
-function fitCatalogPages(){
- const pager=$('catalog-pager');
- if(!pager)return;
- const dialog=$('dialog'),body=$('catalog-rows'),rows=Array.from(body.rows);
- pager.hidden=true;
- catalogPages=[];
- if(rows.length<2||dialog.scrollHeight<=dialog.clientHeight+1){catalogPage=0;return;}
- pager.hidden=false;
- // Measure all the rows at the active table width, including space for navigation.
- const budget=dialog.clientHeight-(dialog.scrollHeight-body.offsetHeight)-4;
- let page=[],height=0;
- for(const row of rows){
-  const rowHeight=row.offsetHeight;
-  if(page.length&&height+rowHeight>budget){
-   catalogPages.push(page);
-   page=[];
-   height=0;
-  }
-  page.push(row);
-  height+=rowHeight;
- }
- catalogPages.push(page);
- showCatalogPage(Math.min(catalogPage,catalogPages.length-1));
-}
-window.addEventListener('resize',()=>{
- if($('dialog')?.open&&$('catalog-pager'))renderCatalog();
-});
-
 function renderCatalog(){
  const q=catSearch.toLowerCase().trim();
  const owned=new Map();
@@ -31229,7 +31307,7 @@ function renderCatalog(){
   if(catalogMatches(pack,q))h+='<tr data-package-id="'+id+'"><td>'+esc(pack.name)+'</td><td class="numeric">'+gp(pack.cost)+'</td>'+catalogOwnedCell(ownedCatalogPackages(id))+'<td class="numeric">'+weight(pack.weight)+'</td><td><button type="button" data-action="choose-package" data-id="'+id+'" aria-label="Select '+esc(pack.name)+'"><span class="catalog-select-text">Select</span><svg class="catalog-select-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button></td></tr>';
  }
  $('catalog-rows').innerHTML=h||'<tr><td colspan="5">No matching equipment. Use Custom item to record something else.</td></tr>';
- fitCatalogPages();
+ $('catalog-rows').closest('.catalog-results').scrollTop=0;
 }
 function validateContainerCount(raw,retained=0){
  if(!raw.container)return;
@@ -36572,11 +36650,6 @@ html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311 .crea
   frame=0;
   const results=content.querySelector(':scope > .catalog-results');
   if(!dialog.open||!results){dialog.classList.remove('catalog-short320');return;}
-  if(document.body.dataset.cgMode==='glass'){
-   dialog.classList.remove('catalog-short320');
-   dialog.style.setProperty('--cg-catalog-heading-height',dialog.querySelector('.dialog-heading').offsetHeight+'px');
-   return;
-  }
   const rect=content.getBoundingClientRect(),scale=rect.height/(content.offsetHeight||1),style=getComputedStyle(content);
   let used=(parseFloat(style.paddingTop)+parseFloat(style.paddingBottom))*scale;
   for(const el of content.children){
@@ -37194,6 +37267,7 @@ html:root body.sepia-ornate302.sepia-ledger310.register58 #modal-root .check-rol
   }
 
   function hiddenValue(field) {
+   if(field?.id==='catalog-search' && doc.body.dataset.cgMode==='glass') return '';
    if (!field?.matches(fields) || !field.isConnected || field === dismissed || (field.tagName === 'SELECT' && field.size > 1)) return '';
    const label = field.tagName === 'SELECT' ? field.selectedOptions[0]?.label : field.value || field.placeholder;
    if (!label?.trim() || !field.clientWidth) return '';
@@ -37929,8 +38003,6 @@ html:root body[data-cg-mode="glass"] :is(#dialog:has(> #dialog-content),#icons-d
  color-scheme:dark;overflow-wrap:anywhere;
 }
 body[data-cg-mode="glass"] #dialog.wide{--cg-window-width:60rem}
-body[data-cg-mode="glass"] #catalog-pager:not([hidden]){display:flex;align-items:center;justify-content:space-between;gap:8px;margin-block-start:8px}
-body[data-cg-mode="glass"] #catalog-pager [aria-disabled="true"]{opacity:.5;cursor:default}
 body[data-cg-mode="glass"] #dialog:has(#display-form){--cg-window-width:30rem}
 body[data-cg-mode="glass"] #dialog:has(.cg-purse-popup){--cg-window-width:42rem}
 body[data-cg-mode="glass"] #dialog:has(#cg-coin-form){--cg-window-width:36rem}
@@ -37989,16 +38061,85 @@ html:root body[data-cg-mode="glass"] #dialog> #dialog-content .form-grid{grid-te
 @media(max-width:560px){
  html:root body[data-cg-mode="glass"] #dialog> #dialog-content .form-grid{grid-template-columns:minmax(0,1fr)}
 }
-html:root body[data-cg-mode="glass"].sepia-ornate302.sepia-ledger310.register58 #dialog[open]:has(> #dialog-content > .catalog-results){
- display:block!important;height:fit-content!important;overflow:auto!important
+@layer cg-popup-layout{
+ body[data-cg-mode="glass"] #dialog[open]:has(> #dialog-content > .catalog-results){
+  inline-size:min(30rem,var(--cg-popup-width,calc(100dvw - 24px)))!important;
+  block-size:auto!important;max-block-size:min(26.5rem,var(--cg-popup-height,calc(100dvh - 24px)))!important;
+  overflow:hidden!important
+ }
+ body[data-cg-mode="glass"] #dialog #dialog-content:has(> .catalog-results){
+  padding:8px 10px!important
+ }
+ body[data-cg-mode="glass"] #dialog #dialog-content>.catalog-results{
+  flex:1 1 auto!important;scrollbar-width:thin;scroll-padding-block-start:2rem
+ }
+ body[data-cg-mode="glass"] #dialog #dialog-content:has(> .catalog-results)>.dialog-intro{
+  margin:0 0 6px!important;font-size:.875rem!important
+ }
+ body[data-cg-mode="glass"] #dialog .catalog-tools{
+  display:grid!important;grid-template-columns:minmax(0,1fr) auto auto;gap:6px!important;margin-bottom:8px!important
+ }
+ body[data-cg-mode="glass"] #dialog .catalog-tools :is(input,button){
+  font-size:.9375rem!important;min-height:34px;padding:4px 7px!important;width:100%!important;max-width:100%!important
+ }
+ body[data-cg-mode="glass"] #dialog :is(.catalog-tabs,.cg-item-page-nav){
+  border-bottom:1px solid var(--cg-bronze);gap:3px!important;margin-bottom:0!important
+ }
+ body[data-cg-mode="glass"] #dialog .catalog-tabs{
+  display:grid!important;grid-template-columns:repeat(24,minmax(0,1fr))
+ }
+ body[data-cg-mode="glass"] #dialog .catalog-tabs button{grid-column:span 8;font-size:.9375rem!important}
+ body[data-cg-mode="glass"] #dialog .catalog-tabs [data-category="all"]{grid-column:span 3}
+ body[data-cg-mode="glass"] #dialog .catalog-tabs [data-category="gear"]{grid-column:span 4}
+ body[data-cg-mode="glass"] #dialog .catalog-tabs [data-category="weapon"]{grid-column:span 7}
+ body[data-cg-mode="glass"] #dialog .catalog-tabs [data-category="armor-shield"]{grid-column:span 10}
+ body[data-cg-mode="glass"] #dialog :is(.catalog-tabs,.cg-item-page-nav) button{
+  min-height:32px;padding:4px 6px!important;border:1px solid var(--cg-line)!important;
+  border-bottom:0!important;border-radius:6px 6px 0 0!important;background:var(--cg-inset)!important;color:var(--cg-muted)!important
+ }
+ body[data-cg-mode="glass"] #dialog :is(.catalog-tabs,.cg-item-page-nav) button:is([aria-pressed=true],:hover,:focus-visible){
+  color:var(--cg-accent)!important;background:var(--cg-selected)!important;border-color:var(--cg-bronze)!important
+ }
+ body[data-cg-mode="glass"] #dialog :is(.catalog-tabs,.cg-item-page-nav) [aria-pressed=true]{
+  box-shadow:inset 0 3px var(--cg-accent)!important
+ }
+ body[data-cg-mode="glass"] #dialog .catalog-table :is(th,td){
+  font-size:1rem!important;line-height:1.25;padding:4px 5px!important;white-space:normal;overflow-wrap:anywhere
+ }
+ body[data-cg-mode="glass"] #dialog .catalog-table th{
+  top:0!important;background:var(--cg-inset)!important;color:var(--cg-accent)!important;font-size:.9375rem!important
+ }
+ body[data-cg-mode="glass"] #dialog .catalog-table td:first-child:not([colspan]){
+  text-align:left!important;vertical-align:middle!important
+ }
+ body[data-cg-mode="glass"]:not([data-icons313=off]) #dialog .catalog-table td:first-child:has(.sepia-icon313){
+  --catalog-icon:40px;position:relative;padding-inline-start:calc(var(--catalog-icon) + 12px)!important;
+  height:calc(var(--catalog-icon) + 8px)!important;overflow-wrap:anywhere!important
+ }
+ body[data-cg-mode="glass"] #dialog .catalog-table .sepia-icon313{
+  position:absolute;inset-inline-start:4px;top:50%;transform:translateY(-50%);width:var(--catalog-icon)!important;height:var(--catalog-icon)!important;margin:0!important
+ }
+ body[data-cg-mode="glass"] #dialog .catalog-tools button{border:1px solid var(--cg-bronze)!important}
+ body[data-cg-mode="glass"] #dialog .catalog-table button{
+  border:1px solid var(--cg-bronze)!important;padding:3px 6px!important;font-size:.9375rem!important
+ }
+ body[data-cg-mode="glass"] #dialog #item-page-placement>.form-grid>.form-field:has(#item-location){
+  grid-column:1/-1;justify-items:center
+ }
+ @media(max-width:460px){
+  body[data-cg-mode="glass"] #dialog .catalog-tools{grid-template-columns:1fr 1fr}
+  body[data-cg-mode="glass"] #dialog #catalog-search{grid-column:1/-1}
+  body[data-cg-mode="glass"] #dialog .catalog-tabs button{
+   padding-inline:2px!important;font-size:clamp(.8125rem,4vw,.875rem)!important
+  }
+  body[data-cg-mode="glass"] #dialog .catalog-table :is(th,td){
+   padding-inline:2px!important;font-size:.875rem!important
+  }
+  body[data-cg-mode="glass"]:not([data-icons313=off]) #dialog .catalog-table td:first-child:has(.sepia-icon313){
+   --catalog-icon:32px;padding-inline-start:40px!important
+  }
+ }
 }
-html:root body[data-cg-mode="glass"].sepia-ornate302.sepia-ledger310.register58 #dialog:has(> #dialog-content > .catalog-results)> #dialog-content{
- display:block!important;overflow:visible!important
-}
-html:root body[data-cg-mode="glass"].sepia-ornate302.sepia-ledger310.register58 #dialog> #dialog-content> .catalog-results{
- max-height:none!important;overflow:visible!important
-}
-body[data-cg-mode="glass"] #dialog .catalog-table th{top:var(--cg-catalog-heading-height,0px)}
 body[data-cg-mode="glass"] :is(dialog,[popover],#dialog,#icons-dialog313,#context-menu313,#modal-root .modal,#character-glass :is(.cg-attribute-tooltip,.cg-attack-tooltip,.cg-ac-tooltip)){text-align:center}
 body[data-cg-mode="glass"] :is(dialog,[popover],#dialog,#icons-dialog313,#context-menu313,#modal-root .modal,#character-glass :is(.cg-attribute-tooltip,.cg-attack-tooltip,.cg-ac-tooltip)) :is(p,label,legend,h1,h2,h3,h4,th,td,button,input,select,textarea){text-align:center}
 body[data-cg-mode="glass"] :is(dialog,[popover],#dialog,#icons-dialog313,#context-menu313,#modal-root .modal,#character-glass :is(.cg-attribute-tooltip,.cg-attack-tooltip,.cg-ac-tooltip)) :is(.actions,.dialog-actions,.catalog-tools,.catalog-tabs,.cg-ac-pages,.folio48-crumbs){justify-content:center}
@@ -38185,7 +38326,7 @@ html:root body[data-cg-mode="glass"] #modal-root .modal[data-cg-attack-pages]{
  display:flex!important;flex-flow:column nowrap;overflow:hidden!important
 }
 html:root body[data-cg-mode="glass"] #modal-root .modal[data-cg-attack-pages]>.folio48-tools{
- display:flex!important;align-items:center;gap:6px;flex:none;flex-wrap:nowrap!important;margin:0 0 8px!important;padding:0!important;border-bottom:1px solid var(--cg-bronze)
+ display:flex!important;align-items:center;gap:6px;flex:none;flex-wrap:var(--cg-attack-wrap,nowrap)!important;margin:0 0 8px!important;padding:0!important;border-bottom:1px solid var(--cg-bronze)
 }
 html:root body[data-cg-mode="glass"] #modal-root .modal[data-cg-attack-pages]>.folio48-tools>.cg-popup-title{display:none!important}
 #modal-root .modal[data-cg-attack-pages] #sheet-panel-body13{display:flex;flex:1 1 auto;min-height:0;overflow:hidden}
@@ -38280,42 +38421,84 @@ html:root body[data-cg-mode="glass"] #modal-root .modal[data-cg-attack-pages] .a
 #character-glass .cg-attack-tooltip small{color:var(--cg-muted)}
 #character-glass .cg-ac-tooltip{width:min(485px,calc(100vw - 16px))}
 #character-glass .cg-ac-tooltip:has(.cg-grapple-armor-grid){width:min(620px,calc(100vw - 16px))}
-#character-glass .cg-ac-tooltip-head{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-bottom:5px}
-#character-glass .cg-ac-tooltip-head strong{color:var(--cg-accent)}
-#character-glass .cg-ac-tooltip-head .cg-button{font-size:inherit;min-block-size:26px;padding:3px 7px;white-space:nowrap}
-#character-glass .cg-ac-matchups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px}
-#character-glass .cg-ac-matchups .cg-button{min-inline-size:0;min-block-size:27px;padding:3px 5px;text-align:left;font-size:inherit}
-#character-glass .cg-ac-matchups:not(.cg-ac-choices) .cg-ac-option{grid-column:1 / -1}
-#character-glass .cg-ac-preview-controls{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,auto);gap:3px}
-#character-glass .cg-ac-preview-controls select{min-inline-size:0;appearance:auto;color-scheme:dark;cursor:pointer}
-#character-glass .cg-ac-situations{display:flex;flex-wrap:wrap;gap:3px;margin-bottom:5px}
-#character-glass .cg-ac-situations .cg-button{min-block-size:24px;font-size:inherit;padding:2px 5px}
-#character-glass .cg-ac-choices{margin-top:3px}
-#character-glass .cg-ac-choices [data-cg-combat-option$=":shield"]{grid-column:1 / -1}
-#character-glass .cg-ac-band,#character-glass .cg-ac-situation-note{margin:5px 0;color:var(--cg-muted)}
-#character-glass .cg-ac-band select,#character-glass .cg-ac-preview-controls select{max-width:100%;font:inherit;color:var(--cg-ink);background:var(--cg-inset);border:1px solid var(--cg-bronze);padding:2px 5px}
-#character-glass .cg-grapple-rules{display:grid;gap:5px;margin:7px 0}
-#character-glass .cg-ac-tooltip .cg-grapple-rules{gap:3px;margin-block:5px}
-#character-glass .cg-grapple-rules div{display:grid;grid-template-columns:minmax(80px,1fr) 3fr;gap:8px}
-#character-glass .cg-grapple-rules dt{color:var(--cg-accent)}
-#character-glass .cg-grapple-rules dd{margin:0;text-align:left}
-#character-glass .cg-combat-menu{width:min(225px,calc(100vw - 16px));max-height:min(392px,calc(100dvh - 16px));overflow:auto}
-#character-glass .cg-combat-menu:popover-open{display:grid;gap:3px}
-#character-glass .cg-combat-menu .cg-button{width:100%;justify-content:start;text-align:left}
-#character-glass .cg-ac-tooltip .cg-ac-option{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px}
-#character-glass .cg-ac-option span{overflow-wrap:anywhere}
-#character-glass .cg-ac-result{display:inline-flex;align-items:center;justify-content:end;gap:4px;white-space:nowrap;color:var(--cg-ac-color,var(--cg-ink))}
-#character-glass .cg-ac-result strong{font-variant-numeric:tabular-nums;font-weight:400;color:inherit}
-#character-glass .cg-combat-ac .cg-ac-result strong{font-weight:bold}
-#character-glass .cg-ac-result[data-cg-ac-tone="yellow"]{--cg-ac-color:#f6db65}
-#character-glass .cg-ac-result[data-cg-ac-tone="orange"]{--cg-ac-color:#ffae65}
-#character-glass .cg-ac-result[data-cg-ac-tone="red"]{--cg-ac-color:#ff8085}
-#character-glass .cg-ac-result[data-cg-ac-tone="green"]{--cg-ac-color:#99d895}
-#character-glass .cg-ac-result[data-cg-ac-tone="unrecorded"]{--cg-ac-color:var(--cg-muted)}
-#character-glass :is(.cg-ac-stars,.cg-ac-skulls,.cg-ac-daggers){display:inline-flex;align-items:center;gap:1px}
-#character-glass :is(.cg-ac-star,.cg-ac-skull,.cg-ac-dagger){inline-size:12px;block-size:12px;flex:none}
-#character-glass .cg-ac-daggers{color:var(--cg-accent)}
-#character-glass :is(.cg-ac-skull,.cg-ac-dagger) path{fill:currentColor!important;stroke:none!important}
+:is(#character-glass,#modal-root #cg-attack-modifiers) .cg-ac-tooltip-head{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-bottom:5px}
+:is(#character-glass,#modal-root #cg-attack-modifiers) .cg-ac-tooltip-head strong{color:var(--cg-accent)}
+:is(#character-glass,#modal-root #cg-attack-modifiers) .cg-ac-tooltip-head .cg-button{font-size:inherit;min-block-size:26px;padding:3px 7px;white-space:nowrap}
+:is(#character-glass,#modal-root #cg-attack-modifiers) .cg-ac-matchups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px}
+:is(#character-glass,#modal-root #cg-attack-modifiers) .cg-ac-matchups .cg-button{min-inline-size:0;min-block-size:27px;padding:3px 5px;text-align:left;font-size:inherit}
+:is(#character-glass,#modal-root #cg-attack-modifiers) .cg-ac-matchups:not(.cg-ac-choices) .cg-ac-option{grid-column:1 / -1}
+:is(#character-glass,#modal-root #cg-attack-modifiers) .cg-ac-preview-controls{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,auto);gap:3px}
+:is(#character-glass,#modal-root #cg-attack-modifiers) .cg-ac-preview-controls select{min-inline-size:0;appearance:auto;color-scheme:dark;cursor:pointer}
+:is(#character-glass,#modal-root #cg-attack-modifiers) .cg-ac-situations{display:flex;flex-wrap:wrap;gap:3px;margin-bottom:5px}
+:is(#character-glass,#modal-root #cg-attack-modifiers) .cg-ac-situations .cg-button{min-block-size:24px;font-size:inherit;padding:2px 5px}
+:is(#character-glass,#modal-root #cg-attack-modifiers) .cg-ac-choices{margin-top:3px}
+:is(#character-glass,#modal-root #cg-attack-modifiers) .cg-ac-choices [data-cg-combat-option$=":shield"]{grid-column:1 / -1}
+:is(#character-glass,#modal-root #cg-attack-modifiers) .cg-ac-band,:is(#character-glass,#modal-root #cg-attack-modifiers) .cg-ac-situation-note{margin:5px 0;color:var(--cg-muted)}
+:is(#character-glass,#modal-root #cg-attack-modifiers) .cg-ac-band select,:is(#character-glass,#modal-root #cg-attack-modifiers) .cg-ac-preview-controls select{max-width:100%;font:inherit;color:var(--cg-ink);background:var(--cg-inset);border:1px solid var(--cg-bronze);padding:2px 5px}
+:is(#character-glass,#modal-root #cg-attack-modifiers) .cg-grapple-rules{display:grid;gap:5px;margin:7px 0}
+:is(#character-glass,#modal-root #cg-attack-modifiers) .cg-grapple-rules{gap:3px;margin-block:5px}
+:is(#character-glass,#modal-root #cg-attack-modifiers) .cg-grapple-rules div{display:grid;grid-template-columns:minmax(80px,1fr) 3fr;gap:8px}
+:is(#character-glass,#modal-root #cg-attack-modifiers) .cg-grapple-rules dt{color:var(--cg-accent)}
+:is(#character-glass,#modal-root #cg-attack-modifiers) .cg-grapple-rules dd{margin:0;text-align:left}
+:is(#character-glass,#modal-root #cg-attack-modifiers) .cg-combat-menu{width:min(225px,calc(100vw - 16px));max-height:min(392px,calc(100dvh - 16px));overflow:auto}
+:is(#character-glass,#modal-root #cg-attack-modifiers) .cg-combat-menu:popover-open{display:grid;gap:3px}
+:is(#character-glass,#modal-root #cg-attack-modifiers) .cg-combat-menu .cg-button{width:100%;justify-content:start;text-align:left}
+:is(#character-glass,#modal-root #cg-attack-modifiers) .cg-ac-option{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px}
+:is(#character-glass,#modal-root #cg-attack-modifiers) .cg-ac-option span{overflow-wrap:anywhere}
+:is(#character-glass,#modal-root #cg-attack-modifiers) .cg-ac-result{display:inline-flex;align-items:center;justify-content:end;gap:4px;white-space:nowrap;color:var(--cg-ac-color,var(--cg-ink))}
+:is(#character-glass,#modal-root #cg-attack-modifiers) .cg-ac-result strong{font-variant-numeric:tabular-nums;font-weight:400;color:inherit}
+:is(#character-glass,#modal-root #cg-attack-modifiers) .cg-combat-ac .cg-ac-result strong{font-weight:bold}
+:is(#character-glass,#modal-root #cg-attack-modifiers) .cg-ac-result[data-cg-ac-tone="yellow"]{--cg-ac-color:#f6db65}
+:is(#character-glass,#modal-root #cg-attack-modifiers) .cg-ac-result[data-cg-ac-tone="orange"]{--cg-ac-color:#ffae65}
+:is(#character-glass,#modal-root #cg-attack-modifiers) .cg-ac-result[data-cg-ac-tone="red"]{--cg-ac-color:#ff8085}
+:is(#character-glass,#modal-root #cg-attack-modifiers) .cg-ac-result[data-cg-ac-tone="green"]{--cg-ac-color:#99d895}
+:is(#character-glass,#modal-root #cg-attack-modifiers) .cg-ac-result[data-cg-ac-tone="unrecorded"]{--cg-ac-color:var(--cg-muted)}
+:is(#character-glass,#modal-root #cg-attack-modifiers) :is(.cg-ac-stars,.cg-ac-skulls,.cg-ac-daggers){display:inline-flex;align-items:center;gap:1px}
+:is(#character-glass,#modal-root #cg-attack-modifiers) :is(.cg-ac-star,.cg-ac-cross,.cg-ac-skull,.cg-ac-dagger){inline-size:12px;block-size:12px;flex:none}
+:is(#character-glass,#modal-root #cg-attack-modifiers) .cg-ac-daggers{color:var(--cg-accent)}
+:is(#character-glass,#modal-root #cg-attack-modifiers) :is(.cg-ac-skull,.cg-ac-dagger) path{fill:currentColor!important;stroke:none!important}
+:is(#character-glass,#modal-root #cg-attack-modifiers) .cg-ac-tooltip-head{flex-wrap:wrap}
+:is(#character-glass,#modal-root #cg-attack-modifiers) .cg-rear{display:inline-flex!important;align-items:center;justify-content:center;gap:5px;cursor:pointer;margin:0!important;color:var(--cg-ink);font-size:inherit!important}
+:is(#character-glass,#modal-root #cg-attack-modifiers) .cg-rear input{width:1em!important;height:1em!important;accent-color:var(--cg-accent);margin:0!important}
+html:root body[data-cg-mode="glass"] #modal-root .cg-modifier-button{
+ margin:0 0 3px!important;min-height:30px;padding:3px 8px!important;line-height:1.1!important;border:1px solid var(--cg-bronze)!important;
+ color:var(--cg-accent)!important;background:var(--cg-inset)!important;white-space:normal!important
+}
+html:root body[data-cg-mode="glass"] #modal-root .cg-modifier-button:is([aria-expanded=true],:hover,:focus-visible){
+ background:var(--cg-selected)!important;border-color:var(--cg-accent)!important
+}
+#modal-root #cg-attack-modifiers{padding:4px;max-width:100%;font-size:clamp(12px,1.45vw,15px)}
+#modal-root #cg-attack-modifiers[hidden]{display:none!important}
+#modal-root #cg-attack-modifiers label.cg-rear{flex-direction:row!important}
+html:root body[data-cg-mode="glass"] #modal-root #cg-attack-modifiers .cg-button{
+ border:1px solid var(--cg-bronze)!important;border-radius:0!important;min-width:0!important;font-size:inherit!important;
+ line-height:1.25!important;padding:4px!important;background:var(--cg-inset)!important;min-height:28px!important
+}
+html:root body[data-cg-mode="glass"] #modal-root #cg-attack-modifiers .cg-button:is([aria-pressed=true],:hover,:focus-visible){
+ background:var(--cg-selected)!important;color:var(--cg-accent)!important;border-color:var(--cg-accent)!important
+}
+#modal-root #cg-attack-modifiers .cg-ac-situations{justify-content:center}
+#modal-root #cg-attack-modifiers [data-cg-combat-option=""]{display:block;text-align:center!important}
+#modal-root #cg-attack-modifiers .cg-ac-preview-controls{grid-template-columns:repeat(2,minmax(0,1fr))}
+#modal-root #cg-attack-modifiers .cg-ac-preview-controls select{width:100%!important}
+#modal-root #cg-attack-modifiers .cg-ac-option{width:100%!important}
+#modal-root #cg-attack-modifiers .cg-ac-cross path{stroke:currentColor!important;fill:none!important}
+#modal-root #cg-attack-modifiers .cg-ac-situation-note{font-size:inherit}
+#modal-root #cg-attack-modifiers .cg-grapple-rules dd{text-align:left!important}
+#modal-root #cg-attack-modifiers .cg-grapple-armor-grid{width:100%;font-size:inherit}
+@media(max-width:520px){
+ html:root body[data-cg-mode="glass"] #modal-root .cg-modifier-button{flex:0 0 6em;min-width:0!important;font-size:13px!important;padding:3px!important}
+ html:root body[data-cg-mode="glass"] #modal-root .cg-attack-tabstrip .btn{font-size:12px!important;padding:2px!important}
+ :is(#character-glass,#modal-root #cg-attack-modifiers) .cg-ac-option{gap:3px;padding-inline:3px!important}
+ :is(#character-glass,#modal-root #cg-attack-modifiers) :is(.cg-ac-star,.cg-ac-cross,.cg-ac-skull,.cg-ac-dagger){inline-size:10px;block-size:10px}
+}
+@media(max-width:365px){
+ :is(#character-glass,#modal-root #cg-attack-modifiers) .cg-ac-choices{grid-template-columns:1fr}
+ html:root body[data-cg-mode="glass"] #modal-root .modal[data-cg-attack-pages]>.folio48-tools{--cg-attack-wrap:wrap}
+ html:root body[data-cg-mode="glass"] #modal-root .cg-modifier-button{order:3;flex-basis:100%}
+ #modal-root #cg-attack-modifiers .cg-ac-tooltip-head{justify-content:center}
+ #modal-root #cg-attack-modifiers .cg-ac-tooltip-head strong{flex-basis:100%}
+}
 #character-glass #cg-armor-reference{box-sizing:border-box;width:min(770px,calc(100vw - 16px));max-width:none;max-height:calc(100dvh - 16px);margin:auto;padding:12px;overflow:auto;background:var(--cg-panel)!important;color:var(--cg-ink);border:1px solid var(--cg-bronze)!important;border-radius:0;box-shadow:0 12px 40px #0008}
 #character-glass #cg-armor-reference::backdrop{background:#000a}
 #character-glass #cg-armor-reference>.cg-pane-head{display:grid;grid-template-columns:minmax(1.75rem,1fr) auto minmax(1.75rem,1fr);align-items:center;padding:0 0 7px}
@@ -38353,6 +38536,8 @@ html:root body[data-cg-mode="glass"] #modal-root .modal[data-cg-attack-pages] .a
 #character-glass :is(#cg-armor-reference,#cg-ac-tooltip) .cg-grapple-armor-grid th:first-child,
 #character-glass #cg-armor-reference .cg-armor-comparison-grid th:first-child{width:45%;text-align:left;padding-inline:6px}
 #character-glass #cg-armor-reference .cg-armor-comparison-grid th:nth-child(2){width:12%}
+#character-glass #cg-armor-reference .cg-armor-comparison-grid td:last-child{text-align:left;padding-inline:6px}
+#character-glass #cg-armor-reference .cg-odnd-armor-grid{width:min(50%,22rem);margin-inline:auto}
 #character-glass #cg-armor-reference .cg-odnd-armor-grid th:first-child{width:80%}
 #character-glass #cg-armor-reference .cg-piecemeal-armor-grid th:first-child{width:24%}
 #character-glass #cg-armor-reference .cg-cover-modifier-grid th:first-child{width:42%}
@@ -39711,11 +39896,14 @@ function createGlassAttributeEffects(root,app,model,temporary,renderStats){
  catalog.id="cg-attribute-catalog";
  catalog.className="cg-attribute-dialog";
  catalog.setAttribute("aria-labelledby","cg-attribute-catalog-title");
- catalog.innerHTML='<div class="cg-pane-head"><h2 id="cg-attribute-catalog-title"></h2><button type="button" class="cg-back-arrow" aria-label="Close" title="Close" autofocus>×</button></div>'+
+ catalog.innerHTML='<div class="cg-pane-head">'+
+  '<button type="button" class="cg-button" data-cg-attribute-step="-1" aria-label="Previous attribute" title="Previous attribute">←</button>'+
+  '<h2 id="cg-attribute-catalog-title" aria-live="polite"></h2>'+
+  '<button type="button" class="cg-button" data-cg-attribute-step="1" aria-label="Next attribute" title="Next attribute">→</button>'+
+  '<button type="button" class="cg-back-arrow" aria-label="Close" title="Close" autofocus>×</button></div>'+
   '<form class="cg-attribute-adjustment">'+
   '<div class="cg-attribute-adjustment-actions"><input id="cg-attribute-adjustment-input" aria-label="Temporary adjustment" type="number" step="1" required>'+
   '<button class="cg-button" type="submit">Apply</button><button class="cg-button" type="button" data-cg-attribute-reset>Reset</button></div>'+
-  '<p class="cg-muted">The tooltip shows the effects of the adjusted score.</p>'+
    '<p class="cg-attribute-adjustment-status" role="status"></p></form>'+
    '<nav class="cg-attribute-pager" aria-label="Attribute rule pages" hidden><button type="button" class="cg-button" data-page-step="-1">Previous</button>'+
    '<span role="status"></span><button type="button" class="cg-button" data-page-step="1">Next</button></nav><ul class="cg-effect-list"></ul>';
@@ -39863,16 +40051,20 @@ function createGlassAttributeEffects(root,app,model,temporary,renderStats){
  }
 
  function open(key){
-  if(!buttonFor(key)||catalog.open)return;
+  if(!buttonFor(key))return;
   dismissTooltip();
+  buttonFor(inspected)?.setAttribute("aria-expanded","false");
   inspected=key;
   page=0;
   pager.hidden=true;
-  renderCatalog();
   fillEditor();
+  renderCatalog();
   buttonFor(key).setAttribute("aria-expanded","true");
-  catalog.showModal();
-  fitRulePages();
+  if(!catalog.open){
+   catalog.showModal();
+   fitRulePages();
+  }
+  catalog.scrollTop=0;
  }
 
  function reset(){
@@ -39931,7 +40123,14 @@ function createGlassAttributeEffects(root,app,model,temporary,renderStats){
   if(!button||button.getAttribute("aria-disabled")==="true")return;
   showRulePage(page+Number(button.dataset.pageStep));
  });
- catalog.querySelector("button").addEventListener("click",()=>catalog.close());
+ for(const arrow of catalog.querySelectorAll("[data-cg-attribute-step]")){
+  arrow.addEventListener("click",()=>{
+   const index=ATTRIBUTES.findIndex(([key])=>key===inspected);
+   const next=(index+Number(arrow.dataset.cgAttributeStep)+ATTRIBUTES.length)%ATTRIBUTES.length;
+   open(ATTRIBUTES[next][0]);
+  });
+ }
+ catalog.querySelector(".cg-back-arrow").addEventListener("click",()=>catalog.close());
  catalog.addEventListener("keydown",event=>{if(event.key==="Escape")event.stopPropagation();});
  catalog.addEventListener("close",()=>{
   if(catalog.open)return;
@@ -40248,7 +40447,7 @@ function glassDominantHand(character) {
  return character?.personal23?.handedness==="Left-handed"?"leftHand":"rightHand";
 }
 
-function createGlassAttackScreen(app){
+function createGlassAttackScreen(app,showModifiers){
  const modalRoot=document.getElementById("modal-root");
  let page="Roll",observer;
  function layout(){
@@ -40260,6 +40459,7 @@ function createGlassAttackScreen(app){
   const previous=tools.querySelector(".cg-attack-tabstrip");
   if(previous&&form.hasAttribute("data-cg-attack-layout"))return;
   previous?.remove();
+  tools.querySelector(".cg-modifier-button")?.remove();
   form.setAttribute("data-cg-attack-layout","");
   const result=form.querySelector("#attack-result18");
   if(result)form.prepend(result);
@@ -40290,8 +40490,26 @@ function createGlassAttackScreen(app){
    if(node.querySelector("#attack-weapon42,#attack-mode28,#attack-armor18"))label="Target";
    add(label,node);
   }
+  const modifierButton=document.createElement("button");
+  modifierButton.type="button";
+  modifierButton.className="btn cg-modifier-button";
+  modifierButton.textContent="Combat Modifiers";
+  modifierButton.setAttribute("aria-controls","cg-attack-modifiers");
+  const modifiers=document.createElement("section");
+  modifiers.id="cg-attack-modifiers";
+  modifiers.className="cg-attack-modifiers";
+  modifiers.setAttribute("aria-label","Attack roll modifiers");
+  modifiers.setAttribute("data-no-fit315","");
+  form.append(modifiers);
+  modifierButton.addEventListener("click",()=>select("Modifiers"));
   function select(view){
    page=view;
+   modifiers.hidden=view!=="Modifiers";
+   modifierButton.setAttribute("aria-expanded",String(!modifiers.hidden));
+   if(!modifiers.hidden)showModifiers(modifiers,()=>{
+    select("Roll");
+    nav.firstElementChild?.focus({preventScroll:true});
+   });
    for(const [label,section] of nodes){
     for(const element of section)element.classList.toggle("cg-attack-page-off",label!==view);
    }
@@ -40308,8 +40526,8 @@ function createGlassAttackScreen(app){
    control.addEventListener("click",()=>select(label));
    nav.append(control);
   }
-  tools.querySelector(".modal-exit78").before(nav);
-  select(nodes.has(page)?page:"Roll");
+  tools.querySelector(".modal-exit78").before(nav,modifierButton);
+  select(nodes.has(page)||page==="Modifiers"?page:"Roll");
  }
  return choice=>{
   page="Roll";
@@ -40341,18 +40559,7 @@ function createGlassAttackScreen(app){
  };
 }
 
- // Greyhawk p. 14 lists each cell in short, medium, long range order.
-const glassGreyhawkMissiles=[
- ["Short Bow",15,[[-3,-5,-7],[-2,-3,-5],[0,-1,-2],[0,0,-1],[1,0,0],[2,1,0],[2,1,0],[2,1,0]]],
- ["Horse Bow",18,[[-3,-4,-7],[-2,-3,-5],[0,-1,-2],[0,0,-1],[1,0,0],[2,1,0],[2,1,0],[3,2,1]]],
- ["Light Crossbow",18,[[-3,-5,-7],[-2,-3,-5],[0,-1,-4],[0,0,-1],[2,1,0],[3,1,0],[3,1,0],[3,2,1]]],
- ["Longbow",21,[[-2,-3,-5],[0,-2,-4],[0,0,-1],[2,1,0],[3,2,1],[3,2,1],[3,2,1],[3,2,1]]],
- ["Composite Bow",24,[[-3,-4,-5],[0,-3,-4],[0,-1,-2],[2,0,-1],[3,1,0],[3,2,1],[3,2,1],[3,2,1]]],
- ["Heavy Crossbow",24,[[-1,-2,-3],[0,-1,-3],[1,0,-1],[2,0,0],[3,1,0],[4,2,1],[4,2,1],[4,3,2]]],
- ["Arquebus",18,[[0,-1,-3],[1,0,-1],[2,0,0],[2,1,0],[3,2,0],[3,2,0],[3,2,0],[3,2,0]]]
-];
-const glassAcPages=[["melee","Melee"],["prone","Dismounted & Prone"],["missile","Ranged"],["grapple","Grappling"]];
-const glassMissileRanges=["Short","Medium","Long"];
+const {glassGreyhawkMissiles,glassMissileRanges,glassAcPages,glassMeleeAdjustment}=window.SepiaMerged.matchups;
 const glassGreyhawkTitle="Dungeons & Dragons, Supplement I: Greyhawk";
 const glassProneCampaignSource=()=>CharacterGlassRuleCitation("Character Glass campaign rules","Combined weapon and prone AC modifiers");
 const glassGrappleSource=()=>CharacterGlassRuleCitation("The Strategic Review, vol. 1, no. 2 (Summer 1975)","p. 3");
@@ -40521,13 +40728,6 @@ function glassArmorCombinations(edition){
   glassPiecemealArmorReference();
 }
 
-function glassMeleeAdjustment(table,row,column,prone){
- const index=table.columns.findIndex(entry=>entry.ac===column);
- const weaponModifier=row.values[index];
- const proneModifier=prone&&row.starred?(table.prone[column]??0):0;
- return {weaponModifier,proneModifier,modifier:Number.isFinite(weaponModifier)?weaponModifier+proneModifier:weaponModifier};
-}
-
 function glassCoverReference(){
  return glassAcReferenceTable("Mass-combat missile damage",["Target protection","Damage adjustment"],[
   ["Arrow slit","−90%"],
@@ -40659,12 +40859,12 @@ function createGlassArmorReference(root,table,onClose) {
 function createGlassCombatProfile(root,app,model,render,centerFigureView) {
  const table=window.SepiaCombatData.greyhawk;
  const armorPreviews=new Map(table.columns.map(({ac})=>{
-  const shield=ac%2===0?{name:"Shield"}:null,shieldAdjustment=shield?-1:0;
   // Greyhawk indexes shield-only and no armor at 8 and 9. Campaign AC is 9 and 10.
   return [String(ac),{column:ac,name:ac===8?"Shield only":glassGreyhawkArmorNames[ac-2],standard:ac<8?ac:ac+1,
-   armor:{shield,shieldAdjustment,missileShieldAdjustment:shieldAdjustment,styleAdjustment:0,overridden:false}}];
+   armor:app.matchups.targetArmor(ac)}];
  }));
- const openAttack=createGlassAttackScreen(app);
+ const matchups=app.matchups;
+ const openAttack=createGlassAttackScreen(app,attackModifiers);
  const hands=["Right-handed","Left-handed","Ambidextrous"];
  const label=value=>escapeGlass(value??"—");
  const tip=document.createElement("div");
@@ -40677,7 +40877,7 @@ function createGlassCombatProfile(root,app,model,render,centerFigureView) {
  acTip.id="cg-ac-tooltip";
  acTip.className="cg-ac-tooltip";
  acTip.setAttribute("role","group");
- acTip.setAttribute("aria-label","AC against weapon");
+ acTip.setAttribute("aria-label","Combat Modifiers");
  acTip.hidden=true;
  const menu=document.createElement("div");
  menu.className="cg-combat-menu";
@@ -40695,9 +40895,13 @@ function createGlassCombatProfile(root,app,model,render,centerFigureView) {
  });
  tip.addEventListener("pointerleave",()=>markAttackColumn());
  let characterId="",acChoice="",acPage="melee",rangeBand=0,matrix,shown=null,pinned=false,closeTimer=0,skipFocus=false,menuKind="",returnFocus=null;
- let armorPreview=null,previewChoice="";
+ let armorPreview=null,previewChoice="",rearAttack=false,previewRear=false;
  const activeAc=()=>root.querySelector("[data-cg-combat-ac]");
- const openArmorReference=createGlassArmorReference(root,table,()=>focusWithoutTip(activeAc()));
+ let referenceOrigin=null;
+ const openArmorReference=createGlassArmorReference(root,table,()=>{
+  focusWithoutTip(referenceOrigin?.isConnected?referenceOrigin:activeAc());
+  referenceOrigin=null;
+ });
  const attackTarget=()=>root.querySelector("[data-cg-combat-attack]");
 
  function matchup(c,armor){
@@ -40707,51 +40911,15 @@ function createGlassCombatProfile(root,app,model,render,centerFigureView) {
   return column==null?null:column-Number(Boolean(armor.shield));
  }
 
- function acChoices(page,armor,column,band=rangeBand){
-  const index=table.columns.findIndex(entry=>entry.ac===column);
-  if(page==="missile"){
-   const shieldDelta=armor.missileShieldAdjustment;
-   const shieldDetail=shieldDelta?" · Extra −1 AC from "+armor.shield.name:"";
-   const choices=glassGreyhawkMissiles.map(([name,max,values])=>{
-    const weaponModifier=values[index]?.[band];
-    return {id:"missile:"+band+":"+name.toLowerCase().replaceAll(" ","-"),name,
-     modifier:weaponModifier==null?null:weaponModifier+shieldDelta,situation:glassMissileRanges[band].toLowerCase(),
-     detail:"Greyhawk weapon vs. armor · "+glassMissileRanges[band].toLowerCase()+" range · "+max+"″ maximum"+shieldDetail};
-   });
-   if(shieldDelta)choices.unshift({id:"missile:"+band+":shield",name:"Shield vs small missiles",modifier:shieldDelta,
-    detail:"Extra −1 AC from "+armor.shield.name+" before the Greyhawk weapon-vs-armor adjustment"});
-   return choices;
-  }
-  if(page==="grapple"){
-   const choices=[
-    {id:"grapple:front",name:"Front hold",modifier:0},
-    {id:"grapple:rear",name:"Rear hold",modifier:2,detail:"+2 to the attacker’s roll"}
-   ];
-   if(armor.shield){
-    const shieldLoss=armor.overridden?null:-armor.shieldAdjustment-armor.styleAdjustment;
-    const note=shieldLoss==null?"The shield’s contribution to the AC override is unrecorded":null;
-    choices.push(
-     {id:"grapple:unshielded",name:"Shield bypassed",modifier:shieldLoss,detail:note||"Loss of the shield’s AC benefit"},
-     {id:"grapple:rear-unshielded",name:"Rear hold · shield bypassed",modifier:shieldLoss==null?null:2+shieldLoss,
-      detail:note||"Rear attack and loss of the shield’s AC benefit"}
-    );
-   }
-   return choices;
-  }
-  const prone=page==="prone";
-  return table.rows.map(row=>{
-   const adjustment=glassMeleeAdjustment(table,row,column,prone);
-   const {weaponModifier,proneModifier}=adjustment;
-   const detail=proneModifier?"Melee "+(weaponModifier>0?"+":"")+weaponModifier+" · Prone +"+proneModifier:"";
-   return {id:prone?"prone:"+row.id:row.id,name:row.label,situation:prone?"prone":"",...adjustment,detail};
-  });
+ function rearOnly(armor,column,rear){
+  const {bonus,detail}=matchups.exposure(armor,column,rear);
+  return {id:"",name:"Rear attack",modifier:bonus,detail};
  }
-
  function selectedAcChoice(armor,column){
-  if(!acChoice)return null;
   const [kind,band]=acChoice.split(":");
   const page=glassAcPages.some(([id])=>id===kind)?kind:"melee";
-  return acChoices(page,armor,column,page==="missile"?Number(band):rangeBand).find(row=>row.id===acChoice)||null;
+  const choice=acChoice&&matchups.options(page,armor,column,page==="missile"?Number(band):rangeBand,rearAttack).find(row=>row.id===acChoice);
+  return choice||(rearAttack?rearOnly(armor,column,true):null);
  }
 
  function adjustedAC(standard,choice){
@@ -40790,33 +40958,39 @@ function createGlassCombatProfile(root,app,model,render,centerFigureView) {
   return "neutral";
  }
 
- function acOption(choice,text,standard,selected){
+ const cross='<svg class="cg-ac-cross" viewBox="0 0 16 16" focusable="false"><path d="M3 3L13 13M3 13L13 3" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/></svg>';
+ function acOption(choice,text,standard,selected,attack=false){
   const value=adjustedAC(standard,choice),key=choice?.id||"";
   const delta=value==null?null:Math.round(value-standard);
   const improvement=delta<0?-delta:0,large=improvement>5;
   const exact=delta>0?"+"+delta:String(delta);
-  const description=text+(value==null?", Armor Class unrecorded":", AC "+value+
-   (choice?", "+(delta===0?"unchanged from standard AC "+standard:exact+" from standard AC "+standard):""))+(choice?.detail?" · "+choice.detail:"");
-  const stars=improvement?'<span class="cg-ac-stars" aria-hidden="true">'+star(large?"red":"green").repeat(large?1:improvement)+'</span>':"";
+  const description=(attack?text+(delta==null?", unavailable":", "+exact+" to hit"):
+   text+(value==null?", Armor Class unrecorded":", AC "+value+
+    (choice?", "+(delta===0?"unchanged from standard AC "+standard:exact+" from standard AC "+standard):"")))+(choice?.detail?" · "+choice.detail:"");
+  const symbol=attack?cross:star(large?"red":"green");
+  const stars=improvement?'<span class="cg-ac-stars" aria-hidden="true">'+symbol.repeat(large&&!attack?1:improvement)+'</span>':"";
   const daggers=choice?.proneModifier>0?'<span class="cg-ac-daggers" aria-hidden="true">'+dagger.repeat(choice.proneModifier)+'</span>':"";
   return '<button class="cg-button cg-ac-option" type="button" data-cg-combat-option="'+label(key)+'" aria-pressed="'+(key===selected)+'" aria-label="'+label(description)+'" title="'+label(description)+'">'+
-   '<span>'+label(text)+'</span><span class="cg-ac-result" data-cg-ac-tone="'+acTone(delta)+'"><strong>'+label(value)+'</strong>'+stars+skulls(delta)+daggers+
-   (large?'<small class="cg-ac-exact-delta" aria-hidden="true">('+label(exact)+')</small>':"")+'</span></button>';
+   '<span>'+label(text)+'</span><span class="cg-ac-result" data-cg-ac-tone="'+acTone(attack&&delta!=null?-delta:delta)+'"><strong>'+label(attack&&delta!=null?exact:value)+'</strong>'+stars+skulls(delta)+daggers+
+   (large&&!attack?'<small class="cg-ac-exact-delta" aria-hidden="true">('+label(exact)+')</small>':"")+'</span></button>';
  }
 
  function header(){
   const c=model.character();
-  if(characterId!==c?.id){characterId=c?.id;acChoice="";acPage="melee";rangeBand=0;reset();}
+  if(characterId!==c?.id){characterId=c?.id;acChoice="";acPage="melee";rangeBand=0;rearAttack=false;reset();}
   hideTip();
-  const actual=app.rules.ac(c,app.state());
-  const armor=window.SepiaCombat.armor(model.model());
   matrix=app.attackMatrix(c);
   const thac0=matrix.base;
+  return '<button type="button" class="cg-thac0" data-cg-combat-attack aria-haspopup="dialog" aria-label="THAC0 '+label(thac0)+' · Open attacks">THAC0 <strong>'+label(thac0)+'</strong></button>'+acButton(c);
+ }
+ function acButton(c){
+  const actual=app.rules.ac(c,app.state());
+  const armor=window.SepiaCombat.armor(model.model());
   const column=matchup(c,armor);
   const row=selectedAcChoice(armor,column);
-  if(!row)acChoice="";
+  if(!row?.id)acChoice="";
   const projected=adjustedAC(actual,row);
-  const matchupName=row?row.name+(row.situation?" · "+row.situation:""):"";
+  const matchupName=row?[row.name,row.situation,rearAttack&&row.id&&!row.id.startsWith("grapple:")?"rear":""].filter(Boolean).join(" · "):"";
   const adjusted=projected??actual;
   const delta=projected==null?0:Math.round(projected-actual);
   const value='<strong>'+label(adjusted)+'</strong>';
@@ -40824,8 +40998,7 @@ function createGlassCombatProfile(root,app,model,render,centerFigureView) {
   const meaning=row
    ? "Armor Class "+(adjusted??"unrecorded")+" against "+matchupName+(projected==null?" (matchup unrecorded)":"")
    : "Armor Class "+(adjusted??"unrecorded");
-  return '<button type="button" class="cg-thac0" data-cg-combat-attack aria-haspopup="dialog" aria-label="THAC0 '+label(thac0)+' · Open attacks">THAC0 <strong>'+label(thac0)+'</strong></button>'+
-   '<button type="button" class="cg-ac cg-combat-ac" data-cg-combat-ac aria-controls="cg-ac-tooltip" aria-expanded="false" aria-label="'+escapeGlass(meaning)+' · Choose weapon matchup"><span>AC '+result+'</span>'+
+  return '<button type="button" class="cg-ac cg-combat-ac" data-cg-combat-ac aria-controls="cg-ac-tooltip" aria-expanded="false" aria-label="'+escapeGlass(meaning)+' · Choose weapon matchup"><span>AC '+result+'</span>'+
    (row?'<small>'+escapeGlass(matchupName)+(projected==null?' · unavailable':'')+'</small>':"")+'</button>';
  }
 
@@ -40848,6 +41021,7 @@ function createGlassCombatProfile(root,app,model,render,centerFigureView) {
    anchor?.setAttribute("aria-expanded","false");
    armorPreview=null;
    previewChoice="";
+   previewRear=false;
   }
   shown.hidden=true;
   shown=null;
@@ -40897,33 +41071,86 @@ function createGlassCombatProfile(root,app,model,render,centerFigureView) {
   return '<strong>Attack matrix</strong>'+rows+progression();
  }
 
- function acMatchups(){
+ function acMatchups(draft=null){
+  const attack=!!draft;
   const c=model.character();
-  const standard=armorPreview?.standard??app.rules.ac(c,app.state());
-  const armor=armorPreview?.armor??window.SepiaCombat.armor(model.model());
-  const column=armorPreview?.column??matchup(c,armor);
-  const selected=armorPreview?previewChoice:acChoice;
-  const current=armorPreview?"Preview AC · "+armorPreview.name:"Standard AC · "+armorName(c,armor);
-  const choices=acChoices(acPage,armor,column);
-  const previewPicker='<select data-cg-ac-preview aria-label="Preview armor type" title="Preview armor type"><option value="">Worn armor</option>'+
-   Array.from(armorPreviews,([key,entry])=>'<option value="'+key+'"'+(armorPreview===entry?" selected":"")+'>'+label(entry.name)+'</option>').join("")+'</select>';
-  const ranges=acPage==="missile"?'<div class="cg-ac-band"><label for="cg-ac-range">Range</label> '+
-   '<select id="cg-ac-range" data-cg-ac-range>'+glassMissileRanges.map((name,i)=>'<option value="'+i+'"'+(rangeBand===i?' selected':'')+'>'+name+'</option>').join("")+'</select></div>':"";
-  const prone=acPage==="prone"?'<p class="cg-ac-situation-note">Against plate or chain, weapons with one or more dagger symbols include the prone modifier in the AC shown. Each dagger adds 1 to AC.</p>':"";
-  const coverNote=acPage==="missile"?'<p class="cg-ac-situation-note">A smaller target counts as concealment. A body shield provides cover only, even with full coverage. See Cover &amp; Concealment in Show tables.</p>':"";
-  const missileShield=acPage==="missile"&&armor.missileShieldAdjustment!==0;
+  const page=attack?draft.page:acPage,band=attack?draft.band:rangeBand;
+  const rear=attack?draft.rear:armorPreview?previewRear:rearAttack;
+  const standard=attack?0:armorPreview?.standard??app.rules.ac(c,app.state());
+  const armor=attack?matchups.targetArmor(draft.column):armorPreview?.armor??window.SepiaCombat.armor(model.model());
+  const column=attack?draft.column:armorPreview?.column??matchup(c,armor);
+  const selected=attack?draft.key:armorPreview?previewChoice:acChoice;
+  const current=attack?"":(armorPreview?"Preview AC":rear?"Rear AC":"Standard AC")+" · "+(armorPreview?.name??armorName(c,armor));
+  const choices=matchups.options(page,armor,column,band,rear);
+  const standardButton=attack?'<button type="button" class="cg-button cg-ac-option" data-cg-combat-option="">Use automatic</button>':
+   acOption(rear?rearOnly(armor,column,true):null,current,standard,selected);
+  const pickerName=attack?"Target armor comparison":"Preview armor type";
+  const previewPicker='<select data-cg-ac-preview aria-label="'+pickerName+'" title="'+pickerName+'">'+(attack?"":'<option value="">Worn armor</option>')+
+   Array.from(armorPreviews,([key,entry])=>'<option value="'+key+'"'+((attack?entry.column===column:armorPreview===entry)?" selected":"")+'>'+label(entry.name)+'</option>').join("")+'</select>';
+  const rangeId=attack?"cg-attack-match-range":"cg-ac-range";
+  const ranges=page==="missile"?'<div class="cg-ac-band"><label for="'+rangeId+'">Range</label> '+
+   '<select id="'+rangeId+'" data-cg-ac-range>'+glassMissileRanges.map((name,i)=>'<option value="'+i+'"'+(band===i?' selected':'')+'>'+name+'</option>').join("")+'</select></div>':"";
+  const prone=page==="prone"?'<p class="cg-ac-situation-note">Against plate or chain, weapons with one or more dagger symbols include the prone modifier. Each dagger adds 1 to '+(attack?'the attack roll':'AC')+'.</p>':"";
+  const coverNote=page==="missile"?'<p class="cg-ac-situation-note">A smaller target counts as concealment. A body shield provides cover only, even with full coverage. See Cover &amp; Concealment in Show tables.</p>':"";
+  const missileShield=page==="missile"&&!rear&&armor.missileShieldAdjustment!==0;
   const shieldNote=coverNote+(missileShield?'<p class="cg-ac-situation-note">'+label(armor.shield.name)+' provides an extra −1 AC against small missiles it can cover.</p>':"");
-  const source=acPage==="grapple"?glassGrappleRules()+glassGrappleArmorReference():CharacterGlassRuleCitation(glassGreyhawkTitle,
-   acPage==="missile"?"p. 14":"pp. 13–14, correction p. 67")+
+  const source=page==="grapple"?glassGrappleRules()+glassGrappleArmorReference():CharacterGlassRuleCitation(glassGreyhawkTitle,
+   page==="missile"?"p. 14":"pp. 13–14, correction p. 67")+
    (missileShield?glassShieldSource()+CharacterGlassRuleCitation("Character Glass campaign rules","Equipped shields against small missiles"):"")+
-   (acPage==="prone"?glassProneCampaignSource():"");
-
-  return starDefs+'<div class="cg-ac-tooltip-head"><strong>AC against weapon</strong>'+
+   (page==="prone"?glassProneCampaignSource():"");
+  const rearNote=rear?'<p class="cg-ac-situation-note">Rear attacks gain +2 to hit.'+(armor.shield?' The shield is bypassed.':'')+'</p>':"";
+  const guidance=attack?'<p class="cg-ac-situation-note">Choose a matchup to adjust the attack roll. Target AC stays the same.</p>':"";
+  return (attack?"":starDefs)+'<div class="cg-ac-tooltip-head"><strong>Combat Modifiers</strong>'+
+   '<label class="cg-rear check"><input type="checkbox" data-cg-rear'+(rear?' checked':'')+'>Rear Attack?</label>'+
    '<button type="button" class="cg-button" data-cg-ac-tables aria-haspopup="dialog" aria-controls="cg-armor-reference">Show tables</button></div>'+
-   '<nav class="cg-ac-situations" aria-label="Armor Class matchups">'+glassAcPages.map(([key,name])=>
-    '<button type="button" class="cg-button" data-cg-ac-page="'+key+'" aria-pressed="'+(acPage===key)+'">'+label(name)+'</button>').join("")+'</nav>'+
-   '<div class="cg-ac-preview-controls"><div class="cg-ac-matchups">'+acOption(null,current,standard,selected)+'</div>'+previewPicker+'</div>'+ranges+prone+shieldNote+
-   '<div class="cg-ac-matchups cg-ac-choices">'+choices.map(choice=>acOption(choice,choice.name,standard,selected)).join("")+'</div>'+source;
+   '<nav class="cg-ac-situations" aria-label="'+(attack?'Attack roll':'Armor Class')+' matchups">'+glassAcPages.map(([key,name])=>
+    '<button type="button" class="cg-button" data-cg-ac-page="'+key+'" aria-pressed="'+(page===key)+'">'+label(name)+'</button>').join("")+'</nav>'+
+   '<div class="cg-ac-preview-controls"><div class="cg-ac-matchups">'+standardButton+'</div>'+previewPicker+'</div>'+ranges+guidance+rearNote+prone+shieldNote+
+   '<div class="cg-ac-matchups cg-ac-choices">'+choices.map(choice=>acOption(choice,choice.name,standard,selected,attack)).join("")+'</div>'+source+
+   (rear&&page!=="grapple"?CharacterGlassRuleCitation("Character Glass campaign rules","Rear attacks and shield coverage"):"");
+ }
+
+ function attackModifiers(panel,selectRoll){
+  const fields=app.attackFields(),c=app.current();
+  const ranged=document.getElementById("attack-mode28").value!=="melee";
+  const saved=matchups.selected(c,ranged,fields);
+  const band=glassMissileRanges.findIndex(name=>name.toLowerCase()===fields.range);
+  const draft={page:saved?.page??(ranged?"missile":fields.dismountedProne?"prone":"melee"),
+   column:saved?.column??matchups.column(fields)??9,band:ranged&&band>=0?band:saved?.band??0,
+   rear:!!saved?.rear,key:saved?.key??""};
+  function draw(focus){
+   panel.innerHTML=acMatchups(draft);
+   panel.querySelector(focus)?.focus({preventScroll:true});
+  }
+  panel.onchange=event=>{
+   const input=event.target;
+   if(input.matches("[data-cg-rear]"))draft.rear=input.checked;
+   else if(input.matches("[data-cg-ac-preview]"))draft.column=Number(input.value);
+   else if(input.matches("[data-cg-ac-range]"))draft.band=Number(input.value);
+   else return;
+   draw(input.matches("[data-cg-rear]")?"[data-cg-rear]":input.matches("[data-cg-ac-range]")?"[data-cg-ac-range]":"[data-cg-ac-preview]");
+  };
+  panel.onclick=event=>{
+   const button=event.target.closest("button");
+   if(!button)return;
+   if(button.hasAttribute("data-cg-ac-tables")){
+    referenceOrigin=button;
+    openArmorReference(matchups.exposure(matchups.targetArmor(draft.column),draft.column,draft.rear).column,draft.page,draft.band);
+    return;
+   }
+   if(button.hasAttribute("data-cg-ac-page")){
+    draft.page=button.dataset.cgAcPage;
+    draw('[data-cg-ac-page="'+draft.page+'"]');
+    return;
+   }
+   const key=button.dataset.cgCombatOption;
+   if(key===undefined)return;
+   if(key&&ranged&&draft.page==="missile")
+    document.getElementById("attack-range18").value=glassMissileRanges[draft.band].toLowerCase();
+   app.setMatchup(key?{...draft,key}:null);
+   selectRoll();
+  };
+  draw('[data-cg-ac-page="'+draft.page+'"]');
  }
 
  function refreshAcTip(selector){
@@ -41003,9 +41230,11 @@ function createGlassCombatProfile(root,app,model,render,centerFigureView) {
 
  root.addEventListener("click",event=>{
   if(event.target.closest("[data-cg-ac-tables]")){
-   const column=matchup(model.character(),window.SepiaCombat.view(model.model()).armor);
+   const armor=armorPreview?.armor??window.SepiaCombat.view(model.model()).armor;
+   const column=armorPreview?.column??matchup(model.character(),armor);
+   const view=matchups.exposure(armor,column,armorPreview?previewRear:rearAttack);
    hideTip();
-   openArmorReference(column,acPage,rangeBand);
+   openArmorReference(view.column,acPage,rangeBand);
    return;
   }
   const page=event.target.closest("[data-cg-ac-page]")?.dataset.cgAcPage;
@@ -41092,7 +41321,19 @@ function createGlassCombatProfile(root,app,model,render,centerFigureView) {
   }
  });
  acTip.addEventListener("change",event=>{
+  if(event.target.matches("[data-cg-rear]")){
+   if(armorPreview)previewRear=event.target.checked;
+   else{
+    rearAttack=event.target.checked;
+    if(acChoice.startsWith("grapple:"))acChoice="grapple:front";
+    activeAc().outerHTML=acButton(model.character());
+    activeAc().setAttribute("aria-expanded","true");
+   }
+   refreshAcTip("[data-cg-rear]");
+   return;
+  }
   if(event.target.matches("[data-cg-ac-preview]")){
+   if(!armorPreview)previewRear=rearAttack;
    armorPreview=armorPreviews.get(event.target.value)??null;
    previewChoice="";
    refreshAcTip("[data-cg-ac-preview]");
@@ -43851,9 +44092,15 @@ if(!bootstrapGlass()){
  body[data-cg-mode="glass"] #character-glass :is(#cg-attribute-tooltip,#cg-attribute-catalog) :is(li,strong,p,h2){
   text-align:start!important
  }
- body[data-cg-mode="glass"] #character-glass #cg-attribute-catalog>.cg-pane-head>h2{
-  grid-area:1 / 1 / 2 / 3!important;justify-self:start!important
+ body[data-cg-mode="glass"] #character-glass #cg-attribute-catalog>.cg-pane-head{
+  display:grid!important;grid-template-columns:minmax(2rem,1fr) auto minmax(0,10rem) auto minmax(2rem,1fr);gap:4px;align-items:center
  }
+ body[data-cg-mode="glass"] #character-glass #cg-attribute-catalog>.cg-pane-head>h2{
+  text-align:center!important;margin:0
+ }
+ #cg-attribute-catalog [data-cg-attribute-step]{inline-size:2rem;block-size:2rem;min-block-size:0!important;padding:0!important;font-size:1.2em!important}
+ #cg-attribute-catalog [data-cg-attribute-step="-1"]{grid-column:2}
+ #cg-attribute-catalog .cg-back-arrow{justify-self:end}
  body[data-cg-mode="glass"] #modal-root .hp-editor77 .hp-values77{
   display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));justify-items:center;gap:10px
  }
