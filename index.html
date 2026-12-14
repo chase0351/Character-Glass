@@ -28599,7 +28599,7 @@ window.SepiaMerged={current,state:()=>state,rules:R,matchups:CombatMatchups,atta
  attackMatrix:c=>AttackSheet28.current(c,state),weaponProficiency:WeaponClassification35.info,applyUnits315:transformUnits40,ui310:{commit:(trial,expected)=>{const now=R.copy(current());delete now.updated;R.assert(JSON.stringify(now)===expected,'The character changed while this edit was pending.');const before=R.copy(state),index=state.characters.findIndex(x=>x.id===trial.id);R.assert(index>=0,'Character no longer exists.');try{state.characters[index]=R.copy(trial);mergeSyncing=true;if(!persist())throw Error(storageError||'Not saved. Retry the same pending result.');}catch(e){state=before;throw e;}finally{mergeSyncing=false;}},worship:()=>Worship107.total(current()),raceName:()=>raceName(current()),alignment:()=>alignment(current()),books:()=>SpellbookEquipment15.list(current()),languages:()=>V40.languageRows(current()),xp:()=>ExperienceView29.rows(current(),state),journal:()=>JournalTools26.recent(current(),1000),date:()=>S28.dateLabel(current().sepia.calendar),xpHistory:()=>W32.xpRows(current()),renderPanel:(kind,id='')=>sheetPanelBody13(kind,id),floorTrash:(ids,selected)=>bulkEditor53({ids,selected})},catalog:()=>D.items,sections:mergedRecords,panel:(kind,id='')=>sheetPanel13(kind,id),persist:()=>{mergeSyncing=true;try{return persist();}finally{mergeSyncing=false;}},render:mergeRender,
  select(id){if(!state.characters.some(c=>c.id===id))throw Error('Character not found');state.active=id;sheetActive13=id;persist();mergeRender(false);},
  className:()=>className(current()),riderOptions:animal=>RiderLoad50.resolve(current(),animal,0),
- action(name){const b=document.createElement('button');b.dataset.act=name;document.body.append(b);b.click();b.remove();},
+ action(name,id){const b=document.createElement('button');b.dataset.act=name;if(id!=null)b.dataset.id=id;document.body.append(b);b.click();b.remove();},
  replaceState(raw){state=R.importState(raw);persist();mergeRender(false);},
  ensureCharacter(){if(!state.characters.length){const c=R.fresh();state.characters.push(c);state.active=c.id;}return current();}
 };
@@ -38277,7 +38277,8 @@ body[data-cg-mode="glass"] :is(#main,#merged-empty-vault){display:none!important
 #character-glass .cg-attribute .cg-attribute-glyph{display:block;width:clamp(16px,1.72vw,26px);height:auto;mix-blend-mode:screen}
 #character-glass .cg-attribute strong,#character-glass .cg-stat-row strong,#character-glass .cg-ac strong{font-weight:400;font-variant-numeric:lining-nums tabular-nums}
 #character-glass .cg-attribute :is(.cg-attribute-adjusted,.cg-attribute-base){text-align:right}
-#character-glass .cg-attribute .cg-attribute-adjusted{color:var(--cg-accent)}
+#character-glass [data-cg-change="lower"]{color:#f39190}
+#character-glass [data-cg-change="higher"]{color:#8dd2a0}
 #character-glass .cg-attribute-adjustment{display:grid;gap:4px;padding:0 0 .75em}
 #character-glass .cg-attribute-adjustment-actions{display:flex;flex-wrap:wrap;gap:.45em;align-items:center}
 #character-glass .cg-attribute-adjustment input{inline-size:5em;max-inline-size:100%;background:var(--cg-inset);color:var(--cg-ink);border:1px solid var(--cg-bronze);padding:.2em .4em}
@@ -38380,6 +38381,64 @@ body.register58[data-cg-mode="glass"]{zoom:1}
 #character-glass #cg-powers-tab .cg-power-row small{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-top:.15em;color:var(--cg-muted)}
 #character-glass #cg-powers-tab .cg-power-status{display:flex;justify-content:space-between;gap:.5em;flex-wrap:wrap;border-bottom:1px solid var(--cg-line);padding:.68em .15em}
 #character-glass #cg-powers-tab p{margin:.75em .15em;color:var(--cg-muted)}
+#character-glass #cg-powers-tab .cg-powers-wide{grid-column:1/-1}
+#character-glass #cg-powers-tab .cg-book{display:flex;flex-direction:column;gap:.48em;min-width:0;--tile:clamp(38px,3.35vw,56px)}
+#character-glass #cg-powers-tab .cg-book .cg-pane-head{gap:.45em}
+#character-glass #cg-powers-tab .cg-book .cg-actions{gap:.4em}
+#character-glass #cg-powers-tab .cg-book .cg-button{font-size:.96em;min-height:2em;padding:.22em .55em}
+#character-glass #cg-powers-tab .cg-book button:focus-visible{outline:2px solid var(--cg-focus);outline-offset:-2px}
+#character-glass #cg-powers-tab :where(.cg-book) :is(.cg-spell-key,.cg-spell-select,.cg-spell-fold,.cg-spell-slot){
+ display:flex;align-items:center;justify-content:center;min-width:0;min-height:0;margin:0;padding:0;border-radius:0;
+ border:1px solid var(--cg-line);background:var(--cg-inset);color:var(--cg-ink);font:inherit;line-height:1.2;white-space:normal
+}
+#character-glass #cg-powers-tab .cg-book :is(.cg-spell-key,.cg-spell-slot,.cg-spell-fold):is(:hover:enabled,:focus-visible,[aria-pressed=true],.cg-drop-target){
+ border-color:var(--cg-accent);color:var(--cg-focus);background:var(--cg-selected)
+}
+#character-glass #cg-powers-tab .cg-class-track{display:flex;align-items:center;gap:.35em;color:var(--cg-accent)}
+#character-glass #cg-powers-tab .cg-class-track strong{margin-inline-start:.3em;font-weight:400}
+#character-glass #cg-powers-tab .cg-class-track small{margin-left:auto;text-align:right}
+#character-glass #cg-powers-tab .cg-spell-tile{
+ flex:none;display:grid;place-items:center;width:var(--tile);height:var(--tile);border:1px solid var(--cg-bronze);color:var(--cg-accent);
+ background:radial-gradient(ellipse at center,var(--cg-selected),var(--cg-inset) 80%);box-shadow:inset 0 0 0 2px var(--cg-panel)
+}
+#character-glass #cg-powers-tab .cg-spell-tile:empty{border-color:var(--cg-line);background:var(--cg-inset)}
+#character-glass #cg-powers-tab .cg-spell-tile svg{width:88%;height:88%;pointer-events:none}
+#character-glass #cg-powers-tab .cg-spell-levels{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:2px}
+#character-glass #cg-powers-tab .cg-spell-levels .cg-spell-key{width:100%!important;max-width:none!important;justify-self:stretch}
+#character-glass #cg-powers-tab .cg-spell-key{min-height:max(32px,2.05em);color:var(--cg-accent);border-color:var(--cg-bronze)}
+#character-glass #cg-powers-tab .cg-spell-key:disabled{opacity:.6;cursor:default;color:var(--cg-muted);border-color:var(--cg-line)}
+#character-glass #cg-powers-tab .cg-spell-key[aria-pressed=true]{box-shadow:inset 0 -2px var(--cg-accent)}
+#character-glass #cg-powers-tab .cg-spell-fold{
+ width:100%;justify-content:flex-start;gap:.55em;padding:.4em .55em;color:var(--cg-accent);
+ background:linear-gradient(to bottom,var(--cg-selected),var(--cg-inset));border-color:var(--cg-bronze);text-align:left
+}
+#character-glass #cg-powers-tab .cg-spell-fold::before{content:"";border-block:.3em solid transparent;border-left:.46em solid currentColor}
+#character-glass #cg-powers-tab .cg-spell-fold[aria-expanded=true]::before{transform:rotate(90deg)}
+#character-glass #cg-powers-tab .cg-spell-fold small{margin-left:auto;font-variant-numeric:tabular-nums}
+#character-glass #cg-powers-tab .cg-spell-list{overflow:auto;max-height:max(15em,49dvh);scrollbar-color:var(--cg-bronze) var(--cg-inset)}
+#character-glass #cg-powers-tab .cg-spell-row{display:flex;align-items:center;gap:.3em;padding:.25em 0;border-bottom:1px solid var(--cg-line)}
+#character-glass #cg-powers-tab .cg-spell-row:is(:hover,:focus-within,.is-selected){background:var(--cg-selected);color:var(--cg-focus)}
+#character-glass #cg-powers-tab .cg-spell-row .cg-spell-select{flex:1;text-align:left;justify-content:start;gap:.55em;border:0;background:none;color:inherit;overflow-wrap:anywhere}
+#character-glass #cg-powers-tab .cg-spell-row .cg-spell-key{width:max(32px,2.1em);flex:none}
+#character-glass #cg-powers-tab .cg-spell-select small{display:block;font-size:.82em}
+#character-glass #cg-powers-tab .cg-book [draggable=true]{cursor:grab}
+#character-glass #cg-powers-tab .cg-book .cg-spell-select{width:auto}
+#character-glass #cg-powers-tab .cg-spell-row.is-selected .cg-spell-tile{border-color:var(--cg-focus)}
+#character-glass #cg-powers-tab .cg-spell-row .cg-spell-select:focus-visible{outline-color:var(--cg-focus)}
+#character-glass #cg-powers-tab .cg-slots{display:flex;flex-wrap:wrap;gap:.35em;padding:.5em .18em}
+#character-glass #cg-powers-tab .cg-slots .cg-spell-slot{width:var(--tile);height:var(--tile);position:relative}
+#character-glass #cg-powers-tab .cg-spell-slot:empty::before{content:"";width:.42em;height:.42em;border:1px solid var(--cg-bronze);transform:rotate(45deg)}
+#character-glass #cg-powers-tab .cg-spell-slot .cg-spell-tile{width:100%;height:100%}
+#character-glass #cg-powers-tab .is-spent .cg-spell-tile{filter:grayscale(1);opacity:.48}
+#character-glass #cg-powers-tab .cg-spell-slot.is-spent::after{content:"";position:absolute;width:105%;border-bottom:1px solid var(--cg-muted);transform:rotate(-45deg)}
+#character-glass #cg-powers-tab .cg-book .cg-spell-note{font-size:.92em;margin:.2em 0;color:var(--cg-muted)}
+#character-glass #cg-powers-tab .cg-book .cg-power-status{padding:.15em .12em .5em}
+#character-glass #cg-powers-tab .cg-book.cg-drop-target{border-color:var(--cg-accent)}
+@media(max-width:720px),(pointer:coarse){
+ #character-glass #cg-powers-tab .cg-book{--tile:42px}
+ #character-glass #cg-powers-tab .cg-book :is(.cg-spell-key,.cg-spell-fold,.cg-button){min-height:38px}
+ #character-glass #cg-powers-tab .cg-spell-row .cg-spell-key{width:38px}
+}
 @media(max-width:720px){
  #character-glass #cg-powers-tab{grid-template-columns:minmax(0,1fr)}
 }
@@ -38446,6 +38505,7 @@ body[data-icons313=off] #character-glass #cg-skills-tab .cg-background-art span{
  display:grid;grid-template-columns:auto auto auto;align-items:center;justify-content:center;
  gap:.4em .85em;border-block:1px solid var(--cg-line);padding:.4em 0;font-variant-numeric:tabular-nums
 }
+#character-glass #cg-skills-tab .cg-need-actions{display:flex;gap:.55em;white-space:nowrap}
 #character-glass #cg-skills-tab .cg-needs .cg-button{font:inherit;min-height:1.9em;padding:.16em .75em}
 #character-glass #cg-skills-tab .cg-need{display:grid;grid-template-columns:auto auto minmax(0,1fr) auto;align-items:center;gap:.45em}
 #character-glass #cg-skills-tab .cg-need+.cg-need{border-left:1px solid var(--cg-line);padding-left:1.35em;margin-left:.5em}
@@ -38457,13 +38517,20 @@ body[data-icons313=off] #character-glass #cg-skills-tab .cg-background-art span{
 #character-glass #cg-skills-tab .cg-need output{margin-left:.3em;color:var(--cg-accent);min-width:4.4em}
 #character-glass #cg-skills-tab .cg-need:last-child output{min-width:6.3em}
 #character-glass #cg-skills-tab .cg-needs img{width:1.3em;height:1.3em}
-@media(max-width:760px){
+@media(max-width:850px){
+ #character-glass #cg-skills-tab .cg-need-actions{grid-row:1/3;flex-direction:column;gap:.4em}
  #character-glass #cg-skills-tab .cg-needs{grid-template-columns:auto minmax(0,max-content);gap:.4em .55em}
  #character-glass #cg-skills-tab .cg-need{grid-column:2;gap:.36em}
  #character-glass #cg-skills-tab .cg-need+.cg-need{border:0;padding:0;margin:0}
  #character-glass #cg-skills-tab .cg-need output{min-width:6.3em}
  #character-glass #cg-skills-tab .cg-needs .cg-button{padding-inline:.4em}
  #character-glass #cg-skills-tab .cg-need input{width:3.4em!important}
+}
+@media(max-width:440px){
+ #character-glass #cg-skills-tab .cg-needs{grid-template-columns:minmax(0,max-content)}
+ #character-glass #cg-skills-tab .cg-need-actions{grid-row:auto;flex-direction:row;justify-content:center}
+ #character-glass #cg-skills-tab .cg-need-actions .cg-button{min-height:34px;flex:1}
+ #character-glass #cg-skills-tab .cg-need{grid-column:1}
 }
 #character-glass #cg-skills-tab .cg-skills-ledger{display:table;border-collapse:separate;border-spacing:0;width:100%;table-layout:fixed;line-height:1.18;font-size:1.16em;background:none;font-variant-numeric:tabular-nums}
 #character-glass #cg-skills-tab .cg-skills-ledger :is(th,td){
@@ -43174,22 +43241,40 @@ function bootstrapGlass(){
   if(typeof value==="string")return value;
   return value?.movement!==undefined?value.movement+"\u2033":"\u2014";
  }
+ function changeAttrs(value,usual){
+  if(!Number.isFinite(value)||!Number.isFinite(usual)||value===usual)return "";
+  return ' data-cg-change="'+(value<usual?"lower":"higher")+'"';
+ }
+ function vitalValue(value,usual,format=String){
+  const attrs=changeAttrs(value,usual),text=escapeGlass(format(value));
+  return attrs?'<span'+attrs+' title="Normally '+escapeGlass(format(usual))+'">'+text+'</span>':text;
+ }
  function renderFigureFooter(){
-  const character=model.character();
-  let current,maximum;
+  const character=model.character(),state=app.state(),level=LifeLevels.current(character);
+  let current,maximum,usualMove,usualMax;
   try{
-   current=app.rules.movement(character,app.state());
-   maximum=app.rules.movement(character,app.state(),{unencumbered:true});
+   current=app.rules.movement(character,state);
+   maximum=app.rules.movement(character,state,{unencumbered:true});
+   // Keep the current load in the baseline so ordinary encumbrance stays neutral.
+   const override=character.mechanics?.movementOverride!=null;
+   if(override||level.letter!=="A"){
+    const normal=override?{...character,mechanics:{...character.mechanics,movementOverride:null}}:character;
+    usualMove=app.rules.movement(normal,state,{beforeLife:true});
+    usualMax=app.rules.movement(normal,state,{unencumbered:true,beforeLife:true});
+   }
   }catch{}
-  const movement=formatMove(current)+" / "+formatMove(maximum);
-  const health=LifeLevels.health(character);
-  const hp=(health.hp??character?.hp?.current??"\u2014")+" / "+(health.max??character?.hp?.max??"\u2014");
+  const movement=vitalValue(current,usualMove,formatMove)+" / "+vitalValue(maximum,usualMax,formatMove);
+  const health=LifeLevels.health(character,level);
+  // Wounds alone do not count as a penalty. Show a bonus for HP above the recorded maximum.
+  const usualHP=Number.isFinite(character.hpMax)&&health.hp>character.hpMax?character.hpMax:character.hpCurrent;
+  const hp=vitalValue(health.hp??character.hp?.current??"\u2014",usualHP)+" / "+
+   vitalValue(health.max??character.hp?.max??"\u2014",character.hpMax);
   const stride='<svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" d="M2.8 8.2h3.8m-5 4.2h3.3m-2 4h3.5"/>'+
    '<path fill="currentColor" d="m10.9 3.2 4.5 1.8c-1.1 2.1-2 4.7-1.3 6.3.6 1.6 2.3 2.9 4 3.5 1.3.4 2.6.1 3.6 1 .8.7 1 1.5.6 2.1-.7 1.2-2.7 1.5-4.7 1.2l-2.4-.4c-1.9-.3-2.3-2.1-3.5-3-1-.8-2.8-.1-4.1-1-1.3-.8-1.5-2.4-.8-3.6 1.9-2.6 3-5 4.1-7.9Z"/>'+
    '<path fill="none" stroke="var(--cg-panel)" stroke-width="1.15" stroke-linecap="round" d="M8 12.4c1.3.9 3.2.2 4.5 1.3 1.2.9 1.4 2.6 3.2 3.1l2.8.5m1.7-1.6.1 1"/></svg>';
   const vital=(key,label,icon,value)=>'<button type="button" class="cg-figure-vital" data-cg-vital="'+key+
    '" data-cg-act="'+key+'" aria-haspopup="dialog" title="'+label+'"><span class="cg-figure-vital-icon" aria-hidden="true">'+icon+
-   '</span><span><span class="sr-only">'+label+' </span>'+escapeGlass(value)+'</span></button>';
+   '</span><span><span class="sr-only">'+label+' </span>'+value+'</span></button>';
   return '<div class="cg-figure-footer">'+vital("movement","Movement",stride,movement)+
    '<div class="cg-xp-slot"></div>'+vital("hp","Hit Points",iconGlass("option:heart"),hp)+'</div>';
  }
@@ -43503,7 +43588,7 @@ function bootstrapGlass(){
    const announced=label+", "+(changed?"temporary score "+effective+", ":"")+"recorded score "+(base??"unrecorded");
    return '<button type="button" class="cg-attribute" data-cg-act="attribute" data-cg-id="'+key+'" aria-label="'+escapeGlass(announced)+'" aria-haspopup="dialog" aria-controls="cg-attribute-catalog" aria-expanded="false">'+
     '<span class="cg-symbol">'+glassAttributeSymbol(key)+'</span><span>'+escapeGlass(label)+'</span>'+
-    '<strong class="cg-attribute-adjusted">'+(changed?escapeGlass(effective):'')+'</strong>'+
+    '<strong class="cg-attribute-adjusted"'+changeAttrs(effective,base)+'>'+(changed?escapeGlass(effective):'')+'</strong>'+
     '<strong class="cg-attribute-base">'+escapeGlass(base??"—")+'</strong></button>';
   }).join("");
   const rows=[];
@@ -44461,7 +44546,8 @@ function bootstrapGlass(){
      ${stat("essence","Divine Essence",c.essence??c.sepia?.essence??v.essence,"essence")}
     </div>
    </div><div class="cg-needs">
-    ${button("eat","Eat",'title="Reset days without food"',"cg-button")}
+    <div class="cg-need-actions">${button("starve","Starve 1 Day",'title="Add one day without food and water"',"cg-button")}
+     ${button("eat","Eat",'title="Reset days without food"',"cg-button")}</div>
     ${needField("hunger",v)}${needField("thirst",v)}
    </div><output id="cg-survival" for="cg-hunger-days cg-thirst-days"></output>`;
   }
@@ -44989,6 +45075,22 @@ function bootstrapGlass(){
       lastCheck={id:sense,race:c.race,chance:Number(chance),die:Number(die),high,message:label+" · d"+die+" rolled "+result+" · "+outcome};
       refresh();host.querySelector(".cg-check-result")?.scrollIntoView({block:"nearest"});break;
      }
+     case "starve":{
+      const food=host.querySelector("#cg-hunger-days"),water=host.querySelector("#cg-thirst-days");
+      for(const input of [food,water]){
+       if(!input.validity.valid||!Number.isSafeInteger(input.valueAsNumber+1)){
+        input.focus();
+        throw Error("Enter both day counts as whole numbers before advancing a day.");
+       }
+      }
+      commit(v=>{
+       v.hungerDays=food.valueAsNumber+1;
+       v.thirstDays=water.valueAsNumber+1;
+       delete v.hunger;
+       delete v.thirst;
+      });
+      break;
+     }
      case "eat":saveDays(host.querySelector("#cg-hunger-days"),0,"Meal recorded.");break;
      case "chance":setChance(sense,label,btn.dataset.rule);break;
      case "setup":app.action("sr-setup");break;
@@ -45010,7 +45112,7 @@ function bootstrapGlass(){
   const entry=(kind,id,name,status="",note="")=>panel(kind,
    `<span>${esc(name)}${note?`<small>${esc(note)}</small>`:""}</span>${status?`<strong>${esc(status)}</strong>`:""}`,id,"cg-power-row");
   function section(title,buttons,rows){
-   return `<section class="cg-panel" aria-label="${title}"><div class="cg-pane-head"><h2>${title}</h2><div class="cg-actions">${buttons}</div></div>${rows}</section>`;
+   return `<section class="cg-panel cg-powers-wide" aria-label="${title}"><div class="cg-pane-head"><h2>${title}</h2><div class="cg-actions">${buttons}</div></div>${rows}</section>`;
   }
   function abilities(c,state,daily){
    const rows=(c.trackers26?.powers||[]).map(p=>entry("custom-power26",p.id,p.name,"",p.description));
@@ -45032,33 +45134,233 @@ function bootstrapGlass(){
    return section("Magic Powers",panel("custom-power-edit26","+ Add Power")+panel("powers","Manage"),
     rows.join("")||"<p>No powers recorded.</p>");
   }
+  const R=app.rules,folded=new Set(),positions=new Map();
+  let owner="",level=1,selected="",drag=null;
+  // Reuse each spell's sigil on the known list and every individual copy.
+  const sigils=[
+   [/cleric|heal|cure|raise dead|bless|restore/i,"M13 4h6v8h8v6h-8v10h-6V18H5v-6h8z M7 5l2 2m16-2-2 2M7 25l2-2m16 2-2-2"],
+   [/detect|read|see |sight|vision|find|locate|spy/i,"M2 16Q16-2 30 16Q16 34 2 16Z M21 16a5 5 0 1 1-10 0a5 5 0 1 1 10 0M16 5V2M6 8 4 5m22 3 2-3"],
+   [/protect|ward|shield|sanctuary|dispel|resist/i,"M16 2Q22 7 27 7Q28 23 16 30Q4 23 5 7Q10 7 16 2Z M16 7v17m-6-11h12"],
+   [/sleep|dream|dark|invisib/i,"M18 4A12 12 0 1 0 28 20A12 12 0 0 1 18 4Z M24 5v10m-5-5h10M7 3v5M4.5 5.5h5"],
+   [/fire|flame|burn|heat/i,"M15 29C1 26 6 15 10 10Q10 15 14 16Q19 10 15 2Q25 9 25 18L28 14Q30 26 19 29Q23 23 17 18Q12 24 15 29Z"],
+   [/lightning|haste|speed|shock/i,"M19 2 5 19h10l-3 11 15-18H17z M4 10l5-6M24 26l4-6"],
+   [/light|sun|radiance/i,"M22 16a6 6 0 1 1-12 0a6 6 0 1 1 12 0 M16 2v5m0 18v5M2 16h5m18 0h5M6 6l4 4m12 12 4 4m0-20-4 4M6 26l4-4"],
+   [/missile|arrow|bolt/i,"M4 28 24 8M14 9l14-5-5 14-2-7z M3 20l8-8M9 29l10-10M4 8V2M1 5h6"],
+   [/charm|emotion|friend/i,"M16 28 5 16C-2 6 11 1 16 10C21 1 34 6 27 16Z M12 5l4-3 4 3"],
+   [/fly|levitate|wind|feather|air/i,"M4 28Q11 8 28 4Q26 22 15 24H8M8 24 24 8M15 17l-1-6m1 6 7 1"],
+   [/hold|lock|open|knock/i,"M7 14h18v14H7z M10 14V9a6 6 0 0 1 12 0v5M16 20v4m-1-4h2"],
+   [/ice|cold|frost|water|snow/i,"M16 2v28M4 9l24 14M4 23 28 9M12 5l4 4 4-4M12 27l4-4 4 4M5 14l5-2-1-5m14 18-1-5 5-2M5 18l5 2-1 5M23 7l-1 5 5 2"],
+   [/dead|death|kill|harm|curse|wound|poison/i,"M11 27v-5a10 10 0 1 1 10 0v5z M9 14l5 2-2 2z M23 14l-5 2 2 2z M15 24v3m3-3v3"],
+   [/magic-user|illusion|phantasm|image/i,"M16 2l3 10 10 4-10 3-3 11-3-11-10-3 10-4z M6 3v6M3 6h6M25 23v6m-3-3h6"]
+  ];
+  function tile(name){
+   const path=sigils.find(([match])=>match.test(name))?.[1];
+   const initials=String(name).match(/\b[A-Za-z]/g)?.slice(0,2).join("")||"✦";
+   const glyph=path?`<path d="${path}"/>`:`<circle cx="16" cy="16" r="13"/><text x="16" y="21" text-anchor="middle" stroke="none" fill="currentColor" font-size="14">${esc(initials.toUpperCase())}</text>`;
+   return `<span class="cg-spell-tile" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.6">${glyph}</svg></span>`;
+  }
+  function group(key,title,note,body){
+   const open=!folded.has(key);
+   return `<div><button type="button" class="cg-spell-fold" data-fold="${key}" aria-expanded="${open}" aria-controls="cg-spell-${key}">${title}<small>${note}</small></button><div id="cg-spell-${key}"${open?"":" hidden"}>${body}</div></div>`;
+  }
+  function spellWindow(title,kind,buttons,body){
+   return `<section class="cg-panel cg-book" aria-label="${title}" data-book="${kind}"><div class="cg-pane-head"><h2>${title}</h2><div class="cg-actions">${buttons}</div></div>${body}</section>`;
+  }
+  function knownRow(k,c,state,summary,full){
+   const daily=summary.kind==="daily",id=esc(k.id),name=esc(k.name),active=k.id===selected;
+   const source=R.spellEntry(k.sourceId||k.name);
+   const eligible=source&&R.canKnow(c,state,source)&&R.spellLevel(c,source)===k.level;
+   const reason=!eligible?"Unavailable":summary.blocked||(daily?(k.spent?"Expended":""):
+    full?"No open slot":c.magic.prepared.some(p=>p.spent)&&!c.x.ritualReady?"Recovery required":"");
+   const action=daily?"Use daily ability":"Memorize";
+   const copies=c.magic.prepared.filter(p=>p.spellId===k.id||p.name===k.name);
+   const status=!eligible?"Unavailable":daily?(k.spent?"Expended":"Daily"):
+    copies.length?`${copies.filter(p=>!p.spent).length} ready · ${copies.length} memorized`:"";
+   return `<div class="cg-spell-row${active?" is-selected":""}${daily&&k.spent?" is-spent":""}">
+    <button type="button" class="cg-spell-select" data-known="${id}" draggable="${!daily&&!reason}" aria-pressed="${active}" title="Select ${name} · Select again for actions">${tile(k.name)}<span>${name}${status?`<small>${status}</small>`:""}</span></button>
+    <button type="button" class="cg-spell-key" data-spell-action71="info" data-key71="${esc(R.SPELL_DETAILS71.key(k))}" data-record-id71="${id}" aria-label="Inspect ${name}" title="Inspect ${name}" aria-haspopup="dialog">?</button>
+    <button type="button" class="cg-spell-key" data-memorize="${id}" aria-label="${action} ${name}" title="${esc(reason||action+" "+k.name)}"${reason?" disabled":""}>${daily?"Use":"➜"}</button>
+   </div>`;
+  }
+  function slots(row,prepared){
+   const records=prepared.filter(p=>p.level===row.level),cells=[];
+   // Keep drop positions in the view. Character saves retain their original list of copies.
+   const limit=Math.max(records.length,Math.min(row.slots,160));
+   for(const p of records){
+    const i=positions.get(p.id);
+    if(i<limit&&!cells[i])cells[i]=p;
+    else positions.delete(p.id);
+   }
+   let next=0;
+   for(const p of records){
+    if(positions.has(p.id))continue;
+    while(cells[next])next++;
+    cells[next]=p;
+    positions.set(p.id,next);
+   }
+   const icons=Array.from({length:limit},(_,i)=>{
+    const p=cells[i],slot=`Level ${row.level}, slot ${i+1}`;
+    if(!p)return `<button type="button" class="cg-spell-slot" data-empty="${row.level}" data-pos="${i}" aria-label="${slot}, empty" title="Choose a level ${row.level} spell"></button>`;
+    const label=esc(`${slot}, ${p.name} · ${p.spent?"Expended":"Memorized"}`);
+    return `<button type="button" class="cg-spell-slot${p.spent?" is-spent":""}" data-power-panel="prepared" data-key="${esc(p.id)}" data-slot-level="${row.level}" data-pos="${i}" draggable="${!p.spent}" aria-haspopup="dialog" aria-label="${label}" title="${label}">${tile(p.name)}</button>`;
+   }).join("");
+   const extra=row.slots>limit?`+ ${row.slots-limit} open slots`:records.length>row.slots?"Above capacity · Review preparations":"";
+   return group(String(row.level),"Level "+row.level,`${records.length} / ${row.slots} memorized`,`<div class="cg-slots">${icons}</div>`+(extra?`<small>${extra}</small>`:""));
+  }
   function spells(c,state,summary){
-   const R=app.rules,daily=summary.kind==="daily",known=R.knownSpells(c,state),prepared=c.magic.prepared||[];
-   let rows=`<div class="cg-power-status"><span>${known.length} known</span><span>${daily?summary.atWill+" at will":(summary.slots??"—")+" slots"}</span><span>${summary.ready} ready</span></div>`;
-   if(summary.blocked&&known.length)rows+="<p>"+esc(summary.blocked)+"</p>";
-   for(const spell of [...known].sort((a,b)=>a.level-b.level||a.name.localeCompare(b.name))){
-    const copies=prepared.filter(p=>p.name===spell.name);
-    const ready=daily?!spell.spent:copies.filter(p=>!p.spent).length;
-    const source=R.spellEntry(spell.sourceId||spell.name);
-    const eligible=source&&R.canKnow(c,state,source)&&R.spellLevel(c,source)===spell.level;
-    const status=!eligible?"Unavailable":ready?(summary.blocked?"Blocked":ready>1?ready+" ready":"Ready"):daily||copies.length?"Expended":"Known";
-    rows+=entry("spell",spell.id||spell.name,spell.name,"L"+spell.level+" · "+status);
+   const daily=summary.kind==="daily",known=R.knownSpells(c,state),prepared=c.magic.prepared||[];
+   const rows=summary.levels,casting=R.casterClass(c),levels=new Set([...known,...rows].map(k=>k.level));
+   if(owner!==c.id){
+    owner=c.id;selected="";folded.clear();positions.clear();drag=null;
+    level=1;
+    host.scrollTop=0;
    }
-   for(const p of prepared){
-    if(!known.some(k=>k.name===p.name))rows+=entry("prepared",p.id,p.name,p.spent?"Expended":"Prepared");
+   if(levels.size&&!levels.has(level)){
+    level=Math.min(...levels);
+    selected="";
    }
-   return section(daily?"Daily Spells":"Spells",panel("books","Spellbooks")+panel("spells","Manage"),rows);
+   if(selected&&!known.some(k=>k.id===selected&&k.level===level))selected="";
+   const current=known.filter(k=>k.level===level).sort((a,b)=>a.name.localeCompare(b.name));
+   const row=rows.find(r=>r.level===level),full=!row||row.recorded>=row.slots;
+   const restore=`<button type="button" class="cg-button" data-recover aria-haspopup="dialog">${daily?"Midnight":"Rest"}</button>`;
+   const blank='<span class="cg-spell-tile" aria-hidden="true"></span>';
+   const track=`<div class="cg-class-track">${casting?tile(casting):blank}${blank}${blank}<strong>${esc(casting||"No casting class")}</strong><small>${daily?summary.ready+" ready · "+summary.atWill+" at will":known.length+" known"}</small></div>`;
+   const tabs=Array.from({length:10},(_,i)=>`<button type="button" class="cg-spell-key" data-level="${i}" aria-label="Spell level ${i}" aria-pressed="${i===level}"${levels.has(i)?"":" disabled"}>${i}</button>`).join("");
+   const message=known.length?"No spells known at this level.":"No spells known.";
+   const list=current.map(k=>knownRow(k,c,state,summary,full)).join("")||`<p>${message}</p>`;
+   const left=spellWindow("Spells Known","known",panel("books","Spellbooks")+panel("spells","Manage")+(daily?restore:""),
+    track+`<div class="cg-spell-levels" role="group" aria-label="Spell level">${tabs}</div>`+
+    (summary.blocked&&known.length?`<p class="cg-spell-note">${esc(summary.blocked)}</p>`:"")+
+    group("known","Known",current.length,`<div class="cg-spell-list">${list}</div>`));
+   if(daily)return left;
+   const totals=`<div class="cg-power-status"><span>${summary.slots??"—"} slots</span><span>${prepared.length} memorized</span><span>${summary.ready} ready</span></div>`;
+   const groups=rows.map(r=>slots(r,prepared)).join("")||"<p>No spell slots available.</p>";
+   const note=prepared.length?"Select a slot to cast or remove a copy. Drag a copy back to Spells Known to remove it.":"Select a known spell, then choose an empty slot.";
+   return left+spellWindow("Spells Memorized","memorized",rows.length?restore:"",totals+groups+(rows.length?`<p class="cg-spell-note">${note}</p>`:""));
+  }
+  function refresh(c=model.character()){
+   if(!c){owner="";host.innerHTML=get("empty").innerHTML;return;}
+   const state=app.state(),summary=SheetTrackers26.spellSummary(c,state,R);
+   const scroll=host.querySelector(".cg-spell-list")?.scrollTop||0;
+   const same=owner===c.id,top=host.scrollTop;
+   const focused=host.contains(document.activeElement)?document.activeElement.dataset:null;
+   host.innerHTML=spells(c,state,summary)+abilities(c,state,summary.kind==="daily");
+   if(same){
+    host.querySelector(".cg-spell-list").scrollTop=scroll;
+    host.scrollTop=top;
+    if(focused){
+     for(const key of ["known","memorize","level","fold"]){
+      if(focused[key]===undefined)continue;
+      const button=host.querySelector(`[data-${key}="${CSS.escape(focused[key])}"]`);
+      const focus=button?.disabled?button.closest(".cg-spell-row")?.querySelector("[data-known]"):button;
+      focus?.focus({preventScroll:true});
+     }
+    }
+   }
+  }
+  function chooseLevel(n){
+   if(level!==n)selected="";
+   level=n;folded.delete("known");
+   refresh();
+   host.querySelector(".cg-spell-list").scrollTop=0;
+   host.querySelector(`[data-level="${level}"]`)?.focus({preventScroll:true});
+  }
+  function assign(id,index){
+   const c=model.character();
+   if(c.id!==owner)throw Error("Reopen the active character’s spells.");
+   const state=app.state(),trial=R.copy(c);
+   delete trial.updated;
+   const snapshot=JSON.stringify(trial),daily=c.race==="pixie";
+   LifeLevels.requireAction(trial);
+   R.spellCastingAllowed(trial,state);
+   if(daily)R.castSpell(trial,state,id,true);
+   else R.prepareSpell(trial,state,id);
+   trial.updated=new Date().toISOString();
+   app.ui310.commit(trial,snapshot);
+   selected=id;
+   if(!daily){
+    const copy=trial.magic.prepared.at(-1);
+    folded.delete(String(copy.level));
+    if(index!==undefined)positions.set(copy.id,index);
+   }
+   app.render(false);
+   refresh();
   }
   host.addEventListener("click",event=>{
-   const button=event.target.closest("[data-power-panel]");
+   const button=event.target.closest("button");
    if(!button)return;
-   try{app.panel(button.dataset.powerPanel,button.dataset.key);}catch(error){announce(error.message);}
+   const data=button.dataset;
+   try{
+    announce("");
+    if(data.powerPanel)return app.panel(data.powerPanel,data.key);
+    if(data.recover!==undefined)return app.action("x22-spell-rest");
+    if(data.level!==undefined)return chooseLevel(Number(data.level));
+    if(data.fold){
+     const closed=button.getAttribute("aria-expanded")==="true";
+     if(closed)folded.add(data.fold);else folded.delete(data.fold);
+     button.setAttribute("aria-expanded",String(!closed));
+     button.nextElementSibling.hidden=closed;
+    }
+    if(data.known){
+     if(selected===data.known)return app.panel("spell",data.known);
+     selected=data.known;
+     for(const el of host.querySelectorAll("[data-known]")){
+      el.closest(".cg-spell-row").classList.toggle("is-selected",el===button);
+      el.setAttribute("aria-pressed",String(el===button));
+     }
+    }
+    if(data.memorize)assign(data.memorize);
+    if(data.empty){
+     if(selected&&level===Number(data.empty))assign(selected,Number(data.pos));
+     else{
+      chooseLevel(Number(data.empty));
+      host.querySelector('[data-book="known"]').scrollIntoView({block:"nearest"});
+     }
+    }
+   }catch(error){announce(error.message);}
   });
-  return {refresh(c){
-   if(!c){host.innerHTML=get("empty").innerHTML;return;}
-   const state=app.state(),summary=SheetTrackers26.spellSummary(c,state,app.rules);
-   host.innerHTML=abilities(c,state,summary.kind==="daily")+spells(c,state,summary);
-  }};
+  host.addEventListener("dragstart",event=>{
+   const source=event.target.closest('button[draggable="true"]');
+   if(!source)return;
+   drag={known:source.dataset.known,copy:source.dataset.key,level:Number(source.dataset.slotLevel||level),index:Number(source.dataset.pos)};
+   event.dataTransfer.effectAllowed=drag.known?"copy":"move";
+   event.dataTransfer.setData("text/plain",source.getAttribute("title"));
+  });
+  function targetFor(event){
+   if(!drag)return null;
+   const slot=event.target.closest(`[data-empty="${drag.level}"]`);
+   if(slot||drag.known)return slot;
+   return event.target.closest(`[data-book="known"],[data-slot-level="${drag.level}"][draggable="true"]`);
+  }
+  function clearTarget(){
+   host.querySelector(".cg-drop-target")?.classList.remove("cg-drop-target");
+  }
+  host.addEventListener("dragover",event=>{
+   const target=targetFor(event);
+   clearTarget();
+   if(!target)return;
+   event.preventDefault();
+   event.dataTransfer.dropEffect=drag.known?"copy":"move";
+   target.classList.add("cg-drop-target");
+  });
+  host.addEventListener("dragleave",clearTarget);
+  host.addEventListener("dragend",()=>{drag=null;clearTarget();});
+  host.addEventListener("drop",event=>{
+   const target=targetFor(event),from=drag;
+   clearTarget();drag=null;
+   if(!target||owner!==model.character().id)return;
+   event.preventDefault();
+   try{
+    if(from.known)assign(from.known,Number(target.dataset.pos));
+    else if(target.dataset.book)app.action("x22-spell-unprepare",from.copy);
+    else{
+     positions.set(from.copy,Number(target.dataset.pos));
+     if(target.dataset.key)positions.set(target.dataset.key,from.index);
+     refresh();
+    }
+   }catch(error){announce(error.message);}
+  });
+  return {refresh};
  }
  const powersSheet=createPowersSheet();
 const skillsSheet=createSkillsSheet();
