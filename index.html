@@ -1596,7 +1596,6 @@ body.register58 .hp-stepper77{display:flex;align-items:center;gap:3px;min-width:
 body.register58 .hp-stepper77 input{width:7ch!important;min-width:0!important;max-width:100%!important;min-height:28px!important;padding:3px 4px!important;margin:0!important;text-align:center;font:var(--font58)/1.35 var(--ui)!important;appearance:textfield;-moz-appearance:textfield}
 body.register58 .hp-stepper77 input::-webkit-inner-spin-button,body.register58 .hp-stepper77 input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
 body.register58 .hp-stepper77 .hp-step-button77{flex:0 0 26px;width:26px!important;min-width:26px!important;min-height:28px!important;padding:1px!important;margin:0!important;font:700 17px/1.1 var(--ui)!important}
-body.register58 .hp-slash77{flex:none;align-self:flex-end;height:28px;display:flex;align-items:center;font:24px/1 var(--serif);padding:0 1px}
 body.register58 .hp-amount-row77{display:flex;align-items:flex-end;gap:8px;max-width:100%;margin:0 0 14px}
 body.register58 .hp-amount-row77>label{flex:0 1 auto!important;width:auto!important;min-width:0!important;margin:0!important}
 body.register58 .hp-amount-row77 input{width:8ch!important;min-width:0!important;min-height:28px!important;max-width:100%!important;padding:3px 5px!important;margin-top:4px!important;font:var(--font58)/1.35 var(--ui)!important}
@@ -11274,7 +11273,7 @@ const CharacterGlassBodyConditionRecords = (() => {
  };
  const groups = [
   {label:"Custom conditions",options:[
-   ["wound","Wound"],["disease","Disease"],["injury","Injury"],["bleeding","Bleeding","p. 105","\u201cthere is a chance that minor bleeding will stop on its own.\u201d Choose Minor, Major, or Severe Bleeding for the matching damage and treatment rules.",sources.adnd],["other","Other effect"]
+   ["wound","Wound"],["disease","Disease"],["injury","Injury"],["food","Food benefit"],["blessing","Blessing"],["buff","Buff"],["bleeding","Bleeding","p. 105","\u201cthere is a chance that minor bleeding will stop on its own.\u201d Choose Minor, Major, or Severe Bleeding for the matching damage and treatment rules.",sources.adnd],["other","Other effect"]
   ]},
   {label:"HackMaster (5th edition)",source:sources.hackmaster,options:[
    ["hm-fracture","Bone fracture","p. 42","Typically heals in 60 + 2d8 days less twice Constitution. Apply the injury's penalties until it heals. Expert First Aid must set the bone. Otherwise half of any listed ancillary penalty, rounded up, is permanent."],
@@ -16726,14 +16725,23 @@ const AttackSheet28=(()=>{
   let rr=String(i.rangedRange28||i.range||'').trim();if(key==='sling'&&c.race==='hobbit'&&!i.rangedRange28)rr='Long Bow range (campaign)';
   const size=String(i.weaponSize28||i.size||'').trim();return {key,use,size,rangedRange:rr,range:(use==='both'?'Melee; Thrown':use==='ranged'?'Ranged':'Melee')+(use!=='melee'?(rr?' · '+rr:' · range not recorded'):'')};
  }
- function mode(c,i){const q=c.combat||{},x=q.attackMode28;if((!q.attackModeWeapon28||q.attackModeWeapon28===i?.id)&&(x==='melee'||x==='ranged'))return x;const w=weapon(c,i);return w.use==='ranged'||(w.use==='both'&&c.combat?.range&&c.combat.range!=='none')?'ranged':'melee';}
+ function mode(c,i){const q=c.combat||{},x=q.attackMode28;if((!q.attackModeWeapon28||q.attackModeWeapon28===i?.id)&&(x==='melee'||x==='ranged'||x==='throw'))return x;const w=weapon(c,i);return w.use==='ranged'||(w.use==='both'&&c.combat?.range&&c.combat.range!=='none')?'ranged':'melee';}
  function target(c){const o=EncounterTools18.attackOptions(c);let d;try{d=EncounterTools18.defense(o);}catch{}return {armor:(d?.label||'Target not set')+(!d?.custom&&o.shield?' + shield':'')+(d?' · AC '+d.ac:''),range:({none:'Range not set',short:'Short',medium:'Medium',long:'Long',out:'Beyond long range'})[o.range]||'Range not set',distance:String(c.combat?.targetDistance28||'')};}
  function current(c,s){const w=Rules.equipped(c,'weapon'),base=Rules.thac0(c,s),m=AttackChoice42.mode(c),tg=target(c);if(!w)return {equipped:false,base,effective:base,mode:'base',mod:0,target:tg,cells:acs.map(ac=>({ac,needed:number(base)?Math.max(1,Number(base)-ac):null})),error:''};
-  try{const p=AttackChoice42.preview(c,s,m==='ranged',AttackChoice42.options(c));return {equipped:true,weapon:w,base:Number(base),effective:Number(base)-p.mod,mod:p.mod,mode:m,target:tg,preview:p,cells:acs.map(ac=>({ac,needed:Math.max(1,Math.ceil(Math.max(1,Number(base)-ac)-p.mod))})),error:''};}
+  try{const p=AttackChoice42.preview(c,s,m!=='melee',AttackChoice42.options(c));return {equipped:true,weapon:w,base:Number(base),effective:Number(base)-p.mod,mod:p.mod,mode:m,target:tg,preview:p,cells:acs.map(ac=>({ac,needed:Math.max(1,Math.ceil(Math.max(1,Number(base)-ac)-p.mod))})),error:''};}
   catch(e){return {equipped:true,weapon:w,base,effective:null,mode:m,target:tg,mod:null,cells:acs.map(ac=>({ac,needed:null})),error:e.message};}
  }
- function validate(c){const q=c.combat||{};if(!['auto','melee','ranged'].includes(q.attackMode28))q.attackMode28='auto';if(typeof q.targetDistance28!=='string')q.targetDistance28='';if(typeof q.attackModeWeapon28!=='string')q.attackModeWeapon28='';if(q.attackModeWeapon28.length>200)throw Error('Invalid displayed weapon identifier.');if(q.targetDistance28.length>200)throw Error('Target distance exceeds 200 characters.');for(const i of c.inventory||[]){for(const [k,max]of [['weaponSize28',120],['rangedRange28',300]])if(i[k]!=null&&(typeof i[k]!=='string'||i[k].length>max))throw Error('Invalid weapon display detail.');if(i.attackUse28&&!['auto','melee','ranged','both'].includes(i.attackUse28))throw Error('Invalid weapon use.');}return c;}
- return {acs,weapon,mode,target,current,validate};
+ function validate(c){const q=c.combat||{};if(!['auto','melee','ranged','throw'].includes(q.attackMode28))q.attackMode28='auto';if(typeof q.targetDistance28!=='string')q.targetDistance28='';if(typeof q.attackModeWeapon28!=='string')q.attackModeWeapon28='';if(q.attackModeWeapon28.length>200)throw Error('Invalid displayed weapon identifier.');if(q.targetDistance28.length>200)throw Error('Target distance exceeds 200 characters.');for(const i of c.inventory||[]){for(const [k,max]of [['weaponSize28',120],['rangedRange28',300]])if(i[k]!=null&&(typeof i[k]!=='string'||i[k].length>max))throw Error('Invalid weapon display detail.');if(i.attackUse28&&!['auto','melee','ranged','both'].includes(i.attackUse28))throw Error('Invalid weapon use.');}return c;}
+ function throwProfile(c,item){
+  if(!item)return null;
+  const profile=weapon(c,item);
+  const size=profile.size||CharacterGlassPacking.bulk(item,c).size||'';
+  const small=/^(?:S|small|tiny)(?:\b|$)/i.test(size);
+  const rock=profile.use!=='both'&&!thrown.has(profile.key)&&!['dart','darts'].includes(profile.key)&&
+   !item.thrown&&item.type!=='thrown'&&!/^throwing\b/.test(profile.key)&&!(item.rangedRange28&&profile.use==='melee');
+  return {small,rock};
+ }
+ return {acs,weapon,mode,target,current,validate,throwProfile};
 })();
 
 /* Sepia 2.9.19. Read-only experience totals, acquisition versus use, and linked
@@ -17499,7 +17507,7 @@ function die(sides){assert(Number.isInteger(sides)&&sides>=2&&sides<=10000,'Inva
 function dice(count,sides){assert(Number.isInteger(count)&&count>=1&&count<=200,'Use 1–200 dice.');return Array.from({length:count},()=>die(sides));}
 function parseNumbers(s,max=50){if(Array.isArray(s))return s.slice(0,max).map(x=>n(x));if(!String(s||'').trim())return [];const a=String(s).split(/[\s,;]+/).filter(Boolean).map(Number);assert(a.length<=max&&a.every(Number.isFinite),'Enter comma-separated numbers.');return a;}
 function pack(){return lockedPack({version:2,classes:copy(D.classes),races:copy(D.races),feats:copy(D.feats),rules:copy(D.rules),styles:[],settings:{cacheDelay:2,coinWeight:1,sundriesWeight:80,lifeFloor:1}});}
-function freshBase(){return {textImport:null,version:2,rulesRevision:RULES_REVISION,rulesReview:[],legacyProfiles:[],id:uid(),name:'',player:'',race:'human',culture:'',class:'fighter',mode:'',level:1,xp:0,allegiance:'Law',morality:'Neutral',sex:'',deity:'',socialStatus:'',languages:'',vision:'',background:'',backgroundFeature:'',backgroundEffect:'',notes:'',location:'',gameDate:'',status:'draft',registered:false,lifeDeathCount:0,lifeRevivalCount:0,retirementAwarded:false,legacy:'',racialMax:null,deathRegion:'',deathUntil:'',deathNotes:'',abilities:{str:null,int:null,wis:null,con:null,dex:null,cha:null},abilityMethod:'3d6',hpMax:null,hpCurrent:null,hpPending:0,hpTracks:{},xpTracks:{},coins:{gp:0,sp:0,cp:0,ep:0,pp:0},inventory:[],equipped:{weapon:'',armor:'',shield:''},mechanics:{template:'',prime:'',attack:'',save:'',saveLevel:null,manualSaves:'',thac0:null,unarmoredAC:10,acOverride:null,xpTable:'',xpBonus:null,hpDice:null,hpSides:6,hpBonus:null,slotOverride:'',missileExtra:0,movementOverride:null},relaxed:false,expert:{feats:[],pool:[],curriculum:'',tier:1,notes:'',delivery:[]},summoner:{crestName:'',attuned:false,capacity:null,activeCapacity:null,powerMax:null,power:null,souls:0,creatures:[],form:'',notes:'',craftLog:[]},psi:{enabled:false,attackMax:null,attack:null,defenseMax:null,defense:null,disciplines:[],notes:''},magic:{known:[],prepared:[],notes:'',turningEnabled:true},skills:D.skills.map(name=>({id:uid(),name,target:null,notes:''})),training:[],style:'',styleNotes:'',caches:[],retainers:[],combat:{greyhawkArmorColumn20:'auto',greyhawkProne20:false,greyhawkMounted20:false,greyhawkUnarmedRow20:'auto',targetArmor18:'custom',targetShield18:false,targetACAdjustment18:0,attackAdjustment18:0,attackReason18:'',round:1,segment:1,phase:0,foot:'light',attack:null,speed:null,reach:null,targetAC:9,damageDice:1,damageBonus:0,range:'none',metalTarget:false,burst:false,notes:''},session:{id:'',startLevel:1,leveled:false},log:[],created:new Date().toISOString(),updated:new Date().toISOString()};}
+function freshBase(){return {textImport:null,version:2,rulesRevision:RULES_REVISION,rulesReview:[],legacyProfiles:[],id:uid(),name:'',player:'',race:'human',culture:'',class:'fighter',mode:'',level:1,xp:0,reserveXP:0,allegiance:'Law',morality:'Neutral',sex:'',deity:'',socialStatus:'',languages:'',vision:'',background:'',backgroundFeature:'',backgroundEffect:'',notes:'',location:'',gameDate:'',status:'draft',registered:false,lifeDeathCount:0,lifeRevivalCount:0,retirementAwarded:false,legacy:'',racialMax:null,deathRegion:'',deathUntil:'',deathNotes:'',abilities:{str:null,int:null,wis:null,con:null,dex:null,cha:null},abilityMethod:'3d6',hpMax:null,hpCurrent:null,hpPending:0,hpTracks:{},xpTracks:{},coins:{gp:0,sp:0,cp:0,ep:0,pp:0},inventory:[],equipped:{weapon:'',armor:'',shield:''},mechanics:{template:'',prime:'',attack:'',save:'',saveLevel:null,manualSaves:'',thac0:null,unarmoredAC:10,acOverride:null,xpTable:'',xpBonus:null,hpDice:null,hpSides:6,hpBonus:null,slotOverride:'',missileExtra:0,movementOverride:null},relaxed:false,expert:{feats:[],pool:[],curriculum:'',tier:1,notes:'',delivery:[]},summoner:{crestName:'',attuned:false,capacity:null,activeCapacity:null,powerMax:null,power:null,souls:0,creatures:[],form:'',notes:'',craftLog:[]},psi:{enabled:false,attackMax:null,attack:null,defenseMax:null,defense:null,disciplines:[],notes:''},magic:{known:[],prepared:[],notes:'',turningEnabled:true},skills:D.skills.map(name=>({id:uid(),name,target:null,notes:''})),training:[],style:'',styleNotes:'',caches:[],retainers:[],combat:{greyhawkArmorColumn20:'auto',greyhawkProne20:false,greyhawkMounted20:false,greyhawkUnarmedRow20:'auto',targetArmor18:'custom',targetShield18:false,targetACAdjustment18:0,attackAdjustment18:0,attackReason18:'',round:1,segment:1,phase:0,foot:'light',attack:null,speed:null,reach:null,targetAC:9,damageDice:1,damageBonus:0,range:'none',metalTarget:false,burst:false,notes:''},session:{id:'',startLevel:1,leveled:false},log:[],created:new Date().toISOString(),updated:new Date().toISOString()};}
 function state(){const c=fresh();return {version:2,rulesRevision:RULES_REVISION,active:c.id,characters:[c],theme:'dark',layoutEdition:28,pack:pack(),players:[],migrationNotes:[]};}
 function profileBase(c,s){const original=s.pack.classes[c.race==='pixie'?'mage':c.class]||D.classes.fighter;let q=original;
  if(c.mechanics.template&&(c.race!=='pixie'||c.mechanics.template==='mage')&&s.pack.classes[c.mechanics.template])q={...q,...s.pack.classes[c.mechanics.template],name:original.name,attack:original.attack||s.pack.classes[c.mechanics.template].attack};
@@ -17616,13 +17624,83 @@ function damageRollBase(c,count=1,modifier=0){
 }
 function nextXP(c,s){const a=profile(c,s).xp||[];return a[c.level]??null;}
 function startSession(c,id){assert(String(id).trim(),'Enter a session identifier.');assert(id!==c.session.id,'That is already the current session.');c.session={id:String(id).trim().slice(0,100),startLevel:c.level,leveled:false};log(c,'Started session '+id+'.');}
-function awardBase(c,s,base,reason='DM award'){
- assert(c.session.id,'Start a named session before awarding XP.');assert(Number.isFinite(base)&&base>=0,'XP must be nonnegative.');const adjustment=bonus(c,s),amount=Math.floor(base*(1+n(adjustment)/100));
- let cap;if(c.session.leveled){cap=c.xp;}else{cap=nextXP(c,s);assert(cap!==null,'Enter the next cumulative XP threshold in DM mechanics before awarding capped XP.');assert(cap>c.xp,'Current XP already meets or exceeds the next threshold. Reconcile it with your DM.');}
- const retained=Math.min(amount,Math.max(0,cap-c.xp)),lost=amount-retained;c.xp+=retained;let leveled=false;
- if(!c.session.leveled&&c.xp>=cap){c.level++;c.session.leveled=true;c.hpPending++;leveled=true;}
- log(c,`${reason}: ${base} base XP; ${adjustment===null?'no PR bonus configured':adjustment+'% PR'} → ${amount}; kept ${retained}, lost ${lost}${leveled?'; advanced to level '+c.level+'; gained HP awaiting entry':''}.`);
- return {base,amount,retained,lost,leveled};
+function gainExperienceLevel(c,reason){
+ assert(!SEP.isMonster(c)&&c.level<(classCap(c)||100),'This character is at the level limit.');
+ c.level++;
+ if(c.session.id)c.session.leveled=true;
+ if(c.race==='pixie'){
+  c.hpMax=c.level;
+  c.hpCurrent=n(c.hpCurrent)+1;
+  c.hpPending=0;
+ }else c.hpPending++;
+ saveElfTrack(c);
+ const worship=Worship107.advance(c,die,reason);
+ if(worship)log(c,Worship107.logText(worship));
+ const lore=CharacterGlassLore.advance(c,die);
+ if(lore)log(c,'Lore +' + lore.gained + ' (' + CharacterGlassLore.gainExpression(lore.classId) + ', roll ' + lore.roll + ', level ' + lore.level + ').');
+}
+function creditExperience(c,s,amount,reason){
+ assert(Number.isSafeInteger(amount)&&amount>=0,'Enter whole, nonnegative XP.');
+ const capped=c.level>=(classCap(c)||100);
+ const available=!c.session.leveled||!c.session.id;
+ const threshold=nextXP(c,s);
+ if(!capped&&available&&threshold!==null){
+  assert(threshold>c.xp,'Current XP already reaches the next threshold. Use Level gain or correct the total.');
+ }
+ // Racial caps still allow post-cap progression, including Elf Magic.
+ const room=threshold===null?amount:Math.max(0,threshold-c.xp);
+ const retained=capped?amount:available?Math.min(amount,room):0;
+ const reserved=amount-retained;
+ assert(c.xp+retained<=1e12&&(c.reserveXP??0)+reserved<=1e12,'XP total exceeds the supported limit.');
+ c.xp+=retained;
+ c.reserveXP=(c.reserveXP??0)+reserved;
+ const leveled=!capped&&available&&threshold!==null&&c.xp>=threshold;
+ if(leveled)gainExperienceLevel(c,reason);
+ else saveElfTrack(c);
+ log(c,reason+' · '+retained+' XP credited'+(reserved?', '+reserved+' XP reserved':'')+(leveled?', advanced to level '+c.level:'')+'.');
+ return {amount,retained,reserved,lost:0,leveled};
+}
+function adjustExperience(c,s,action,amount,purpose){
+ ElfProgress23.sync(c);
+ assert(!SEP.isMonster(c),'Choose a classed character.');
+ if(action==='gain'){
+  const next=nextXP(c,s);
+  assert(next===null||next<=1e12,'XP threshold exceeds the supported limit.');
+  if(next!==null){
+   const excess=Math.max(0,c.xp-next);
+   assert((c.reserveXP??0)+excess<=1e12,'Reserve XP exceeds the supported limit.');
+   c.reserveXP=(c.reserveXP??0)+excess;
+   c.xp=next;
+  }
+  gainExperienceLevel(c,'Level gain');
+  log(c,'Level gain · level '+c.level+' at '+c.xp+' XP.');
+ }else if(action==='drain'){
+  assert(c.level>1,'This character is already at first level.');
+  c.level--;
+  const minimum=profile(c,s).xp?.[c.level-1];
+  if(Number.isFinite(minimum))c.xp=Math.min(c.xp,Math.max(0,minimum));
+  c.hpPending=Math.max(0,c.hpPending-1);
+  if(c.race==='pixie'){
+   c.hpMax=c.level;
+   c.hpCurrent=Math.min(c.hpMax,n(c.hpCurrent)-1);
+  }
+  saveElfTrack(c);
+  log(c,'Level drain · level '+c.level+' at '+c.xp+' XP.');
+ }else{
+  assert(Number.isSafeInteger(amount)&&amount>0,'Enter a positive whole number of XP.');
+  if(action==='add')return creditExperience(c,s,amount,'Added XP');
+  if(action==='subtract'){
+   assert(c.xp>=amount,'The amount exceeds current XP.');
+   c.xp-=amount;
+   saveElfTrack(c);
+   log(c,'Subtracted '+amount+' XP.');
+  }else{
+   assert(action==='spend'&&['Crafting','Teaching','Learning'].includes(purpose),'Choose a reserve activity.');
+   assert(c.reserveXP>=amount,'The amount exceeds reserve XP.');
+   c.reserveXP-=amount;
+   log(c,purpose+' · spent '+amount+' reserve XP.');
+  }
+ }
 }
 function addCache(c,s,name,gp,eligible=null){assert(name.trim(),'Name the cache.');assert(Number.isFinite(gp)&&gp>0,'Enter a positive cache value.');const entry={id:uid(),name:name.slice(0,200),gp,atLevel:c.level,eligibleLevel:eligible===null?c.level+n(s.pack.settings.cacheDelay,2):n(eligible),used:false,usedGP:0,voidGP:0};c.caches.push(entry);log(c,`Recorded cache ${name}: ${gp} gp; eligible at level ${entry.eligibleLevel}. No XP or purse change.`);return entry;}
 function redeemCache(c,s,id,gp){const cache=c.caches.find(x=>x.id===id);assert(cache&&!cache.used,'Cache absent or already used.');assert(c.level>=cache.eligibleLevel,'This cache is not eligible yet.');assert(gp>0&&gp<=cache.gp,'Use a positive amount no greater than the cache.');const result=award(c,s,gp,'Cache '+cache.name);cache.used=true;cache.usedGP=gp;cache.voidGP=cache.gp-gp;log(c,`Cache closed for XP. ${cache.voidGP} gp remains physical treasure but has no further XP value. Purse unchanged.`);return result;}
@@ -17659,7 +17737,7 @@ function safeParse(text){assert(typeof text==='string'&&text.length<=15000000,'B
 function mergeShape(base,input){if(!input||typeof input!=='object'||Array.isArray(input))return base;for(const k of Object.keys(base)){if(!(k in input))continue;const a=base[k],b=input[k];if(a&&typeof a==='object'&&!Array.isArray(a)){base[k]=mergeShape(a,b);}else if(Array.isArray(a)){if(Array.isArray(b))base[k]=copy(b).slice(0,1000);}else if(a===null){base[k]=nullable(b);}else if(typeof b===typeof a)base[k]=b;}return base;}
 function migrate(v){const c=fresh();c.id=typeof v.id==='string'?v.id:uid();for(const k of ['name','player','race','class','deity','location','gameDate','notes','background','languages','abilityMethod','created','updated'])if(typeof v[k]==='string')c[k]=v[k];c.allegiance=v.alignment==='Neutrality'?'Neutral':v.alignment||'Law';c.morality=['Good','Evil'].includes(v.ethos)?v.ethos:'Neutral';for(const [k] of ABILITIES)c.abilities[k]=nullable(v.abilities?.[k]);const raw=nullable(v.hp?.[v.class]);c.hpMax=raw===null?null:v.hpMode==='manual'?raw:Math.max(1,Math.min(6,Math.max(1,raw))+conMod(c.abilities.con))+(v.class==='fighter'?1:0);c.hpCurrent=nullable(v.currentHP?.[v.class])??c.hpMax;c.xp=n(v.xp?.[v.class]);c.coins={...c.coins,...v.coins};c.inventory=(v.inventory||[]).map(i=>({...copy(i),id:i.uid||uid(),catalogId:i.id||'',qty:n(i.qty,1),refund:n(i.cost),ac:i.category==='armor'?n(i.type):null}));c.equipped={...c.equipped,...v.equipped};c.mechanics.unarmoredAC=n(v.unarmoredAC,9);c.mechanics.acOverride=nullable(v.acOverride);c.mechanics.missileExtra=n(v.missileExtra);c.relaxed=!!v.relaxed;c.magic.known=(v.known||[]).map(name=>({id:uid(),name,level:1,notes:''}));if(v.prepared){const spell=c.magic.known.find(x=>x.name===v.prepared);if(spell)c.magic.prepared=[{id:uid(),spellId:spell.id,name:spell.name,level:1,spent:!!v.spellSpent}];}c.magic.notes=v.spellNotes||'';c.magic.turningEnabled=v.turningEnabled!==false;c.notes+=(c.notes?'\n\n':'')+'Imported from Lantern v1: review campaign alignment, AC and class profile. No Life Point was charged.';c.log=Array.isArray(v.log)?v.log.map(x=>({at:x.at||x.time||'',text:String(x.text||x.detail||x.label||'Imported entry')})):[];
  for(const k of ['fighter','mage','cleric']){const hp=nullable(v.hp?.[k]);c.hpTracks[k]={max:hp===null?null:v.hpMode==='manual'?hp:Math.max(1,hp+conMod(c.abilities.con))+(k==='fighter'?1:0),current:nullable(v.currentHP?.[k])};c.xpTracks[k]=n(v.xp?.[k]);}return c;}
-function normalizeCharacterBase(v){assert(v&&typeof v==='object','Invalid character.');const c=v.version===2?mergeShape(fresh(),v):migrate(v);if(v.version===2){if(v.combat?.attack&&typeof v.combat.attack==='object')c.combat.attack={total:clamp(v.combat.attack.total,1,10000),remaining:clamp(v.combat.attack.remaining,0,10000),startedRound:clamp(v.combat.attack.startedRound,1,100000),startedSegment:clamp(v.combat.attack.startedSegment,1,10)};if(v.hpTracks&&typeof v.hpTracks==='object')c.hpTracks=copy(v.hpTracks);if(v.xpTracks&&typeof v.xpTracks==='object')c.xpTracks=copy(v.xpTracks);}c.id=String(c.id).slice(0,100);for(const id of [c.class,c.race])assert(/^[a-zA-Z0-9_-]{1,80}$/.test(id)&&!['constructor','prototype','__proto__'].includes(id),'Invalid character class or race ID.');c.level=Math.round(clamp(c.level,1,100));c.xp=Math.floor(clamp(c.xp,0,1e12));for(const [k]of ABILITIES)c.abilities[k]=c.abilities[k]===null?null:clamp(c.abilities[k],1,30);for(const k of Object.keys(goldValue))c.coins[k]=Math.floor(clamp(c.coins[k],0,1e9));c.hpMax=c.hpMax===null?null:clamp(c.hpMax,0,1e6);c.hpCurrent=c.hpCurrent===null?null:clamp(c.hpCurrent,-1000,1e6);c.expert.feats=c.expert.feats.filter(x=>x&&typeof x.name==='string');c.expert.pool=c.expert.pool.filter(x=>typeof x==='string');c.summoner.creatures=c.summoner.creatures.filter(x=>x&&typeof x.name==='string').map(x=>({...x,id:String(x.id||uid()),hd:clamp(x.hd,0.01,9999),cost:nullable(x.cost)===null?null:clamp(x.cost,0,1e9),remaining:nullable(x.remaining),status:['active','form','stored'].includes(x.status)?x.status:'stored'}));c.inventory=c.inventory.filter(x=>x&&typeof x.name==='string').map(x=>SepiaIntelligentItems.apply({...x,id:String(x.id||uid()),qty:clamp(x.qty,1,x.unitVersion15===1?1e11:1e6),weight:nullable(x.weight)===null?null:clamp(x.weight,0,1e9),refund:clamp(x.refund,0,1e9)},x.intelligentItem)).map(item=>{CharacterGlassArtwork.apply(item,item.characterGlassArtwork);CharacterGlassItemPlacements.apply(item,item.characterGlassPlacements);if(item.characterGlassPackedDimensions!=null)item.characterGlassPackedDimensions=CharacterGlassHoldingBags.dimensions(item.characterGlassPackedDimensions);return CharacterGlassArmorCoverage.apply(CharacterGlassLore.applyItem(item,item.characterGlassKnowledge),item.characterGlassArmorCoverage);});const named=a=>a.filter(x=>x&&typeof x==='object'&&typeof x.name==='string');
+function normalizeCharacterBase(v){assert(v&&typeof v==='object','Invalid character.');const c=v.version===2?mergeShape(fresh(),v):migrate(v);if(v.version===2){if(v.combat?.attack&&typeof v.combat.attack==='object')c.combat.attack={total:clamp(v.combat.attack.total,1,10000),remaining:clamp(v.combat.attack.remaining,0,10000),startedRound:clamp(v.combat.attack.startedRound,1,100000),startedSegment:clamp(v.combat.attack.startedSegment,1,10)};if(v.hpTracks&&typeof v.hpTracks==='object')c.hpTracks=copy(v.hpTracks);if(v.xpTracks&&typeof v.xpTracks==='object')c.xpTracks=copy(v.xpTracks);}c.id=String(c.id).slice(0,100);for(const id of [c.class,c.race])assert(/^[a-zA-Z0-9_-]{1,80}$/.test(id)&&!['constructor','prototype','__proto__'].includes(id),'Invalid character class or race ID.');c.level=Math.round(clamp(c.level,1,100));c.xp=Math.floor(clamp(c.xp,0,1e12));c.reserveXP=Math.floor(clamp(c.reserveXP,0,1e12));for(const [k]of ABILITIES)c.abilities[k]=c.abilities[k]===null?null:clamp(c.abilities[k],1,30);for(const k of Object.keys(goldValue))c.coins[k]=Math.floor(clamp(c.coins[k],0,1e9));c.hpMax=c.hpMax===null?null:clamp(c.hpMax,0,1e6);c.hpCurrent=c.hpCurrent===null?null:clamp(c.hpCurrent,-1000,1e6);c.expert.feats=c.expert.feats.filter(x=>x&&typeof x.name==='string');c.expert.pool=c.expert.pool.filter(x=>typeof x==='string');c.summoner.creatures=c.summoner.creatures.filter(x=>x&&typeof x.name==='string').map(x=>({...x,id:String(x.id||uid()),hd:clamp(x.hd,0.01,9999),cost:nullable(x.cost)===null?null:clamp(x.cost,0,1e9),remaining:nullable(x.remaining),status:['active','form','stored'].includes(x.status)?x.status:'stored'}));c.inventory=c.inventory.filter(x=>x&&typeof x.name==='string').map(x=>SepiaIntelligentItems.apply({...x,id:String(x.id||uid()),qty:clamp(x.qty,1,x.unitVersion15===1?1e11:1e6),weight:nullable(x.weight)===null?null:clamp(x.weight,0,1e9),refund:clamp(x.refund,0,1e9)},x.intelligentItem)).map(item=>{CharacterGlassArtwork.apply(item,item.characterGlassArtwork);CharacterGlassItemPlacements.apply(item,item.characterGlassPlacements);if(item.characterGlassPackedDimensions!=null)item.characterGlassPackedDimensions=CharacterGlassHoldingBags.dimensions(item.characterGlassPackedDimensions);return CharacterGlassArmorCoverage.apply(CharacterGlassLore.applyItem(item,item.characterGlassKnowledge),item.characterGlassArmorCoverage);});const named=a=>a.filter(x=>x&&typeof x==='object'&&typeof x.name==='string');
  c.psi.disciplines=named(c.psi.disciplines).map(x=>({...x,id:String(x.id||uid()),cost:nullable(x.cost),pool:['attack','defense'].includes(x.pool)?x.pool:'attack',mastery:String(x.mastery||''),notes:String(x.notes||'')}));for(const x of c.psi.disciplines)assert(x.cost===null||x.cost>=0,'Negative imported psionic cost rejected.');
  c.magic.known=named(c.magic.known).map(x=>({...x,id:String(x.id||uid()),level:Math.round(clamp(x.level,1,9))}));c.magic.prepared=named(c.magic.prepared).map(x=>({...x,id:String(x.id||uid()),level:Math.round(clamp(x.level,1,9)),spent:x.spent===true}));
  c.skills=named(c.skills).map(x=>({...x,id:String(x.id||uid()),target:nullable(x.target)===null?null:clamp(x.target,-100000,100000),notes:String(x.notes||'')}));
@@ -17756,7 +17834,15 @@ function addHP(c,count,sides=6,flat=0){if(c.race==='pixie'){const old=n(c.hpMax)
 function classCap(c){const b=baseClass(c);if(c.race==='elf')return b==='mage'?8:4;if(c.race==='dwarf'&&b==='fighter')return 6;if(c.race==='hobbit'&&b==='fighter')return 4;return null;}
 function saveElfTrack(c){ElfProgress23.save(c);}
 function switchElf(c,mode){ElfProgress23.switchTrack(c,mode);log(c,'Elf adventure XP destination: '+mode+'. HP remains the shared average.');}
-function award(c,s,base,reason='DM award'){ElfProgress23.sync(c);const cap=classCap(c);if(cap&&c.level>=cap){assert(c.session.id,'Start a session first.');assert(Number.isFinite(base)&&base>=0,'XP must be nonnegative.');const amount=Math.floor(base*(1+n(bonus(c,s))/100));c.xp+=amount;saveElfTrack(c);log(c,reason+': '+amount+' XP retained beyond the racial level cap; no class level granted.');return {base,amount,retained:amount,lost:0,leveled:false};}const out=awardBase(c,s,base,reason);saveElfTrack(c);if(c.race==='pixie'&&out.leveled){c.hpMax=c.level;c.hpCurrent=n(c.hpCurrent)+1;c.hpPending=0;}if(out.leveled){const worship=Worship107.advance(c,die,reason);if(worship)log(c,Worship107.logText(worship));const lore=CharacterGlassLore.advance(c,die);if(lore)log(c,'Lore +' + lore.gained + ' (' + CharacterGlassLore.gainExpression(lore.classId) + ', roll ' + lore.roll + ', level ' + lore.level + ').');}return out;}
+function award(c,s,base,reason='DM award'){
+ ElfProgress23.sync(c);
+ assert(c.session.id,'Start a named session before awarding XP.');
+ assert(Number.isFinite(base)&&base>=0,'XP must be nonnegative.');
+ const adjustment=bonus(c,s);
+ const amount=Math.floor(base*(1+n(adjustment)/100));
+ const label=reason+' · '+base+' base XP'+(adjustment===null?'':' · '+adjustment+'% PR');
+ return {base,...creditExperience(c,s,amount,label)};
+}
 function elfMagicLevel(c,s){if(c.race!=='elf')return 0;const threshold=(s.pack.classes.mage.xp||[])[7];if(!Number.isFinite(threshold))return 0;const xp=c.mode==='mage'?c.xp:c.x.elf.mageXP;return Math.max(0,Math.floor((xp-threshold)/25000));}
 function spellEntry(id){return D.spellLibrary.find(e=>e.id===id||e.name.toLowerCase()===String(id).toLowerCase());}
 function casterClass(c){return c.race==='elf'?'Magic-User':baseClass(c)==='mage'?'Magic-User':c.class==='cleric'?'Cleric':'';}
@@ -17778,7 +17864,10 @@ function train(c,id,date){return practice(c,id,date,'training');}
 function dualPractice(c,date,mainHits,offHits,combatXP){const d=c.x.dual;assert(date&&!d.days.includes(date),'Enter a fresh campaign day for dual practice.');assert(combatXP,'Confirm combat XP was earned against genuine enemies.');assert(proficient(c,d.main)&&proficient(c,d.off),'Both individual proficiencies are required.');if(d.tier===1)assert(weaponKey(d.main)==='dagger'&&weaponKey(d.off)==='dagger','Tier 1 permits daggers only.');const a=weaponInfo(d.main),b=weaponInfo(d.off);assert(a&&b,'Weapon difficulties missing.');assert(Number.isInteger(mainHits)&&mainHits>=0&&Number.isInteger(offHits)&&offHits>=0,'Enter nonnegative successful strikes per hand.');const gainA=6*Math.floor(mainHits/2),gainB=6*Math.floor(offHits/2);assert(gainA+gainB>0,'Two successful strikes with a hand are needed for one qualifying attack for that weapon.');d.mainXP=Math.min(a.xp*3,d.mainXP+gainA);d.offXP=Math.min(b.xp*3,d.offXP+gainB);d.proficient=d.mainXP>=a.xp*3&&d.offXP>=b.xp*3;d.days.push(date);log(c,'Dual practice: '+gainA+' / '+gainB+' XP for the two weapons separately. Tier '+d.tier+' is DM-approved, not automatically advanced.');}
 function dualDamage(c,trained=false){if(trained)assert(c.x.dual.proficient&&proficient(c,c.x.dual.main)&&proficient(c,c.x.dual.off),'Both individual weapon proficiencies and the trained combination are required.');const sides=trained?4:6,roll=die(sides),total=trained?roll:Math.floor(roll/2);log(c,'Dual-wield base damage: d'+sides+' '+roll+(trained?'':' halved, round down')+' = '+total+'.');return {sides,roll,total};}
 function attackRoll(c,s,ranged=false){return EncounterTools18.attack(c,s,ranged,die);}
-function damageRoll(c,count=1,modifier=0){const weapon=equipped(c,'weapon'),bonus=styleBonus(c,weapon?.weaponType||weapon?.name||'').damage+(c.race==='elf'&&weapon?.magical?1:0);return damageRollBase(c,count,modifier+bonus);}
+function damageRoll(c,count=1,modifier=0){
+ const weapon=equipped(c,'weapon');
+ if(AttackChoice42.mode(c)==='throw'&&AttackSheet28.throwProfile(c,weapon)?.rock)return damageRollBase(c,1,modifier);
+ const bonus=styleBonus(c,weapon?.weaponType||weapon?.name||'').damage+(c.race==='elf'&&weapon?.magical?1:0);return damageRollBase(c,count,modifier+bonus);}
 function charismaInfo(c){const score=c.abilities.cha;assert(Number.isFinite(score)&&score>=3&&score<=18,'Enter Charisma 3–18; other values require a DM profile.');return score<=4?{max:1,base:-2}:score<=6?{max:2,base:-1}:score<=9?{max:3,base:0}:score<=12?{max:4,base:0}:score<=15?{max:5,base:1}:score<=17?{max:6,base:2}:{max:12,base:4};}
 function demand(race,cl){const a=[];if(race==='dwarf')a.push('Gold is especially important; enter the candidate’s actual demand, not an invented fixed premium.');if(race==='elf'||cl==='mage')a.push('Desires a magical item; transfer a real owned item, or record an explicit DM waiver.');if(cl==='cleric')a.push('Needs an assured place of worship.');if(!a.length)a.push('Agree individual needs during the interview; no published race-specific tariff has been supplied.');return a.join(' ');}
 function advertise(c,o){assert(o.location&&o.method&&Number.isFinite(o.cost)&&o.cost>=0&&Number.isInteger(o.days)&&o.days>=0,'Enter place, method, nonnegative advertising cost and whole elapsed days.');assert(Number.isInteger(o.count)&&o.count>=0&&o.count<=20,'Enter 0–20 DM-determined applicants.');assert(o.race==='all'?Object.keys(D.races).some(r=>allowedClass(r,o.class)):allowedClass(o.race,o.class),'Invalid target race/class.');const paid=COM.copper(o.cost);assert(coins(c)>=paid,'Not enough money for advertising.');const ad={id:uid(),...copy(o),waited:false,generated:false,spent:o.cost,date:c.gameDate};ad.paidCoins=COM.pay(c,paid,'Advertising: '+o.method);c.x.ads.push(ad);log(c,'Advertising: '+o.method+' in '+o.location+', '+o.cost+' gp spent; '+o.days+' day(s), '+o.count+' applicants per DM.');return ad;}
@@ -17814,7 +17903,7 @@ function warnings(c,s){if(SEP.isMonster(c))return [];const list=warningsBase(c,s
 
 function buyCustom(c,s,item,cost){EquipmentWeights19.apply(item);assert(item.name&&Number.isFinite(cost)&&cost>=0&&Number.isFinite(item.weight)&&item.weight>=0,'Name the item and enter nonnegative DM-approved cost and coin weight.');assert(ElfEquipment29.canAcquire(c,item,s),'This item is prohibited for this race/class.');const copper=COM.copper(cost);assert(coins(c)>=copper,'Not enough money.');const added={id:uid(),catalogId:'dm-priced',...copy(item),unitVersion15:1,rationUnitDays15:1,cost,refund:cost,qty:1,carried:true,creationPurchase:c.status==='draft',source:'DM-entered price and weight, not a reconstructed book entry.'};CharacterGlassPacking.nativeAddition(c,added);added.paidCoins=COM.pay(c,copper,'Purchase: '+item.name);c.inventory.push(added);const name=item.weaponType||item.name;if(c.status==='draft'&&item.category==='weapon'&&!proficient(c,name))c.x.proficiencies.push({name,origin:'Starting-wealth purchase'});log(c,'Bought DM-priced '+item.name+' for '+cost+' gp.');return added;}
 
-return {STARTING37:StartingMagic37,RETAINER36:RetainerInventory36,WEAPON35:WeaponClassification35,HENCHMEN33:HenchmanAllowance33,WORKSPACE32:Workspace32,EQUIPMENT31:EquipmentRecruitment31,DETAILS30:CharacterDetails30,COMPANY:CompanySheets29,EXPERIENCE:ExperienceView29,canAcquire:ElfEquipment29.canAcquire,COM,SEP,CARGO,classTitle,CLASS_TITLES:TITLES,inventoryLoad,sourceParagraph,knownLanguages,buyCustom,baseClass,fighting,alignmentText,alignmentOptions,weaponKey,weaponInfo,themes,styleResult,styleWeapons,styleBonus,proficient,untrainedPenalty,rollStyle,chooseStyle,elfAverage,classCap,saveElfTrack,switchElf,elfMagicLevel,spellEntry,casterClass,spellLevel,canKnow,learnSpell,learnChance,startingSpells,knownSpells,prepareSpell,spellCastingAllowed,castSpell,bookWeight,extraWeaponLimit,addTraining,practice,dualPractice,dualDamage,charismaInfo,demand,advertise,candidates,equipmentCost,hiringQuote,addCandidateGear,offer,loyaltyBand,obedience,hire,moraleResult,morale,D,RULES_REVISION,LOCKED_RULE_IDS,lockedRule,allowedClass,allowedClasses,enforceCampaign,damageRoll,ABILITIES,SAVE_NAMES,BASE_SAVE,MAGIC_SLOTS,copy,n,nullable,clamp,uid,assert,die,dice,parseNumbers,pack,fresh,state,profile,conMod,dexMod,bonus,thac0,saves,slots,equipped,armored,expertEnabled,learned,permitted,ac,coins,setCoins,encumbrance,movement,log,buy,discard,equip,rollHP,addHP,nextXP,startSession,award,addCache,redeemCache,splitXP,speed,beginAttack,tickSegment,missile,attackRoll,train,learnFeat,randomFeat,summon,summonTurn,dismiss,craft,psiUse,addAmazon,player,slot,register,retire,diePC,revive,addAvailable,warnings,safeParse,normalizeCharacter,normalizePack,importState,mergeEmbedded};
+return {STARTING37:StartingMagic37,RETAINER36:RetainerInventory36,WEAPON35:WeaponClassification35,HENCHMEN33:HenchmanAllowance33,WORKSPACE32:Workspace32,EQUIPMENT31:EquipmentRecruitment31,DETAILS30:CharacterDetails30,COMPANY:CompanySheets29,EXPERIENCE:ExperienceView29,canAcquire:ElfEquipment29.canAcquire,COM,SEP,CARGO,classTitle,CLASS_TITLES:TITLES,inventoryLoad,sourceParagraph,knownLanguages,buyCustom,baseClass,fighting,alignmentText,alignmentOptions,weaponKey,weaponInfo,themes,styleResult,styleWeapons,styleBonus,proficient,untrainedPenalty,rollStyle,chooseStyle,elfAverage,classCap,saveElfTrack,switchElf,elfMagicLevel,spellEntry,casterClass,spellLevel,canKnow,learnSpell,learnChance,startingSpells,knownSpells,prepareSpell,spellCastingAllowed,castSpell,bookWeight,extraWeaponLimit,addTraining,practice,dualPractice,dualDamage,charismaInfo,demand,advertise,candidates,equipmentCost,hiringQuote,addCandidateGear,offer,loyaltyBand,obedience,hire,moraleResult,morale,D,RULES_REVISION,LOCKED_RULE_IDS,lockedRule,allowedClass,allowedClasses,enforceCampaign,damageRoll,ABILITIES,SAVE_NAMES,BASE_SAVE,MAGIC_SLOTS,copy,n,nullable,clamp,uid,assert,die,dice,parseNumbers,pack,fresh,state,profile,conMod,dexMod,bonus,thac0,saves,slots,equipped,armored,expertEnabled,learned,permitted,ac,coins,setCoins,encumbrance,movement,log,buy,discard,equip,rollHP,addHP,nextXP,startSession,award,adjustExperience,addCache,redeemCache,splitXP,speed,beginAttack,tickSegment,missile,attackRoll,train,learnFeat,randomFeat,summon,summonTurn,dismiss,craft,psiUse,addAmazon,player,slot,register,retire,diePC,revive,addAvailable,warnings,safeParse,normalizeCharacter,normalizePack,importState,mergeEmbedded};
 })();
 if(typeof module!=='undefined'&&module.exports)module.exports=Rules;
 
@@ -17846,7 +17935,7 @@ const ReadableTransfer16=(()=>{
   noteHistory24:'Previous versions of journal note',personal23:'Personal details',bodyWeight:'Body weight',handedness:'Handedness',eyeColor:'Eye color',hairColor:'Hair color',skinColor:'Skin color',bonds:'Bonds',acquaintances:'Acquaintances',deletedAcquaintances:'Deleted acquaintances',relationship:'Relationship',progressSync23:'Experience synchronization',progressHistory23:'Earlier unequal experience values',ready:'Ready',manualStyleHistory23:'Manual Fighting Style history',styleId:'Style identifier',permission:'DM permission',dmPermission23:'DM permission provided',permissionNote23:'DM permission note',
   version:'Record version',id:'Record identifier',name:'Name',player:'Player',race:'Race',class:'Class',level:'Level',status:'Status',registered:'Registered',
   allegiance:'Allegiance',morality:'Moral alignment',abilities:'Ability scores',str:'Strength',int:'Intelligence',wis:'Wisdom',con:'Constitution',dex:'Dexterity',cha:'Charisma',
-  hpCurrent:'Current hit points',hpMax:'Maximum hit points',hpPending:'Pending hit point advancement',xp:'Experience points',hpTracks:'Class hit point tracks',xpTracks:'Class experience tracks',
+  hpCurrent:'Current hit points',hpMax:'Maximum hit points',hpPending:'Pending hit point advancement',xp:'Experience points',reserveXP:'Reserve XP',hpTracks:'Class hit point tracks',xpTracks:'Class experience tracks',
   coins:'Purse',cp:'Copper pieces',sp:'Silver pieces',ep:'Electrum pieces',gp:'Gold pieces',pp:'Platinum pieces',inventory:'Equipment',qty:'Quantity',weight:'Weight per item in coin-weight',
   cost:'Price per item in gold',refund:'Refund credit',catalogId:'Catalogue item',category:'Category',placeId:'Location reference',carried:'Carried',stowNote:'Position notes',
   equipped:'Equipped slots',weapon:'Weapon',armor:'Armor',shield:'Shield',weaponType:'Weapon type',speed:'Weapon speed factor',reach:'Weapon reach',magical:'Magical',
@@ -18100,8 +18189,8 @@ const GreyhawkMelee20=(()=>{
   if(r.id==='mounted-lance'&&!o.attackerMounted)return {...result,status:'unmounted',note:'Mtd. Lance requires a mounted attacker. Confirm mounted use below, or choose a different DM-approved comparison.'};
   if(col===null)return {...result,status:'no-armor-comparison',note:'Natural / entered AC: no physical armor comparison selected. Choose a column below only when applicable.'};
   const prone=o.dismountedProne&&r.starred&&Object.hasOwn(PRONE,col);
-  return {...result,applied:true,status:'applied',proneApplied:prone,modifier:prone?PRONE[col]:r.values[col-2],
-   note:prone?'Dismounted and prone: use the asterisked replacement modifier, not both modifiers.':o.dismountedProne?'The dismounted/prone replacement does not change this row and column.':''};
+  return {...result,applied:true,status:'applied',proneApplied:prone,modifier:r.values[col-2]+(prone?PRONE[col]:0),
+   note:prone?'Includes +'+PRONE[col]+' for a dismounted and prone target.':o.dismountedProne?'This matchup has no extra prone modifier.':''};
  }
  function save(c,o){validate(o);WeaponProfile39.syncRow(c,o);const w=Rules.equipped(c,'weapon');
   // Save the comparison on the weapon, not globally on every weapon the PC uses.
@@ -18201,7 +18290,7 @@ const EncounterTools18=(()=>{
   const item=Rules.D.items.find(i=>i.id===type&&i.category==='armor');
   assert(item&&numeric(item.ac??item.type),'No campaign Armor Class for this armor.');return Number(item.ac??item.type);
  }
- function attackOptions(c){const q=c.combat||{};return {armor:q.targetArmor18||'custom',shield:q.targetShield18===true,acAdjustment:n(q.targetACAdjustment18),ac:q.targetAC,range:q.range||'none',other:n(q.attackAdjustment18),reason:String(q.attackReason18||''),...GreyhawkMelee20.options(c)};}
+ function attackOptions(c){const q=c.combat||{};return {thrown:AttackSheet28.mode(c,Rules.equipped(c,'weapon'))==='throw',armor:q.targetArmor18||'custom',shield:q.targetShield18===true,acAdjustment:n(q.targetACAdjustment18),ac:q.targetAC,range:q.range||'none',other:n(q.attackAdjustment18),reason:String(q.attackReason18||''),...GreyhawkMelee20.options(c)};}
  function defense(o){
   assert(armorTypes.some(([k])=>k===o.armor),'Select a target armor type.');
   if(o.armor==='custom'){assert(numeric(o.ac),'Enter the target’s descending Armor Class.');return {base:Number(o.ac),shield:0,adjustment:0,ac:Number(o.ac),label:armorTypes[0][1],custom:true};}
@@ -18216,19 +18305,23 @@ const EncounterTools18=(()=>{
   if(ranged)assert(o.range!=='out','Target is beyond long range; no missile attack can be rolled.');
   assert(numeric(o.other)&&Math.abs(Number(o.other))<=100,'Enter an attack adjustment from −100 to 100.');
   assert(!Number(o.other)||String(o.reason).trim(),'Describe the additional attack adjustment.');
-  const w=Rules.equipped(c,'weapon'),name=WeaponClassification35.label(w),proficiency=w?Rules.untrainedPenalty(c,name):0;
+  const w=Rules.equipped(c,'weapon'),name=WeaponClassification35.label(w);
+  const thrown=ranged&&o.thrown?AttackSheet28.throwProfile(c,w):null;
+  const proficiency=w?Rules.untrainedPenalty(c,name)??(thrown?.rock?0:null):0;
   assert(proficiency!==null&&Number.isFinite(proficiency),WeaponClassification35.error(w));
-  const entries=[['Fighting Style',Rules.styleBonus(c,name).hit],['Weapon proficiency',proficiency],['Elf magical weapon',c.race==='elf'&&w?.magical?1:0],['Orc daylight',c.race==='orc'&&c.x.daylight?-1:0]];
-  if(ranged)entries.unshift(['Dexterity (missile)',Rules.dexMod(c.abilities.dex)],['Extra missile adjustment',n(c.mechanics.missileExtra)],['Range · '+o.range,bands[o.range]],['Hobbit sling',c.race==='hobbit'&&w?.catalogId==='sling'?3:0]);
+  const entries=[['Fighting Style',thrown?.rock?0:Rules.styleBonus(c,name).hit],['Weapon proficiency',proficiency],['Elf magical weapon',!thrown?.rock&&c.race==='elf'&&w?.magical?1:0],['Orc daylight',c.race==='orc'&&c.x.daylight?-1:0]];
+  if(ranged)entries.unshift(['Dexterity (missile)',Rules.dexMod(c.abilities.dex)],['Extra missile adjustment',n(c.mechanics.missileExtra)],['Range · '+o.range,bands[o.range]],['Hobbit sling',!thrown&&c.race==='hobbit'&&w?.catalogId==='sling'?3:0]);
+  if(thrown&&!thrown.small)entries.push(['Improvised throw · above Small',-1]);
+  if(thrown?.rock)entries.push(['Improvised throw · rock',-1]);
   const greyhawk=GreyhawkMelee20.resolve(c,ranged,o);
   if(greyhawk.applied)entries.push(['Weapon vs armor · '+greyhawk.rowLabel,greyhawk.modifier]);
   entries.push(['Additional adjustment'+(o.reason?' · '+o.reason:''),Number(o.other)]);
   const mod=entries.reduce((v,[,x])=>v+x,0),target=Math.max(1,Number(th)-def.ac),needed=Math.ceil(target-mod);
-  return {weapon:w?.name||'Unarmed',weaponId:w?.id||'',ranged,range:o.range,thac0:Number(th),defense:def,greyhawk,entries,mod,target,needed,minimum:Math.max(1,needed),possible:needed<=20,options:copy(o)};
+  return {weapon:w?.name||'Unarmed',weaponId:w?.id||'',ranged,thrown,range:o.range,thac0:Number(th),defense:def,greyhawk,entries,mod,target,needed,minimum:Math.max(1,needed),possible:needed<=20,options:copy(o)};
  }
  function saveAttack(c,options){options={...attackOptions(c),...options};GreyhawkMelee20.validate(options);const d=defense(options);assert(Object.hasOwn(bands,options.range)||options.range==='out','Invalid range.');assert(numeric(options.other)&&Math.abs(Number(options.other))<=100,'Invalid attack adjustment.');Object.assign(c.combat,{targetArmor18:options.armor,targetShield18:!!options.shield,targetACAdjustment18:Number(options.acAdjustment),targetAC:d.ac,range:options.range,attackAdjustment18:Number(options.other),attackReason18:String(options.reason||'').slice(0,2000)});GreyhawkMelee20.save(c,options);}
  function attack(c,s,ranged=false,die=Rules.die){const p=preview(c,s,ranged),roll=checkDie(die,20),meets=roll+p.mod>=p.target;
-  const text=p.weapon+': '+(ranged?'missile':'melee')+' d20 '+roll+' '+(p.mod>=0?'+':'')+p.mod+' = '+(roll+p.mod)+' vs '+p.target+' (THAC0 '+p.thac0+' − target AC '+p.defense.ac+'). '+(meets?'Meets target.':'Below target.')+' Natural 1/20 uses DM ruling.';
+  const text=p.weapon+': '+(p.thrown?.rock?'thrown as a rock':p.thrown?'thrown':ranged?'missile':'melee')+' d20 '+roll+' '+(p.mod>=0?'+':'')+p.mod+' = '+(roll+p.mod)+' vs '+p.target+' (THAC0 '+p.thac0+' − target AC '+p.defense.ac+'). '+(meets?'Meets target.':'Below target.')+' Natural 1/20 uses DM ruling.';
   const detail=p.greyhawk?.applied?' Weapon vs armor: '+p.greyhawk.rowLabel+' / '+p.greyhawk.columnLabel+' '+(p.greyhawk.modifier>=0?'+':'')+p.greyhawk.modifier+(p.greyhawk.proneApplied?' (dismounted and prone)':'')+'.':'';
   Rules.log(c,text+detail);return {roll,mod:p.mod,target:p.target,meets,text:text+detail,preview:p};
  }
@@ -19154,7 +19247,7 @@ const AttackChoice42=(()=>{
  const id=c=>Rules.equipped(c,'weapon')?.id||'@unarmed';
  function choices(c,s){return [{id:'@unarmed',name:'Unarmed',available:true,reason:''},...(c.inventory||[]).filter(i=>i.category==='weapon'&&Number(i.qty)>0).map(i=>({id:i.id,name:i.name,available:i.carried!==false&&Rules.permitted(c,i,s),reason:EquipmentRestriction52.availability(c,i,s).join(' '),location:Rules.CARGO.placeName(c,i.placeId)}))];}
  function options(c){const o=EncounterTools18.attackOptions(c),w=Rules.equipped(c,'weapon');if(w?.meleeLinked39&&!w.meleeExplicit39)o.meleeRow='auto';return o;}
- function modes(c){const w=Rules.equipped(c,'weapon'),use=AttackSheet28.weapon(c,w).use;return {melee:use!=='ranged',ranged:!!w&&use!=='melee'};}
+ function modes(c){const w=Rules.equipped(c,'weapon'),use=AttackSheet28.weapon(c,w).use;return {melee:use!=='ranged',ranged:!!w&&use!=='melee',throw:!!w};}
  function mode(c){const available=modes(c),suggested=AttackSheet28.mode(c,Rules.equipped(c,'weapon'));return available[suggested]?suggested:available.melee?'melee':'ranged';}
  function choose(c,s,selected,options){
   assert(typeof selected==='string','Select a weapon.');
@@ -19170,8 +19263,8 @@ const AttackChoice42=(()=>{
   c.equipped=trial.equipped;c.inventory=trial.inventory;c.cargo=trial.cargo;c.combat=trial.combat;
   return {weapon:Rules.equipped(c,'weapon'),mode:mode(c)};
  }
- function setMode(c,value){assert(['melee','ranged'].includes(value),'Choose Melee or Ranged.');assert(modes(c)[value],value==='ranged'?'Select a ranged or throwable weapon.':'Select a melee weapon or Unarmed.');c.combat.attackMode28=value;c.combat.attackModeWeapon28=Rules.equipped(c,'weapon')?.id||'@unarmed';return value;}
- function preview(c,s,ranged,o){assert(modes(c)[ranged?'ranged':'melee'],ranged?'Select a ranged or throwable weapon.':'Select a melee weapon or Unarmed.');return EncounterTools18.preview(c,s,ranged,o);}
+ function setMode(c,value){assert(['melee','ranged','throw'].includes(value),'Choose an attack type.');assert(modes(c)[value],value==='ranged'?'Select a ranged or throwable weapon.':'Select a melee weapon or Unarmed.');c.combat.attackMode28=value;c.combat.attackModeWeapon28=Rules.equipped(c,'weapon')?.id||'@unarmed';return value;}
+ function preview(c,s,ranged,o){assert(modes(c)[ranged?(o?.thrown?'throw':'ranged'):'melee'],ranged?'Select a ranged or throwable weapon.':'Select a melee weapon or Unarmed.');return EncounterTools18.preview(c,s,ranged,o);}
  return {id,choices,options,modes,mode,choose,setMode,preview};
 })();
 Rules.ATTACK_CHOICE42=AttackChoice42;
@@ -19464,7 +19557,7 @@ const Equipment49=(()=>{
  if(Rules.equipped(c,slot)?.id!==id)Rules.equip(c,s,id);
  return Rules.equipped(c,slot);
 }
- function attack(c,s,ranged,options,roll){assert(Number.isInteger(roll)&&roll>=1&&roll<=20,'Enter the unmodified d20 result, from 1 to 20.');const trial=Rules.copy(c);AttackChoice42.preview(trial,s,ranged,options);EncounterTools18.saveAttack(trial,options);AttackChoice42.setMode(trial,ranged?'ranged':'melee');const r=EncounterTools18.attack(trial,s,ranged,()=>roll);c.combat=trial.combat;c.log=trial.log;return r;}
+ function attack(c,s,ranged,options,roll){assert(Number.isInteger(roll)&&roll>=1&&roll<=20,'Enter the unmodified d20 result, from 1 to 20.');const trial=Rules.copy(c);AttackChoice42.preview(trial,s,ranged,options);EncounterTools18.saveAttack(trial,options);AttackChoice42.setMode(trial,options?.thrown?'throw':ranged?'ranged':'melee');const r=EncounterTools18.attack(trial,s,ranged,()=>roll);c.combat=trial.combat;c.log=trial.log;return r;}
  return {available,equip,attack};
 })();
 const StartingInput49=(()=>{
@@ -20297,7 +20390,7 @@ ${card('Attacks and saving throws',`<div class="table-scroll"><table><thead><tr>
 ${card('Background and notes',`<div class="sheet-notes">${esc(c.background)}\n${esc(c.backgroundFeature)} ${esc(c.backgroundEffect)}\n${esc(c.notes)}</div>${kv('Languages',c.languages||'—')}${kv('Vision',c.vision||'—')}`)}
 </div><aside class="column">${card('Other checks · general dice tray',`${notice('For attacks, saves, reactions and other checks—not HP or damage. Use the d6-only HP and damage controls for those rolls.')}<div class="dice-controls">${[4,6,8,10,12,20,100].map(x=>btn('d'+x,'die','compact',`data-sides="${x}"`)).join('')}</div>${row(inp('Dice expression','dice-expression','2d6+0')+btn('Roll','expression','primary'))}${last?`<div class="notice space-top" role="status">${esc(last)}</div>`:''}`)}${card('Current powers',`<div class="sheet-notes">${esc(c.expert.feats.map(x=>x.name).join(', '))}${c.class==='summoner'?'\n'+esc(c.summoner.creatures.map(x=>x.name+': '+x.status).join('\n')):''}${c.psi.enabled?'\nPsionics: '+esc(c.psi.disciplines.map(x=>x.name).join(', ')):''}</div>${formButtons(btn('Manage powers / spells','nav','primary','data-view="powers"'))}`)}${card('Recent activity',c.log.slice(0,16).map(x=>`<div class="history-row">${esc(x.text)}<time>${esc(x.at)}</time></div>`).join('')||'<p class="small muted">Rolls and transactions appear here.</p>')}</aside></div>`;}
 function campaign(){return hero('Campaign desk','Keep the campaign straight.','XP sessions, single-use caches, retainers, Character Slots and an editable campaign rulebook.','vault')+tabs(sub,[['xp','XP & caches'],['retainers','Retainers'],['life','Character Slots'],['rules','Rules'],['definitions','Definitions']])+({xp:xpPage,retainers:retainersPage,life:lifePage,rules:rulesPage,definitions:definitionsPage}[sub]||xpPage)();}
-function xpPage(){const c=current();return `<div class="layout"><div class="column">${card('Session and advancement',`${kv('Current session',c.session.id||'Not started')}${kv('One-level allowance',c.session.leveled?'Already used this session':'Available')}${kv('XP / next threshold',num(c.xp)+' / '+num(R.nextXP(c,state)))}${row(inp('New session identifier','session-id','')+btn('Start new session','session-start','primary'))}${notice('Only start a new session when one actually begins. Naming another session releases the cap; it is not a way to claim lost XP. HP is updated separately after advancement.')}`)}
+function xpPage(){const c=current();return `<div class="layout"><div class="column">${card('Session and advancement',`${kv('Current session',c.session.id||'Not started')}${kv('One-level allowance',c.session.leveled?'Already used this session':'Available')}${kv('XP / next threshold',num(c.xp)+' / '+num(R.nextXP(c,state)))}${row(inp('New session identifier','session-id','')+btn('Start new session','session-start','primary'))}${notice('Only start a new session when one actually begins. Excess XP stays in reserve across sessions. HP is updated separately after advancement.')}`)}
 ${card('Award approved XP',`<p class="lede">Awards apply to this character only. Use the split calculator first for party treasure. These controls never create or remove money.</p>${row(choose('Award type','xp-type',opt('treasure','Treasure: 1 XP per gp','treasure')+opt('monster','Monsters: 100 × HD × count','treasure')+opt('other','Other: base XP','treasure'))+inp('GP, HD, or base XP','xp-value',0,'number','min="0"'))}${row(inp('Monster count (monster award only)','xp-count',1,'number','min="1"')+inp('Reason / approved treasure disposition','xp-reason','Secured treasure'))}<label class="check"><input type="checkbox" id="xp-approved">DM approved; treasure is secured, spent, or given away</label>${formButtons(btn('Apply award with session cap','xp-award','primary'))}${ruleLink('xp')}${ruleLink('xp-cap')}`)}
 ${card('Party XP split calculator',`${row(inp('Base XP pool','split-total',0,'number','min="0"')+inp('PC count','split-pcs',2,'number','min="1"'))}${row(inp('Classed henchmen (half shares)','split-hench',0,'number','min="0"')+inp('Ordinary hirelings','split-hire',0,'number','min="0"'))}${choose('Ordinary hireling pool','split-mode',opt('eighth','1/8 to ordinary hirelings, 7/8 to PC / hench pool','eighth')+opt('none','No ordinary hireling XP allocation','eighth'))}${formButtons(btn('Calculate shares, do not award','split','ghost'))}<div id="split-result"></div><p class="rule-ref">Classed henchmen use half shares within the PC/hench pool. PR adjustments are applied later per recipient. Fractional shares are shown for DM rounding.</p>`)}
 ${card('Treasure caches',c.caches.map((x,i)=>`<div class="inventory-row"><h4>${esc(x.name)}</h4>${kv('Physical value',num(x.gp)+' gp')}${kv('Eligible level',x.eligibleLevel)}${kv('XP status',x.used?'CLOSED · remainder no longer XP-eligible':c.level>=x.eligibleLevel?'Eligible once':'Not eligible yet')}${x.used?kv('Claimed / remaining without XP value',num(x.usedGP)+' / '+num(x.voidGP)+' gp'):`${field('Eligible level · specific DM ruling',`caches.${i}.eligibleLevel`,x.eligibleLevel,'number','min="1"')}${row(inp('GP portion used now','cache-use-'+i,x.gp,'number','min="0"')+btn('Use once for XP','cache-redeem','compact',`${attrs(x.id)} data-index="${i}" ${c.level<x.eligibleLevel?'disabled':''}`))}`}</div>`).join('')+`<div class="divider"></div>${row(inp('Cache name / place','cache-name')+inp('Stored value in gp','cache-gp',0,'number','min="0"'))}${formButtons(btn('Record cache (no XP yet)','cache-add','primary'))}${ruleLink('cache')}`)}
@@ -20506,7 +20599,7 @@ case 'fists':c.combat.speed=1;c.combat.reach=0;R.log(c,'Bare fists: SF 1, contac
 case 'die':{const sides=R.n(button.dataset.sides);last='d'+sides+' = '+R.die(sides);R.log(c,last);toast(last);break;}
 case 'expression':{const exp=val('dice-expression'),{count,sides,modifier:mod}=SepiaDiceExpression.parse(exp),rolls=R.dice(count,sides);last=exp+': ['+rolls.join(', ')+'] '+sign(mod)+' = '+(rolls.reduce((a,b)=>a+b,0)+mod);R.log(c,last);toast(last);break;}
 case 'session-start':R.startSession(c,val('session-id'));break;
-case 'xp-award':{R.assert($('#xp-approved')?.checked,'Confirm DM approval and treasure disposition.');const type=val('xp-type'),v=numval('xp-value'),count=numval('xp-count',1);R.assert(v!==null&&v>=0&&count>=1,'Enter valid award values.');const base=type==='monster'?100*v*count:v;const result=R.award(c,state,base,val('xp-reason')||type);toast(`Kept ${result.retained} XP; ${result.lost} lost to cap${result.leveled?'; advanced one level':''}.`);break;}
+case 'xp-award':{R.assert($('#xp-approved')?.checked,'Confirm DM approval and treasure disposition.');const type=val('xp-type'),v=numval('xp-value'),count=numval('xp-count',1);R.assert(v!==null&&v>=0&&count>=1,'Enter valid award values.');const base=type==='monster'?100*v*count:v;const result=R.award(c,state,base,val('xp-reason')||type);toast(`Kept ${result.retained} XP; ${result.reserved} reserved${result.leveled?'; advanced one level':''}.`);break;}
 case 'split':{const out=R.splitXP(numval('split-total',0),numval('split-pcs',1),numval('split-hench',0),numval('split-hire',0),val('split-mode'));$('#split-result').innerHTML=notice('Each PC: '+num(out.pc)+' base XP; each classed henchman: '+num(out.hench)+'; each ordinary hireling: '+num(out.ordinary)+'. Not awarded.');return;}
 case 'cache-add':R.addCache(c,state,val('cache-name'),numval('cache-gp',0));break;
 case 'cache-redeem':{const gp=numval('cache-use-'+index,0);confirmAction('Close this cache for XP?','This is its one XP redemption. The unclaimed remainder loses future XP value, but remains physical treasure. No purse changes.',()=>{R.redeemCache(c,state,id,gp);});return;}
@@ -21413,7 +21506,7 @@ function hpEditor77(c){
   '<p class="small">Starting HP is 1d6 + 1, with the Constitution adjustment applied to the die.</p>'+
   CharacterGlassRuleCitation('Dungeons & Dragons, Book I: Men & Magic','pp. 11, 17–18'):'';
  return `<div class="hp-editor77" data-hp-owner77="${esc(c.id)}">`+
-  `<div class="hp-values77" role="group" aria-label="Current and maximum hit points">${fieldGroup('Current','hpCurrent','hp-current77')}<span class="hp-slash77" aria-hidden="true">/</span>${fieldGroup('Maximum','hpMax','hp-maximum77')}</div>`+
+  `<div class="hp-values77" role="group" aria-label="Current and maximum hit points">${fieldGroup('Current','hpCurrent','hp-current77')}${fieldGroup('Maximum','hpMax','hp-maximum77')}</div>`+
   `<div class="hp-amount-row77">${inp('Amount','sheet-hp-amount13',amount,'number','min="1" max="100000" step="1"')}<div class="hp-amount-actions77">${btn('Damage','s13-damage','primary')}${btn('Heal','s13-heal','ghost')}</div></div>`+
   `<div class="actions hp-footer77">${btn('Roll Starting Hit Points',S28.isMonster(c)?'s28-monster-hp':'hp-roll','ghost',startingAllowed?'':'disabled title="Starting hit points cannot replace higher-level HP."')}</div>${startingRule}</div>`;
 }
@@ -21936,31 +22029,40 @@ const needsCHA18=c=>!Number.isFinite(c.abilities.cha)||c.abilities.cha<3||c.abil
 /* A flat, weapon-first attack form. All relevant controls are visible without
  * disclosure widgets. Narrative source material remains in the reference tools.
  */
-function attackRead18(){return {armor:val('attack-armor18'),shield:!!$('#attack-shield18')?.checked,ac:numval('attack-ac18'),acAdjustment:numval('attack-ac-adjust18'),range:val('attack-range18'),other:numval('attack-other18'),reason:val('attack-reason18'),...greyhawkRead20()};}
+function attackResultText(r,entered){
+ const total=r.roll+r.mod,ac=Math.ceil(r.preview.thac0-total);
+ const kind=r.preview.thrown?.rock?'Thrown as a rock':r.preview.thrown?'Thrown':r.preview.ranged?'Ranged':'Melee';
+ const outcome=r.meets?'Hit':'Miss';
+ const reach=total<1?'No AC hit':'Hits AC '+ac+' or higher';
+ const natural=r.roll===1||r.roll===20?' · Natural '+r.roll+' · DM ruling':'';
+ return r.preview.weapon+' · '+kind+' · '+(entered?'entered ':'')+'d20 '+r.roll+' '+term18(r.mod)+
+  ' = '+total+' · '+outcome+' against AC '+r.preview.defense.ac+' · '+reach+natural;
+}
+function attackRead18(){return {thrown:val('attack-mode28')==='throw',armor:val('attack-armor18'),shield:!!$('#attack-shield18')?.checked,ac:numval('attack-ac18'),acAdjustment:numval('attack-ac-adjust18'),range:val('attack-range18'),other:numval('attack-other18'),reason:val('attack-reason18'),...greyhawkRead20()};}
 function attackCalculation18(c,ranged,o){try{
  const p=AttackChoice42.preview(c,state,ranged,o),d=p.defense;
  const comparison=p.greyhawk?.applied?kv('Attack type',p.greyhawk.rowLabel+' / '+p.greyhawk.columnLabel):'';
  return `<section class="attack-calculation18" data-attack-kind18="${ranged?'missile':'melee'}">`+
-  kv('Weapon',p.weapon)+kv('Target armor',d.label+(d.shield?' + shield':''))+kv('Target AC',d.custom?num(d.ac):num(d.base)+(d.shield?' − 1':'')+(d.adjustment?' '+term18(d.adjustment):'')+' = '+num(d.ac))+
+  kv('Weapon',p.weapon+(p.thrown?.rock?' · thrown as a rock (1d6)':p.thrown?' · thrown':''))+kv('Target armor',d.label+(d.shield?' + shield':''))+kv('Target AC',d.custom?num(d.ac):num(d.base)+(d.shield?' − 1':'')+(d.adjustment?' '+term18(d.adjustment):'')+' = '+num(d.ac))+
   `<div class="attack-target42">Base THAC0 ${num(p.thac0)} − AC ${num(d.ac)} = <b>${num(p.target)}</b>${p.thac0-d.ac<1?' · minimum 1':''}</div>`+comparison+
   `<dl>${p.entries.filter(([k,v])=>v!==0||k.startsWith('Weapon vs armor')).map(([label,v])=>`<div><dt>${esc(label.startsWith('Weapon vs armor · ')?'Weapon vs armor':/^Additional adjustment · Fighting Style$/i.test(label)?'Fighting Style':label)}</dt><dd>${sign(v)}</dd></div>`).join('')||'<div><dt>Attack adjustments</dt><dd>0</dd></div>'}</dl>`+
   `<div class="attack-equation18"><b>d20 ${term18(p.mod)} ≥ ${num(p.target)}</b><br>Unmodified die needed: <b>${num(p.minimum)}+</b>${!p.possible?' · exceeds 20':''}</div></section>`;
  }catch(e){return `<div class="attack-error42" role="status">${esc(e.message)}</div>`;}}
-function attackPreview18(c,o){return attackCalculation18(c,val('attack-mode28')==='ranged',o);}
+function attackPreview18(c,o){return attackCalculation18(c,val('attack-mode28')!=='melee',o);}
 function attackPanelBeforeCP48(c){const o=AttackChoice42.options(c),w=R.equipped(c,'weapon'),selected=AttackChoice42.id(c),mode=AttackChoice42.mode(c),modes=AttackChoice42.modes(c);
  const weaponChoices=AttackChoice42.choices(c,state).map(x=>opt(x.id,attackWeaponLabel44(c,x),selected).replace('<option ',`<option ${x.available?'':'disabled '} `)).join('');
  return `<div class="attack-form42">`+
   choose('Weapon','attack-weapon42',weaponChoices)+
-  choose('Melee or Ranged?','attack-mode28',opt('melee','Melee',mode).replace('<option ',`<option ${modes.melee?'':'disabled '} `)+opt('ranged','Ranged',mode).replace('<option ',`<option ${modes.ranged?'':'disabled '} `))+
+  choose('Attack type','attack-mode28',opt('melee','Melee',mode).replace('<option ',`<option ${modes.melee?'':'disabled '} `)+opt('ranged','Ranged',mode).replace('<option ',`<option ${modes.ranged?'':'disabled '} `)+(w?opt('throw','Throw',mode):''))+
   `<section class="attack-section42">`+
   choose('Target armor','attack-armor18',E18.armorTypes.map(([k,v])=>opt(k,v,o.armor)).join(''))+
-  `<div id="attack-ranged42" ${mode==='ranged'?'':'hidden'}>`+choose('Range','attack-range18',[['none','Not specified'],['short','Short · +2'],['medium','Medium · +1'],['long','Long · +0'],['out','Beyond long range']].map(([k,v])=>opt(k,v,o.range)).join(''))+`</div>`+
+  `<div id="attack-ranged42" ${mode!=='melee'?'':'hidden'}>`+choose('Range','attack-range18',[['none','Not specified'],['short','Short · +2'],['medium','Medium · +1'],['long','Long · +0'],['out','Beyond long range']].map(([k,v])=>opt(k,v,o.range)).join(''))+`</div>`+
   inp('Distance to target','attack-distance28',c.combat.targetDistance28||'','text','maxlength="200"')+
   `<div id="attack-custom18" ${o.armor==='custom'?'':'hidden'}>${inp('Target descending AC','attack-ac18',c.combat.targetAC,'number','step="1"')}</div>`+
   `<div id="attack-preset18" ${o.armor==='custom'?'hidden':''}><label class="check"><input id="attack-shield18" type="checkbox" ${o.shield?'checked':''}>Shield protects against this attack</label><div class="attack-ac-field61">${inp('Other AC adjustment','attack-ac-adjust18',o.acAdjustment,'number','min="-100" max="100" step="1" aria-describedby="attack-ac-sign61"')}<small id="attack-ac-sign61" class="attack-ac-sign61">Positive (+) raises target AC: a penalty to the target, easier to hit.<br>Negative (−) lowers target AC: a bonus to the target, harder to hit.</small></div></div></section>`+
   greyhawkFields20(c,o)+attackProfileFields44(c)+
   `<section class="attack-section42">${inp('Attack adjustment','attack-other18',o.other,'number','min="-100" max="100" step="1"')}${inp('Reason for adjustment','attack-reason18',o.reason)}</section>`+
-  `<div id="attack-preview18" class="space-top" role="status" aria-live="polite">${attackCalculation18(c,mode==='ranged',o)}</div>`+
+  `<div id="attack-preview18" class="space-top" role="status" aria-live="polite">${attackCalculation18(c,mode!=='melee',o)}</div>`+
   formButtons(btn('Roll '+(mode==='ranged'?'ranged':'melee')+' attack',mode==='ranged'?'missile':'attack','primary','id="attack-roll42"'))+
   (lastAttack18?.character===c.id?`<div class="npc-result16" id="attack-result18" role="status">${esc(lastAttack18.text)}</div>`:'')+
   `<section class="attack-section42"><h3>Damage</h3>${row(field('Damage dice · d6','combat.damageDice',c.combat.damageDice,'number','min="1" max="200"')+field('Damage modifier','combat.damageBonus',c.combat.damageBonus,'number'))}${formButtons(btn('Roll damage','damage','ghost'))}</section>`+
@@ -22004,9 +22106,15 @@ function refreshAttack18(...args){
  return out;
 }
 
-function refreshAttackBeforeCP48(save=false){if(!$('#attack-preview18'))return;const o=attackRead18(),c=current(),mode=val('attack-mode28'),ranged=mode==='ranged';
+function refreshAttackBeforeCP48(save=false){if(!$('#attack-preview18'))return;const o=attackRead18(),c=current(),mode=val('attack-mode28'),ranged=mode!=='melee';
  $('#attack-custom18').hidden=o.armor!=='custom';$('#attack-preset18').hidden=o.armor==='custom';
  if($('#attack-ranged42'))$('#attack-ranged42').hidden=!ranged;
+ const dice=$('.attack-form42 [data-field="combat.damageDice"]');
+ if(dice){
+  const rock=mode==='throw'&&!!AttackSheet28.throwProfile(c,R.equipped(c,'weapon'))?.rock;
+  if(rock||dice.readOnly)dice.value=rock?1:c.combat.damageDice;
+  dice.readOnly=rock;
+ }
  if($('#greyhawk-options20'))$('#greyhawk-options20').hidden=ranged;
  if($('#attack-gh-custom20'))$('#attack-gh-custom20').hidden=o.armor!=='custom';
  let saveError='';
@@ -22055,7 +22163,7 @@ function encounterRoute18(kind,id){switch(kind){case 'attack':return attackPanel
 async function encounterAction18(b){const a=b.dataset.act,id=b.dataset.id,c=current();try{
  if(a==='attack'||a==='missile'){
   if(!$('#attack-preview18')){sheetPanel13('attack');return;}
-  const ranged=val('attack-mode28')==='ranged',o=attackRead18();R.assert((a==='missile')===ranged,'Select the attack type first.');AttackChoice42.preview(c,state,ranged,o);E18.saveAttack(c,o);AttackChoice42.setMode(c,ranged?'ranged':'melee');c.combat.targetDistance28=val('attack-distance28');const r=R.attackRoll(c,state,ranged);lastAttack18={character:c.id,text:r.preview.weapon+' · '+(ranged?'Ranged':'Melee')+' · d20 '+r.roll+' '+term18(r.mod)+' = '+(r.roll+r.mod)+' / target '+r.target+' · '+(r.roll===1||r.roll===20?'Natural '+r.roll+' · DM ruling':r.meets?'Meets target':'Below target')};last=r.text;persist();sheetRender13();refreshAttack18();return;
+  const ranged=val('attack-mode28')!=='melee',o=attackRead18();R.assert((a==='missile')===ranged,'Select the attack type first.');AttackChoice42.preview(c,state,ranged,o);E18.saveAttack(c,o);AttackChoice42.setMode(c,val('attack-mode28'));c.combat.targetDistance28=val('attack-distance28');const r=R.attackRoll(c,state,ranged);lastAttack18={character:c.id,text:attackResultText(r,false)};last=r.text;persist();sheetRender13();refreshAttack18();return;
  }
  if(a==='x22-morale'||a==='m18-single'){sheetPanel13('retainer-morale18',id||'');return;}
  if(a==='m18-group'){sheetPanel13('retainer-morale18');return;}
@@ -22097,7 +22205,7 @@ function greyhawkComparison20(p){const g=p.greyhawk;if(!g||p.ranged)return '';
  if(!g.applied)return `<p class="small" data-gh-comparison20="${esc(g.status)}">${esc(g.note)}</p>`;
  return `<p class="small" data-gh-comparison20="applied"><b>${esc(g.rowLabel)} vs ${esc(g.columnLabel)}</b> · comparison column ${g.column}${g.explicit?' · selected row':''}${g.proneApplied?' · dismounted and prone':''}.${g.note?' '+esc(g.note):''}</p>`;
 }
-function greyhawkFields20(c,o){const w=R.equipped(c,'weapon');return `<section class="attack-section42" id="greyhawk-options20" ${AttackChoice42.mode(c)==='ranged'?'hidden':''}><h3>Melee conditions</h3>`+
+function greyhawkFields20(c,o){const w=R.equipped(c,'weapon');return `<section class="attack-section42" id="greyhawk-options20" ${AttackChoice42.mode(c)!=='melee'?'hidden':''}><h3>Melee conditions</h3>`+
  `<input type="hidden" id="attack-gh-row20" value="${esc(o.meleeRow)}">`+
  `<div id="attack-gh-custom20" ${o.armor==='custom'?'':'hidden'}>`+choose('Physical armor comparison','attack-gh-column20',opt('auto','Natural / other defense',o.armorColumn)+GH20.COLUMNS.map(([v,label])=>opt(String(v),label,o.armorColumn)).join('')+opt('none','No comparison',o.armorColumn))+`</div>`+
  `<label class="check"><input id="attack-gh-mounted20" type="checkbox" ${o.attackerMounted?'checked':''}>Attacker mounted</label>`+
@@ -23757,7 +23865,7 @@ const refreshAttackBefore49=refreshAttack18;
 refreshAttack18=function(save=false){refreshAttackBefore49(save);const b=$('#attack-roll42');if(!b||!$('#attack-roll-mode49'))return;const mode=val('attack-roll-mode49'),input=$('#attack-manual49');$('#attack-manual-box49').hidden=mode!=='manual';attackDraft49.set(current().id,{mode,roll:input.value});if(mode==='manual'){b.textContent='Apply entered attack roll';const n=Number(input.value);b.disabled=b.disabled||!input.value||!Number.isInteger(n)||n<1||n>20;}}
 const encounterBefore49=encounterAction18;
 encounterAction18=async function(b){if(['attack','missile'].includes(b.dataset.act)&&window.InventoryMerged?.handsBusyWithArms?.()){sheetError13(characterGlassHandsMessage);return;}
- if(['attack','missile'].includes(b.dataset.act)&&$('#attack-preview18')&&val('attack-roll-mode49')==='manual'){try{const c=current(),ranged=val('attack-mode28')==='ranged';R.assert((b.dataset.act==='missile')===ranged,'Select the attack type first.');const r=Equipment49.attack(c,state,ranged,attackRead18(),numval('attack-manual49'));c.combat.targetDistance28=val('attack-distance28');lastAttack18={character:c.id,text:r.preview.weapon+' · '+(ranged?'Ranged':'Melee')+' · entered d20 '+r.roll+' '+term18(r.mod)+' = '+(r.roll+r.mod)+' / target '+r.target+' · '+(r.roll===1||r.roll===20?'Natural '+r.roll+' · DM ruling':r.meets?'Meets target':'Below target')};last=r.text;persist();sheetRender13();refreshAttack18();}catch(e){sheetError13(e.message);}return;}return encounterBefore49(b);};
+ if(['attack','missile'].includes(b.dataset.act)&&$('#attack-preview18')&&val('attack-roll-mode49')==='manual'){try{const c=current(),ranged=val('attack-mode28')!=='melee';R.assert((b.dataset.act==='missile')===ranged,'Select the attack type first.');const r=Equipment49.attack(c,state,ranged,attackRead18(),numval('attack-manual49'));c.combat.targetDistance28=val('attack-distance28');lastAttack18={character:c.id,text:attackResultText(r,true)};last=r.text;persist();sheetRender13();refreshAttack18();}catch(e){sheetError13(e.message);}return;}return encounterBefore49(b);};
 // Armor selections preserve the existing armor/encumbrance mechanics.
 const armorBefore49=armorPanel31;
 function armorEquipOptions90(c,slot){
@@ -26439,7 +26547,7 @@ window.addEventListener('keydown',e=>{if(e.key==='Escape'&&e.target?.matches?.('
  * Preserve <details> nodes/IDs for existing readers, source viewers and Back drafts.
  * Only presentation and disclosure behavior change; no fields or records are edited.
  */
-function subScreen95(el){return el instanceof Element&&!el.closest('.xp-grouped321,[data-cg-movement-detail]')&&!!el.closest('#modal-root,.live-display64,#spell-popover71,.spell-full71');}
+function subScreen95(el){return el instanceof Element&&!el.closest('.xp-grouped321,.cg-xp-details,[data-cg-movement-detail]')&&!!el.closest('#modal-root,.live-display64,#spell-popover71,.spell-full71');}
 function expandSubscreens95(scope=document){
  for(const card of scope.querySelectorAll('#modal-root .nested-collapsed67,#modal-root .collapsed65'))card.classList.remove('nested-collapsed67','collapsed65');
  for(const button of scope.querySelectorAll('#modal-root .nested-collapse67,#modal-root .card-collapse65'))button.remove();
@@ -27784,8 +27892,31 @@ close=function(){
 /* SEPIA_WORSHIP107_UI_END */
 
 // Integrate the original Sepia runtime without maintaining a second character.
+function glassExperiencePanel(c,details){
+ const capped=c.level>=(R.classCap(c)||100);
+ const threshold=R.nextXP(c,state);
+ const gap=capped?'Level limit':threshold===null?'Unknown':num(Math.max(0,threshold-c.xp));
+ const action=(key,label,disabled=false)=>'<button type="button" class="btn ghost" data-cg-xp-action="'+key+'"'+(disabled?' disabled':'')+'>'+label+'</button>';
+ const metrics=[['Current XP',num(c.xp)],['To next level',gap],['Reserve XP',num(c.reserveXP??0)]];
+ let note='Excess XP goes into reserve for crafting, teaching or learning. Only current XP counts toward a level.';
+ if(threshold===null&&!capped)note='No XP threshold is set. Add XP records points without automatic advancement.';
+ if(c.session.id&&c.session.leveled&&!capped)note='This session’s level has been gained. Further awards go to reserve until the next session.';
+ return '<section class="cg-xp-editor" data-owner="'+esc(c.id)+'" data-no-fit315>'+
+  '<h3>'+esc(className(c))+' · Level '+c.level+'</h3>'+
+  '<dl>'+metrics.map(([label,value])=>'<div><dt>'+label+'</dt><dd>'+value+'</dd></div>').join('')+'</dl>'+
+  '<label>XP amount<input id="cg-xp-amount" type="number" min="1" step="1" inputmode="numeric"></label>'+
+  '<div class="cg-xp-actions">'+action('add','Add XP')+action('subtract','Subtract XP',!c.xp)+'</div>'+
+  '<div class="cg-xp-actions">'+action('drain','Level drain',c.level<=1)+action('gain','Level gain',capped)+'</div>'+
+  '<small>'+note+'</small>'+
+  '<div class="cg-xp-actions"><select id="cg-xp-purpose" aria-label="Reserve activity"><option>Crafting</option><option>Teaching</option><option>Learning</option></select>'+
+  action('spend','Spend reserve XP',!c.reserveXP)+'</div>'+
+  '<div role="alert"></div></section><details class="cg-xp-details"><summary>Session awards, party split and history</summary>'+details+'</details>';
+}
 const mergeOriginalPanelBody=sheetPanelBody13;
-sheetPanelBody13=function(kind,id=''){if(kind==='merged-character-options')return mergeOriginalPanelBody('character-menu');if(kind==='merged-practice')return contextCards14(skillsPage(),['Weapon proficiencies and practice','Dual wielding']);if(kind==='conditions')return area('Current conditions · narrative tracker','mergedConditions',current().mergedConditions||'')+'<p>These notes do not automatically change rules or modifiers.</p>';return mergeOriginalPanelBody(kind,id);};
+sheetPanelBody13=function(kind,id=''){if(kind==='merged-character-options')return mergeOriginalPanelBody('character-menu');if(kind==='merged-practice')return contextCards14(skillsPage(),['Weapon proficiencies and practice','Dual wielding']);if(kind==='conditions')return area('Current conditions · narrative tracker','mergedConditions',current().mergedConditions||'')+'<p>These notes do not automatically change rules or modifiers.</p>';const body=mergeOriginalPanelBody(kind,id);
+ if(kind==='xp'&&document.body.dataset.cgMode==='glass'&&!R.SEP.isMonster(current()))return glassExperiencePanel(current(),body);
+ return body;
+};
 const mergeOriginalPersist=persist;
 let mergeSyncing=false;
 persist=function(){const result=mergeOriginalPersist();if(!mergeSyncing)window.dispatchEvent(new CustomEvent('sepia-character-saved'));return result;};
@@ -28436,7 +28567,7 @@ persist();render();
       if (row.id === 'mounted-lance' && !config.attackerMounted) return { ...result, status: 'unmounted', note: 'The mounted lance comparison requires a mounted attacker.' };
       if (column === null) return { ...result, status: 'no-armor-comparison', note: 'An entered target AC does not specify physical armor. Choose a comparison only when applicable.' };
       const proneApplied = config.dismountedProne && row.starred && Object.prototype.hasOwnProperty.call(data.greyhawk.prone, column);
-      return { ...result, applied: true, status: 'applied', proneApplied, modifier: proneApplied ? data.greyhawk.prone[column] : row.values[column - 2], note: proneApplied ? 'Dismounted and prone replaces the normal modifier.' : '' };
+      return { ...result, applied: true, status: 'applied', proneApplied, modifier: row.values[column - 2] + (proneApplied ? data.greyhawk.prone[column] : 0), note: proneApplied ? 'Includes +' + data.greyhawk.prone[column] + ' for a dismounted and prone target.' : '' };
     }
 
     function attackCalculation(state, config, gear) {
@@ -36809,7 +36940,7 @@ html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia
  let frame=0;
  function collect(owner){
   return [...owner.querySelectorAll('button:not([type="submit"]),a[href],details>summary')].filter(node=>{
-   if(node.closest(owners)!==owner||node.closest('.more310,.window-commands324,.item-menu')||node.closest('[hidden]:not(.mw-section-body):not(.mw-group-body)'))return false;
+   if(node.closest(owners)!==owner||node.closest('.more310,.window-commands324,.item-menu,.cg-xp-details')||node.closest('[hidden]:not(.mw-section-body):not(.mw-group-body)'))return false;
    const text=node.textContent.trim(),name=node.getAttribute('aria-label')||'';
    return /^Manage\b/i.test(text)||/^Manage\b/i.test(name)||/\bDetails(?:\s*(?:&|and)\s+sources)?$/i.test(text)||
      /\bdetails$/i.test(name)||node.matches('.section-actions310 [data-sheet-kind13="saves"],.section-actions310 [data-action="combat-adjustments"]');
@@ -37697,18 +37828,26 @@ body.register58[data-cg-mode="glass"]{zoom:1}
 #character-glass .cg-grid-table tbody tr[data-cg-unidentified]:not(.cg-row-needs-placement,.cg-row-in-arms)>td{background-color:color-mix(in srgb,#257bc7 27%,var(--cg-inset))}
 #character-glass .cg-grid-table tbody tr[data-cg-unidentified] .cg-gear-item{color:#b4ddff}
 #character-glass .cg-grid-table tbody tr[data-cg-unidentified]>td:first-child{box-shadow:inset 2px 0 #70bcff}
-#character-glass .cg-pack-item[data-cg-unidentified]{background:color-mix(in srgb,#257bc7 26%,var(--cg-inset))!important;box-shadow:inset 0 0 0 1px #70bcff}
+#character-glass .cg-bulk-grid .cg-pack-item[data-cg-unidentified]{background:color-mix(in srgb,#257bc7 26%,var(--cg-inset))!important;box-shadow:inset 0 0 0 1px #70bcff}
 #character-glass .cg-body-slot[data-cg-unidentified]{box-shadow:0 0 7px #57a9ffb0;border-color:#70bcff}
 #character-glass .cg-body-slot[data-cg-nonproficient]{outline:1px solid #ff7979;outline-offset:1px}
-#character-glass .cg-contour-stage .cg-contour-svg [data-cg-held-item][data-cg-nonproficient]{filter:brightness(1.1) drop-shadow(0 0 2px #ff7373) drop-shadow(0 0 5px #e43144)}
+#character-glass .cg-contour-stage .cg-contour-svg [data-cg-held-item][data-cg-nonproficient]{filter:url(#cg-untrained-tint)}
 #character-glass .cg-contour-stage .cg-contour-svg [data-cg-held-item][data-cg-unidentified]{filter:brightness(1.1) drop-shadow(0 0 2px #8dd3ff) drop-shadow(0 0 5px #327dff)}
-#character-glass .cg-contour-stage .cg-contour-svg [data-cg-held-item][data-cg-unidentified][data-cg-nonproficient]{filter:brightness(1.1) drop-shadow(0 0 2px #8dd3ff) drop-shadow(0 0 5px #ef374a)}
-#character-glass .cg-contour-stage [data-cg-held-item][data-cg-nonproficient] :is(image,foreignObject){pointer-events:visiblePainted}
+#character-glass .cg-contour-stage .cg-contour-svg [data-cg-held-item][data-cg-unidentified][data-cg-nonproficient]{filter:url(#cg-untrained-tint) drop-shadow(0 0 2px #8dd3ff) drop-shadow(0 0 4px #327dff)}
+#character-glass .cg-contour-stage [data-cg-held-item]:is([data-cg-unidentified],[data-cg-nonproficient]) :is(image,foreignObject),
+#character-glass .cg-contour-stage [data-cg-visual-item][data-cg-unidentified] .cg-gear-outline{pointer-events:visiblePainted}
 #character-glass .cg-contour-stage :is(.cg-armor-paint,.cg-contour-paint)[data-cg-unidentified],
 #character-glass .cg-contour-stage [data-cg-visual-item][data-cg-unidentified] .cg-gear-outline{fill:#287edf66!important;stroke:#75bcff!important}
 #character-glass .cg-contour-stage img[data-cg-unidentified]{filter:drop-shadow(0 0 2px #6dbdff) drop-shadow(0 0 5px #317cf5)}
 #character-glass #cg-proficiency-tooltip{position:fixed;z-index:1200;pointer-events:none;max-inline-size:min(260px,calc(100vw - 16px));padding:5px 8px;
- border:1px solid #ce6269;background:var(--cg-inset);color:#ffd0d2;font-size:.88em;line-height:1.25}
+ border:1px solid #ce6269;background:var(--cg-inset);color:#ffd0d2;font-size:.88em;line-height:1.25;white-space:pre-line}
+#character-glass #cg-proficiency-tooltip[data-cg-unknown]{border-color:#70bcff;color:#b4ddff}
+#character-glass .cg-tree-name{display:flex;align-items:center;min-width:0;position:relative;padding-inline-start:min(calc(var(--cg-depth)*1.15em + min(var(--cg-depth),1)*1.1em),42%)}
+#character-glass .cg-tree-name[data-cg-nested]::before{content:"";width:.65em;block-size:.8em;position:absolute;inset-inline-start:0;top:calc(50% - .8em);margin-inline-start:min(calc(var(--cg-depth)*1.15em - .55em),29%);border-inline-start:1px solid var(--cg-bronze);border-block-end:1px solid var(--cg-bronze)}
+#character-glass .cg-tree-name .cg-gear-item{flex:1;min-width:0}
+#character-glass .cg-tree-name .cg-fold{flex:none;min-width:0;width:1.1em;padding:0;background:transparent;border:0;color:var(--cg-accent);font:inherit;cursor:pointer;line-height:1.8}
+#character-glass .cg-tree-name .cg-fold:hover{color:var(--cg-focus)}
+#character-glass .cg-tree-name .cg-fold:focus-visible{outline:1px solid var(--cg-focus)}
 #character-glass .cg-location-link:is(:hover,:focus-visible){color:var(--cg-accent);text-decoration:none}
 #character-glass .cg-sort-arrow{font-size:.72em;line-height:1}
 #character-glass .cg-container-grid-scroll{max-block-size:min(58dvh,32rem);overflow:auto;overscroll-behavior:contain;scrollbar-gutter:stable}
@@ -37885,7 +38024,6 @@ body[data-cg-mode="glass"] #modal-root .modal .hp-editor77 input{text-align:cent
 body[data-cg-mode="glass"] #modal-root .modal .hp-amount-row77>label{display:grid!important;justify-items:center}
 @media(max-width:520px){
  body[data-cg-mode="glass"] #modal-root .modal .hp-editor77 :is(.hp-values77,.hp-amount-row77){flex-direction:column;align-items:center}
- body[data-cg-mode="glass"] #modal-root .modal .hp-editor77 .hp-slash77{display:none}
 }
 body[data-cg-mode="glass"] :is(dialog,[popover],#modal-root .modal) :is(.cg-rule-source,.rule-ref){text-align:right;justify-content:flex-end}
 #character-glass #cg-item-list .cg-grid-table :is(th,td),
@@ -37906,6 +38044,25 @@ body[data-cg-mode="glass"] :is(dialog,[popover],#modal-root .modal) :is(.cg-rule
 #character-glass .cg-carry-mass{display:grid;justify-items:end;line-height:1.05;white-space:nowrap}
 #character-glass .cg-carry-mass>span:first-child{justify-self:start;transform:translateY(-1px)}
 #character-glass .cg-carry-purse{max-inline-size:min(47vw,260px)}
+#character-glass #cg-experience .cg-carry-mass{justify-items:center;line-height:1.1}
+#character-glass #cg-experience .cg-carry-mass>span:first-child{justify-self:center;color:var(--cg-accent)}
+body[data-cg-mode="glass"] #modal-root .modal:has(.cg-xp-editor):not(:has(.cg-xp-details[open])){--cg-window-width:26rem}
+body[data-cg-mode="glass"] #modal-root .cg-xp-editor{display:grid;justify-items:center;gap:10px;text-align:center;min-width:0;max-width:24rem;margin-inline:auto}
+body[data-cg-mode="glass"] #modal-root .cg-xp-editor small{white-space:normal!important;max-width:100%;line-height:1.35}
+body[data-cg-mode="glass"] #modal-root .cg-xp-editor h3{font-size:1.1em!important}
+body[data-cg-mode="glass"] #modal-root .cg-xp-editor :is(h3,dl,dd){margin:0}
+body[data-cg-mode="glass"] #modal-root .cg-xp-editor dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;width:100%;padding-block:8px;border-block:1px solid var(--line)}
+body[data-cg-mode="glass"] #modal-root .cg-xp-editor dt{color:var(--muted);font-size:.9em}
+body[data-cg-mode="glass"] #modal-root .cg-xp-editor dd{font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+body[data-cg-mode="glass"] #modal-root .cg-xp-editor label{display:grid!important;gap:4px;justify-items:center!important;justify-self:center!important;inline-size:fit-content!important;text-align:center!important;margin:0 auto!important}
+body[data-cg-mode="glass"] #modal-root #cg-xp-amount{inline-size:9rem}
+body[data-cg-mode="glass"] #modal-root .cg-xp-actions{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:8px}
+body[data-cg-mode="glass"] #modal-root .cg-xp-actions button{min-inline-size:7rem}
+body[data-cg-mode="glass"] #modal-root .cg-xp-editor [role=alert]{color:#ff9c9c}
+body[data-cg-mode="glass"] #modal-root .cg-xp-editor [role=alert]:empty{display:none}
+body[data-cg-mode="glass"] #modal-root .cg-xp-details{border-top:1px solid var(--line);margin-top:12px;padding-top:10px}
+body[data-cg-mode="glass"] #modal-root .cg-xp-details summary{cursor:pointer}
+body[data-cg-mode="glass"] #modal-root .cg-xp-details[open]>summary{margin-bottom:12px}
 #character-glass .cg-purse-balance{min-inline-size:0;overflow-wrap:anywhere;text-align:right}
 .cg-purse-symbol{display:inline-grid;place-items:center;position:relative;isolation:isolate;inline-size:clamp(20px,1.9vw,31px);block-size:clamp(20px,1.9vw,31px);flex:none}
 .cg-purse-symbol>img{display:block;inline-size:100%;block-size:100%;object-fit:contain}
@@ -37970,10 +38127,20 @@ body[data-cg-mode="glass"] #dialog .cg-custom-coins button{overflow-wrap:anywher
 #character-glass #cg-saving-throw-chart tbody th[scope=row]{font-weight:inherit}
 #character-glass #cg-saving-throw-chart thead th:nth-child(2){inline-size:8%}
 #character-glass #cg-saving-throw-chart tbody+tbody tr:first-child>*{border-top:2px solid var(--cg-line)}
-#character-glass #cg-saving-throw-chart tr.cg-current-save>*{background:var(--cg-selected)!important;color:var(--cg-focus)!important;font-weight:700}
+#character-glass #cg-saving-throw-chart tbody:has(>tr.cg-current-save) th[scope="rowgroup"],
+#character-glass #cg-saving-throw-chart tr.cg-current-save>:not([scope="rowgroup"]){background:var(--cg-selected)!important;color:var(--cg-focus)!important;font-weight:700}
 #character-glass .cg-body-regions{position:fixed;inset:auto;margin:0;box-sizing:border-box;width:min(20rem,calc(100vw - 16px));max-width:calc(100% - 16px);max-height:min(31rem,calc(100dvh - 16px));overflow:auto;overscroll-behavior:contain;scrollbar-gutter:stable;padding:8px;background:var(--cg-panel);color:var(--cg-ink);border:1px solid var(--cg-bronze);border-radius:0;box-shadow:0 6px 13px #000a}
 #character-glass .cg-body-region-group{margin-top:8px}
-#character-glass .cg-body-region-group h3{font-size:.86em;line-height:1.2;margin:0 0 3px;color:var(--cg-gold)}
+#character-glass .cg-body-region-group summary{cursor:pointer;padding:5px 3px;color:var(--cg-gold);text-align:left;border-bottom:1px solid var(--cg-line)}
+#character-glass .cg-region-conditions{margin-top:9px}
+#character-glass .cg-region-conditions button{display:block;width:100%;white-space:normal;overflow-wrap:anywhere;padding:5px;text-align:left}
+#character-glass .cg-region-conditions small{display:block;color:var(--cg-muted);white-space:pre-wrap}
+#character-glass .cg-pinned-slots{position:absolute;inset:0;pointer-events:none;z-index:4}
+#character-glass .cg-pinned-slots .cg-body-slot{position:absolute;display:grid;grid-template:minmax(0,1fr)/minmax(0,1fr);place-items:center;pointer-events:auto;cursor:grab;width:var(--cg-slot-size);height:var(--cg-slot-size);padding:3px;min-width:0;min-height:0;box-sizing:border-box;overflow:hidden;background:var(--cg-inset);border:1px solid var(--cg-bronze)}
+#character-glass .cg-pinned-slots [data-cg-off-body]{border-style:dashed;opacity:.68}
+#character-glass .cg-pinned-slots .cg-body-slot:hover{border-color:var(--cg-focus)}
+#character-glass .cg-contour-hit[draggable=true]{cursor:grab}
+#character-glass .cg-contour-stage [data-cg-held-item] :is(image,foreignObject){pointer-events:visiblePainted;cursor:grab}
 #character-glass .cg-body-region-group>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px}
 #character-glass .cg-body-regions .cg-body-region-choice{width:100%;min-height:24px;justify-content:start;text-align:left;font-size:.9em;line-height:1.25;white-space:normal;overflow-wrap:break-word}
 #character-glass .cg-body-regions .cg-body-region-choice[aria-pressed="true"]{border-color:var(--cg-accent);background:var(--cg-selected)}
@@ -38006,9 +38173,52 @@ body[data-cg-mode="glass"] #dialog .cg-custom-coins button{overflow-wrap:anywher
 #character-glass .cg-drop-options label{display:grid;gap:4px;margin-top:8px}
 #character-glass .cg-drop-options select{inline-size:100%;min-inline-size:0}
 
-.modal[data-cg-attack-pages] .cg-attack-tabstrip{display:flex;flex-wrap:wrap;gap:5px;margin:0 0 8px}
-.modal[data-cg-attack-pages] .cg-attack-tabstrip .btn{padding:4px 9px;margin:0;min-height:32px}
-.modal[data-cg-attack-pages] .cg-attack-tabstrip [aria-pressed=true]{background:#2b2011!important;border-color:#b08a4c!important;color:#f0cb8a!important}
+#character-glass .cg-attack-tooltip [data-cg-matrix-ac]:has(button){padding:0}
+#character-glass .cg-attack-tooltip [data-cg-matrix-ac] button{
+ display:block;width:100%;min-width:0;padding:4px 0;border:0;background:none;color:inherit;font:inherit;cursor:pointer
+}
+#character-glass .cg-attack-tooltip [data-cg-matrix-ac] button:is(:hover,:focus-visible){box-shadow:inset 0 0 0 1px var(--cg-accent);color:var(--cg-accent)}
+@layer cg-popup-layout{
+html:root body[data-cg-mode="glass"] #modal-root .modal[data-cg-attack-pages]{
+ inline-size:min(36rem,var(--cg-popup-width,calc(100dvw - 24px)))!important;
+ block-size:min(42rem,var(--cg-popup-height,calc(100dvh - 24px)))!important;
+ display:flex!important;flex-flow:column nowrap;overflow:hidden!important
+}
+html:root body[data-cg-mode="glass"] #modal-root .modal[data-cg-attack-pages]>.folio48-tools{
+ display:flex!important;align-items:center;gap:6px;flex:none;flex-wrap:nowrap!important;margin:0 0 8px!important;padding:0!important;border-bottom:1px solid var(--cg-bronze)
+}
+html:root body[data-cg-mode="glass"] #modal-root .modal[data-cg-attack-pages]>.folio48-tools>.cg-popup-title{display:none!important}
+#modal-root .modal[data-cg-attack-pages] #sheet-panel-body13{display:flex;flex:1 1 auto;min-height:0;overflow:hidden}
+#modal-root .modal[data-cg-attack-pages] .attack-form42{width:100%;min-height:0;overflow:auto;overscroll-behavior:contain}
+#modal-root .modal[data-cg-attack-pages] .cg-attack-tabstrip{display:flex!important;flex:1;align-self:stretch;gap:3px;min-width:0}
+html:root body[data-cg-mode="glass"] #modal-root .cg-attack-tabstrip .btn{
+ flex:1;min-width:0!important;min-height:32px;padding:4px!important;margin:0!important;border:1px solid var(--cg-line)!important;
+ border-bottom:0!important;border-radius:6px 6px 0 0!important;background:var(--cg-inset)!important;color:var(--cg-muted)!important
+}
+html:root body[data-cg-mode="glass"] #modal-root .cg-attack-tabstrip .btn:is([aria-pressed=true],:hover,:focus-visible){
+ background:var(--cg-selected)!important;border-color:var(--cg-bronze)!important;color:var(--cg-accent)!important
+}
+html:root body[data-cg-mode="glass"] #modal-root .cg-attack-tabstrip .btn[aria-pressed=true]{box-shadow:inset 0 3px var(--cg-accent)!important}
+html:root body[data-cg-mode="glass"] #modal-root .modal[data-cg-attack-pages] .attack-form42 :is(.weapon-inputs48,[data-attack-settings44],.weapon-base48,label,.check,.actions,.grid){
+ justify-content:center!important;justify-items:center!important;text-align:center!important
+}
+html:root body[data-cg-mode="glass"] #modal-root .modal[data-cg-attack-pages] .attack-form42 :is(input:not([type=checkbox]),select,textarea,label){
+ margin-inline:auto!important;justify-self:center!important;text-align:center!important;text-align-last:center!important
+}
+#modal-root .modal[data-cg-attack-pages] .attack-form42 .cg-attack-page-off{display:none!important}
+#modal-root .modal[data-cg-attack-pages] .attack-form42 label{align-items:center!important}
+#modal-root .modal[data-cg-attack-pages] .attack-form42 label:not(.check){display:grid!important}
+#modal-root .modal[data-cg-attack-pages] .attack-form42 label.cg-attack-page-off{display:none!important}
+#modal-root .modal[data-cg-attack-pages] .attack-form42 .attack-roll-entry49>.actions{align-self:end!important}
+#modal-root .modal[data-cg-attack-pages] .attack-form42 .attack-section42 label{margin-block:5px!important}
+#modal-root .modal[data-cg-attack-pages] .attack-form42 .attack-section42>h3{margin:0 0 5px!important}
+}
+#modal-root .modal[data-cg-attack-pages] .attack-form42 :is(.kv,dl>div){
+ display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;text-align:center;align-items:center
+}
+#modal-root .modal[data-cg-attack-pages] .attack-form42 :is(.kv,dl>div)>*{margin-inline:0;text-align:center;overflow-wrap:anywhere}
+#modal-root .modal[data-cg-attack-pages] .attack-form42 .attack-section42{margin-top:6px;padding-block:6px}
+#modal-root .modal[data-cg-attack-pages] #attack-result18{margin:0 0 8px;padding:8px;color:var(--cg-accent)}
 .modal[data-cg-attack-pages] .cg-attack-page-off,
 .modal[data-cg-attack-pages] .weapon-inputs48:not(:has(>:not(.cg-attack-page-off))),
 .modal[data-cg-attack-pages] .weapon-calculation48:not(:has(>:not(.cg-attack-page-off,.weapon-inputs48),.weapon-inputs48>:not(.cg-attack-page-off))){display:none!important}
@@ -38061,6 +38271,7 @@ body[data-cg-mode="glass"] #dialog .cg-custom-coins button{overflow-wrap:anywher
 /* Keep the row tint above table cell background shorthands. */
 @layer cg-row-hover{
  @media(hover:hover){
+  #cg-saving-throw-chart tbody:has(>tr:hover) th[scope="rowgroup"],
   table tr:hover:not(:has(table:hover)) > :is(th,td){--cg-row-hover:rgb(213 167 91 / .10);background-image:linear-gradient(var(--cg-row-hover),var(--cg-row-hover))!important}
   #character-glass .cg-attack-tooltip [data-cg-matrix-column-hover]{--cg-row-hover:rgb(213 167 91 / .22);background-image:linear-gradient(var(--cg-row-hover),var(--cg-row-hover))!important}
   #character-glass .cg-attack-tooltip [data-cg-matrix-column-hover]:hover{--cg-row-hover:rgb(213 167 91 / .34)}
@@ -38326,6 +38537,12 @@ function createGlassModel() {
     const item = readItem(id);
     if (!eligibleMove(id, destination)) throw new Error('Choose a different valid carrying location.');
     return inventory.commit('Move ' + item.name, () => moveRecord(item, destination));
+  }
+
+  function returnToList(id) {
+    const entry=readItem(id);
+    if(!partsFor(entry).length)throw Error('This item is not on the mannequin.');
+    return inventory.commit('Unequip '+entry.name,()=>moveRecord(entry,inventory.ensurePlacementLocation()));
   }
 
   function canUnpack(id) {
@@ -38638,7 +38855,7 @@ function createGlassModel() {
   }
 
   return {model, character, items, partsFor, equippedAt, itemById, itemWeight, formatWeight, bulk,
-    eligibleMove, moveItem, canPack, canUnpack, unpackItem, wearOn, applyItemPlacement, heldHandRegions, handConflicts, isCarriedInArms, handsBusyWithArms, carryInArms, use, floorLocations, moveToFloor, rename, equip, add, purchase, openItem, openPickup, characterId, appearance, setAppearance, itemPositions, itemPlacementOptions, itemPositionParts:positionParts, normalWeaponPlacement, isEquipped, equipSlots};
+    eligibleMove, moveItem, canPack, canUnpack, unpackItem, returnToList, wearOn, applyItemPlacement, heldHandRegions, handConflicts, isCarriedInArms, handsBusyWithArms, carryInArms, use, floorLocations, moveToFloor, rename, equip, add, purchase, openItem, openPickup, characterId, appearance, setAppearance, itemPositions, itemPlacementOptions, itemPositionParts:positionParts, normalWeaponPlacement, isEquipped, equipSlots};
 }
 
 
@@ -38949,13 +39166,13 @@ function glassCoverageRegions(coarse,detail,parts,back) {
  return parts.map(id=>id==="torso"?coarse[back?"back":"torso"]:detail[id]).filter(Boolean);
 }
 
-function glassBodyRegionChoices(selected) {
+function glassBodyRegionChoices(selected,conditions) {
  const choice=(id,label)=>'<button type="button" class="cg-button cg-body-region-choice" data-cg-act="body-region" data-cg-id="'+id+'" aria-pressed="'+(id===selected)+'">'+label+'</button>';
  const groups=[...new Set(GLASS_BODY_PARTS.map(part=>part.group))];
  return choice(GLASS_ARMOR_SELECTION,"Armor coverage")+groups.map(group=>
-  '<section class="cg-body-region-group" aria-label="'+group+'"><h3>'+group+'</h3><div>'+
+  '<details class="cg-body-region-group"'+(GLASS_BODY_PART_BY_ID.get(selected)?.group===group?' open':'')+'><summary>'+group+'</summary><div>'+
   GLASS_BODY_PARTS.filter(part=>part.group===group).map(({id,label})=>choice(id,label)).join("")+
-  '</div></section>').join("");
+  '</div></details>').join("")+conditions;
 }
 
 function glassSlotItems(model,part) {
@@ -39119,7 +39336,7 @@ function glassNonproficiencyPenalty(model,item){
  const character=model.character();
  const source=model.model().state.settings?.sepiaBridge?.maps?.items?.[item.id]?.original??item;
  const training=window.SepiaMerged.weaponProficiency(character,source);
- return training.resolved&&!training.proficient?training.penalty:null;
+ return training.resolved&&!training.proficient&&training.penalty<0?training.penalty:null;
 }
 
 const glassUnidentifiedAttribute=state=>state?' data-cg-unidentified':"";
@@ -39353,7 +39570,9 @@ function renderGlassMannequin(back,selectedPart,model,preview=false) {
  const coarse={...pose,head:head.head,neck:head.neck};
  const zones=glassPoseRegions(coarse,back);
  const zoneEntries=Object.entries(zones);
- const armorPaint=glassBodyArmorItems(model).map(row=>{
+ const armorRows=glassBodyArmorItems(model);
+ const unknownArmor=armorRows.filter(row=>glassUnidentified(model,row));
+ const armorPaint=armorRows.map(row=>{
   const pieces=glassArmorPieces(row);
   const path=glassCoverageRegions(coarse,zones,pieces,back).map(glassContourPath).join("");
   return path?'<path class="cg-armor-paint'+(pieces?' cg-piecemeal-paint':'')+'" data-cg-armor-item="'+escapeGlass(row.id)+'"'+
@@ -39410,9 +39629,15 @@ function renderGlassMannequin(back,selectedPart,model,preview=false) {
    if(front)markers.push(front);
   }
   if(!preview){
-   const item=equipped.find(row=>penalties.has(row.id)),penalty=penalties.get(item?.id)??null;
+   const carried=equipped.find(row=>heldIds.has(row.id));
+   const unknown=carried?glassUnidentified(model,carried):equipped.some(row=>glassUnidentified(model,row))||unknownArmor.some(row=>{
+    const coverage=glassArmorPieces(row);
+    return coverage?coverage.some(id=>glassRegionsOverlap(id,key)):!glassRegionContains("head",key);
+   });
+   const penalty=penalties.get(carried?.id)??null;
+   const description=[unknown?"Unidentified":"",penalty===null?"":glassPenaltyLabel(penalty)].filter(Boolean).join(" · ");
    hits.push('<button type="button" class="cg-region cg-contour-hit'+(worn.length?' cg-worn':'')+(key===selectedPart?' cg-current':'')+'" style="'+style+'"'+(spec.area?' tabindex="-1"':'')+' data-cg-act="part" data-cg-id="'+key+'" aria-label="'+escapeGlass(label+(worn.length?', equipped gear':equipped.length?', carried gear':''))+'" aria-pressed="'+(key===selectedPart)+'"'+
-    (penalty===null?' title="'+escapeGlass(label)+'"':glassPenaltyAttribute(penalty)+' aria-description="'+glassPenaltyLabel(penalty)+'"')+'></button>');
+    (description?glassUnidentifiedAttribute(unknown)+glassPenaltyAttribute(penalty)+' aria-description="'+description+'"':' title="'+escapeGlass(label)+'"')+'></button>');
   }
  }
  const [packRear,packFront]=glassPackPlanes(back,pack,model,zones[back?"back":"chest"]||zones.torso||[],preview);
@@ -39487,8 +39712,8 @@ function createGlassAttributeEffects(root,app,model,temporary,renderStats){
  catalog.className="cg-attribute-dialog";
  catalog.setAttribute("aria-labelledby","cg-attribute-catalog-title");
  catalog.innerHTML='<div class="cg-pane-head"><h2 id="cg-attribute-catalog-title"></h2><button type="button" class="cg-back-arrow" aria-label="Close" title="Close" autofocus>×</button></div>'+
-  '<form class="cg-attribute-adjustment"><label for="cg-attribute-adjustment-input">Temporary adjustment</label>'+
-  '<div class="cg-attribute-adjustment-actions"><input id="cg-attribute-adjustment-input" type="number" step="1" required>'+
+  '<form class="cg-attribute-adjustment">'+
+  '<div class="cg-attribute-adjustment-actions"><input id="cg-attribute-adjustment-input" aria-label="Temporary adjustment" type="number" step="1" required>'+
   '<button class="cg-button" type="submit">Apply</button><button class="cg-button" type="button" data-cg-attribute-reset>Reset</button></div>'+
   '<p class="cg-muted">The tooltip shows the effects of the adjusted score.</p>'+
    '<p class="cg-attribute-adjustment-status" role="status"></p></form>'+
@@ -39739,11 +39964,44 @@ function createGlassCarryControls(root,app,model) {
  const group=document.createElement("div");
  group.className="cg-carry-actions";
  group.setAttribute("role","group");
- group.setAttribute("aria-label","Weight and purse");
+ group.setAttribute("aria-label","Experience, weight and purse");
  group.hidden=true;
  group.innerHTML='<button type="button" class="cg-button cg-carry-weight" data-cg-carry="encumbrance" aria-haspopup="dialog"><img src="'+GLASS_CARRY_ART.scales+'" alt=""><span class="cg-carry-mass"></span></button>'+
   '<button type="button" class="cg-button cg-carry-purse" data-cg-carry="purse" aria-haspopup="dialog">'+purseSymbol()+'<span class="cg-purse-balance"></span></button>';
+ const xpButton=document.createElement("button");
+ xpButton.type="button";
+ xpButton.id="cg-experience";
+ xpButton.className="cg-button";
+ xpButton.setAttribute("aria-haspopup","dialog");
+ xpButton.innerHTML='<span class="cg-carry-mass"><span></span><span></span></span>';
+ group.prepend(xpButton);
  tabs.append(tabList,group);
+ function openExperience(event){
+  event.preventDefault();
+  event.stopPropagation();
+  app.panel("xp");
+ }
+ xpButton.addEventListener("contextmenu",openExperience);
+ xpButton.addEventListener("click",openExperience);
+ document.getElementById("modal-root").addEventListener("click",event=>{
+  const change=event.target.closest("[data-cg-xp-action]");
+  if(!change)return;
+  const editor=change.closest(".cg-xp-editor");
+  try{
+   const trial=app.rules.copy(model.character());
+   app.rules.assert(trial.id===editor.dataset.owner,"Reopen Experience for the current character.");
+   delete trial.updated;
+   const expected=JSON.stringify(trial);
+   const amount=editor.querySelector("#cg-xp-amount").valueAsNumber;
+   const purpose=editor.querySelector("#cg-xp-purpose").value;
+   app.rules.adjustExperience(trial,app.state(),change.dataset.cgXpAction,amount,purpose);
+   app.ui310.commit(trial,expected);
+   app.render();
+   refresh(true);
+  }catch(error){
+   editor.querySelector('[role="alert"]').textContent=error.message;
+  }
+ });
 
  const nativeCoins={pp:"Platinum",gp:"Gold",ep:"Electrum",sp:"Silver",cp:"Copper"};
  const bands=inventory.encumbranceBands();
@@ -39831,6 +40089,17 @@ function createGlassCarryControls(root,app,model) {
   group.hidden=!valid;
   if(!valid)return;
   const core=coreModel(),totals=core.totals(),load=carryLoad(totals);
+  const character=model.character();
+  xpButton.hidden=app.rules.SEP.isMonster(character);
+  if(!xpButton.hidden){
+   const next=app.rules.nextXP(character,app.state());
+   const capped=character.level>=(app.rules.classCap(character)||100);
+   const gap=capped?"Level limit":next===null?"Next unknown":format(Math.max(0,next-character.xp))+" to next";
+   const [total,remaining]=xpButton.querySelectorAll(".cg-carry-mass>span");
+   total.textContent=format(character.xp)+" XP";
+   remaining.textContent=gap;
+   xpButton.setAttribute("aria-label","Experience, "+total.textContent+", "+gap+", "+format(character.reserveXP??0)+" in reserve");
+  }
   const carryButton=group.querySelector(".cg-carry-weight");
   const coinButton=group.querySelector(".cg-carry-purse");
   const current=model.formatWeight(load.weight),max=model.formatWeight(capacity);
@@ -39986,7 +40255,14 @@ function createGlassAttackScreen(app){
   const panel=modalRoot.querySelector('.modal[data-sheet-panel13="attack"]');
   if(!panel){observer?.disconnect();return;}
   const form=panel.querySelector(".attack-form42");
-  if(!form||form.previousElementSibling?.classList.contains("cg-attack-tabstrip"))return;
+  const tools=panel.querySelector(".folio48-tools");
+  if(!form||!tools)return;
+  const previous=tools.querySelector(".cg-attack-tabstrip");
+  if(previous&&form.hasAttribute("data-cg-attack-layout"))return;
+  previous?.remove();
+  form.setAttribute("data-cg-attack-layout","");
+  const result=form.querySelector("#attack-result18");
+  if(result)form.prepend(result);
   panel.setAttribute("data-cg-attack-pages","");
   const nav=document.createElement("nav");
   nav.className="cg-attack-tabstrip";
@@ -40004,15 +40280,14 @@ function createGlassAttackScreen(app){
   }
   for(const node of form.children){
    if(node===weaponSettings)continue;
-   add(node.querySelector('[data-field="combat.damageDice"]')?"Damage":"Roll",node);
+   add("Roll",node);
   }
   for(const node of weaponSettings?.children||[]){
    if(node!==setup)add(node.id==="attack-preview18"?"Roll":"Settings",node);
   }
   for(const node of setup?.children||[]){
    let label="Settings";
-   if(node.matches(".greyhawk-options20")||node.querySelector("#attack-other18"))label="Modifiers";
-   else if(node.querySelector("#attack-weapon42,#attack-mode28,#attack-armor18"))label="Target";
+   if(node.querySelector("#attack-weapon42,#attack-mode28,#attack-armor18"))label="Target";
    add(label,node);
   }
   function select(view){
@@ -40022,8 +40297,9 @@ function createGlassAttackScreen(app){
    }
    for(const control of nav.children)control.setAttribute("aria-pressed",String(control.textContent===view));
    panel.scrollTop=0;
+   form.scrollTop=0;
   }
-  for(const label of ["Roll","Target","Modifiers","Settings","Damage"]){
+  for(const label of ["Roll","Target","Settings"]){
    if(!nodes.has(label))continue;
    const control=document.createElement("button");
    control.type="button";
@@ -40032,16 +40308,36 @@ function createGlassAttackScreen(app){
    control.addEventListener("click",()=>select(label));
    nav.append(control);
   }
-  form.before(nav);
+  tools.querySelector(".modal-exit78").before(nav);
   select(nodes.has(page)?page:"Roll");
  }
- return ()=>{
+ return choice=>{
   page="Roll";
   app.panel("attack");
   observer?.disconnect();
   observer=new MutationObserver(layout);
   observer.observe(modalRoot,{childList:true,subtree:true});
   layout();
+  if(!choice)return;
+  const field=id=>modalRoot.querySelector("#"+id);
+  const method=field("attack-roll-mode49");
+  if(!method)return;
+  if(choice.roll!=null){
+   field("attack-manual49").value=choice.roll;
+   method.value="manual";
+  }else{
+   // Keep the selected physical armor for weapon adjustments while targeting the clicked total AC.
+   const defense=app.attackMatrix(app.current()).preview?.defense;
+   if(defense&&!defense.custom){
+    field("attack-ac-adjust18").value=choice.ac-defense.base-defense.shield;
+   }else{
+    field("attack-armor18").value="custom";
+    field("attack-ac18").value=choice.ac;
+   }
+   method.value="automatic";
+  }
+  method.dispatchEvent(new Event("change",{bubbles:true}));
+  field("attack-roll42").click();
  };
 }
 
@@ -40225,6 +40521,13 @@ function glassArmorCombinations(edition){
   glassPiecemealArmorReference();
 }
 
+function glassMeleeAdjustment(table,row,column,prone){
+ const index=table.columns.findIndex(entry=>entry.ac===column);
+ const weaponModifier=row.values[index];
+ const proneModifier=prone&&row.starred?(table.prone[column]??0):0;
+ return {weaponModifier,proneModifier,modifier:Number.isFinite(weaponModifier)?weaponModifier+proneModifier:weaponModifier};
+}
+
 function glassCoverReference(){
  return glassAcReferenceTable("Mass-combat missile damage",["Target protection","Damage adjustment"],[
   ["Arrow slit","−90%"],
@@ -40239,7 +40542,9 @@ function glassCoverReference(){
    ["25%","+2","+1"],["50%","+4","+2"],["75%","+7","+3"],["90%","+10","+4"]
   ],"cg-cover-modifier-grid")+
   '<p class="cg-ac-reference-note">These bonuses improve the target’s AC against missile fire. Subtract the bonus from descending AC.</p>'+
-  CharacterGlassRuleCitation("AD&D Dungeon Masters Guide (1e)","p. 64 · Concealment and Cover");
+  CharacterGlassRuleCitation("AD&D Dungeon Masters Guide (1e)","p. 64 · Concealment and Cover")+
+  '<p class="cg-ac-reference-note cg-ac-reference-prose">Making your body a smaller target counts as concealment. A body shield provides cover only, even if it hides you completely. Your position is known, so a missile that penetrates the shield hits you. Clear glass and solid wood count the same for concealment.</p>'+
+  CharacterGlassRuleCitation("Character Glass campaign rules","Body shields and concealment");
 }
 function glassShieldSizeReference(){
  return glassAcReferenceTable("Ordinary shield protection",["Shield","AC bonus","Attacks covered per round"],[
@@ -40299,24 +40604,23 @@ function createGlassArmorReference(root,table,onClose) {
   if(page==="shield"){content.innerHTML=glassShieldSizeReference();return;}
   if(page==="cover"){content.innerHTML=glassCoverReference();return;}
   if(page==="prone"){
-   columns=table.columns.filter(({ac})=>Object.hasOwn(table.prone,ac));
-   rows=[["Starred melee weapons",columns.map(({ac})=>table.prone[ac]),""]];
-   description="In Character Glass, add these modifiers to the normal weapon adjustments for starred weapons against the armor shown.";
-   locator="p. 14";
+   rows=table.rows.map(row=>[row.label,columns.map(({ac})=>glassMeleeAdjustment(table,row,ac,true).modifier),row.starred?"†":""]);
+   description="These totals include the normal melee adjustment. Weapons marked with a dagger add +3 against plate with a shield, +2 against plate alone or chain with a shield, and +1 against chain alone.";
+   locator="pp. 13–14, correction p. 67";
   }else if(page==="missile"){
    rows=glassGreyhawkMissiles.map(([name,max,values])=>[name,values.map(ranges=>ranges[Number(range.value)]),max+"″ max"]);
    description="Greyhawk’s weapon-versus-armor adjustments vary by range band. Each band covers one third of the weapon’s maximum range. Apply any separate attack-roll range modifier to the attack roll.";
    locator="p. 14";
   }else{
-   rows=table.rows.map(({label,values,starred})=>[label,values,starred?"*":""]);
-   description="Positive modifiers help the attacker. Negative modifiers help the defender. A star marks weapons with a separate prone modifier.";
+   rows=table.rows.map(({label,values,starred})=>[label,values,starred?"†":""]);
+   description="Positive modifiers help the attacker. Negative modifiers help the defender. A dagger marks weapons with a separate prone modifier.";
    locator="pp. 13–14, correction p. 67";
   }
   const title=page==="prone"?"Dismounted and prone modifiers":page==="missile"?"Missile weapon modifiers":"Melee weapon modifiers";
   content.innerHTML='<p class="cg-ac-reference-note'+(page==="missile"?" cg-ac-reference-prose":"")+'">'+description+'</p><table class="cg-ac-reference-grid" aria-label="'+title+'"><thead><tr><th scope="col">Weapon</th>'+
    columns.map(({ac,label})=>'<th scope="col" title="'+escapeGlass(label)+'"'+(column===ac?' class="cg-reference-current" aria-label="'+escapeGlass(label)+', current armor type"':'')+'>'+escapeGlass(glassGreyhawkArmorNames[ac-2])+'<small>AC '+ac+'</small></th>').join("")+
    '</tr></thead><tbody>'+rows.map(([name,values,note])=>'<tr><th scope="row">'+escapeGlass(name)+
-    (note==="*"?'<abbr title="See dismounted and prone">*</abbr>':note?'<small>'+escapeGlass(note)+'</small>':"")+
+    (note==="†"?'<abbr title="See Dismounted &amp; Prone">†</abbr>':note?'<small>'+escapeGlass(note)+'</small>':"")+
     '</th>'+columns.map(({ac},i)=>cell(values[i],ac)).join("")+'</tr>').join("")+'</tbody></table>'+
    CharacterGlassRuleCitation(glassGreyhawkTitle,locator)+(page==="prone"?glassProneCampaignSource():"");
  }
@@ -40366,7 +40670,8 @@ function createGlassCombatProfile(root,app,model,render,centerFigureView) {
  const tip=document.createElement("div");
  tip.id="cg-attack-tooltip";
  tip.className="cg-attack-tooltip";
- tip.setAttribute("role","tooltip");
+ tip.setAttribute("role","group");
+ tip.setAttribute("aria-label","Attack matrix");
  tip.hidden=true;
  const acTip=document.createElement("div");
  acTip.id="cg-ac-tooltip";
@@ -40435,11 +40740,10 @@ function createGlassCombatProfile(root,app,model,render,centerFigureView) {
   }
   const prone=page==="prone";
   return table.rows.map(row=>{
-   const weaponModifier=row.values[index];
-   const proneModifier=prone&&row.starred?(table.prone[column]??0):0;
-   return {id:prone?"prone:"+row.id:row.id,name:row.label,situation:prone?"prone":"",
-    modifier:Number.isFinite(weaponModifier)?weaponModifier+proneModifier:weaponModifier,
-    proneModifier,detail:proneModifier?"+"+proneModifier+" AC from prone":""};
+   const adjustment=glassMeleeAdjustment(table,row,column,prone);
+   const {weaponModifier,proneModifier}=adjustment;
+   const detail=proneModifier?"Melee "+(weaponModifier>0?"+":"")+weaponModifier+" · Prone +"+proneModifier:"";
+   return {id:prone?"prone:"+row.id:row.id,name:row.label,situation:prone?"prone":"",...adjustment,detail};
   });
  }
 
@@ -40552,7 +40856,12 @@ function createGlassCombatProfile(root,app,model,render,centerFigureView) {
  }
 
  function rollCell(tag,value,ac){
-  return '<'+tag+(tag==='th'?' scope="col"':'')+' data-cg-matrix-ac="'+ac+'">'+label(value)+'</'+tag+'>';
+  const header=tag==="th";
+  const actionable=Number.isFinite(matrix?.base)&&(header||Number.isInteger(value)&&value>=1&&value<=20);
+  const action=header?'data-cg-target-ac="'+ac+'" aria-label="Roll against AC '+ac+'"':
+   'data-cg-d20="'+value+'" aria-label="Use d20 roll '+value+'"';
+  const content=actionable?'<button type="button" '+action+'>'+label(value)+'</button>':label(value);
+  return '<'+tag+(header?' scope="col"':'')+' data-cg-matrix-ac="'+ac+'">'+content+'</'+tag+'>';
  }
 
  function progression(){
@@ -40580,7 +40889,7 @@ function createGlassCombatProfile(root,app,model,render,centerFigureView) {
   const activeRoll=!error&&(matrix.equipped||matrix.selected42);
   const rollRow=activeRoll?'<tr data-cg-matrix-adjusted><th scope="row">Roll</th>'+
    cells.map(({ac,needed})=>rollCell('td',needed,ac)).join("")+'</tr>':"";
-  const detail=activeRoll?" · "+weapon.name+" · "+(mode==="ranged"?"Missile":"Melee")+
+  const detail=activeRoll?" · "+weapon.name+" · "+(mode==="throw"?"Thrown":mode==="ranged"?"Missile":"Melee")+
    (mod?" · "+(mod<0?"−"+Math.abs(mod):"+"+mod)+" to hit":""):error?" · "+error:"";
   const rows='<table class="cg-current-matrix"><thead><tr><th scope="col">AC</th>'+
    cells.map(({ac})=>rollCell('th',ac,ac)).join("")+'</tr></thead><tbody>'+baseRow+rollRow+'</tbody></table>'+
@@ -40600,9 +40909,10 @@ function createGlassCombatProfile(root,app,model,render,centerFigureView) {
    Array.from(armorPreviews,([key,entry])=>'<option value="'+key+'"'+(armorPreview===entry?" selected":"")+'>'+label(entry.name)+'</option>').join("")+'</select>';
   const ranges=acPage==="missile"?'<div class="cg-ac-band"><label for="cg-ac-range">Range</label> '+
    '<select id="cg-ac-range" data-cg-ac-range>'+glassMissileRanges.map((name,i)=>'<option value="'+i+'"'+(rangeBand===i?' selected':'')+'>'+name+'</option>').join("")+'</select></div>':"";
-  const prone=acPage==="prone"?'<p class="cg-ac-situation-note">Against plate or chain, starred weapons add the prone modifier to their melee adjustment. Each dagger marks +1 AC from prone.</p>':"";
+  const prone=acPage==="prone"?'<p class="cg-ac-situation-note">Against plate or chain, weapons with one or more dagger symbols include the prone modifier in the AC shown. Each dagger adds 1 to AC.</p>':"";
+  const coverNote=acPage==="missile"?'<p class="cg-ac-situation-note">A smaller target counts as concealment. A body shield provides cover only, even with full coverage. See Cover &amp; Concealment in Show tables.</p>':"";
   const missileShield=acPage==="missile"&&armor.missileShieldAdjustment!==0;
-  const shieldNote=missileShield?'<p class="cg-ac-situation-note">'+label(armor.shield.name)+' provides an extra −1 AC against small missiles it can cover.</p>':"";
+  const shieldNote=coverNote+(missileShield?'<p class="cg-ac-situation-note">'+label(armor.shield.name)+' provides an extra −1 AC against small missiles it can cover.</p>':"");
   const source=acPage==="grapple"?glassGrappleRules()+glassGrappleArmorReference():CharacterGlassRuleCitation(glassGreyhawkTitle,
    acPage==="missile"?"p. 14":"pp. 13–14, correction p. 67")+
    (missileShield?glassShieldSource()+CharacterGlassRuleCitation("Character Glass campaign rules","Equipped shields against small missiles"):"")+
@@ -40704,6 +41014,13 @@ function createGlassCombatProfile(root,app,model,render,centerFigureView) {
    refreshAcTip('[data-cg-ac-page="'+page+'"]');
    return;
   }
+  const cell=event.target.closest("[data-cg-target-ac],[data-cg-d20]");
+  if(cell&&tip.contains(cell)){
+   const {cgTargetAc,cgD20}=cell.dataset;
+   hideTip();
+   openAttack(cgD20==null?{ac:Number(cgTargetAc)}:{roll:Number(cgD20)});
+   return;
+  }
   const attack=event.target.closest("[data-cg-combat-attack]");
   if(attack){hideTip();openAttack();return;}
   const ac=event.target.closest("[data-cg-combat-ac]");
@@ -40752,6 +41069,11 @@ function createGlassCombatProfile(root,app,model,render,centerFigureView) {
    event.stopImmediatePropagation();
    openMenu("camera",expand);
    return;
+  }
+  if(event.target.matches("[data-cg-combat-attack]")&&event.key==="ArrowDown"){
+   event.preventDefault();
+   showTip(event.target);
+   tip.querySelector("button")?.focus({preventScroll:true});
   }
   if(event.target.matches("[data-cg-combat-ac]")&&event.key==="ArrowDown"){
    event.preventDefault();
@@ -41406,7 +41728,18 @@ function createGlassBodyConditions(root,app,model,render){
   if(editing&&model.character()?.id===editing.owner)focusRegion(editing.part,editing.id);
   editing=null;
  });
- return {draw,paint,close:()=>{closeMenu();if(dialog.open)dialog.close();}};
+ function menuEntries(){
+  const entries=records().filter(row=>GLASS_BODY_PART_BY_ID.has(row.part));
+  if(!entries.length)return "";
+  return '<section class="cg-region-conditions"><h3>Conditions</h3>'+entries.map(record=>{
+   const region=GLASS_BODY_PART_BY_ID.get(record.part);
+   const note=record.notes||presets.get(record.preset)?.note;
+   return '<button class="cg-button" type="button" data-cg-act="show-condition" data-cg-id="'+region.id+'">'+
+    '<strong>'+escapeGlass(record.title)+'</strong> · '+escapeGlass(region.label)+
+    (note?'<small>'+escapeGlass(note)+'</small>':'')+'</button>';
+  }).join("")+'</section>';
+ }
+ return {draw,paint,menuEntries,close:()=>{closeMenu();if(dialog.open)dialog.close();}};
 }
 
 function positionGlassFigurePopover(menu,button){
@@ -41594,7 +41927,7 @@ function bootstrapGlass(){
  }
 
  bodyMenu.addEventListener("beforetoggle",event=>{
-  if(event.newState==="open")bodyMenu.innerHTML=glassBodyRegionChoices(part);
+  if(event.newState==="open")bodyMenu.innerHTML=glassBodyRegionChoices(part,bodyConditions.menuEntries());
  });
  bodyMenu.addEventListener("toggle",()=>{
   const opened=bodyMenu.matches(":popover-open");
@@ -41714,6 +42047,7 @@ function bootstrapGlass(){
   const acHeader=combatProfile.header();
   const armorButton='<button type="button" class="cg-button cg-armor-control" data-cg-act="armor-slot" aria-label="Body regions" popovertarget="cg-body-regions" aria-controls="cg-body-regions" aria-expanded="'+bodyMenu.matches(":popover-open")+'" aria-pressed="'+(part===GLASS_ARMOR_SELECTION)+'" title="Body regions">'+GLASS_BODY_ICON+'</button>';
   target.innerHTML='<div class="cg-pane-head">'+armorButton+acHeader+callbackButton("flip",back?"Show front":"Show back",{icon:"option:glass-flip",pressed:back})+'</div><div class="cg-stage-slot">'+renderGlassMannequin(back,part,model)+figureExpandButton()+'</div>'+renderFigureFooter();
+  prepareEquipment(target.querySelector(".cg-stage-slot"));
   positionBodyMenu();
   bodyConditions.draw();
  }
@@ -41726,16 +42060,18 @@ function bootstrapGlass(){
   if(target.hidden){target.innerHTML="";return;}
   const equipped=glassSlotItems(model,activePart);
   target.setAttribute("aria-label",label+" equipment slot");
-  target.innerHTML=equipped.length?equipped.map(row=>{
+  target.innerHTML=equipped.length?equipped.map(slotButton).join(""):
+   '<span class="cg-body-slot cg-slot-placeholder" aria-hidden="true">'+slotPlaceholder(activePart)+'</span>';
+  positionBodySlots();
+ }
+
+ function slotButton(row){
    const id=escapeGlass(row.id),name=escapeGlass(row.name);
    const unidentified=glassUnidentified(model,row),penalty=glassNonproficiencyPenalty(model,row);
    const description=[unidentified?"Unidentified":"",penalty===null?"":glassPenaltyLabel(penalty)].filter(Boolean).join(" · ");
    return '<button class="cg-button cg-body-slot" type="button" data-cg-act="slot-item" draggable="true" data-cg-item="'+id+'" data-cg-id="'+id+'" aria-label="'+name+'"'+
     glassUnidentifiedAttribute(unidentified)+glassPenaltyAttribute(penalty)+
-    (description?' aria-description="'+description+'"':'')+(penalty===null?' title="'+name+'"':'')+'>'+itemImageGlass(row)+'</button>';
-  }).join(""):
-   '<span class="cg-body-slot cg-slot-placeholder" aria-hidden="true">'+slotPlaceholder(activePart)+'</span>';
-  positionBodySlots();
+    (description?' aria-description="'+description+'"':'')+(description?'':' title="'+name+'"')+'>'+itemImageGlass(row)+'</button>';
  }
 
  function slotPlaceholder(zone){
@@ -41752,6 +42088,111 @@ function bootstrapGlass(){
   }
   const shape=zone==="neck"?"necklace":zone.endsWith("Arm")?"arm":"leg";
   return '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="'+GLASS_GEAR_OUTLINES[shape]+'" fill="currentColor"/></svg>';
+ }
+
+ // Store normalized coordinates so manual positions follow a resized or expanded mannequin.
+ function pinnedSlots(){
+  const pins=model.model().state.settings.characterGlassPinnedSlots;
+  if(!Array.isArray(pins))return [];
+  const found=new Set();
+  return pins.filter(pin=>{
+   if(!pin||!itemBy(pin.id)||found.has(pin.id))return false;
+   found.add(pin.id);
+   return true;
+  });
+ }
+
+ function savePins(pins){
+  integration.commit("Arrange equipment slots",()=>{
+   const settings=model.model().state.settings;
+   if(pins.length)settings.characterGlassPinnedSlots=pins;
+   else delete settings.characterGlassPinnedSlots;
+  });
+  render();
+ }
+
+ function setPin(id,enabled,point){
+  const pins=pinnedSlots().filter(pin=>pin.id!==id);
+  if(enabled&&itemBy(id))pins.unshift({id,...point});
+  savePins(pins);
+ }
+
+ function prepareEquipment(stage){
+  for(const region of stage.querySelectorAll(".cg-contour-hit")){
+   const key=region.dataset.cgId;
+   const occupants=glassSlotItems(model,key);
+   const primary=occupants.find(row=>model.heldHandRegions(row).some(hand=>glassRegionContains(hand,key)))||
+    occupants.find(row=>model.partsFor(row).includes(key))||
+    occupants.find(row=>!glassIsBodyArmor(row,model.partsFor(row)))||occupants[0];
+   if(!primary)continue;
+   region.draggable=true;
+   region.dataset.cgDragItem=primary.id;
+  }
+  const pins=pinnedSlots();
+  if(!pins.length)return;
+  const layer=document.createElement("div");
+  layer.className="cg-pinned-slots";
+  layer.setAttribute("role","group");
+  layer.setAttribute("aria-label","Pinned equipment");
+  layer.innerHTML=pins.map(pin=>slotButton(itemBy(pin.id))).join("");
+  stage.append(layer);
+  for(const button of layer.children){
+   button.toggleAttribute("data-cg-off-body",!model.partsFor(itemBy(button.dataset.cgItem)).length);
+  }
+ }
+
+ function positionPins(stage){
+  const layer=stage.querySelector(".cg-pinned-slots");
+  if(!layer||!stage.clientWidth||!stage.clientHeight)return;
+  const frame=stage.getBoundingClientRect(),width=stage.clientWidth,height=stage.clientHeight;
+  const pins=pinnedSlots(),gap=4;
+  const expand=stage.querySelector(".cg-stage-expand");
+  let size=Math.min(50,Math.floor(width/5),Math.floor(height/3));
+  const candidates=[];
+  const head=stage.querySelector('.cg-contour-hit[data-cg-id="head"]')?.getBoundingClientRect();
+  // Fill the top, left, right and bottom edges in turn, keeping the expand control accessible.
+  function buildPositions(){
+   candidates.length=0;
+   const columns=Math.floor((width-gap)/(size+gap)),rows=Math.floor((height-gap)/(size+gap));
+   const push=(col,row,priority)=>{
+    const x=gap+col*(width-2*gap-size)/Math.max(1,columns-1);
+    const y=gap+row*(height-2*gap-size)/Math.max(1,rows-1);
+    if(expand&&x+size>=expand.offsetLeft-gap&&y<=expand.offsetTop+expand.offsetHeight+gap)return;
+    const coversHead=head&&x+size+gap>(head.left-frame.left)*width/frame.width&&x-gap<(head.right-frame.left)*width/frame.width&&
+     y+size+gap>(head.top-frame.top)*height/frame.height&&y-gap<(head.bottom-frame.top)*height/frame.height;
+    candidates.push({x,y,priority:coversHead?4:priority});
+   };
+   for(let col=0;col<columns;col++)push(col,0,0);
+   for(let row=1;row<rows-1;row++)push(0,row,1);
+   for(let row=1;row<rows-1;row++)push(columns-1,row,2);
+   if(rows>1)for(let col=0;col<columns;col++)push(col,rows-1,3);
+  }
+  buildPositions();
+  while(candidates.length<pins.length&&size>16){size-=2;buildPositions();}
+  if(size<1)return;
+  layer.style.setProperty("--cg-slot-size",size+"px");
+  const occupied=[];
+  const available=point=>!occupied.some(p=>Math.abs(point.x-p.x)<size+2&&Math.abs(point.y-p.y)<size+2);
+  const buttons=new Map([...layer.children].map(node=>[node.dataset.cgItem,node]));
+  const manual=pin=>Number.isFinite(pin.x)&&Number.isFinite(pin.y);
+  pins.sort((a,b)=>Number(manual(b))-Number(manual(a)));
+  for(const pin of pins){
+   const button=buttons.get(pin.id);
+   if(!button)continue;
+   const zone=model.partsFor(itemBy(pin.id))[0];
+   const body=stage.querySelector('.cg-contour-hit[data-cg-id="'+zone+'"]')?.getBoundingClientRect();
+   const x=manual(pin)?Math.round(pin.x*width-size/2):body?((body.x+body.width/2-frame.x)*width/frame.width-size/2):0;
+   const y=manual(pin)?Math.round(pin.y*height-size/2):body?((body.y+body.height/2-frame.y)*height/frame.height-size/2):0;
+   const spot={x:Math.max(gap,Math.min(x,width-gap-size)),y:Math.max(gap,Math.min(y,height-gap-size))};
+   if(!manual(pin)||!available(spot)||expand&&spot.x+size>=expand.offsetLeft-gap&&spot.y<=expand.offsetTop+expand.offsetHeight+gap){
+    const score=p=>Math.hypot(x-p.x,y-p.y)+(manual(pin)?0:p.priority*(width+height));
+    const best=candidates.filter(available).sort((a,b)=>score(a)-score(b))[0];
+    if(best)Object.assign(spot,best);
+   }
+   occupied.push(spot);
+   button.style.left=spot.x+"px";
+   button.style.top=spot.y+"px";
+  }
  }
 
  function positionBodySlots(){
@@ -41779,10 +42220,20 @@ function bootstrapGlass(){
   const preferredRoom=preferLeft?leftRoom:rightRoom;
   const otherRoom=preferLeft?rightRoom:leftRoom;
   const left=slot.width>preferredRoom&&slot.width<=otherRoom?!preferLeft:preferLeft;
-  const x=left?doll.left-slot.width-gap:doll.right+gap;
+  const pins=Array.from(stage.querySelectorAll(".cg-pinned-slots button"),button=>button.getBoundingClientRect());
   const y=partBox.top+(partBox.height-slot.height)/2;
-  target.style.left=(Math.max(leftEdge,Math.min(rightEdge-slot.width,x))-frame.left)+"px";
-  target.style.top=(Math.max(top,Math.min(bottom-slot.height,y))-frame.top)+"px";
+  const positions=[y,...pins.flatMap(pin=>[pin.bottom+gap,pin.top-gap-slot.height])]
+   .map(value=>Math.max(top,Math.min(bottom-slot.height,value))).sort((a,b)=>Math.abs(a-y)-Math.abs(b-y));
+  for(const onLeft of [left,!left]){
+   const desired=onLeft?doll.left-slot.width-gap:doll.right+gap;
+   const x=Math.max(leftEdge,Math.min(rightEdge-slot.width,desired));
+   const free=positions.find(t=>pins.every(pin=>pin.left>=x+slot.width+gap||pin.right+gap<=x||
+    pin.top>=t+slot.height+gap||pin.bottom+gap<=t));
+   if(free==null&&onLeft===left)continue;
+   target.style.left=(x-frame.left)+"px";
+   target.style.top=((free??positions[0])-frame.top)+"px";
+   break;
+  }
  }
 
  function highlightInventoryItem(id){
@@ -41929,6 +42380,38 @@ function bootstrapGlass(){
  const inventoryCollator=new Intl.Collator(undefined,{numeric:true,sensitivity:"base"});
  let inventorySort="",inventoryDirection=1,floorView=false,inventoryPage=0,floorPage=0;
  let inventorySearchOpen=false,inventoryQuery="";
+ const foldedContainers=new Set();
+ const foldedSearchResults=new Set();
+
+ function inventoryTree(rows){
+  const entries=sortedInventory(rows);
+  const byId=new Map(entries.map(entry=>[entry.row.id,entry]));
+  const visible=new Set();
+  const searching=Boolean(inventoryQuery.trim());
+  const folded=searching?foldedSearchResults:foldedContainers;
+  for(const match of filterInventory(rows)){
+   let entry=byId.get(match.id);
+   while(entry&&!visible.has(entry)){
+    visible.add(entry);
+    entry=byId.get(entry.row.location);
+   }
+  }
+  const roots=[];
+  for(const entry of entries){
+   if(!visible.has(entry))continue;
+   const parent=byId.get(entry.row.location);
+   if(parent?.row.container&&!entry.placementProblem)(parent.children??=[]).push(entry);
+   else roots.push(entry);
+  }
+  const result=[];
+  function visit(entry,depth){
+   const expanded=!folded.has(entry.row.id);
+   result.push({...entry,depth,expanded});
+   if(expanded&&entry.children)for(const child of entry.children)visit(child,depth+1);
+  }
+  for(const entry of roots)visit(entry,0);
+  return result;
+ }
 
  function inventorySearchControls(){
   const searchIcon=iconGlass("option:equipment-search","Search items");
@@ -41953,6 +42436,7 @@ function bootstrapGlass(){
 
  function updateInventoryQuery(value){
   inventoryQuery=value;
+  foldedSearchResults.clear();
   inventoryPage=0;
   floorPage=0;
   syncInventorySearch();
@@ -42021,7 +42505,7 @@ function bootstrapGlass(){
   const name='<span class="cg-grid-item-name'+(picture?'':' cg-grid-item-name-visible')+'" aria-hidden="true">'+escapeGlass(row.name)+'</span>';
   const id=escapeGlass(row.id),unidentified=glassUnidentified(model,row);
   const title=escapeGlass(label+(unidentified?" · Unidentified":""));
-  return '<button type="button" class="cg-pack-item" draggable="true" data-cg-item="'+id+'" data-cg-act="item" data-cg-id="'+id+'" title="'+title+'" aria-label="'+title+'"'+glassUnidentifiedAttribute(unidentified)+attributes+'>'+art+name+(badge==null?"":'<small class="cg-bulk-badge" aria-hidden="true">'+escapeGlass(badge)+'</small>')+'</button>';
+  return '<button type="button" class="cg-pack-item" draggable="true" data-cg-item="'+id+'" data-cg-act="item" data-cg-id="'+id+'"'+(unidentified?'':' title="'+title+'"')+' aria-label="'+title+'"'+glassUnidentifiedAttribute(unidentified)+attributes+'>'+art+name+(badge==null?"":'<small class="cg-bulk-badge" aria-hidden="true">'+escapeGlass(badge)+'</small>')+'</button>';
  }
 
 
@@ -42364,7 +42848,7 @@ function bootstrapGlass(){
   }
   const byId=new Map(items.map(row=>[String(row.id),row]));
   const find=id=>byId.get(String(id));
-  const rows=sortedInventory(filterInventory(items.filter(row=>!itemOnFloor(row.id,roots,find)))).map(({row,name,part,container,placementProblem,worth,qty,weight})=>{
+  const rows=inventoryTree(items.filter(row=>!itemOnFloor(row.id,roots,find))).map(({row,name,part,container,placementProblem,worth,qty,weight,depth,children,expanded})=>{
    const id=escapeGlass(row.id),picked=item===String(row.id);
    const needsPlacement=Boolean(placementProblem||row.location===integration.placementLocationId);
    const inArms=Boolean(model.isCarriedInArms?.(row));
@@ -42377,11 +42861,12 @@ function bootstrapGlass(){
    const unidentified=glassUnidentified(model,row),penalty=glassNonproficiencyPenalty(model,row);
    const description=[equipped?"Equipped":"",unidentified?"Unidentified":"",penalty===null?"":glassPenaltyLabel(penalty)].filter(Boolean).join(" · ");
    const icon=artwork?'<span class="cg-inventory-item-art" aria-hidden="true"'+(equipped?' data-cg-equipped':'')+'>'+artwork+'</span>':"";
-   return '<tr'+(rowClasses.length?' class="'+rowClasses.join(" ")+'"':'')+' data-cg-item="'+id+'"'+glassUnidentifiedAttribute(unidentified)+' draggable="true"><td><button type="button" class="cg-gear-item" draggable="true" data-cg-act="item" data-cg-id="'+id+'" aria-pressed="'+picked+'"'+
-    glassPenaltyAttribute(penalty)+(description?' aria-description="'+description+'"':'')+'>'+icon+escapeGlass(name)+'</button></td>'+
+   const disclosure=children?.length?'<button type="button" class="cg-fold" data-cg-act="toggle-contents" data-cg-id="'+id+'" aria-label="'+(expanded?'Collapse ':'Expand ')+escapeGlass(name)+'" aria-expanded="'+expanded+'">'+(expanded?'▾':'▸')+'</button>':'';
+   return '<tr'+(rowClasses.length?' class="'+rowClasses.join(" ")+'"':'')+' data-cg-item="'+id+'"'+glassUnidentifiedAttribute(unidentified)+glassPenaltyAttribute(penalty)+' draggable="true"><td><div class="cg-tree-name"'+(depth?' data-cg-nested':'')+' style="--cg-depth:'+depth+'">'+disclosure+'<button type="button" class="cg-gear-item" draggable="true" data-cg-act="item" data-cg-id="'+id+'" aria-pressed="'+picked+'"'+
+    (description?' aria-description="'+description+'"':'')+'>'+icon+escapeGlass(name)+'</button></div></td>'+
     '<td data-label="Body part">'+escapeGlass(part??"—")+'</td><td data-label="Container"><button type="button" class="cg-location-link" data-cg-act="'+locationAction+'" data-cg-id="'+id+'"'+
      (opensContainer?' aria-controls="cg-container" aria-expanded="'+String(containerView===row.location)+'"':onBody?' aria-controls="cg-figure"':'')+
-     ' title="'+escapeGlass(placementProblem||(opensContainer||onBody?locationLabel:"Change item location"))+'" aria-label="'+escapeGlass(locationLabel)+'">'+escapeGlass(container??"\u2014")+'</button></td>'+
+     (unidentified||penalty!==null?'':' title="'+escapeGlass(placementProblem||(opensContainer||onBody?locationLabel:"Change item location"))+'"')+' aria-label="'+escapeGlass(locationLabel)+'">'+escapeGlass(container??"\u2014")+'</button></td>'+
     '<td data-label="Worth">'+escapeGlass(worth==null?"—":worth.toLocaleString())+'</td><td data-label="Qty">'+escapeGlass(qty??"—")+'</td>'+
     '<td data-label="Weight">'+escapeGlass(weight==null?"—":model.formatWeight(weight))+'</td></tr>';
   }).join("");
@@ -42606,6 +43091,7 @@ function bootstrapGlass(){
   camera.x=clamp(camera.x,stage.clientWidth,art.offsetWidth);
   camera.y=clamp(camera.y,stage.clientHeight,art.offsetHeight);
   art.style.transform="translate("+camera.x+"px,"+camera.y+"px) scale("+camera.scale+")";
+  positionPins(stage);
   positionBodySlots();
   bodyConditions.paint();
  }
@@ -42686,7 +43172,12 @@ function bootstrapGlass(){
   if(app.rules.SEP?.isMonster?.(c))return [species,app.className()].filter(Boolean).join(" · ");
   const classLevel=(key,level,fallback="")=>{
    const name=classes[key]?.name||fallback||key;
-   return name+(Number.isInteger(level)&&level>0?" "+level:"");
+   if(!Number.isInteger(level)||level<1)return name;
+   const suffix=level%100>=11&&level%100<=13?"th":({1:"st",2:"nd",3:"rd"}[level%10]||"th");
+   const rank=level+suffix+" Level";
+   const title=app.rules.classTitle({...c,level,mode:c.race==="elf"?key:c.mode},app.state());
+   const shortTitle=title?.endsWith(", "+rank)?title.slice(0,-rank.length-2):title;
+   return [name,rank,shortTitle].filter(Boolean).join(" · ");
   };
   const race=species||app.ui310.raceName();
   if(c.race==="elf"){
@@ -42705,6 +43196,7 @@ function bootstrapGlass(){
    active=id;bodyToolbar.close();bodyConditions.close();resetSelection();
    inventoryPage=0;floorPage=0;
    inventorySearchOpen=false;inventoryQuery="";
+   foldedContainers.clear();foldedSearchResults.clear();
    setWorkspacePane("items");
    figureExpanded=false;
    resetFigureCamera();
@@ -42768,13 +43260,16 @@ function bootstrapGlass(){
   const floorAction=itemOnFloor(row.id)
    ? (row.category!=="transport"?callbackButton("pick-up","Pick up"):"")
    : callbackButton("to-floor","Drop");
+  const pinned=pinnedSlots().some(pin=>pin.id===id);
+  const pinAction=anchor.matches(".cg-body-slot")?
+   (pinned?callbackButton("unpin-slot","Unpin")+callbackButton("organize-slots","Organize"):callbackButton("pin-slot","Pin")):"";
   const equipAction=model.isEquipped(row)?callbackButton("unequip","Unequip"):
    model.equipSlots(row).length?callbackButton("equip","Equip"):"";
   const locationAction=itemBy(row.location)?.container?callbackButton("edit-location","Change location"):"";
   const carry=!model.isCarriedInArms(row)&&model.itemPositions(row).some(option=>option.key==='carry:arms');
   const rotates=anchor.hasAttribute("data-cg-grid-piece")&&
    Number(anchor.dataset.cgGridWidth)*Number(anchor.dataset.cgGridHeight)>1;
-  menu.innerHTML=(row.container?callbackButton("open-container","Open"):"")+callbackButton("add","Add Item")+locationAction+
+  menu.innerHTML=pinAction+(row.container?callbackButton("open-container","Open"):"")+callbackButton("add","Add Item")+locationAction+
    (rotates?callbackButton("rotate-grid","Rotate item"):"")+(carry?callbackButton("carry-in-arms","Carry in arms"):"")+
    callbackButton("edit-item","Edit item")+callbackButton("rename","Rename")+equipAction+callbackButton("change-symbol","Change symbol")+
    (glassMannequinGear(model,row)?callbackButton("adjust","Adjust silhouette"):"")+floorAction;
@@ -42863,7 +43358,15 @@ function bootstrapGlass(){
    renderItems();
   },
   "floor-trash":()=>openFloorTrash(),
+  "pin-slot":(_,id)=>setPin(id,true),
+  "unpin-slot":(_,id)=>setPin(id,false),
+  "organize-slots":()=>savePins(pinnedSlots().map(({id})=>({id}))),
   "rotate-grid":(_,id,event,opener)=>rotateGridItem(id,opener),
+  "toggle-contents":id=>{
+   const folded=inventoryQuery.trim()?foldedSearchResults:foldedContainers;
+   if(!folded.delete(id))folded.add(id);
+   renderItemResults();
+  },
   sort:sortInventory,
   movement:()=>app.panel("movement"),
   hp:()=>app.panel("hp"),
@@ -42880,6 +43383,10 @@ function bootstrapGlass(){
    },400);
   },
   part:id=>{const selected=part===id?"":id;resetSelection();part=selected;render();},
+  "show-condition":id=>{
+   part="";
+   actions["body-region"](id);
+  },
   "body-region":id=>{
    const region=GLASS_BODY_PART_BY_ID.get(id),selected=part===id?"":id;
    if(!region&&id!==GLASS_ARMOR_SELECTION)return;
@@ -42938,7 +43445,7 @@ function bootstrapGlass(){
    if(row&&icons)icons.changeItem(row,opener);
   },
   equip:(_,id)=>{model.equip(id);closeInspector();render();},
-  unequip:(_,id)=>{model.moveToFloor(id,"Unequip");closeInspector();render();},
+  unequip:(_,id)=>{model.returnToList(id);closeInspector();render();},
   adjust:(_,id,event,opener)=>{
    const row=itemBy(id);
    if(!row||!glassMannequinGear(model,row))return;
@@ -43013,22 +43520,49 @@ function bootstrapGlass(){
  proficiencyTip.setAttribute("role","tooltip");
  proficiencyTip.hidden=true;
  root.append(dropOptions,dragImage,dragPreview,proficiencyTip);
+ root.insertAdjacentHTML("beforeend",'<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>'+
+  '<filter id="cg-untrained-tint" color-interpolation-filters="sRGB">'+
+  '<feColorMatrix type="matrix" values=".68 0 0 0 .32  0 .68 0 0 .025  0 0 .68 0 .035  0 0 0 1 0"/>'+
+  '</filter></defs></svg>');
 
  function updateProficiencyTip(target,x,y){
-  const source=target instanceof Element&&root.contains(target)?target.closest("[data-cg-nonproficient]"):null;
+  let source=target instanceof Element&&root.contains(target)?target.closest("[data-cg-nonproficient],[data-cg-unidentified]"):null;
+  if(!source&&x!=null&&target instanceof Element){
+   const stage=target.closest(".cg-contour-stage");
+   // Straps can cross several zones. Check their painted outline before showing the pack status.
+   const straps=stage?.querySelector(".cg-strap-outline [data-cg-unidentified]");
+   const transform=straps?.getScreenCTM();
+   if(transform&&straps.isPointInFill(new DOMPoint(x,y).matrixTransform(transform.inverse())))source=straps;
+  }
   proficiencyTip.hidden=!source;
   if(!source)return;
-  proficiencyTip.textContent=glassPenaltyLabel(Number(source.dataset.cgNonproficient));
+  const unknown=source.hasAttribute("data-cg-unidentified");
+  const penalty=source.dataset.cgNonproficient;
+  const text=[unknown?"Unidentified":"",penalty===undefined?"":glassPenaltyLabel(Number(penalty))].filter(Boolean).join("\n");
+  if(proficiencyTip.textContent!==text){
+   proficiencyTip.textContent=text;
+   proficiencyTip.toggleAttribute("data-cg-unknown",unknown);
+  }
   const height=proficiencyTip.offsetHeight,width=proficiencyTip.offsetWidth;
-  const anchor=source.getBoundingClientRect();
+  const anchor=x==null?source.getBoundingClientRect():null;
   const left=x??anchor.left,top=y??anchor.bottom;
   proficiencyTip.style.left=Math.max(8,Math.min(left+10,document.documentElement.clientWidth-width-8))+"px";
   proficiencyTip.style.top=Math.max(8,top+14+height<=innerHeight-8?top+14:top-height-8)+"px";
  }
- let dragged="", dropHover=null;
+ let dragged="", dropHover=null,draggedSlot=false,fromFigure=false;
+ figurePane.addEventListener("pointerdown",event=>{
+  const surface=event.target.closest(".cg-contour-stage");
+  if(!surface)return;
+  const held=event.target.closest("[data-cg-held-item]");
+  surface.draggable=Boolean(held);
+  if(held)surface.dataset.cgDragItem=held.dataset.cgHeldItem;
+  else delete surface.dataset.cgDragItem;
+ },true);
 
  function clearDrag(){
   dragged="";
+  draggedSlot=false;
+  fromFigure=false;
   dropHover?.classList.remove("cg-drop-hover");
   dropHover=null;
   dragPreview.hidden=true;
@@ -43050,6 +43584,8 @@ function bootstrapGlass(){
   if(floorButton)return {element:floorButton,floor:true};
   const floorCell=node.closest(".cg-floor-grid [data-cg-floor-cell]");
   if(floorCell)return {element:floorCell,floor:true,cell:Number(floorCell.dataset.cgFloorCell)};
+  const stage=node.closest("#cg-figure .cg-stage-slot");
+  if(stage&&draggedSlot)return {element:stage,pin:true};
   const location=inventoryLocationControl(node);
   if(location?.dataset.cgAct==="open-owning-container"){
    const owner=itemBy(itemBy(location.dataset.cgId)?.location);
@@ -43068,7 +43604,7 @@ function bootstrapGlass(){
     cell:cell?.dataset.cgContainerCell===undefined?undefined:Number(cell.dataset.cgContainerCell),
     blocked:Boolean(cell&&(cell.classList.contains("cg-grid-filled")||cell.childElementCount))};
   }
-  const inventoryList=node.closest("#cg-item-results .cg-inventory-scroll");
+  const inventoryList=!floorView&&node.closest("#cg-item-list");
   if(inventoryList)return {element:inventoryList,unpack:true};
   const area=node.closest("#cg-figure .cg-stage-slot,[data-cg-act='armor-slot']");
   if(area)return {element:area,part:node.closest("[data-cg-act='part']")?.dataset.cgId||
@@ -43079,7 +43615,7 @@ function bootstrapGlass(){
  function canDrop(id,destination){
   if(!destination||destination.blocked)return false;
   if(destination.trash)return itemOnFloor(id);
-  if(destination.unpack)return model.canUnpack(id);
+  if(destination.unpack)return model.canUnpack(id)||(fromFigure&&Boolean(model.partsFor(itemBy(id)).length));
   if(destination.floor&&destination.cell!==undefined)return canPlaceOnFloor(id,destination.cell);
   if(destination.container&&destination.cell!==undefined)return canPlaceInContainerCell(id,destination.container,destination.cell);
   return !destination.container||model.canPack(id,destination.container);
@@ -43112,8 +43648,10 @@ function bootstrapGlass(){
  root.addEventListener("dragstart",event=>{
   const origin=event.target.closest("[draggable='true']");
   const itemTarget=origin?.closest("[data-cg-item]");
-  const id=itemTarget?.dataset.cgItem,row=itemBy(id);
+  const id=origin?.dataset.cgDragItem||itemTarget?.dataset.cgItem,row=itemBy(id);
   if(!row||!event.dataTransfer)return;
+  draggedSlot=origin.matches(".cg-body-slot");
+  fromFigure=figurePane.contains(origin);
   dragged=id;
   dragPreview.innerHTML=itemImageGlass(row)||escapeGlass(row.name);
   event.dataTransfer.effectAllowed="move";
@@ -43148,9 +43686,10 @@ function bootstrapGlass(){
   if(!dragged)return;
   event.preventDefault();
   const id=dragged,destination=dropTarget(event.target);
-  clearDrag();
   try{
-   if(!canDrop(id,destination))return;
+   const accepted=canDrop(id,destination);
+   clearDrag();
+   if(!accepted)return;
    if(destination.trash){
     openFloorTrash(id);
     return;
@@ -43165,7 +43704,15 @@ function bootstrapGlass(){
      saveGridPosition(id,destination.container,destination.cell,rotated);
     }
    }else if(destination.unpack){
-    model.unpackItem(id);
+    if(model.canUnpack(id))model.unpackItem(id);
+    else model.returnToList(id);
+    resetSelection();
+   }else if(destination.pin){
+    const frame=destination.element.getBoundingClientRect();
+    if(!model.partsFor(itemBy(id)).length&&!model.wearOn(id,"")){openDropOptions(id);return;}
+    resetSelection();
+    setPin(id,true,{x:(event.clientX-frame.left)/frame.width,y:(event.clientY-frame.top)/frame.height});
+    return;
    }else if(!model.wearOn(id,destination.part)){openDropOptions(id);return;}
    announce("");
    render();
@@ -43217,6 +43764,7 @@ function bootstrapGlass(){
  root.addEventListener("pointerover",event=>{
   if(event.pointerType==="touch")return;
   updateItemHover(event.target);
+  updateProficiencyTip(event.target,event.clientX,event.clientY);
   const target=event.target.closest("[data-cg-act='part']");
   if(!target||target.contains(event.relatedTarget))return;
   if(target.dataset.cgAct==="part"&&hoverPart!==target.dataset.cgId){
@@ -43295,6 +43843,25 @@ if(!bootstrapGlass()){
 
 <style id="character-glass-popup-layout">
 @layer cg-popup-layout{
+ body[data-cg-mode="glass"] #character-glass #cg-attribute-catalog{
+  inline-size:min(42rem,var(--cg-popup-width,calc(100dvw - 24px)))!important;
+  block-size:min(28rem,var(--cg-popup-height,calc(100dvh - 24px)))!important;
+ }
+ body[data-cg-mode="glass"] #character-glass :is(#cg-attribute-tooltip,#cg-attribute-catalog),
+ body[data-cg-mode="glass"] #character-glass :is(#cg-attribute-tooltip,#cg-attribute-catalog) :is(li,strong,p,h2){
+  text-align:start!important
+ }
+ body[data-cg-mode="glass"] #character-glass #cg-attribute-catalog>.cg-pane-head>h2{
+  grid-area:1 / 1 / 2 / 3!important;justify-self:start!important
+ }
+ body[data-cg-mode="glass"] #modal-root .hp-editor77 .hp-values77{
+  display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));justify-items:center;gap:10px
+ }
+ body[data-cg-mode="glass"] #modal-root .hp-counter77{max-inline-size:100%;min-inline-size:0}
+ body[data-cg-mode="glass"] #modal-root .hp-counter77 .hp-stepper77{justify-content:center}
+ @media(max-width:355px){
+  body[data-cg-mode="glass"] #modal-root .hp-editor77 .hp-values77{grid-template-columns:1fr}
+ }
  body[data-cg-mode="glass"] :is(dialog,#modal-root .modal,.live-display64){
   box-sizing:border-box;inline-size:max-content!important;min-inline-size:0!important;
   max-inline-size:min(var(--cg-window-width,58rem),var(--cg-popup-width,calc(100dvw - 24px)))!important;
@@ -43423,6 +43990,15 @@ body[data-cg-mode="glass"] #context-menu313{min-width:0}
   setPixels(panel,"--cg-popup-height",Math.max(1,(bottom-top)/zoom));
   const bounds=panel.getBoundingClientRect();
   const opener=record(anchor.element)?.rect||anchor.rect;
+  if(panel.id==="cg-attribute-catalog"){
+   const beside=opener.left-gap-bounds.width;
+   const x=beside>=left?beside:opener.right+gap;
+   const y=(opener.top+opener.bottom-bounds.height)/2;
+   setPixels(panel,"--cg-popup-left",Math.max(left,Math.min(right-bounds.width,x))/zoom);
+   setPixels(panel,"--cg-popup-top",Math.max(top,Math.min(bottom-bounds.height,y))/zoom);
+   panel.setAttribute("data-cg-popup-position","");
+   return;
+  }
   const center=(opener.left+opener.right-bounds.width)/2;
   const below=opener.bottom+gap, above=opener.top-gap-bounds.height;
   const y=below+bounds.height<=bottom?below:above>=top?above:
