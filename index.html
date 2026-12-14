@@ -11859,6 +11859,19 @@ const CharacterGlassSpellCatalog = (() => {
 })();
 
 
+// Unitized inventory rows share a stack footprint. Named bundles have their own codes.
+function glassAmmoKind(item) {
+  if (!item || item.container) return null;
+  const key = String(item.catalogId || '').toLowerCase();
+  if (/^(?:silver-(?:tipped-)?)?arrows?$/.test(key)) return 'arrows';
+  if (/^(?:(?:light|heavy|hand|crossbow)-)?(?:bolts?|quarrels?)$/.test(key) || key === 'quarrel-legacy-entry') return 'quarrels';
+  const name = String(item.name || '').trim().replace(/\s*\+\d+$/, '');
+  if (/\b(?:wand|staff|scroll|spell|potion|quiver|case|bundle|box|bag)\b/i.test(name)) return null;
+  if (/\barrows?$/i.test(name)) return 'arrows';
+  if (/\b(?:bolts?|quarrels?)$/i.test(name)) return 'quarrels';
+  return null;
+}
+
 function createGlassBulk() {
   const dmg = { title: 'AD&D 1e Dungeon Masters Guide (1979)', locator: 'p. 27',
     url: 'https://www.manuallib.com/download/2023-10-17/DUNGEON%20MASTERS%20GUIDE.pdf#page=28' };
@@ -11902,8 +11915,8 @@ function createGlassBulk() {
   // Table 64 gives a size code with separate bulk points in parentheses.
   numeric('dagger|parrying-dagger|main-gauche|gladius|short-sword|shortsword', 2, weaponSource, null, 'S');
   numeric('bone-dagger|stone-dagger|dagger-bone|dagger-stone', 1, weaponSource, null, 'S');
-  numeric('stiletto|knife|dart|dart31|sling|light-quarrel|heavy-quarrel|quarrels|heavy-quarrels|quarrel-legacy-entry', 1, weaponSource, null, 'S');
-  numeric('sling-bullet|sling-stone|hand-quarrel|barbed-dart', 0, weaponSource, null, 'S');
+  numeric('stiletto|knife|dart|dart31|sling', 1, weaponSource, null, 'S');
+  numeric('sling-bullet|sling-stone|barbed-dart', 0, weaponSource, null, 'S');
   numeric('hand-axe|throwing-axe|short-bow|composite-short-bow|light-crossbow|club|club31|horsemans-mace|mace-horsemans', 3, weaponSource, null, 'M');
   numeric('javelin|footmans-mace|mace-footmans|rapier|sabre', 4, weaponSource, null, 'M');
   numeric('battle-axe|morning-star|morningstar|net|net31|spear|broad-sword|broadsword|scimitar|heavy-crossbow|horsemans-flail|flail-horsemans|warhammer|war-hammer', 5, weaponSource, null, 'M');
@@ -11934,7 +11947,8 @@ function createGlassBulk() {
   numeric('large-chest|chest-large', 10, miscSource, 9);
   numeric('small-barrel|barrel-small', 6, miscSource);
   numeric('large-barrel|barrel-large', 16, miscSource);
-  numeric('rope|rope-50-feet|rope-50-ft|rope-50|hemp-rope-50-feet|hemp-rope-50-ft|hemp-rope-50|silk-rope-50-feet|silk-rope-50-ft', 1, miscSource);
+  record('rope|rope-50-feet|rope-50-ft|rope-50|hemp-rope-50-feet|hemp-rope-50-ft|hemp-rope-50|silk-rope-50-feet|silk-rope-50-ft', {points:4, capacity:null, width:2, height:2,
+    source:{title:'Character Glass campaign rules', locator:'50-foot rope · 2×2 squares', url:''}});
   numeric('torches|torch|candle|chalk|fishhook|flint-and-steel|map-case|scroll-case|magnifying-glass|small-metal-mirror|steel-mirror|silver-mirror|piton|thieves-picks|thieves-tools|sewing-needle|signal-whistle|signet-ring|writing-ink', 0, miscSource);
   numeric('bolt-case|quarrel-case-empty|bell|crampons|hourglass|merchants-scale|sextant|spyglass|whetstone|winter-blanket|hooded-lantern|bullseye-lantern|bulls-eye-lantern|oil|flask-of-oil|lamp-oil|small-tent', 1, miscSource);
   numeric('grappling-hook|grapnel|block-and-tackle|large-tent|greek-fire-flask', 2, miscSource);
@@ -12316,6 +12330,8 @@ function createGlassBulk() {
   return function bulk(item, character) {
     const name = normalize(item?.name);
     const id = normalize(item?.catalogId);
+    const ammo = glassAmmoKind(item);
+    if (ammo) return {...nwnBulk(ammo === 'arrows' ? 20 : 25, null), size:'S'};
     const nwnRow = nwnCatalog.get(item?.catalogId) ?? nwnCatalog.get(id) ?? nwnNames.get(name);
     const entry = entries.get(id) || entries.get(name) || (nwnRow===13 ? greatsword : null);
     const strength = character?.abilities?.str;
@@ -12529,14 +12545,21 @@ const CharacterGlassPacking = (() => {
     return {state,containers,owner,contents,character:character(state)};
   }
 
+  // “(empty)” distinguishes catalog offers. Inventory shows the current count.
+  function inventoryName(item){
+    if(item.catalogId==='quiver'||item.catalogId==='bolt-case')
+      return String(item.name||'').replace(/^(Quiver|Quarrel case) \(empty\)(?= \(\d+\)$|$)/i,'$1');
+    return item.name;
+  }
+
   function ammunition(container){
-    const name=container.name.trim(),id=container.catalogId;
-    if(['quiver','quiver-empty'].includes(id)||/^quiver(?: \(empty\))?$/i.test(name))
+    const name=String(container?.name||'').trim(),id=container?.catalogId;
+    if(['quiver','quiver-empty'].includes(id)||/\bquiver(?: \(empty\))?$/i.test(name))
       return {capacity:20,label:'arrows',packageName:'Quiver of 20 Arrows',
-        accepts:item=>['arrows','silver-arrow'].includes(item.catalogId)||/\barrows?$/i.test(item.name.trim())};
-    if(['bolt-case','quarrel-case-empty'].includes(id)||/^(?:bolt|quarrel) case(?: \(empty\))?$/i.test(name))
-      return {capacity:30,label:'quarrels',packageName:'Case with 30 Quarrels',
-        accepts:item=>['quarrels','heavy-quarrels'].includes(item.catalogId)||/\b(?:bolts?|quarrels?)$/i.test(item.name.trim())};
+        accepts:item=>glassAmmoKind(item)==='arrows'};
+    if(['bolt-case','bolt-case-empty','quarrel-case','quarrel-case-empty'].includes(id)||/\b(?:bolt|quarrel) case(?: \(empty\))?$/i.test(name))
+      return {capacity:20,label:'quarrels',packageName:'Case with 20 Quarrels',
+        accepts:item=>glassAmmoKind(item)==='quarrels'};
     return null;
   }
 
@@ -12628,7 +12651,67 @@ const CharacterGlassPacking = (() => {
     return failed;
   }
 
-  function reconcileLoadout(state){
+  // Old cases and several starter kits held 30. Keep the first rounds in
+  // their original stacks and move only the excess, preserving unit values.
+  function reconcileAmmunition(state,bagId=null,native=false){
+    const {containers,contents,owner}=graph(state);
+    const places=new Map(state.locations.map(place=>[place.id,place]));
+    // A stored or dropped case must not add its spare rounds to carried weight.
+    function storageRoot(holder){
+      const seen=new Set();
+      let id=placement(holder);
+      while(owner.has(id)&&!seen.has(id)){
+        seen.add(id);
+        id=placement(owner.get(id));
+      }
+      const root=places.get(id);
+      return root&&['stored','animal'].includes(root.carrier)?root.id:null;
+    }
+    const locationKey=native?'placeId':'location';
+    let ids,sequence=0;
+    for(const holder of containers.values()){
+      const rule=ammunition(holder);
+      if(!rule||!contents.has(holder.id))continue;
+      const stored=native&&storageRoot(holder);
+      const destination=bagId||stored||'cg-needs-placement';
+      let space=rule.capacity;
+      for(const {kind,row,qty} of contents.get(holder.id)){
+        if(kind!=='item'||!rule.accepts(row)||!Number.isFinite(qty))continue;
+        if(qty<=space){space-=qty;continue;}
+        if(!bagId&&!stored&&!state.locations.some(l=>l.id===destination)){
+          state.locations.push(native?
+            {id:destination,name:'Needs placement',carrier:'character',capacity:null,notes:''}:
+            {id:destination,name:'Needs placement',carried:true,capacityCn:null});
+        }
+        let excess=row;
+        if(space>0){
+          ids??=new Set([...state.items,...state.locations,...(state.coins||[])].map(x=>x.id));
+          let id;
+          do{id='ammo-spare-'+(++sequence);}while(ids.has(id));
+          ids.add(id);
+          excess={...JSON.parse(JSON.stringify(row)),id,qty:qty-space};
+          row.qty=space;
+          space=0;
+          // The original receipt belongs to the purchase, never both halves.
+          delete excess.paidCoins;
+          state.items.push(excess);
+        }
+        excess[locationKey]=destination;
+        excess.equipped=false;
+        excess.equippedAs='';
+        delete excess.characterGlassPlacements;
+        if(native)excess.carried=!stored;
+      }
+    }
+  }
+
+  function reconcileCharacterAmmunition(c){
+    if(c.inventory&&c.cargo?.locations)
+      reconcileAmmunition({items:c.inventory,locations:c.cargo.locations,coins:c.cargo.coinStacks19},null,true);
+  }
+
+  function reconcileLoadout(state,bagId){
+    reconcileAmmunition(state,bagId);
     const failed=rejectedItems(state);
     if(!failed.size)return;
     const holding={id:'cg-needs-placement',name:'Needs placement',carried:true,capacityCn:null};
@@ -12654,8 +12737,8 @@ const CharacterGlassPacking = (() => {
     nativeValidate(character,[...character.inventory,{...item,placeId:destination}]);
   }
 
-  return {bulk,fields,amount:amountForEntry,plan,validate,destinationProblem,allowsItem,ammunition,rejectedItems,
-    nativeValidate,nativeAddition,reconcileLoadout,maxCells};
+  return {bulk,fields,amount:amountForEntry,plan,validate,destinationProblem,allowsItem,ammunition,ammoKind:glassAmmoKind,inventoryName,rejectedItems,
+    nativeValidate,nativeAddition,reconcileLoadout,reconcileCharacterAmmunition,maxCells};
 })();
 
 const CharacterGlassLore = (() => {
@@ -13220,6 +13303,7 @@ function fromSepia(character,Core,options={}){
  const locate=(id,fallback)=>{if(id){assert(locationMap.has(id),'Missing storage location: '+id);return locationMap.get(id);}return locationMap.get(fallback)||'stored';};
  raw.locations=Object.entries(maps.locations).map(([id,l])=>({id,name:l.name||'Storage',carried:l.carrier==='character',capacityCn:nullable(l.capacity)}));
  raw.items=(c.inventory||[]).map(i=>{const id=itemMap.get(i.id),container=originalLocations.find(l=>l.containerItem51===i.id),slots=Object.entries(c.equipped||{}).filter(([,v])=>v===i.id).map(([k])=>k);maps.items[id]={original:copy(i),container:container?copy(container):null,slots};return SepiaIntelligentItems.apply({id,catalogId:i.catalogId||'',name:i.name,category:i.category||'custom',weaponType:i.weaponType||'',ac:nullable(i.ac??(i.category==='armor'?i.type:null)),qty:Number(i.qty??1),weightCn:nullable(i.weight),priceGp:nullable(i.cost),location:locate(i.placeId,i.category==='transport'?'transport':i.carried===false?'stored':'body'),container:!!container,capacityCn:nullable(container?.capacity),equipped:i.category==='shield'&&i.equipped===false?false:slots.length>0||!!i.equipped,equippedAs:i.equippedAs||slots.join(', '),notes:i.notes||'',...CharacterGlassLore.applyItem({},i.characterGlassKnowledge),characterGlassArmorCoverage:i.characterGlassArmorCoverage,characterGlassArtwork:i.characterGlassArtwork,characterGlassPlacements:i.characterGlassPlacements,characterGlassTransportMember:i.characterGlassTransportMember,characterGlassPackedDimensions:i.characterGlassPackedDimensions,...CharacterGlassPacking.fields(i)},i.intelligentItem);});
+ for(const row of raw.items)if(row.container)row.name=CharacterGlassPacking.inventoryName(row);
  // Mount cargo roots stay intact, with a linked transport row for Inventory controls.
  for(const animal of g.animals||[]){
   let mount=raw.items.find(i=>maps.items[i.id]?.original.id===animal.sourceItem);
@@ -13334,10 +13418,11 @@ function replaceLedger(character,incoming,Core,options={}){
  for(const book of currentBooks)if(!retainedBookKeys.has(book.bookKey))replacement.workspace32.bookMissing[book.bookKey]={at:new Date().toISOString(),reason:'Absent from replacement ledger'};
  const snapshot={at:new Date().toISOString(),reason:'Incoming ledger replacement',characterId:character.id,inventory:copy(character.inventory||[]),coins:copy(character.coins||blank()),cargo:copy(character.cargo||{}),equipped:copy(character.equipped||{}),workspace32:copy(character.workspace32||{}),ledger:character.sepiaMergedLedger?copy(character.sepiaMergedLedger):null};
  replacement.sepiaLedgerBackups=[...copy(character.sepiaLedgerBackups||[]),snapshot];
+ CharacterGlassPacking.reconcileCharacterAmmunition(replacement);
  replacement.sepiaLedgerRevision=Number(character.sepiaLedgerRevision||0)+1;
  return replacement;
 }
-function restoreBackup(character,index){const c=copy(character),backup=c.sepiaLedgerBackups?.[index];assert(backup&&backup.characterId===c.id,'Backup not found for this character.');for(const k of ['inventory','coins','cargo','equipped','workspace32'])c[k]=copy(backup[k]);if(backup.ledger)c.sepiaMergedLedger=copy(backup.ledger);else delete c.sepiaMergedLedger;return c;}
+function restoreBackup(character,index){const c=copy(character),backup=c.sepiaLedgerBackups?.[index];assert(backup&&backup.characterId===c.id,'Backup not found for this character.');for(const k of ['inventory','coins','cargo','equipped','workspace32'])c[k]=copy(backup[k]);if(backup.ledger)c.sepiaMergedLedger=copy(backup.ledger);else delete c.sepiaMergedLedger;CharacterGlassPacking.reconcileCharacterAmmunition(c);return c;}
 const api={catalogItem,catalogCategory,recognizedContainer,mountedOptions,fromSepia,toSepia,replaceLedger,restoreBackup,patchCoreSource,personal:own};root.SepiaMergeMigration=api;if(typeof module!=='undefined'&&module.exports)module.exports=api;
 })(typeof globalThis!=='undefined'?globalThis:window);
 </script><script>/* Sepia × Inventory: persistent, node-preserving grouped workspace. No dependencies. */
@@ -14684,7 +14769,9 @@ const CargoRules = (() => {
   if(!input)g.bookPlace=c.x?.bookCarry===false?'stored':'backpack';
   g.bookLocations15=Object.fromEntries(Object.entries(raw.bookLocations15||{}).filter(([k,v])=>!['__proto__','constructor','prototype'].includes(k)&&typeof v==='string'&&g.locations.some(l=>l.id===v)).slice(0,1000));
   c.cargo=g;ContainerStorage51.sync(c,g,true);for(const i of c.inventory){if(i.placeId&&!where(c,i.placeId)){i.stowNote='Unresolved prior location '+text(i.placeId,100)+'. '+text(i.stowNote,900);i.placeId='stored';}}
-  CoinStacks19.load(c,raw.coinStacks19);sync(c);return c;
+  CoinStacks19.load(c,raw.coinStacks19);
+  CharacterGlassPacking.reconcileCharacterAmmunition(c);
+  sync(c);return c;
  }
  function allocations(c,s){let bundled=new Set();const bundle=num(s?.pack?.settings?.sundriesWeight,80);
   const packing=CharacterGlassHoldingBags.graph(c.inventory,ensure(c).locations);
@@ -18409,6 +18496,27 @@ const EncounterTools18=(()=>{
   const base=armorBase(o.armor),shield=o.shield?-1:0,adjustment=Number(o.acAdjustment);
   return {base,shield,adjustment,ac:base+shield+adjustment,label:armorTypes.find(([k])=>k===o.armor)[1],custom:false};
  }
+ // Attack rolls read the character being rolled, including trial copies. A stack
+ // packed inside another container is not loose on the Floor or ready to hand.
+ function requireReadyAmmunition(c,weaponName){
+  const key=Rules.weaponKey(weaponName);
+  const kind=/\bcross ?bow$/.test(key)?'quarrels':/\bbow$/.test(key)?'arrows':null;
+  if(!kind)return;
+  const inventory=c.inventory||[],places=new Map((c.cargo?.locations||[]).map(l=>[l.id,l]));
+  const byId=new Map(inventory.map(row=>[row.id,row]));
+  const ready=inventory.some(item=>{
+   if(!(item.qty>=1)||CharacterGlassPacking.ammoKind(item)!==kind)return false;
+   const place=places.get(item.placeId);
+   if(!place)return false;
+   if(!place.containerItem51)return place.carrier==='stored'&&/^(?:the\s+)?(?:floor|ground)$/i.test(String(place.name||'').trim());
+   const holder=byId.get(place.containerItem51);
+   if(!holder||!(holder.qty>0)||holder.carried===false||CharacterGlassPacking.ammunition(holder)?.label!==kind)return false;
+   const root=places.get(holder.placeId);
+   return root?.carrier==='character'&&!root.containerItem51&&!['backpack','pack','belt','cg-needs-placement'].includes(root.id);
+  });
+  const holderName=kind==='arrows'?'quiver':'quarrel case';
+  assert(ready,'No '+kind+' ready this round. Put '+kind+' in a carried '+holderName+' or place them loose on the Floor before attacking.');
+ }
  function preview(c,s,ranged=false,options=attackOptions(c)){
   const o={...attackOptions(c),...options},th=Rules.thac0(c,s);
   assert(numeric(th),'Set the attack profile or THAC0 first.');const def=defense(o);
@@ -18420,6 +18528,7 @@ const EncounterTools18=(()=>{
   const thrown=ranged&&o.thrown?AttackSheet28.throwProfile(c,w):null;
   const proficiency=w?Rules.untrainedPenalty(c,name)??(thrown?.rock?0:null):0;
   assert(proficiency!==null&&Number.isFinite(proficiency),WeaponClassification35.error(w));
+  if(ranged&&!thrown)requireReadyAmmunition(c,name);
   const entries=[['Fighting Style',thrown?.rock?0:Rules.styleBonus(c,name).hit],['Weapon proficiency',proficiency],['Elf magical weapon',!thrown?.rock&&c.race==='elf'&&w?.magical?1:0],['Orc daylight',c.race==='orc'&&c.x.daylight?-1:0]];
   if(ranged)entries.unshift(['Dexterity (missile)',Rules.dexMod(c.abilities.dex)],['Extra missile adjustment',n(c.mechanics.missileExtra)],['Range · '+o.range,bands[o.range]],['Hobbit sling',!thrown&&c.race==='hobbit'&&w?.catalogId==='sling'?3:0]);
   if(thrown&&!thrown.small)entries.push(['Improvised throw · above Small',-1]);
@@ -29717,7 +29826,7 @@ persist();render();
         location: resolveLocation(string(entry.location, 'coin location'))
       };
     });
-    CharacterGlassPacking.reconcileLoadout(state);
+    CharacterGlassPacking.reconcileLoadout(state,keys.get('bag')?.id);
     // Core validation also enforces quantities, known currency, nesting depth,
     // loops, non-carried transport and combined coin-stack bounds.
     return new Core(state);
@@ -31276,9 +31385,17 @@ function catalogMatches(item,query){
  if(catCategory==='containers'&&(!item.container||category==='weapon'))return false;
  if(!['all','armor-shield','containers'].includes(catCategory)&&catCategory!==category)return false;
  const terms=[item.name,item.packageName,CATEGORIES[category],item.container?'container':''];
+ if(['bolt-case','quarrels','heavy-quarrels'].includes(item.catalogId||item.id))terms.push(item.container?'bolt case':'bolts');
  return !query||terms.join(' ').toLowerCase().includes(query);
 }
-const ammoPackages={quiver:{ammoId:'arrows',ammoQty:20},'bolt-case':{ammoId:'quarrels',ammoQty:30}};
+// Build filled packages from the same unit prices, weights and limits used in inventory.
+const ammoPackages=Object.fromEntries(['quiver','bolt-case'].map(id=>{
+ const holder=catalog.find(row=>row.id===id);
+ const {capacity:ammoQty,label:ammoId,packageName:name}=CharacterGlassPacking.ammunition(holder);
+ const ammo=catalog.find(row=>row.id===ammoId);
+ return [id,{...holder,name,ammoId,ammoQty,
+  cost:holder.priceGp+ammo.priceGp*ammoQty,weight:holder.weightCn+ammo.weightCn*ammoQty}];
+}));
 const catalogQuantityFormat=new Intl.NumberFormat(undefined,{maximumFractionDigits:8});
 const catalogSmallQuantityFormat=new Intl.NumberFormat(undefined,{notation:'scientific',maximumFractionDigits:7});
 function catalogOwnedCell(quantity){
@@ -31287,10 +31404,16 @@ function catalogOwnedCell(quantity){
   .map(({type,value})=>esc(value)+(['group','decimal','exponentSeparator'].includes(type)?'<wbr>':'')).join('');
  return '<td class="numeric">'+text+'</td>';
 }
+function packagePrice(pack,qty){
+ // Keep thirds exact until the complete purchase is rounded to copper.
+ const thirds=Math.round(pack.cost*qty*3);
+ if(!Number.isSafeInteger(qty)||Math.abs(pack.cost*qty*3-thirds)>1e-7||thirds%3===0)return gp(pack.cost*qty);
+ return Math.floor(thirds/3)+(thirds%3===1?'⅓':'⅔')+' gp';
+}
 function ownedCatalogPackages(id){
  const {ammoId,ammoQty}=ammoPackages[id],ammunition=new Map();
  for(const item of model.state.items){
-  if(item.catalogId===ammoId)ammunition.set(item.location,(ammunition.get(item.location)||0)+item.qty);
+  if(CharacterGlassPacking.ammoKind(item)===ammoId)ammunition.set(item.location,(ammunition.get(item.location)||0)+item.qty);
  }
  return model.state.items.filter(item=>item.catalogId===id&&item.container&&ammunition.get(item.id)>=ammoQty).length;
 }
@@ -31303,8 +31426,8 @@ function renderCatalog(){
  const rows=catalog.filter(x=>!x.legacyOnly&&catalogMatches(x,q));
  let h=rows.map(x=>{const qty=x.purchaseQty||1,label=x.packageName||x.name;return '<tr data-catalog-id="'+esc(x.id)+'"><td>'+esc(label)+armorMarkup(x)+(x.container?'<small>Container</small>':x.category==='spellbook'?'<small>Inventory template</small>':x.category==='transport'?'<small>Cargo carrier</small>':'')+'</td><td class="numeric">'+(qty===1?catalogPrice(x):gp(x.priceGp*qty))+'</td>'+catalogOwnedCell(owned.get(x.id)||0)+'<td class="numeric">'+(x.category==='transport'?'—':weight(x.weightCn==null?null:x.weightCn*qty))+'</td><td><button type="button" data-action="choose-catalog" data-id="'+esc(x.id)+'" aria-label="Select '+esc(label)+'"><span class="catalog-select-text">Select</span><svg class="catalog-select-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button></td></tr>';}).join('');
  for(const id of ['quiver','bolt-case']){
-  const pack=DB.originalPackages[id];
-  if(catalogMatches(pack,q))h+='<tr data-package-id="'+id+'"><td>'+esc(pack.name)+'</td><td class="numeric">'+gp(pack.cost)+'</td>'+catalogOwnedCell(ownedCatalogPackages(id))+'<td class="numeric">'+weight(pack.weight)+'</td><td><button type="button" data-action="choose-package" data-id="'+id+'" aria-label="Select '+esc(pack.name)+'"><span class="catalog-select-text">Select</span><svg class="catalog-select-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button></td></tr>';
+  const pack=ammoPackages[id];
+  if(catalogMatches(pack,q))h+='<tr data-package-id="'+id+'"><td>'+esc(pack.name)+'</td><td class="numeric">'+packagePrice(pack,1)+'</td>'+catalogOwnedCell(ownedCatalogPackages(id))+'<td class="numeric">'+weight(pack.weight)+'</td><td><button type="button" data-action="choose-package" data-id="'+id+'" aria-label="Select '+esc(pack.name)+'"><span class="catalog-select-text">Select</span><svg class="catalog-select-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button></td></tr>';
  }
  $('catalog-rows').innerHTML=h||'<tr><td colspan="5">No matching equipment. Use Custom item to record something else.</td></tr>';
  $('catalog-rows').closest('.catalog-results').scrollTop=0;
@@ -31323,7 +31446,8 @@ function addInventoryItems(raw,{emptyCopies=false}={}){
  }
  validateContainerCount(raw);
  const ids=[],names=new Set(model.state.items.map(x=>x.name));let number=emptyCopies?2:1;
- const baseName=emptyCopies?raw.name.replace(/\s+\(\d+\)$/,''):raw.name;
+  const inventoryName=CharacterGlassPacking.inventoryName(raw);
+  const baseName=emptyCopies?inventoryName.replace(/\s+\(\d+\)$/,''):inventoryName;
  for(let i=0;i<raw.qty;i++){
   let name=baseName;
   if(raw.qty>1||emptyCopies||names.has(name)){
@@ -31697,6 +31821,40 @@ function readPublishedMagicDimensions(){
    }
   });
  }
+const itemPackingSummary='<div id="item-packing-summary" class="span-two" aria-live="polite"></div>';
+function showItemPacking(entry,{editing=false,filled=false,magicBag=false}={}){
+ const host=$('item-packing-summary');
+ host.hidden=entry.category==='transport';
+ if(host.hidden)return;
+ const code=CharacterGlassPacking.bulk(entry,SM.current());
+ const count=value=>value===1/7?'1/7':catalogQuantityFormat.format(value);
+ const points=value=>count(value)+(value===1?' point':' points');
+ const qty=entry.qty,total=CharacterGlassPacking.amount(code,qty);
+ const stack=code.stackLimit>1;
+ let detail=total==null?'Unrecorded · 1 square reserved':points(total);
+ if(total!=null&&stack)detail+=(qty>1?' for '+count(qty)+' items':'')+' · up to '+count(code.stackLimit)+' per stack';
+ else if(total!=null&&qty>1)detail+=' · '+points(code.points)+' each';
+ else if(code.width&&code.height&&total>1)detail+=' · '+code.width+' × '+code.height;
+ const destination=entry.location&&item(entry.location);
+ const holder=destination?.container&&CharacterGlassPacking.ammunition(destination);
+ const values=holder&&holder.accepts(entry)?
+  [['Space in container',count(qty)+' of '+holder.capacity+' '+holder.label],['Bulk when loose',detail]]:
+  [['Bulk to stow',detail]];
+ if(entry.container&&!magicBag){
+  const ammo=CharacterGlassPacking.ammunition(entry);
+  const plan=editing?CharacterGlassPacking.plan(model.state,entry):null;
+  if(ammo){
+   const loaded=filled?ammo.capacity:plan?.used??0;
+   values.push([qty>1?'Capacity each':'Capacity',ammo.capacity+' '+ammo.label+' · '+count(loaded)+' loaded']);
+  }else{
+   const capacity=plan?plan.capacity:code.capacity;
+   values.push(['Bulk capacity',capacity==null?'Set in Properties':
+    (editing?count(plan.used)+' of ':'')+points(capacity)+(editing?' used':qty>1?' each':'')]);
+  }
+  if(plan?.rejected.length)values.push(['Needs placement',count(plan.rejected.length)]);
+ }
+ host.innerHTML=values.map(([name,value])=>'<div><span>'+esc(name)+'</span> <strong>'+esc(value)+'</strong></div>').join('');
+}
 function openItemEditor(source,mode='add',focusEquipped=false,focusLocation=false,initialLocation=''){
  const editing=mode==='edit';
  const published=CharacterGlassBookMagic.entry(source?.catalogId);
@@ -31717,6 +31875,7 @@ function openItemEditor(source,mode='add',focusEquipped=false,focusLocation=fals
   let intelligenceDraft=raw.intelligentItem, reactionIndex=intelligenceDraft?.reactions?.length||0;
   const previousKnowledge=CharacterGlassLore.knowledgeOf(raw,editing?model.state.settings:null);
   let artwork=CharacterGlassArtwork.normalize(raw.characterGlassArtwork);
+ const bulkDefault=CharacterGlassPacking.bulk({...raw,catalogId:sourceId,characterGlassBulkPoints:undefined,characterGlassBulkCapacity:undefined},SM.current());
  openModal(heading,'<form id="item-form"><div class="form-grid">'+
  field('Item name','item-name',input('item-name',raw.name,'required maxlength="240"'+(focusEquipped||focusLocation?'':' data-focus')))+
  field('Category','item-category',select('item-category',Object.entries(CATEGORIES).map(([k,v])=>'<option value="'+k+'"'+(k===raw.category?' selected':'')+'>'+v+'</option>').join(''),transport?'disabled':''))+
@@ -31726,16 +31885,17 @@ function openItemEditor(source,mode='add',focusEquipped=false,focusLocation=fals
    '<label id="item-replace-held-field" class="check-field" hidden><input type="checkbox" id="item-replace-held"> <span></span></label>')+
  field('Weight per item (Wt.)','item-weight',numberInput('item-weight',raw.weightCn==null?'':fmtRaw(raw.weightCn),transport||magicBag?'readonly':''),transport?'Animal or vehicle body mass is excluded from personal cargo.':'')+
  field('Price / value per item (gp)','item-price',numberInput('item-price',raw.priceGp==null?'':fmtRaw(raw.priceGp)),mode==='purchase'?'Enter the agreed price to purchase.':'')+
- field('Bulk points per item','item-bulk-points',input('item-bulk-points',raw.characterGlassBulkPoints??'',
-  'type="number" min="0" step="any" placeholder="'+esc(CharacterGlassPacking.bulk(raw,SM.current()).points??'Unrecorded')+'"'))+
+ field(bulkDefault.stackLimit>1?'Bulk per item (override)':'Bulk points per item','item-bulk-points',input('item-bulk-points',raw.characterGlassBulkPoints??'',
+  'type="number" min="0" step="any" placeholder="'+esc(bulkDefault.stackLimit>1?'Auto':bulkDefault.points??'Unrecorded')+'"'))+
  field('Bulk grid capacity','item-bulk-capacity',input('item-bulk-capacity',raw.characterGlassBulkCapacity??'',
-  'type="number" min="1" max="'+CharacterGlassPacking.maxCells+'" step="1" placeholder="'+esc(CharacterGlassPacking.bulk(raw,SM.current()).capacity??'Unrecorded')+'"'))+
+  'type="number" min="1" max="'+CharacterGlassPacking.maxCells+'" step="1" placeholder="'+esc(bulkDefault.capacity??'Unrecorded')+'"'))+
  '<div id="item-weapon-field" class="span-two"'+(raw.category==='weapon'?'':' hidden')+'>'+field('Weapon proficiency type','item-weapon-type',select('item-weapon-type','<option value="">Automatic from catalog / name</option>'+SepiaTrainingData.weapons.map(w=>'<option value="'+esc(w.id)+'"'+(raw.weaponType&&SepiaTraining.canonicalId(raw.weaponType)===w.id?' selected':'')+'>'+esc(w.name)+'</option>').join('')))+'</div>'+
  '<div id="item-armor-field" class="span-two"'+(raw.category==='armor'?'':' hidden')+'>'+field('Armor’s own AC','item-armor-ac',input('item-armor-ac',itemArmorAC(raw)==null?'':itemArmorAC(raw),'type="number" min="-100" max="100" step="1"'))+itemArmorCoverageFields(raw.characterGlassArmorCoverage)+'</div>'+
  (raw.category==='shield'?'<div class="span-two armor-item-ac">Shield · AC −1</div>':'')+
  '<div class="span-two"><label class="check-field"><input id="item-container" type="checkbox"'+(isContainer?' checked':'')+(transport||magicBag?' disabled':'')+'> '+(transport?'Carries cargo':'This item is a container')+'</label><label class="check-field"><input id="item-equipped" type="checkbox"'+(raw.equipped?' checked':'')+(transport?' disabled':'')+'> Equipped / worn / ready</label></div>'+
  '<div id="item-equipped-position-field" class="span-two"'+(raw.equipped?'':' hidden')+'>'+field('Equipped position','item-equipped-as',input('item-equipped-as',raw.equippedAs||'','maxlength="120" list="equipment-position-options" autocomplete="off"'+(focusEquipped?' data-focus':'')))+'<datalist id="equipment-position-options">'+['Worn','Worn on torso','Worn on head','Worn on back','On belt','Right hand','Left hand','Both hands','Shield arm','Slung over shoulder','Sheathed at belt','Readied'].map(position=>'<option value="'+esc(position)+'"></option>').join('')+'</datalist></div>'+
- '<div id="capacity-field" class="span-two"'+(!isContainer?' hidden':'')+'>'+field('Contents capacity (Wt.)','item-capacity',numberInput('item-capacity',raw.capacityCn==null?'':raw.capacityCn,magicBag?'readonly':''),magicBag?CharacterGlassBookMagic.citation(published):'Leave blank when capacity is unspecified.')+'</div>'+
+ itemPackingSummary+
+ '<div id="capacity-field" class="span-two"'+(!isContainer?' hidden':'')+'>'+field('Contents weight limit (Wt.)','item-capacity',numberInput('item-capacity',raw.capacityCn==null?'':raw.capacityCn,magicBag?'readonly':''),magicBag?CharacterGlassBookMagic.citation(published):'Leave blank if the weight limit is unknown.')+'</div>'+
  '<div class="span-two">'+field('Notes','item-notes','<textarea id="item-notes" maxlength="8000">'+esc(raw.notes||'')+'</textarea>')+'</div>'+publishedMagicDimensionsFields(raw.characterGlassPackedDimensions)+
   '<div class="span-two cg-item-artwork-field"><span><strong>Item artwork</strong><span id="item-artwork-preview" aria-hidden="true"></span></span><button type="button" data-action="item-artwork" aria-haspopup="dialog">Choose icon or picture</button></div>'+
   (showPlacementOptions?'<div id="item-placement-options"></div>':'')+
@@ -31807,7 +31967,7 @@ function openItemEditor(source,mode='add',focusEquipped=false,focusLocation=fals
    if(['item-weight','item-price','item-armor-ac'].includes(e.target.id))e.target.dataset.edited='true';
    updateTotal();
  },change(e){
-  if(e.target.id==='item-container'||e.target.id==='item-category')syncQuantity();
+  if(['item-name','item-container','item-category'].includes(e.target.id))syncQuantity();
   if(['item-name','item-category','item-container','item-piecemeal-armor','item-weapon-type',
     'item-qty','item-weight','item-bulk-points','item-bulk-capacity','cg-packed-0','cg-packed-1','cg-packed-2'].includes(e.target.id)||
     e.target.name==='item-armor-part'){
@@ -31991,17 +32151,18 @@ function openItemEditor(source,mode='add',focusEquipped=false,focusLocation=fals
   }
   function syncQuantity(){
   const carrier=$('item-category').value==='transport';
-  if(carrier)$('item-container').checked=true;
-  $('item-container').disabled=carrier;
+  const ammo=CharacterGlassPacking.ammunition({name:$('item-name').value,catalogId:sourceId});
+  const fixed=carrier||Boolean(ammo||magicBag);
+  if(fixed)$('item-container').checked=true;
+  $('item-container').disabled=fixed;
   const container=$('item-container').checked,quantity=$('item-qty');
   quantity.setAttribute('min',container&&!editing?'1':'0');
   quantity.setAttribute('step',container?'1':'any');
   quantity.setAttribute('max',container?String(Math.max(editing?0:1,10000-model.state.items.length+(editing?1:0))):'1000000000');
   quantity.removeAttribute('readonly');
-  $('capacity-field').hidden=!container;
+  $('capacity-field').hidden=!container||Boolean(ammo);
   $('item-bulk-points').closest('.form-field').hidden=carrier||sourceId==='sepia-derived-spellbook';
-  $('item-bulk-capacity').closest('.form-field').hidden=carrier||!container||Boolean(magicBag)||
-   Boolean(CharacterGlassPacking.ammunition(raw));
+  $('item-bulk-capacity').closest('.form-field').hidden=carrier||!container||Boolean(magicBag||ammo);
  }
  function updateTotal(){
   const p=$('item-price').dataset.edited?nullable('item-price'):currentPrice,q=nval('item-qty'),container=$('item-container').checked,note=$('item-quantity-note');
@@ -32016,6 +32177,7 @@ function openItemEditor(source,mode='add',focusEquipped=false,focusLocation=fals
   transportMember.disabled=!showTransportMember;
   transportMember.required=showTransportMember&&requireTransportMember();
   const entry={...itemPlacementDraft(),location:placement.location};
+  showItemPacking(entry,{editing,magicBag});
   const ready=window.InventoryMerged?.normalWeaponPlacement?.(entry,editing?raw:null);
   if(ready)Object.assign(entry,ready);
   const occupants=entry.equipped?itemHandOccupants(entry,editing?raw:null):[];
@@ -32087,14 +32249,15 @@ function addPackageItems(raw){
  validatePackageCount(raw.qty);
  const {ammoId,ammoQty}=ammoPackages[raw.packageId];
  const holder=catalog.find(x=>x.id===raw.packageId),ammo=catalog.find(x=>x.id===ammoId);
- const ids=addInventoryItems({...holder,name:holder.name.replace(/\s*\(empty\)/i,''),qty:raw.qty,location:raw.location,equipped:raw.equipped,equippedAs:raw.equippedAs,characterGlassTransportMember:raw.characterGlassTransportMember});
+ const ids=addInventoryItems({...holder,qty:raw.qty,location:raw.location,equipped:raw.equipped,equippedAs:raw.equippedAs,characterGlassTransportMember:raw.characterGlassTransportMember});
  for(const id of ids)model.addItem({...ammo,id:undefined,qty:ammoQty,location:id});
 }
 function openPackage(id,mode='add',previous={}){
- const pack=DB.originalPackages[id], holder=catalog.find(row=>row.id===id);
+ const pack=ammoPackages[id], holder=catalog.find(row=>row.id===id);
  if(!pack||!holder||!['quiver','bolt-case'].includes(id))throw new Error('Unknown equipment package.');
  openModal((mode==='purchase'?'Purchase ':'Add ')+pack.name,'<form id="package-form"><div class="form-grid">'+field('Number of packages','package-qty',quantityInput('package-qty',previous.qty||1,'type="number" min="1" max="5000" step="1" required data-focus'))+field('Location','package-location',select('package-location',itemLocationOptions({...holder,equipped:previous.equipped,equippedAs:previous.equippedAs},previous.location||''),'required'))+
   field('Party member','package-transport-member',input('package-transport-member',previous.characterGlassTransportMember||'','maxlength="120"'))+
+  itemPackingSummary+
   '</div><div class="price-total"><span>'+esc(pack.name)+'</span><strong id="package-total"></strong></div>'+errorBox()+'<div class="dialog-actions"><button type="button" data-action="back-catalog">← Catalog</button><button type="button" data-action="close">Cancel</button><button type="submit" class="primary">'+(mode==='purchase'?'Continue to payment':'Add Item')+'</button></div></form>',{
   submit(e){
    if(e.target.id!=='package-form')return;
@@ -32111,7 +32274,8 @@ function openPackage(id,mode='add',previous={}){
  });
  function update(){
   const qty=nval('package-qty');
-  $('package-total').textContent=gp(pack.cost*qty)+' · '+weight(pack.weight*qty);
+  showItemPacking({...holder,catalogId:id,qty,container:true},{filled:true});
+  $('package-total').textContent=packagePrice(pack,qty)+' · '+weight(pack.weight*qty);
   updateQuantityButtons('package-qty');
   const member=$('package-transport-member'),showMember=itemLocationSelection($('package-location')).location==='transport';
   member.closest('.form-field').hidden=!showMember;
@@ -32295,10 +32459,10 @@ function openRules(){
  '<div class="rules-table318"><table class="info-table rules-packages318"><thead><tr><th scope="col">Package</th><th scope="col">Contents</th><th scope="col" class="numeric">Price (gp)</th><th scope="col" class="numeric">Weight (Wt.)</th></tr></thead><tbody>'+
  '<tr><th scope="row">Iron rations</th><td>7 days</td><td class="numeric">15</td><td class="numeric">70</td></tr>'+
  '<tr><th scope="row">Standard rations</th><td>7 days</td><td class="numeric">5</td><td class="numeric">200</td></tr>'+
- '<tr><th scope="row">Filled quiver</th><td>20 arrows</td><td class="numeric">10</td><td class="numeric">20</td></tr>'+
- '<tr><th scope="row">Filled case</th><td>30 quarrels</td><td class="numeric">10</td><td class="numeric">30</td></tr>'+
+ '<tr><th scope="row">Filled quiver</th><td>20 arrows</td><td class="numeric">10</td><td class="numeric">50</td></tr>'+
+ '<tr><th scope="row">Filled case</th><td>20 quarrels</td><td class="numeric">8⅓</td><td class="numeric">30</td></tr>'+
  '<tr><th scope="row">Stakes &amp; mallet kit</th><td>3 stakes + mallet</td><td class="numeric">3</td><td class="numeric">50</td></tr></tbody></table></div>'+
- '<p>Filled quivers and cases add a separate container and its ammunition. The container contributes 5 gp and no additional weight, matching your supplied package total. No separate empty-container weight was supplied. The stakes-and-mallet kit remains one item.</p>'+
+ '<p>Each quiver holds 20 arrows and each case holds 20 quarrels. Filled packages include the empty holder and its contents. Loose arrows and quarrels take 2 bulk squares per stack of up to 99. The stakes-and-mallet kit remains one item.</p>'+
  '<h3>Purchases</h3><ul><li>Purchases use carried personal coins and round the complete price once to the nearest copper.</li><li><strong>Make change</strong> records an equal-value exchange.</li><li>Unpriced equipment needs an agreed price before purchase.</li></ul></div></details>'+
  '<details class="rules-topic318"><summary title="Armor values and equipment loadouts.">Armor &amp; loadouts</summary><div class="rules-topic-body318">'+
  '<h3>Armor Class</h3><div class="rules-table318"><table class="info-table"><thead><tr><th scope="col">Armor</th><th scope="col" class="numeric">AC</th></tr></thead><tbody><tr><th scope="row">Unarmored</th><td class="numeric">10</td></tr><tr><th scope="row">Leather</th><td class="numeric">7</td></tr><tr><th scope="row">Chain</th><td class="numeric">5</td></tr><tr><th scope="row">Plate</th><td class="numeric">3</td></tr><tr><th scope="row">Shield</th><td class="numeric">−1 adjustment</td></tr></tbody></table></div>'+
@@ -37926,6 +38090,11 @@ body.register58[data-cg-mode="glass"]{zoom:1}
 #character-glass .cg-sort-arrow{font-size:.72em;line-height:1}
 #character-glass .cg-container-grid-scroll{max-block-size:min(58dvh,32rem);overflow:auto;overscroll-behavior:contain;scrollbar-gutter:stable}
 #character-glass .cg-container-grid{inline-size:min(100%,calc(var(--cg-pack-cols) * 68px))}
+#character-glass .cg-ammo-meter{
+ block-size:8px;background:var(--cg-line);
+ mask:repeating-linear-gradient(to right,#000 0 calc(100% / var(--cg-rounds) - 2px),transparent 0 calc(100% / var(--cg-rounds)))
+}
+#character-glass .cg-ammo-meter>span{display:block;height:100%;background:var(--cg-accent)}
 #character-glass .cg-floor-grid{grid-template-columns:repeat(var(--cg-floor-cols),minmax(0,1fr));inline-size:var(--cg-floor-width)}
 #character-glass .cg-grid-cell{position:relative;display:grid;grid-template-columns:repeat(var(--cg-cell-items,1),minmax(0,1fr))}
 #character-glass .cg-bulk-grid{--cg-grid-surface:color-mix(in srgb,var(--cg-panel) 91%,var(--cg-ink) 9%);background:var(--cg-grid-surface)}
@@ -38123,6 +38292,13 @@ html:root body[data-cg-mode="glass"] #dialog> #dialog-content .form-grid{grid-te
  body[data-cg-mode="glass"] #dialog .catalog-table button{
   border:1px solid var(--cg-bronze)!important;padding:3px 6px!important;font-size:.9375rem!important
  }
+ body[data-cg-mode="glass"] #dialog :is(#item-location,#package-location) optgroup{
+  text-align:left!important;text-align-last:left!important
+ }
+ body[data-cg-mode="glass"] #dialog #item-packing-summary{
+  border-top:1px solid var(--cg-line);padding:6px 0;font-size:.9375rem;line-height:1.5
+ }
+ body[data-cg-mode="glass"] #dialog #item-packing-summary span{margin-inline-end:.5rem;color:var(--cg-muted)}
  body[data-cg-mode="glass"] #dialog #item-page-placement>.form-grid>.form-field:has(#item-location){
   grid-column:1/-1;justify-items:center
  }
@@ -38577,6 +38753,14 @@ const GLASS_ARMOR_ART={
 
 const GLASS_WEAPON_SIZES=Object.freeze({S:'Small (S)',M:'Medium (M)',L:'Large (L)',G:'Giant (G)',H:'Huge (H)'});
 const glassBulkPoints=points=>(points===1/7?'1/7':points)+(points===1?' point':' points');
+
+function glassBulkTotal(code,qty=1) {
+  const total=CharacterGlassPacking.amount(code,qty);
+  if(total==null)return code?.label||'Unrecorded';
+  const points=glassBulkPoints(total===1/7?total:Math.round(total*1000)/1000);
+  if(code.stackLimit>1)return points+(qty>code.stackLimit?' · '+glassBulkPoints(code.points):'')+' per stack of up to '+code.stackLimit;
+  return points+(qty>1?' ('+glassBulkPoints(code.points)+' each)':'');
+}
 
 function createGlassModel() {
   const inventory = window.InventoryMerged;
@@ -41446,10 +41630,7 @@ function createGlassItemInspection(root,app,model){
    if(type)summary.push(['Weapon type',type,'']);
   }
   const bulk=model.bulk(row),citeBulk=bulk.source?CharacterGlassRuleCitation(bulk.source,bulk.locator):'';
-  const points=bulk.points;
-  const bulkValue=points==null?(bulk.value==null?'Not recorded':bulk.label):
-   glassBulkPoints(points)+(bulk.stackLimit>1?' per stack':row.qty>1?' each':'');
-  summary.push(['Bulk',bulkValue,citeBulk]);
+  summary.push(['Bulk',glassBulkTotal(bulk,row.qty),citeBulk]);
   const parts=model.partsFor(row).map(key=>GLASS_BODY_PART_BY_ID.get(key)?.label).filter(Boolean);
   if(parts.length)summary.push(['Body part',parts.join(', '),'']);
   if(!known)return {summary,info};
@@ -43007,11 +43188,7 @@ function bootstrapGlass(){
    floorPage=Math.min(floorPage,pages-1);
    pageControls(pager,floorPage,pages);
    const firstRow=(indices?.[floorPage]??floorPage)*pageRows;
-   const cells=gridContents(matching?placed.filter(slot=>matching.has(slot.row.id)):placed,columns,firstRow,pageRows,pageRows*columns,floorScope,(slot,attributes)=>{
-    const {row,count,code}=slot;
-    const label=row.name+(row.qty>1?" × "+row.qty:"")+(Number.isFinite(code.points)?" · "+bulkText(code)+(row.qty>1&&!(code.stackLimit>1)?" per item":""):"");
-    return gridItem(row,count>1?count:row.qty>1?row.qty:null,label,attributes);
-   });
+   const cells=gridContents(matching?placed.filter(slot=>matching.has(slot.row.id)):placed,columns,firstRow,pageRows,pageRows*columns,floorScope,bulkGridItem);
    view.innerHTML='<div class="cg-bulk-grid cg-floor-grid" aria-label="Floor" style="--cg-floor-cols:'+columns+
     ';--cg-floor-width:'+columns*cell+'px">'+cells+'</div>';
   }
@@ -43116,13 +43293,15 @@ function bootstrapGlass(){
   pageInventory(pane.querySelector(".cg-inventory-scroll"),pane.querySelector(".cg-sheet-pager"));
  }
 
- function bulkText(code){
-  if(!code||code.value==null)return "Bulk unrecorded";
-  if(typeof code.points==="number"){
-  const size=GLASS_WEAPON_SIZES[code.size];
-  return (size?size+" · ":"")+glassBulkPoints(code.points)+" of bulk"+(code.stackLimit>1?" per stack":"");
- }
-  return code.label||String(code.value);
+ function bulkGridItem(slot,attributes){
+  const {row,code,count}=slot,qty=Number(row.qty??1);
+  const size=GLASS_WEAPON_SIZES[code?.size];
+  const amount=CharacterGlassPacking.amount(code,qty);
+  const label=row.name+(qty>1?' × '+qty:'')+(size?' · '+size:'')+
+   (amount==null?' · 1 square reserved':' · Bulk '+glassBulkTotal(code,qty))+
+   (slot.shape&&count>1?' · '+slot.shape.width+'×'+slot.shape.height+' squares':'');
+  const badge=code?.stackLimit>1&&qty>1?'×'+qty:count>1?count:qty>1?qty:null;
+  return gridItem(row,badge,label,attributes);
  }
 
  function packing(container){
@@ -43135,7 +43314,7 @@ function bootstrapGlass(){
    (rejected.length===1?' placement to resolve':' placements to resolve')+'</span>'+
    (failed.kind==='coins'?callbackButton("packing-coins","Move coins",{id:container.id}):
     callbackButton("edit-location","Move "+failed.row.name,{id:failed.row.id}))+'</div>':'';
-  if(!rule&&capacity===null)return repair;
+  if(!rule&&capacity===null)return '<div class="cg-bulk-panel"><p>Bulk capacity unrecorded</p>'+repair+'</div>';
   const holding=plan.load;
   const loadText=rule?(rule.capacity==null?
    formatNumber(holding.coinCount)+' / '+formatNumber(rule.coins)+' coins · Size limit '+rule.dimensions.join(' × ')+' ft':
@@ -43144,7 +43323,8 @@ function bootstrapGlass(){
   const notes=rule?(holding.unknownVolume?' · Some dimensions unrecorded':'')+
    (holding.unknownWeight&&rule.capacity!=null?' · Some weights unrecorded':''):'';
   const metadata=rule?loadText+notes:formatNumber(used)+' / '+capacity+' '+(ammo?.label||'bulk');
-  const count=rule?Math.max(6,accepted.length+1):capacity;
+  // Dedicated holders measure rounds. Show one draggable tile per stack.
+  const count=ammo?accepted.length+Number(used<capacity):rule?Math.max(6,accepted.length+1):capacity;
   activeContainerGrid=null;
   if(!rule&&!ammo){
    const cols=Math.min(8,Math.max(1,Math.floor(Math.sqrt(count))));
@@ -43153,47 +43333,29 @@ function bootstrapGlass(){
    activeContainerGrid={scope:container.id,entries,geometry};
    const placed=positionGridItems(entries,geometry,container.id);
    const cells=placed.reduce((end,slot)=>Math.max(end,(slot.y+slot.shape.height-1)*cols+slot.x+slot.shape.width),count);
-   const markup=gridContents(placed,cols,0,Math.ceil(cells/cols),cells,container.id,(slot,attributes)=>{
-    const label=slot.row.name+' · '+bulkText(slot.code)+(slot.code?.points==null?' · 1 square reserved':slot.qty>1&&!(slot.code.stackLimit>1)?' per item':'');
-    const badge=slot.code?.points==null?slot.qty:slot.code.label.replace(/ points?.*$/,"");
-    return gridItem(slot.row,badge,label,attributes);
-   });
+   const markup=gridContents(placed,cols,0,Math.ceil(cells/cols),cells,container.id,bulkGridItem);
    return '<div class="cg-bulk-panel"><p>'+escapeGlass(metadata)+'</p>'+repair+
     '<div class="cg-container-grid-scroll"><div class="cg-bulk-grid cg-container-grid" style="--cg-pack-cols:'+cols+
     '" aria-label="'+escapeGlass(container.name)+' packing grid" data-cg-capacity="'+capacity+'">'+markup+'</div></div></div>';
   }
-  const slots=Array.from({length:count},()=>({filled:false,entries:[]}));
-  if(rule)accepted.forEach((entry,index)=>slots[index].entries.push(entry));
-  else{
-   for(const entry of accepted){
-    if(!entry.amount)continue;
-    slots[entry.first].entries.push(entry);
-    for(let index=entry.first;index<entry.end;index++)slots[index].filled=true;
-   }
-   let empty=0;
-   for(const entry of accepted){
-    if(entry.amount!==0)continue;
-    while(empty<slots.length&&(slots[empty].filled||slots[empty].entries.length))empty++;
-    slots[Math.min(empty,slots.length-1)].entries.push(entry);
-   }
-  }
+  const slots=Array.from({length:count},(_,index)=>accepted[index]);
   function chip(entry){
    const {row,code,qty,kind}=entry;
    if(kind==='coins')return '<button class="cg-pack-item cg-pack-coins" type="button" data-cg-act="packing-coins" data-cg-id="'+
     escapeGlass(container.id)+'" aria-label="Move '+formatNumber(qty)+' coins">Coins<small class="cg-bulk-badge">'+
     formatNumber(qty)+'</small></button>';
-   const label=ammo?row.name+' × '+qty:row.name+' · '+bulkText(code)+(qty>1&&!(code?.stackLimit>1)?' per item':'');
-   const badge=ammo?qty:code?.points==null?qty:code.label.replace(/ points?.*$/,"");
-   return gridItem(row,badge,label);
+   if(!ammo)return bulkGridItem(entry);
+   return gridItem(row,qty,row.name+' × '+qty+' · '+qty+' of '+capacity+' spaces · Loose bulk '+glassBulkTotal(code,qty));
   }
-  const cols=Math.min(8,Math.max(1,Math.ceil(Math.sqrt(count*2))));
-  const cells=slots.map(({entries,filled})=>'<div class="cg-cell cg-grid-cell'+(filled?' cg-grid-filled':'')+'"'+
-   (entries.length?' style="--cg-cell-items:'+entries.length+'"':' aria-hidden="true"')+'>'+entries.map(chip).join("")+'</div>').join("");
+  const cols=ammo?Math.min(5,Math.max(1,slots.length)):Math.min(8,Math.max(1,Math.ceil(Math.sqrt(count*2))));
+  const cells=slots.map(entry=>'<div class="cg-cell cg-grid-cell"'+(entry?'':' aria-hidden="true"')+'>'+
+   (entry?chip(entry):'')+'</div>').join("");
+  const meter=ammo?'<div class="cg-ammo-meter" aria-hidden="true" style="--cg-rounds:'+capacity+'"><span style="width:'+(100*used/capacity)+'%"></span></div>':'';
   const grid='<div class="cg-container-grid-scroll"><div class="cg-bulk-grid cg-container-grid" style="--cg-pack-cols:'+cols+
    '" aria-label="'+escapeGlass(container.name)+' packing grid" data-cg-capacity="'+(capacity??"")+'">'+cells+'</div></div>';
   const source=rule?CharacterGlassBookMagic.citation(CharacterGlassBookMagic.entry(container.catalogId)):
    ammo?CharacterGlassRuleCitation("Character Glass campaign equipment table",ammo.packageName):"";
-  return '<div class="cg-bulk-panel"><p>'+escapeGlass(metadata)+'</p>'+repair+grid+source+'</div>';
+  return '<div class="cg-bulk-panel"><p>'+escapeGlass(metadata)+'</p>'+meter+repair+grid+source+'</div>';
  }
 
  function closeup(row){
