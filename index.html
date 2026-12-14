@@ -170,6 +170,8 @@ body{background-image:none}header{background:#111;color:#fff;border-bottom:4px d
 .skill-dialog86>.actions{position:sticky;bottom:-12px;z-index:3;background:var(--panel);border-top:1px solid var(--line);padding:10px 0;margin-top:10px;align-items:center;justify-content:center}
 .skill-dialog86>.actions>.sr-status86{flex:1 0 100%;width:100%;font:13px/1.5 var(--ui);margin:0;overflow-wrap:anywhere}
 #modal-root .skill-dialog86 .sr-identity86{display:flex;justify-content:center;align-items:center;gap:8px 1.25em;flex-wrap:wrap;margin-block:8px 12px}
+#modal-root .skill-dialog86 .sr-traits86{display:inline-flex;flex-wrap:wrap;justify-content:center;gap:inherit}
+@media(max-width:580px){#modal-root .skill-dialog86 .sr-identity86{column-gap:.7em}}
 #modal-root .skill-dialog86 .sr-identity86 label{display:flex!important;align-items:center;gap:.55em;margin:0}
 #modal-root .skill-dialog86 .sr-setup-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line)}
 #modal-root .skill-dialog86 .sr-setup-row{padding:0;min-width:0;align-items:stretch}
@@ -18003,7 +18005,7 @@ function lockedPack(p){p=lockedPackBase(p);for(const id of ['fighter','mage','cl
 function normalizeGlassSkills(raw){
  if(!raw||typeof raw!=="object")return;
  const v={};
- for(const key of ["subdual","psp","essence"]){
+ for(const key of ["subdual","psp","essence","hungerDays","thirstDays"]){
   if(Number.isSafeInteger(raw[key])&&raw[key]>=0)v[key]=raw[key];
  }
  if(["Fed","Hungry","Starving"].includes(raw.hunger))v.hunger=raw.hunger;
@@ -21177,9 +21179,10 @@ function skillRepairSetup(){
  clearTimeout(toastTimer);$('#sepia-toast').hidden=true;
  const c=current(),rows=SR.generationState(c);
  modal('Generate Thief-Skill Percentages',
- `<div class="sr-setup86"><div class="sr-identity86">`+
+ `<div class="sr-setup86"><div class="sr-identity86">
+  <label class="check"><input type="checkbox" id="sr-select-all">Select All</label>`+
  field('Dexterity','abilities.dex',c.abilities.dex,'number','id="sr-setup-dex86" min="1" max="30" step="1"')+
- `<b>${esc(raceName(c))}</b><span>${esc(R.alignmentText(c))}</span></div>`+
+ `<span class="sr-traits86"><b>${esc(raceName(c))}</b><span>${esc(R.alignmentText(c))}</span></span></div>`+
  `<div class="sr-setup-list">${rows.map(r=>`
   <div class="sr-setup-row" data-sr-setup-row87="${esc(r.name)}">
    <div class="sr-row-main87">
@@ -21225,7 +21228,10 @@ function skillSetupState86(){
 function refreshSkillSetup86(){
  const status=$('#sr-generation-status86'),button=$('#modal-root [data-act="sr-generate"]');if(!status||!button)return;
  const s=skillSetupState86(),selected=new Set(s.selected);
- for(const r of SR.generationState(current())){
+ const all=$('#sr-select-all'),rows=SR.generationState(current());
+ all.checked=rows.length>0&&selected.size===rows.length;
+ all.indeterminate=selected.size>0&&selected.size<rows.length;
+ for(const r of rows){
   const label=$$('[data-sr-row-text87]').find(el=>el.dataset.srRowText87===r.name);if(label)label.textContent=skillRowText87(r);
  }
  for(const el of $$('[data-sr-carry-wrap87]'))el.hidden=!selected.has(el.dataset.srCarryWrap87);
@@ -21260,9 +21266,15 @@ async function skillRepairAction(b){
 document.addEventListener('input',e=>{if(e.target.id==='sr-setup-dex86'||e.target.matches('[data-sr-carry87]'))refreshSkillSetup86();});
 document.addEventListener('change',e=>{
  const el=e.target;
- if(el.matches('[data-sr-pick]')){resetReplacement87();$('#sr-approved').checked=false;}
+ if(el.id==='sr-select-all'){
+  for(const pick of $$('#modal-root [data-sr-pick]'))pick.checked=el.checked;
+ }
+ if(el.matches('#sr-select-all,[data-sr-pick]')){
+  resetReplacement87();
+  $('#sr-approved').checked=false;
+ }
  if(el.id==='sr-replace87')el.dataset.signature87=el.checked?skillSignature87():'';
- if(el.matches('[data-sr-pick],[data-sr-carry87],#sr-approved,#sr-replace87,#sr-setup-dex86'))refreshSkillSetup86();
+ if(el.matches('#sr-select-all,[data-sr-pick],[data-sr-carry87],#sr-approved,#sr-replace87,#sr-setup-dex86'))refreshSkillSetup86();
 });
 
 function skillRepairEdit(name){const c=current(),row=SR.rows(c).find(x=>x.name===name),p=SR.record(c,name),rule=SR.spec(name),comp=SR.components(c,name);R.assert(row,'Unknown skill.');modal('Skill record · '+name,`<p>Current skill: <b>${row.total===null?'not set':row.total+'%'}</b>. Full DEX ${comp.dex??'—'}; racial adjustment ${comp.race===null?'—':sign(comp.race)}; alignment ${sign(comp.alignment)}.</p><p>A replacement uses the current Dexterity, race and alignment as its generation snapshot. Enter any already-earned increase separately; do not enter an old final percentage as a dice result.</p><input id="sr-name" type="hidden" value="${esc(name)}"><div class="grid two">${inp('Raw '+rule.dice+' total · blank to roll','sr-raw',p?.rolled??'','number',`min="${rule.min}" max="${rule.max}" step="1"`)}${inp('Earned percentage points to retain','sr-carry',p?.earned??0,'number','min="0" max="100000"')}</div><div id="sr-preview" class="notice space-top" aria-live="polite"></div>${inp('Reason / recovery note','sr-reason','') }<label class="check space-top"><input id="sr-confirm" type="checkbox">DM approves this skill and replacement of any existing total</label><p class="small">The previous total and generated record are saved in the private skill history. Reading the preview never rolls dice.</p><details class="space-top"><summary>Keep a manually determined total instead</summary>${inp('Manual skill total % · blank means unrecorded','sr-manual',row.total??'','number','min="0" max="100000"')}<p class="small">This total is not treated as a raw base. Dexterity, race and alignment will not be added to it.</p>${btn('Save manual total','sr-manual-save','ghost')}${p?.previous?btn('Restore previous total / record','sr-restore','ghost compact'):''}</details><details class="space-top"><summary>Recorded skill history</summary>${(c.sepia.skillRepair?.history||[]).filter(h=>h.name===name).slice(-15).reverse().map(h=>`<p class="small">${esc(h.type+' · '+(h.gameDate||h.at)+' · '+(h.note||''))}${h.raw!==undefined?' · raw '+h.raw+', total '+h.total+'%':''}${h.points?' · +'+h.points+'%':''}</p>`).join('')||'<p>No repair or benefit history yet.</p>'}</details>`,btn('Save generated base','sr-save','primary')+btn('Cancel','close','ghost'));skillRepairPreview();}
@@ -23301,7 +23313,7 @@ const questBefore40=questForm32;
 questForm32=function(c,id=''){return questBefore40(c,id)+inp('Quest type · used for sorting and filtering','quest-type40',V40.ensure(c).types.quests[id]||'','text','maxlength="300"');};
 
 shLanguages13=function(c){const rows=V40.languageRows(c);return shSection13('Languages','languages',`<div class="sheet-list13">${rows.map(l=>shKV13(l.name,num(l.percent)+'%','language-progress40',l.id)).join('')}</div>`+(c.languages?shHit13(esc(c.languages),'languages','','sheet-prose13'):!rows.length?shEmpty13('languages'):''),'','known-languages13');};
-function languageProgress40(c,id=''){const row=V40.languageRows(c).find(x=>x.id===id),saved=V40.ensure(c).languages[id];return `<input type="hidden" id="language-current40" value="${esc(id)}">`+(id?kv('Language',row?.name||saved?.name||id):choose('Language','language-choice40',opt('','Choose a language','')+opt('__custom__','Custom language not in the catalogue','')+D.languageCatalog.slice().sort((a,b)=>V40.compare(a.name,b.name)).map(l=>opt(l.id,l.name+(l.creature?' · '+l.creature:''),'')).join('')))+(!id?inp('Custom language name · only when selected above','language-custom-name40','','text','maxlength="300"'):'')+inp('Percentage known','language-percent40',id?(saved?.percent??100):0,'number','min="0" max="100" step="0.1"')+`<label>Learning notes<textarea id="language-notes40" maxlength="10000">${esc(saved?.notes||'')}</textarea></label>`+formButtons(btn('Save language progress','f40-language-save','primary')+(saved?btn('Delete progress record','f40-language-delete','ghost',attrs(id)):'')+(id&&c.x.languageIds.includes(id)?shChoose13('Language membership and original controls','language',id):''))+'<p class="small">This is a learning record, not an automatic translation roll. Existing known languages default to 100%. Partial learning does not change granted language slots.</p>';}
+function languageProgress40(c,id=''){const row=V40.languageRows(c).find(x=>x.id===id),saved=V40.ensure(c).languages[id];return `<input type="hidden" id="language-current40" value="${esc(id)}">`+(id?kv('Language',row?.name||saved?.name||id):choose('Language','language-choice40',opt('','Choose a language','')+opt('__custom__','Custom language not in the catalogue','')+D.languageCatalog.slice().sort((a,b)=>V40.compare(a.name,b.name)).map(l=>opt(l.id,l.name+(l.creature?' · '+l.creature:''),'')).join('')))+(!id?inp('Custom language name · only when selected above','language-custom-name40','','text','maxlength="300"'):'')+inp('Percentage known','language-percent40',id?(saved?.percent??100):0,'number','min="0" max="100" step="0.1"')+`<label>Learning notes<textarea id="language-notes40" maxlength="10000">${esc(saved?.notes||'')}</textarea></label>`+formButtons(btn('Save language progress','f40-language-save','primary')+(saved?btn('Delete progress record','f40-language-delete','ghost',attrs(id)):'')+(id&&c.x.languageIds.includes(id)?shChoose13('Language membership and original controls','language',id):''));}
 
 function appearanceGeneration40(c){const a=V40.ensure(c).appearance,app=A40.applicable(c);return `<p>Generate only selected missing details. Recorded values are kept unless you deliberately choose to replace them. Body description does not change combat statistics or carried equipment weight.</p>`+choose('Body form / applicability','appearance-form40',A40.forms.map(f=>opt(f,f==='auto'?'Automatic from race / creature':f,a.form)).join(''))+choose('Reference build table','appearance-table40',opt('auto','Use recorded sex, otherwise choose a reference table',a.table)+opt('male','Male reference table',a.table)+opt('female','Female reference table',a.table))+`<div class="appearance-fields40">${A40.fields.map(k=>`<label class="check"><input type="checkbox" data-appearance-field40="${k}" ${app.includes(k)?'checked':''}>${esc(PersonalDetails23.LABELS[k])}${c.personal23[k]?' · '+esc(c.personal23[k]):' · missing'}</label>`).join('')}</div><label class="check"><input type="checkbox" id="appearance-replace40">Replace existing values in the selected fields</label>`+formButtons(btn('Generate selected appearance details','f40-appearance-generate','primary')+btn('Original age / height / weight pages','f40-appearance-sources','ghost'))+`<details><summary>Generation history (${a.history.length})</summary>${a.history.slice().reverse().map(rec=>`<div class="history-row"><b>${esc(rec.race)} · ${esc(rec.culture||'No culture recorded')}</b>${Object.entries(rec.results||{}).map(([k,v])=>'<p>'+esc(PersonalDetails23.LABELS[k]+': '+v.value)+'<br><small>'+esc(v.source+' — '+v.basis)+'<br>'+esc((v.dice||[]).join('; '))+'</small></p>').join('')}${!rec.undone?btn('Undo this generation','f40-appearance-undo','ghost',attrs(rec.id)):'<small>Undone</small>'}</div>`).join('')}</details>`;}
 
@@ -23324,7 +23336,7 @@ contextPanel14=function(kind,id=''){const c=current();if(kind==='company-file40'
  return out;
 };
 const titleBefore40=contextTitle14;
-contextTitle14=function(kind,id){return ({'company-file40':'Save / load company','vault-inventory40':'Transfer company equipment','appearance-generate40':'Generate appearance','language-progress40':'Language learning','display-units40':'Weight units',factions26:'Factions',faction26:'Faction'})[kind]||titleBefore40(kind,id);};
+contextTitle14=function(kind,id){return ({'company-file40':'Save / load company','vault-inventory40':'Transfer company equipment','appearance-generate40':'Generate appearance','language-progress40':'Language Learning','display-units40':'Weight units',factions26:'Factions',faction26:'Faction'})[kind]||titleBefore40(kind,id);};
 const sheetPanelBefore40=sheetPanel13;
 sheetPanel13=function(kind,id=''){sheetPanelBefore40(kind,id);decorate40();};
 
@@ -38077,10 +38089,29 @@ body[data-icons313=off] #character-glass #cg-skills-tab .cg-background-art span{
 #character-glass #cg-skills-tab .cg-resources button{display:grid;grid-template-columns:auto 1fr auto;gap:.55em;align-items:center;text-align:left;font-size:.97em;padding:.25em 0}
 #character-glass #cg-skills-tab .cg-resources strong{font-size:1.12em;font-weight:400;white-space:nowrap}
 #character-glass #cg-skills-tab .cg-skill-icon{display:block;width:1.65em;height:1.65em;flex:none;object-fit:contain}
-#character-glass #cg-skills-tab .cg-needs{border-block:1px solid var(--cg-line);display:flex;align-items:center;justify-content:center;gap:.5em 2em;padding:.3em 0;flex-wrap:wrap}
-#character-glass #cg-skills-tab .cg-needs label{display:inline-flex;align-items:center;margin:0;gap:.4em;color:var(--cg-ink);font:inherit}
-#character-glass #cg-skills-tab .cg-needs select{padding:.12em .4em;height:auto;min-height:1.65em;width:auto!important;max-width:10em;appearance:auto!important;font:inherit;border:1px solid var(--cg-bronze)!important;border-radius:0;background:var(--cg-inset);color:var(--cg-ink);cursor:pointer}
+#character-glass #cg-skills-tab .cg-needs{
+ display:grid;grid-template-columns:auto auto auto;align-items:center;justify-content:center;
+ gap:.4em .85em;border-block:1px solid var(--cg-line);padding:.4em 0;font-variant-numeric:tabular-nums
+}
+#character-glass #cg-skills-tab .cg-needs .cg-button{font:inherit;min-height:1.9em;padding:.16em .75em}
+#character-glass #cg-skills-tab .cg-need{display:grid;grid-template-columns:auto auto minmax(0,1fr) auto;align-items:center;gap:.45em}
+#character-glass #cg-skills-tab .cg-need+.cg-need{border-left:1px solid var(--cg-line);padding-left:1.35em;margin-left:.5em}
+#character-glass #cg-skills-tab .cg-need label{margin:0;font:inherit;color:var(--cg-ink);text-align:left}
+#character-glass #cg-skills-tab .cg-need input{
+ width:4em!important;min-width:0;height:1.9em;box-sizing:border-box;padding:.12em .25em;text-align:center!important;align-self:center;margin:0;
+ font:inherit;color:var(--cg-ink);background:var(--cg-inset);border:1px solid var(--cg-bronze);border-radius:0
+}
+#character-glass #cg-skills-tab .cg-need output{margin-left:.3em;color:var(--cg-accent);min-width:4.4em}
+#character-glass #cg-skills-tab .cg-need:last-child output{min-width:6.3em}
 #character-glass #cg-skills-tab .cg-needs img{width:1.3em;height:1.3em}
+@media(max-width:760px){
+ #character-glass #cg-skills-tab .cg-needs{grid-template-columns:auto minmax(0,max-content);gap:.4em .55em}
+ #character-glass #cg-skills-tab .cg-need{grid-column:2;gap:.36em}
+ #character-glass #cg-skills-tab .cg-need+.cg-need{border:0;padding:0;margin:0}
+ #character-glass #cg-skills-tab .cg-need output{min-width:6.3em}
+ #character-glass #cg-skills-tab .cg-needs .cg-button{padding-inline:.4em}
+ #character-glass #cg-skills-tab .cg-need input{width:3.4em!important}
+}
 #character-glass #cg-skills-tab .cg-skills-ledger{display:table;border-collapse:separate;border-spacing:0;width:100%;table-layout:fixed;line-height:1.18;font-size:1.16em;background:none;font-variant-numeric:tabular-nums}
 #character-glass #cg-skills-tab .cg-skills-ledger :is(th,td){
  text-align:center;vertical-align:middle;white-space:normal;overflow-wrap:anywhere;padding:.28em .35em;border:0;
@@ -38135,8 +38166,6 @@ body[data-icons313=off] #character-glass #cg-skills-tab .cg-background-art span{
  #character-glass #cg-skills-tab .cg-resources{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto auto;gap:0 .9em}
  #character-glass #cg-skills-tab .cg-resources button{grid-template-columns:auto minmax(0,1fr) auto;gap:.35em}
  #character-glass #cg-skills-tab .cg-resources button:nth-child(n+3){border-top:1px solid var(--cg-line)}
- #character-glass #cg-skills-tab .cg-needs{gap:.35em .7em;padding:.55em 0}
- #character-glass #cg-skills-tab .cg-needs strong{order:-1;width:100%;text-align:center}
  #character-glass #cg-skills-tab .cg-skills-ledger :is(td,th){padding:.32em .1em;font-size:.92em}
  #character-glass #cg-skills-tab .cg-skills-ledger .cg-entry{padding-left:.2em}
  #character-glass #cg-skills-tab .cg-skills-ledger .cg-skill-fold{padding:.38em .18em}
@@ -38596,7 +38625,8 @@ body[data-cg-mode="glass"] #dialog .cg-carry-popup{display:grid;gap:clamp(7px,1.
 html:root body[data-cg-mode="glass"] #dialog:has(.cg-encumbrance-popup) :is(.current-band,.current-band :is(th,td)){
  background:var(--cg-selected)!important;color:var(--cg-accent)!important
 }
-body[data-cg-mode="glass"] #dialog .cg-encumbrance-head{display:flex;flex-wrap:wrap;align-items:start;justify-content:space-between;gap:8px 16px;margin-block-end:12px}
+body[data-cg-mode="glass"] #dialog .cg-encumbrance-head{display:flex;flex-wrap:wrap;align-items:start;gap:9px 20px;margin-block-end:12px}
+body[data-cg-mode="glass"] #dialog .cg-round-distances{flex-direction:column;text-align:center}
 body[data-cg-mode="glass"] #dialog .cg-encumbrance-head>label{display:grid;gap:3px;color:var(--cg-muted);font-size:.9em}
 body[data-cg-mode="glass"] #dialog #cg-encumbrance-units{min-width:6em;max-width:100%;border:1px solid var(--cg-bronze);padding:.22em .45em}
 body[data-cg-mode="glass"] #dialog .cg-carry-metrics{display:flex;flex-wrap:wrap;gap:9px 20px;margin:0}
@@ -40761,6 +40791,7 @@ function createGlassCarryControls(root,app,model) {
    metric(load.estimated?"Estimated weight":"Current weight",model.formatWeight(load.weight))+
    metric("Maximum carry weight",model.formatWeight(capacity))+
    metric("Encumbrance",load.band.name)+metric("Movement",typeof move==="number"?format(move)+"\u2033":move??"\u2014")+
+   '</dl><dl class="cg-carry-metrics cg-round-distances">'+
    metric("Outdoors / round",distance.outdoors)+metric("Indoors / round",distance.indoors)+
    '</dl><label>Weight units<select id="cg-encumbrance-units">'+options+'</select></label></div>'+
    inventory.encumbranceTable(load.band,load.estimated||Boolean(unknown),model.formatWeight)+
@@ -43927,6 +43958,27 @@ function bootstrapGlass(){
   const field=(name,value,kind)=>panel(kind,`<span>${esc(name)}</span><strong>${esc(value||"—")}</strong>`,"","cg-person-field");
   const valueText=v=>typeof v==="object"&&v!==null?[v.current??"—",v.max??"—"].join(" / "):v??0;
   const attr=(name,val)=>`data-${name}="${esc(val)}"`;
+  const needs={
+   hunger:{item:"food",titles:["Fed","Hungry","Starving"],severe:3},
+   thirst:{item:"water",titles:["Hydrated","Thirsty","Dehydrated"],severe:2}
+  };
+  function needTitle(key,days){
+   const {titles,severe}=needs[key];
+   return titles[days>=severe?2:days>0?1:0];
+  }
+  function needField(key,v){
+   const {item,titles}=needs[key];
+   // An older status alone doesn't tell us how many days have passed.
+   const legacy=titles.includes(v[key])?v[key]:null;
+   const count=v[key+"Days"];
+   const days=Number.isSafeInteger(count)&&count>=0?count:(legacy&&legacy!==titles[0]?null:0);
+   const title=days===null?legacy:needTitle(key,days);
+   return `<div class="cg-need">
+    ${icon(key)}<input id="cg-${key}-days" data-need="${key}" aria-label="Days without ${item}" aria-describedby="cg-${key}-status" type="number" inputmode="numeric" min="0" step="1" required value="${days??""}" placeholder="—">
+     <label for="cg-${key}-days"><span data-unit>${days===1?"day":"days"}</span> without ${item}</label>
+    <output for="cg-${key}-days" id="cg-${key}-status">${title}</output>
+   </div>`;
+  }
   function profile(c){
    const info=c.personal23||{},v=saved(c);
    const portrait=v.portrait||(c.x?.characterGlassDemoHPReviewed&&c.name==="Teldryn"?art.veteran:"");
@@ -43935,7 +43987,6 @@ function bootstrapGlass(){
    const stat=(key,label,value,action)=>button(action,`${icon(key)}<span>${label}</span><strong>${esc(valueText(value))}</strong>`);
    const power=c.psionicStrength??c.sepia?.psionicStrength??linkedStrength();
    const subdual=c.subdual??c.sepia?.subdual;
-   const needs=(key,title,states)=>`<label>${icon(key)}<select aria-label="${title}" data-need="${key}">${["",...states].map(s=>`<option value="${s}" ${s===(v[key]||"")?"selected":""}>${s||title}</option>`).join("")}</select></label>`;
    return `<div class="cg-bio">
     ${button("portrait",`<img class="${portrait?"":"cg-default-portrait"}" alt="" src="${profileSrc}">`,'aria-label="Change character portrait" title="Change portrait"',"cg-portrait")}
     <div class="cg-bio-info">
@@ -43950,7 +44001,10 @@ function bootstrapGlass(){
      ${stat("subdual","Subdual Damage",subdual??v.subdual,"subdual")}
      ${stat("essence","Divine Essence",c.essence??c.sepia?.essence??v.essence,"essence")}
     </div>
-   </div><div class="cg-needs">${needs("hunger","Hunger",["Fed","Hungry","Starving"])}<strong>Hunger &amp; Thirst</strong>${needs("thirst","Thirst",["Hydrated","Thirsty","Dehydrated"])}</div>`;
+   </div><div class="cg-needs">
+    ${button("eat","Eat",'title="Reset days without food"',"cg-button")}
+    ${needField("hunger",v)}${needField("thirst",v)}
+   </div>`;
   }
 
   const pct=x=>x==null?"—":x+"%";
@@ -44051,15 +44105,15 @@ function bootstrapGlass(){
    if(owner!==id){
     owner=id;folded.clear();lastCheck=null;dialog.close();host.scrollTop=0;
    }
-   const focus=host.contains(document.activeElement)?[...host.querySelectorAll("button,select")].indexOf(document.activeElement):-1;
+   const focus=host.contains(document.activeElement)?[...host.querySelectorAll("button,input,select")].indexOf(document.activeElement):-1;
    const top=host.scrollTop;
    host.innerHTML=characterActive()?profile(c)+ledger(c):get("empty").innerHTML;
-   if(focus>=0)host.querySelectorAll("button,select")[focus]?.focus({preventScroll:true});
+   if(focus>=0)host.querySelectorAll("button,input,select")[focus]?.focus({preventScroll:true});
    host.scrollTop=top;
   }
   narrow.addEventListener("change",refresh);
 
-  function commit(change,expected=owner){
+  function persistSkills(change,expected=owner){
    const trial=app.rules.copy(model.character());
    if(trial.id!==expected)throw Error("Select the original character to make this edit.");
    delete trial.updated;
@@ -44069,6 +44123,9 @@ function bootstrapGlass(){
    if(!Object.keys(data).length)delete trial.x.characterGlassSkills;
    trial.updated=new Date().toISOString();
    app.ui310.commit(trial,snapshot);
+  }
+  function commit(change,expected){
+   persistSkills(change,expected);
    app.render(false);
    refresh();
   }
@@ -44132,13 +44189,37 @@ function bootstrapGlass(){
     }
    });
   }
-  host.addEventListener("change",event=>{
-   const key=event.target.dataset.need;
-   if(key!=="hunger"&&key!=="thirst")return;
+  function showDays(input,days){
+   const field=input.closest(".cg-need");
+   field.querySelector("[data-unit]").textContent=days===1?"day":"days";
+   field.querySelector("output").textContent=needTitle(input.dataset.need,days);
+  }
+  function saveDays(input,days,message=""){
+   const key=input.dataset.need;
    try{
-    const value=event.target.value;
-    commit(v=>{if(value)v[key]=value;else delete v[key];});
+    if(!Number.isSafeInteger(days)||days<0)throw Error("Enter a whole number of days, starting at zero.");
+    // Keep the controls in place when focus moves between the two fields.
+    persistSkills(v=>{v[key+"Days"]=days;delete v[key];});
+    input.value=String(days);
+    showDays(input,days);
+    announce(message);
    }catch(error){refresh();announce(error.message);}
+  }
+  host.addEventListener("input",event=>{
+   const input=event.target;
+   if(input.matches("input[data-need]")&&input.validity.valid&&Number.isSafeInteger(input.valueAsNumber)){
+    showDays(input,input.valueAsNumber);
+   }
+  });
+  host.addEventListener("change",event=>{
+   const input=event.target;
+   if(input.matches("input[data-need]"))saveDays(input,input.valueAsNumber);
+  });
+  host.addEventListener("keydown",event=>{
+   if(event.key==="Enter"&&event.target.matches("input[data-need]")){
+    event.preventDefault();
+    event.target.blur();
+   }
   });
   host.addEventListener("click",event=>{
    const btn=event.target.closest("[data-skill-action]");
@@ -44158,6 +44239,7 @@ function bootstrapGlass(){
       lastCheck={id:sense,race:c.race,chance:Number(chance),die:Number(die),message:label+" · d"+die+" rolled "+result+" · "+(result<=Number(chance)?"Success":"Failure")};
       refresh();host.querySelector(".cg-check-result")?.scrollIntoView({block:"nearest"});break;
      }
+     case "eat":saveDays(host.querySelector("#cg-hunger-days"),0,"Meal recorded.");break;
      case "chance":setChance(sense,label);break;
      case "setup":app.action("sr-setup");break;
      case "panel":app.panel(kind,key);break;
@@ -44252,7 +44334,7 @@ const skillsSheet=createSkillsSheet();
   // Populate only the new sample character. Existing records keep their own values.
   c.sex="Male";c.culture="Oeridian";c.deity="Heironeous";
   c.personal23={...c.personal23,age:"27",height:"6′ 1″",bodyWeight:"185 lb",hairColor:"Black",eyeColor:"Gray",skinColor:"Olive"};
-  c.x.characterGlassSkills={features:"Brow scar",hunger:"Fed",thirst:"Hydrated",subdual:2,senses:{ambush:{die:100,chance:20}}};
+  c.x.characterGlassSkills={features:"Brow scar",hungerDays:0,thirstDays:0,subdual:2,senses:{ambush:{die:100,chance:20}}};
   const sampleSkills={"Open Locks":20,"Remove Traps":15,"Move Silently":35,"Hide in Shadows":25,"Climbing":75,"Detect Noise":30};
   for(const [name,target] of Object.entries(sampleSkills)){
    const skill=rules.SEP.SkillCore.target(c,name);
@@ -45035,6 +45117,22 @@ body[data-cg-mode="glass"] .cg-drop-options{--cg-window-width:19rem}
 body[data-cg-mode="glass"] #editor{--cg-window-width:52rem}
 body[data-cg-mode="glass"] #modal-root .modal:has(.hp-editor77){--cg-window-width:420px}
 body[data-cg-mode="glass"] #modal-root .modal:has(.mv-help69){--cg-window-width:min(36rem,576px)}
+body[data-cg-mode="glass"] #modal-root .modal[data-sheet-panel13="language-progress40"]{--cg-window-width:26rem}
+body[data-cg-mode="glass"] #modal-root .modal[data-sheet-panel13="language-progress40"] #sheet-panel-body13{
+ display:grid;grid-template-columns:minmax(0,1fr);justify-items:center;gap:.6em
+}
+body[data-cg-mode="glass"] #modal-root .modal[data-sheet-panel13="language-progress40"] #sheet-panel-body13 label{
+ margin:0;width:100%!important;min-inline-size:0;align-items:stretch;text-align:left!important
+}
+body[data-cg-mode="glass"] #modal-root .modal[data-sheet-panel13="language-progress40"] #sheet-panel-body13 :is(select,option,input,textarea){
+ width:100%!important;text-align-last:auto
+}
+@layer cg-popup-layout{
+ body[data-cg-mode="glass"] #modal-root .modal[data-sheet-panel13="language-progress40"] #sheet-panel-body13 :is(select,option,input,textarea){text-align:left!important}
+}
+body[data-cg-mode="glass"] #modal-root .modal[data-sheet-panel13="language-progress40"] #sheet-panel-body13 .actions{
+ min-inline-size:0;justify-content:center;flex-wrap:wrap
+}
 body[data-cg-mode="glass"] #modal-root .modal.skill-dialog86{--cg-window-width:38rem}
 body[data-cg-mode="glass"] #modal-root .skill-dialog86 .sr-setup-row .check{width:100%!important;min-width:0}
 body[data-cg-mode="glass"] #modal-root .skill-dialog86 .sr-setup-row .check small{display:block!important;font-size:.82em!important}
@@ -45047,6 +45145,7 @@ body[data-cg-mode="glass"] #modal-root .modal.skill-dialog86 .sr-setup86 .check{
 }
 body[data-cg-mode="glass"] #modal-root .modal.skill-dialog86 .sr-identity86>label{display:inline-flex!important;flex-direction:row!important;align-items:center!important;gap:.5em!important}
 body[data-cg-mode="glass"] #modal-root .modal.skill-dialog86 .sr-identity86 #sr-setup-dex86{margin:0!important}
+body[data-cg-mode="glass"] #modal-root .modal.skill-dialog86 .sr-identity86 label.check{padding:.4em 0!important;min-height:0!important;cursor:pointer}
 body[data-cg-mode="glass"] #modal-root .modal.skill-dialog86 .sr-setup-row label.check{
  display:grid!important;grid-template-columns:auto minmax(0,max-content);align-items:start!important
 }
@@ -45134,7 +45233,7 @@ body[data-cg-mode="glass"] #context-menu313{min-width:0}
   const below=opener.bottom+gap, above=opener.top-gap-bounds.height;
   const xpBeside=anchor.xpPoint&&below+bounds.height>bottom&&above<top&&
    (opener.left-gap-bounds.width>=left||opener.right+gap+bounds.width<=right);
-  const skillBeside=panel.classList.contains("skill-dialog86")&&
+  const skillBeside=(panel.classList.contains("skill-dialog86")||panel.dataset.sheetPanel13==="language-progress40")&&
    (opener.left-gap-bounds.width>=left||opener.right+gap+bounds.width<=right);
   if(panel.id==="cg-attribute-catalog"||xpBeside||skillBeside){
    const beside=opener.left-gap-bounds.width;
