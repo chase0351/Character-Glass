@@ -82,7 +82,7 @@ def sync_index(index, output, marker, items, fields):
 
 
 def sync(index, output):
-    from serve_local import load_core_catalog
+    from book_catalog import load_core_catalog
 
     items = records(load_core_catalog(index), sources())
     return sync_index(index, output, MARKER, items, CLIENT_FIELDS)
