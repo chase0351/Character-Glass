@@ -4201,7 +4201,7 @@ html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia
 .cg-book-source-section{display:grid;grid-template-columns:minmax(0,1fr);gap:.4em;min-inline-size:0;overflow-wrap:anywhere}
 .cg-book-source-section + .cg-book-source-section{padding-top:.55em;border-top:1px solid #393126}
 .cg-book-source-section-heading{margin:0;font-size:1.05em}
-.cg-book-source .cg-book-source-entry{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.45}
+.cg-book-source .cg-book-source-entry{text-align:left!important;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.45}
 .cg-book-source .cg-book-source-table{width:100%;table-layout:auto;border-collapse:collapse;font-size:.92em}
 .cg-book-source .cg-book-source-table :is(th,td){padding:.32em .4em;border:1px solid #393126;text-align:start;vertical-align:top;white-space:pre-wrap;overflow-wrap:anywhere}
 .cg-book-source .cg-book-source-table th{background:var(--cg-inset,#18130d);color:var(--cg-focus,#e7c280)}
@@ -11542,7 +11542,7 @@ document.addEventListener('toggle',event=>{
 function contents(record, embed, label='Original book entry') {
     const citation = '<div class="cg-book-source-citation">'+CharacterGlassBookMagic.citation(record)+'</div>';
     const marker = ' class="cg-book-source" data-cg-book-source="'+escape(record.id)+'"';
-    const body = citation+'<div class="cg-book-source-content"></div>';
+    const body = '<div class="cg-book-source-content"></div>'+citation;
     const loadable = marker+' data-cg-source-load';
     return embed?'<div'+loadable+' data-cg-source-embed data-cg-source-state="loading">'+body+'</div>':
       '<details'+loadable+' data-cg-source-lazy data-cg-source-state="idle"><summary>'+escape(label)+'</summary>'+body+'</details>';
@@ -32741,9 +32741,12 @@ function openModal(title,body,hooks={}){
  backdropPress=false;
  if(!$('dialog').open){const origin=document.activeElement;lastFocus=origin?.closest('.header-menu')?$('header-menu').querySelector('summary'):origin;lastFocusKey=describeFocus(lastFocus);}
  modalHooks=hooks;$('header-menu').open=false;$('dialog-title').textContent=title;$('dialog-content').innerHTML=body;$('dialog').classList.toggle('wide',!!hooks.wide);
+ $('dialog').querySelector('.dialog-heading>[data-dialog-primary]')?.remove();
+ const primary=$('dialog-content').querySelector('[data-dialog-primary]');
+ if(primary)$('dialog-title').after(primary);
  if(!$('dialog').open)$('dialog').showModal();
  if(stable313)window.SepiaUsability313?.restore(stable313,{focus:true,repeat:true});else $('dialog').scrollTop=0;
- setTimeout(()=>{if(stable313)return;const el=$('dialog-content').querySelector('[data-focus]');if(el)el.focus({preventScroll:true});},0);
+ setTimeout(()=>{if(stable313)return;const el=primary||$('dialog-content').querySelector('[data-focus]');if(el)el.focus({preventScroll:true});},0);
 }
 function closeModal(){$('dialog').close();modalHooks={};}
 const errorBox=()=>'<div id="form-error" class="form-error" role="alert"></div>';
@@ -32948,9 +32951,9 @@ function openPublishedMagic(mode=magicCatalogView.mode,restore=null) {
   artwork?.disconnect();
   results.innerHTML=rows.length?'<ul class="cg-published-magic-list">'+rows.map(record=>{
    const id=esc(record.id),name=esc(record.name);
-   return '<li><div><strong><span class="sepia-icon313" data-magic-art="'+id+'" aria-hidden="true"></span>'+name+
-    '</strong>'+CharacterGlassBookMagic.citation(record)+'</div>'+
-    '<button type="button" data-action="choose-book-magic" data-id="'+id+'" aria-label="Choose '+name+'">Choose</button></li>';
+   return '<li><button type="button" data-action="choose-book-magic" data-id="'+id+'">'+
+    '<span class="sepia-icon313" data-magic-art="'+id+'" aria-hidden="true"></span><strong>'+name+'</strong></button>'+
+    CharacterGlassBookMagic.citation(record)+'</li>';
   }).join('')+'</ul>':'';
   results.scrollTop=0;
   for(const row of results.querySelectorAll('li')){
@@ -32974,7 +32977,9 @@ function openPublishedMagicEntry(id,mode,position){
     (rules.intelligence==='melee'?'5%':'25%')+' chance of intelligence. If present, its stats use the original D&D table.') )+
   '</p>'+(rules.intelligenceProfile||rules.intelligence==='artifact'?CharacterGlassBookMagic.citation(rules):intelligenceSource)+'</div>':'';
  const review=CharacterGlassMagicSource.contents(record,true)+intelligenceNote;
- openModal(record.name,review+'<div class="dialog-actions"><button type="button" data-action="back-book-magic">← Book magic items</button><button type="button" class="primary" data-action="apply-book-magic">'+(mode==='purchase'?'Set purchase details':'Set item details')+'</button></div>',{
+ openModal(record.name,review+'<div class="dialog-actions"><button type="button" data-action="back-book-magic">← Book magic items</button></div>'+
+  '<button type="button" class="primary" data-dialog-primary data-action="apply-book-magic" aria-label="'+
+  (mode==='purchase'?'Set purchase details':'Set item details')+'">Details</button>',{
   actions:{
    'back-book-magic':()=>openPublishedMagic(mode,position),
    'apply-book-magic':()=>{
@@ -40335,7 +40340,7 @@ html:root body.sepia-ornate302.sepia-ledger310.register58.sepia-moonlit311.sepia
  let frame=0;
  function collect(owner){
   return [...owner.querySelectorAll('button:not([type="submit"]),a[href],details>summary')].filter(node=>{
-   if(node.closest(owners)!==owner||node.closest('.more310,.window-commands324,.item-menu,.cg-xp-details')||node.closest('[hidden]:not(.mw-section-body):not(.mw-group-body)'))return false;
+   if(node.matches('[data-dialog-primary],[data-action="choose-book-magic"]')||node.closest(owners)!==owner||node.closest('.more310,.window-commands324,.item-menu,.cg-xp-details')||node.closest('[hidden]:not(.mw-section-body):not(.mw-group-body)'))return false;
    const text=node.textContent.trim(),name=node.getAttribute('aria-label')||'';
    return /^Manage\b/i.test(text)||/^Manage\b/i.test(name)||/\bDetails(?:\s*(?:&|and)\s+sources)?$/i.test(text)||
      /\bdetails$/i.test(name)||node.matches('.section-actions310 [data-sheet-kind13="saves"],.section-actions310 [data-action="combat-adjustments"]');
@@ -40964,8 +40969,10 @@ body[data-cg-mode="glass"] :is(#main,#merged-empty-vault){display:none!important
 #character-glass :is(#cg-body-condition-dialog,#cg-body-condition-menu) .cg-button{background:var(--cg-inset)!important;border-color:var(--cg-bronze)!important;color:var(--cg-ink)!important;font-size:inherit!important;min-block-size:0!important}
 #character-glass :is(#cg-body-condition-dialog,#cg-body-condition-menu) .cg-button:hover{background:var(--cg-selected)!important;color:var(--cg-focus)!important}
 #character-glass #cg-body-condition-dialog .cg-condition-error{color:#f3b9bd}
-#character-glass .cg-stage-slot>.cg-contour-stage.cg-art-box{width:min(max(42px,calc(100cqw - 98px)),51.85cqh,clamp(140px,13.4vw,206px));margin:0;transform-origin:center}
-#character-glass #cg-figure[data-cg-expanded] .cg-stage-slot>.cg-contour-stage.cg-art-box{width:min(100cqw,51.85cqh)}
+#character-glass #cg-figure .cg-stage-slot{margin-inline:calc(-1 * var(--cg-pad))}
+#character-glass #cg-figure .cg-stage-expand{inset-inline-end:var(--cg-pad)}
+/* Fit the mannequin and its equipment and hit regions as one 252 by 486 canvas. */
+#character-glass #cg-figure .cg-stage-slot>.cg-contour-stage.cg-art-box{width:min(var(--cg-doll-width,100cqw),var(--cg-doll-height,51.85cqh));margin:0;transform-origin:center}
 #character-glass .cg-button.cg-stage-expand{position:absolute;inset-block-start:6px;inset-inline-end:0;z-index:5;display:grid;place-items:center}
 #character-glass .cg-stage-expand svg{display:block;inline-size:100%;block-size:100%;max-inline-size:22px;max-block-size:22px}
 #character-glass #cg-figure[data-cg-panning] .cg-stage-slot,#character-glass #cg-figure[data-cg-panning] .cg-stage-slot *{cursor:grabbing!important;user-select:none}
@@ -42181,14 +42188,28 @@ html:root body[data-cg-mode="glass"] #modal-root .modal[data-cg-attack-pages] .a
 #dialog #cg-published-magic-count{padding:6px 0;font-size:.9em;color:var(--muted);flex:none}
 #dialog #cg-published-magic-results{min-width:0;scroll-padding-block:0}
 #dialog #cg-published-magic-results ul{display:block;margin:0}
-#dialog #cg-published-magic-results li{gap:clamp(8px,1.2vw,20px);padding:8px 4px;border-color:var(--line)}
-#dialog #cg-published-magic-results li>div{overflow-wrap:anywhere;text-align:right}
-#dialog #cg-published-magic-results strong{display:block;text-align:right;line-height:1.4}
+#dialog #cg-published-magic-results li{gap:1rem;padding:8px 4px;border-color:var(--line)}
 #dialog #cg-published-magic-results .sepia-icon313:empty{display:none!important}
-#dialog #cg-published-magic-results button{flex:none;white-space:nowrap;min-height:36px}
+#dialog #cg-published-magic-results .cg-rule-source{min-width:0;overflow-wrap:anywhere;align-self:center;margin:0}
+#dialog #cg-published-magic-results button[data-action="choose-book-magic"]{
+ display:inline-flex;flex:0 1 auto;align-items:center;justify-content:flex-start!important;gap:.45em;
+ min-height:40px;min-width:0;max-width:100%;padding:4px 0!important;text-align:left!important;
+ font:inherit;white-space:normal!important;overflow-wrap:anywhere;cursor:pointer;
+ background:transparent!important;box-shadow:none!important;border:0!important;color:var(--cg-ink,inherit)
+}
+#dialog #cg-published-magic-results button strong{
+ text-align:left!important;white-space:normal!important;font-size:1rem!important;line-height:1.4;overflow-wrap:anywhere
+}
+#dialog #cg-published-magic-results button:is(:hover,:focus-visible) strong{
+ color:var(--cg-accent,#e7c280);text-decoration:underline;text-underline-offset:.2em
+}
+#dialog .dialog-heading>[data-action="apply-book-magic"]{margin-inline-start:auto;flex:none}
+#dialog .dialog-heading:has(>[data-action="apply-book-magic"]) #dialog-title{min-width:0;overflow-wrap:anywhere;text-align:left!important}
 #dialog .cg-published-magic-actions{justify-content:space-between;flex:none;margin-top:0;padding-top:8px;border-top:0}
 @media(max-width:650px){
- #dialog #cg-published-magic-results button{min-height:44px}
+ #dialog #cg-published-magic-results li{flex-direction:column;align-items:stretch;gap:0}
+ #dialog #cg-published-magic-results .cg-rule-source{align-self:stretch}
+ #dialog #cg-published-magic-results button[data-action="choose-book-magic"]{min-height:44px;align-self:flex-start}
  #dialog #cg-published-magic-filter{gap:6px}
 }
 #dialog .cg-packed-dimensions{grid-column:1 / -1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin-top:12px}
@@ -46439,7 +46460,26 @@ function bootstrapGlass(){
   savePins(pins);
  }
 
+ // Keep the body centered and allow room for the actual held artwork, including
+ // its rotation and grip. Fit once per render, independently of zoom and panning.
  function prepareEquipment(stage){
+  const doll=stage.querySelector(".cg-contour-stage");
+  const width=GLASS_MANNEQUIN_WIDTH,height=GLASS_MANNEQUIN_HEIGHT;
+  let spanX=width,spanY=height;
+  for(const node of doll.querySelectorAll("[data-cg-held-item] :is(image,foreignObject)")){
+    const id=node.closest("[data-cg-held-item]").dataset.cgWeaponArt;
+    const frame=id&&window.SepiaIcons313?.stockItemArtwork?.(id)?.frame;
+    const [x,y,w,h]=frame?frame.slice(2):[node.x.baseVal.value,node.y.baseVal.value,node.width.baseVal.value,node.height.baseVal.value];
+    const matrix=new DOMMatrix();
+    for(const step of node.transform.baseVal)matrix.multiplySelf(step.matrix);
+    for(const u of [x,x+w])for(const v of [y,y+h]){
+      const point=matrix.transformPoint({x:u,y:v});
+      spanX=Math.max(spanX,2*Math.abs(point.x-width/2)+8);
+      spanY=Math.max(spanY,2*Math.abs(point.y-height/2)+8);
+    }
+  }
+  doll.style.setProperty("--cg-doll-width",100*width/spanX+"cqw");
+  doll.style.setProperty("--cg-doll-height",100*width/spanY+"cqh");
   for(const region of stage.querySelectorAll(".cg-contour-hit")){
    const key=region.dataset.cgId;
    const occupants=glassSlotItems(model,key);
@@ -49902,7 +49942,6 @@ body[data-cg-mode="glass"] #character-glass #cg-items .cg-grid-table .cg-gear-it
 
 /* Profile */
 @media(min-width:621px){body[data-cg-mode="glass"] #character-glass #cg-workspace{grid-template-columns:minmax(0,1fr) minmax(202px,calc(100% / 3.13 * .85))!important}}
-body[data-cg-mode="glass"] #character-glass #cg-figure:not([data-cg-expanded]) .cg-stage-slot>.cg-contour-stage.cg-art-box{width:calc(min(max(42px,calc(100cqw - 98px)),51.85cqh,clamp(140px,13.4vw,206px)) * var(--cg-ui-factor) * .88)!important}
 body[data-cg-mode="glass"] #character-glass .cg-figure-footer{font-size:calc(clamp(12px,1.42vw,19px) * var(--cg-type-factor) * .93)!important}
 body[data-cg-mode="glass"] #character-glass #cg-stats{font-size:calc(min(clamp(14px,1.48vw,23px),clamp(12px,calc(var(--cg-profile-height,65dvh) / 34),22px)) * var(--cg-type-factor) * .93)!important}
 body[data-cg-mode="glass"] #character-glass .cg-attribute{min-height:calc(min(clamp(28px,3.22vw,46px),calc(var(--cg-profile-height,65dvh) / 17)) * var(--cg-ui-factor) * .55)!important}
