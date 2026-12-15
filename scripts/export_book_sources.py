@@ -1,4 +1,4 @@
-"""Export the catalog's entry text and tables for the hosted site."""
+"""Export the catalog's entry text and tables for the standalone app."""
 
 import argparse
 from collections import defaultdict
@@ -11,7 +11,7 @@ from tempfile import TemporaryDirectory
 import published_book_catalog
 import published_spell_catalog
 from book_source_refs import with_references
-from serve_local import BOOKS, PROJECT, SPELL_CATALOG, LocalBookLibrary, extract_source, load_catalog
+from book_catalog import BOOKS, PROJECT, SPELL_CATALOG, book_path, extract_source, load_catalog
 
 
 def check_embedded_catalogs(index, magic):
@@ -94,7 +94,6 @@ def export(archive, output, pdf):
     for record in (magic | SPELL_CATALOG).values():
         grouped[record["readerBook"]].append(record)
 
-    library = LocalBookLibrary(archive)
     output = output.resolve()
     output.parent.mkdir(parents=True, exist_ok=True)
     file_names = {f"{book_id}.json" for book_id in grouped}
@@ -111,7 +110,7 @@ def export(archive, output, pdf):
             if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", book_id):
                 raise ValueError(f"Invalid bundle ID: {book_id}")
             book = BOOKS[book_id]
-            with pdf.open(library.path(book)) as document:
+            with pdf.open(book_path(archive, book)) as document:
                 context = {"records": records}
                 for record in records:
                     original[record["id"]] = extract_source(book_id, book, document, record, context)

@@ -4,29 +4,22 @@ Character Glass is a standalone tabletop character app forked from [Sepia](https
 
 ## Test the development branch
 
-Run this from the checkout with Python 3 and PyMuPDF to read verbatim magic-item and spell entries and relevant table rows from a local D&D book archive.
-
-The magic-item and spell catalogs filter by edition and book. The spell catalog also filters by tradition and level. The hosted site loads the authorized book entries from the static `book-sources/` directory. The local preview reads original entries from the local archive.
+Open `index.html` directly, or run the preview from this checkout with Python 3.
 
 ```sh
-python -B scripts/serve_local.py --archive "D:/path/to/Dungeons & Dragons [multi]"
+python -B scripts/serve_local.py
 ```
 
-The app listens on port 4189 and the book reader listens on port 4213. Both bind to `127.0.0.1`. The archive path is the folder containing `1st Edition (ODD, D&D Basic, AD&D)` and `Premium Editions`. Add `--books-only` if the preview is already running on port 4189.
+The app includes the original magic-item and spell entries, citations and tables. It opens each book on demand without a separate service or network request.
 
-Regenerate the hosted text files and printed table rows from the archive before publishing catalog updates.
+To refresh the text from the authorized PDF archive, install PyMuPDF and run both commands. The archive contains `1st Edition (ODD, D&D Basic, AD&D)` and `Premium Editions`. The exporter accepts `--pymupdf-path` for an existing installation.
 
 ```sh
 python -B scripts/export_book_sources.py --archive "path/to/D&D books"
+python -B scripts/embed_book_sources.py
 ```
 
-Both readers accept `--pymupdf-path` when PyMuPDF is installed in a separate directory.
-
-For the character sheet without the book reader, start a static preview.
-
-```sh
-python -B -m http.server 4189 --bind 127.0.0.1
-```
+Run `python -B scripts/embed_book_sources.py --check` to verify all embedded entries against the exported files and catalog IDs.
 
 Open [Character Glass on port 4189](http://127.0.0.1:4189/). On first use, choose a local account, then select **Load demo character** on the blank sheet. The demo adds Teldryn alongside existing records. Use **Vault / Accounts** to import an existing backup when you want to test with your own character.
 
