@@ -195,3 +195,10 @@ final result: passed
 - Verified the 239 distinct entry IDs and 274 stat rows against the batch list. The existing Aerial Servant and ten new portraits load in Entry and View source. All 44 published images still decode in Original art.
 - Tested 1200 × 909 and 390 × 844. Checked the desktop preview, arrow keys, Home, End, zoom, captions, search and return from View source. No uncaught browser exceptions occurred.
 - Verified that the inventory palette and alpha arrays reconstruct exactly. The standalone app is 104,483,102 bytes, leaving 374,498 bytes below the 100 MiB limit. Check the file size again before adding the second batch.
+
+## Bestiary portraits, batch 02
+
+- Checked 23 distinct portraits against the exported images in Entry and View source at 1200 × 909 and 390 × 844. Verified all 239 Bestiary entries, 274 stat rows, 44 published illustrations and 67 displayed source passages. No browser exceptions occurred.
+- Compared the Type VI and Rakshasa portraits with their separate Original art tabs and checked credits, zoom, search, keyboard navigation and source variants.
+- The app stores repeated inventory dye blocks once. The reconstructed RGB and alpha tables and all 411 icon masks match the previous version. All 55 scripts compiled and the embedded book index passed verification.
+- The standalone app is 104,349,399 bytes, leaving 508,201 bytes below 100 MiB. Check the combined size before the next release.

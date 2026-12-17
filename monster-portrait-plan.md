@@ -1,6 +1,8 @@
 # Character Glass monster portrait plan
 
-The Bestiary has 239 unique entry IDs across 274 stat rows. Aerial Servants already had a portrait. Batch 01 adds ten, leaving 19 batches of 12. An entry shares one portrait across its aliases and source rows. Record a representative when a generic entry spans forms. The first batch uses a red dragon and a crowned spirit.
+The Bestiary has 239 unique entries across 274 stat rows. The existing Aerial Servant and the 22 portraits in batches 01 and 02 bring the total to 23. The remaining 216 entries are grouped into 18 batches of 12. Next comes batch 03, Undead and unseen beings.
+
+Aliases and source rows share one portrait per entry. The first batch uses a red dragon and a crowned spirit for the two general entries. In the second batch, the Type VI demon represents both source rows for Demon Type VI / Balrogs. The Rakshasa appears in tiger form. The new portraits are AI illustrations and remain separate from published art.
 
 ## Workflow for each batch
 
@@ -31,18 +33,18 @@ Compare gold feathers, translucent jelly, vapor, wet foliage and scales against 
 
 Start with Types I–VI in a single comparison sheet. Check limbs, wings, horns and posture against the relevant text. Then paint the two named demons, the succubus, the djinn, the efreet and the rakshasa.
 
-- [ ] Demogorgon (`demogorgon`)
-- [ ] Demon Type I (`demon-type-i`)
-- [ ] Demon Type II (`demon-type-ii`)
-- [ ] Demon Type III (`demon-type-iii`)
-- [ ] Demon Type IV (`demon-type-iv`)
-- [ ] Demon Type V (`demon-type-v`)
-- [ ] Demon Type VI / Balrogs (`demon-type-vi-balrogs`)
-- [ ] Orcus (`orcus`)
-- [ ] Succubi (`succubi`)
-- [ ] Djinn (`djinn`)
-- [ ] Efreet (`efreet`)
-- [ ] Rakshasa (`rakshasa`)
+- [x] Demogorgon (`demogorgon`)
+- [x] Demon Type I (`demon-type-i`)
+- [x] Demon Type II (`demon-type-ii`)
+- [x] Demon Type III (`demon-type-iii`)
+- [x] Demon Type IV (`demon-type-iv`)
+- [x] Demon Type V (`demon-type-v`)
+- [x] Demon Type VI / Balrogs (`demon-type-vi-balrogs`)
+- [x] Orcus (`orcus`)
+- [x] Succubi (`succubi`)
+- [x] Djinn (`djinn`)
+- [x] Efreet (`efreet`)
+- [x] Rakshasa (`rakshasa`)
 
 ### Batch 03 · Undead and unseen beings
 
