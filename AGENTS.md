@@ -10,3 +10,7 @@
 - After an authorized release, verify the publishing result and bring `development` up to date without discarding unreleased work.
 - Keep the `Publish Character Glass` workflow restricted to `refs/heads/main`. Development changes must not deploy to the public site. Keep browser storage keys scoped to Character Glass on hosted builds, including previews that share an origin with Sepia.
 - Preserve the complete standalone app in `index.html`; do not replace it with a reduced or simplified app.
+
+## Mockup choices
+
+- Give each mockup a unique, visible number across the entire set. Keep the numbers consistent in overviews, previews, copied choices, and follow-up discussion. Continue numbering across windows.

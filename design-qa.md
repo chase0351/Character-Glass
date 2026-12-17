@@ -62,3 +62,130 @@ I compared the fresh Teldryn demo against the selected 1283 × 1226 Skills mocku
 - The Use, Equip and Store checks confirmed that an item can open for use, occupy a free slot or move to a selected container. Occupied slots remained intact.
 
 final result: passed
+
+## Spell windows · December 16, 2026
+
+**Visual comparison**
+
+The [selected reference](D:/Codex/Home/generated_images/01a27ddb-00f4-7752-b580-870003e18004/exec-7abf7f5f-7d68-4805-b19a-077b005224cf.png) shows Read Languages with Spell effect active, the related spell collapsed, and Edit description available. At 951 × 909 CSS pixels and 1× density, the [desktop capture](D:/Projects/.codex-tmp/glass-spell-register-261216/actual.png) contains a [935 × 582 spell window](D:/Projects/.codex-tmp/glass-spell-register-261216/detail.png). The [side-by-side comparison](D:/Projects/.codex-tmp/glass-spell-register-261216/comparison.png) scales the full 1587 × 991 reference to 949 × 593 on the left. The right side uses the unscaled browser capture with the corresponding outer margin. The original Powers path was also checked with a [known spell](D:/Projects/.codex-tmp/glass-spell-register-261216/qa-tests/register-951-known-effect-1797419723524.png).
+
+**Findings and fixes**
+
+- P0. The first build inherited automatic window widths. Book spells collapsed and the character window shrank to 144 px. The spell layout now uses the app’s popup sizing layer. The full title, two tabs, stats, descriptions and footer fit the corrected desktop width.
+- P0. The first sizing fix kept the closed catalog dialog on screen. Restricting layout rules to open dialogs restored dismissal and immediate access to Powers. The character window delegates dismissal to its existing close control.
+- P2. The first desktop comparison showed a centered tab strip and an overly wide gap before Read Magic. Left alignment, a tighter heading, and adjusted spacing bring the tabs, related link, and source line into alignment with the reference.
+- P2. Long stat lists displaced the illustration in portrait view. The [mobile stat list](D:/Projects/.codex-tmp/glass-spell-register-261216/2e-start.png) and [scrolled state](D:/Projects/.codex-tmp/glass-spell-register-261216/2e-end.png) keep the illustration visible as the fields move. [Portrait at 360 × 800](D:/Projects/.codex-tmp/glass-spell-register-261216/phone.png) places the stats above the text. [Landscape at 667 × 375](D:/Projects/.codex-tmp/glass-spell-art-261216/fireball-landscape.png) keeps a smaller illustration beside the stats.
+- P2. Some print layouts split the area of effect or combined several attributes on one line. Verified Magic Missile and Unceasing Vigilance of the Holy Sentinel in both sizes after correcting extraction. Original text and tables remain in Book entry.
+
+**Interaction checks**
+
+Offline Chromium checks exercised Creator, book browsing, learning, returning to the selected spell and scroll offset, inspecting known and prepared spells, editing character text, keyboard tab selection, Read Magic expansion, and dismissal. The [long description](D:/Projects/.codex-tmp/glass-spell-register-261216/long.png) scrolls independently, with the source and action footer fixed. No JavaScript exceptions were observed. Automated checks found nonempty reading content for all 2,675 catalog entries. The complete catalog was not individually proofread.
+
+**Remaining differences**
+
+The in-app serif and art differ slightly from the mockup. Mobile checks used emulated viewports.
+
+**Spell illustrations**
+
+[Eight examples](D:/Projects/.codex-tmp/glass-spell-art-261216/examples.png) show the artwork used in the spell windows. The 191 core spells and 2,675 book records resolve to 1,724 distinct illustrations. Reprints and spelling variants share the same art. The pictures illustrate effects and omit mechanical details such as exact creature counts. User-defined names without a matching spell leave the space available for stats.
+
+Offline checks decoded all 30 embedded AVIF sheets. Each assigned image had distinct, nonblank pixels. The Creator, book, known and prepared windows displayed the same art for Read Languages, including after editing the description. [Fireball on a phone](D:/Projects/.codex-tmp/glass-spell-art-261216/fireball-phone.png) and [Call Lightning on desktop](D:/Projects/.codex-tmp/glass-spell-art-261216/call-lightning-951.png) show the layout at different sizes.
+
+final result: passed
+
+## Character Creator · selected layouts 3, 8, 11, 18, 24 and 26
+
+[Numbered comparison of the selected mockups and browser captures](D:/Projects/.codex-tmp/glass-creator-261216/creator-comparison.html)
+
+The [Creator gallery](D:/Codex/Handoffs/Character-Glass-Creator-Mockups-261216/index.html) supplies the reference images. Start measures 1488 × 1057. The other five measure 1579 × 996. The desktop browser ran at 1442 × 909 and 951 × 909 with additional mobile emulation at 390 × 844 and 320 × 680. All six dialogs stayed centered, with left-aligned selects, an upper-right close button and no horizontal overflow. Back and Continue stayed available under the scrollable step content. These checks used an offline Chromium test profile with demo characters.
+
+| Choice | Design and controls | Desktop | Phone |
+| --- | --- | --- | --- |
+| 3 | Start | [start view](D:/Projects/.codex-tmp/glass-creator-261216/qa1442drafts.png) | [start view](D:/Projects/.codex-tmp/glass-creator-261216/qa390drafts.png) |
+| 8 | Class | [class view](D:/Projects/.codex-tmp/glass-creator-261216/qa1442class.png) | [class view](D:/Projects/.codex-tmp/glass-creator-261216/qa390class.png) |
+| 11 | Identity | [identity view](D:/Projects/.codex-tmp/glass-creator-261216/qa1442identity.png) | [identity view](D:/Projects/.codex-tmp/glass-creator-261216/qa390identity.png) |
+| 18 | Attribute scores | [scores view](D:/Projects/.codex-tmp/glass-creator-261216/qa1442scores.png) | [scores view](D:/Projects/.codex-tmp/glass-creator-261216/qa390scores.png) |
+| 24 | Appearance & personality | [appearance view](D:/Projects/.codex-tmp/glass-creator-261216/qa1442appearance.png) | [appearance view](D:/Projects/.codex-tmp/glass-creator-261216/qa390appearance.png) |
+| 26 | Age & backgrounds | [age view](D:/Projects/.codex-tmp/glass-creator-261216/qa1442age.png) | [age view](D:/Projects/.codex-tmp/glass-creator-261216/qa390age.png) |
+
+Compared with the mockups, the forms use live draft data and keep optional controls for custom entries, notes, rule explanations, rerolls, roll history and generating missing details. On narrow screens the artwork moves above the fields. The Dwarf illustrations come from the chosen designs. Additional illustrations cover the other races. The pictures are representative. The name, height and color samples follow field changes.
+
+The first browser pass exposed stacked labels on the attributes form and pale type on the gold age button. After adjusting the alignment and contrast, I rechecked the six screens, draft list, roll history, custom culture, name and height previews, appearance rerolls, gender, notes and color samples. I applied a [manual age](D:/Projects/.codex-tmp/glass-creator-261216/qa1442manual.png), opened [scores and backgrounds](D:/Projects/.codex-tmp/glass-creator-261216/qa1442expanded.png), continued to Languages and went back. The phone flow rolled a Dwarf’s age from edited scores, reached Languages and preserved age and scores on Back, close and Resume. Browser tests reported no script exceptions.
+
+The standalone development file measured 104,761,437 bytes. Sharing one copy of the existing serpent emblem kept the mask available to both CSS properties. All 55 scripts parsed. Mobile measurements used emulation.
+
+final result: passed
+
+## Creator and Vault follow-up · 17 December 2026
+
+The [25 numbered mockups](D:/Codex/Handoffs/Character-Glass-Options-261217/index.html) are design choices for Vault shortcuts, Race, Languages and Hit points. All images loaded offline at 1442 × 909 and 390 × 844. The gallery kept one choice per group and copied the same numbers shown in the previews. The clipboard test used an isolated substitute.
+
+Using demo drafts in Chromium on desktop and an emulated phone, I checked the [Cleric portrait](D:/Projects/.codex-tmp/glass-creator-261216/qa1442cleric17.png), Identity reroll with fixed allegiance and custom notes, [attribute rolls](D:/Projects/.codex-tmp/glass-creator-261216/qa1442history17.png), and [opening Intelligence over the roller](D:/Projects/.codex-tmp/glass-creator-261216/qa1442attribute17.png). All six names opened the correct score. The roll history survived a draft resume. A separate check loaded a historical 4d6 record and rolled 72 more times, verifying the sums, consecutive numbering and 50-record limit.
+
+I checked [age modifiers on mobile](D:/Projects/.codex-tmp/glass-creator-261216/qa390ageAfter17.png), rolled twice from the same base scores, applied a manual age and continued to Languages. A Dwarf draft also progressed through the 40 + 5d4 roll at 951 × 909. All 55 scripts parsed.
+
+## Vault shortcuts and Creator selections · 17 December 2026
+
+Checked the four selected designs in offline Chromium. The desktop screenshots use the reference dimensions at 1×. Each pair shows the reference on the left and the working screen on the right at equal scale. Detail views use the same crop on each side. Phone screenshots use 390 × 844 emulation.
+
+| Reference | Desktop viewport | App | First comparison | Final comparison | Detail | Mobile |
+| --- | --- | --- | --- | --- | --- | --- |
+| [05 · Vault shortcuts](D:/Codex/Handoffs/Character-Glass-Options-261217/05.png) | 1488 × 1057 | [screen](D:/Projects/.codex-tmp/glass-creator-261216/qa1488Vault18.png) | [first](D:/Projects/.codex-tmp/glass-creator-261216/pairpreVault18.png) | [final](D:/Projects/.codex-tmp/glass-creator-261216/pairfinalVault18.png) | [detail](D:/Projects/.codex-tmp/glass-creator-261216/focusfinalVault18.png) | [phone](D:/Projects/.codex-tmp/glass-creator-261216/qa390Vault18.png) |
+| [13 · Race](D:/Codex/Handoffs/Character-Glass-Options-261217/13.png) | 1579 × 996 | [screen](D:/Projects/.codex-tmp/glass-creator-261216/qa1488Race18.png) | [first](D:/Projects/.codex-tmp/glass-creator-261216/pairpreRace18.png) | [final](D:/Projects/.codex-tmp/glass-creator-261216/pairfinalRace18.png) | [detail](D:/Projects/.codex-tmp/glass-creator-261216/focusfinalRace18.png) | [phone](D:/Projects/.codex-tmp/glass-creator-261216/qa390Race18.png) |
+| [20 · Languages](D:/Codex/Handoffs/Character-Glass-Options-261217/20.png) | 1579 × 996 | [screen](D:/Projects/.codex-tmp/glass-creator-261216/qa1488Lang18.png) | [first](D:/Projects/.codex-tmp/glass-creator-261216/pairpreLang18.png) | [final](D:/Projects/.codex-tmp/glass-creator-261216/pairfinalLang18.png) | [detail](D:/Projects/.codex-tmp/glass-creator-261216/focusfinalLang18.png) | [phone](D:/Projects/.codex-tmp/glass-creator-261216/qa390Lang18.png) |
+| [22 · Hit points](D:/Codex/Handoffs/Character-Glass-Options-261217/22.png) | 1488 × 1057 | [screen](D:/Projects/.codex-tmp/glass-creator-261216/qa1488Hp18.png) | [first](D:/Projects/.codex-tmp/glass-creator-261216/pairpreHp18.png) | [final](D:/Projects/.codex-tmp/glass-creator-261216/pairfinalHp18.png) | [detail](D:/Projects/.codex-tmp/glass-creator-261216/focusfinalHp18.png) | [phone](D:/Projects/.codex-tmp/glass-creator-261216/qa390Hp18.png) |
+
+Compared the open Vault, Human race, Aelarin preview with Intelligence 11 and one free choice, and unrolled HP with Constitution 9. The centered dialogs retain their gold borders, dark backgrounds, serif type, bronze controls and bottom navigation. The dimmed sheet varies by draft. The real language list shows all 43 groups, the actual source of granted languages, and editable character notes. In this sample the draft had no culture selected.
+
+- Fixed the cramped language descriptions and centered labels by separating the lines, left-aligning the controls and widening the search field.
+- Corrected phone cropping for the [race portrait](D:/Projects/.codex-tmp/glass-creator-261216/qa951mobileRace18.png) and [potion](D:/Projects/.codex-tmp/glass-creator-261216/qa951mobileHppixie18.png), aligned the unavailable class icon, and balanced the [tablet race choices](D:/Projects/.codex-tmp/glass-creator-261216/qa951tabletRace18.png) in two rows.
+- Minor visual differences remain in the newly illustrated scenes, app icons, type weight and corner details. No blocking visual or interaction issues remain.
+
+### Checks
+
+- Opened both Vault shortcuts and checked the four existing backup controls. Switched among all six races and checked their artwork, dropdown and shortcut state.
+- Checked all 43 people filters, language search and empty results, both Add controls, removal, capacity limits and retention of edited notes. Verified [Elf languages on mobile](D:/Projects/.codex-tmp/glass-creator-261216/qa951mobileLangelf18.png).
+- Rolled starting hit points, checked the [Elf's two tracks](D:/Projects/.codex-tmp/glass-creator-261216/qa951resultelf18.png) and [Pixie's fixed 1 HP](D:/Projects/.codex-tmp/glass-creator-261216/qa951resultpixie18.png), then returned through Back and Continue. Both kept the original values.
+- Checked desktop, tablet and emulated phone layouts down to 320 × 680. The browser flows completed without script errors. All 55 scripts parsed. The installed file matches the tested copy at 104,150,365 bytes. Re-encoding two existing illustrations preserved all visible pixels.
+
+final result: passed
+
+## Identity, Appearance, attributes and age · 17 December 2026
+
+Checked the Creator offline in Chromium at 951 × 909 and 1442 × 909, plus emulated phone layouts at 390 × 844 and 320 × 680. The file in development matches the tested 104,516,679-byte copy. All 55 scripts parsed and the completed test flows had no browser errors.
+
+- [Identity](D:/Projects/.codex-tmp/glass-creator-261216/qa951Identity19.png) puts the Anuran notice beside alignment. The [deity guide](D:/Projects/.codex-tmp/glass-creator-261216/qa390Guide19.png) lists the available patrons. Clerics of Aldrua keep their fixed choice. The guide uses campaign accounts, the supplied account of Sorad’darahm and book references where identified. The records reviewed gave no clear local account for The Gargoyle, Crom or Set.
+- [Attribute scores](D:/Projects/.codex-tmp/glass-creator-261216/qa390NoRoll19.png) requires a recorded roll and six valid scores. Entering six numbers alone did not enable Continue. Clearing one after rolling blocked progression again. A simulated older draft beyond this step with no roll reopened at attributes with its notes intact.
+- [Appearance](D:/Projects/.codex-tmp/glass-creator-261216/qa951Appearance19.png) and [Identity](D:/Projects/.codex-tmp/glass-creator-261216/qa951Profile19.png) follow the selected gender. Verified both figures for each of six races, plus the mage and [Cleric of Aldrua](D:/Projects/.codex-tmp/glass-creator-261216/qa1442ClericF19.png). Checked 16 distinct default portraits, the Skills profile, custom gender, reroll and an uploaded portrait. Adding 17 images preserved the existing embedded artwork.
+- Checked [manual age selection](D:/Projects/.codex-tmp/glass-creator-261216/qa951AgeOpen19.png) and [exact year adjustment](D:/Projects/.codex-tmp/glass-creator-261216/qa390AgeSelect19.png). Changing brackets and rolling again kept the original score base. Tested [Dwarf](D:/Projects/.codex-tmp/glass-creator-261216/qa320Banddwarf19.png) and [Hobbit](D:/Projects/.codex-tmp/glass-creator-261216/qa320Bandhobbit19.png) row taps. A draft switching races restored the original scores and required the existing confirmation before recalculating age.
+
+final result: passed
+
+## Character Slots, company loading, the Bestiary and age artwork · 17 December 2026
+
+Kept [30 centered layout choices](D:/Codex/Handoffs/Character-Glass-Slots-Mockups-261217/index.html) separate from the app. Each of the four Character Slots tabs has five designs. Save / load company and Starting Fighting Style each have five more. Checked all 30 previews at four viewport sizes, including choice numbering and the text prepared for copying.
+
+- Checked the [Character Slots tabs](D:/Projects/.codex-tmp/glass-creator-261216/company21Slots951.png) without the autosave hint. Other windows keep their current hints.
+- Checked [Load company](D:/Projects/.codex-tmp/glass-creator-261216/company21Load951.png) from Character tools at 1442 × 909, 951 × 909, 390 × 844 and 320 × 680. Verified the file error, Back, [preview](D:/Projects/.codex-tmp/glass-creator-261216/company21Preview390.png), cancellation of a replacement and loading a separate unregistered draft in a disposable Vault.
+- Checked all 239 [Bestiary entries](D:/Projects/.codex-tmp/glass-creator-261216/integratedBasilisk951.png) and 274 variants at 951 × 909 and 390 × 844, plus all 297 alignment references. [View source](D:/Projects/.codex-tmp/glass-creator-261216/integratedSources390.png) uses selectable text and tables with printed page citations. Compared sample passages and tables to the books. Entries with only encounter data keep that data. The separate Chainmail summaries remain labeled. Catalogue statistics and import rules are unchanged.
+- Decoded the 240 embedded images and checked [every pair of figures and portraits](D:/Codex/Handoffs/Character-Glass-Slots-Mockups-261217/art.html) against five age bands, three gender choices and eight race or class sets. Checked [Appearance](D:/Projects/.codex-tmp/glass-creator-261216/q390-fig21.png), [Identity](D:/Projects/.codex-tmp/glass-creator-261216/q390-avatar21.png), the profile portrait and priority for uploaded pictures. The Pixie and Orc apparent age setting changes only the art. Pixies remain ageless. The Orc starting roll uses the youngest artwork, with the next set used until middle age.
+- Tested [age bracket selection](D:/Projects/.codex-tmp/glass-creator-261216/q390-band21.png), rolling within the same bracket repeatedly, exact years, rolling a starting age and returning from Languages. Checked both endpoints of all 15 selectable ranges. Switching brackets preserved the original scores. Tested all six races in desktop and phone layouts.
+
+Tested offline in Chromium with phone sizes emulated. The 100,825,740-byte standalone file matches the combined test copy. All 55 scripts parsed.
+
+final result: passed
+
+## Recovery, new monsters and youthful artwork · 17 December 2026
+
+- Applied the selected [Recovery 3](D:/Projects/.codex-tmp/glass-creator-261216/reco22Recovery951.png), [Deleted entries 7](D:/Projects/.codex-tmp/glass-creator-261216/reco22Entries390.png), [Deleted character sheets 15](D:/Projects/.codex-tmp/glass-creator-261216/reco22Sheets390.png) and [New monster 16](D:/Projects/.codex-tmp/glass-creator-261216/reco22Monster951.png) layouts. Checked centering and fit in Chromium at 1442 × 909, 951 × 909, 390 × 844 and 320 × 680. Phone sizes were emulated.
+- Verified restoring a cleared record and recovering a character as a separate unregistered draft. Checked both monster creation paths and confirmed that a blank monster gets its own sheet.
+- Tested Very Young and Young for all three listed genders on [Elves](D:/Projects/.codex-tmp/glass-creator-261216/u22951elf.png) and Pixies. Switching the artwork changed both the figure and profile without changing the recorded age. [Elves](D:/Projects/.codex-tmp/glass-creator-261216/u22951elfAge.png) keep their starting years and optional backgrounds without showing age brackets. [Pixies](D:/Projects/.codex-tmp/glass-creator-261216/u22390pixieAge.png) remain ageless. Old Pixie selections beyond Young resolve to Young. Checked that Orc choices remained intact. The [art viewer](D:/Codex/Handoffs/Character-Glass-Slots-Mockups-261217/art.html) now has 204 images.
+- Restored the shared Monsters & Treasure page 3 for Treasure coin references. Bestiary references continue to use transcriptions. The standalone file has 100,737,093 bytes and all 55 scripts parsed.
+
+## Judges Guild bestiary sources and original art
+
+- Checked the offline development build at 1200 × 909 and 390 × 844. Both passes covered 239 monsters and 274 catalogue rows. Checked the source text, captions, tab controls and imported descriptions for the 112 rows in the 96-entry review. All 44 embedded illustrations decoded successfully. Verified keyboard tab switching, tap to enlarge, selection by book and return from View source with the Death Angel entry.
+- Of the 81 entries missing individual text, 29 now have complete sourced descriptions. The remaining 19 group passages and 33 encounter-only entries are identified separately. Group material is excluded from sheet descriptions. Earlier game statistics, references and saved records remain intact.
+- Verified all 55 scripts, the 22 deity guide choices and aliases, and the embedded book index. The build is 104,546,818 bytes.
+
+final result: passed
