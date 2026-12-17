@@ -189,3 +189,9 @@ final result: passed
 - Verified all 55 scripts, the 22 deity guide choices and aliases, and the embedded book index. The build is 104,546,818 bytes.
 
 final result: passed
+
+## Bestiary portraits, batch 01
+
+- Verified the 239 distinct entry IDs and 274 stat rows against the batch list. The existing Aerial Servant and ten new portraits load in Entry and View source. All 44 published images still decode in Original art.
+- Tested 1200 × 909 and 390 × 844. Checked the desktop preview, arrow keys, Home, End, zoom, captions, search and return from View source. No uncaught browser exceptions occurred.
+- Verified that the inventory palette and alpha arrays reconstruct exactly. The standalone app is 104,483,102 bytes, leaving 374,498 bytes below the 100 MiB limit. Check the file size again before adding the second batch.
