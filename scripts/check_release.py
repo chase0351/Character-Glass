@@ -19,6 +19,9 @@ paths = set(asset.findall(hosted))
 assert paths and not asset.search(offline)
 assert all((site / path).is_file() for path in paths)
 assert 'download="Character-Glass.html"' in hosted
+preview = (site / 'spell-actions.html').read_text(encoding='utf-8')
+assert all(f'href="#{n}"' in preview for n in range(61, 66))
+assert set(asset.findall(preview)) <= paths
 batch = set()
 for number in ('09', '10'):
     manifest = Path(__file__).resolve().parent.parent / f'artwork/monsters-{number}.json'
@@ -78,6 +81,13 @@ window.addEventListener('load',()=>{
   for(const style of ['cg-background49','cg-water-source-first54','cg-spell-portrait59','cg-scrolls10']){
     if(!document.getElementById(style))throw Error('Missing '+style);
   }
+  const names=['I','I–II','I–III','I–IV','I–V','I–VI','I–VII','I–VIII','I–IX'];
+  for(const [i,range] of names.entries()){
+    const volumes=spellbookVolumes('Spellbook',i+1);
+    if(volumes.name!=='Spellbook · Vol '+range||volumes.qty!==i+1||volumes.weightCn!==40)
+      throw Error('Incorrect book stack at level '+(i+1));
+  }
+  if(typeof window.InventoryMerged?.addFromSpellbooks!=='function')throw Error('Spellbooks unavailable');
   const scrolls=CharacterGlassScrolls;
   const scroll=scrolls.draft({catalogId:'cg-spell-scroll'},null,false,sides=>sides===6?2:0);
   const entry={name:'Read Magic',level:1};
@@ -119,7 +129,7 @@ with ThreadingHTTPServer(('127.0.0.1', 0), handler) as server:
                 if result.returncode or b'<output id="glass-result">GLASS_CHECK_OK</output>' not in result.stdout:
                     print(result.stderr[-900:], result.stdout[:400])
                     raise RuntimeError(mode + ' browser check failed')
-                print(mode, 'sheet opened, all portraits loaded, 239 entries and 274 stat rows verified, scroll limits passed')
+                print(mode, 'sheet opened, all portraits loaded, 239 entries and 274 stat rows verified, volume counts and scroll limits passed')
             finally:
                 page.unlink(missing_ok=True)
     server.shutdown()

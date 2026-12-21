@@ -12327,6 +12327,13 @@ const CharacterGlassSpellCatalog = (() => {
 
 // An inscription consumes its space permanently, even after use.
 // DMG revised pp. 117–119 (scribing), 184 (treasure), 195–196 (use).
+function spellbookVolumes(title,level){
+ const roman=['','I','II','III','IV','V','VI','VII','VIII','IX'];
+ const count=Number(level);
+ if(!Number.isInteger(count)||count<1||count>9)throw Error('Choose a spell level from 1 to 9.');
+ const range=count===1?'I':'I–'+roman[count];
+ return {name:title+' · Vol '+range,qty:count,weightCn:40};
+}
 const CharacterGlassScrolls=(()=>{
  const key='characterGlassScroll';
  const limit=type=>type==='Wizard'?9:7;
@@ -12924,7 +12931,7 @@ const CharacterGlassSpellWindow=(()=>{
   const exit=event.target.closest('[data-spell-exit]');
   if(exit)exit.closest('.modal').querySelector('.modal-exit78,[data-act="close"]')?.click();
  });
- return {render,read,substantive,citation,illustration};
+ return {render,read,substantive,citation,illustration,variant,clean};
 })();
 
 
@@ -14392,7 +14399,7 @@ function fromSepia(character,Core,options={}){
  for(const d of denoms)assert(totals[d]===Number(c.coins?.[d]||0),'Coin stacks and purse totals disagree for '+d+'. Repair the source before merging.');
  // Derived spellbooks stay linked to spells, not duplicated as ordinary inventory.
  const books=options.books||[];
- for(const b of books){const id=reserve(b.id,'book');maps.books[id]=copy(b);raw.items.push({id,catalogId:'sepia-derived-spellbook',name:b.name,category:'spellbook',qty:1,weightCn:nullable(b.weight),priceGp:null,location:locate(b.placeId,g.bookPlace||'backpack'),container:false,equipped:false,notes:'Physical spellbook; does not grant spell knowledge.'});}
+ for(const b of books){const id=reserve(b.id,'book');maps.books[id]=copy(b);raw.items.push({id,catalogId:'sepia-derived-spellbook',...spellbookVolumes(b.name,b.level),category:'spellbook',priceGp:null,location:locate(b.placeId,g.bookPlace||'backpack'),container:false,equipped:false,notes:'Volumes for '+b.spellName+'. Move this set together.'});}
  raw.name=c.name||'';
  raw.settings={...raw.settings,...copy(options.settings||{}),sepiaCharacterId:c.id,sepiaBridge:{version:1,characterId:c.id,maps,cargo:copy(g)}};
  if(options.combat)raw.combat=copy(options.combat);
@@ -25201,6 +25208,7 @@ function bookPanel15(c,id){
  const label=p=>['belt','backpack'].includes(p)?' · location label':'';
  const carrier=p=>places.find(l=>l.id===p)?.carrier;
  function location(p){
+  if(p==='cg-needs-placement')return 'Unassigned · Needs placement';
   const status=carrier(p)==='character'?'Carried':carrier(p)==='animal'?'Pack animal':p==='stored'?'':'Off character';
   return esc(nameOf(p)+label(p)+(status?' · '+status:''));
  }
@@ -25227,12 +25235,12 @@ function bookPanel15(c,id){
    extra.push(row(esc(spell.name),esc(info),esc('Entrusted to '+(custodian?.name||link.name||'another character'))));
   }else if(missing[key])extra.push(row(esc(spell.name),'Missing','Spell still known'));
  });
- const gear=c.inventory.filter(i=>i.bookLink32||i.category==='spellbook'||/^(?:entrusted-spellbook|spellbook-[1-9])$/.test(i.catalogId)||/^spell\s*book(?:$|\s*[-—·:])/i.test(i.name));
+ const gear=c.inventory.filter(i=>i.characterGlassScroll||i.bookLink32||i.category==='spellbook'||/^(?:entrusted-spellbook|spellbook-[1-9])$/.test(i.catalogId)||/^spell\s*book(?:$|\s*[-—·:])/i.test(i.name));
  let body='';
  if(books.length){
   const weights=ledger.pools.filter(p=>p.source==='books'),carried=weights.filter(p=>p.holder==='character').reduce((n,p)=>n+p.loadWeight,0);
   const total=books.reduce((n,b)=>n+b.weight,0);
-  body='<p>Each set appears once in your Character inventory. Select a spell to move its set.</p>'+
+  body='<p>Each known spell has one volume per spell level. Select the spell to move its stack.</p>'+
    '<div class="cg-set-totals08"><strong>'+books.length+' set'+(books.length===1?'':'s')+'</strong><span>'+fmt(carried)+' carried</span><span>'+fmt(total)+' total</span></div>'+
    list(books.map(b=>row(shChoose13(b.spellName,'books',b.id),location(b.placeId),group(b))));
   if(books.some(b=>['belt','backpack'].includes(b.placeId)))body+='<p class="small">A location label records where you carry the set. It does not add a bag to your inventory.</p>';
@@ -25245,12 +25253,37 @@ function bookPanel15(c,id){
   const owner=i.bookLink32&&state.characters.find(x=>x.id===i.bookLink32.ownerSheet);
   const qty=Number(i.qty)||0;
   const weight=i.weight==null?'Weight unspecified':fmt(i.weight*qty);
-  return row(shChoose13(i.name,'item',i.id),location(i.placeId),(i.bookLink32?'Entrusted by '+esc(owner?.name||'another character'):'Inventory only')+' · '+(qty===1?weight:qty+' items · '+weight+' total'));
+  const known=!CharacterGlassLore.knowledgeOf(i,c.sepiaMergedLedger?.settings)?.unidentified;
+  const spells=known&&i.characterGlassScroll?.entries.filter(spell=>!spell.spent);
+  const title=i.characterGlassScroll&&known?'<button type="button" class="btn" data-scroll-item11="'+esc(i.id)+'">'+esc(i.name)+(spells.length?' · '+esc(spells[0].name)+(spells.length>1?' + '+(spells.length-1):''):'')+'</button>':shChoose13(known?i.name:'Unidentified item','item',i.id);
+  return row(title,location(i.placeId),(i.bookLink32?'Entrusted by '+esc(owner?.name||'another character'):'Inventory only')+' · '+(qty===1?weight:qty+' items · '+weight+' total'));
  }));
- return '<section class="cg-sets08" data-no-fit315>'+body+'</section>';
+ const tools='<div class="cg-book-add11">'+
+  '<button type="button" class="btn" data-make-book11="book" aria-haspopup="dialog">+ Add spellbook</button>'+
+  '<button type="button" class="btn" data-make-book11="scroll" aria-haspopup="dialog">+ Add spell scroll</button></div>';
+ return '<section class="cg-sets08" data-no-fit315>'+tools+body+'</section>';
 }
 document.addEventListener('click',event=>{
- const el=event.target.closest('[data-move-sets08]');
+ const make=event.target.closest('[data-make-book11],[data-scroll-item11]');
+  if(make){
+   const inv=window.InventoryMerged;
+   try{
+    if(make.dataset.scrollItem11){
+     const id=make.dataset.scrollItem11,maps=inv.getModel().state.settings.sepiaBridge.maps;
+     const key=Object.keys(maps.items).find(k=>maps.items[k].original.id===id)||id;
+     inv.openItem(key);
+    }else inv.addFromSpellbooks(make.dataset.makeBook11);
+    const owner=current().id;
+    document.getElementById('dialog').addEventListener('close',()=>{
+     if(current().id===owner&&sheetPanelState13?.kind==='books'){
+      mergeRender();
+      document.querySelector('[data-make-book11="'+(make.dataset.makeBook11||'scroll')+'"]')?.focus({preventScroll:true});
+     }
+    },{once:true});
+   }catch(e){toast(e.message);}
+   return;
+  }
+  const el=event.target.closest('[data-move-sets08]');
  if(!el)return;
  const box=el.closest('details'),dest=box.querySelector('[data-set-place08]').value;
  try{
@@ -29817,7 +29850,7 @@ const SpellUI71=(()=>{
   for(const el of $$('[data-record-row71]')){const r=draft.rows[Number(el.dataset.recordRow71)];if(!r)continue;const v=f=>el.querySelector('[data-start-field71="'+f+'"]').value;if(r.sourceId!==v('sourceId')){delete r.keptExisting37;delete r.knownId53;}Object.assign(r,{sourceId:v('sourceId'),roll:v('roll'),target:v('target'),dieSides52:Number(v('sides')),success:v('success')==='yes'});}
  }
  function show(){const d=draft,c=current();R.assert(d?.owner===c.id,'Reopen this character’s starting spells.');const seq=StartingMagic37.sequence(),q=StartingMagic37.view(c,state);
-  const rows=d.rows.map((r,i)=>'<details class="starting-row71" data-record-row71="'+i+'" '+(i<2?'open':'')+'><summary><b data-spell-key71="'+esc(r.sourceId)+'">'+esc(R.spellEntry(r.sourceId)?.name||r.name||'Spell')+'</b><span>Record '+(i+1)+' · '+(r.success?'Learned':'Failed')+'</span></summary><div class="starting-fields71"><label>Spell<select data-start-field71="sourceId">'+(!seq.some(e=>e.sourceId===r.sourceId)?opt(r.sourceId||'',r.name||'Unmatched saved spell',r.sourceId||''):'')+seq.map(e=>opt(e.sourceId,'L'+e.level+' · '+e.name,r.sourceId)).join('')+'</select></label><label>Die<select data-start-field71="sides">'+opt(20,'d20',r.dieSides52||100)+opt(100,'d100',r.dieSides52||100)+'</select></label><label>Roll<input type="number" data-start-field71="roll" min="1" max="100" value="'+esc(r.roll??'')+'"></label><label>INT / target<input type="number" data-start-field71="target" min="1" max="100" value="'+esc(r.target??r.chance??c.abilities.int??'')+'"></label><label>Outcome<select data-start-field71="success">'+opt('yes','Learned',r.success?'yes':'no')+opt('no','Failed',r.success?'yes':'no')+'</select></label></div><div class="actions">'+action('Description','pick-description','data-row71="'+i+'"')+action('Remove record','remove','data-row71="'+i+'"')+'</div></details>').join('');
+  const rows=d.rows.map((r,i)=>'<details class="starting-row71" data-record-row71="'+i+'" '+(i<2?'open':'')+'><summary><b>'+esc(R.spellEntry(r.sourceId)?.name||r.name||'Spell')+'</b><span>Record '+(i+1)+' · '+(r.success?'Learned':'Failed')+'</span></summary><div class="starting-fields71"><label>Spell<select data-start-field71="sourceId">'+(!seq.some(e=>e.sourceId===r.sourceId)?opt(r.sourceId||'',r.name||'Unmatched saved spell',r.sourceId||''):'')+seq.map(e=>opt(e.sourceId,'L'+e.level+' · '+e.name,r.sourceId)).join('')+'</select></label><label>Die<select data-start-field71="sides">'+opt(20,'d20',r.dieSides52||100)+opt(100,'d100',r.dieSides52||100)+'</select></label><label>Roll<input type="number" data-start-field71="roll" min="1" max="100" value="'+esc(r.roll??'')+'"></label><label>INT / target<input type="number" data-start-field71="target" min="1" max="100" value="'+esc(r.target??r.chance??c.abilities.int??'')+'"></label><label>Outcome<select data-start-field71="success">'+opt('yes','Learned',r.success?'yes':'no')+opt('no','Failed',r.success?'yes':'no')+'</select></label></div><div class="actions">'+action('Description','pick-description','data-row71="'+i+'"')+action('Remove record','remove','data-row71="'+i+'"')+'</div></details>').join('');
   const local=(c.magic.known||[]).filter(k=>!R.spellEntry(k.sourceId||k.name));const options=D.spellLibrary.map(e=>opt(e.id,e.name,d.key)).join('')+local.map(k=>opt(SD.key(k),k.name+' · local',d.key)).join('');
   const initial=q.canRoll&&!d.rolled?'<details class="starting-initial71" '+(!d.rows.length||d.manual?'open':'')+'><summary>Initial checks</summary><label>Method<select id="initial-mode71"><option value="automatic">Roll automatically</option><option value="manual" '+(d.manual?'selected':'')+'>Enter d20 results</option></select></label><label id="initial-values-box71" '+(d.manual?'':'hidden')+'>d20 results<input id="initial-values71" type="text" size="28" value="'+esc(d.values)+'" placeholder="20, 5, 19"></label>'+action('Generate checks','initial')+'</details>':'';
   const history=StartingMagic37.history(c);const h=history.length?'<details><summary>Correction history · '+history.length+'</summary>'+history.slice().reverse().map(x=>'<div class="starting-history71"><time>'+esc(x.at)+'</time><b>'+esc(x.reason)+'</b>'+(!x.restoredAt37?action('Restore records','restore-records','data-record-id71="'+esc(x.id)+'"'):'<span>Restored</span>')+'</div>').join('')+'</details>':'';
@@ -29875,7 +29908,7 @@ const SpellUI71=(()=>{
  }catch(err){fail(err);}},true);
  document.addEventListener('change',e=>{if(e.target.id==='description-choice71'){e.stopImmediatePropagation();try{captureDescription();draft.key=e.target.value;refreshDescription();}catch(err){fail(err);}return;}
   if(e.target.id==='initial-mode71'){e.stopImmediatePropagation();$('#initial-values-box71').hidden=e.target.value!=='manual';return;}
-  if(e.target.matches('[data-start-field71]')){e.stopImmediatePropagation();capture();const row=e.target.closest('[data-record-row71]'),r=draft.rows[Number(row.dataset.recordRow71)];if(e.target.dataset.startField71==='sourceId'&&r.sourceId){draft.key=r.sourceId;refreshDescription();}row.querySelector('summary b').textContent=R.spellEntry(r.sourceId)?.name||'Spell';row.querySelector('summary b').dataset.spellKey71=r.sourceId;row.querySelector('summary span').textContent='Record '+(Number(row.dataset.recordRow71)+1)+' · '+(r.success?'Learned':'Failed');}
+  if(e.target.matches('[data-start-field71]')){e.stopImmediatePropagation();capture();const row=e.target.closest('[data-record-row71]'),r=draft.rows[Number(row.dataset.recordRow71)];if(e.target.dataset.startField71==='sourceId'&&r.sourceId){draft.key=r.sourceId;refreshDescription();}row.querySelector('summary b').textContent=R.spellEntry(r.sourceId)?.name||'Spell';row.querySelector('summary span').textContent='Record '+(Number(row.dataset.recordRow71)+1)+' · '+(r.success?'Learned':'Failed');}
  },true);
  function compactStarting(html){const t=template40(html);for(const b of t.content.querySelectorAll('[data-act="s37-panel"],[data-act="s37-review"],[data-act="s52-sources"],[data-act="e53-start-edit"],[data-sheet-kind13="starting-spells37"]')){b.removeAttribute('data-act');b.removeAttribute('data-sheet-kind13');b.removeAttribute('data-sheet-id13');b.dataset.spellAction71='open';b.textContent='Edit Starting Spells';}
   let seen=false;for(const b of t.content.querySelectorAll('[data-spell-action71="open"]')){if(seen)b.remove();seen=true;}return t.innerHTML;
@@ -33667,6 +33700,7 @@ persist();render();
 
     changeQuantity(id, delta) {
       const item = this._item(id);
+      if(['sepia-derived-spellbook','cg-spellbook-volumes'].includes(item.catalogId))fail('Move or remove the complete set of volumes.');
       if (typeof delta !== 'number' || !Number.isFinite(delta)) fail('Quantity change must be a number.');
       if (delta === 0) return item.qty;
       const exact = decimalSum(item.qty, delta);
@@ -35110,6 +35144,12 @@ function reconcilePlacements(state,character){
  const maps=state.settings.sepiaBridge.maps;
  const native=new Map(character.inventory.map(item=>[item.id,item]));
  for(const row of changed){
+  const book=maps.books[row.id];
+  if(book){
+   character.cargo.bookLocations15??={};
+   character.cargo.bookLocations15[book.bookKey]=maps.locations[row.location]?.id||row.location;
+   continue;
+  }
   const item=native.get(maps.items[row.id]?.original.id);
   if(item)Object.assign(item,{placeId:maps.locations[row.location]?.id||row.location,equipped:false,equippedAs:row.equippedAs});
  }
@@ -36818,6 +36858,13 @@ function openItemEditor(source,mode='add',focusEquipped=false,focusLocation=fals
   quantity.setAttribute('max',container?String(Math.max(editing?0:1,10000-model.state.items.length+(editing?1:0))):'1000000000');
   quantity.removeAttribute('readonly');
   if(scroll){quantity.min=quantity.max='1';quantity.readOnly=true;$('item-category').disabled=true;$('item-container').disabled=true;}
+  if(['sepia-derived-spellbook','cg-spellbook-volumes'].includes(sourceId)){
+   quantity.min=quantity.max=String(raw.qty);quantity.readOnly=true;
+   $('item-category').disabled=true;$('item-container').disabled=true;
+   if(sourceId==='sepia-derived-spellbook'){
+    $('item-name').readOnly=true;$('item-weight').readOnly=true;
+   }
+  }
   $('capacity-field').hidden=!container||Boolean(ammo);
   $('item-bulk-points').closest('.form-field').hidden=carrier||sourceId==='sepia-derived-spellbook';
   $('item-bulk-capacity').closest('.form-field').hidden=carrier||!container||Boolean(magicBag||ammo);
@@ -37280,7 +37327,43 @@ if(!startupError){
  if(startupWeightUpdate?.changes.length)toast('Updated catalog weights for '+startupWeightUpdate.changes.length+' inventory entries. Undo is available.');
 }
 document.addEventListener('toggle',e=>{if(e.target.id==='band-details'&&(model.state.settings.encumbranceBandsExpanded??true)!==e.target.open){model.state.settings.encumbranceBandsExpanded=e.target.open;try{persist();}catch(err){showError(err);}}},true);
-window.InventoryMerged={context313:{dispatch:handleAction,deleteItem},needsItemPart,isHandLocation,isReservedItemLocation,canStoreItem:canStoreItemInEditor,isAmmunition:entry=>AMMUNITION_IDS.has(entry.catalogId),getModel:()=>model,floorLocation,floorLocations,ensureFloorLocation,ensurePlacementLocation,coinLocationOptions,placementLocationId:needsPlacement.id,render,renderInventory,commit,importReview,replace:mergeReplace,refresh:mergeRefresh,openModal,closeModal,toast,openItem:(id,focusLocation=false)=>openItemEditor(item(id),'edit',false,focusLocation),openPickup:openItemPickup,locations:openLocations,encumbranceBands:()=>DB.rules.encumbranceBands,encumbranceTable,errorBox,field,input,select};
+// Purchases and the equipment catalog can auto-pack. Books and scrolls made
+// from Powers always begin unassigned, even if a carried bag has free space.
+function addFromSpellbooks(kind){
+ const owner=SM.current().id;
+ const scroll=kind==='scroll'?CharacterGlassScrolls.draft({catalogId:'cg-spell-scroll'},null,false,SM.rules.die):null;
+ const label=scroll?'spell scroll':'spellbook';
+ const levels=Array.from({length:9},(_,i)=>'<option value="'+(i+1)+'">'+(i+1)+'</option>').join('');
+ const body='<form id="cg-book-create11">'+
+  field(scroll?'Scroll title':'Spell or book title','cg-book-title11',input('cg-book-title11',scroll?'Spell Scroll':'','maxlength="180" data-focus placeholder="Spellbook"'))+
+  (scroll?'<div id="item-page-scroll"></div>':
+   field('Spell level','cg-book-level11',select('cg-book-level11',levels))+
+   '<output id="cg-book-preview11" aria-live="polite"></output>')+
+  '<p class="cg-book-destination11">Starts unassigned in Inventory.</p>'+
+  errorBox()+'<div class="dialog-actions"><button type="button" data-action="close">Cancel</button>'+
+  '<button type="submit" class="primary">Add '+label+'</button></div></form>';
+ function draft(){
+  const name=$('cg-book-title11').value.trim();
+  if(scroll)return {name:name||'Spell Scroll',category:'gear',catalogId:'cg-spell-scroll',qty:1,weightCn:null,characterGlassScroll:CharacterGlassScrolls.normalize(scroll)};
+  return {...spellbookVolumes(name?'Spellbook — '+name:'Spellbook',$('cg-book-level11').value),category:'spellbook',catalogId:'cg-spellbook-volumes'};
+ }
+ function preview(){
+  if(scroll)return;
+  const row=draft();
+  $('cg-book-preview11').textContent=row.name+' · '+row.qty+' volume'+(row.qty===1?'':'s')+' · '+weight(row.weightCn*row.qty);
+ }
+ openModal('Add '+label,body,{input:preview,change:preview,submit(e){
+  if(e.target.id!=='cg-book-create11')return;
+  if(SM.current().id!==owner)throw Error('The active character changed. Reopen Spellbooks.');
+  const row=draft();
+  commit('Add '+row.name,()=>model.addItem({...row,priceGp:null,location:ensurePlacementLocation(),container:false,equipped:false,equippedAs:''}));
+  closeModal();
+  toast(row.name+' added to inventory. Choose a location when ready.');
+ }});
+ if(scroll)CharacterGlassScrolls.editor($('item-page-scroll'),scroll,false);
+ else preview();
+}
+window.InventoryMerged={addFromSpellbooks,context313:{dispatch:handleAction,deleteItem},needsItemPart,isHandLocation,isReservedItemLocation,canStoreItem:canStoreItemInEditor,isAmmunition:entry=>AMMUNITION_IDS.has(entry.catalogId),getModel:()=>model,floorLocation,floorLocations,ensureFloorLocation,ensurePlacementLocation,coinLocationOptions,placementLocationId:needsPlacement.id,render,renderInventory,commit,importReview,replace:mergeReplace,refresh:mergeRefresh,openModal,closeModal,toast,openItem:(id,focusLocation=false)=>openItemEditor(item(id),'edit',false,focusLocation),openPickup:openItemPickup,locations:openLocations,encumbranceBands:()=>DB.rules.encumbranceBands,encumbranceTable,errorBox,field,input,select};
 window.addEventListener('sepia-character-saved',mergeRefresh);window.addEventListener('sepia-character-render',mergeRefresh);
 document.addEventListener('click',e=>{const b=e.target.closest('[data-merged-focus]');if(b){const id=b.dataset.mergedFocus;const section=id==='armor-card'?'armor':'attack-matrix',group=window.mergedWorkspace?.getState().groups.find(g=>g.sections.includes(section));if(group)window.mergedWorkspace.collapseGroup(group.id,false);window.mergedWorkspace?.collapseSection(section,false);document.getElementById(id)?.scrollIntoView({block:'center'});}});
 window.SepiaInventory={getState:()=>model.snapshot(),catalog:()=>catalog.map(x=>({...x})),version:'1.6.11'};
@@ -38407,6 +38490,7 @@ html:root body.sepia-ornate302.sepia-ledger310.register58 .sheet-list13>*{white-
 {
  "catalog": {
   "net31": "Throwable_Net_A_Unfaded_Icon.png",
+  "cg-spellbook-volumes":"Book_Grimoire_Unfaded_Icon.png",
   "sepia-derived-spellbook": "Book_Grimoire_Unfaded_Icon.png"
  },
  "magic": {
@@ -40187,7 +40271,8 @@ function itemActions(row){const id=row.dataset.id,kind=row.dataset.kind,cid=char
  const list=[{label:'Properties…',run:same(()=>I.openItem(id))},{label:'Rename…',run:same(()=>window.SepiaLedgerUI.renameItem313(id))},{label:'Equip / pack…',run:same(()=>dispatch('edit-equipped-position',{id}))}];
  if(item.intelligentItem?.powers?.length&&!CharacterGlassLore.knowledgeOf(item,model().state.settings)?.unidentified)list.push({label:'Track powers…',run:same(()=>dispatch('item-powers',{id}))});
  if(move){const locations=[...move.options].map(o=>({label:o.textContent+(o.value===item.location?' · current':''),disabled:o.disabled||o.value===item.location,reason:o.value===item.location?'This item is already here.':'This destination is unavailable.',run:same(()=>{I.commit('Move '+item.name,()=>model().move('item',id,o.value));})}));list.push({label:'Move to…',children:locations});}
- list.push({label:item.container?'Add an empty copy':'Add one',run:same(()=>dispatch('quantity',{id,delta:'1'}))},{label:'Use / remove one',run:same(()=>dispatch('quantity',{id,delta:'-1'}))},{label:'Delete item',danger:true,run:same(()=>I.context313.deleteItem(id))});return list;
+ if(!item.characterGlassScroll&&!['sepia-derived-spellbook','cg-spellbook-volumes'].includes(item.catalogId))list.push({label:item.container?'Add an empty copy':'Add one',run:same(()=>dispatch('quantity',{id,delta:'1'}))},{label:'Use / remove one',run:same(()=>dispatch('quantity',{id,delta:'-1'}))});
+ list.push({label:'Delete item',danger:true,run:same(()=>I.context313.deleteItem(id))});return list;
 }
 function baseContext(target){
  if(target.closest('input,textarea,select,[contenteditable=true]'))return null;
@@ -44361,7 +44446,16 @@ body[data-icons313=off] #character-glass #cg-powers-tab .cg-spell-like{display:n
 #character-glass #cg-powers-tab .cg-spell-slot.is-spent::after{content:"";position:absolute;width:105%;border-bottom:1px solid var(--cg-muted);transform:rotate(-45deg)}
 #character-glass #cg-powers-tab .cg-book .cg-spell-note{font-size:.92em;margin:.2em 0;color:var(--cg-muted)}
 #character-glass #cg-powers-tab .cg-book .cg-power-status{padding:.15em .12em .5em}
-#character-glass #cg-powers-tab .cg-book.cg-drop-target{border-color:var(--cg-accent)}
+#character-glass #cg-powers-tab .cg-book.cg-drop-target{border-color:var(--cg-accent);box-shadow:inset 0 0 0 1px var(--cg-accent);background:var(--cg-selected)}
+#character-glass #cg-known-text:empty{display:none}
+#character-glass #cg-known-text{border-top:1px solid var(--cg-bronze);padding-top:.65em;overflow-wrap:anywhere;text-align:left;scroll-margin-top:1em}
+#character-glass #cg-known-text .cg-known-heading{display:flex;align-items:center;gap:.55em;color:var(--cg-accent)}
+#character-glass #cg-known-text h3{font-size:1.16em;font-weight:normal;margin:0;text-align:left;color:inherit}
+#character-glass #cg-known-text small{margin-left:auto;white-space:nowrap}
+#character-glass #cg-known-text p{margin:.65em 0 0;line-height:1.45;text-align:left;white-space:pre-wrap}
+#character-glass #cg-known-text :is(.cg-known-credit,.cg-known-facts){font-size:.87em;color:var(--cg-muted);margin-top:.7em;line-height:1.4}
+#character-glass #cg-known-text .cg-known-facts{display:flex;flex-wrap:wrap;gap:.2em 1em}
+#character-glass #cg-known-text .cg-known-facts b{color:var(--cg-accent);font-weight:normal}
 @media(max-width:720px),(pointer:coarse){
  #character-glass #cg-powers-tab .cg-book{--tile:42px}
  #character-glass #cg-powers-tab .cg-book :is(.cg-spell-key,.cg-spell-fold,.cg-button){min-height:38px}
@@ -44400,7 +44494,18 @@ body[data-icons313=off] #character-glass #cg-powers-tab .cg-spell-like{display:n
 #character-glass #cg-skills-tab .cg-bio [data-bio]:is(:hover,:focus){background:var(--cg-inset)!important;border-color:var(--cg-bronze)!important}
 #character-glass #cg-skills-tab .cg-bio [data-bio]:focus{text-align:left!important;outline:1px solid var(--cg-accent)}
 #character-glass #cg-skills-tab .cg-bio textarea[data-bio]:focus{height:4em!important;overflow:auto!important}
-#character-glass #cg-skills-tab .cg-patron{min-width:0}
+#character-glass #cg-skills-tab .cg-patron{display:contents}
+#character-glass #cg-skills-tab .cg-daily-needs{
+ grid-column:1/-1;display:flex;align-items:center;gap:.25em .8em;flex-wrap:wrap;min-width:0;margin-top:.14em
+}
+#character-glass #cg-skills-tab .cg-daily-needs .cg-custom-patron{margin-inline-start:auto}
+#character-glass #cg-skills-tab .cg-daily-needs .cg-button{
+ flex:1 1 auto;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:.13em .7em;
+ font:inherit;font-variant-numeric:tabular-nums;min-height:2.45em;min-width:0;padding:.24em .6em
+}
+#character-glass #cg-skills-tab .cg-daily-needs .cg-button strong{display:flex;align-items:center;gap:.35em;color:var(--cg-accent)}
+#character-glass #cg-skills-tab .cg-daily-needs .cg-button .cg-skill-icon{width:1.2em;height:1.4em}
+#character-glass #cg-skills-tab #cg-deity-name{grid-column:1/-1}
 #character-glass #cg-skills-tab .cg-patron select[data-bio]{appearance:auto!important;cursor:pointer;border-color:var(--cg-bronze)!important;background:var(--cg-inset)!important;text-align-last:left}
 #character-glass #cg-skills-tab .cg-custom-patron{display:flex;align-items:center;justify-content:flex-end;gap:.35em;font-size:.92em;margin:.15em 0;cursor:pointer}
 #character-glass #cg-skills-tab .cg-custom-patron input{margin:0}
@@ -50867,7 +50972,7 @@ function bootstrapGlass(){
    const disclosure=children?.length?'<button type="button" class="cg-fold" data-cg-act="toggle-contents" data-cg-id="'+id+'" aria-label="'+(expanded?'Collapse ':'Expand ')+escapeGlass(name)+'" aria-expanded="'+expanded+'">'+(expanded?'▾':'▸')+'</button>':'';
    return '<tr'+(rowClasses.length?' class="'+rowClasses.join(" ")+'"':'')+' data-cg-item="'+id+'"'+glassUnidentifiedAttribute(unidentified)+glassPenaltyAttribute(penalty)+' draggable="true"><td><div class="cg-tree-name"'+(depth?' data-cg-nested':'')+' style="--cg-depth:'+depth+'">'+disclosure+'<button type="button" class="cg-gear-item" draggable="true" data-cg-act="item" data-cg-id="'+id+'" aria-pressed="'+picked+'"'+
     (row.container?' aria-controls="cg-container"':' aria-controls="cg-item-panel"')+
-    (description?' aria-description="'+description+'"':'')+'>'+icon+'<span class="cg-gear-label">'+escapeGlass(name)+waterBadge(row)+(row.characterGlassScroll&&!unidentified?CharacterGlassScrolls.brief(row,escapeGlass):"")+'</span></button></div></td>'+
+    (description?' aria-description="'+description+'"':'')+'>'+icon+'<span class="cg-gear-label">'+(row.category==="spellbook"?escapeGlass(name).replace(/Vol I(?:–[IVX]+)?$/,'<span class="cg-volume-range11">$&</span>'):escapeGlass(name))+waterBadge(row)+(row.characterGlassScroll&&!unidentified?CharacterGlassScrolls.brief(row,escapeGlass):"")+'</span></button></div></td>'+
     '<td data-label="Body part">'+escapeGlass(part??"—")+'</td><td data-label="Container"><button type="button" class="cg-location-link" data-cg-act="'+locationAction+'" data-cg-id="'+id+'"'+
      (opensContainer?' aria-controls="cg-container" aria-expanded="'+String(!itemPaneOrigin&&containerView===row.location)+'"':onBody?' aria-controls="cg-figure"':'')+
      (unidentified||penalty!==null?'':' title="'+escapeGlass(placementProblem||(opensContainer||onBody?locationLabel:"Change item location"))+'"')+' aria-label="'+escapeGlass(locationLabel)+'">'+escapeGlass(container??"\u2014")+'</button></td>'+
@@ -51223,8 +51328,11 @@ function bootstrapGlass(){
       ${options.map(n=>`<option value="${esc(n)}" title="${esc(app.bio.deityLore(n))}" ${n===name?"selected":""}>${esc(n||"—")}</option>`).join("")}
      </select>
     </label>
-    ${fixed?"":`<label class="cg-custom-patron"><input type="checkbox" data-custom-deity aria-controls="cg-deity-name">Custom deity</label>
-    <input hidden id="cg-deity-name" data-bio="deity" aria-label="Custom deity name" placeholder="Deity name" maxlength="200" autocomplete="off" value="${esc(custom?name:"")}">`}
+    <div class="cg-daily-needs">
+     ${button("water",`<strong>${icon("thirst")}Water</strong><span>${CharacterGlassWater.day(saved(c)).rate} qt · 1 ration per day</span>`,'aria-haspopup="dialog"',"cg-button")}
+     ${fixed?"":`<label class="cg-custom-patron"><input type="checkbox" data-custom-deity aria-controls="cg-deity-name">Custom deity</label>`}
+    </div>
+    ${fixed?"":`<input hidden id="cg-deity-name" data-bio="deity" aria-label="Custom deity name" placeholder="Deity name" maxlength="200" autocomplete="off" value="${esc(custom?name:"")}">`}
    </div>`;
   }
   const valueText=v=>typeof v==="object"&&v!==null?[v.current??"—",v.max??"—"].join(" / "):v??0;
@@ -51313,8 +51421,7 @@ function bootstrapGlass(){
     </div>
    </div><div class="cg-needs">
     <div class="cg-need-actions">${button("starve","Starve 1 Day",'title="Skip food and stored water. Credit any water already drunk."',"cg-button")}
-     ${button("eat","Eat &amp; Drink",'title="Choose today’s food, water and rest before advancing the day."',"cg-button")}
-     ${button("water","Water",'aria-haspopup="dialog"',"cg-button")}</div>
+     ${button("eat","Eat &amp; Drink",'title="Choose today’s food, water and rest before advancing the day."',"cg-button")}</div>
     ${needField("hunger",v)}${needField("thirst",v)}
    </div><output id="cg-survival" for="cg-hunger-days cg-thirst-days"></output>`;
   }
@@ -52065,10 +52172,28 @@ lastCheck={id:sense,race:c.race,chance:Number(chance),die:Number(die),high,messa
    const status=!eligible?"Unavailable":daily?(k.spent?"Expended":"Daily"):
     copies.length?`${copies.filter(p=>!p.spent).length} ready · ${copies.length} memorized`:"";
    return `<div class="cg-spell-row${active?" is-selected":""}${daily&&k.spent?" is-spent":""}">
-    <button type="button" class="cg-spell-select" data-known="${id}" draggable="${!daily&&!reason}" aria-pressed="${active}" title="Select ${name} · Select again for actions">${spellTile(k,source)}${daily?abilitySymbol("innate"):""}<span>${name}${status?`<small>${status}</small>`:""}</span></button>
+    <button type="button" class="cg-spell-select" data-known="${id}" draggable="${!daily&&!reason}" aria-pressed="${active}" aria-controls="cg-known-text" aria-label="${name}${status?", "+status:""}">${spellTile(k,source)}${daily?abilitySymbol("innate"):""}<span>${name}${status?`<small>${status}</small>`:""}</span></button>
     <button type="button" class="cg-spell-key" data-spell-action71="info" data-key71="${esc(R.SPELL_DETAILS71.key(k))}" data-record-id71="${id}" aria-label="Inspect ${name}" title="Inspect ${name}" aria-haspopup="dialog">?</button>
     <button type="button" class="cg-spell-key" data-memorize="${id}" aria-label="${action} ${name}" title="${esc(reason||action+" "+k.name)}"${reason?" disabled":""}>${daily?"Use":"➜"}</button>
    </div>`;
+  }
+  // Use the same class, book and local edits as the spell reader. This pane never mutates the character.
+  function knownText(c,k){
+   if(!k)return "";
+   const details=R.SPELL_DETAILS71,key=details.key(k),entry=details.record(c,key).entry;
+   const record=CharacterGlassSpellCatalog.entry(k.publishedSpellId||k.sourceId);
+   const source=CharacterGlassSpellWindow.variant(entry,R.casterClass(c),record)||CharacterGlassSpellWindow.variant(entry,R.casterClass(c));
+   const personal=details.own(c.magic?.spellDetails71?.descriptions||{},key)?details.effective(c,key):k.description;
+   const text=CharacterGlassSpellWindow.clean(source?.text);
+   const description=personal??(text.startsWith(k.name+":")?text.slice(k.name.length+1).trim():text||details.effective(c,key));
+   const facts=Object.entries(source?.fields||{}).filter(([,v])=>v).map(([label,value])=>`<span><b>${esc(label)}</b> ${esc(value)}</span>`).join("");
+   const credit=personal!=null?"Character description":source?`${esc(source.book)} · p. ${esc(source.pages)}`:"";
+   return `<article class="cg-known-reading" data-no-fit315>
+    <div class="cg-known-heading">${spellTile(k)}<h3>${esc(k.name)}</h3><small>Level ${esc(k.level)}</small></div>
+    ${facts?`<div class="cg-known-facts">${facts}</div>`:""}
+    <p>${esc(description||"Description not recorded.")}</p>
+    ${credit?`<div class="cg-known-credit">${credit}</div>`:""}
+   </article>`;
   }
   function slots(row,prepared){
    const records=prepared.filter(p=>p.level===row.level),cells=[];
@@ -52116,15 +52241,16 @@ lastCheck={id:sense,race:c.race,chance:Number(chance),die:Number(die),high,messa
    const tabs=Array.from({length:10},(_,i)=>`<button type="button" class="cg-spell-key" data-level="${i}" aria-label="Spell level ${i}" aria-pressed="${i===level}"${levels.has(i)?"":` disabled data-disabled-reason313="No known spells or slots at level ${i}."`}>${i}</button>`).join("");
    const message=known.length?"No spells known at this level.":"No spells known.";
    const list=current.map(k=>knownRow(k,c,state,summary,full)).join("")||`<p>${message}</p>`;
-   const left=spellWindow("Spells Known","known",panel("books","Spellbooks")+panel("spells","Manage")+panel("spells","Settings","manage")+(daily?restore:""),
+   const reading=`<div id="cg-known-text" aria-live="polite" aria-atomic="true">${knownText(c,current.find(k=>k.id===selected))}</div>`;
+   const left=spellWindow("Spells Known","known",panel("books","Spellbooks")+panel("spells","Settings","manage")+(daily?restore:""),
     track+`<div class="cg-spell-levels" role="group" aria-label="Spell level">${tabs}</div>`+
     (summary.blocked&&known.length?`<p class="cg-spell-note">${esc(summary.blocked)}</p>`:"")+
-    `<div id="cg-spell-known" class="cg-spell-list">${list}</div>`);
+    `<div id="cg-spell-known" class="cg-spell-list">${list}</div>`+(daily?reading:""));
    if(daily)return left;
    const totals=`<div class="cg-power-status"><span>${summary.slots??"—"} slots</span><span>${prepared.length} memorized</span><span>${summary.ready} ready</span></div>`;
    const groups=rows.map(r=>slots(r,prepared)).join("")||"<p>No spell slots available.</p>";
-   const note=prepared.length?"Select a slot to cast or remove a copy. Drag a copy back to Spells Known to remove it.":"Select a known spell, then choose an empty slot.";
-   return left+spellWindow("Spells Memorized","memorized",rows.length?restore:"",totals+groups+(rows.length?`<p class="cg-spell-note">${note}</p>`:""));
+   const note=prepared.length?"Select a slot for actions. Drag a ready spell back to Spells Known to remove it.":"Drag a known spell here to memorize it, or use the arrow beside its name.";
+   return left+spellWindow("Spells Memorized","memorized",rows.length?restore:"",totals+groups+(rows.length?`<p class="cg-spell-note">${note}</p>`:"")+reading);
   }
   function refresh(c=model.character()){
    if(!c){owner="";host.innerHTML=get("empty").innerHTML;return;}
@@ -52190,8 +52316,14 @@ lastCheck={id:sense,race:c.race,chance:Number(chance),die:Number(die),high,messa
      button.nextElementSibling.hidden=closed;
     }
     if(data.known){
-     if(selected===data.known)return app.panel("spell",data.known);
-     selected=data.known;
+     const c=model.character(),spell=R.knownSpells(c,app.state()).find(k=>k.id===data.known);
+     if(!spell||owner!==c.id)return;
+     selected=spell.id;
+     const reading=host.querySelector("#cg-known-text");
+     reading.innerHTML=knownText(c,spell);
+     if(reading.getBoundingClientRect().top>host.getBoundingClientRect().bottom-84&&window.matchMedia("(max-width:720px)").matches){
+      reading.scrollIntoView({block:"start",inline:"nearest"});
+     }
      for(const el of host.querySelectorAll("[data-known]")){
       el.closest(".cg-spell-row").classList.toggle("is-selected",el===button);
       el.setAttribute("aria-pressed",String(el===button));
@@ -52212,12 +52344,17 @@ lastCheck={id:sense,race:c.race,chance:Number(chance),die:Number(die),high,messa
    if(!source)return;
    drag={known:source.dataset.known,copy:source.dataset.key,level:Number(source.dataset.slotLevel||level),index:Number(source.dataset.pos)};
    event.dataTransfer.effectAllowed=drag.known?"copy":"move";
-   event.dataTransfer.setData("text/plain",source.getAttribute("title"));
+   event.dataTransfer.setData("text/plain",source.getAttribute("aria-label")||source.textContent);
   });
   function targetFor(event){
    if(!drag)return null;
    const slot=event.target.closest(`[data-empty="${drag.level}"]`);
-   if(slot||drag.known)return slot;
+   if(slot)return slot;
+   if(drag.known){
+    // Drop anywhere in the panel for the first free matching slot, or target a specific empty slot.
+    if(event.target.closest("[data-empty],[data-slot-level]"))return null;
+    return event.target.closest('[data-book="memorized"]');
+   }
    return event.target.closest(`[data-book="known"],[data-slot-level="${drag.level}"][draggable="true"]`);
   }
   function clearTarget(){
@@ -52239,7 +52376,7 @@ lastCheck={id:sense,race:c.race,chance:Number(chance),die:Number(die),high,messa
    if(!target||owner!==model.character().id)return;
    event.preventDefault();
    try{
-    if(from.known)assign(from.known,Number(target.dataset.pos));
+    if(from.known)assign(from.known,target.hasAttribute("data-pos")?Number(target.dataset.pos):undefined);
     else if(target.dataset.book)app.action("x22-spell-unprepare",from.copy);
     else{
      positions.set(from.copy,Number(target.dataset.pos));
@@ -52385,7 +52522,7 @@ const skillsSheet=createSkillsSheet();
     {title:"Rotate to "+cgGridHeight+"\u00d7"+cgGridWidth+" squares"}):"";
   menu.innerHTML=rotateAction+pinAction+(row.container?callbackButton("open-container","Open"):"")+callbackButton("add","Add Item")+locationAction+
    (carry?callbackButton("carry-in-arms","Carry in arms"):"")+
-   callbackButton("edit-item","Edit item")+callbackButton("rename","Rename")+useAction+equipAction+callbackButton("change-symbol","Change symbol")+
+   callbackButton("edit-item","Edit item")+(row.catalogId==="sepia-derived-spellbook"?"":callbackButton("rename","Rename"))+useAction+equipAction+callbackButton("change-symbol","Change symbol")+
    (glassMannequinGear(model,row)?callbackButton("adjust","Adjust silhouette"):"")+floorAction;
   menu.hidden=false;
   menu.scrollTop=0;
@@ -54828,7 +54965,7 @@ body[data-cg-mode="glass"] #modal-root .modal.creator-dialog97 .cg-age26 table.c
    anchor={centered:true};
   }
   // Center the two managers without changing where their child dialogs open.
-  const centerHere=panel.dataset.sheetPanel13==="spells"||
+  const centerHere=!!panel.querySelector("#cg-book-create11")||panel.dataset.sheetPanel13==="prepared"||panel.dataset.sheetPanel13==="spells"||
    (panel.dataset.sheetPanel13==="elf-magic"&&panel.querySelector("#elf-spell"));
   if(!anchor&&!centerHere)return;
   if(anchor)anchors.set(panel,anchor);
@@ -55434,6 +55571,18 @@ html:root body #dialog:has(#item-page-scroll){width:min(780px,calc(100vw - 16px)
 #dialog #sc10-list{max-height:min(330px,36dvh);overflow-y:auto;scrollbar-width:thin}
 #dialog #sc10-list:has(li:only-child){max-height:none}
 @media(max-width:360px){#dialog:has(#item-page-scroll) h2{font-size:1.3rem!important}}
+</style>
+<style id="cg-book-actions11">
+#character-glass .cg-gear-label .cg-volume-range11{display:inline-block;white-space:nowrap!important}
+#modal-root .cg-book-add11{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-start;margin-bottom:12px}
+#modal-root .cg-book-add11 .btn{color:var(--cg-accent,#e6c88c);min-height:36px;padding-inline:12px}
+html:root body #dialog:has(#cg-book-level11){inline-size:min(445px,calc(100vw - 16px))!important}
+#dialog #cg-book-create11>.form-field{display:grid;gap:4px;margin-block:10px;text-align:left}
+#dialog #cg-book-create11>.form-field :is(label,input,select,option){text-align:left!important;text-align-last:left!important;max-width:100%!important;inline-size:100%!important;min-width:0!important}
+#dialog #cg-book-create11>.form-field :is(input,select){padding:7px!important}
+#dialog #cg-book-preview11{display:block;overflow-wrap:anywhere;padding-block:10px;border-block:1px solid var(--cg-line,var(--line));color:var(--cg-accent,#e6c88c)}
+#dialog #cg-book-create11 .cg-book-destination11{font-size:.94em;margin:10px 0;color:var(--cg-muted,var(--muted))}
+#dialog #cg-book-create11 .dialog-actions{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap}
 </style>
 </body>
 </html>
