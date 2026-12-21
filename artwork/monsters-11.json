@@ -1,0 +1,62 @@
+{
+ "assets/monsters-beholders-d6639f7002a00ec3.avif": {
+  "bytes": 1842750,
+  "sha256": "d6639f7002a00ec3f6eefd02f4d667d928081102ce7e09cdca685a27d30879cb",
+  "master": "monsters-11/beholders.png"
+ },
+ "assets/monsters-cerebral-parasites-1d36ed8856187e74.avif": {
+  "bytes": 2123645,
+  "sha256": "1d36ed8856187e7400d1c688517a5a6057cc8b9e55c548c561de8d7b6994e29e",
+  "master": "monsters-11/cerebral-parasites.png"
+ },
+ "assets/monsters-floating-eyes-6297b294f9608a24.avif": {
+  "bytes": 1622907,
+  "sha256": "6297b294f9608a242b92179328df7f2a61c2b9ce2fe2e39ea41f0a5f47fcb92c",
+  "master": "monsters-11/floating-eyes.png"
+ },
+ "assets/monsters-intellect-devourers-5119ac90564af737.avif": {
+  "bytes": 1503465,
+  "sha256": "5119ac90564af73741d0dceaffdf159f73dfb452939b9f9f37d2fc98a4835673",
+  "master": "monsters-11/intellect-devourers.png"
+ },
+ "assets/monsters-mind-flayers-f6725c548fd0e069.avif": {
+  "bytes": 1782332,
+  "sha256": "f6725c548fd0e069f6c48087915c19a48c96087f89a69d9c547c1647f69e043c",
+  "master": "monsters-11/mind-flayers.png"
+ },
+ "assets/monsters-morkoths-39aef5d97a94db51.avif": {
+  "bytes": 2376106,
+  "sha256": "39aef5d97a94db51493e5b07844bd6eb87b1db615ef4cf6b026b7641fbf7488e",
+  "master": "monsters-11/morkoths.png"
+ },
+ "assets/monsters-thought-eaters-bd18d7206edb6efb.avif": {
+  "bytes": 1517019,
+  "sha256": "bd18d7206edb6efb42f08298af3994bee2b107b37f86da8e6e70265ce8d2f8d5",
+  "master": "monsters-11/thought-eaters.png"
+ },
+ "assets/monsters-cecrops-bd3cd04000cc6eec.avif": {
+  "bytes": 1917922,
+  "sha256": "bd3cd04000cc6eec6d1f93a95d1fb14abc4b606cc16ee3a9674589bc29b6a6a4",
+  "master": "monsters-11/cecrops.png"
+ },
+ "assets/monsters-ea-10f9d57ab7e3e6d4.avif": {
+  "bytes": 2301269,
+  "sha256": "10f9d57ab7e3e6d4634b29f2216d72fc3952a8aaf74d212d9c0df5d5768a93ce",
+  "master": "monsters-11/ea.png"
+ },
+ "assets/monsters-denebian-slime-devils-14f566b7c88cb5df.avif": {
+  "bytes": 1752826,
+  "sha256": "14f566b7c88cb5df512a9f432f22c97f51350949505a9af83455d6319bec041c",
+  "master": "monsters-11/denebian-slime-devils.png"
+ },
+ "assets/monsters-ixitxachitl-564ab57f93b62f8f.avif": {
+  "bytes": 1615317,
+  "sha256": "564ab57f93b62f8f24b609aa25ae0848b20027266ba1d5d492144cbffceeb8a4",
+  "master": "monsters-11/ixitxachitl.png"
+ },
+ "assets/monsters-mashers-0ac619bd468c9b2c.avif": {
+  "bytes": 2157620,
+  "sha256": "0ac619bd468c9b2cad4534df13372bc983c50277891b28f46629d5158c046011",
+  "master": "monsters-11/mashers.png"
+ }
+}

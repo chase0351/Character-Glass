@@ -1,0 +1,819 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Experience and spells · Character Glass</title>
+<style>
+:root{color-scheme:dark;--ink:#fff3d7;--muted:#bcafb0;--accent:#ebc789;--gold:#e6bf79;--line:#584842;--panel:#17141b;--inset:#0f0e14;--sans:Arial,Helvetica,sans-serif;--book:url('assets/spells-a0d49b6499e59114.avif');font:16px/1.42 Georgia,serif;color:var(--ink);background:#08080a}
+*{box-sizing:border-box}
+body,h1,h2,h3,h4,p{margin:0}
+[hidden]{display:none!important}
+h1,h2,h3,h4{font-weight:400;line-height:1.15;text-wrap:balance}
+h2{font-size:clamp(26px,4vw,32px);color:var(--accent)}
+h3{font-size:20px}
+button,input,textarea,select,a{color:inherit;font:inherit;min-width:0;max-width:100%;touch-action:manipulation}
+button,input,textarea,select{padding:.5em .75em;min-height:40px;background:var(--inset);border:1px solid var(--line);border-radius:0}
+input:not([type=checkbox],[type=radio]),textarea,select{width:100%}
+input:is([type=checkbox],[type=radio]){min-height:0;width:18px;height:18px;margin:0;accent-color:var(--gold)}
+textarea{resize:vertical}
+button,summary,a,select{cursor:pointer}
+button{line-height:1.25}
+a{color:var(--accent);text-underline-offset:4px}
+button:hover:not(:disabled){background:#352b28;border-color:var(--gold)}
+button.primary{background:linear-gradient(110deg,#f6d79a,#d7a659);border:1px solid #f1d698;color:#241400;font-weight:700}
+button.primary:hover:not(:disabled){background:#ffe7b3;color:#211000}
+button:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.bar,.review{position:fixed;left:0;right:0;z-index:5;background:#100e13;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px clamp(15px,3vw,62px)}
+.bar{top:0;border-bottom:1px solid #4c3e32}
+.bar h1{font-size:20px;display:flex;gap:10px;align-items:center}
+.bar h1 svg{width:39px;color:var(--gold)}
+.bar h1 small,.eyebrow{display:block;font:600 11px/1.4 var(--sans);color:var(--accent);letter-spacing:.15em;text-transform:uppercase}
+.bar h1 small{font-size:10px;margin-top:3px}
+.bar nav{display:flex;align-items:center;gap:5px}
+.bar nav select{margin-right:9px;width:175px;font-size:16px;color:var(--ink)}
+.bar a,.review a{display:grid;place-items:center;color:var(--muted);border:1px solid var(--line);width:43px;min-height:40px;text-decoration:none}
+.bar a:hover,.review a:hover{background:#292123;color:var(--accent)}
+.bar [aria-current]{color:#271809;background:var(--gold);border-color:#ffe6b0;font-weight:bold}
+.review{bottom:0;border-top:1px solid #4c3e32;justify-content:center;gap:10px}
+.review a{font-size:24px;border-color:transparent;color:var(--accent);flex:none}
+.review div{text-align:center;flex:1;max-width:740px}
+.review strong{font-size:19px;font-weight:normal;color:var(--accent)}
+.review p{font:14px/1.45 var(--sans);color:var(--muted);text-wrap:balance;margin-top:2px}
+.stage{position:fixed;inset:0;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 42%,#2018278a,#08070990 60%,#080709e8)}
+#window{position:relative;max-width:calc(100vw - 30px);max-height:calc(100dvh - var(--room,190px));overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#8a6b46 transparent;background:var(--panel);border:1px solid #a27f54;box-shadow:0 25px 100px #000,0 0 0 3px #0c0b0d}
+#closeMock{position:absolute;top:8px;right:8px;z-index:4;width:35px;min-height:35px;padding:0;border:1px solid #9e825577;background:#17131bd9;color:#f0d69d;font:23px/1 var(--sans)}
+#closeMock:hover{border-color:var(--gold)}
+#feedback{position:fixed;bottom:calc(var(--room,190px)/2 + 4px);left:50%;transform:translateX(-50%);z-index:7;background:#302825;color:var(--ink);border:1px solid var(--accent);max-width:92vw;width:max-content;font:14px/1.45 var(--sans);padding:12px 18px;text-align:center;box-shadow:0 6px 34px #000;pointer-events:none}
+.backplate{position:fixed;inset:90px 2% 0;pointer-events:none;filter:blur(2px);opacity:.32;max-width:1170px;margin:auto}
+.backplate>div{border-block:1px solid var(--line);padding:10px;font-size:22px}
+.backplate>div span,.backplate h3 span{float:right;font-size:16px}
+.backplate article{display:grid;gap:15px;grid-template-columns:1fr 1fr;margin-block:16px}
+.backplate section{border:1px solid var(--line);padding:15px}
+.backplate h3{border-bottom:1px solid var(--gold);color:var(--gold);padding-block:6px 14px;margin-bottom:14px}
+.backplate p{display:flex;align-items:center;gap:16px;border-bottom:1px solid #443d38;padding-block:10px}
+.backplate i{background:var(--book) center/cover;border:1px solid var(--accent);width:45px;height:45px}
+@media(max-width:730px){
+ .bar{padding:8px 10px;gap:8px}
+ .bar h1{display:none}
+ .bar nav{width:100%;gap:4px}
+ .bar nav select{flex:1;margin-right:4px;padding-inline:6px}
+ .bar a{width:37px}
+ .review{padding:8px;gap:2px}
+ .review p{font-size:12px}
+ .review strong{font-size:17px}
+ .review a{width:36px}
+ #window{max-width:calc(100vw - 18px)}
+}
+@media(max-width:385px){
+ .bar nav select{font-size:14px}
+ .bar a{width:31px;font-size:15px}
+ .bar{padding-inline:6px}
+}
+@media(max-height:550px){
+ .bar,.review{padding-block:4px}
+ .review p,.bar h1 small{display:none}
+ .review a{min-height:32px}
+}
+
+.xpbox {font-variant-numeric:tabular-nums;--xp-pad:clamp(16px,3vw,28px);--xp-shade:#101016}
+.xpbox h2 {margin-right:30px}
+.xpbox h3 {color:var(--accent);font-size:22px}
+.xpbox p {color:var(--muted);text-wrap:balance}
+.xpbox header,.xpbox section,.xpbox article {padding:var(--xp-pad)}
+.xpbox header {border-bottom:1px solid var(--line);background:linear-gradient(120deg,#2a2226,#19151b)}
+.xpbox section {display:grid;align-content:center;gap:14px}
+.xpbox .eyebrow+h2 {margin-top:5px}
+.xpfield {display:grid;gap:5px;font-size:15px;color:#d3c2b9}
+.xpfield input,.xpfield select {font-size:17px;color:var(--ink);background:#0e0c12}
+.xpfield input {appearance:textfield;font-size:22px;padding:7px 10px}
+.xpfield input::-webkit-inner-spin-button,.xpfield input::-webkit-outer-spin-button {-webkit-appearance:none}
+.xptotals {display:flex;gap:6px;align-items:start;justify-content:space-between}
+.xptotals div {display:grid;gap:4px}
+.xptotals span {font:13px/1.3 var(--sans);color:var(--muted)}
+.xptotals strong {font-size:clamp(18px,3vw,23px);font-weight:400}
+.xptotals>*:last-child strong {color:var(--accent)}
+.xprange,.xpduo {display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.xpduo {grid-template-columns:repeat(2,1fr)}
+.xprange button {padding:5px 2px;color:#f1ce96;background:#281f20;border-color:#4e403c;font-size:15px}
+.xptools {display:flex;flex-wrap:wrap;justify-content:space-around;gap:1px 8px;border-top:1px solid var(--line);padding-top:9px}
+.xptools button,.xpback {font-size:15px;border-color:transparent;background:transparent;color:var(--gold);padding:4px}
+.xpback {justify-self:start}
+.xpreview {color:var(--muted);font:14px/1.4 var(--sans);text-wrap:balance}
+.xplevel {padding:15px;text-align:center;background:var(--xp-shade);color:var(--gold);font-size:32px}
+.xphistory ol {margin:10px 0 0;padding:0;max-height:235px;overflow:auto}
+.xphistory li {display:flex;gap:15px;padding-block:12px;justify-content:space-between;align-items:center;border-top:1px solid var(--line)}
+.xphistory strong {font-weight:400}
+.xpcredit {color:#9bdebb}
+.xpdebit {color:#ffb6ab}
+.xp86 header {background:radial-gradient(circle at 25% 49%,#68522e5e,transparent 45%),#19151c;text-align:center}
+.xp86 h2 {margin-inline:24px}
+.xpbadge {display:flex;align-items:center;justify-content:center;gap:22px;margin-block:19px 26px;text-align:left}
+.xpbadge p {margin-top:5px}
+.xpring {flex:none;display:grid;place-items:center;width:106px;aspect-ratio:1;border-radius:50%;background:conic-gradient(#e0b874,#ffdf9b var(--fill),#51453d var(--fill));outline:1px solid #8d6a42;outline-offset:4px}
+.xpring div {display:grid;place-content:center;gap:3px;text-align:center;width:91%;height:91%;border-radius:50%;border:3px double #a88d65;background:radial-gradient(circle at 50% 100%,#392d2a,#141219 90%)}
+.xpring strong {font-size:38px;line-height:1;font-weight:400}
+.xp86 .xpreview {text-align:center}
+.xpcolumns {display:grid;grid-template-columns:1.18fr 1fr}
+.xpcolumns article {background:var(--xp-shade);border-right:1px solid var(--line)}
+.xpcolumns .xptotals {padding-bottom:22px;margin-bottom:22px;border-bottom:1px solid var(--line)}
+.xpcolumns .xphistory h3 {font-size:19px}
+.xpcolumns section {align-content:start}
+.xpcolumns .xptools {display:grid;grid-template-columns:1fr 1fr}
+.xp88 header {padding-bottom:18px}
+.xptrack {--diam:17px;position:relative;display:grid;grid-template-columns:repeat(4,1fr);padding:0;margin:26px 0 0;list-style:none}
+.xptrack::before {content:"";position:absolute;top:calc(50% - 1px);height:2px;left:12.5%;right:12.5%;background:linear-gradient(to right,var(--gold) var(--step),#5b4a41 var(--step))}
+.xptrack li {display:grid;gap:9px;justify-items:center;font-size:16px;color:var(--muted)}
+.xptrack i {width:var(--diam);height:var(--diam);transform:rotate(45deg);border:1px solid #826548;background:#211b1b}
+.xptrack .xpnow {color:var(--gold)}
+.xptrack .xpnow i,.xptrack .xppast i {background:var(--gold)}
+.xptrack .xpnow i {border:3px solid #221c1c;outline:1px solid var(--gold);box-shadow:0 0 15px #e6b36770}
+.xp88 section {gap:18px}
+.xp88 article {padding:16px 22px;background:var(--xp-shade)}
+.xpentry {display:grid;grid-template-columns:1fr 1.2fr;gap:10px;align-items:end}
+.xpentry button {min-height:44px}
+.xp89 header {display:grid;gap:5px;padding-bottom:18px}
+.xp89 .xptotals {margin-top:15px}
+.xpcalc {display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.xpcalc>div {display:flex;flex-direction:column;gap:12px;justify-content:start}
+.xpcalc .xpreview {flex:1;padding:12px;background:#241e21;border-left:2px solid #8c6e4e;display:flex;align-items:center;color:var(--accent)}
+.xpcalc input {text-align:right}
+.xpkeys {display:grid;grid-template-columns:repeat(3,1fr);gap:4px}
+.xpkeys button {font-size:19px;padding:5px;min-height:45px}
+.xpkeys button:nth-child(10),.xpkeys button:last-child {font:14px var(--sans);color:var(--gold);background:#281f20}
+.xpchapters {display:grid;grid-template-columns:1fr 1fr}
+.xpchapters header {position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;gap:20px;justify-content:space-between;min-height:440px;background:#100f15;border-right:1px solid var(--line);border-bottom:0}
+.xpchapters header::before {content:"";position:absolute;inset:0 0 auto;aspect-ratio:1;z-index:-1;background:linear-gradient(to bottom,#100f15ca 4%,#26170f22 29%,#100f15cc 57%,#100f15 86%),url('assets/spells-a0d49b6499e59114.avif') 60% 0/600% 600%}
+.xpchapters h2 {text-shadow:0 1px 8px #080709}
+.xpchapters header>div:nth-child(2) {margin-top:auto}
+.xpchapters header p {color:var(--ink);font-size:20px;padding-top:6px}
+.xpchapters .xptotals {display:grid;grid-template-columns:1fr;gap:0}
+.xpchapters .xptotals div {display:flex;gap:8px;align-items:center;justify-content:space-between;border-top:1px solid var(--line);padding-block:7px}
+.xplinks {display:grid}
+.xplinks button {display:flex;align-items:center;justify-content:space-between;gap:8px;text-align:left;padding:12px 6px;background:transparent;border-width:1px 0 0}
+.xplinks button::after {content:"›";color:var(--accent);font-size:18px}
+.xplinks button:last-child {border-bottom-width:1px}
+@media(max-width:690px){
+ .xpcolumns,.xpchapters,.xpentry {grid-template-columns:1fr}
+ .xpcolumns section {grid-row:1}
+ .xpcolumns article {border-width:1px 0 0;border-style:solid;border-color:var(--line)}
+ .xpcolumns .xptotals {padding:0;margin-bottom:12px;border:0}
+ .xpchapters header {min-height:auto;gap:12px;border-width:0 0 1px;background:#100f15}
+ .xpchapters header::before{opacity:.5;top:-52%}
+ .xpchapters .xptotals {display:flex;flex-direction:row;gap:5px}
+ .xpchapters .xptotals div {display:grid;gap:4px;border:0;padding:0}
+ .xpchapters section {gap:8px}
+ .xplinks button {padding-block:9px}
+ .xp88 article {padding:13px}
+ .xptrack li {font-size:14px}
+ .xpbox section {gap:10px}
+}
+@media(max-width:460px){
+ .xpcalc {gap:10px;grid-template-columns:1fr 1fr}
+ .xpcalc .xpfield input,.xpcalc .xpfield select {padding-inline:5px;font-size:16px}
+ .xpcalc .xpreview {padding:7px}
+ .xpcalc button {padding:4px}
+ .xpkeys button {min-height:40px}
+ .xpkeys button:nth-child(10) {padding:0;font-size:12px}
+ .xpbox .xptotals span {font-size:12px}
+ .xpbox .xptotals strong {font-size:17px}
+ .xpbox h3 {font-size:20px}
+ .xpring {width:83px}
+ .xpring strong {font-size:31px}
+ .xpbadge {gap:17px}
+ .xp86 .xpbadge {margin-block:15px 20px}
+ .xpbox .xpduo button {padding-inline:5px}
+}
+@media(max-width:365px){
+ .xp89 section {padding-inline:11px}
+ .xpbox .xptotals span {font-size:11px}
+ .xpbox .xptotals strong {font-size:16px}
+ .xptrack li,.xprange button {font-size:13px}
+ .xpbox .xptools {gap:0 2px}
+ .xpbox .xptools button {font-size:14px}
+}
+
+.folio14{--pad:clamp(14px,3vw,25px);padding:var(--pad);min-width:0;overflow-wrap:anywhere;accent-color:var(--gold)}
+.folio14 h2{padding-right:38px}
+.folio14 small,.fCount{color:var(--muted);font:14px/1.45 var(--sans)}
+.folio14 label{display:grid;gap:5px}
+.folio14 button{padding:9px 12px}
+.folio14 .fPick,.folio14 button[aria-pressed=true]{background:#3b2926;border-color:var(--gold);color:var(--accent);box-shadow:inset 0 -2px var(--gold)}
+.folioIcon{width:28px;height:28px;color:var(--accent);flex:none}
+.fTools,.fButtons,.fKey,.fLinks,.fMove,.fTotals,.fInline{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+.fTools{margin-top:20px}
+.fTools button{font-size:15px;flex:1 1 auto;display:grid;align-content:center;justify-items:center;gap:6px}
+.fButtons{justify-content:end;margin-top:20px;padding-top:16px;border-top:1px solid var(--line)}
+.fDetail{display:grid;gap:16px;max-width:460px;margin:auto;padding-block:8px}
+.fDetail h2{border-bottom:1px solid var(--line);padding-bottom:16px}
+.fDetail h3{color:var(--gold)}
+.fDetail p{color:#d0c7bf}
+.fCatalogue p{padding-block:12px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
+.fTile img{border-radius:4px}
+.fTile{display:grid;gap:6px;place-content:center;justify-items:center;align-items:center;color:#c4b9b5}
+.fTile span:first-child{font-size:20px;color:var(--accent)}
+.fTile.fFilled{color:var(--ink);border-color:var(--gold);background:#332032}
+.fTile.fFilled:hover{background:#422941}
+.fSky{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:center}
+.s91{background:radial-gradient(circle at 25% 45%,#332442,transparent 60%)}
+.fDial{width:min(100%,320px);margin:auto;aspect-ratio:1;position:relative;display:grid;place-items:center}
+.fDial>svg,.fDial>button{position:absolute}
+.fDial>svg{width:100%;color:#cfae72}
+.fDial>div{position:relative;text-align:center;font-size:15px;color:#dac7ca}
+.fDial strong{display:block;color:var(--gold);font:29px/1.2 Georgia}
+.fDial .fTile{width:18%;aspect-ratio:1;border-radius:50%;padding:0;transform:translate(-50%,-50%);box-shadow:0 0 0 3px #0f0b15,0 0 0 4px currentColor}
+.fDial .fFilled{box-shadow:0 0 0 3px #0f0b15,0 0 0 4px var(--gold),0 0 18px #f6bf85}
+.fDial .fTile::after{content:'I';position:absolute;bottom:-8px;left:50%;transform:translateX(-50%);background:var(--gold);color:var(--inset);width:20px;font-size:13px}
+.fDial .point0{left:50%;top:10%}
+.fDial .point1{left:84.6%;top:30%}
+.fDial .point2{left:84.6%;top:70%}
+.fDial .point3{left:50%;top:90%}
+.fDial .point4{left:15.4%;top:70%}
+.fDial .point5{left:15.4%;top:30%}
+.fDial .point4::after,.fDial .point5::after{content:'II';background:#c5a7e6}
+.fStats p{padding:9px 0;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:8px}
+.fStats p::before{content:'';height:7px;width:7px;transform:rotate(45deg);background:var(--gold)}
+.fStats p+p::before{background:#c5a7e6}
+.fSky h3{margin-top:15px}
+.fSky .fTools{display:grid;grid-template-columns:1fr 1fr}
+.fSky .fTools button:last-child{grid-column:1/-1}
+.fChart{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin-block:20px 12px}
+.fChart section,.fVoid{display:grid;align-content:center;gap:4px}
+.fChart .fTile{min-height:96px;padding:6px}
+.fVoid{grid-column:span 2;background:repeating-linear-gradient(125deg,transparent 0 6px,#302a32 6px 7px);text-align:center;font:14px var(--sans);color:var(--muted)}
+.fKey{justify-content:space-between;padding-bottom:14px;border-bottom:1px solid var(--line);color:var(--muted);font:14px var(--sans)}
+.s92 .fTools button{min-height:83px}
+.fNotebook{margin:calc(-1 * var(--pad)) calc(-1 * var(--pad)) 0;padding:var(--pad);background:linear-gradient(90deg,#100c13f5 5%,#100c13b3 50%,#160b0866),var(--book) center 61%/cover;border-bottom:1px solid var(--line)}
+.fNotebook h2{margin:8px 0}
+.fJournal section{display:flex;align-items:center;gap:7px;border-bottom:1px solid var(--line);padding-block:10px}
+.fJournal h3{flex:1}
+.fJournal .fTile{padding:0;width:42px;height:42px}
+.fJournal p{margin:8px 0 17px;color:var(--accent)}
+.fJournal textarea{background:repeating-linear-gradient(transparent 0 26px,#52434b 26px 27px),var(--inset);line-height:27px;padding:0 8px}
+.s93 .fTools{margin:12px 0;display:grid;grid-template-columns:repeat(4,1fr)}
+.s93 .fTools button{padding-inline:4px;min-height:84px}
+.fCount{margin-block:8px 16px}
+.fCommands{max-height:min(350px,44dvh);overflow:auto;scrollbar-width:thin;scrollbar-color:var(--line) transparent;margin-top:8px}
+.fCommands button{width:100%;display:flex;align-items:center;justify-content:space-between;gap:5px;min-height:52px;border:0;border-bottom:1px solid #41373f;background:transparent;text-align:left}
+.fCommands button:first-child{color:var(--accent)}
+.fCommands button:nth-child(-n+5){color:#dfc8a2}
+.fCommands button small{display:flex;text-align:right}
+.fLevel,.fCounter{display:flex;align-items:center;gap:8px}
+.fLevel{justify-content:space-between;background:#29212b;padding:12px;margin:16px 0 7px;color:var(--accent)}
+.fLevel>div{display:flex;gap:7px}
+.fLevel i{width:12px;height:12px;border:1px solid var(--gold);transform:rotate(45deg)}
+.fLevel i.on{background:var(--gold);box-shadow:0 0 10px #f0cc85aa}
+.fCounter{padding:6px;border-bottom:1px solid var(--line)}
+.fCounter span{flex:1}
+.fCounter strong{text-align:center;min-width:30px;color:var(--accent);font-size:20px}
+.fCounter button{width:42px}
+@media(max-width:650px){
+ .fSky{grid-template-columns:1fr;margin-top:10px}
+ .fSky .fTools button{padding-inline:3px}
+ .fChart{grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}
+ .fChart section{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;padding-block:8px}
+ .fChart .fTile{font-size:14px;padding:4px}
+ .fLevel{padding:10px 5px}
+ .fLevel i{width:9px;height:9px}
+ .s93 .fTools{grid-template-columns:repeat(2,1fr)}
+ .fJournal h3{font-size:17px}
+ .fJournal section{gap:4px}
+ .fKey,.fLevel small{font-size:13px}
+ .s92 .fTools{display:grid;grid-template-columns:1fr 1fr}
+ .s92 .fTools button:last-child{grid-column:1/-1}
+ .fTools button{font-size:14px}
+}
+@media(max-width:460px){
+ .fChart{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .fChart .fTile{min-height:76px}
+ .fChart .fVoid{display:none}
+}
+.fLinks{margin-top:16px}
+.fLinks button{flex:1;padding-inline:5px}
+.fTotals{justify-content:space-between;border-block:1px solid var(--line);padding:12px 0;color:var(--accent);margin-top:16px}
+.fCarousel{display:grid;grid-template-columns:44px 1fr 44px;margin-block:20px 16px;align-items:center}
+.fCarousel button{font-size:21px;padding:5px;color:var(--accent)}
+.fCover{display:grid;gap:10px;align-content:center;justify-items:center;text-align:center;margin:auto;min-height:224px;width:min(186px,91%);background:linear-gradient(90deg,#250e15 3%,#754433 5%,transparent 7%),radial-gradient(#763942,#331620);border:4px double #966a42;box-shadow:3px 3px #c7aa79,5px 6px #55232d,0 9px 18px #0006;outline:1px solid #c79c5e;outline-offset:-15px;padding:20px}
+.fCover small{color:#f0cc8b;letter-spacing:.14em;text-transform:uppercase;font-size:12px}
+.fCover h3{font-size:22px;text-wrap:balance}
+.fCover .folioIcon{width:64px;height:64px}
+.fCover span{font-size:14px;color:#f3d7ad}
+.fInk{background:linear-gradient(90deg,#081823 3%,#6f543f 5%,transparent 7%),radial-gradient(#255263,#0b2233)}
+.fPosition{text-align:center;color:var(--accent)}
+.fMove{align-items:end;margin-top:13px}
+.fMove label{flex:1}
+.b96{background:radial-gradient(ellipse at 50% 25%,#453431,transparent 60%)}
+.b96 summary{cursor:pointer;margin-top:16px;color:var(--muted)}
+.fScales{display:grid;grid-template-columns:1.1fr 1fr .96fr;gap:18px;margin-block:24px;align-items:center}
+.fScales section{display:grid;gap:6px}
+.fScales label{grid-template-columns:18px auto;gap:10px;align-items:center;border-block-end:1px solid var(--line);min-height:82px;cursor:pointer}
+.fScales label small{display:block;margin-top:6px;font-size:13px}
+.fScales button{display:flex;align-items:center;gap:10px}
+.fScales .fBalance{text-align:center;justify-items:center;align-content:center;border-radius:50%;aspect-ratio:1;gap:7px;background:radial-gradient(circle,#352936,#120d15);box-shadow:inset 0 0 0 3px #171419,inset 0 0 0 4px #ab8053;border:1px solid var(--gold);max-width:235px}
+.fBalance .folioIcon{width:52px;height:52px}
+.fBalance h3{font-size:28px;color:var(--accent)}
+.fBalance small{font-size:13px}
+.fApply{display:flex;gap:9px;justify-content:end;flex-wrap:wrap;align-items:center}
+.fReceipt{padding:18px;border:1px solid #9c7743;outline:1px dashed #9c7743;outline-offset:-6px;background:#211b1c}
+.fReceipt>p{color:var(--muted);padding:8px 0 14px;border-bottom:1px dashed #806c5a;margin-bottom:4px}
+.fReceipt>section{display:grid;grid-template-columns:1.1fr 24px 1fr;align-items:center;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+.fReceipt>section>span{color:var(--accent);font-size:20px}
+.fReceipt .fInline,.fSet{justify-content:space-between;align-items:center;gap:9px;margin-top:14px}
+.fReceipt .fInline strong{color:var(--accent);font-size:21px;font-weight:400}
+.fSet{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px dashed #806c5a;padding-bottom:14px}
+.fArchive{margin:calc(-1 * var(--pad)) calc(-1 * var(--pad)) 15px;padding:var(--pad);min-height:160px;display:grid;align-content:space-between;gap:18px;background:linear-gradient(90deg,#0e0c11cb,#0f0b1280 50%,#120e1794),url('assets/themes-aab799bd315acb31.webp') 50% 43%/cover}
+.fArchive input{border-color:#997849}
+.fResults{max-height:315px;overflow:auto}
+.fResults section{padding:10px 0 16px}
+.fResults h3{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+.fResults h3 small{margin-left:auto}
+.fResults section>div{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
+.fResults button{display:grid;justify-items:center;gap:4px;padding:8px 4px;font-size:15px}
+.fMatrix{margin-top:20px;display:grid;grid-template-columns:1.4fr repeat(4,minmax(0,1fr));align-items:stretch;gap:5px}
+.fMatrix>span{display:grid;align-content:center;gap:6px;padding:10px 4px}
+.fMatrix>span:nth-child(n+2):nth-child(-n+5){text-align:center;justify-items:center;font-size:15px}
+.fMatrix button{font-size:23px;color:var(--muted)}
+.fMatrix>button[aria-pressed=true]{background:#4d3027;color:#ffdf92}
+.fMatrix button:hover{color:#ffdf92}
+.b100 .fLinks{justify-content:start}
+.b100 .fLinks button{flex:0 1 auto;padding-inline:12px}
+.folio14>small{display:block;margin-top:10px}
+@media(max-width:680px){
+ .fScales{grid-template-columns:1fr 1fr}
+ .fScales section:first-child{grid-column:1/-1}
+ .fScales .fBalance{min-height:170px;aspect-ratio:auto;border-radius:0;padding:8px}
+ .fScales section button{padding-inline:6px;font-size:14px;flex-direction:column;gap:4px}
+ .fScales label{min-height:58px}
+ .fScales label small{margin-top:0}
+ .fApply button{width:100%}
+ .fMatrix{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .fMatrix>span:nth-child(5n + 1){grid-column:1/-1;display:flex;align-items:center;justify-content:space-between}
+ .fMatrix>span:first-child{display:none}
+ .fMatrix>span:nth-child(n+2):nth-child(-n+5){font-size:13px;padding-inline:0}
+ .fTotals{font-size:14px;justify-content:center;gap:4px 12px}
+ .fTotals span:first-child{width:100%;text-align:center}
+ .fLinks button,.b100 .fLinks button{font-size:15px;padding-inline:5px;flex:1}
+}
+@media(max-width:460px){
+ .fReceipt{padding:14px}
+ .fReceipt>section,.fSet{grid-template-columns:1fr;gap:5px}
+ .fReceipt>section>span{display:none}
+ .fResults section>div{grid-template-columns:1fr 1fr}
+ .fResults button{display:flex;align-items:center;justify-content:start;gap:6px}
+ .fResults button .folioIcon{width:23px}
+ .fResults h3 small{width:100%}
+ .fMove label{flex-basis:100%}
+ .fMove button{width:100%}
+ .fMatrix>span:nth-child(n+2):nth-child(-n+5){font-size:12px;line-height:1.2}
+ .fCarousel{grid-template-columns:38px 1fr 38px}
+ .fCover h3{font-size:19px}
+ .fCover{padding:15px}
+}
+
+</style>
+</head>
+<body>
+<header class="bar">
+<h1><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M3 12Q13 11 20 16Q27 11 37 12V32Q28 30 20 35Q12 30 3 32ZM20 16V35M6 16L16 19M6 20L16 23M6 24L16 27M24 19L34 16M24 23L34 20M24 27L34 24"/><path d="M20 1L22 6L27 7L22 9L20 14L18 9L13 7L18 6Z" fill="currentColor"/></svg><span>Character Glass<small>Window previews</small></span></h1>
+<nav aria-label="Preview selection"><select id="family" aria-label="Window"><option value="86">Experience</option><option value="91">Spells</option><option value="96">Spellbooks</option></select><span id="numbers" style="display:contents"></span></nav>
+</header>
+<div class="backplate" aria-hidden="true"><div>Gabriel Garin <span>Spells &emsp; Vault / Accounts &emsp; Sheet tools</span></div><div>Character &emsp; Skills &emsp; Powers</div><article>
+<section><h3>Spells Known <span>Spellbooks &nbsp; Settings</span></h3><p><i></i> Magic-User &emsp; 2 known</p><p>0 &emsp; 1 &emsp; 2 &emsp; 3 &emsp; 4 &emsp; 5 &emsp; 6 &emsp; 7 &emsp; 8 &emsp; 9</p><p><i></i>Read Languages</p><p><i></i>Read Magic</p></section>
+<section><h3>Spells Memorized <span>Cast &nbsp; Rest</span></h3><p>6 slots &emsp; 1 memorized &emsp; 1 ready</p><p>Level 1</p><p><i></i></p></section></article><section><h3>Magic Powers <span>+ Add Power &nbsp; Manage</span></h3>No powers recorded.</section></div>
+<main class="stage"><section id="window" role="dialog" aria-label="Window preview"></section><button id="reopen" hidden>Reopen preview</button></main>
+<footer class="review"><a id="prev" href="#100" aria-label="Previous layout">←</a><div aria-live="polite"><strong id="caption"></strong><p id="hint"></p></div><a id="next" href="#87" aria-label="Next layout">→</a></footer>
+<div id="feedback" role="status" hidden></div>
+<script>
+
+// Interactive examples are isolated from the character sheet.
+function xpView(n) {
+ const [name,width,hint]=[
+  ['Level seal',422,'See how close you are to the next level, then apply a quick award.'],
+  ['Session ledger',806,'Review the last few awards beside the entry you are making.'],
+  ['Milestone path',732,'Compare level thresholds and see where an award will put you.'],
+  ['Award calculator',532,'Enter a total, split it between party members and check your share.'],
+  ['Chapter menu',704,'Choose a task first. The book cover keeps your totals in view.']
+ ][n-86];
+ const thresholds=[0,2500,5000,10000,20000,35000,50000,75000,100000,200000,300000];
+ const number=x=>x.toLocaleString('en-US');
+ const actions={add:'Add XP',subtract:'Subtract XP',spend:'Spend reserve XP',split:'Party split',gain:'Level gain',drain:'Level drain',history:'History'};
+ const books={add:'Record an award',subtract:'Subtract XP',spend:'Use reserve XP',split:'Split a party award',gain:'Gain a level',drain:'Drain a level',history:'Review history'};
+ const state={level:4,current:14200,reserve:200};
+ const log=[['Party share',1200],['Treasure secured',2000],['Session award',1000],['Reached level 4',10000]];
+ let task='',value='',count='4',purpose='Crafting';
+ const content=()=> {
+  const {level,current,reserve}=state, floor=thresholds[level-1],target=thresholds[level];
+  const ratio=target?Math.max(0,(current-floor)/(target-floor)):1;
+  const gap=target?Math.max(0,target-current):0;
+  const toNext=target?number(gap)+' XP to level '+(level+1):'Last preview level';
+  const title='<h2>Experience</h2>', sub='<span class="eyebrow">Magic-User · Level '+level+'</span>';
+  const totals='<div class="xptotals">'+[['Current XP',current],['To next level',target?gap:'—'],['Reserve XP',reserve]].map(([label,v])=>'<div><span>'+label+'</span><strong>'+number(v)+'</strong></div>').join('')+'</div>';
+  const button=(key,label,cl='')=>'<button type="button" data-xptask="'+key+'" class="'+cl+'"'+(key===task?' aria-pressed="true"':'')+((key==='gain'&&!target||key==='drain'&&level===1||key==='spend'&&!reserve||key==='subtract'&&!current)?' disabled':'')+'>'+(label||actions[key])+'</button>';
+  const buttons=(keys,names=actions)=>keys.split(' ').map(k=>button(k,names[k])).join('');
+  const taskbar='<nav class="xptools" aria-label="More options">'+buttons('gain drain spend split history')+'</nav>';
+  const amount='<label class="xpfield">'+(task==='split'?'Party award':'XP amount')+'<input inputmode="numeric" type="number" min="1" max="1000000" step="1" data-xpvalue placeholder="0" required value="'+value+'"></label>';
+  const quick='<div class="xprange">'+[100,250,500,1000].map(z=>'<button data-xpquick="'+z+'" type="button">+'+number(z)+'</button>').join('')+'</div>';
+  const history='<div class="xphistory"><h3>Session history</h3><ol>'+log.map(([what,v])=>'<li><span>'+what+'</span><strong class="'+(v<0?'xpdebit':'xpcredit')+'">'+(v<0?'−':'+')+number(Math.abs(v))+'</strong></li>').join('')+'</ol></div>';
+  const preview='<div class="xpreview" aria-live="polite"></div>';
+  const divider='<label class="xpfield">Party members<input type="number" min="1" max="99" step="1" inputmode="numeric" data-xpcount value="'+count+'" required></label>';
+  const reason='<label class="xpfield">Reserve activity<select data-xpuse>'+['Crafting','Teaching','Learning'].map(s=>'<option'+(s===purpose?' selected':'')+'>'+s+'</option>').join('')+'</select></label>';
+  const back=button('','← Back','xpback');
+  const apply=(key,label,cl='primary')=>'<button type="submit" data-xpdo="'+key+'" class="'+cl+'">'+(label||actions[key])+'</button>';
+  const standard='<div class="xpduo">'+apply('add')+apply('subtract',null,'')+'</div>';
+  const adjust=amount+quick+preview+standard;
+  const extra=()=>{
+   if(task==='history')return back+history;
+   if(task==='gain'||task==='drain'){
+    const to=task==='gain'?level+1:level-1;
+    return back+'<h3>'+actions[task]+'</h3><div class="xplevel">'+level+' → '+to+'</div><p>Current XP will change to '+number(Math.min(task==='gain'?Infinity:current,thresholds[to-1]))+'. Reserve XP stays at '+number(reserve)+'.</p>'+apply(task,'Confirm '+actions[task].toLowerCase());
+   }
+   return back+'<h3>'+books[task]+'</h3>'+(task==='spend'?reason:'')+amount+(task==='split'?divider:quick)+preview+apply(task,task==='split'?'Add my share':null);
+  };
+  let body;
+  if(n===86){
+   const dial='<div class="xpring" style="--fill:'+ratio*360+'deg"><div><span class="eyebrow">Level</span><strong>'+level+'</strong></div></div>';
+   body='<header>'+title+'<div class="xpbadge">'+dial+'<div><h3>Magic-User</h3><p>'+toNext+'</p></div></div>'+totals+'</header><section>'+(task?extra():adjust+taskbar)+'</section>';
+  }else if(n===87){
+   body='<header>'+sub+title+'</header><div class="xpcolumns"><article>'+totals+history+'</article><section>'+(task?extra():'<h3>New entry</h3>'+adjust+'<nav class="xptools">'+buttons('split spend gain drain')+'</nav>')+'</section></div>';
+  }else if(n===88){
+   const start=Math.min(8,Math.max(1,level-1));
+   const positions=[start,start+1,start+2,start+3];
+   const track='<ol class="xptrack" style="--step:'+(Math.min(100,100*(level-start+ratio)/3)).toFixed(2)+'%">'+positions.map(i=>'<li class="'+(i===level?'xpnow':i<level?'xppast':'')+'"><span>Level '+i+'</span><i></i>'+number(thresholds[i-1])+'</li>').join('')+'</ol>';
+   body='<header>'+sub+title+track+'</header><section><article>'+totals+'</article>'+(task?extra():'<div class="xpentry">'+amount+standard+'</div>'+preview+taskbar)+'</section>';
+  }else if(n===89){
+   const keys='<div class="xpkeys">'+['1','2','3','4','5','6','7','8','9','Clear','0','⌫'].map(k=>'<button type="button" data-digit="'+k+'"'+(k==='⌫'?' aria-label="Backspace"':'')+'>'+k+'</button>').join('')+'</div>';
+   const choice='<label class="xpfield">Transaction<select data-xpselect>'+[['','Party split'],['add','Add XP'],['subtract','Subtract XP'],['spend','Spend reserve XP']].map(([key,name])=>'<option value="'+key+'"'+(task===key?' selected':'')+'>'+name+'</option>').join('')+'</select></label>';
+   const special=['history','gain','drain'].includes(task);
+   body='<header>'+sub+title+totals+'</header><section>'+(special?extra():'<div class="xpcalc"><div>'+(!task?amount.replace('XP amount','Party award'):amount)+keys+'</div><div>'+choice+(!task?divider:task==='spend'?reason:'')+preview+apply(task||'split',task?null:'Add my share')+'</div></div><nav class="xptools">'+buttons('gain drain history')+'</nav>')+'</section>';
+  }else{
+   body='<div class="xpchapters"><header>'+title+'<div>'+sub+'<p>'+toNext+'</p></div>'+totals+'</header><section>'+(task?extra():'<h3>Experience journal</h3><nav class="xplinks">'+buttons('add split subtract spend gain drain history',books)+'</nav>')+'</section></div>';
+  }
+  return body;
+ };
+ function init(scene){
+  const root=scene.querySelector('form');
+  const q=sel=>root.querySelector(sel);
+  function refresh(){root.innerHTML=content();explain()}
+  function change(key){
+   const total=+value,members=+count;
+   if(!Number.isInteger(total)||total<1||total>1000000)return {error:'Enter 1 to 1,000,000 XP.'};
+   if(key==='split'&&(!Number.isInteger(members)||members<1||members>99))return {error:'Use 1 to 99 party members.'};
+   const xp=key==='split'?Math.floor(total/members):total;
+   if(!xp)return {error:'Less than 1 XP per person.'};
+   const {current,level,reserve}=state;
+   if(key==='spend')return total>reserve?{error:'Insufficient reserve XP.'}:{value:-xp,summary:number(reserve-xp)+' XP left in reserve'};
+   if(key==='subtract')return total>current?{error:'Insufficient current XP.'}:{value:-xp,summary:number(current-xp)+' current XP after subtraction'};
+   const target=thresholds[level];
+   const kept=target?Math.min(xp,target-current):xp;
+   const remainder=key==='split'?total%members:0;
+   const gain=!!target&&kept+current===target;
+   const summary=(!task&&key==='add'?'If added · ':'')+(key==='split'?number(xp)+' XP each'+(remainder?' · '+remainder+' left over':'')+' · ':'')+(gain?'Level '+(level+1):number(current+kept)+' current XP')+(xp>kept?' · '+number(xp-kept)+' to reserve':'');
+   return {value:xp,kept,gain,summary};
+  }
+  function explain(){
+   if(!q('.xpreview'))return;
+   const key=task||(n===89?'split':'add'),info=change(key);
+   q('.xpreview').textContent=value?(info.error||info.summary):key==='split'?'Each member gets an equal share.':key==='spend'?'Available to spend · '+number(state.reserve)+' XP':'Excess XP goes into reserve.';
+   q('.xpreview').classList.toggle('xpdebit',!!(value&&info.error));
+   const other=q('[data-xpdo="subtract"]');
+   if(other&&!task)other.disabled=!state.current;
+  }
+  root.oninput=e=>{
+   if(e.target.matches('[data-xpvalue]'))value=e.target.value;
+   if(e.target.matches('[data-xpcount]'))count=e.target.value;
+   explain();
+  };
+  root.onchange=e=>{
+   if(e.target.matches('[data-xpselect]')){task=e.target.value;refresh();q('[data-xpselect]').focus()}
+   if(e.target.matches('[data-xpuse]'))purpose=e.target.value;
+  };
+  root.onclick=e=>{
+   const b=e.target.closest('button');
+   if(!b)return;
+   if(b.hasAttribute('data-xptask')){
+    task=b.dataset.xptask;refresh();
+    (q('[data-xpvalue]')||q('button'))?.focus({preventScroll:true});
+   }else if(b.hasAttribute('data-xpquick')||b.hasAttribute('data-digit')){
+    const d=b.dataset.digit;
+    value=d===undefined?String(Math.min(1000000,+value+Number(b.dataset.xpquick))):d==='Clear'?'':d==='⌫'?value.slice(0,-1):String(Math.min(1000000,Number(value+d)));
+    q('[data-xpvalue]').value=value;explain();
+   }
+  };
+  root.onsubmit=e=>{
+   e.preventDefault();
+   const key=e.submitter?.dataset.xpdo||task||(n===89?'split':'add');
+   let label;
+   if(key==='gain'||key==='drain'){
+    const old=state.current;
+    state.level+=key==='gain'?1:-1;
+    state.current=Math.min(key==='gain'?Infinity:old,thresholds[state.level-1]);
+    label=actions[key]+' · Level '+state.level;
+    log.unshift([label,state.current-old]);
+   }else{
+    const info=change(key);
+    if(info.error){notify(info.error);return}
+    if(key==='spend')state.reserve+=info.value;
+    else if(key==='subtract')state.current+=info.value;
+    else{
+     state.current+=info.kept;
+     state.reserve+=info.value-info.kept;
+     if(info.gain)state.level++;
+    }
+    label=key==='spend'?purpose:key==='split'?'Party share':actions[key];
+    log.unshift([label,info.value]);
+    label+=' · '+number(info.value)+' XP'+(info.gain?' · Level '+state.level:'');
+   }
+   value='';task='';refresh();notify('Preview · '+label);
+  };
+  explain();
+ }
+ return {name,width,hint,reason:hint,html:'<form class="xpbox xp'+n+'">'+content()+'</form>',init};
+}
+
+const folioArt={
+ star:'<circle cx="25" cy="25" r="17"/><path d="M25 2l5 17 17 6-17 5-5 18-5-18L2 25l18-6ZM9 9l9 16-9 16 16-9 16 9-9-16 9-16-16 9Z"/><circle cx="25" cy="25" r="2"/>',
+ book:'<path d="M3 10Q14 7 25 15Q36 7 47 10V40Q34 37 25 43Q14 37 3 40ZM25 15V43M8 17l12 3m-12 4 12 3m-12 4 12 3m10-14 12-3m-12 10 12-3m-12 10 12-3"/>',
+ pack:'<rect x="9" y="9" width="32" height="37" rx="8"/><path d="M18 9V5Q26 0 32 5V9M9 18Q25 25 41 18M2 24H9V38H2ZM41 24H48V38H41Z"/><rect x="16" y="29" width="18" height="12" rx="2"/><path d="M21 21v4m8-4v4"/>',
+ chest:'<path d="M4 19Q3 8 12 8H38Q47 8 46 19V41H4ZM4 21H46M13 8V41M37 8V41"/><rect x="21" y="18" width="8" height="10"/>',
+ body:'<path d="M3 13L18 5Q25 18 32 5L47 13L42 23L37 19V45H13V19L8 23ZM13 38L37 16M13 30L34 9"/>',
+ loose:'<path d="M12 2H38L45 10V45H5V10ZM5 10H45M20 17H30M20 28H30M5 23H45"/><circle cx="25" cy="37" r="2"/>',
+ quill:'<path d="M4 46L37 12M11 39L15 24L30 9L45 4L40 20L34 26H28L29 31L22 36ZM19 46H46"/>',
+ eye:'<path d="M2 25Q25 -3 48 25Q25 53 2 25Z"/><circle cx="25" cy="25" r="10"/><circle cx="25" cy="25" r="4"/><path d="M25 3V8M25 42V47M8 9L12 13M38 37L42 41M42 9L38 13M8 41L12 37"/>',
+ moon:'<path d="M32 5A20 20 0 1 0 45 30A17 17 0 0 1 32 5ZM37 7L39 14L46 16L39 18L37 25L35 18L28 16L35 14Z"/>'
+};
+function folioIcon(key){
+ return `<svg viewBox="0 0 50 50" class="folioIcon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${folioArt[key]}</svg>`;
+}
+function folioEscape(s){
+ return String(s).replace(/[<>&"']/g,c=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;',"'":'&#39;'}[c]));
+}
+function folioButton(k,t,cls='',attrs=''){
+ return `<button type="button" class="${cls}" data-do="${k}" ${attrs}>${t}</button>`;
+}
+const folioSpells=['Read Languages','Read Magic','Hold Portal','Detect Magic','Invisibility','Fireball'];
+const folioLevels=[1,1,1,1,2,3];
+function slotView(n){
+ const [name,width,hint]=[
+  ['Astrolabe',700,'Select a point on the dial to inspect a prepared spell or fill an open slot.'],
+  ['Study chart',792,'Compare all spell levels, then choose the exact slot to change.'],
+  ['Spell journal',560,'Keep notes beside each day’s preparations and reach the other tools from the ribbon.'],
+  ['Find a command',538,'Filter by command, level or spell name. Press Enter to open the first match.'],
+  ['Prepare by count',650,'Adjust the number of copies of each known spell. The level limit stays visible.']
+ ][n-91];
+ const icon=folioIcon,b=folioButton,esc=folioEscape,slots=['Read Languages','','','','',''],levels=[1,1,1,1,2,2],known=folioSpells.slice(0,2);
+ let story='',illusion=0;
+ const tools=[['start','Starting spells','star'],['catalogue','Spell catalogue','book'],['recovery','Rest & study','moon'],['notes','Spell notes','quill'],['display','Illusion tracker','eye']];
+ const title='<h2>Spells</h2>',heading='<span class="eyebrow">Magic-User · Level 4</span>';
+ const toolsBar=(art=false,showNotes=true)=>'<div class="fTools">'+tools.filter(([k])=>showNotes||k!=='notes').map(([k,v,s])=>b(k,(art?icon(s):'')+v)).join('')+'</div>';
+ const footer='<div class="fButtons">'+b('discard','Discard')+b('save','Save settings','primary')+'</div>';
+ const prepared=l=>slots.filter((s,i)=>s&&(!l||levels[i]===l)).length;
+ const levelLine=l=>`Level ${l} · ${prepared(l)} of ${l===1?4:2} prepared`;
+ const noteField=()=>`<label>Spell notes<textarea data-note rows="4" placeholder="Record a translation or a reminder…">${esc(story)}</textarea></label>`;
+ const names=()=>[...new Set(slots.filter(Boolean))].map(s=>s+(slots.filter(x=>s===x).length>1?' × '+slots.filter(x=>s===x).length:'')).join(' · ')||'No spells prepared';
+ const slotLabel=i=>`Level ${levels[i]}, slot ${i<4?i+1:i-3} · ${slots[i]||'Unprepared'}`;
+ const symbol=i=>slots[i]==='Read Languages'?'<img width="30" height="30" src="assets/equipment-d0ba79b4cda128d7.png" alt="">':slots[i]?icon('star'):'<span aria-hidden="true">＋</span>';
+ const tile=(i,showText=false,style='')=>b('slot'+i,symbol(i)+(showText?`<span>${slots[i]||'Open'}</span>`:''),'fTile '+(slots[i]?'fFilled ':'')+style,`title="${slotLabel(i)}" aria-label="${slotLabel(i)}"`);
+ function commands(){
+  const rows=[...tools.map(([k,v,s])=>[k,v,icon(s)]),...slots.map((s,i)=>['slot'+i,s||'Unprepared',`Level ${levels[i]} · Slot ${i<4?i+1:i-3}`])];
+  return '<div class="fCommands">'+rows.map(([k,v,d])=>b(k,`<span>${v}</span><small>${d}</small>`)).join('')+'<p hidden data-empty>No matching spells or commands.</p></div>';
+ }
+ function screen(){
+  if(n===91){
+   const orbit='<div class="fDial"><svg aria-hidden="true" viewBox="0 0 300 300" fill="none" stroke="currentColor"><circle cx="150" cy="150" r="123"/><circle cx="150" cy="150" r="115" stroke-width="9" stroke-dasharray="1 5"/><circle cx="150" cy="150" r="104"/><path d="M150 27L256 211H44ZM44 89H256L150 273Z"/><circle cx="150" cy="150" r="67" fill="#161420"/></svg>'+
+    `<div><strong>${prepared()} / 6</strong>prepared</div>`+slots.map((s,i)=>tile(i,false,'point'+i)).join('')+'</div>';
+   return `<div class="fCelestial">${heading}${title}<div class="fSky">${orbit}<section><div class="fStats"><p>${levelLine(1)}</p><p>${levelLine(2)}</p></div><h3>${names()}</h3>${toolsBar()}</section></div></div>${footer}`;
+  }
+  if(n===92)return `${title}<div class="fChart">${[1,2].map(l=>`<section><h3>Level ${l}</h3><small>${prepared(l)} / ${l===1?4:2} ready</small></section>${slots.map((s,i)=>levels[i]===l?tile(i,true):'').join('')}${l===2?'<span class="fVoid">Limit of two slots</span>':''}`).join('')}</div><div class="fKey"><span>◆ Prepared</span> <span>＋ Open slot</span> <span>${6-prepared()} unprepared</span></div>${toolsBar(true)}${footer}`;
+  if(n===93)return `<div class="fNotebook">${heading}${title}<p>${prepared()} prepared · ${6-prepared()} open</p></div><div class="fJournal">${[1,2].map(l=>`<section><h3>Level ${l}</h3>${slots.map((s,i)=>levels[i]===l?tile(i):'').join('')}</section>`).join('')}<p>${names()}</p>${noteField()}</div>${toolsBar(true,false)}${footer}`;
+  if(n===94)return `${title}<p class="fCount">${prepared()} ready · ${6-prepared()} unprepared</p><input type="search" aria-label="Find a spell or command" placeholder="Find a spell or command…" data-command>${commands()}${footer}`;
+  const counters=known.map((s,i)=>{
+   const num=slots.filter(x=>x===s).length;
+   return `<div class="fCounter"><span>${s}</span>${b('remove'+i,'−','',`aria-label="Remove one copy of ${s}"${num?'':' disabled'}`)}<strong>${num}</strong>${b('more'+i,'+','',`aria-label="Prepare another copy of ${s}"${prepared(1)===4?' disabled':''}`)}</div>`;
+  }).join('');
+  return `${title}<div class="fLevel"><h3>Level 1</h3><div>${slots.slice(0,4).map(s=>`<i class="${s?'on':''}"></i>`).join('')}</div><small>${prepared(1)} / 4 ready</small></div>${counters}<div class="fLevel"><h3>Level 2</h3><div><i></i><i></i></div><small>0 / 2 ready</small></div><p class="fCount">No known level 2 spells.</p>${toolsBar()}${footer}`;
+ }
+ function init(root){
+  const world=root.querySelector('.folio14'),first=s=>world.querySelector(s);
+  let origin,restore=0;
+  const back=()=>{world.innerHTML=screen();editorRoot.scrollTop=restore;if(origin)first(`[data-do="${origin}"]`)?.focus({preventScroll:true});};
+  function detail(k){
+   origin=k;
+   restore=editorRoot.scrollTop;
+   let subject=tools.find(t=>t[0]===k)?.[1],body='';
+   if(k.startsWith('slot')){
+    const i=+k.slice(4);
+    subject=`Level ${levels[i]} · Slot ${i<4?i+1:i-3}`;
+    body=`<h3>${slots[i]||'Unprepared'}</h3>`+(levels[i]===1?`<p>Prepare a known spell in this slot.</p>${known.map((s,j)=>b('choose'+j,s,slots[i]===s?'fPick':'')).join('')}${slots[i]?b('empty','Clear slot'):''}`:'<p>No level 2 spells known. Preparing spells requires a matching level.</p>');
+   }
+   if(k==='notes')body=noteField();
+   if(k==='display')body=`<label>Show illusion checks<select data-illusion>${['Automatic','Always','Never'].map((s,i)=>`<option ${illusion===i?'selected':''}>${s}</option>`).join('')}</select></label><p>Automatic shows the tracker for Pixies or characters with a known illusion.</p>`;
+   if(k==='recovery')body=`<h3>${prepared()} prepared · ${prepared()} ready</h3><p>Confirm eight hours of comfortable sleep, a light source, the armor requirements and ten minutes of study per memorized spell level.</p>${b('confirm','Confirm recovery','primary')}`;
+   if(k==='catalogue')body='<input data-search type="search" aria-label="Search spell catalogue" placeholder="Search spells…"><div class="fCatalogue">'+folioSpells.map((s,i)=>`<p>${s}<small>Level ${folioLevels[i]}</small></p>`).join('')+'<p hidden data-empty>No matching spells.</p></div><small>Looking up a spell leaves the known list unchanged.</small>';
+   if(k==='start')body='<div class="fCatalogue">'+folioSpells.slice(0,4).map((s,i)=>`<p>${s}<small>${i<2?'Learned':'Failed'}</small></p>`).join('')+'</div><small>Sample starting checks. Editing is available on the character sheet.</small>';
+   world.innerHTML=`<section class="fDetail"><h2>${subject}</h2>${body}${b('back','← Back to spells')}</section>`;
+   editorRoot.scrollTop=0;first('input,textarea,select,button')?.focus({preventScroll:true});
+  }
+  world.oninput=e=>{
+   const el=e.target,d=el.dataset;
+   if('note'in d)story=el.value;
+   if('illusion'in d)illusion=el.selectedIndex;
+   if('command'in d||'search'in d){
+    let visible=0;
+    for(const row of world.querySelectorAll('.fCommands button,.fCatalogue p:not([data-empty])')){
+     row.hidden=!row.textContent.toLowerCase().includes(el.value.trim().toLowerCase());
+     if(!row.hidden)visible++;
+    }
+    first('[data-empty]').hidden=visible>0;
+   }
+  };
+  world.onkeydown=e=>{if(e.key==='Enter'&&e.target.matches('[data-command]'))first('.fCommands button:not([hidden])')?.click()};
+  world.onclick=e=>{
+   const k=e.target.closest('[data-do]')?.dataset.do;
+   if(!k)return;
+   if(k==='discard'||k==='save'){hideMock();notify(k==='save'?'Preview saved for this demonstration only.':'Preview discarded.');return}
+   if(k==='back')return back();
+   if(k==='confirm'){back();notify(`${prepared()} ready · Recovery confirmed in preview`);return}
+   if(k==='empty'||k.startsWith('choose')){
+    slots[+origin.slice(4)]=k==='empty'?'':known[+k.slice(6)];back();return;
+   }
+   if(k.startsWith('more')||k.startsWith('remove')){
+    const add=k.startsWith('more'),s=known[+k.slice(-1)],i=add?slots.indexOf(''):slots.lastIndexOf(s);
+    if(i>=0&&i<4)slots[i]=add?s:'';
+    world.innerHTML=screen();
+    first(`[data-do="${k}"]`)?.focus({preventScroll:true});
+    return;
+   }
+   detail(k);
+  };
+ }
+ return {name,width,hint,html:`<div class="folio14 s${n}">${screen()}</div>`,init};
+}
+function libraryView(n){
+ const [name,width,hint]=[
+  ['One book at a time',470,'Turn through the collection and move the current volume directly from its cover.'],
+  ['Packing scales',790,'Select one or both sets, then compare their weight with what you will carry.'],
+  ['Transfer slip',610,'Plan several moves and check the proposed locations together before applying them.'],
+  ['Library search',598,'Find a title and choose a destination from the matching result.'],
+  ['Location key',724,'Compare every book and location at once. Pick a square to change where a set goes.']
+ ][n-96];
+ const b=folioButton,icon=folioIcon,esc=folioEscape;
+ const titles=['Read Magic','Read Languages'],level=[1,1],places=['Unassigned','On the body','Backpack','Stored'],symbols=['loose','body','pack','chest'],roman=['I','II','III'];
+ const where=[0,0],plan=[0,0],selected=new Set([0,1]);
+ let index=0,place=2,page='',term='',defaultLoc=0;
+ const head='<h2>Spellbooks</h2>';
+ const add=`<div class="fLinks">${b('add','+ Add spellbook')}${b('scroll','+ Add spell scroll')}</div>`;
+ const weight=i=>40*level[i];
+ const sum=(items,indexes)=>items.reduce((total,_,i)=>total+(!indexes||indexes.has(i)?weight(i):0),0);
+ const carried=items=>items.reduce((a,v,i)=>a+([1,2].includes(v)?weight(i):0),0);
+ const totals=()=>`<div class="fTotals"><span>${titles.length} sets</span><span>${carried(where)} Wt. carried</span><span>${sum(where)} Wt. total</span></div>`;
+ const options=v=>places.map((p,i)=>`<option value="${i}" ${v===i?'selected':''}>${p}</option>`).join('');
+ const status=i=>`Vol I${level[i]>1?'–'+roman[level[i]-1]:''} · ${weight(i)} Wt.`;
+ const moves=(all=false)=>`<div class="fMove"><label>${all?'Move every set and set default':'Destination'}<select data-place>${options(place)}</select></label>${b(all?'all':'move',all?'Move all':'Move set','primary')}</div>`;
+ const defaultMsg=()=>defaultLoc?`<small>Default for new linked books · ${places[defaultLoc]}</small>`:'';
+ const cover=i=>`<div class="fCover ${i%2?'fInk':''}"><small>Vol I${level[i]>1?'–'+roman[level[i]-1]:''}</small>${icon(i%2?'book':'star')}<h3>${esc(titles[i])}</h3><span>Level ${level[i]} · ${weight(i)} Wt.</span></div>`;
+ function locationButtons(i){
+  return places.map((p,j)=>b(`loc-${i}-${j}`,icon(symbols[j])+p,'',`aria-pressed="${where[i]===j}"`)).join('');
+ }
+ function draft(){
+  const scroll=page==='scroll';
+  return `<section class="fDetail"><h2>Add ${scroll?'spell scroll':'spellbook'}</h2><label>Spell catalogue<select data-source>${folioSpells.map((s,i)=>`<option value="${i}">${s} · Level ${folioLevels[i]}</option>`).join('')}</select></label>${scroll?'':'<label>Book title<input maxlength="50" data-name value="Read Languages"></label>'}<p data-inventory>${scroll?'One spell':'Vol I · 40 Wt.'} · Unassigned in Inventory</p><div class="fButtons">${b('cancel','Cancel')}${b('create',scroll?'Add scroll':'Add spellbook','primary')}</div></section>`;
+ }
+ function body(){
+  if(page)return draft();
+  if(n===96)return `${head}<div class="fCarousel">${b('prev','←','','aria-label="Previous spellbook"')}${cover(index)}${b('next','→','','aria-label="Next spellbook"')}</div><p class="fPosition">${index+1} of ${titles.length} &nbsp; · &nbsp; ${places[where[index]]}</p>${moves()}<details><summary>Move the entire collection</summary>${moves(true)}</details>${totals()}${add}`;
+  if(n===97){
+   const next=where.map((v,i)=>selected.has(i)?place:v);
+   return `${head}<div class="fScales"><section><span class="eyebrow">Select sets</span>${titles.map((t,i)=>`<label><input type="checkbox" data-pick="${i}" ${selected.has(i)?'checked':''}><span>${esc(t)}<small>${status(i)} · ${places[where[i]]}</small></span></label>`).join('')}</section><section class="fBalance">${icon(symbols[place])}<span>${sum(where,selected)} Wt. selected</span><h3>${carried(where)} → ${carried(next)}</h3><small>Wt. carried after move</small></section><section><span class="eyebrow">Destination</span>${places.map((p,i)=>b('place'+i,icon(symbols[i])+p,'',`aria-pressed="${place===i}"`)).join('')}</section></div><div class="fApply">${selected.size===where.length?'<small>Also sets the default for new linked books.</small>':''}${b('pack','Move '+selected.size+(selected.size===1?' set':' sets'),'primary',selected.size?'':'disabled')}</div>${totals()}${add}`;
+  }
+  if(n===98){
+   const changed=where.filter((x,i)=>x!==plan[i]).length;
+   return `<div class="fReceipt"><span class="eyebrow">Inventory transfer</span>${head}<p>Gabriel Garin &nbsp; · &nbsp; ${where.length} sets &nbsp; · &nbsp; ${sum(where)} Wt.</p>${titles.map((t,i)=>`<section><div><h3>${esc(t)}</h3><small>${status(i)} · ${places[where[i]]}</small></div><span>→</span><select data-plan="${i}" aria-label="Proposed location for ${esc(t)}">${options(plan[i])}</select></section>`).join('')}<div class="fSet">Set all destinations<select data-planall aria-label="Plan one location for all sets"><option value="" disabled selected>Choose…</option>${options(null)}</select></div><div class="fInline"><span>Carried weight</span><strong>${carried(where)} → ${carried(plan)} Wt.</strong></div><div class="fButtons">${b('undo','Reset','',changed?'':'disabled')}${b('apply',changed?`Apply ${changed} move${changed===1?'':'s'}`:'Apply moves','primary',changed?'':'disabled')}</div></div>${add}`;
+  }
+  if(n===99)return `<div class="fArchive">${head}<input type="search" data-filter value="${esc(term)}" aria-label="Find a spellbook" placeholder="Find a book by title…"></div><div class="fResults">${titles.map((t,i)=>`<section data-entry="${i}"><h3>${icon(i%2?'book':'star')}${esc(t)} <small>${status(i)}</small></h3><div>${locationButtons(i)}</div></section>`).join('')}<p data-none hidden>No books match this title.</p></div>${totals()}${moves(true)}${add}`;
+  const header=places.map((p,i)=>`<span>${icon(symbols[i])}${p}</span>`).join('');
+  const grid=titles.map((t,i)=>`<span>${esc(t)}<small>${status(i)}</small></span>${places.map((p,j)=>b(`loc-${i}-${j}`,where[i]===j?'◆':'◇','',`aria-label="Move ${esc(t)} to ${p}" aria-pressed="${where[i]===j}"`)).join('')}`).join('');
+  return `${head}${add}<div class="fMatrix"><span class="eyebrow">Book</span>${header}${grid}<span>Move all<small>Set as default</small></span>${places.map((p,j)=>b('all'+j,'↓','',`aria-label="Move all to ${p}"`)).join('')}</div>${totals()}`;
+ }
+ function init(root){
+  const box=root.querySelector('.folio14'),get=s=>box.querySelector(s);
+  function filter(){
+   let count=0;
+   box.querySelectorAll('[data-entry]').forEach(el=>{
+    el.hidden=!titles[+el.dataset.entry].toLowerCase().includes(term.toLowerCase().trim());
+    if(!el.hidden)count++;
+   });
+   get('[data-none]').hidden=count>0;
+  }
+  function update(sel){
+   box.innerHTML=body()+(!page?defaultMsg():'');
+   if(!page&&n===99)filter();
+   if(sel)get(sel)?.focus({preventScroll:true});
+  }
+  function move(chosen,dest){
+   chosen.forEach(i=>{where[i]=plan[i]=dest});
+   if(chosen.length===where.length)defaultLoc=dest;
+   notify(`${chosen.length===1?titles[chosen[0]]:chosen.length+' sets'} · ${places[dest]}`);
+  }
+  box.oninput=e=>{if(e.target.matches('[data-filter]')){term=e.target.value;filter()}};
+  box.onchange=e=>{
+   const d=e.target.dataset,v=+e.target.value;
+   if('place'in d){place=v;box.querySelectorAll('[data-place]').forEach(el=>el.value=place)}
+   if('plan'in d){plan[+d.plan]=v;update(`[data-plan="${d.plan}"]`)}
+   if('planall'in d){plan.fill(v);update('[data-planall]')}
+   if('pick'in d){if(e.target.checked)selected.add(+d.pick);else selected.delete(+d.pick);update(`[data-pick="${d.pick}"]`)}
+   if('source'in d&&page==='add'){
+    const l=folioLevels[v];get('[data-name]').value=folioSpells[v];
+    get('[data-inventory]').textContent=`Vol I${l>1?'–'+roman[l-1]:''} · ${l*40} Wt. · Unassigned in Inventory`;
+   }
+  };
+  box.onclick=e=>{
+   const k=e.target.closest('[data-do]')?.dataset.do;
+   if(!k)return;
+   if(k==='add'||k==='scroll'){page=k;update('[data-source]');editorRoot.scrollTop=0;return}
+   if(k==='cancel')page='';
+   if(k==='create'){
+    const source=+get('[data-source]').value;
+    if(page==='add'){
+     index=titles.length;titles.push(get('[data-name]').value.trim()||folioSpells[source]);level.push(folioLevels[source]);
+     where.push(0);plan.push(0);term='';
+     notify(titles.at(-1)+' · Unassigned in this preview');
+    }else notify(folioSpells[source]+' scroll · Unassigned in preview Inventory');
+    page='';
+   }
+   if(k==='prev'||k==='next')index=(index+titles.length+(k==='prev'?-1:1))%titles.length;
+   if(k.startsWith('place'))place=+k.slice(5);
+   if(k==='pack')move([...selected],place);
+   if(k==='move')move([index],place);
+   if(k.startsWith('all'))move(where.map((_,i)=>i),k==='all'?place:+k.slice(3));
+   if(k.startsWith('loc-')){const [,i,j]=k.split('-');move([+i],+j)}
+   if(k==='undo')where.forEach((v,i)=>plan[i]=v);
+   if(k==='apply'){plan.forEach((v,i)=>where[i]=v);if(new Set(plan).size===1)defaultLoc=plan[0];notify('Transfers applied to preview inventory.')}
+   update(`[data-do="${k}"]`);
+  };
+ }
+ return {name,width,hint,html:`<div class="folio14 b${n}">${body()}</div>`,init};
+}
+const editorRoot=document.getElementById('window');
+const galleryFamily=document.getElementById('family');
+const galleryFeedback=document.getElementById('feedback');
+const reopenButton=document.getElementById('reopen');
+let timer13;
+function notify(message){
+ clearTimeout(timer13);
+ galleryFeedback.textContent=message;
+ galleryFeedback.hidden=false;
+ timer13=setTimeout(()=>galleryFeedback.hidden=true,2800);
+}
+function hideMock(){
+ editorRoot.hidden=true;
+ reopenButton.hidden=false;
+ reopenButton.focus();
+}
+function fitMock(){
+ const height=Math.max(...['.bar','.review'].map(s=>document.querySelector(s).getBoundingClientRect().height));
+ document.documentElement.style.setProperty('--room',Math.ceil(height*2+22)+'px');
+}
+function renderGallery(){
+ const ID=Number(location.hash.slice(1));
+ const n=Number.isInteger(ID)&&ID>=86&&ID<=100?ID:86;
+ const first=n-(n-86)%5;
+ const data=(n<=90?xpView:n<=95?slotView:libraryView)(n);
+ galleryFamily.value=first;
+ const family=galleryFamily.options[galleryFamily.selectedIndex].text;
+ document.title=n+' · '+family+' · Character Glass';
+ document.getElementById('numbers').innerHTML=Array.from({length:5},(_,i)=>'<a href="#'+(first+i)+'" '+(n===first+i?'aria-current="page"':'')+'>'+(first+i)+'</a>').join('');
+ document.getElementById('prev').href='#'+(n===86?100:n-1);
+ document.getElementById('next').href='#'+(n===100?86:n+1);
+ document.getElementById('caption').textContent=n+' · '+data.name;
+ document.getElementById('hint').textContent=data.hint;
+ editorRoot.hidden=false;
+ galleryFeedback.hidden=true;
+ reopenButton.hidden=true;
+ editorRoot.setAttribute('aria-label',family+' · '+data.name);
+ editorRoot.style.width=data.width+'px';
+ const scene=document.createElement('div');
+ scene.innerHTML=data.html;
+ editorRoot.replaceChildren(scene);
+ const close=document.createElement('button');
+ close.id='closeMock';close.type='button';close.setAttribute('aria-label','Close preview');close.textContent='×';close.onclick=hideMock;
+ editorRoot.prepend(close);
+ scene.querySelectorAll('[data-reset]').forEach(b=>b.onclick=hideMock);
+ if(data.init)data.init(scene);
+ editorRoot.scrollTop=0;
+ fitMock();
+}
+galleryFamily.onchange=()=>{location.hash=galleryFamily.value};
+reopenButton.onclick=renderGallery;
+document.getElementById('numbers').addEventListener('click',event=>{if(event.target.getAttribute('aria-current'))renderGallery()});
+window.addEventListener('hashchange',renderGallery);
+window.addEventListener('resize',fitMock);
+window.addEventListener('keydown',e=>{
+ if(e.altKey||e.metaKey||e.ctrlKey||e.target.closest('input,textarea,select,[contenteditable]'))return;
+ if(e.key==='Escape')hideMock();
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();document.getElementById(e.key==='ArrowLeft'?'prev':'next').click()}
+});
+renderGallery();
+</script>
+</body>
+</html>

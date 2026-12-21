@@ -15,9 +15,10 @@ Every Bestiary entry gets one illustration beside its statistics, using the Aeri
 | Batch 08 | 12 | Added steeds and winged beasts |
 | Batch 09 | 12 | Added composite beasts |
 | Batch 10 | 12 | Added serpents and hunters |
-| Batches 11–20 | 120 | Ten groups of twelve, beginning with strange forms and rare names |
+| Batch 11 | 12 | Added strange forms and rare names |
+| Batches 12–20 | 108 | Nine groups of twelve |
 
-The updated app has 119 illustrated entries. Separately, 38 entries have published art. The two groups can overlap.
+The updated app has 131 illustrated entries. Separately, 38 entries have published art. The two groups can overlap.
 
 ## Layout and source rules
 
@@ -34,7 +35,7 @@ The updated app has 119 illustrated entries. Separately, 38 entries have publish
 5. Test all 274 stat rows on desktop and phone. Match the Aerial Servant layout, check the image enlargement and keyboard behavior, and verify that the Original art tab appears exactly where published illustrations exist.
 6. Update the checklist, gallery and downloadable master archive. Confirm the 239 entry IDs are unique, every completed ID has an image, and every remaining ID has a batch.
 
-The first batch uses a red dragon and a crowned spirit for general entries. In batch 02 a single Type VI demon covers both source rows for Demon Type VI / Balrogs, and the Rakshasa appears in tiger form. In batch 03 a drowned mariner represents a Spectre, while dust and leaves reveal the shape of an Invisible Stalker. In batch 04 a basalt guardian represents Golems and a water elemental represents Elementals. Batch 05 uses a traveler with a pack for Men, a mounted steppe archer for Nomads and a woodland archer for Elves. Batch 06 depicts the early gnome and troll version of the Gnoll and uses a hill giant for Giants. Batch 07 uses a werewolf for Lycanthropes. The Su-Monster hangs from a branch by its hind feet, and a single Nixie represents both records. Batch 08 shows a dapple-gray saddle horse for Medium Horses and a single winged bull for Shedu. Batch 09 uses the five-headed form for Hydras. In batch 10, the Spirit Naga has a human face, the Minotaur Lizard has long rending claws, and the Stirge follows Greyhawk’s feathered description. These are visual interpretations.
+The first batch uses a red dragon and a crowned spirit for general entries. In batch 02 a single Type VI demon covers both source rows for Demon Type VI / Balrogs, and the Rakshasa appears in tiger form. In batch 03 a drowned mariner represents a Spectre, while dust and leaves reveal the shape of an Invisible Stalker. In batch 04 a basalt guardian represents Golems and a water elemental represents Elementals. Batch 05 uses a traveler with a pack for Men, a mounted steppe archer for Nomads and a woodland archer for Elves. Batch 06 depicts the early gnome and troll version of the Gnoll and uses a hill giant for Giants. Batch 07 uses a werewolf for Lycanthropes. The Su-Monster hangs from a branch by its hind feet, and a single Nixie represents both records. Batch 08 shows a dapple-gray saddle horse for Medium Horses and a single winged bull for Shedu. Batch 09 uses the five-headed form for Hydras. In batch 10, the Spirit Naga has a human face, the Minotaur Lizard has long rending claws, and the Stirge follows Greyhawk’s feathered description. Batch 11 shows the four-legged black form of the Intellect Devourer from Eldritch Wizardry. An aura makes the invisible Cerebral Parasites visible. The short Judges Guild tables do not establish anatomy for Cecrops, Ea or the Denebian Slime Devil. Their portraits are interpretations using a serpent king, a Mesopotamian water deity and a webbed marsh creature. The Masher combines the coral diet in Blackmoor with the spines described in the AD&D Monster Manual. These are visual interpretations.
 
 ## Batches
 
@@ -208,20 +209,20 @@ Compare the three nagas together. Use head shape, coil, and posture to distingui
 
 ### Batch 11 · Strange forms and rare names
 
-Look up original descriptions, especially for Ea, Cecrops, and Mashers. Flag unresolved anatomy before inventing a body from the name.
+[Gallery](https://chase0351.github.io/Character-Glass/monster-art-11.html) · [Download the PNG masters](https://chase0351.github.io/Character-Glass/Character-Glass-Batch-11.zip)
 
-- [ ] Beholders (`beholders`)
-- [ ] Cerebral Parasites (`cerebral-parasites`)
-- [ ] Floating Eyes (`floating-eyes`)
-- [ ] Intellect Devourers (`intellect-devourers`)
-- [ ] Mind Flayers (`mind-flayers`)
-- [ ] Morkoths (`morkoths`)
-- [ ] Thought Eaters (`thought-eaters`)
-- [ ] Cecrops (`cecrops`)
-- [ ] Ea (`ea`)
-- [ ] Denebian Slime Devils (`denebian-slime-devils`)
-- [ ] Ixitxachitl (`ixitxachitl`)
-- [ ] Mashers (`mashers`)
+- [x] Beholders (`beholders`)
+- [x] Cerebral Parasites (`cerebral-parasites`)
+- [x] Floating Eyes (`floating-eyes`)
+- [x] Intellect Devourers (`intellect-devourers`)
+- [x] Mind Flayers (`mind-flayers`)
+- [x] Morkoths (`morkoths`)
+- [x] Thought Eaters (`thought-eaters`)
+- [x] Cecrops (`cecrops`)
+- [x] Ea (`ea`)
+- [x] Denebian Slime Devils (`denebian-slime-devils`)
+- [x] Ixitxachitl (`ixitxachitl`)
+- [x] Mashers (`mashers`)
 
 ### Batch 12 · Oozes, fungi, and ambushers
 
