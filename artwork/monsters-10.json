@@ -1,0 +1,62 @@
+{
+ "assets/monsters-guardian-nagas-e016c5c32dbcd324.avif": {
+  "bytes": 1904690,
+  "sha256": "e016c5c32dbcd324d21d77fe08cb2dcb514ff2d17f5ddc0ef7fe16bbfae61f0e",
+  "master": "monsters-10/guardian-nagas.png"
+ },
+ "assets/monsters-spirit-nagas-a625ff9d52f55e5b.avif": {
+  "bytes": 1446465,
+  "sha256": "a625ff9d52f55e5ba5aaf59cff8d14cd5ae945c430c0726191dd271d9909f40d",
+  "master": "monsters-10/spirit-nagas.png"
+ },
+ "assets/monsters-water-nagas-e006c9cce70ae3a8.avif": {
+  "bytes": 1343929,
+  "sha256": "e006c9cce70ae3a8b4aa0f3e008e59a29db42f9bab6638e681be2231ea8588d7",
+  "master": "monsters-10/water-nagas.png"
+ },
+ "assets/monsters-medusae-cca240d98afb82f6.avif": {
+  "bytes": 1624086,
+  "sha256": "cca240d98afb82f6a4f950fd1f157f1018642c320a49e05a1e43c4a5e1389549",
+  "master": "monsters-10/medusae.png"
+ },
+ "assets/monsters-hell-hounds-83db7007aad9a098.avif": {
+  "bytes": 1581321,
+  "sha256": "83db7007aad9a0980651ce93015edeb48a61be080700f886bb20bf2e06b4a0c2",
+  "master": "monsters-10/hell-hounds.png"
+ },
+ "assets/monsters-blink-dogs-b1a71f13a169c01d.avif": {
+  "bytes": 1311999,
+  "sha256": "b1a71f13a169c01d719260129867c87653ddeea3aa055b720dfd9c913f7fb490",
+  "master": "monsters-10/blink-dogs.png"
+ },
+ "assets/monsters-doppelgangers-e3c6de5899d34a83.avif": {
+  "bytes": 1182549,
+  "sha256": "e3c6de5899d34a83057643990c12adaf3cc88fb31caf7e9b2868faa5ea3646ed",
+  "master": "monsters-10/doppelgangers.png"
+ },
+ "assets/monsters-yeti-2eebe3be4e4a1776.avif": {
+  "bytes": 2368273,
+  "sha256": "2eebe3be4e4a17766554e3d5299698f854a9eb27efddf7098f4c37612b7ab3b2",
+  "master": "monsters-10/yeti.png"
+ },
+ "assets/monsters-minotaurs-64bc72e392b44307.avif": {
+  "bytes": 1632517,
+  "sha256": "64bc72e392b4430700a06b189b7dd98c842e46550ad2edb2a0483659f979f09a",
+  "master": "monsters-10/minotaurs.png"
+ },
+ "assets/monsters-brain-moles-b337962ad349e85a.avif": {
+  "bytes": 1318771,
+  "sha256": "b337962ad349e85aff9e2ec00800839ed98bac5743d7359f3aa8d8ff4bf01fbd",
+  "master": "monsters-10/brain-moles.png"
+ },
+ "assets/monsters-minotaur-lizards-5b997c2cd40cb99a.avif": {
+  "bytes": 1830880,
+  "sha256": "5b997c2cd40cb99acf5145c8541c468976c32828ee62f74116ddd0837a297226",
+  "master": "monsters-10/minotaur-lizards.png"
+ },
+ "assets/monsters-stirges-db11e83657b327ee.avif": {
+  "bytes": 1387255,
+  "sha256": "db11e83657b327eeec22d6e2b4b6a5f1e7a04adcd0bd2137aa52f7c3692d2b9a",
+  "master": "monsters-10/stirges.png"
+ }
+}

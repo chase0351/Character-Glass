@@ -12322,8 +12322,176 @@ const CharacterGlassSpellCatalog = (() => {
     return true;
   }
 
-  return {open, openForRules, entry:id=>byId.get(id), references, profile};
+  return {open, openForRules, entry:id=>byId.get(id), references, profile,scrollChoices:()=>publishedSpells.slice()};
 })();
+
+// An inscription consumes its space permanently, even after use.
+// DMG revised pp. 117–119 (scribing), 184 (treasure), 195–196 (use).
+const CharacterGlassScrolls=(()=>{
+ const key='characterGlassScroll';
+ const limit=type=>type==='Wizard'?9:7;
+ const label=record=>/^(wizard|magic-user|illusionist)$/i.test(record.type)?'Wizard':
+   /^(priest|cleric|druid|anti-cleric)$/i.test(record.type)?'Priest':'';
+ const valid=(ok,message)=>{if(!ok)throw Error(message||'Invalid spell scroll.');};
+ const mark=raw=>raw[key]!=null;
+ function normalize(data){
+  valid(data&&['scribed','found'].includes(data.origin)&&['Wizard','Priest'].includes(data.type));
+  const {origin,type,capacity,entries}=data;
+  valid(Number.isInteger(capacity)&&capacity>=1&&capacity<=(origin==='scribed'?6:7),'Choose a valid scroll capacity.');
+  valid(Array.isArray(entries)&&entries.length<=capacity,'No space remains on this scroll.');
+  return {origin,type,capacity,entries:entries.map((entry,index)=>{
+   valid(entry&&typeof entry.name==='string'&&entry.name.trim()&&entry.name.length<=200,'A spell needs a name.');
+   const {level,spellId,spent,failed}=entry;
+   valid(Number.isInteger(level)&&level>=1&&level<=limit(type),'Spell level out of range.');
+   if(spellId){
+    const record=CharacterGlassSpellCatalog.entry(spellId);
+    valid(record&&record.name===entry.name&&label(record)===type&&level===record.level,'Spell does not match the scroll.');
+   }
+   valid(!failed||(origin==='scribed'&&index===entries.length-1),'A failed inscription fills the rest of the scroll.');
+   return {name:entry.name.trim(),level,...(spellId?{spellId}:{}),...(spent?{spent:true}:{}),...(failed?{failed:true}:{})};
+  })};
+ }
+ function fields(row){
+  if(!mark(row))return {};
+  valid(Number(row.qty??1)===1&&!row.container&&row.category!=='transport','Give each spell scroll its own item with quantity 1.');
+  return {[key]:normalize(row[key])};
+ }
+ function draft(row,published,editing,die){
+  if(mark(row))return normalize(row[key]);
+  const number=published?.type==='scrolls'&&/^Spell Scroll \(([1-7]) spells?\)$/i.exec(published.name);
+  if(number&&(!editing||row.qty===1))return {origin:'found',type:'Wizard',capacity:Number(number[1]),entries:[]};
+  if(!editing&&row.catalogId==='cg-spell-scroll')return {origin:'scribed',type:'Wizard',capacity:die(6),entries:[]};
+  return null;
+ }
+ const remaining=d=>d.entries.filter(x=>!x.spent);
+ function brief(row,esc){
+  const live=remaining(row[key]);
+  const label=live.length?live[0].name+(live.length>1?' + '+(live.length-1):''):row[key].entries.length?'Spent':'Blank';
+  return '<small class="cg-qt">'+esc(label)+'</small>';
+ }
+ const full=d=>d.entries.length>=d.capacity||d.entries.some(x=>x.failed);
+ function summary(row,esc){
+  const d=row[key];if(!d)return '';
+  const live=remaining(d);
+  return '<section class="cg-scroll-list10"><strong>'+d.type+' scroll · '+live.length+' remaining</strong>'+
+   (live.length?'<ol>'+live.map(x=>'<li>'+esc(x.name)+' · L'+x.level+'</li>').join('')+'</ol>':
+    '<div>'+(d.entries.length?'All inscriptions used.':'No spells recorded.')+'</div>')+
+   '<button type="button" class="cg-button" data-manage-scroll10="'+esc(row.id)+'" aria-haspopup="dialog">Manage spells</button></section>';
+ }
+ function editor(root,d,editing){
+  const pick=id=>root.querySelector('#sc10-'+id);
+  const make=(name,content,css='')=>{const n=document.createElement(name);n.className=css;n.textContent=content;return n;};
+  const button=(name,fn)=>{const b=make('button',name);b.type='button';b.addEventListener('click',fn);return b;};
+  const catalogue=CharacterGlassSpellCatalog.scrollChoices().filter(s=>label(s)&&Number.isInteger(s.level)&&s.level>0&&s.level<=limit(label(s)))
+   .sort((a,b)=>a.name.localeCompare(b.name)||a.level-b.level||(a.edition==='2e'?0:1)-(b.edition==='2e'?0:1));
+  const original=new Set(d.entries);
+  const wasSpent=new Set(d.entries.filter(x=>x.spent));
+  const rolled=d.origin==='scribed'?d.capacity:null;
+  let scribed=rolled,found=d.origin==='found'?d.capacity:7;
+  root.innerHTML=[
+   '<div class="sc10-head"><label>Scroll<select id="sc10-origin"><option value="scribed">New inscription</option><option value="found">Found scroll</option></select></label>',
+   '<label>Magic<select id="sc10-type"><option>Wizard</option><option>Priest</option></select></label>',
+   '<div class="sc10-status" role="status" id="sc10-count"></div></div>',
+   '<ol id="sc10-list"></ol><div id="sc10-picker">',
+   '<div class="sc10-search"><label>Spell name<input type="search" autocomplete="off" placeholder="Find a spell" id="sc10-query" maxlength="200"></label>',
+   '<label>Level<select id="sc10-level"></select></label>',
+   '<label>Source<select id="sc10-source"><option value="">All books</option><option>2e</option><option>OD&amp;D</option><option>1e</option><option value="manual">Custom</option></select></label></div>',
+   '<div class="sc10-add"><select id="sc10-choice" aria-label="Matching spells"></select>',
+   '<button type="button" id="sc10-add">Add spell</button></div></div>',
+   '<p id="sc10-alert" role="alert"></p>',
+   '<details id="sc10-dm"><summary>DM settings &amp; scroll rules</summary>',
+   '<div class="sc10-dm-line"><label>Capacity<select id="sc10-capacity"></select></label>',
+   '<button type="button" id="sc10-fail">Record failed inscription</button></div>',
+   '<div id="sc10-rules"></div></details>'
+  ].join('');
+  const type=pick('type'),origin=pick('origin'),capacity=pick('capacity'),source=pick('source'),query=pick('query'),level=pick('level'),choice=pick('choice');
+  type.value=d.type;origin.value=d.origin;
+  function levels(){
+   level.replaceChildren(new Option('All',''));
+   for(let n=1;n<=limit(d.type);n++)level.add(new Option(n,n));
+  }
+  function filter(){
+   if(full(d)){pick('add').disabled=pick('fail').disabled=true;pick('alert').textContent='';return;}
+   const manual=source.value==='manual';
+   const name=query.value.trim().toLowerCase();
+   const options=manual?[]:catalogue.filter(x=>label(x)===d.type&&(!source.value||x.edition===source.value)&&
+    (!level.value||x.level===Number(level.value))&&x.name.toLowerCase().includes(name));
+   const exact=options.find(x=>x.name.toLowerCase()===name)||options.find(x=>x.name.toLowerCase().startsWith(name))||options[0];
+   choice.replaceChildren(...options.map(x=>new Option(x.name+' · L'+x.level+' · '+x.edition+' · '+x.book,x.id)));
+   if(exact)choice.value=exact.id;
+   else choice.add(new Option(manual?'Enter a name and level':'No match · choose Custom to enter a spell',''));
+   choice.disabled=!exact;
+   const blocked=full(d)||(manual?(!name||!level.value):!exact);
+   pick('add').disabled=blocked;
+   pick('fail').disabled=blocked;
+   pick('alert').textContent='';
+  }
+  function render(){
+   origin.disabled=editing||d.entries.length>0;
+   type.disabled=d.entries.length>0;
+   const writing=d.origin==='scribed';
+   capacity.replaceChildren();
+   for(let n=1;n<=(writing?6:7);n++)capacity.add(new Option(n+(n===1?' spell':' spells')+(writing&&!editing&&n===rolled?' · rolled':''),n));
+   capacity.value=String(d.capacity);
+   capacity.disabled=editing;
+   const count=remaining(d).length;
+   pick('count').textContent=count===0&&full(d)?'Spent':count+(count===1?' spell':' spells')+(full(d)?' · Full':writing?'':' · '+(d.capacity-d.entries.length)+' open');
+   const list=pick('list');list.replaceChildren();
+   if(!d.entries.length)list.append(make('li',writing?'Choose each spell as it is written.':'Record the spells on this scroll.','sc10-empty'));
+   for(const [i,x] of d.entries.entries()){
+    const li=make('li',''), title=make('span',x.name);
+    const ref=x.spellId&&CharacterGlassSpellCatalog.entry(x.spellId);
+    title.append(make('small','Level '+x.level+(ref?' · '+ref.edition+' · '+ref.book+' p. '+ref.page:' · Custom')));
+    li.append(title);
+    if(wasSpent.has(x))li.replaceChildren(make('span','Used inscription','sc10-spent'));
+    else if(!original.has(x)){
+     const remove=button('Remove',()=>{d.entries.splice(i,1);render();query.focus();});
+     remove.setAttribute('aria-label','Remove '+x.name);li.append(remove);
+    }else{
+     const use=button(x.spent?'Undo':'Use',()=>{x.spent=!x.spent;render();pick('list').children[i]?.querySelector('button')?.focus();});
+     use.setAttribute('aria-label',(x.spent?'Undo use of ':'Use ')+x.name);
+     if(x.spent)li.className='sc10-spent';
+     li.append(use);
+    }
+    list.append(li);
+   }
+   pick('picker').hidden=full(d);
+   pick('fail').hidden=!writing||full(d);
+   pick('rules').textContent=writing?
+    'The DM rolls 1d6 once for a new scroll. The writer must know and be able to cast each spell. Wizards start at level 9, priests at 7. Allow one day per spell level. The DM resolves success privately. Failure leaves earlier spells in place and fills the rest with a cursed inscription.':
+    'Table 90 allows one to seven spells on a found scroll. Select the capacity of the original scroll. Wizard spells reach level 9 and priest spells level 7.';
+   if(d.entries.some(x=>x.failed))pick('rules').append(make('p','The last inscription failed. Resolve its curse when read.'));
+   pick('rules').append(make('p','AD&D 2e · Dungeon Master Guide, revised · pp. 117–119, 184, 195–196'));
+   filter();
+   if(d.entries.some(x=>x.spent&&!wasSpent.has(x)))pick('alert').textContent='Save erases the used spell permanently. Copying also uses it. Resolve casting or learning separately.';
+   else if(editing&&remaining(d).length)pick('alert').textContent='Use a spell after casting or copying it. Save to erase it from the scroll.';
+  }
+  function add(failed){
+   if(full(d)||pick('add').disabled)return;
+   const spell=CharacterGlassSpellCatalog.entry(choice.value);
+   const entry=spell?{name:spell.name,level:spell.level,spellId:spell.id}:{name:query.value.trim(),level:Number(level.value)};
+   if(failed)entry.failed=true;
+   d.entries.push(entry);query.value='';render();
+   if(!full(d))query.focus();else pick('list').lastElementChild.querySelector('button').focus();
+  }
+  type.onchange=()=>{d.type=type.value;levels();render();};
+  origin.onchange=()=>{d.origin=origin.value;d.capacity=d.origin==='found'?found:(scribed??=window.SepiaMerged.rules.die(6));render();};
+  capacity.onchange=()=>{
+   if(Number(capacity.value)<d.entries.length){capacity.value=d.capacity;pick('alert').textContent='Remove a draft spell before reducing capacity.';return;}
+   d.capacity=Number(capacity.value);
+   if(d.origin==='found')found=d.capacity;else scribed=d.capacity;
+   render();
+  };
+  query.oninput=filter;
+  query.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();if(!e.isComposing)add(false);}};
+  level.onchange=source.onchange=filter;
+  pick('add').onclick=()=>add(false);
+  pick('fail').onclick=()=>add(true);
+  levels();render();
+ }
+ return {fields,draft,editor,summary,brief,normalize};
+})();
+
 
 // Shared by the book browser, a character's spell inspector, and the Creator.
 // Show the original book material together with statistics and any character-specific notes.
@@ -14205,7 +14373,7 @@ function fromSepia(character,Core,options={}){
  for(const l of originalLocations.filter(l=>l.containerItem51)){assert(itemMap.has(l.containerItem51),'Container location refers to a missing item.');locationMap.set(l.id,itemMap.get(l.containerItem51));}
  const locate=(id,fallback)=>{if(id){assert(locationMap.has(id),'Missing storage location: '+id);return locationMap.get(id);}return locationMap.get(fallback)||'stored';};
  raw.locations=Object.entries(maps.locations).map(([id,l])=>({id,name:l.name||'Storage',carried:l.carrier==='character',capacityCn:nullable(l.capacity)}));
- raw.items=(c.inventory||[]).map(i=>{const id=itemMap.get(i.id),container=originalLocations.find(l=>l.containerItem51===i.id),slots=Object.entries(c.equipped||{}).filter(([,v])=>v===i.id).map(([k])=>k);maps.items[id]={original:copy(i),container:container?copy(container):null,slots};return SepiaIntelligentItems.apply({id,catalogId:i.catalogId||'',name:i.name,category:i.category||'custom',weaponType:i.weaponType||'',ac:nullable(i.ac??(i.category==='armor'?i.type:null)),qty:Number(i.qty??1),weightCn:nullable(i.weight),priceGp:nullable(i.cost),location:locate(i.placeId,i.category==='transport'?'transport':i.carried===false?'stored':'body'),container:!!container,capacityCn:nullable(container?.capacity),equipped:i.category==='shield'&&i.equipped===false?false:slots.length>0||!!i.equipped,equippedAs:i.equippedAs||slots.join(', '),notes:i.notes||'',...CharacterGlassLore.applyItem({},i.characterGlassKnowledge),characterGlassArmorCoverage:i.characterGlassArmorCoverage,characterGlassArtwork:i.characterGlassArtwork,characterGlassPlacements:i.characterGlassPlacements,characterGlassTransportMember:i.characterGlassTransportMember,characterGlassPackedDimensions:i.characterGlassPackedDimensions,...CharacterGlassPacking.fields(i),...CharacterGlassWater.fields(i)},i.intelligentItem);});
+ raw.items=(c.inventory||[]).map(i=>{const id=itemMap.get(i.id),container=originalLocations.find(l=>l.containerItem51===i.id),slots=Object.entries(c.equipped||{}).filter(([,v])=>v===i.id).map(([k])=>k);maps.items[id]={original:copy(i),container:container?copy(container):null,slots};return SepiaIntelligentItems.apply({id,catalogId:i.catalogId||'',name:i.name,category:i.category||'custom',weaponType:i.weaponType||'',ac:nullable(i.ac??(i.category==='armor'?i.type:null)),qty:Number(i.qty??1),weightCn:nullable(i.weight),priceGp:nullable(i.cost),location:locate(i.placeId,i.category==='transport'?'transport':i.carried===false?'stored':'body'),container:!!container,capacityCn:nullable(container?.capacity),equipped:i.category==='shield'&&i.equipped===false?false:slots.length>0||!!i.equipped,equippedAs:i.equippedAs||slots.join(', '),notes:i.notes||'',...CharacterGlassLore.applyItem({},i.characterGlassKnowledge),characterGlassArmorCoverage:i.characterGlassArmorCoverage,characterGlassArtwork:i.characterGlassArtwork,characterGlassPlacements:i.characterGlassPlacements,characterGlassTransportMember:i.characterGlassTransportMember,characterGlassPackedDimensions:i.characterGlassPackedDimensions,...CharacterGlassScrolls.fields(i),...CharacterGlassPacking.fields(i),...CharacterGlassWater.fields(i)},i.intelligentItem);});
  for(const row of raw.items)if(row.container)row.name=CharacterGlassPacking.inventoryName(row);
  // Mount cargo roots stay intact, with a linked transport row for Inventory controls.
  for(const animal of g.animals||[]){
@@ -14263,6 +14431,7 @@ function toSepia(character,ledger,options={}){
  c.inventory=ledgerItems.map(i=>SepiaIntelligentItems.apply({...copy((same?maps.items[i.id]?.original:null)||(options.catalog||[]).find(x=>x.id===i.catalogId)||{}),id:itemId.get(i.id),catalogId:i.catalogId||'custom',name:i.name,category:i.category,weaponType:i.weaponType,ac:i.ac??null,qty:i.qty,weight:i.weightCn??null,sepiaWeightUnknown:i.weightCn==null,cost:i.priceGp??null,placeId:loc(i.location),carried:carried(i.location)&&i.category!=='transport',container51:i.category==='transport'?false:!!i.container,equipped:!!i.equipped,equippedAs:i.equippedAs||'',notes:i.notes||'',unitVersion15:1},i.intelligentItem)).map((item,index)=>{
    const ledgerItem=ledgerItems[index];
    CharacterGlassWater.native(item,ledgerItem);
+   Object.assign(item,CharacterGlassScrolls.fields(ledgerItem));
    if(same&&!ledgerItem.equipped&&['armor','shield'].includes(ledgerItem.category)&&
     CharacterGlassDefenseEquipment.ledgerWorn(ledger,ledgerItem,ledgerItem.category))delete item.equipped;
    CharacterGlassLore.applyItem(item,ledgerItem.characterGlassKnowledge);
@@ -19058,7 +19227,7 @@ function safeParse(text){assert(typeof text==='string'&&text.length<=15000000,'B
 function mergeShape(base,input){if(!input||typeof input!=='object'||Array.isArray(input))return base;for(const k of Object.keys(base)){if(!(k in input))continue;const a=base[k],b=input[k];if(a&&typeof a==='object'&&!Array.isArray(a)){base[k]=mergeShape(a,b);}else if(Array.isArray(a)){if(Array.isArray(b))base[k]=copy(b).slice(0,1000);}else if(a===null){base[k]=nullable(b);}else if(typeof b===typeof a)base[k]=b;}return base;}
 function migrate(v){const c=fresh();c.id=typeof v.id==='string'?v.id:uid();for(const k of ['name','player','race','class','deity','location','gameDate','notes','background','languages','abilityMethod','created','updated'])if(typeof v[k]==='string')c[k]=v[k];c.allegiance=v.alignment==='Neutrality'?'Neutral':v.alignment||'Law';c.morality=['Good','Evil'].includes(v.ethos)?v.ethos:'Neutral';for(const [k] of ABILITIES)c.abilities[k]=nullable(v.abilities?.[k]);const raw=nullable(v.hp?.[v.class]);c.hpMax=raw===null?null:v.hpMode==='manual'?raw:Math.max(1,Math.min(6,Math.max(1,raw))+conMod(c.abilities.con))+(v.class==='fighter'?1:0);c.hpCurrent=nullable(v.currentHP?.[v.class])??c.hpMax;c.xp=n(v.xp?.[v.class]);c.coins={...c.coins,...v.coins};c.inventory=(v.inventory||[]).map(i=>({...copy(i),id:i.uid||uid(),catalogId:i.id||'',qty:n(i.qty,1),refund:n(i.cost),ac:i.category==='armor'?n(i.type):null}));c.equipped={...c.equipped,...v.equipped};c.mechanics.unarmoredAC=n(v.unarmoredAC,9);c.mechanics.acOverride=nullable(v.acOverride);c.mechanics.missileExtra=n(v.missileExtra);c.relaxed=!!v.relaxed;c.magic.known=(v.known||[]).map(name=>({id:uid(),name,level:1,notes:''}));if(v.prepared){const spell=c.magic.known.find(x=>x.name===v.prepared);if(spell)c.magic.prepared=[{id:uid(),spellId:spell.id,name:spell.name,level:1,spent:!!v.spellSpent}];}c.magic.notes=v.spellNotes||'';c.magic.turningEnabled=v.turningEnabled!==false;c.notes+=(c.notes?'\n\n':'')+'Imported from Lantern v1: review campaign alignment, AC and class profile. No Life Point was charged.';c.log=Array.isArray(v.log)?v.log.map(x=>({at:x.at||x.time||'',text:String(x.text||x.detail||x.label||'Imported entry')})):[];
  for(const k of ['fighter','mage','cleric']){const hp=nullable(v.hp?.[k]);c.hpTracks[k]={max:hp===null?null:v.hpMode==='manual'?hp:Math.max(1,hp+conMod(c.abilities.con))+(k==='fighter'?1:0),current:nullable(v.currentHP?.[k])};c.xpTracks[k]=n(v.xp?.[k]);}return c;}
-function normalizeCharacterBase(v){assert(v&&typeof v==='object','Invalid character.');const c=v.version===2?mergeShape(fresh(),v):migrate(v);if(v.version===2){if(v.combat?.attack&&typeof v.combat.attack==='object')c.combat.attack={total:clamp(v.combat.attack.total,1,10000),remaining:clamp(v.combat.attack.remaining,0,10000),startedRound:clamp(v.combat.attack.startedRound,1,100000),startedSegment:clamp(v.combat.attack.startedSegment,1,10)};if(v.hpTracks&&typeof v.hpTracks==='object')c.hpTracks=copy(v.hpTracks);if(v.xpTracks&&typeof v.xpTracks==='object')c.xpTracks=copy(v.xpTracks);}c.id=String(c.id).slice(0,100);for(const id of [c.class,c.race])assert(/^[a-zA-Z0-9_-]{1,80}$/.test(id)&&!['constructor','prototype','__proto__'].includes(id),'Invalid character class or race ID.');c.level=Math.round(clamp(c.level,1,100));c.xp=Math.floor(clamp(c.xp,0,1e12));c.reserveXP=Math.floor(clamp(c.reserveXP,0,1e12));for(const [k]of ABILITIES)c.abilities[k]=c.abilities[k]===null?null:clamp(c.abilities[k],1,30);for(const k of Object.keys(goldValue))c.coins[k]=Math.floor(clamp(c.coins[k],0,1e9));c.hpMax=c.hpMax===null?null:clamp(c.hpMax,0,1e6);c.hpCurrent=c.hpCurrent===null?null:clamp(c.hpCurrent,-1000,1e6);c.expert.feats=c.expert.feats.filter(x=>x&&typeof x.name==='string');c.expert.pool=c.expert.pool.filter(x=>typeof x==='string');c.summoner.creatures=c.summoner.creatures.filter(x=>x&&typeof x.name==='string').map(x=>({...x,id:String(x.id||uid()),hd:clamp(x.hd,0.01,9999),cost:nullable(x.cost)===null?null:clamp(x.cost,0,1e9),remaining:nullable(x.remaining),status:['active','form','stored'].includes(x.status)?x.status:'stored'}));c.inventory=c.inventory.filter(x=>x&&typeof x.name==='string').map(x=>SepiaIntelligentItems.apply({...x,id:String(x.id||uid()),qty:CharacterGlassWater.skin(x)&&Number(x.qty)>0?Number(x.qty):clamp(x.qty,1,x.unitVersion15===1?1e11:1e6),weight:nullable(x.weight)===null?null:clamp(x.weight,0,1e9),refund:clamp(x.refund,0,1e9)},x.intelligentItem)).map(item=>{CharacterGlassWater.native(item,item);CharacterGlassArtwork.apply(item,item.characterGlassArtwork);CharacterGlassItemPlacements.apply(item,item.characterGlassPlacements);if(item.characterGlassPackedDimensions!=null)item.characterGlassPackedDimensions=CharacterGlassHoldingBags.dimensions(item.characterGlassPackedDimensions);return CharacterGlassArmorCoverage.apply(CharacterGlassLore.applyItem(item,item.characterGlassKnowledge),item.characterGlassArmorCoverage);});const named=a=>a.filter(x=>x&&typeof x==='object'&&typeof x.name==='string');
+function normalizeCharacterBase(v){assert(v&&typeof v==='object','Invalid character.');const c=v.version===2?mergeShape(fresh(),v):migrate(v);if(v.version===2){if(v.combat?.attack&&typeof v.combat.attack==='object')c.combat.attack={total:clamp(v.combat.attack.total,1,10000),remaining:clamp(v.combat.attack.remaining,0,10000),startedRound:clamp(v.combat.attack.startedRound,1,100000),startedSegment:clamp(v.combat.attack.startedSegment,1,10)};if(v.hpTracks&&typeof v.hpTracks==='object')c.hpTracks=copy(v.hpTracks);if(v.xpTracks&&typeof v.xpTracks==='object')c.xpTracks=copy(v.xpTracks);}c.id=String(c.id).slice(0,100);for(const id of [c.class,c.race])assert(/^[a-zA-Z0-9_-]{1,80}$/.test(id)&&!['constructor','prototype','__proto__'].includes(id),'Invalid character class or race ID.');c.level=Math.round(clamp(c.level,1,100));c.xp=Math.floor(clamp(c.xp,0,1e12));c.reserveXP=Math.floor(clamp(c.reserveXP,0,1e12));for(const [k]of ABILITIES)c.abilities[k]=c.abilities[k]===null?null:clamp(c.abilities[k],1,30);for(const k of Object.keys(goldValue))c.coins[k]=Math.floor(clamp(c.coins[k],0,1e9));c.hpMax=c.hpMax===null?null:clamp(c.hpMax,0,1e6);c.hpCurrent=c.hpCurrent===null?null:clamp(c.hpCurrent,-1000,1e6);c.expert.feats=c.expert.feats.filter(x=>x&&typeof x.name==='string');c.expert.pool=c.expert.pool.filter(x=>typeof x==='string');c.summoner.creatures=c.summoner.creatures.filter(x=>x&&typeof x.name==='string').map(x=>({...x,id:String(x.id||uid()),hd:clamp(x.hd,0.01,9999),cost:nullable(x.cost)===null?null:clamp(x.cost,0,1e9),remaining:nullable(x.remaining),status:['active','form','stored'].includes(x.status)?x.status:'stored'}));c.inventory=c.inventory.filter(x=>x&&typeof x.name==='string').map(x=>SepiaIntelligentItems.apply({...x,id:String(x.id||uid()),qty:CharacterGlassWater.skin(x)&&Number(x.qty)>0?Number(x.qty):clamp(x.qty,1,x.unitVersion15===1?1e11:1e6),weight:nullable(x.weight)===null?null:clamp(x.weight,0,1e9),refund:clamp(x.refund,0,1e9)},x.intelligentItem)).map(item=>{CharacterGlassWater.native(item,item);Object.assign(item,CharacterGlassScrolls.fields(item));CharacterGlassArtwork.apply(item,item.characterGlassArtwork);CharacterGlassItemPlacements.apply(item,item.characterGlassPlacements);if(item.characterGlassPackedDimensions!=null)item.characterGlassPackedDimensions=CharacterGlassHoldingBags.dimensions(item.characterGlassPackedDimensions);return CharacterGlassArmorCoverage.apply(CharacterGlassLore.applyItem(item,item.characterGlassKnowledge),item.characterGlassArmorCoverage);});const named=a=>a.filter(x=>x&&typeof x==='object'&&typeof x.name==='string');
  c.psi.disciplines=named(c.psi.disciplines).map(x=>({...x,id:String(x.id||uid()),cost:nullable(x.cost),pool:['attack','defense'].includes(x.pool)?x.pool:'attack',mastery:String(x.mastery||''),notes:String(x.notes||'')}));for(const x of c.psi.disciplines)assert(x.cost===null||x.cost>=0,'Negative imported psionic cost rejected.');
  c.magic.known=named(c.magic.known).map(x=>({...x,id:String(x.id||uid()),level:Math.round(clamp(x.level,1,9))}));c.magic.prepared=named(c.magic.prepared).map(x=>({...x,id:String(x.id||uid()),level:Math.round(clamp(x.level,1,9)),spent:x.spent===true}));
  c.skills=named(c.skills).map(x=>({...x,id:String(x.id||uid()),target:nullable(x.target)===null?null:clamp(x.target,-100000,100000),notes:String(x.notes||'')}));
@@ -23882,7 +24051,7 @@ function printPassage83(item,label){
 const sourceReader83=(()=>{
  const library=B83.published83;
  const groups=library.entries;
- const portraits={"death-angels":{"alt":"An angel in a gold helmet holds a crescent scythe between two sweeping golden wings.","caption":"Death Angel","src":"assets/monsters-death-angels-7e49eb21fc5035e5.avif"},"goblins":{"alt":"A goblin with a notched ear peers past an upright spear and a battered round shield.","caption":"Goblin lookout","src":"assets/monsters-goblins-3c431a2f9ca83bdd.avif"},"dragons":{"alt":"A red dragon crouches over a coiled tail beneath two raised, leathery wings.","caption":"Dragon · Red dragon","src":"assets/monsters-dragons-15ca1fc56abe3c6a.avif"},"gelatinous-cubes":{"alt":"A helmet, coins and short sword hang inside a translucent blue-green cube.","caption":"Gelatinous Cube","src":"assets/monsters-gelatinous-cubes-4bf7679d0b0b8bd6.avif"},"great-hammerhead":{"alt":"A bronze-gray hammerhead shark twists into a turn, its high dorsal fin catching the light.","caption":"Great Hammerhead","src":"assets/monsters-great-hammerhead-d82690449107e18f.avif"},"shambling-mounds":{"alt":"A headless tangle of wet roots and ferns lumbers forward on two thick legs.","caption":"Shambling Mound","src":"assets/monsters-shambling-mounds-1ca77cb98571965b.avif"},"giant-wasps":{"alt":"A black and gold wasp hangs above a falling leaf, its amber wings spread.","caption":"Giant Wasp","src":"assets/monsters-giant-wasps-2621b06487cb334b.avif"},"ghosts":{"alt":"A crowned spirit reaches out as her tattered robes dissolve into pale green mist.","caption":"Ghost · Crowned spirit","src":"assets/monsters-ghosts-79ae8475003a3299.avif"},"draft-horses":{"alt":"A bay workhorse with a white blaze and feathered hooves wears a padded leather collar.","caption":"Draft Horse","src":"assets/monsters-draft-horses-c0807b4b5c3dc1d3.avif"},"ropers":{"alt":"A single amber eye and rows of pointed teeth look out from a craggy pillar with six curling strands.","caption":"Roper","src":"assets/monsters-ropers-f9658597ee367ac9.avif"},"aerial-servants":{"alt":"A blue spirit formed from swirling air.","caption":"Aerial Servant","src":"assets/monsters-aerial-servants-f2aba716daff0615.webp","legacy":true},"demogorgon":{"alt":"Two mandrill heads rise on scaled necks above a reptilian body with curling tentacles and a forked tail.","caption":"Demogorgon","src":"assets/monsters-demogorgon-90c9cce04f961357.avif"},"demon-type-i":{"alt":"A gaunt vulture demon with long clawed hands crouches under two raised brown wings.","caption":"Demon Type I","src":"assets/monsters-demon-type-i-f1d15b59b01659e9.avif"},"demon-type-ii":{"alt":"A warty, ochre toad with human arms reaches out with a broad hand.","caption":"Demon Type II","src":"assets/monsters-demon-type-ii-4545ffc9c7de6ffa.avif"},"demon-type-iii":{"alt":"A horned mastiff demon spreads its red pincers as a smaller pair of arms reaches from its chest.","caption":"Demon Type III","src":"assets/monsters-demon-type-iii-009b9b67e70f2305.avif"},"demon-type-iv":{"alt":"A tusked, boar-faced ape balances on one massive fist beneath a pair of tiny wings.","caption":"Demon Type IV","src":"assets/monsters-demon-type-iv-acd723febdfdc173.avif"},"demon-type-v":{"alt":"A six-armed, armored warrior brandishes four blades above the coils of a green and gold serpent.","caption":"Demon Type V","src":"assets/monsters-demon-type-v-6a61fd0ad6fdd97f.avif"},"demon-type-vi-balrogs":{"alt":"A red, bat-winged demon advances with a jagged sword and a many-lashed scourge.","caption":"Demon Type VI · Balrog","src":"assets/monsters-demon-type-vi-balrogs-a542bcc61df94443.avif"},"orcus":{"alt":"The ram-horned demon prince raises a skull-topped wand as his snake-headed tail rears beside him.","caption":"Orcus","src":"assets/monsters-orcus-647901c0b3eb99e0.avif"},"succubi":{"alt":"A woman in a dark red velvet gown holds a white flower between her outstretched bat wings.","caption":"Succubus","src":"assets/monsters-succubi-1044f9a237ee2bc4.avif"},"djinn":{"alt":"A silver-haired figure in blue robes rises from a column of air with a tiny whirlwind balanced above one hand.","caption":"Djinn","src":"assets/monsters-djinn-41d13e04c6e6e16a.avif"},"efreet":{"alt":"A brass-armored figure rises from a twisting column of fire, a second flame alight in his palm.","caption":"Efreet","src":"assets/monsters-efreet-abab7402cc514070.avif"},"rakshasa":{"alt":"A tiger-headed figure in a green brocade coat offers an open hand while smoking a long-stemmed pipe.","caption":"Rakshasa","src":"assets/monsters-rakshasa-364e8e5c4bac231d.avif"},"ghouls":{"alt":"A yellow-eyed ghoul crouches on a stone and reaches forward with long black claws.","caption":"Ghoul","src":"assets/monsters-ghouls-3e52a2560a078395.avif"},"liches":{"alt":"A skeletal sorcerer in tattered blue and green robes raises a green flame above a spellbook.","caption":"Lich","src":"assets/monsters-liches-01ab092fc236c3e2.avif"},"mummies":{"alt":"A linen-wrapped mummy wearing a jeweled scarab collar stretches out one hand.","caption":"Mummy","src":"assets/monsters-mummies-6b1080f82ea45e85.avif"},"shadows":{"alt":"A featureless silhouette rises from a patch of shadow on the flagstones, its fingers outlined in cold light.","caption":"Shadow","src":"assets/monsters-shadows-ac6ebd7138a81321.avif"},"skeletons":{"alt":"A bare skeleton in a rusted helmet stands guard with a short sword and a small red shield.","caption":"Skeleton","src":"assets/monsters-skeletons-44def8392c4179a4.avif"},"spectres":{"alt":"A translucent, white-bearded mariner opens his arms as his green robes dissolve into mist.","caption":"Spectre","src":"assets/monsters-spectres-d2e1054beeeedc0d.avif"},"vampires":{"alt":"A pale noblewoman lifts the red lining of her cloak as mist forms around her gown.","caption":"Vampire","src":"assets/monsters-vampires-610ef89c0c2e4a84.avif"},"wights":{"alt":"A white-eyed warrior in corroded mail and a mossy cloak reaches out beside a notched sword.","caption":"Wight","src":"assets/monsters-wights-52ecc6b803002e7d.avif"},"wraiths":{"alt":"A pointed hood and tattered violet robes stream behind a pale hand wearing a gold ring.","caption":"Wraith","src":"assets/monsters-wraiths-58b0ea33c7207cfe.avif"},"zombies":{"alt":"A glassy-eyed laborer shambles forward with a broken chain dragging from one ankle.","caption":"Zombie","src":"assets/monsters-zombies-e152c70ed6507038.avif"},"will-o-wisps":{"alt":"A blue-white orb sends a thin spark into the marsh water beside a stand of reeds.","caption":"Will-o’-Wisp","src":"assets/monsters-will-o-wisps-924970a35df13b6d.avif"},"invisible-stalkers":{"alt":"Golden dust and swirling leaves trace the outline of an invisible hunter, one foot pressing into the dust.","caption":"Invisible Stalker","src":"assets/monsters-invisible-stalkers-4a7c15ee1b677cce.avif"},"clay-golems":{"alt":"A broad golem of rough red clay raises one fist above its hollow eyes.","caption":"Clay Golem","src":"assets/monsters-clay-golems-57ae66cb1a242039.avif"},"flesh-golems":{"alt":"A gray-skinned giant with stitched limbs and a leather harness steps over a broken plank.","caption":"Flesh Golem","src":"assets/monsters-flesh-golems-a815f278f373c209.avif"},"golems":{"alt":"A black basalt guardian in a gold-edged headdress stands with its arms crossed and eyes glowing.","caption":"Golem · Basalt guardian","src":"assets/monsters-golems-e1a816a6e15793bc.avif"},"homunculi":{"alt":"A tiny green homunculus with leathery wings crouches on a brass inkwell behind a white quill.","caption":"Homunculus","src":"assets/monsters-homunculi-4d1c018ea3ee7eeb.avif"},"iron-golems":{"alt":"A crested iron warrior carries a heavy sword and exhales a thin trail of green vapor.","caption":"Iron Golem","src":"assets/monsters-iron-golems-2f169b0059b2379e.avif"},"magic-statues":{"alt":"A robed statue holding a sealed scroll points with a glint of gold at her fingertip.","caption":"Magic Statue","src":"assets/monsters-magic-statues-433c626e9e95d75d.avif"},"stone-golems":{"alt":"A stone golem crowned with carved sun rays strides forward with one palm outstretched.","caption":"Stone Golem","src":"assets/monsters-stone-golems-5496a12906759f0d.avif"},"elementals":{"alt":"A turquoise wave rises into a human shape with a crest of white foam on its raised arm.","caption":"Elemental · Water","src":"assets/monsters-elementals-f5b80feffff9d7eb.avif"},"wind-walkers":{"alt":"A red, serpentine wind walker spreads translucent wings of swirling violet and gold mist.","caption":"Wind Walker","src":"assets/monsters-wind-walkers-82c58115e68c2dcb.avif"},"gargoyles":{"alt":"A horned, bat-winged gargoyle crouches over a dripping stone waterspout.","caption":"Gargoyle","src":"assets/monsters-gargoyles-59140a1efb6ad1b6.avif"},"salamanders":{"alt":"A fiery salamander holds a spear and a small flame above coils of red and gold scales.","caption":"Salamander","src":"assets/monsters-salamanders-788e94b80973e3fa.avif"},"treants":{"alt":"A walking oak with a long beard of lichen cradles a sprouting acorn in a branchlike hand.","caption":"Treant","src":"assets/monsters-treants-f9fa38fb206ee8b9.avif"},"bandits":{"alt":"A masked outlaw in a rust-red hood crouches among fallen leaves, a short bow in hand.","caption":"Bandit","src":"assets/monsters-bandits-f0cda5391f2d1384.avif"},"berserkers":{"alt":"A red-bearded berserker charges with a steel axe raised in both hands.","caption":"Berserker","src":"assets/monsters-berserkers-461c2c67c4454169.avif"},"brigands":{"alt":"A mail-clad brigand extends a gloved hand for payment, his red shield at his side.","caption":"Brigand","src":"assets/monsters-brigands-2e7d5b7fbb899b0e.avif"},"buccaneers":{"alt":"A sailor braces a crossbow across his chest on a wet deck beside a coil of rope.","caption":"Buccaneer","src":"assets/monsters-buccaneers-6b0e097eb10aa670.avif"},"cavemen":{"alt":"A barefoot hunter in a spotted hide shades his eyes with a spiked club resting on his shoulder.","caption":"Caveman","src":"assets/monsters-cavemen-23716ca3c373c7c5.avif"},"dervishes":{"alt":"A white-bearded swordsman in billowing ivory robes presses prayer beads to his chest.","caption":"Dervish","src":"assets/monsters-dervishes-fed3ea2919db6e61.avif"},"druids":{"alt":"A green-robed druid raises a sprig of mistletoe above a gnarled wooden staff.","caption":"Druid","src":"assets/monsters-druids-79cd6389206532c0.avif"},"men":{"alt":"A traveler in an ochre tunic and blue cloak carries a blanket, pot and wooden pack frame.","caption":"Man · Wayfarer","src":"assets/monsters-men-4424be1a7fb4cd03.avif"},"nomads":{"alt":"A steppe archer in a blue coat rides a dun pony with a curved bow at her side.","caption":"Nomad","src":"assets/monsters-nomads-2927387558764181.avif"},"pirates":{"alt":"A pirate in a crimson headscarf grips the rigging and steps onto a broken rail with her curved sword drawn.","caption":"Pirate","src":"assets/monsters-pirates-718c072f861dae57.avif"},"dwarves":{"alt":"A broad dwarf with a braided beard wears blue scale armor and carries a warhammer and a teal shield.","caption":"Dwarf","src":"assets/monsters-dwarves-78d5420ac6bde059.avif"},"elves":{"alt":"An elven archer looks back over one shoulder, her gray-green cloak fading into wisps behind her.","caption":"Elf","src":"assets/monsters-elves-6b649b4dc6ad3d22.avif"},"bugbears":{"alt":"A shaggy bugbear with a spiked mace signals for silence.","caption":"Bugbear","src":"assets/monsters-bugbears-fb5adfa0b4a32730.avif"},"gnolls":{"alt":"A lanky, hook-nosed gnoll in a red cap carries a crescent-bladed polearm.","caption":"Gnoll","src":"assets/monsters-gnolls-536bdd65b89f1df2.avif"},"orcs":{"alt":"A tusked orc in mail braces a blue shield and short sword.","caption":"Orc","src":"assets/monsters-orcs-de9c3df2e56b7e7c.avif"},"trolls":{"alt":"A hunched green troll bares its teeth, its long claws nearly touching the ground.","caption":"Troll","src":"assets/monsters-trolls-ffec1e727ec09d90.avif"},"hobgoblins":{"alt":"An armored hobgoblin with a red helmet plume stands at attention with a spear.","caption":"Hobgoblin","src":"assets/monsters-hobgoblins-d4d258e57e0880c6.avif"},"kobolds":{"alt":"A small horned kobold holds a dagger beside a fallen acorn.","caption":"Kobold","src":"assets/monsters-kobolds-576d4817c069b99b.avif"},"lizard-men":{"alt":"A green-scaled lizard man wades through reeds with a spear and round shield.","caption":"Lizard Man","src":"assets/monsters-lizard-men-7322f8371ac0a514.avif"},"ogre-magi":{"alt":"A blue ogre mage in purple robes floats above the ground, spinning ice above one hand.","caption":"Ogre Mage","src":"assets/monsters-ogre-magi-97d84d787c6615a9.avif"},"ogres":{"alt":"A bald ogre carries a nail-studded club and a pouch spilling gold.","caption":"Ogre","src":"assets/monsters-ogres-27e92fe4caf8d3b7.avif"},"titans":{"alt":"A golden-armored titan holds a swirl of light over a broken column.","caption":"Titan","src":"assets/monsters-titans-ddce1f9a4f51b307.avif"},"storm-giants":{"alt":"A sea-green storm giant calls lightning down over the surf.","caption":"Storm Giant","src":"assets/monsters-storm-giants-a1865f34510d188f.avif"},"giants":{"alt":"A hill giant raises a boulder with a sack of treasure slung across his back.","caption":"Giant · Hill giant","src":"assets/monsters-giants-b4a4d56442ac45a9.avif"},"aquatic-elves":{"alt":"An aquatic elf swims above eelgrass with a bone-tipped spear and a net of shells.","caption":"Aquatic Elf","src":"assets/monsters-aquatic-elves-ab740e452e5680e4.avif"},"centaurs":{"alt":"A spear-bearing centaur with a chestnut coat steps over ferns.","caption":"Centaur","src":"assets/monsters-centaurs-e7b33bc0ec7eb43a.avif"},"dryads":{"alt":"A dryad in autumn leaves steps from an oak with one arm still joined to its bark.","caption":"Dryad","src":"assets/monsters-dryads-1ebd5e76dd54cffd.avif"},"harpies":{"alt":"A singing harpy spreads copper wings and grips a crag with eagle talons.","caption":"Harpy","src":"assets/monsters-harpies-ae116766314b1dcc.avif"},"leprechauns":{"alt":"A running leprechaun clutches a gold brooch as his trailing shoe vanishes.","caption":"Leprechaun","src":"assets/monsters-leprechauns-e6b60b162393e61a.avif"},"lycanthropes":{"alt":"A gray werewolf in a torn red cloak bares its teeth and claws.","caption":"Lycanthrope · Werewolf","src":"assets/monsters-lycanthropes-cd09cba8a70be72d.avif"},"wererats-rat-men":{"alt":"A hooded wererat carries a sword and a ring of iron keys.","caption":"Wererat","src":"assets/monsters-wererats-rat-men-642e854c351cd913.avif"},"gnomes":{"alt":"A gnome with a long white beard raises a lantern and leans on a pick.","caption":"Gnome","src":"assets/monsters-gnomes-4c61b57e51e7a1f8.avif"},"hobbits":{"alt":"A barefoot hobbit in a green cloak readies a sling and stone.","caption":"Hobbit","src":"assets/monsters-hobbits-62b82b20e53a9ee1.avif"},"su-monsters":{"alt":"An inverted su-monster hangs from a branch by its hind feet, its clawed hands reaching down.","caption":"Su-monster","src":"assets/monsters-su-monsters-15fbab494508e4c3.avif"},"pixies":{"alt":"A winged pixie archer hovers over a dandelion as seeds drift off.","caption":"Pixie","src":"assets/monsters-pixies-6d6c83fcf698303d.avif"},"nixies-water-sprites":{"alt":"A nixie beckons from a lily pad with a javelin at her side.","caption":"Nixie","src":"assets/monsters-nixies-water-sprites-44e37b921ad72564.avif"},"heavy-horses":{"caption":"Heavy Horse","alt":"A black warhorse in a steel face guard and crimson saddlecloth lifts a feathered hoof.","src":"assets/monsters-heavy-horses-80a815d7f3070581.avif"},"light-horses":{"caption":"Light Horse","alt":"A chestnut with a flaxen mane and tail trots through dust.","src":"assets/monsters-light-horses-889d476157128a7e.avif"},"medium-horses":{"caption":"Medium Horse","alt":"A dapple-gray horse stands saddled with a bedroll and leather bags.","src":"assets/monsters-medium-horses-e895575393e491e2.avif"},"mules":{"caption":"Mule","alt":"A long-eared brown mule carries panniers down a rocky trail.","src":"assets/monsters-mules-e6fe8bc99a86e9bd.avif"},"pegasi":{"caption":"Pegasus","alt":"A white horse spreads its feathered wings as it leaps from a crag.","src":"assets/monsters-pegasi-3c83a01ea3e0c90f.avif"},"unicorns":{"caption":"Unicorn","alt":"An ivory unicorn with a golden spiral horn and tufted tail steps among blue flowers.","src":"assets/monsters-unicorns-48ba990ad5032e50.avif"},"griffons":{"caption":"Griffon","alt":"A tawny lion with an eagle’s head, wings and foreclaws stands on a rock.","src":"assets/monsters-griffons-8d45be9520d535c7.avif"},"hippogriffs":{"caption":"Hippogriff","alt":"A falcon-headed beast with chestnut equine hindquarters spreads its slate wings.","src":"assets/monsters-hippogriffs-f8293ed9f88a6704.avif"},"rocs":{"caption":"Roc","alt":"A great russet eagle grips a mountain peak in its talons.","src":"assets/monsters-rocs-37a47a778ba531c3.avif"},"ki-rin":{"caption":"Ki-Rin","alt":"A horned, gold-scaled steed with a flowing white mane runs on clouds.","src":"assets/monsters-ki-rin-afdef4d27256ca6e.avif"},"lammasu":{"caption":"Lammasu","alt":"A human-headed winged lion wears a gold circlet and a blue collar.","src":"assets/monsters-lammasu-6494ce2c88c0a6f2.avif"},"shedu":{"caption":"Shedu","alt":"A winged bull with a crowned, bearded human head lifts a hoof.","src":"assets/monsters-shedu-b28b026a60cf95df.avif"},"basilisks":{"alt":"An eight-legged ochre reptile with a spiny back fixes its gaze on the viewer.","caption":"Basilisk","src":"assets/monsters-basilisks-491b31f7fd72f328.avif"},"catoblepas":{"alt":"A shaggy marsh beast lowers its heavy tusked head on a long neck.","caption":"Catoblepas","src":"assets/monsters-catoblepas-0245ecf823afb067.avif"},"chimeras":{"alt":"Goat, lion and dragon heads rise from one body framed by leathery wings.","caption":"Chimera","src":"assets/monsters-chimeras-4d1f876e7ff8b460.avif"},"cockatrices":{"alt":"A red-combed rooster spreads reptilian wings above a curling serpent tail.","caption":"Cockatrice","src":"assets/monsters-cockatrices-99d87d893bfea981.avif"},"couatl":{"alt":"A feathered green serpent spreads bright turquoise wings.","caption":"Couatl","src":"assets/monsters-couatl-79ec5bf38dc95eca.avif"},"displacer-beasts":{"alt":"Two barbed tentacles arc over the shoulders of a prowling six-legged black cat.","caption":"Displacer Beast","src":"assets/monsters-displacer-beasts-79edd2287b73960c.avif"},"gorgons":{"alt":"An iron-scaled bull exhales a plume of pale green vapor.","caption":"Gorgon","src":"assets/monsters-gorgons-eb7ce2d437cb70a0.avif"},"manticores":{"alt":"A human-faced lion crouches beneath batlike wings and a tail tipped with spikes.","caption":"Manticore","src":"assets/monsters-manticores-35b3c3e0b8d3e0e7.avif"},"owl-bears":{"alt":"A rearing bear with a feathered owl head reaches out with long hooked claws.","caption":"Owl Bear","src":"assets/monsters-owl-bears-b792d34c02dff874.avif"},"fire-lizards":{"alt":"A mottled gray, wingless reptile breathes a short jet of flame.","caption":"Fire Lizard","src":"assets/monsters-fire-lizards-b9526e8ee0b9082c.avif"},"hydras":{"alt":"A five-headed reptile raises its long necks in a fan.","caption":"Hydra","src":"assets/monsters-hydras-be6cb3794b108316.avif"},"wyverns":{"alt":"A two-legged dragon unfurls its wings above a barbed tail.","caption":"Wyvern","src":"assets/monsters-wyverns-bdd3eaca4c1938ec.avif"}};
+ const portraits={"death-angels":{"alt":"An angel in a gold helmet holds a crescent scythe between two sweeping golden wings.","caption":"Death Angel","src":"assets/monsters-death-angels-7e49eb21fc5035e5.avif"},"goblins":{"alt":"A goblin with a notched ear peers past an upright spear and a battered round shield.","caption":"Goblin lookout","src":"assets/monsters-goblins-3c431a2f9ca83bdd.avif"},"dragons":{"alt":"A red dragon crouches over a coiled tail beneath two raised, leathery wings.","caption":"Dragon · Red dragon","src":"assets/monsters-dragons-15ca1fc56abe3c6a.avif"},"gelatinous-cubes":{"alt":"A helmet, coins and short sword hang inside a translucent blue-green cube.","caption":"Gelatinous Cube","src":"assets/monsters-gelatinous-cubes-4bf7679d0b0b8bd6.avif"},"great-hammerhead":{"alt":"A bronze-gray hammerhead shark twists into a turn, its high dorsal fin catching the light.","caption":"Great Hammerhead","src":"assets/monsters-great-hammerhead-d82690449107e18f.avif"},"shambling-mounds":{"alt":"A headless tangle of wet roots and ferns lumbers forward on two thick legs.","caption":"Shambling Mound","src":"assets/monsters-shambling-mounds-1ca77cb98571965b.avif"},"giant-wasps":{"alt":"A black and gold wasp hangs above a falling leaf, its amber wings spread.","caption":"Giant Wasp","src":"assets/monsters-giant-wasps-2621b06487cb334b.avif"},"ghosts":{"alt":"A crowned spirit reaches out as her tattered robes dissolve into pale green mist.","caption":"Ghost · Crowned spirit","src":"assets/monsters-ghosts-79ae8475003a3299.avif"},"draft-horses":{"alt":"A bay workhorse with a white blaze and feathered hooves wears a padded leather collar.","caption":"Draft Horse","src":"assets/monsters-draft-horses-c0807b4b5c3dc1d3.avif"},"ropers":{"alt":"A single amber eye and rows of pointed teeth look out from a craggy pillar with six curling strands.","caption":"Roper","src":"assets/monsters-ropers-f9658597ee367ac9.avif"},"aerial-servants":{"alt":"A blue spirit formed from swirling air.","caption":"Aerial Servant","src":"assets/monsters-aerial-servants-f2aba716daff0615.webp","legacy":true},"demogorgon":{"alt":"Two mandrill heads rise on scaled necks above a reptilian body with curling tentacles and a forked tail.","caption":"Demogorgon","src":"assets/monsters-demogorgon-90c9cce04f961357.avif"},"demon-type-i":{"alt":"A gaunt vulture demon with long clawed hands crouches under two raised brown wings.","caption":"Demon Type I","src":"assets/monsters-demon-type-i-f1d15b59b01659e9.avif"},"demon-type-ii":{"alt":"A warty, ochre toad with human arms reaches out with a broad hand.","caption":"Demon Type II","src":"assets/monsters-demon-type-ii-4545ffc9c7de6ffa.avif"},"demon-type-iii":{"alt":"A horned mastiff demon spreads its red pincers as a smaller pair of arms reaches from its chest.","caption":"Demon Type III","src":"assets/monsters-demon-type-iii-009b9b67e70f2305.avif"},"demon-type-iv":{"alt":"A tusked, boar-faced ape balances on one massive fist beneath a pair of tiny wings.","caption":"Demon Type IV","src":"assets/monsters-demon-type-iv-acd723febdfdc173.avif"},"demon-type-v":{"alt":"A six-armed, armored warrior brandishes four blades above the coils of a green and gold serpent.","caption":"Demon Type V","src":"assets/monsters-demon-type-v-6a61fd0ad6fdd97f.avif"},"demon-type-vi-balrogs":{"alt":"A red, bat-winged demon advances with a jagged sword and a many-lashed scourge.","caption":"Demon Type VI · Balrog","src":"assets/monsters-demon-type-vi-balrogs-a542bcc61df94443.avif"},"orcus":{"alt":"The ram-horned demon prince raises a skull-topped wand as his snake-headed tail rears beside him.","caption":"Orcus","src":"assets/monsters-orcus-647901c0b3eb99e0.avif"},"succubi":{"alt":"A woman in a dark red velvet gown holds a white flower between her outstretched bat wings.","caption":"Succubus","src":"assets/monsters-succubi-1044f9a237ee2bc4.avif"},"djinn":{"alt":"A silver-haired figure in blue robes rises from a column of air with a tiny whirlwind balanced above one hand.","caption":"Djinn","src":"assets/monsters-djinn-41d13e04c6e6e16a.avif"},"efreet":{"alt":"A brass-armored figure rises from a twisting column of fire, a second flame alight in his palm.","caption":"Efreet","src":"assets/monsters-efreet-abab7402cc514070.avif"},"rakshasa":{"alt":"A tiger-headed figure in a green brocade coat offers an open hand while smoking a long-stemmed pipe.","caption":"Rakshasa","src":"assets/monsters-rakshasa-364e8e5c4bac231d.avif"},"ghouls":{"alt":"A yellow-eyed ghoul crouches on a stone and reaches forward with long black claws.","caption":"Ghoul","src":"assets/monsters-ghouls-3e52a2560a078395.avif"},"liches":{"alt":"A skeletal sorcerer in tattered blue and green robes raises a green flame above a spellbook.","caption":"Lich","src":"assets/monsters-liches-01ab092fc236c3e2.avif"},"mummies":{"alt":"A linen-wrapped mummy wearing a jeweled scarab collar stretches out one hand.","caption":"Mummy","src":"assets/monsters-mummies-6b1080f82ea45e85.avif"},"shadows":{"alt":"A featureless silhouette rises from a patch of shadow on the flagstones, its fingers outlined in cold light.","caption":"Shadow","src":"assets/monsters-shadows-ac6ebd7138a81321.avif"},"skeletons":{"alt":"A bare skeleton in a rusted helmet stands guard with a short sword and a small red shield.","caption":"Skeleton","src":"assets/monsters-skeletons-44def8392c4179a4.avif"},"spectres":{"alt":"A translucent, white-bearded mariner opens his arms as his green robes dissolve into mist.","caption":"Spectre","src":"assets/monsters-spectres-d2e1054beeeedc0d.avif"},"vampires":{"alt":"A pale noblewoman lifts the red lining of her cloak as mist forms around her gown.","caption":"Vampire","src":"assets/monsters-vampires-610ef89c0c2e4a84.avif"},"wights":{"alt":"A white-eyed warrior in corroded mail and a mossy cloak reaches out beside a notched sword.","caption":"Wight","src":"assets/monsters-wights-52ecc6b803002e7d.avif"},"wraiths":{"alt":"A pointed hood and tattered violet robes stream behind a pale hand wearing a gold ring.","caption":"Wraith","src":"assets/monsters-wraiths-58b0ea33c7207cfe.avif"},"zombies":{"alt":"A glassy-eyed laborer shambles forward with a broken chain dragging from one ankle.","caption":"Zombie","src":"assets/monsters-zombies-e152c70ed6507038.avif"},"will-o-wisps":{"alt":"A blue-white orb sends a thin spark into the marsh water beside a stand of reeds.","caption":"Will-o’-Wisp","src":"assets/monsters-will-o-wisps-924970a35df13b6d.avif"},"invisible-stalkers":{"alt":"Golden dust and swirling leaves trace the outline of an invisible hunter, one foot pressing into the dust.","caption":"Invisible Stalker","src":"assets/monsters-invisible-stalkers-4a7c15ee1b677cce.avif"},"clay-golems":{"alt":"A broad golem of rough red clay raises one fist above its hollow eyes.","caption":"Clay Golem","src":"assets/monsters-clay-golems-57ae66cb1a242039.avif"},"flesh-golems":{"alt":"A gray-skinned giant with stitched limbs and a leather harness steps over a broken plank.","caption":"Flesh Golem","src":"assets/monsters-flesh-golems-a815f278f373c209.avif"},"golems":{"alt":"A black basalt guardian in a gold-edged headdress stands with its arms crossed and eyes glowing.","caption":"Golem · Basalt guardian","src":"assets/monsters-golems-e1a816a6e15793bc.avif"},"homunculi":{"alt":"A tiny green homunculus with leathery wings crouches on a brass inkwell behind a white quill.","caption":"Homunculus","src":"assets/monsters-homunculi-4d1c018ea3ee7eeb.avif"},"iron-golems":{"alt":"A crested iron warrior carries a heavy sword and exhales a thin trail of green vapor.","caption":"Iron Golem","src":"assets/monsters-iron-golems-2f169b0059b2379e.avif"},"magic-statues":{"alt":"A robed statue holding a sealed scroll points with a glint of gold at her fingertip.","caption":"Magic Statue","src":"assets/monsters-magic-statues-433c626e9e95d75d.avif"},"stone-golems":{"alt":"A stone golem crowned with carved sun rays strides forward with one palm outstretched.","caption":"Stone Golem","src":"assets/monsters-stone-golems-5496a12906759f0d.avif"},"elementals":{"alt":"A turquoise wave rises into a human shape with a crest of white foam on its raised arm.","caption":"Elemental · Water","src":"assets/monsters-elementals-f5b80feffff9d7eb.avif"},"wind-walkers":{"alt":"A red, serpentine wind walker spreads translucent wings of swirling violet and gold mist.","caption":"Wind Walker","src":"assets/monsters-wind-walkers-82c58115e68c2dcb.avif"},"gargoyles":{"alt":"A horned, bat-winged gargoyle crouches over a dripping stone waterspout.","caption":"Gargoyle","src":"assets/monsters-gargoyles-59140a1efb6ad1b6.avif"},"salamanders":{"alt":"A fiery salamander holds a spear and a small flame above coils of red and gold scales.","caption":"Salamander","src":"assets/monsters-salamanders-788e94b80973e3fa.avif"},"treants":{"alt":"A walking oak with a long beard of lichen cradles a sprouting acorn in a branchlike hand.","caption":"Treant","src":"assets/monsters-treants-f9fa38fb206ee8b9.avif"},"bandits":{"alt":"A masked outlaw in a rust-red hood crouches among fallen leaves, a short bow in hand.","caption":"Bandit","src":"assets/monsters-bandits-f0cda5391f2d1384.avif"},"berserkers":{"alt":"A red-bearded berserker charges with a steel axe raised in both hands.","caption":"Berserker","src":"assets/monsters-berserkers-461c2c67c4454169.avif"},"brigands":{"alt":"A mail-clad brigand extends a gloved hand for payment, his red shield at his side.","caption":"Brigand","src":"assets/monsters-brigands-2e7d5b7fbb899b0e.avif"},"buccaneers":{"alt":"A sailor braces a crossbow across his chest on a wet deck beside a coil of rope.","caption":"Buccaneer","src":"assets/monsters-buccaneers-6b0e097eb10aa670.avif"},"cavemen":{"alt":"A barefoot hunter in a spotted hide shades his eyes with a spiked club resting on his shoulder.","caption":"Caveman","src":"assets/monsters-cavemen-23716ca3c373c7c5.avif"},"dervishes":{"alt":"A white-bearded swordsman in billowing ivory robes presses prayer beads to his chest.","caption":"Dervish","src":"assets/monsters-dervishes-fed3ea2919db6e61.avif"},"druids":{"alt":"A green-robed druid raises a sprig of mistletoe above a gnarled wooden staff.","caption":"Druid","src":"assets/monsters-druids-79cd6389206532c0.avif"},"men":{"alt":"A traveler in an ochre tunic and blue cloak carries a blanket, pot and wooden pack frame.","caption":"Man · Wayfarer","src":"assets/monsters-men-4424be1a7fb4cd03.avif"},"nomads":{"alt":"A steppe archer in a blue coat rides a dun pony with a curved bow at her side.","caption":"Nomad","src":"assets/monsters-nomads-2927387558764181.avif"},"pirates":{"alt":"A pirate in a crimson headscarf grips the rigging and steps onto a broken rail with her curved sword drawn.","caption":"Pirate","src":"assets/monsters-pirates-718c072f861dae57.avif"},"dwarves":{"alt":"A broad dwarf with a braided beard wears blue scale armor and carries a warhammer and a teal shield.","caption":"Dwarf","src":"assets/monsters-dwarves-78d5420ac6bde059.avif"},"elves":{"alt":"An elven archer looks back over one shoulder, her gray-green cloak fading into wisps behind her.","caption":"Elf","src":"assets/monsters-elves-6b649b4dc6ad3d22.avif"},"bugbears":{"alt":"A shaggy bugbear with a spiked mace signals for silence.","caption":"Bugbear","src":"assets/monsters-bugbears-fb5adfa0b4a32730.avif"},"gnolls":{"alt":"A lanky, hook-nosed gnoll in a red cap carries a crescent-bladed polearm.","caption":"Gnoll","src":"assets/monsters-gnolls-536bdd65b89f1df2.avif"},"orcs":{"alt":"A tusked orc in mail braces a blue shield and short sword.","caption":"Orc","src":"assets/monsters-orcs-de9c3df2e56b7e7c.avif"},"trolls":{"alt":"A hunched green troll bares its teeth, its long claws nearly touching the ground.","caption":"Troll","src":"assets/monsters-trolls-ffec1e727ec09d90.avif"},"hobgoblins":{"alt":"An armored hobgoblin with a red helmet plume stands at attention with a spear.","caption":"Hobgoblin","src":"assets/monsters-hobgoblins-d4d258e57e0880c6.avif"},"kobolds":{"alt":"A small horned kobold holds a dagger beside a fallen acorn.","caption":"Kobold","src":"assets/monsters-kobolds-576d4817c069b99b.avif"},"lizard-men":{"alt":"A green-scaled lizard man wades through reeds with a spear and round shield.","caption":"Lizard Man","src":"assets/monsters-lizard-men-7322f8371ac0a514.avif"},"ogre-magi":{"alt":"A blue ogre mage in purple robes floats above the ground, spinning ice above one hand.","caption":"Ogre Mage","src":"assets/monsters-ogre-magi-97d84d787c6615a9.avif"},"ogres":{"alt":"A bald ogre carries a nail-studded club and a pouch spilling gold.","caption":"Ogre","src":"assets/monsters-ogres-27e92fe4caf8d3b7.avif"},"titans":{"alt":"A golden-armored titan holds a swirl of light over a broken column.","caption":"Titan","src":"assets/monsters-titans-ddce1f9a4f51b307.avif"},"storm-giants":{"alt":"A sea-green storm giant calls lightning down over the surf.","caption":"Storm Giant","src":"assets/monsters-storm-giants-a1865f34510d188f.avif"},"giants":{"alt":"A hill giant raises a boulder with a sack of treasure slung across his back.","caption":"Giant · Hill giant","src":"assets/monsters-giants-b4a4d56442ac45a9.avif"},"aquatic-elves":{"alt":"An aquatic elf swims above eelgrass with a bone-tipped spear and a net of shells.","caption":"Aquatic Elf","src":"assets/monsters-aquatic-elves-ab740e452e5680e4.avif"},"centaurs":{"alt":"A spear-bearing centaur with a chestnut coat steps over ferns.","caption":"Centaur","src":"assets/monsters-centaurs-e7b33bc0ec7eb43a.avif"},"dryads":{"alt":"A dryad in autumn leaves steps from an oak with one arm still joined to its bark.","caption":"Dryad","src":"assets/monsters-dryads-1ebd5e76dd54cffd.avif"},"harpies":{"alt":"A singing harpy spreads copper wings and grips a crag with eagle talons.","caption":"Harpy","src":"assets/monsters-harpies-ae116766314b1dcc.avif"},"leprechauns":{"alt":"A running leprechaun clutches a gold brooch as his trailing shoe vanishes.","caption":"Leprechaun","src":"assets/monsters-leprechauns-e6b60b162393e61a.avif"},"lycanthropes":{"alt":"A gray werewolf in a torn red cloak bares its teeth and claws.","caption":"Lycanthrope · Werewolf","src":"assets/monsters-lycanthropes-cd09cba8a70be72d.avif"},"wererats-rat-men":{"alt":"A hooded wererat carries a sword and a ring of iron keys.","caption":"Wererat","src":"assets/monsters-wererats-rat-men-642e854c351cd913.avif"},"gnomes":{"alt":"A gnome with a long white beard raises a lantern and leans on a pick.","caption":"Gnome","src":"assets/monsters-gnomes-4c61b57e51e7a1f8.avif"},"hobbits":{"alt":"A barefoot hobbit in a green cloak readies a sling and stone.","caption":"Hobbit","src":"assets/monsters-hobbits-62b82b20e53a9ee1.avif"},"su-monsters":{"alt":"An inverted su-monster hangs from a branch by its hind feet, its clawed hands reaching down.","caption":"Su-monster","src":"assets/monsters-su-monsters-15fbab494508e4c3.avif"},"pixies":{"alt":"A winged pixie archer hovers over a dandelion as seeds drift off.","caption":"Pixie","src":"assets/monsters-pixies-6d6c83fcf698303d.avif"},"nixies-water-sprites":{"alt":"A nixie beckons from a lily pad with a javelin at her side.","caption":"Nixie","src":"assets/monsters-nixies-water-sprites-44e37b921ad72564.avif"},"heavy-horses":{"caption":"Heavy Horse","alt":"A black warhorse in a steel face guard and crimson saddlecloth lifts a feathered hoof.","src":"assets/monsters-heavy-horses-80a815d7f3070581.avif"},"light-horses":{"caption":"Light Horse","alt":"A chestnut with a flaxen mane and tail trots through dust.","src":"assets/monsters-light-horses-889d476157128a7e.avif"},"medium-horses":{"caption":"Medium Horse","alt":"A dapple-gray horse stands saddled with a bedroll and leather bags.","src":"assets/monsters-medium-horses-e895575393e491e2.avif"},"mules":{"caption":"Mule","alt":"A long-eared brown mule carries panniers down a rocky trail.","src":"assets/monsters-mules-e6fe8bc99a86e9bd.avif"},"pegasi":{"caption":"Pegasus","alt":"A white horse spreads its feathered wings as it leaps from a crag.","src":"assets/monsters-pegasi-3c83a01ea3e0c90f.avif"},"unicorns":{"caption":"Unicorn","alt":"An ivory unicorn with a golden spiral horn and tufted tail steps among blue flowers.","src":"assets/monsters-unicorns-48ba990ad5032e50.avif"},"griffons":{"caption":"Griffon","alt":"A tawny lion with an eagle’s head, wings and foreclaws stands on a rock.","src":"assets/monsters-griffons-8d45be9520d535c7.avif"},"hippogriffs":{"caption":"Hippogriff","alt":"A falcon-headed beast with chestnut equine hindquarters spreads its slate wings.","src":"assets/monsters-hippogriffs-f8293ed9f88a6704.avif"},"rocs":{"caption":"Roc","alt":"A great russet eagle grips a mountain peak in its talons.","src":"assets/monsters-rocs-37a47a778ba531c3.avif"},"ki-rin":{"caption":"Ki-Rin","alt":"A horned, gold-scaled steed with a flowing white mane runs on clouds.","src":"assets/monsters-ki-rin-afdef4d27256ca6e.avif"},"lammasu":{"caption":"Lammasu","alt":"A human-headed winged lion wears a gold circlet and a blue collar.","src":"assets/monsters-lammasu-6494ce2c88c0a6f2.avif"},"shedu":{"caption":"Shedu","alt":"A winged bull with a crowned, bearded human head lifts a hoof.","src":"assets/monsters-shedu-b28b026a60cf95df.avif"},"basilisks":{"alt":"An eight-legged ochre reptile with a spiny back fixes its gaze on the viewer.","caption":"Basilisk","src":"assets/monsters-basilisks-491b31f7fd72f328.avif"},"catoblepas":{"alt":"A shaggy marsh beast lowers its heavy tusked head on a long neck.","caption":"Catoblepas","src":"assets/monsters-catoblepas-0245ecf823afb067.avif"},"chimeras":{"alt":"Goat, lion and dragon heads rise from one body framed by leathery wings.","caption":"Chimera","src":"assets/monsters-chimeras-4d1f876e7ff8b460.avif"},"cockatrices":{"alt":"A red-combed rooster spreads reptilian wings above a curling serpent tail.","caption":"Cockatrice","src":"assets/monsters-cockatrices-99d87d893bfea981.avif"},"couatl":{"alt":"A feathered green serpent spreads bright turquoise wings.","caption":"Couatl","src":"assets/monsters-couatl-79ec5bf38dc95eca.avif"},"displacer-beasts":{"alt":"Two barbed tentacles arc over the shoulders of a prowling six-legged black cat.","caption":"Displacer Beast","src":"assets/monsters-displacer-beasts-79edd2287b73960c.avif"},"gorgons":{"alt":"An iron-scaled bull exhales a plume of pale green vapor.","caption":"Gorgon","src":"assets/monsters-gorgons-eb7ce2d437cb70a0.avif"},"manticores":{"alt":"A human-faced lion crouches beneath batlike wings and a tail tipped with spikes.","caption":"Manticore","src":"assets/monsters-manticores-35b3c3e0b8d3e0e7.avif"},"owl-bears":{"alt":"A rearing bear with a feathered owl head reaches out with long hooked claws.","caption":"Owl Bear","src":"assets/monsters-owl-bears-b792d34c02dff874.avif"},"fire-lizards":{"alt":"A mottled gray, wingless reptile breathes a short jet of flame.","caption":"Fire Lizard","src":"assets/monsters-fire-lizards-b9526e8ee0b9082c.avif"},"hydras":{"alt":"A five-headed reptile raises its long necks in a fan.","caption":"Hydra","src":"assets/monsters-hydras-be6cb3794b108316.avif"},"wyverns":{"alt":"A two-legged dragon unfurls its wings above a barbed tail.","caption":"Wyvern","src":"assets/monsters-wyverns-bdd3eaca4c1938ec.avif"},"guardian-nagas":{"alt":"An upright green cobra flares its gold-spotted hood above a heavy coil.","caption":"Guardian Naga","src":"assets/monsters-guardian-nagas-e016c5c32dbcd324.avif"},"spirit-nagas":{"alt":"An amber-eyed human face rises on a black and crimson banded serpent.","caption":"Spirit Naga","src":"assets/monsters-spirit-nagas-a625ff9d52f55e5b.avif"},"water-nagas":{"alt":"A turquoise serpent with a translucent dorsal frill swims in an open curve.","caption":"Water Naga","src":"assets/monsters-water-nagas-e006c9cce70ae3a8.avif"},"medusae":{"alt":"A woman with living asps for hair raises one hand above her dark green coils.","caption":"Medusa","src":"assets/monsters-medusae-cca240d98afb82f6.avif"},"hell-hounds":{"alt":"A rust-red hound bares its fangs and breathes a narrow stream of fire.","caption":"Hell Hound","src":"assets/monsters-hell-hounds-83db7007aad9a098.avif"},"blink-dogs":{"alt":"A golden dog leaps forward with blue wisps trailing behind.","caption":"Blink Dog","src":"assets/monsters-blink-dogs-b1a71f13a169c01d.avif"},"doppelgangers":{"alt":"A cloaked traveler has a half-human, half-gray face and one blank white eye.","caption":"Doppelganger","src":"assets/monsters-doppelgangers-e3c6de5899d34a83.avif"},"yeti":{"alt":"A white-furred ape with piercing blue eyes reaches out a clawed hand.","caption":"Yeti","src":"assets/monsters-yeti-2eebe3be4e4a1776.avif"},"minotaurs":{"alt":"A bull-headed warrior in bronze armor holds a heavy axe.","caption":"Minotaur","src":"assets/monsters-minotaurs-64bc72e392b44307.avif"},"brain-moles":{"alt":"A violet spark glows on the forehead of a small, brown burrowing mammal.","caption":"Brain Mole","src":"assets/monsters-brain-moles-b337962ad349e85a.avif"},"minotaur-lizards":{"alt":"A gold-mottled monitor lizard displays long, curved claws on its four feet.","caption":"Minotaur Lizard","src":"assets/monsters-minotaur-lizards-5b997c2cd40cb99a.avif"},"stirges":{"alt":"A copper-colored bird spreads its wings above a dangling, needlelike proboscis.","caption":"Stirge","src":"assets/monsters-stirges-db11e83657b327ee.avif"}};
  const entries=e=>groups[e.id]||[];
  const citation=(s,pages=s.pages)=>[s.title,s.year&&!s.title.includes(String(s.year))?String(s.year):'',pages?(/^(?:[A-Z]-?)?\d+[a-z]?$/i.test(pages)?'p. ':'pp. ')+pages:''].filter(Boolean).join(' · ');
  const credits=s=>[s.author,citation(s)].filter(Boolean).join(' · ');
@@ -29616,17 +29785,58 @@ const SpellUI71=(()=>{
   draft={owner:c.id,expected:stamp(c),rows,initial:comparable(rows),sync:true,note:'',details,baseDescriptions:R.copy(details.descriptions),key:key||rows.find(r=>r.sourceId)?.sourceId||(c.magic.known[0]?SD.key(c.magic.known[0]):'')||StartingMagic37.sequence()[0].sourceId,tab:'records',rolled:null};
   show();
  }
- function refreshDescription(){const c=current();$('#description-choice71').value=draft.key;$('#spell-description71').value=SD.effective(c,draft.key,draft.details.descriptions);const source=$('[data-description-source71]');if(source)source.innerHTML=sourceHTML(c,draft.key);}
+ function portrait59(c,k){
+  const name=SD.record(c,k).name;
+  const art=name==='Detect Magic'?'':CharacterGlassSpellWindow.illustration(name);
+  return (art||'<img alt="" src="'+esc(creatorScenesCG.library)+'">')+
+   '<div><small>Spell description</small><h3>'+esc(name)+'</h3></div>';
+ }
+ function refreshDescription(){
+  const c=current();
+  $('#description-choice71').value=draft.key;
+  $('#spell-description71').value=SD.effective(c,draft.key,draft.details.descriptions);
+  $('.cg-portrait59').innerHTML=portrait59(c,draft.key);
+  $('[data-description-source71]').innerHTML=sourceHTML(c,draft.key);
+  $('.description-editor71 > details').open=false;
+ }
+ function spellPane59(edit){
+  draft.tab=edit?'description':'records';
+  $('.description-editor71').hidden=!edit;
+  $('.cg-records59').hidden=edit;
+  const button=$('[data-spell-action71="toggle-description"]');
+  button.textContent=edit?'Back to records':'Edit description';
+  button.setAttribute('aria-expanded',String(edit));
+  const target=edit?$('#spell-description71'):$('[data-spell-action71="add"]');
+  target.focus({preventScroll:true});
+  target.scrollIntoView({block:'nearest'});
+ }
  function captureDescription(){if(!draft)return;const el=$('#spell-description71');if(!el)return;const text=el.value,k=draft.key;R.assert(text.length<=60000,'Description exceeds 60,000 characters.');if(text===SD.original(current(),k))delete draft.details.descriptions[k];else draft.details.descriptions[k]=text;}
  function capture(){if(!draft||!$('#starting-editor71'))return;captureDescription();draft.sync=$('#starting-sync71')?.checked??draft.sync;draft.note=$('#starting-note71')?.value||'';
+  draft.manual=$('#initial-mode71')?.value==='manual';
+  draft.values=$('#initial-values71')?.value||'';
   for(const el of $$('[data-record-row71]')){const r=draft.rows[Number(el.dataset.recordRow71)];if(!r)continue;const v=f=>el.querySelector('[data-start-field71="'+f+'"]').value;if(r.sourceId!==v('sourceId')){delete r.keptExisting37;delete r.knownId53;}Object.assign(r,{sourceId:v('sourceId'),roll:v('roll'),target:v('target'),dieSides52:Number(v('sides')),success:v('success')==='yes'});}
  }
  function show(){const d=draft,c=current();R.assert(d?.owner===c.id,'Reopen this character’s starting spells.');const seq=StartingMagic37.sequence(),q=StartingMagic37.view(c,state);
   const rows=d.rows.map((r,i)=>'<details class="starting-row71" data-record-row71="'+i+'" '+(i<2?'open':'')+'><summary><b data-spell-key71="'+esc(r.sourceId)+'">'+esc(R.spellEntry(r.sourceId)?.name||r.name||'Spell')+'</b><span>Record '+(i+1)+' · '+(r.success?'Learned':'Failed')+'</span></summary><div class="starting-fields71"><label>Spell<select data-start-field71="sourceId">'+(!seq.some(e=>e.sourceId===r.sourceId)?opt(r.sourceId||'',r.name||'Unmatched saved spell',r.sourceId||''):'')+seq.map(e=>opt(e.sourceId,'L'+e.level+' · '+e.name,r.sourceId)).join('')+'</select></label><label>Die<select data-start-field71="sides">'+opt(20,'d20',r.dieSides52||100)+opt(100,'d100',r.dieSides52||100)+'</select></label><label>Roll<input type="number" data-start-field71="roll" min="1" max="100" value="'+esc(r.roll??'')+'"></label><label>INT / target<input type="number" data-start-field71="target" min="1" max="100" value="'+esc(r.target??r.chance??c.abilities.int??'')+'"></label><label>Outcome<select data-start-field71="success">'+opt('yes','Learned',r.success?'yes':'no')+opt('no','Failed',r.success?'yes':'no')+'</select></label></div><div class="actions">'+action('Description','pick-description','data-row71="'+i+'"')+action('Remove record','remove','data-row71="'+i+'"')+'</div></details>').join('');
   const local=(c.magic.known||[]).filter(k=>!R.spellEntry(k.sourceId||k.name));const options=D.spellLibrary.map(e=>opt(e.id,e.name,d.key)).join('')+local.map(k=>opt(SD.key(k),k.name+' · local',d.key)).join('');
-  const initial=q.canRoll&&!d.rolled?'<details class="starting-initial71"><summary>Initial checks</summary><label>Method<select id="initial-mode71"><option value="automatic">Roll automatically</option><option value="manual">Enter d20 results</option></select></label><label id="initial-values-box71" hidden>d20 results<input id="initial-values71" type="text" size="28" placeholder="20, 5, 19"></label>'+action('Generate checks','initial')+'</details>':'';
+  const initial=q.canRoll&&!d.rolled?'<details class="starting-initial71" '+(!d.rows.length||d.manual?'open':'')+'><summary>Initial checks</summary><label>Method<select id="initial-mode71"><option value="automatic">Roll automatically</option><option value="manual" '+(d.manual?'selected':'')+'>Enter d20 results</option></select></label><label id="initial-values-box71" '+(d.manual?'':'hidden')+'>d20 results<input id="initial-values71" type="text" size="28" value="'+esc(d.values)+'" placeholder="20, 5, 19"></label>'+action('Generate checks','initial')+'</details>':'';
   const history=StartingMagic37.history(c);const h=history.length?'<details><summary>Correction history · '+history.length+'</summary>'+history.slice().reverse().map(x=>'<div class="starting-history71"><time>'+esc(x.at)+'</time><b>'+esc(x.reason)+'</b>'+(!x.restoredAt37?action('Restore records','restore-records','data-record-id71="'+esc(x.id)+'"'):'<span>Restored</span>')+'</div>').join('')+'</details>':'';
-  modal('Edit Starting Spells','<div id="starting-editor71"><div class="starting-columns71"><section><h3>Records</h3>'+action('Add record','add')+(rows||'<div class="empty-spells71">No records.</div>')+initial+'<label class="check"><input type="checkbox" id="starting-sync71" '+(d.sync?'checked':'')+'>Update known spells</label><label>Correction note<input id="starting-note71" value="'+esc(d.note)+'" maxlength="2000" size="24"></label>'+h+'</section><section class="description-editor71"><h3>Spell description</h3><label>Spell<select id="description-choice71">'+options+'</select></label><label>Description<textarea id="spell-description71" maxlength="60000" rows="12">'+esc(SD.effective(c,d.key,d.details.descriptions))+'</textarea></label><div class="actions">'+action('Use source description','source')+action('Full spell information','info','data-key71="'+esc(d.key)+'"')+'</div><details><summary>Original sources</summary><div data-description-source71>'+sourceHTML(c,d.key)+'</div></details></section></div><div id="starting-error71" role="alert" hidden></div></div>',action('Save','save')+action('Cancel','cancel'));
+  const edit=d.tab==='description';
+  const portrait='<section class="cg-pick59"><div class="cg-portrait59">'+portrait59(c,d.key)+'</div>'+
+   '<label>Spell<select id="description-choice71">'+options+'</select></label>'+
+   action(edit?'Back to records':'Edit description','toggle-description','aria-controls="cg-description59" aria-expanded="'+edit+'"')+'</section>';
+  const records='<section class="cg-records59" '+(edit?'hidden':'')+'>'+
+   '<small>'+esc(className(c))+' · INT '+esc(c.abilities.int??'—')+'</small>'+
+   '<div class="cg-record-head59"><h3>Records · '+d.rows.length+'</h3>'+action('+ Add record','add')+'</div>'+
+   (rows||'<div class="empty-spells71">No records yet.</div>')+initial+
+   '<label class="check"><input type="checkbox" id="starting-sync71" '+(d.sync?'checked':'')+'>Update known spells</label>'+
+   '<label>Correction note<input id="starting-note71" value="'+esc(d.note)+'" maxlength="2000" size="24"></label>'+h+'</section>';
+  const description='<section id="cg-description59" class="description-editor71" '+(edit?'':'hidden')+'>'+
+   '<h3>Spell description</h3><label>Description<textarea id="spell-description71" maxlength="60000" rows="6">'+esc(SD.effective(c,d.key,d.details.descriptions))+'</textarea></label>'+
+   '<div class="actions">'+action('Use source description','source')+action('Full spell information','info')+'</div>'+
+   '<details><summary>Original sources</summary><div data-description-source71>'+sourceHTML(c,d.key)+'</div></details></section>';
+  modal('Edit Starting Spells','<div id="starting-editor71" data-no-fit315><div class="cg-columns59">'+portrait+records+description+'</div><div id="starting-error71" role="alert" hidden></div></div>',
+   action('Cancel','discard')+action('Save','save')+action('Close','cancel'));
   $('.modal').classList.add('starting-window71');
  }
  function save(){capture();const c=current(),d=draft;R.assert(d?.owner===c.id&&d.expected===stamp(c),'Spells changed while this editor was open. Reopen it before saving.');const trial=R.copy(c),before=R.copy(state),changedRows=comparable(d.rows)!==d.initial;
@@ -29637,7 +29847,7 @@ const SpellUI71=(()=>{
   R.log(trial,'Saved starting-spell edits and character descriptions.');Object.assign(c,trial);persist();if(!storageOK){state=before;throw Error('Save failed. Your edits remain in this window; retry Save or cancel. '+storageError);}
   draft=null;close();sheetRender13(false);toast('Spell edits saved.');
  }
- function fail(err){const node=$('#starting-error71');if(node){node.hidden=false;node.textContent=err.message||String(err);}else sheetError13(err.message||String(err));}
+ function fail(err){const node=$('#starting-error71');if(node){node.hidden=false;node.textContent=err.message||String(err);node.scrollIntoView({block:'nearest'});}else sheetError13(err.message||String(err));}
  // Name hover supports keyboard focus; selecting a name still opens its existing controls.
  document.addEventListener('pointerover',e=>{const el=e.target.closest('[data-spell-key71]');if(!el||e.pointerType==='touch')return;clearTimeout(leaveTimer);if(trigger===el)return;clearTimeout(hoverTimer);const owner=state.active,profile=state.playerVaults49?.active;hoverTimer=setTimeout(()=>{if(owner===state.active&&profile===state.playerVaults49?.active)showInfo(el);},220);});
  document.addEventListener('pointerout',e=>{const el=e.target.closest('[data-spell-key71]');if(!el||el.contains(e.relatedTarget))return;clearTimeout(hoverTimer);leaveTimer=setTimeout(hideInfo,230);});
@@ -29652,12 +29862,12 @@ const SpellUI71=(()=>{
  document.addEventListener('visibilitychange',()=>{if(document.hidden)hideInfo();});
  document.addEventListener('click',e=>{const b=e.target.closest('[data-spell-action71]');if(!b)return;e.preventDefault();e.stopImmediatePropagation();hideInfo();try{
   const a=b.dataset.spellAction71;if(a==='original'){beforeSources(b.dataset.key71);return;}if(a==='open'){open(b.dataset.key71||'');return;}if(a==='info'&&!$('#starting-editor71')){fullInfo(b.dataset.key71,b.dataset.recordId71);return;}
-  R.assert(draft?.owner===current().id,'Reopen this character’s spell editor.');capture();
-  if(a==='cancel'){draft=null;close();return;}
+  R.assert(draft?.owner===current().id,'Reopen this character’s spell editor.');if(a==='cancel'||a==='discard'){draft=null;close();return;}capture();
+  if(a==='toggle-description'){spellPane59(draft.tab!=='description');return;}
   if(a==='save'){save();return;}
-  if(a==='add'){const entry=StartingMagic37.sequence().find(x=>!draft.rows.some(r=>r.sourceId===x.sourceId));R.assert(entry,'All starting spells are already listed.');draft.rows.push({...entry,dieSides52:20,roll:null,target:current().abilities.int,success:true});show();return;}
+  if(a==='add'){const entry=StartingMagic37.sequence().find(x=>!draft.rows.some(r=>r.sourceId===x.sourceId));R.assert(entry,'All starting spells are already listed.');draft.key=entry.sourceId;draft.rows.push({...entry,dieSides52:20,roll:null,target:current().abilities.int,success:true});show();const added=$$('[data-record-row71]').at(-1);added.open=true;added.querySelector('select').focus({preventScroll:true});added.scrollIntoView({block:'nearest'});return;}
   if(a==='remove'){draft.rows.splice(Number(b.dataset.row71),1);show();return;}
-  if(a==='pick-description'){const selected=draft.rows[Number(b.dataset.row71)];R.assert(selected.sourceId,'Choose a catalog spell to edit its description.');draft.key=selected.sourceId;refreshDescription();$('#spell-description71').focus({preventScroll:true});return;}
+  if(a==='pick-description'){const selected=draft.rows[Number(b.dataset.row71)];R.assert(selected.sourceId,'Choose a catalog spell to edit its description.');draft.key=selected.sourceId;refreshDescription();spellPane59(true);return;}
   if(a==='source'){delete draft.details.descriptions[draft.key];$('#spell-description71').value=SD.original(current(),draft.key);return;}
   if(a==='info'){const box=$('.description-editor71 > details');box.open=true;box.scrollIntoView({block:'nearest'});return;}
   if(a==='initial'){const trial=R.copy(current());R.assert(!draft.rolled,'Initial checks are already generated.');if($('#initial-mode71').value==='manual'){const values=$('#initial-values71').value.split(/[\s,;]+/).filter(Boolean).map(Number);StartingInput49.commit(trial,state,values);}else R.startingSpells(trial,state);draft.rolled=trial;draft.rows=R.copy(trial.x.starting.results);show();return;}
@@ -29665,7 +29875,7 @@ const SpellUI71=(()=>{
  }catch(err){fail(err);}},true);
  document.addEventListener('change',e=>{if(e.target.id==='description-choice71'){e.stopImmediatePropagation();try{captureDescription();draft.key=e.target.value;refreshDescription();}catch(err){fail(err);}return;}
   if(e.target.id==='initial-mode71'){e.stopImmediatePropagation();$('#initial-values-box71').hidden=e.target.value!=='manual';return;}
-  if(e.target.matches('[data-start-field71]')){e.stopImmediatePropagation();capture();const row=e.target.closest('[data-record-row71]'),r=draft.rows[Number(row.dataset.recordRow71)];row.querySelector('summary b').textContent=R.spellEntry(r.sourceId)?.name||'Spell';row.querySelector('summary b').dataset.spellKey71=r.sourceId;row.querySelector('summary span').textContent='Record '+(Number(row.dataset.recordRow71)+1)+' · '+(r.success?'Learned':'Failed');}
+  if(e.target.matches('[data-start-field71]')){e.stopImmediatePropagation();capture();const row=e.target.closest('[data-record-row71]'),r=draft.rows[Number(row.dataset.recordRow71)];if(e.target.dataset.startField71==='sourceId'&&r.sourceId){draft.key=r.sourceId;refreshDescription();}row.querySelector('summary b').textContent=R.spellEntry(r.sourceId)?.name||'Spell';row.querySelector('summary b').dataset.spellKey71=r.sourceId;row.querySelector('summary span').textContent='Record '+(Number(row.dataset.recordRow71)+1)+' · '+(r.success?'Learned':'Failed');}
  },true);
  function compactStarting(html){const t=template40(html);for(const b of t.content.querySelectorAll('[data-act="s37-panel"],[data-act="s37-review"],[data-act="s52-sources"],[data-act="e53-start-edit"],[data-sheet-kind13="starting-spells37"]')){b.removeAttribute('data-act');b.removeAttribute('data-sheet-kind13');b.removeAttribute('data-sheet-id13');b.dataset.spellAction71='open';b.textContent='Edit Starting Spells';}
   let seen=false;for(const b of t.content.querySelectorAll('[data-spell-action71="open"]')){if(seen)b.remove();seen=true;}return t.innerHTML;
@@ -29986,7 +30196,7 @@ window.addEventListener('keydown',e=>{if(e.key==='Escape'&&e.target?.matches?.('
  * Preserve <details> nodes/IDs for existing readers, source viewers and Back drafts.
  * Only presentation and disclosure behavior change; no fields or records are edited.
  */
-function subScreen95(el){return el instanceof Element&&!el.closest('.cg-import-options11,.cg-bestiary-notes,.cg-creator-disclosure')&&!el.closest('.cg-spell-sheet,.xp-grouped321,.cg-xp-details,[data-cg-movement-detail]')&&!!el.closest('#modal-root,.live-display64,#spell-popover71,.spell-full71');}
+function subScreen95(el){return el instanceof Element&&!el.closest('#starting-editor71,.cg-import-options11,.cg-bestiary-notes,.cg-creator-disclosure')&&!el.closest('.cg-spell-sheet,.xp-grouped321,.cg-xp-details,[data-cg-movement-detail]')&&!!el.closest('#modal-root,.live-display64,#spell-popover71,.spell-full71');}
 function expandSubscreens95(scope=document){
  for(const card of scope.querySelectorAll('#modal-root .nested-collapsed67,#modal-root .collapsed65'))card.classList.remove('nested-collapsed67','collapsed65');
  for(const button of scope.querySelectorAll('#modal-root .nested-collapse67,#modal-root .card-collapse65'))button.remove();
@@ -32119,6 +32329,87 @@ function glassExperiencePanel(c,details){
   action('spend','Spend reserve XP',!c.reserveXP)+'</div>'+
   '<div role="alert"></div></section><details class="cg-xp-details"><summary>Session awards, party split and history</summary>'+details+'</details>';
 }
+// Background 49. Keep all three steps mounted so navigation preserves field drafts.
+const background49=(()=>{
+ const titles=['Profession','Benefit','Development'];
+ function draw(c){
+  const prior=sheetPanelState13?.kind==='background'?document.querySelector('#sheet-panel-body13 .cg-bg49'):null;
+  const currentStep=Number(prior?.dataset.step||0);
+  const earned=c.x.backgroundDevelopments,selected=c.backgroundFeature||'';
+  const draft=Number(prior?.dataset.count)===earned.length?prior.querySelector('#bg-development').value:'';
+  const tab=(name,i)=>'<button type="button" id="bg49-tab-'+i+'" role="tab" aria-controls="bg49-step-'+i+'" aria-selected="'+(i===currentStep)+'" tabindex="'+(i===currentStep?0:-1)+'" data-bg-tab="'+i+'">'+name+'</button>';
+  const pane=(i,body)=>'<div id="bg49-step-'+i+'" role="tabpanel" aria-labelledby="bg49-tab-'+i+'" '+(currentStep===i?'':'hidden')+'>'+body+'</div>';
+  const note=(label,path,value,placeholder='',rows=2)=>'<label>'+label+'<textarea rows="'+rows+'" maxlength="20000" data-field="'+path+'" placeholder="'+placeholder+'">'+esc(value)+'</textarea></label>';
+  const benefitOptions=['',...Object.keys(D.backgroundBenefits)].map(name=>
+   '<label><input type="radio" name="bg49-benefit" value="'+esc(name)+'" '+(name===selected?'checked':'')+'>'+esc(name||'None')+'</label>').join('');
+  return '<div class="cg-bg49" data-no-fit315 data-count="'+earned.length+'" data-step="'+currentStep+'">'+
+   '<div class="bg49-scroll"><div role="tablist" aria-label="Background steps">'+titles.map(tab).join('')+'</div>'+
+   pane(0,'<div class="bg49-hero"><img alt="" src="'+creatorScenesCG.human13+'"><span>Step one</span><h3>Describe your trade</h3></div>'+
+    note('Profession <small>· optional</small>','background',c.background,'e.g. Cartographer',1)+
+    note('Professional competence','x.backgroundMain',c.x.backgroundMain,'What can you do?'))+
+   pane(1,'<fieldset><legend>One secondary benefit</legend><div class="bg49-options">'+benefitOptions+'</div></fieldset>'+
+    '<div class="bg49-hint"><div aria-live="polite"><h3>'+esc(selected||'None')+'</h3><p>'+esc(explain(selected))+'</p></div>'+
+    '<div class="bg49-task" '+(selected==='Task Mastery'?'':'hidden')+'><label>Fixed result <small>· <output>'+esc((c.x.takeValue??10)*5)+'%</output></small>'+
+    '<input type="number" data-field="x.takeValue" value="'+esc(c.x.takeValue??10)+'" step="any" inputmode="decimal"></label>'+
+    btn('Show fixed result','x22-take','ghost')+'</div></div>'+
+    note('Benefit scope','x.backgroundScope',c.x.backgroundScope,'Specific task or community',1)+
+    note('Benefit notes','backgroundEffect',c.backgroundEffect))+
+   pane(2,'<details open><summary>Development through play</summary><p>Add a benefit after significant time or a background adventure and level advancement. A new background requires months of participation, including at least one month out of play.</p>'+
+    '<details><summary>Restrictions and retirement</summary><p>A background must fit the established past. It grants no direct combat or class bonus, retroactive equipment, wealth or proficiency. Social divisions grant no mechanical bonuses.</p>'+
+    '<p>Earned thief-skill increases equal Dexterity. The DM resolves the scale. Retirement grants one exception to restriction 1 or 2 per five retired levels, separately from Character Slots.</p></details>'+
+    earned.map((entry,i)=>note('Earned development '+(i+1)+(entry.date?' · '+esc(entry.date):''),'x.backgroundDevelopments.'+i+'.note',entry.note)).join('')+
+    '<label>Earned benefit, date and evidence<textarea id="bg-development" rows="2" maxlength="20000">'+esc(draft)+'</textarea></label>'+
+    btn('Record DM-approved development','x22-bg-development','ghost')+'<p role="alert" hidden></p></details>')+
+   '</div><div class="bg49-nav"><button type="button" data-bg-dir="-1">'+(currentStep?'Back':'Cancel')+'</button>'+
+   '<button type="button" data-bg-dir="1">'+(currentStep===2?'Save':'Continue')+'</button></div></div>';
+ }
+ function explain(name){return D.backgroundBenefits[name]||'You can leave your secondary benefit open.'}
+ function show(box,i){
+  box.dataset.step=i;
+  const tabs=box.querySelectorAll('[role="tab"]');
+  tabs.forEach((tab,n)=>{tab.tabIndex=n===i?0:-1;tab.setAttribute('aria-selected',String(n===i))});
+  box.querySelectorAll('[role="tabpanel"]').forEach((p,n)=>p.hidden=n!==i);
+  box.querySelector('[data-bg-dir="-1"]').textContent=i?'Back':box.hasAttribute('data-edited')?'Close':'Cancel';
+  box.querySelector('[data-bg-dir="1"]').textContent=i===2?'Save':'Continue';
+  box.querySelector('.bg49-scroll').scrollTop=0;
+  tabs[i].focus({preventScroll:true});
+ }
+ document.addEventListener('keydown',e=>{
+  const tab=e.target.closest?.('.cg-bg49 [data-bg-tab]');if(!tab)return;
+  const i=Number(tab.dataset.bgTab),next={Home:0,End:2,ArrowLeft:(i+2)%3,ArrowRight:(i+1)%3}[e.key];
+  if(next!==undefined){e.preventDefault();show(tab.closest('.cg-bg49'),next)}
+ });
+ document.addEventListener('click',e=>{
+  const b=e.target.closest?.('.cg-bg49 :is([data-bg-tab],[data-bg-dir])');if(!b)return;
+  const box=b.closest('.cg-bg49'),i=b.hasAttribute('data-bg-tab')?Number(b.dataset.bgTab):Number(box.dataset.step)+Number(b.dataset.bgDir);
+  if(i>=0&&i<3)return show(box,i);
+  const draft=box.querySelector('#bg-development');
+  if(draft.value.trim()){
+   show(box,2);
+   draft.closest('details').open=true;
+   const alert=box.querySelector('[role="alert"]');
+   alert.hidden=false;alert.textContent='Record the approved development or clear the draft before closing.';
+   draft.focus();return;
+  }
+  if(i<0||persist())close();
+ });
+ document.addEventListener('input',e=>{
+  const el=e.target,box=el.closest?.('.cg-bg49');if(!box)return;
+  if(el.id==='bg-development'){box.querySelector('[role="alert"]').hidden=true;return}
+  box.dataset.edited='yes';
+  if(box.dataset.step==='0')box.querySelector('[data-bg-dir="-1"]').textContent='Close';
+  if(el.dataset.field==='x.takeValue')box.querySelector('output').textContent=el.value?Number(el.value)*5+'%':'—';
+ });
+ document.addEventListener('change',e=>{
+  const el=e.target;if(!el.matches?.('.cg-bg49 [name="bg49-benefit"]'))return;
+  const pane=el.closest('[role="tabpanel"]');
+  acceptField({dataset:{field:'backgroundFeature'},value:el.value});
+  pane.querySelector('h3').textContent=el.value||'None';
+  pane.querySelector('p').textContent=explain(el.value);
+  pane.querySelector('.bg49-task').hidden=el.value!=='Task Mastery';
+ });
+ return {draw};
+})();
 const mergeOriginalPanelBody=sheetPanelBody13;
 // Character Glass · Spells. Only the second Continue can change a character.
 const spellDial05=(()=>{
@@ -32208,6 +32499,7 @@ const spellDial05=(()=>{
 })();
 
 sheetPanelBody13=function(kind,id=''){
+ if(kind==='background'&&document.body.dataset.cgMode==='glass')return background49.draw(current());
  if(kind==='spells'&&!id&&document.body.dataset.cgMode==='glass'&&!S28.isMonster(current()))return spellDial05.draw(current());
  if(kind==='merged-character-options')return mergeOriginalPanelBody('character-menu');if(kind==='merged-practice')return contextCards14(skillsPage(),['Weapon proficiencies and practice','Dual wielding']);if(kind==='conditions')return area('Current conditions · narrative tracker','mergedConditions',current().mergedConditions||'')+'<p>These notes do not automatically change rules or modifiers.</p>';const body=mergeOriginalPanelBody(kind,id);
  if(kind==='xp'&&document.body.dataset.cgMode==='glass'&&!R.SEP.isMonster(current()))return glassExperiencePanel(current(),body);
@@ -33086,6 +33378,7 @@ persist();render();
       ...CharacterGlassItemPlacements.fields(raw.characterGlassPlacements),
       ...CharacterGlassPacking.fields(raw),
       ...CharacterGlassWater.fields(raw),
+      ...CharacterGlassScrolls.fields(raw),
       ...CharacterGlassArtwork.apply({},raw.characterGlassArtwork)
     }, raw.intelligentItem);
   };
@@ -35062,7 +35355,7 @@ function isWaterskin(container){return !!CharacterGlassWater.skin(container); }
 // with contents, equipment slots, ownership or identification stay independent.
 function stackKey(state,row){
  const source=state.settings.sepiaBridge?.maps?.items?.[row.id]?.original;
- if(row.characterGlassWaterLegacy||source?.custody32||isWaterskin(row)&&!CharacterGlassWater.known(row))return null;
+ if(row.characterGlassScroll||row.characterGlassWaterLegacy||source?.custody32||isWaterskin(row)&&!CharacterGlassWater.known(row))return null;
  if(row.container||row.equipped||row.equippedAs||row.intelligentItem||row.characterGlassKnowledge||
     row.category==='transport'||row.category==='spellbook'||row.catalogId==='cg-custom-coin'||
     state.settings.characterGlassItemInspection?.[row.id]||source?.bookLink32||source?.ownerId40||
@@ -35625,9 +35918,11 @@ function openPublishedMagicEntry(id,mode,position){
 function openCatalog(mode='add'){
  catMode=mode;
  openModal(mode==='purchase'?'Purchase equipment':'Add Item',
- (mode==='purchase'?'<p class="dialog-intro">Choose equipment, set a quantity and pay from carried coins.</p>':'')+'<div class="catalog-tools">'+input('catalog-search',catSearch,'type="search" placeholder="Search equipment" aria-label="Search all equipment" data-focus')+'<button type="button" data-action="custom-item">＋ Custom item</button><button type="button" data-action="book-magic">'+(mode==='purchase'?'Book magic items':'+ Magic Items')+'</button></div><div class="catalog-tabs">'+[['all','All'],['weapon','Weapons'],['armor-shield','Armor & shields'],['gear','Gear'],['containers','Containers'],['transport','Transport'],['spellbook','Spellbooks']].map(([v,l])=>'<button type="button" data-action="catalog-category" data-category="'+v+'" aria-pressed="'+(catCategory===v)+'">'+l+'</button>').join('')+'</div><div class="catalog-results"><table class="catalog-table" data-no-fit315><thead><tr><th scope="col">Equipment</th><th scope="col" class="numeric">Price</th><th scope="col" class="numeric" aria-label="Quantity already owned">Owned</th><th scope="col" class="numeric">Weight</th><th scope="col"><span class="sr-only">Choose</span></th></tr></thead><tbody id="catalog-rows"></tbody></table></div>'+errorBox(),{
+ (mode==='purchase'?'<p class="dialog-intro">Choose equipment, set a quantity and pay from carried coins.</p>':'')+'<div class="catalog-tools">'+input('catalog-search',catSearch,'type="search" placeholder="Search equipment" aria-label="Search all equipment" data-focus')+'<button type="button" data-action="custom-item">＋ Custom item</button><button type="button" data-action="spell-scroll">＋ Spell scroll</button><button type="button" data-action="book-magic">'+(mode==='purchase'?'Book magic items':'+ Magic Items')+'</button></div><div class="catalog-tabs">'+[['all','All'],['weapon','Weapons'],['armor-shield','Armor & shields'],['gear','Gear'],['containers','Containers'],['transport','Transport'],['spellbook','Spellbooks']].map(([v,l])=>'<button type="button" data-action="catalog-category" data-category="'+v+'" aria-pressed="'+(catCategory===v)+'">'+l+'</button>').join('')+'</div><div class="catalog-results"><table class="catalog-table" data-no-fit315><thead><tr><th scope="col">Equipment</th><th scope="col" class="numeric">Price</th><th scope="col" class="numeric" aria-label="Quantity already owned">Owned</th><th scope="col" class="numeric">Weight</th><th scope="col"><span class="sr-only">Choose</span></th></tr></thead><tbody id="catalog-rows"></tbody></table></div>'+errorBox(),{
  wide:true,input(e){if(e.target.id==='catalog-search'){catSearch=e.target.value;renderCatalog();}},actions:{
-  'catalog-category':b=>{catCategory=b.dataset.category;renderCatalog();document.querySelectorAll('[data-action="catalog-category"]').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.category===catCategory)));},'custom-item':()=>openItemEditor(null,mode),'book-magic':()=>openPublishedMagic(mode),'choose-catalog':b=>openItemEditor(catalog.find(x=>x.id===b.dataset.id),mode),'choose-package':b=>openPackage(b.dataset.id,mode),'buy-kit':()=>openKit(mode)}
+  'catalog-category':b=>{catCategory=b.dataset.category;renderCatalog();document.querySelectorAll('[data-action="catalog-category"]').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.category===catCategory)));},'custom-item':()=>openItemEditor(null,mode),
+  'spell-scroll':()=>openItemEditor({name:'Spell Scroll',category:'gear',catalogId:'cg-spell-scroll',qty:1,weightCn:null,priceGp:null},mode),
+  'book-magic':()=>openPublishedMagic(mode),'choose-catalog':b=>openItemEditor(catalog.find(x=>x.id===b.dataset.id),mode),'choose-package':b=>openPackage(b.dataset.id,mode),'buy-kit':()=>openKit(mode)}
  });renderCatalog();
 }
 function catalogPrice(x){
@@ -35926,7 +36221,7 @@ function itemArmorCoverageFields(coverage){
   (selected.size?' checked':'')+'> Piecemeal armor</label>'+
   '<fieldset id="item-armor-regions"'+(selected.size?'':' hidden')+'><legend>Covered body parts</legend>'+choices+'</fieldset>';
 }
-function setupItemEditorPages(form,initial){
+function setupItemEditorPages(form,initial,scroll,editing){
  const original=form.querySelector(':scope > .form-grid');
  const anchor=document.createComment('item editor');
  original.before(anchor);
@@ -35990,7 +36285,7 @@ function setupItemEditorPages(form,initial){
   update();
   return {update,reveal};
  }
- const top=sections([['placement','Placement'],['details','Properties'],['allowed-placement','Carry & equip'],
+ const top=sections([...(scroll?[["scroll","Spells"]]:[]),['placement','Placement'],['details','Properties'],['allowed-placement','Carry & equip'],
    ['coverage','Armor coverage'],['notes','Notes'],['identification','Identification'],['intelligence','Intelligent item']],'Item editor pages');
  const detailsGrid=element('div','form-grid');
  put(detailsGrid,...['item-name','item-category','item-qty',...($('item-water-fill')?['item-water-fill']:[]),'item-weight','item-price','item-bulk-points','item-bulk-capacity'].map(fieldNode),form.querySelector('.cg-item-artwork-field'));
@@ -36008,6 +36303,7 @@ function setupItemEditorPages(form,initial){
  put(top.page('placement'),original);
  put(top.page('allowed-placement'),placementOptions);
  anchor.replaceWith(top.wrapper);
+ if(scroll)CharacterGlassScrolls.editor(top.page('scroll'),scroll,editing);
 
  const intelligent=$('item-intelligence-panel'), stats=intelligent.firstElementChild;
  const magic=sections([['stats','Attributes'],['purpose','Purpose'],['reactions','Reactions'],['powers','Powers']],'Intelligent item pages');
@@ -36193,6 +36489,7 @@ function openItemEditor(source,mode='add',focusEquipped=false,focusLocation=fals
  const sourceId=raw.catalogId||raw.sourceId||(!editing&&raw.id?raw.id:'');
  let allowedPlacements=raw.characterGlassPlacements;
  const showPlacementOptions=!sourceId||sourceId==='custom'||Array.isArray(allowedPlacements);
+ const scroll=CharacterGlassScrolls.draft(raw,published,editing,SM.rules.die);
  const waterSkin=CharacterGlassWater.skin(raw);
  if(waterSkin&&!editing)raw.characterGlassWaterQt??=waterSkin.capacityQt;
  let currentWeight=raw.weightCn,currentPrice=raw.priceGp,powerIndex=raw.intelligentItem?.powers?.length||0;
@@ -36249,6 +36546,7 @@ function openItemEditor(source,mode='add',focusEquipped=false,focusLocation=fals
    invalidItemField('item-transport-member','Choose the party member responsible for this transport.');
   }
   const next=SepiaCatalogWeights.stamp({name,category:transport?'transport':$('item-category').value,qty:nval('item-qty'),weightCn:$('item-weight').dataset.edited?nullable('item-weight'):currentWeight,priceGp:$('item-price').dataset.edited?nullable('item-price'):currentPrice,location:place,container,capacityCn:container?nullable('item-capacity'):null,equipped:$('item-equipped').checked,equippedAs:$('item-equipped-as').value,notes:$('item-notes').value,catalogId:sourceId,...(raw.catalogWeightRevision===undefined?{}:{catalogWeightRevision:raw.catalogWeightRevision})},DB.weightAudit);
+  if(scroll)next.characterGlassScroll=CharacterGlassScrolls.normalize(scroll);
   if(waterSkin){
    next.characterGlassWaterQt=editing?raw.characterGlassWaterQt:nval('item-water-fill');
    next.weightCn=next.characterGlassWaterQt==null?raw.weightCn:CharacterGlassWater.weight(next,next.characterGlassWaterQt);
@@ -36388,7 +36686,8 @@ function openItemEditor(source,mode='add',focusEquipped=false,focusLocation=fals
    $('item-power-fields').parentElement.querySelector('[data-action="add-item-power"]').focus({preventScroll:true});
   }
  }});
- const editorPages=setupItemEditorPages($('item-form'),focusEquipped||focusLocation?'placement':'details');
+ const editorPages=setupItemEditorPages($('item-form'),focusEquipped||focusLocation?'placement':scroll?'scroll':'details',scroll,editing);
+ if(scroll){$('item-name').removeAttribute('data-focus');if(!focusEquipped&&!focusLocation)$('sc10-origin').setAttribute('data-focus','');}
  function invalidItemField(id,message){editorPages.reveal($(id));throw new Error(message);}
  function checkItemField(id,callback){
   try{return callback();}
@@ -36518,6 +36817,7 @@ function openItemEditor(source,mode='add',focusEquipped=false,focusLocation=fals
   quantity.setAttribute('step',container||(waterSkin&&(!editing||Number.isInteger(raw.qty)))?'1':'any');
   quantity.setAttribute('max',container?String(Math.max(editing?0:1,10000-model.state.items.length+(editing?1:0))):'1000000000');
   quantity.removeAttribute('readonly');
+  if(scroll){quantity.min=quantity.max='1';quantity.readOnly=true;$('item-category').disabled=true;$('item-container').disabled=true;}
   $('capacity-field').hidden=!container||Boolean(ammo);
   $('item-bulk-points').closest('.form-field').hidden=carrier||sourceId==='sepia-derived-spellbook';
   $('item-bulk-capacity').closest('.form-field').hidden=carrier||!container||Boolean(magicBag||ammo);
@@ -45807,6 +46107,7 @@ function createGlassModel() {
   function use(id) {
     if(handsBusyWithArms())throw new Error(characterGlassHandsMessage);
     const row=readItem(id);
+    if(row.characterGlassScroll){openItem(id);return true;}
     if(row.intelligentItem?.powers?.length){dispatch('item-powers',id);return true;}
     inventory.commit('Use '+row.name,()=>{}, {logEntry:'Item use: '+row.name});
     return false;
@@ -48456,14 +48757,30 @@ function openWater(view='water',id='',back='',draft){
  }else if(view==='water'){
   title='Water · Day '+dayNumber;
   const all=[...stock.rows,...stock.blocked,...stock.review];
-  body=currentSummary+'<div class="cg-water-pair">'+rate+'<label>Drank today (qt)'+num('intake',today.drank)+'</label></div>'+
-   '<small>The referee can correct today’s intake. Extra water never carries over to the next day.</small>'+
-   '<div class="cg-water-actions">'+button('Water source','source')+(stock.other.length?button('Other drink','other'):'')+'</div>'+
-   (sourceInfo?'<p>'+esc(sourceInfo)+'</p>':'')+
-   (all.length?'<h3>Carried waterskins</h3><div class="cg-water-list">'+all.map(x=>'<button type="button" class="cg-water-line" data-water-view="skin" data-row="'+esc(x.id)+'">'+vessel(x)+'<span>'+esc(stock.review.includes(x)?'Review':w.unsafe(x)?'Unsafe':fill(x))+'</span></button>').join('')+'</div>':'<p>No carried waterskins. A confirmed source can still meet today’s need.</p>')+
-   report+(today.last?'<small>'+esc(today.last)+'</small>':'')+rules;
+  const skinDrawing='<svg viewBox="0 0 125 160" width="125" height="160" aria-hidden="true"><g stroke="#cfa56c" stroke-width="2" fill="none">'+
+   '<path fill="#533720" d="M51 15h24v20q39 34 35 81C108 164 17 160 14 114Q10 71 51 35Z"/><path stroke-dasharray="4 4" d="M53 39Q1 97 29 130C45 147 94 148 102 117Q106 75 72 39Z"/>'+
+   '<rect x="45" y="11" width="35" height="18" rx="6" fill="#b37f48"/><path d="M46 35C-10 24 2 79 17 85M62 64Q25 112 62 119Q99 112 62 64Z"/></g></svg>';
+  const skins=all.length?'<h3>Carried waterskins</h3><div class="cg-water-list">'+all.map(x=>'<button type="button" class="cg-water-line" data-water-view="skin" data-row="'+esc(x.id)+'">'+vessel(x)+'<span>'+esc(stock.review.includes(x)?'Review':w.unsafe(x)?'Unsafe':fill(x))+'</span></button>').join('')+'</div>':
+   '<small>No carried waterskins. A confirmed source can meet today’s need.</small>';
+  body='<div class="cg-day54"><div class="cg-spread54"><section class="cg-stock54">'+
+   '<div class="cg-vessel54">'+skinDrawing+'<div><h3>'+stock.water+' qt carried</h3><small>'+stock.capacity+' qt capacity<br><span data-days54></span></small></div></div>'+
+   (sourceInfo?'<small>'+esc(sourceInfo)+'</small>':'')+skins+
+   button('Water source','source')+(stock.other.length?button('Other drink','other'):'')+'</section>'+
+   '<section><div aria-live="polite" aria-atomic="true" class="cg-status54"><div><span data-need54></span> still needed</div><h3 data-taken54></h3></div>'+
+   '<progress aria-label="Daily water intake" max="'+today.rate+'" value="'+Math.min(today.rate,today.drank)+'"></progress>'+
+   rate+'<label>Drank today (qt)'+num('intake',today.drank)+'</label>'+
+   '<small>The referee can correct today’s intake. Extra water does not carry over.</small></section></div>'+
+   (today.last?'<small>'+esc(today.last)+'</small>':'')+rules+'</div>';
   submit='Save day settings';
-  update=()=>show(w.days(stock.water,amount('rate'))+' on hand · '+Math.max(0,amount('rate')-amount('intake'))+' qt still needed');
+  update=()=>{
+   const target=amount('rate'),intake=amount('intake'),valid=control('intake').validity.valid;
+   form.querySelector('[data-days54]').textContent=w.days(stock.water,target);
+   form.querySelector('[data-need54]').textContent=(valid?Math.max(0,target-intake):'—')+' qt';
+   form.querySelector('[data-taken54]').textContent=(valid?intake:'—')+' of '+target+' qt consumed';
+   const meter=form.querySelector('progress');
+   meter.max=target;
+   meter.value=valid?Math.min(target,intake):0;
+  };
   apply=()=>save('Water settings saved',{...today,rate:amount('rate'),drank:amount('intake')});
  }else if(view==='skin'){
   check(type,'Select a waterskin in this inventory.');
@@ -48802,6 +49119,8 @@ function createGlassItemInspection(root,app,model){
    (data.powers?.length?'<button type="button" class="cg-button" data-cg-track-item-power="'+escapeGlass(row.id)+'">Track powers</button>':'')+'</details>';
  }
  root.addEventListener('click',event=>{
+  const scrollButton=event.target.closest('[data-manage-scroll10]');
+  if(scrollButton){window.InventoryMerged.openItem(scrollButton.dataset.manageScroll10);return;}
   const water=event.target.closest('[data-water-skin]');
   if(water){openWater('skin',water.dataset.waterSkin);return;}
   const tracker=event.target.closest('[data-cg-track-item-power]');
@@ -48843,7 +49162,7 @@ function createGlassItemInspection(root,app,model){
    (sources?.size?'<div class="cg-container-fact-sources">'+[...sources].join('')+'</div>':'')+savedNotes+
    (!compact&&info.length?'<dl class="cg-item-facts">'+factRows(info)+'</dl>':'')+
    CharacterGlassMagicSource.references(published)+
-   loreStatus+(known?armorAdjustments(row)+intelligentDetails(row):'')+
+   loreStatus+(known?CharacterGlassScrolls.summary(row,escapeGlass)+armorAdjustments(row)+intelligentDetails(row):'')+
    '<details class="cg-item-note-editor"><summary>Identification &amp; notes</summary><form data-cg-item-inspection="'+escapeGlass(row.id)+'">'+
    '<label>Identification<select name="identified"><option value="yes"'+(known?' selected':'')+'>Identified</option><option value="no"'+(!known?' selected':'')+'>Not identified</option></select></label>'+
    (!known&&knowledgeOf(row)?.rating!==undefined?'<label data-cg-identification-method hidden>Identified through<select name="method">'+CharacterGlassLore.externalOptions+'</select></label>':'')+
@@ -50548,7 +50867,7 @@ function bootstrapGlass(){
    const disclosure=children?.length?'<button type="button" class="cg-fold" data-cg-act="toggle-contents" data-cg-id="'+id+'" aria-label="'+(expanded?'Collapse ':'Expand ')+escapeGlass(name)+'" aria-expanded="'+expanded+'">'+(expanded?'▾':'▸')+'</button>':'';
    return '<tr'+(rowClasses.length?' class="'+rowClasses.join(" ")+'"':'')+' data-cg-item="'+id+'"'+glassUnidentifiedAttribute(unidentified)+glassPenaltyAttribute(penalty)+' draggable="true"><td><div class="cg-tree-name"'+(depth?' data-cg-nested':'')+' style="--cg-depth:'+depth+'">'+disclosure+'<button type="button" class="cg-gear-item" draggable="true" data-cg-act="item" data-cg-id="'+id+'" aria-pressed="'+picked+'"'+
     (row.container?' aria-controls="cg-container"':' aria-controls="cg-item-panel"')+
-    (description?' aria-description="'+description+'"':'')+'>'+icon+'<span class="cg-gear-label">'+escapeGlass(name)+waterBadge(row)+'</span></button></div></td>'+
+    (description?' aria-description="'+description+'"':'')+'>'+icon+'<span class="cg-gear-label">'+escapeGlass(name)+waterBadge(row)+(row.characterGlassScroll&&!unidentified?CharacterGlassScrolls.brief(row,escapeGlass):"")+'</span></button></div></td>'+
     '<td data-label="Body part">'+escapeGlass(part??"—")+'</td><td data-label="Container"><button type="button" class="cg-location-link" data-cg-act="'+locationAction+'" data-cg-id="'+id+'"'+
      (opensContainer?' aria-controls="cg-container" aria-expanded="'+String(!itemPaneOrigin&&containerView===row.location)+'"':onBody?' aria-controls="cg-figure"':'')+
      (unidentified||penalty!==null?'':' title="'+escapeGlass(placementProblem||(opensContainer||onBody?locationLabel:"Change item location"))+'"')+' aria-label="'+escapeGlass(locationLabel)+'">'+escapeGlass(container??"\u2014")+'</button></td>'+
@@ -52058,7 +52377,7 @@ const skillsSheet=createSkillsSheet();
   const equipAction=model.isEquipped(row)?callbackButton("unequip","Unequip"):
    model.equipSlots(row).length?callbackButton("equip","Equip"):"";
   const locationAction=callbackButton("edit-location","Change location");
-  const useAction=itemOnFloor(row.id)||row.category==="transport"||row.catalogId===GLASS_CUSTOM_COIN?"":callbackButton("use-item","Use");
+  const useAction=itemOnFloor(row.id)||row.category==="transport"||row.catalogId===GLASS_CUSTOM_COIN?"":callbackButton("use-item",row.characterGlassScroll?"Use spell":"Use");
   const carry=!model.isCarriedInArms(row)&&model.itemPositions(row).some(option=>option.key==='carry:arms');
   const {cgGridPiece,cgGridWidth,cgGridHeight,cgGridRotated}=anchor.dataset;
   const rotateAction=cgGridPiece&&(cgGridWidth*cgGridHeight>1||anchor.querySelector(".cg-grid-artwork"))?
@@ -53430,36 +53749,36 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 */
-:is(.cg-spell-sheet,.cg-elf10,.cg-orbit05) .spell-art[data-plate="1"]::before{background-image:url("assets/spells-5512264998e04c3e.avif")}
-:is(.cg-spell-sheet,.cg-elf10,.cg-orbit05) .spell-art[data-plate="2"]::before{background-image:url("assets/spells-95c2f9c1c104ea36.avif")}
-:is(.cg-spell-sheet,.cg-elf10,.cg-orbit05) .spell-art[data-plate="3"]::before{background-image:url("assets/spells-77a80240e5d711bc.avif")}
-:is(.cg-spell-sheet,.cg-elf10,.cg-orbit05) .spell-art[data-plate="4"]::before{background-image:url("assets/spells-225d13fb9eea9edc.avif")}
-:is(.cg-spell-sheet,.cg-elf10,.cg-orbit05) .spell-art[data-plate="5"]::before{background-image:url("assets/spells-a0d49b6499e59114.avif")}
-:is(.cg-spell-sheet,.cg-elf10,.cg-orbit05) .spell-art[data-plate="6"]::before{background-image:url("assets/spells-a6c3a2c4e18a3148.avif")}
-:is(.cg-spell-sheet,.cg-elf10,.cg-orbit05) .spell-art[data-plate="7"]::before{background-image:url("assets/spells-a77ae90e72cfb7d6.avif")}
-:is(.cg-spell-sheet,.cg-elf10,.cg-orbit05) .spell-art[data-plate="8"]::before{background-image:url("assets/spells-ab90c4f18c582a5d.avif")}
-:is(.cg-spell-sheet,.cg-elf10,.cg-orbit05) .spell-art[data-plate="9"]::before{background-image:url("assets/spells-32153babe06120de.avif")}
-:is(.cg-spell-sheet,.cg-elf10,.cg-orbit05) .spell-art[data-plate="10"]::before{background-image:url("assets/spells-184012b4b305eaaa.avif")}
-:is(.cg-spell-sheet,.cg-elf10,.cg-orbit05) .spell-art[data-plate="11"]::before{background-image:url("assets/spells-63c8115e56310960.avif")}
-:is(.cg-spell-sheet,.cg-elf10,.cg-orbit05) .spell-art[data-plate="12"]::before{background-image:url("assets/spells-8ec37f94c5844f64.avif")}
-:is(.cg-spell-sheet,.cg-elf10,.cg-orbit05) .spell-art[data-plate="13"]::before{background-image:url("assets/spells-317af9f920648ebe.avif")}
-:is(.cg-spell-sheet,.cg-elf10,.cg-orbit05) .spell-art[data-plate="14"]::before{background-image:url("assets/spells-16304c299856701f.avif")}
-:is(.cg-spell-sheet,.cg-elf10,.cg-orbit05) .spell-art[data-plate="15"]::before{background-image:url("assets/spells-2e36eca2627994c9.avif")}
-:is(.cg-spell-sheet,.cg-elf10,.cg-orbit05) .spell-art[data-plate="16"]::before{background-image:url("assets/spells-8ff6e59e9a975bc6.avif")}
-:is(.cg-spell-sheet,.cg-elf10,.cg-orbit05) .spell-art[data-plate="17"]::before{background-image:url("assets/spells-6a4bba16f2ed3ed9.avif")}
-:is(.cg-spell-sheet,.cg-elf10,.cg-orbit05) .spell-art[data-plate="18"]::before{background-image:url("assets/spells-f18abd5d765ac22e.avif")}
-:is(.cg-spell-sheet,.cg-elf10,.cg-orbit05) .spell-art[data-plate="19"]::before{background-image:url("assets/spells-5396074621f603f2.avif")}
-:is(.cg-spell-sheet,.cg-elf10,.cg-orbit05) .spell-art[data-plate="20"]::before{background-image:url("assets/spells-0aa9723890843734.avif")}
-:is(.cg-spell-sheet,.cg-elf10,.cg-orbit05) .spell-art[data-plate="21"]::before{background-image:url("assets/spells-6f16fe7118e7e949.avif")}
-:is(.cg-spell-sheet,.cg-elf10,.cg-orbit05) .spell-art[data-plate="22"]::before{background-image:url("assets/spells-21b03e068424d0e2.avif")}
-:is(.cg-spell-sheet,.cg-elf10,.cg-orbit05) .spell-art[data-plate="23"]::before{background-image:url("assets/spells-16d69766dfe29980.avif")}
-:is(.cg-spell-sheet,.cg-elf10,.cg-orbit05) .spell-art[data-plate="24"]::before{background-image:url("assets/spells-b1c50d2e2584bf0a.avif")}
-:is(.cg-spell-sheet,.cg-elf10,.cg-orbit05) .spell-art[data-plate="25"]::before{background-image:url("assets/spells-f23685d08866a593.avif")}
-:is(.cg-spell-sheet,.cg-elf10,.cg-orbit05) .spell-art[data-plate="26"]::before{background-image:url("assets/spells-bbf1ba3ae9e7b404.avif")}
-:is(.cg-spell-sheet,.cg-elf10,.cg-orbit05) .spell-art[data-plate="27"]::before{background-image:url("assets/spells-5524611cf2a9d252.avif")}
-:is(.cg-spell-sheet,.cg-elf10,.cg-orbit05) .spell-art[data-plate="28"]::before{background-image:url("assets/spells-7757958811e584b8.avif")}
-:is(.cg-spell-sheet,.cg-elf10,.cg-orbit05) .spell-art[data-plate="29"]::before{background-image:url("assets/spells-6e2ed82dac642478.avif")}
-:is(.cg-spell-sheet,.cg-elf10,.cg-orbit05) .spell-art[data-plate="30"]::before{background-image:url("assets/spells-d77f957a84913013.avif")}
+:is(.cg-spell-sheet,.cg-elf10,.cg-orbit05,.cg-portrait59) .spell-art[data-plate="1"]::before{background-image:url("assets/spells-5512264998e04c3e.avif")}
+:is(.cg-spell-sheet,.cg-elf10,.cg-orbit05,.cg-portrait59) .spell-art[data-plate="2"]::before{background-image:url("assets/spells-95c2f9c1c104ea36.avif")}
+:is(.cg-spell-sheet,.cg-elf10,.cg-orbit05,.cg-portrait59) .spell-art[data-plate="3"]::before{background-image:url("assets/spells-77a80240e5d711bc.avif")}
+:is(.cg-spell-sheet,.cg-elf10,.cg-orbit05,.cg-portrait59) .spell-art[data-plate="4"]::before{background-image:url("assets/spells-225d13fb9eea9edc.avif")}
+:is(.cg-spell-sheet,.cg-elf10,.cg-orbit05,.cg-portrait59) .spell-art[data-plate="5"]::before{background-image:url("assets/spells-a0d49b6499e59114.avif")}
+:is(.cg-spell-sheet,.cg-elf10,.cg-orbit05,.cg-portrait59) .spell-art[data-plate="6"]::before{background-image:url("assets/spells-a6c3a2c4e18a3148.avif")}
+:is(.cg-spell-sheet,.cg-elf10,.cg-orbit05,.cg-portrait59) .spell-art[data-plate="7"]::before{background-image:url("assets/spells-a77ae90e72cfb7d6.avif")}
+:is(.cg-spell-sheet,.cg-elf10,.cg-orbit05,.cg-portrait59) .spell-art[data-plate="8"]::before{background-image:url("assets/spells-ab90c4f18c582a5d.avif")}
+:is(.cg-spell-sheet,.cg-elf10,.cg-orbit05,.cg-portrait59) .spell-art[data-plate="9"]::before{background-image:url("assets/spells-32153babe06120de.avif")}
+:is(.cg-spell-sheet,.cg-elf10,.cg-orbit05,.cg-portrait59) .spell-art[data-plate="10"]::before{background-image:url("assets/spells-184012b4b305eaaa.avif")}
+:is(.cg-spell-sheet,.cg-elf10,.cg-orbit05,.cg-portrait59) .spell-art[data-plate="11"]::before{background-image:url("assets/spells-63c8115e56310960.avif")}
+:is(.cg-spell-sheet,.cg-elf10,.cg-orbit05,.cg-portrait59) .spell-art[data-plate="12"]::before{background-image:url("assets/spells-8ec37f94c5844f64.avif")}
+:is(.cg-spell-sheet,.cg-elf10,.cg-orbit05,.cg-portrait59) .spell-art[data-plate="13"]::before{background-image:url("assets/spells-317af9f920648ebe.avif")}
+:is(.cg-spell-sheet,.cg-elf10,.cg-orbit05,.cg-portrait59) .spell-art[data-plate="14"]::before{background-image:url("assets/spells-16304c299856701f.avif")}
+:is(.cg-spell-sheet,.cg-elf10,.cg-orbit05,.cg-portrait59) .spell-art[data-plate="15"]::before{background-image:url("assets/spells-2e36eca2627994c9.avif")}
+:is(.cg-spell-sheet,.cg-elf10,.cg-orbit05,.cg-portrait59) .spell-art[data-plate="16"]::before{background-image:url("assets/spells-8ff6e59e9a975bc6.avif")}
+:is(.cg-spell-sheet,.cg-elf10,.cg-orbit05,.cg-portrait59) .spell-art[data-plate="17"]::before{background-image:url("assets/spells-6a4bba16f2ed3ed9.avif")}
+:is(.cg-spell-sheet,.cg-elf10,.cg-orbit05,.cg-portrait59) .spell-art[data-plate="18"]::before{background-image:url("assets/spells-f18abd5d765ac22e.avif")}
+:is(.cg-spell-sheet,.cg-elf10,.cg-orbit05,.cg-portrait59) .spell-art[data-plate="19"]::before{background-image:url("assets/spells-5396074621f603f2.avif")}
+:is(.cg-spell-sheet,.cg-elf10,.cg-orbit05,.cg-portrait59) .spell-art[data-plate="20"]::before{background-image:url("assets/spells-0aa9723890843734.avif")}
+:is(.cg-spell-sheet,.cg-elf10,.cg-orbit05,.cg-portrait59) .spell-art[data-plate="21"]::before{background-image:url("assets/spells-6f16fe7118e7e949.avif")}
+:is(.cg-spell-sheet,.cg-elf10,.cg-orbit05,.cg-portrait59) .spell-art[data-plate="22"]::before{background-image:url("assets/spells-21b03e068424d0e2.avif")}
+:is(.cg-spell-sheet,.cg-elf10,.cg-orbit05,.cg-portrait59) .spell-art[data-plate="23"]::before{background-image:url("assets/spells-16d69766dfe29980.avif")}
+:is(.cg-spell-sheet,.cg-elf10,.cg-orbit05,.cg-portrait59) .spell-art[data-plate="24"]::before{background-image:url("assets/spells-b1c50d2e2584bf0a.avif")}
+:is(.cg-spell-sheet,.cg-elf10,.cg-orbit05,.cg-portrait59) .spell-art[data-plate="25"]::before{background-image:url("assets/spells-f23685d08866a593.avif")}
+:is(.cg-spell-sheet,.cg-elf10,.cg-orbit05,.cg-portrait59) .spell-art[data-plate="26"]::before{background-image:url("assets/spells-bbf1ba3ae9e7b404.avif")}
+:is(.cg-spell-sheet,.cg-elf10,.cg-orbit05,.cg-portrait59) .spell-art[data-plate="27"]::before{background-image:url("assets/spells-5524611cf2a9d252.avif")}
+:is(.cg-spell-sheet,.cg-elf10,.cg-orbit05,.cg-portrait59) .spell-art[data-plate="28"]::before{background-image:url("assets/spells-7757958811e584b8.avif")}
+:is(.cg-spell-sheet,.cg-elf10,.cg-orbit05,.cg-portrait59) .spell-art[data-plate="29"]::before{background-image:url("assets/spells-6e2ed82dac642478.avif")}
+:is(.cg-spell-sheet,.cg-elf10,.cg-orbit05,.cg-portrait59) .spell-art[data-plate="30"]::before{background-image:url("assets/spells-d77f957a84913013.avif")}
 .cg-spell-sheet .spell-book{background-image:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNlZWQ0OTYiIHN0cm9rZS13aWR0aD0iMS41NSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTIgN3YxNCIvPjxwYXRoIGQ9Ik0zIDE4YTEgMSAwIDAgMS0xLTFWNGExIDEgMCAwIDEgMS0xaDVhNCA0IDAgMCAxIDQgNCA0IDQgMCAwIDEgNC00aDVhMSAxIDAgMCAxIDEgMXYxM2ExIDEgMCAwIDEtMSAxaC02YTMgMyAwIDAgMC0zIDMgMyAzIDAgMCAwLTMtM3oiLz48L3N2Zz4=")!important}
 .cg-spell-sheet .spell-chevron{background-image:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNmNGNjODciIHN0cm9rZS13aWR0aD0iMi4xIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Im05IDE4IDYtNi02LTYiLz48L3N2Zz4=")!important}
 .cg-spell-sheet .spell-x{background-image:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNmOWYxZGYiIHN0cm9rZS13aWR0aD0iMS41NSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTggNiA2IDE4Ii8+PHBhdGggZD0ibTYgNiAxMiAxMiIvPjwvc3ZnPg==")!important}
@@ -54503,7 +54822,7 @@ body[data-cg-mode="glass"] #modal-root .modal.creator-dialog97 .cg-age26 table.c
  function open(panel,anchor){
   // Center Vault, Creator and Skills panels even when opened directly or restored by Back.
   if(centeredPanels.has(panel.dataset.sheetPanel13)||panel.matches("#cg-attribute-catalog,#cg-base-score,#cg-skill-dialog,.skill-dialog86,.text-dialog11,.creator-dialog97,#cg-spell-reader,.modal:has(>.cg-spell-sheet),#dialog:has(#cg-book-spell-results)")||
-     panel.querySelector("#company-reviewed40,#checks-root,#sr-name,#sr-benefit-name,#editfeat-name,#b83-source-filter,[data-new-monster]")||
+     panel.querySelector("#starting-editor71,#company-reviewed40,#checks-root,#sr-name,#sr-benefit-name,#editfeat-name,#b83-source-filter,[data-new-monster]")||
      anchor?.element?.closest("#cg-skills-tab,#cg-thief-options")||anchors.get(anchor?.element?.closest(windows))?.centered||
      (panel.matches("#modal-root .modal")&&document.querySelector("#cg-skills-tab:not([hidden])"))){
    anchor={centered:true};
@@ -54861,6 +55180,260 @@ html:root body[data-cg-mode="glass"] #modal-root .modal:has(#modal-title):has(.c
   }
  }
 }
+</style>
+<style id="cg-background49">
+@layer cg-popup-layout{
+html:root body[data-cg-mode="glass"] #modal-root .modal:has(#modal-title):has(.cg-bg49){
+ --bg49-ink:#f8efda;--bg49-gold:#f0cb86;--bg49-rule:1px solid #685637;--bg49-pad:21px;
+ --cg-window-width:595px;inline-size:595px!important;max-inline-size:min(calc(100dvw - 24px),var(--cg-popup-width,100dvw))!important;
+ max-block-size:min(calc(100dvh - 24px),var(--cg-popup-height,100dvh))!important;
+ display:flex!important;flex-direction:column!important;gap:0!important;padding:0!important;overflow:hidden!important;
+ color:var(--bg49-ink)!important;background:#110f0c!important;border:var(--bg49-rule)!important;box-shadow:0 16px 70px #000!important;
+ font:16px/1.35 Cambria,Georgia,serif!important;
+ &>.section-head,&>.actions,& .cg-bg49 [hidden],& .cg-bg49 .clear-field32{display:none!important}
+ &>.folio48-tools{position:static!important;display:flex!important;align-items:center!important;gap:10px!important;flex:none!important;justify-content:space-between!important;padding:14px var(--bg49-pad)!important;margin:0!important;background:none!important;border:0!important;border-bottom:var(--bg49-rule)!important}
+ &>.folio48-tools .cg-popup-title{flex:1!important;text-align:left!important;font:400 27px/1.15 Cambria,Georgia,serif!important;margin:0!important;color:var(--bg49-ink)!important}
+ &>.folio48-tools>.modal-exit78{position:static!important;flex:none!important;inline-size:36px!important;block-size:36px!important;min-block-size:0!important;padding:0!important;border:var(--bg49-rule)!important;background:#090908!important;color:var(--bg49-ink)!important}
+ &>#sheet-panel-body13{display:flex!important;flex-direction:column!important;min-height:0!important;overflow:hidden!important;padding:0!important;margin:0!important}
+ & .cg-bg49{display:flex!important;flex-direction:column!important;min-height:0!important;color:var(--bg49-ink)!important}
+ & .cg-bg49 :is(h3,p,span,small,summary,details,fieldset,legend,label,div,button,textarea,input){box-sizing:border-box;min-width:0!important;margin:0!important;text-align:left!important;line-height:1.35;letter-spacing:normal;text-transform:none;overflow-wrap:anywhere;white-space:normal!important}
+ & .cg-bg49 :is(.bg49-scroll,[role=tabpanel]){display:flex;flex-direction:column;gap:13px}
+ & .cg-bg49 .bg49-scroll{min-height:0!important;overflow:auto!important;padding:var(--bg49-pad)!important;scrollbar-color:#685637 #090908}
+ & .cg-bg49 [role=tablist]{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+ & .cg-bg49 :is(button,input:not([type=radio]),textarea){font:inherit!important;border:var(--bg49-rule)!important;background:#090908!important;color:inherit!important;border-radius:2px!important;padding:8px 12px!important;min-height:40px!important;box-shadow:none!important}
+ & .cg-bg49 button{cursor:pointer;text-align:center!important;justify-content:center!important;display:inline-flex!important;align-items:center!important;max-width:100%!important;width:auto!important}
+ & .cg-bg49 button:hover{border-color:var(--bg49-gold)!important;color:var(--bg49-gold)!important}
+ & :focus-visible{outline:2px solid #fcc965!important;outline-offset:2px!important}
+ & .cg-bg49 button[type=button]:is([aria-selected=true],[data-bg-dir="1"]){background:linear-gradient(115deg,#f3d396,#d5a756)!important;border-color:#f4cb87!important;color:#231707!important;font-weight:bold!important}
+ & .cg-bg49 .bg49-hero{position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:flex-end;min-height:175px;padding:18px;gap:6px;background:linear-gradient(0deg,#060707 3%,#05060986 56%,#0002);overflow:hidden}
+ & .cg-bg49 .bg49-hero img{position:absolute;inset:0;z-index:-2;inline-size:100%!important;block-size:100%!important;max-width:none!important;max-height:none!important;object-fit:cover;object-position:center 15%}
+ & .cg-bg49 .bg49-hero::before{content:"";position:absolute;inset:0;z-index:-1;background:inherit}
+ & .cg-bg49 .bg49-hero span{font:600 11px/1.4 "Segoe UI",Arial,sans-serif!important;letter-spacing:1.7px;text-transform:uppercase;color:#ffe1ac!important}
+ & .cg-bg49 h3{font:400 21px/1.15 Cambria,Georgia,serif!important;padding:0!important;border:0!important;color:var(--bg49-gold)!important}
+ & .cg-bg49 .bg49-hero h3{font-size:28px!important;color:#ffe1ac!important}
+ & .cg-bg49 label{display:block!important;padding:0!important;color:inherit!important;font:inherit!important;max-width:100%!important;width:auto!important}
+ & .cg-bg49 :is(p,small){font:14px/1.42 "Segoe UI",Arial,sans-serif!important;color:#c8bdab!important}
+ & .cg-bg49 :is(input:not([type=radio]),textarea){display:block!important;inline-size:100%!important;max-inline-size:none!important;block-size:auto!important;white-space:pre-wrap!important;text-align-last:left!important;margin-top:5px!important;resize:vertical}
+ & .cg-bg49 fieldset{padding:0;border:0}
+ & .cg-bg49 details label{width:100%!important;inline-size:100%!important;max-inline-size:none!important}
+ & .cg-bg49 legend,& .cg-bg49 summary{color:var(--bg49-gold)!important;padding:0 0 8px!important;font:inherit!important}
+ & .cg-bg49 summary{cursor:pointer}
+ & .cg-bg49 details>:not(summary){margin-top:12px!important}
+ & .cg-bg49 .bg49-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+ & .cg-bg49 .bg49-options label{cursor:pointer;display:flex!important;align-items:center!important;justify-content:flex-start!important;gap:9px;padding:7px 8px!important;background:#090908;border:1px solid transparent}
+ & .cg-bg49 input[type=radio]{flex:none!important;accent-color:#efbd64;inline-size:16px!important;block-size:16px!important}
+ & .cg-bg49 .bg49-options label:has(:checked){border-color:var(--bg49-gold);background:#302619}
+ & .cg-bg49 .bg49-hint{padding:14px;background:#302619;border:var(--bg49-rule)}
+ & .cg-bg49 .bg49-hint p{margin-top:8px!important}
+ & .cg-bg49 .bg49-task{display:flex;align-items:end;gap:12px;margin-top:12px!important;flex-wrap:wrap}
+ & .cg-bg49 .bg49-task label{flex:1 1 115px}
+ & .cg-bg49 .bg49-nav{display:flex;align-items:center;justify-content:space-between;gap:8px;flex:none;border-top:var(--bg49-rule);padding:14px var(--bg49-pad)}
+ & .cg-bg49 [data-bg-dir="1"]{min-width:115px!important}
+ @media(max-width:540px){
+  --bg49-pad:12px;
+  & .cg-bg49 [role=tablist]{gap:4px;grid-template-columns:1.08fr .81fr 1.25fr}
+  & .cg-bg49 [role=tab]{padding:7px 2px!important;font-size:clamp(12px,3.65vw,16px)!important}
+  & .cg-bg49 .bg49-options{grid-template-columns:1fr}
+  & .cg-bg49 .bg49-hero{min-height:135px}
+ }
+ @media(max-height:510px){
+  &>.folio48-tools,& .cg-bg49 .bg49-nav{padding-block:5px!important}
+  & .cg-bg49 .bg49-hero{min-height:96px;padding:10px}
+ }
+}
+}
+</style>
+<style id="cg-water-source-first54">
+@layer cg-popup-layout {
+ html:root body[data-cg-mode="glass"] dialog#dialog[open]:has(#dialog-content > #cg-water-form > .cg-day54){
+  --w54-line:#685637;--w54-gold:#f0cb86;--w54-paper:#0b0c0c;--w54-ink:#f8efda;--w54-pad:21px;--w54-edge:14px;
+  display:flex!important;flex-direction:column;inset:0!important;margin:auto!important;padding:0!important;
+  inline-size:min(900px,calc(100vw - 24px))!important;max-inline-size:none!important;max-block-size:calc(100dvh - 24px)!important;
+  overflow:hidden!important;background:var(--w54-paper)!important;color:var(--w54-ink)!important;
+  border:1px solid var(--w54-line)!important;font:16px/1.35 Cambria,Georgia,serif!important;
+  & :is(.dialog-heading,.dialog-actions){
+   position:static!important;display:flex!important;align-items:center!important;gap:10px;justify-content:space-between!important;
+   margin:0!important;padding:var(--w54-edge) var(--w54-pad)!important;flex:none;min-inline-size:0!important;
+   background:var(--w54-paper)!important;border:0!important;width:100%!important
+  }
+  & .dialog-heading{border-bottom:1px solid var(--w54-line)!important}
+  & .dialog-actions{border-top:1px solid var(--w54-line)!important}
+  & #dialog-title{margin:0!important;text-align:left!important;font:400 27px/1.15 Cambria,Georgia,serif!important;color:inherit!important}
+  & :is(#dialog-content,#cg-water-form){display:flex!important;flex-direction:column;gap:0!important;min-height:0!important;padding:0!important;margin:0!important;background:none!important;overflow:hidden!important}
+  & :is(button,select,input[type=number]){
+   width:auto!important;min-height:39px!important;padding:8px 12px!important;background:#090908!important;
+   color:var(--w54-ink)!important;border:1px solid var(--w54-line)!important;border-radius:2px!important;
+   font:inherit!important;cursor:pointer;box-shadow:none!important
+  }
+  & :is(input[type=number],select,option){text-align:left!important;text-align-last:left!important;width:100%!important}
+  & input[type=number]{cursor:text}
+  & .dialog-heading button{width:36px!important;height:36px!important;min-height:36px!important;flex:none;font:23px/1 Arial,sans-serif!important;padding:0!important}
+  & button.primary{background:linear-gradient(115deg,#f3d396,#d5a756)!important;border-color:#f4cb87!important;color:#231707!important;font-weight:bold!important}
+  & button:hover{border-color:var(--w54-gold)!important;color:var(--w54-gold)!important}
+  & button.primary:hover{color:#231707!important;filter:brightness(1.1)}
+  & :focus-visible{outline:2px solid #fcc965!important;outline-offset:2px!important}
+  & .cg-day54{padding:var(--w54-pad);overflow:auto;scrollbar-color:var(--w54-line) #090908;min-height:0}
+  & :is(.cg-day54,.cg-day54 section,.cg-vessel54>div,.cg-status54){display:flex;flex-direction:column;min-width:0;gap:13px;font:16px/1.35 Cambria,Georgia,serif!important}
+  & .cg-day54 :is(div,h3,small,label,summary,p){text-align:left!important;white-space:normal!important}
+  & .cg-spread54{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;align-items:start}
+  & .cg-stock54{padding:14px;border:1px solid var(--w54-line);background:#191b18}
+  & .cg-vessel54{display:flex;align-items:center;justify-content:center;gap:20px}
+  & .cg-vessel54 svg{flex:none!important;width:125px!important;height:160px!important;max-width:48%!important;max-height:none!important}
+  & .cg-day54 h3{font:400 21px/1.15 Cambria,Georgia,serif!important;color:var(--w54-gold)!important;border:0!important;padding:0!important;margin:0!important}
+  & .cg-day54 small{font:14px/1.42 'Segoe UI',Arial,sans-serif!important;color:#c8bdab!important}
+  & .cg-stock54>button{width:100%!important}
+  & .cg-water-list{max-height:24dvh}
+  & .cg-water-list .cg-water-line{margin:3px!important;width:calc(100% - 6px)!important;padding:7px!important;text-align:left!important}
+  & .cg-water-line>span:last-child{max-width:46%;white-space:normal!important}
+  & [data-need54]{font:44px/1.1 Cambria,Georgia,serif!important;color:var(--w54-gold)!important}
+  & .cg-day54 progress{appearance:none!important;background:#090908!important;height:12px!important;width:100%!important;border:1px solid var(--w54-line)!important;accent-color:#67b5bd}
+  & progress::-webkit-progress-bar{background:#090908!important}
+  & progress::-webkit-progress-value{background:#67b5bd!important}
+  & progress::-moz-progress-bar{background:#67b5bd}
+  & .cg-day54 :is(label,select,input[type=number]){margin:0!important;width:100%!important;inline-size:100%!important;min-inline-size:100%!important;max-inline-size:100%!important;justify-self:stretch!important}
+  & .cg-day54 label{display:grid!important;grid-template-columns:minmax(0,1fr)!important;justify-items:stretch!important;gap:5px!important;font:inherit!important;color:inherit!important}
+  & .cg-day54 details{margin:0!important;padding:0!important;border:0!important;background:none!important}
+  & .cg-day54 summary{padding:6px 0!important;color:var(--w54-gold)!important;font:inherit!important;cursor:pointer}
+  & #form-error:empty{display:none!important}
+  & #form-error:not(:empty){padding:5px var(--w54-pad);max-height:25dvh;overflow:auto}
+  @media(max-width:710px){
+   --w54-pad:13px;--w54-edge:10px;
+   inline-size:calc(100vw - 14px)!important;max-block-size:calc(100dvh - 14px)!important;
+   & #dialog-title{font-size:22px!important}
+   & .cg-spread54{grid-template-columns:minmax(0,1fr);gap:13px}
+   & .cg-stock54{padding:10px}
+   & .cg-vessel54{gap:10px}
+   & .cg-vessel54 svg{width:92px!important;height:118px!important}
+   & [data-need54]{font-size:33px!important}
+  }
+ }
+}
+</style>
+<style id="cg-spell-portrait59">
+@layer cg-popup-layout {
+html:root body #modal-root .modal.starting-window71:has(#modal-title):has(#starting-editor71){
+ --cg-window-width:900px;--panel59:#14101c;--field59:#0d0a13;--rule59:#685679;--ink59:#f8efda;--lilac59:#d8bdeb;
+ --pad59:clamp(14px,2.3vw,21px);
+ display:flex!important;flex-direction:column;overflow:hidden!important;min-width:0!important;
+ padding:0!important;width:900px!important;inline-size:900px!important;
+ max-width:var(--cg-popup-width,calc(100dvw - 18px))!important;max-inline-size:var(--cg-popup-width,calc(100dvw - 18px))!important;
+ max-block-size:var(--cg-popup-height,calc(100dvh - 20px))!important;scrollbar-gutter:auto!important;
+ background:var(--panel59)!important;color:var(--ink59)!important;border:1px solid var(--rule59)!important;
+ font:16px/1.35 Cambria,Georgia,serif!important;box-sizing:border-box;
+ & #starting-editor71 [hidden],& #starting-editor71 #initial-values-box71[hidden]{display:none!important}
+ & :is(div,section,h2,h3,p,small,label,details,summary,button,input,textarea,select,option){box-sizing:border-box;min-inline-size:0!important;text-align:left!important;text-align-last:left!important}
+ & > .folio48-tools,& > .actions{
+  flex:none!important;display:flex!important;align-items:center!important;justify-content:space-between!important;
+  gap:8px!important;width:100%!important;margin:0!important;padding:14px var(--pad59)!important;
+  background:var(--panel59)!important;border:0!important;border-top:1px solid var(--rule59)!important
+ }
+ & > .folio48-tools{border-top:none!important;border-bottom:1px solid var(--rule59)!important}
+ & > .folio48-tools .cg-popup-title{font:400 clamp(20px,3vw,27px)/1.15 Cambria,Georgia,serif!important;color:var(--ink59)!important;flex:1!important;margin:0!important;order:-1;text-align:left!important;letter-spacing:0!important}
+ & :is(button,select,input:not([type=checkbox]),textarea){
+  font:16px/1.35 Cambria,Georgia,serif!important;background:var(--field59)!important;color:var(--ink59)!important;
+  border:1px solid var(--rule59)!important;padding:8px 12px!important;margin:0!important;min-height:39px!important;
+  border-radius:2px!important;box-shadow:none!important;max-width:100%!important;box-sizing:border-box!important;
+ }
+ & button{cursor:pointer!important;width:auto!important;text-align:center!important;text-align-last:center!important;white-space:normal!important}
+ & button:hover,& summary:hover{color:var(--lilac59)!important;border-color:var(--lilac59)!important}
+ & :focus-visible{outline:2px solid #fcc965!important;outline-offset:2px!important}
+ & > .folio48-tools .modal-exit78{width:36px!important;height:36px!important;min-height:36px!important;display:grid!important;place-items:center!important;padding:6px!important}
+ & > .actions [data-spell-action71=save]{background:linear-gradient(115deg,#f3d396,#d5a756)!important;border-color:#f4cb87!important;color:#231707!important;font-weight:bold!important;min-width:115px!important}
+ & #starting-editor71{overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:var(--rule59) var(--panel59);min-height:0!important;padding:var(--pad59)!important;margin:0!important;width:100%!important;scroll-padding-block:14px}
+ & .cg-columns59{display:grid;grid-template-columns:minmax(0,36%) minmax(0,1fr);align-items:start;gap:22px}
+ & .cg-columns59 > section{display:grid;gap:13px;place-items:stretch;grid-template-columns:minmax(0,1fr);border:0!important;padding:0!important;background:transparent!important;margin:0!important}
+ & .cg-columns59 > .cg-pick59{position:sticky;top:0}
+ & #starting-editor71 :where(h3,label,small,details,summary,.actions,.empty-spells71){padding:0!important;margin:0!important;border:0!important;color:var(--ink59)!important;background:transparent!important;width:100%!important;max-width:none!important;font:inherit!important}
+ & #starting-editor71 h3{color:var(--lilac59)!important;font-size:21px!important;line-height:1.15!important;width:auto!important;text-transform:none!important;letter-spacing:normal!important}
+ & #starting-editor71 small{display:block;color:var(--lilac59)!important;text-transform:uppercase!important;letter-spacing:1.6px!important;font:600 11px/1.4 'Segoe UI',sans-serif!important}
+ & #starting-editor71 .cg-portrait59{isolation:isolate;display:flex;align-items:end;position:relative;min-height:260px;background:#0c0a0e;overflow:hidden;padding:17px}
+ & .cg-portrait59 > img,& .cg-portrait59 > .spell-art{position:absolute;z-index:-2;inset:0;width:100%!important;height:100%!important;object-fit:cover;object-position:center 48%;margin:0!important}
+ & .cg-portrait59 .spell-art{width:max(260px,100%)!important;height:auto!important;aspect-ratio:1;inset:50% auto auto 50%;transform:translate(-50%,-50%)}
+ & .cg-portrait59 .spell-art::before{content:'';display:block;width:100%;height:100%;background-size:var(--spell-grid) var(--spell-grid);background-position:var(--spell-cell);background-repeat:no-repeat}
+ & .cg-portrait59::after{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(#0001 5%,#0003 42%,#080708f9 100%)}
+ & #starting-editor71 .cg-portrait59 small{color:#f8d394!important}
+ & #starting-editor71 .cg-portrait59 h3{color:#ffdfa1!important;font-size:28px!important;margin-top:5px!important;overflow-wrap:anywhere}
+ & #starting-editor71 .cg-record-head59 h3{width:auto!important;flex:0 1 auto!important}
+ & #starting-editor71 :is(.cg-record-head59,.actions){display:flex!important;flex-wrap:wrap!important;gap:8px;align-items:center;justify-content:space-between!important}
+ & #starting-editor71 .empty-spells71{font:14px/1.42 'Segoe UI',sans-serif!important;color:#c8bdab!important}
+ & #starting-editor71 label{display:grid!important;grid-template-columns:minmax(0,1fr);place-items:stretch!important;gap:5px;white-space:normal!important}
+ & #starting-editor71 label.check{display:flex!important;gap:10px;align-items:center!important;justify-content:flex-start!important;cursor:pointer}
+ & #starting-editor71 #starting-sync71{margin:0!important;accent-color:#f1c173!important}
+ & #starting-editor71 :is(input:not([type=checkbox]),select,textarea,.cg-pick59 button,.starting-initial71 button){display:block!important;inline-size:100%!important;width:100%!important;max-width:100%!important;min-height:39px!important}
+ & #starting-editor71 option{font:inherit!important}
+ & #starting-editor71 select{appearance:auto!important;cursor:pointer}
+ & #starting-editor71 textarea{height:180px!important;resize:vertical!important}
+ & #starting-editor71 summary{display:list-item!important;color:var(--lilac59)!important;cursor:pointer!important;font-weight:500!important;padding:2px 0!important}
+ & #starting-editor71 details[open] > :not(summary,[hidden]){margin-top:10px!important}
+ & #starting-editor71 .starting-row71{padding:9px!important;border:1px solid var(--rule59)!important}
+ & .starting-row71 summary span{margin-left:10px;color:#d4c7b4!important}
+ & .starting-fields71{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+ & .starting-fields71 label:first-child{grid-column:1/-1}
+ & #starting-editor71 .starting-fields71 :is(select,input){padding-inline:5px!important}
+ & #starting-editor71 .spell-source71{overflow-wrap:anywhere}
+ & #starting-editor71 .spell-source71 :is(h4,p){font-size:16px!important;line-height:1.36!important}
+ & #starting-error71{margin-top:10px!important;color:#ffc0aa!important}
+ @media(max-width:830px){& .starting-fields71{grid-template-columns:repeat(2,minmax(0,1fr))}}
+ @media(max-width:680px),(max-height:570px){
+  & .cg-columns59>.cg-pick59{position:static}
+  & #starting-editor71 .cg-portrait59{min-height:145px}
+  & > .folio48-tools,& > .actions{padding:9px var(--pad59)!important}
+ }
+ @media(max-width:680px){
+  & .cg-columns59{grid-template-columns:minmax(0,1fr);gap:17px}
+  & .cg-columns59>section{gap:10px}
+  & .cg-pick59 .cg-portrait59 h3{font-size:24px!important}
+  & > .folio48-tools #folio48-back{padding-inline:7px!important;font-size:14px!important}
+ }
+}
+}
+</style>
+<style id="cg-scrolls10">
+html body #dialog .catalog-tools:has([data-action="spell-scroll"]){grid-template-columns:minmax(8em,1fr) auto auto auto!important}
+html body #dialog #item-page-scroll{font-size:1rem;min-width:0;line-height:1.3;text-align:left;overflow-wrap:anywhere}
+#dialog #item-page-scroll :is(.sc10-head,.sc10-search,.sc10-add,.sc10-dm-line){display:grid;grid-template-columns:1.4fr 1fr auto;align-items:end;gap:9px;margin:7px 0}
+#dialog #item-page-scroll .sc10-search{grid-template-columns:minmax(0,1.7fr) minmax(70px,.6fr) minmax(92px,.9fr)}
+#dialog #item-page-scroll :is(.sc10-add,.sc10-dm-line){grid-template-columns:minmax(0,1fr) auto}
+#dialog #item-page-scroll :is(label,select,input){display:block!important;width:100%!important;inline-size:100%!important;max-width:100%!important;min-width:0!important;text-align:left!important;text-align-last:left!important}
+#dialog #item-page-scroll :is(option,summary){text-align:left!important}
+#dialog #item-page-scroll :is(select,input,button){font:inherit!important;padding:6px 8px!important;min-height:36px;box-sizing:border-box}
+#dialog #item-page-scroll :is(select,input){margin:3px 0 0!important}
+#dialog #item-page-scroll :is(.sc10-status,summary){color:var(--cg-accent,var(--ink));align-self:center;cursor:default}
+#dialog #item-page-scroll summary{cursor:pointer;padding:6px 0}
+#dialog #item-page-scroll [hidden]{display:none!important}
+#dialog #sc10-count{font-variant-numeric:tabular-nums;text-align:right}
+#dialog #sc10-list{padding:0!important;margin:10px 0!important;border-top:1px solid var(--cg-line,var(--line))}
+#dialog #sc10-list li{display:flex;align-items:center;justify-content:space-between;gap:9px;border-bottom:1px solid var(--cg-line,var(--line));padding:6px 1px}
+#dialog #sc10-list button{flex:none}
+#dialog #sc10-list small{display:block;font-size:.84em;color:var(--cg-muted,var(--muted))}
+#dialog #sc10-list .sc10-spent,#dialog #sc10-list .sc10-empty{font-style:italic;color:var(--cg-muted,var(--muted))}
+#dialog #sc10-add{background:var(--cg-selected,var(--panel2));color:var(--cg-accent,var(--ink));border-color:var(--cg-bronze,var(--line))}
+#dialog #sc10-dm{font-size:.93em;border-top:1px solid var(--cg-line,var(--line));margin-top:10px}
+#dialog #sc10-alert{margin:6px 0;font-size:.93em}
+#dialog #sc10-alert:empty{display:none}
+#dialog #sc10-rules p{margin:6px 0}
+#character-glass .cg-scroll-list10{text-align:left;margin-block:6px}
+#character-glass .cg-scroll-list10 strong{color:var(--cg-accent)}
+#character-glass .cg-scroll-list10 ol{padding:0 0 0 1.3em;margin:4px 0}
+@media(max-width:670px){
+ html body #dialog .catalog-tools:has([data-action="spell-scroll"]){grid-template-columns:repeat(3,minmax(0,1fr))!important}
+ html body #dialog .catalog-tools:has([data-action="spell-scroll"]) #catalog-search{grid-column:1/-1}
+ html body #dialog .catalog-tools [data-action]{white-space:normal!important;min-width:0!important;padding:4px!important}
+ #dialog #item-page-scroll .sc10-head{grid-template-columns:1.3fr 1fr;gap:4px}
+ #dialog #sc10-count{grid-column:1/-1;text-align:left}
+ #dialog #item-page-scroll .sc10-search{grid-template-columns:1fr 1.3fr;gap:5px}
+ #dialog #item-page-scroll .sc10-search label:first-child{grid-column:1/-1}
+ #dialog #item-page-scroll :is(.sc10-add,.sc10-dm-line){grid-template-columns:1fr}
+}
+#dialog #item-page-scroll :is(#sc10-add,#sc10-list button,#sc10-fail){border:1px solid var(--cg-bronze,#836840)!important}
+#dialog #item-page-scroll #sc10-add:enabled{color:var(--cg-accent,#e5c698)!important;background:var(--cg-selected,#2c2116)!important}
+#dialog #sc10-rules,#dialog #sc10-rules p,#dialog #sc10-alert{text-align:left!important;line-height:1.4}
+#dialog #sc10-list li>span{min-width:0}
+#character-glass .cg-scroll-list10 button{margin:5px 0}
+html:root body #dialog:has(#item-page-scroll){width:min(780px,calc(100vw - 16px))!important;inline-size:min(780px,calc(100vw - 16px))!important}
+#dialog #sc10-list{max-height:min(330px,36dvh);overflow-y:auto;scrollbar-width:thin}
+#dialog #sc10-list:has(li:only-child){max-height:none}
+@media(max-width:360px){#dialog:has(#item-page-scroll) h2{font-size:1.3rem!important}}
 </style>
 </body>
 </html>
