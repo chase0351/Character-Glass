@@ -19,7 +19,12 @@ paths = set(asset.findall(hosted))
 assert paths and not asset.search(offline)
 assert all((site / path).is_file() for path in paths)
 assert 'download="Character-Glass.html"' in hosted
-batch = set(json.loads((Path(__file__).resolve().parent.parent / 'artwork/monsters-09.json').read_text()))
+batch = set()
+for number in ('09', '10'):
+    manifest = Path(__file__).resolve().parent.parent / f'artwork/monsters-{number}.json'
+    group = json.loads(manifest.read_text(encoding='utf-8'))
+    assert len(group) == 12
+    batch.update(group)
 marker = ' const portraits='
 def get_portraits(html):
     return json.JSONDecoder().raw_decode(html, html.index(marker) + len(marker))[0]
@@ -27,8 +32,8 @@ def get_portraits(html):
 
 portraits = get_portraits(hosted)
 new_ids = {k for k, v in portraits.items() if v['src'] in batch}
-assert len(new_ids) == len(batch) == 12
-assert len(portraits) >= 107 and portraits.keys() == get_portraits(offline).keys()
+assert len(new_ids) == len(batch) == 24
+assert len(portraits) >= 119 and portraits.keys() == get_portraits(offline).keys()
 for label, html in [('hosted', hosted), ('offline', offline)]:
     print(label, len(html.encode()), 'bytes,', len(portraits), 'portraits')
 print(len(paths), 'unique assets')
@@ -70,6 +75,23 @@ window.addEventListener('load',()=>{
   }
   if(entries.length!==239||rows!==274||illustrated!==ids.size||original!==38)
     throw Error('Bestiary totals '+[entries.length,rows,illustrated,original].join('/'));
+  for(const style of ['cg-background49','cg-water-source-first54','cg-spell-portrait59','cg-scrolls10']){
+    if(!document.getElementById(style))throw Error('Missing '+style);
+  }
+  const scrolls=CharacterGlassScrolls;
+  const scroll=scrolls.draft({catalogId:'cg-spell-scroll'},null,false,sides=>sides===6?2:0);
+  const entry={name:'Read Magic',level:1};
+  scroll.entries=[{...entry,spent:true},{name:'Charm Person',level:1}];
+  if(scrolls.normalize(scroll).entries.length!==2)throw Error('Scroll lost a spell');
+  const found={...scroll,origin:'found',capacity:7,entries:Array(7).fill(entry)};
+  if(scrolls.normalize(found).entries.length!==7)throw Error('Found scroll capacity');
+  for(const bad of [{...scroll,entries:[...scroll.entries,entry]}, {...found,origin:'scribed'},
+      {...scroll,type:'Priest',entries:[{...entry,level:8}]},
+      {...scroll,entries:[{...entry,failed:true},entry]}]){
+    let rejected=false;
+    try{scrolls.normalize(bad)}catch{rejected=true}
+    if(!rejected)throw Error('Invalid scroll accepted');
+  }
   finish('GLASS_CHECK_OK');
  }catch(e){finish('GLASS_CHECK_FAILED '+e.message)}
 });
@@ -97,7 +119,7 @@ with ThreadingHTTPServer(('127.0.0.1', 0), handler) as server:
                 if result.returncode or b'<output id="glass-result">GLASS_CHECK_OK</output>' not in result.stdout:
                     print(result.stderr[-900:], result.stdout[:400])
                     raise RuntimeError(mode + ' browser check failed')
-                print(mode, 'sheet opened, all portraits loaded, 239 entries and 274 stat rows verified')
+                print(mode, 'sheet opened, all portraits loaded, 239 entries and 274 stat rows verified, scroll limits passed')
             finally:
                 page.unlink(missing_ok=True)
     server.shutdown()

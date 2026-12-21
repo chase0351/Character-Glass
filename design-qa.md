@@ -286,3 +286,10 @@ final result: passed
 - Corrected 55 checksum fields and their matching asset paths in 17 packs after the release check caught an incorrect digest. The existing image bytes are unchanged.
 - The hosted HTML is 14,287,857 bytes, with 1,065 references to 1,063 distinct image files. All 55 inline application scripts compiled.
 - Before publication the workflow checks all master hashes, builds the gallery, decodes every Bestiary portrait in Chromium over HTTP and from an isolated local file, checks the 12 new dimensions, and counts the entries, stat rows and published-art tabs.
+
+## Selected windows, scroll inventory and batch 10
+
+- Background 49 keeps the three steps together and preserves work between steps. Water 54 puts the source first. Edit Starting Spells 59 pairs the spell portrait with its picker and records. Checked the centered windows at desktop and phone widths, including navigation and saving.
+- Tested separate scrolls in a temporary browser profile. A new two-spell scroll held Fireball and Magic Missile. A found priest scroll held seven copies of Cure Light Wounds. A third scroll kept the earlier spell after a failed custom inscription. Cancel preserved the first scroll, and using and saving one spell left the other spell intact. All three records survived reload.
+- Checked the published seven-spell item, level filters, full lists at 390 pixels and the add menu and spell editor at 320 pixels. The release check rejects spent-slot reuse, an eighth-level priest spell, seven spells on a new inscription and writing after failure.
+- Added 12 PNG masters for Serpents and hunters. There are now 119 illustrated entries and 120 remaining. The hosted HTML has 1,077 references to 1,075 distinct assets. All 55 inline application scripts compiled. The build checks the portrait mapping and the dimensions of batches 09 and 10 in both editions.
