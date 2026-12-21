@@ -778,6 +778,33 @@ body.register58 #modal-root .creator97 :is(.creator-move105,.creator-prepare-cho
 <style id="creator-abilities109">
 /* Creator ability review only; existing cards/layouts and artwork are untouched. */
 .creator97 .creator-abilities109{min-width:0;max-width:100%}
+#modal-root .creator97 #creator-setup109{
+ & #creator-thief109{font-size:23px!important;margin:3px 0!important}
+ & .creator-traits109{margin:0 0 15px!important;color:var(--muted)}
+ & .creator-choice109{display:flex!important;align-items:center;flex-wrap:wrap;gap:8px;margin:0!important}
+ & .creator-choice109>:first-child{margin:0 auto 0 0!important}
+ & label.check{display:flex!important;align-items:center!important;justify-self:stretch!important;justify-content:flex-start!important;gap:9px;margin:0!important;min-height:32px;text-align:left!important}
+ & label.check input{margin:0!important;flex:none}
+ & .creator-skill-heading109 label.check{width:100%!important;max-width:none!important}
+ & .creator-skill-heading109 label.check span{flex:1 1 auto;margin:0!important;text-align:left!important;text-align-last:left!important}
+ & .creator-skill-list109{margin:10px 0!important}
+ & .creator-skill-row109{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:2px 12px;padding:5px 9px}
+ & .creator-skill-row109:has(input:checked){background:var(--cg-selected,var(--paper))}
+ & .creator-skill-heading109{display:contents}
+ & .creator-skill-heading109 strong{grid-column:2;grid-row:1;max-width:none;text-align:right!important}
+ & :is(.creator-skill-components109,.creator-skill-kind109){grid-column:1/-1;padding-left:26px;gap:3px 12px;text-align:left!important}
+ @media(min-width:720px){
+  & .creator-skill-row109{grid-template-columns:minmax(172px,24%) minmax(0,1fr) minmax(88px,auto)}
+  & .creator-skill-heading109 strong{grid-column:3}
+  & :is(.creator-skill-components109,.creator-skill-kind109){grid-column:2;grid-row:1;padding-left:0}
+ }
+ @media(max-width:560px){
+  & .creator-choice109>:first-child{flex-basis:100%;text-align:left!important}
+  & .creator-choice109 button{flex:1 1 auto!important}
+  & .creator-choice109 label.check{width:100%!important}
+  & .creator-skill-row109{padding:4px}
+ }
+}
 .creator97 .creator-skill-list109{margin:12px 0;border-top:1px solid var(--line)}
 .creator97 .creator-skill-row109{border-bottom:1px solid var(--line);padding:6px 0;min-width:0}
 .creator97 .creator-skill-heading109{display:flex;align-items:center;justify-content:space-between;gap:12px;min-width:0}
@@ -12427,11 +12454,15 @@ const CharacterGlassScrolls=(()=>{
     '<div>'+(d.entries.length?'All inscriptions used.':'No spells recorded.')+'</div>')+
    '<button type="button" class="cg-button" data-manage-scroll10="'+esc(row.id)+'" aria-haspopup="dialog">Manage spells</button></section>';
  }
- function editor(root,d,editing){
+ function accepts(record,type){
+  const magic=label(record);
+  return !!magic&&(!type||type===magic)&&Number.isInteger(record.level)&&record.level>0&&record.level<=limit(magic);
+ }
+ function editor(root,d,editing,first=null){
   const pick=id=>root.querySelector('#sc10-'+id);
   const make=(name,content,css='')=>{const n=document.createElement(name);n.className=css;n.textContent=content;return n;};
   const button=(name,fn)=>{const b=make('button',name);b.type='button';b.addEventListener('click',fn);return b;};
-  const view={edition:'OD&D',book:'',type:'',level:'',query:'',letter:''};
+  const view={edition:first?.edition||'OD&D',book:'',type:'',level:'',query:'',letter:''};
   const original=new Set(d.entries);
   const wasSpent=new Set(d.entries.filter(x=>x.spent));
   const rolled=d.origin==='scribed'?d.capacity:null;
@@ -12508,21 +12539,17 @@ const CharacterGlassScrolls=(()=>{
    if(!full(d))pick('browse').focus();
    else pick('list').lastElementChild.querySelector('button').focus();
   }
+  function inscribe(record,initial){
+   if(full(d)||!accepts(record,initial?null:d.type))return;
+   d.type=label(record);
+   add({name:record.name,level:record.level,spellId:record.id});
+  }
   function browse(initial=false){
    if(full(d))return;
-   // A new scroll takes the magic tradition of its first selection. Later
-   // choices must match the scroll, including when adding to an existing item.
-   const accepts=record=>{
-    const magic=label(record);
-    return !!magic&&(initial||magic===d.type)&&Number.isInteger(record.level)&&
-     record.level>0&&record.level<=limit(magic);
-   };
-   CharacterGlassSpellCatalog.open({initial,view,accepts,opener:pick('browse'),action:'Add to scroll',
-    backLabel:initial?'Scroll options':'← Back to scroll',select(record){
-    if(!accepts(record)||full(d))return;
-    d.type=label(record);
-    add({name:record.name,level:record.level,spellId:record.id});
-   }});
+   // Only the first selection on a new scroll can set its tradition.
+   CharacterGlassSpellCatalog.open({initial,view,accepts:record=>accepts(record,initial?null:d.type),
+    opener:pick('browse'),action:'Add to scroll',backLabel:initial?'Scroll options':'← Back to scroll',
+    select:record=>inscribe(record,initial)});
   }
   pick('browse').onclick=()=>browse();
   type.onchange=()=>{
@@ -12563,13 +12590,14 @@ const CharacterGlassScrolls=(()=>{
    last.failed=true;
    render();
   };
-  render();
+  if(first&&!editing&&!d.entries.length)inscribe(first,true);
+  else render();
   // Both inventory and Spellbooks finish wiring the form before we suspend it.
   if(!editing&&!d.entries.length)queueMicrotask(()=>{
    if(root.closest('dialog[open]')?.isConnected)browse(true);
   });
  }
- return {fields,draft,editor,summary,brief,normalize};
+ return {fields,draft,editor,summary,brief,normalize,accepts};
 })();
 
 
@@ -17141,7 +17169,7 @@ const CreatorAbilities109=(()=>{
   return {...r,available,selectable:available&&!r.hasSaved,components:comp};
  });}
  function plan(c){
-  assert(c.creator97?.step==='abilities-skills','Open Abilities & skills first.');
+  assert(c.creator97?.step==='abilities-skills','Open Thief Skills & abilities first.');
   assert(c.sepia?.kind!=='monster','Monster skills remain in their existing editors.');
   assert(c.level===1&&(c.race!=='elf'||c.x?.elf?.fighterLevel===1&&c.x?.elf?.mageLevel===1),'Starting skill rolls are for level-one drafts.');
   const choice=view(c),list=rows(c);
@@ -17177,7 +17205,7 @@ const CreatorAbilities109=(()=>{
 const CreatorDraft97=(()=>{
  'use strict';
  const STEPS=Object.freeze(['race','class','identity','attributes','appearance','backgrounds','languages','hit-points','fighting-style','proficiencies','abilities-skills','starting-spells','wealth','shopping','equipment','preparation','campaign','draft']);
- const TITLES=Object.freeze({race:'Race',class:'Class',identity:'Identity',attributes:'Attribute scores',appearance:'Appearance & personality',backgrounds:'Age & backgrounds',languages:'Languages','hit-points':'Starting hit points','fighting-style':'Fighting Style',proficiencies:'Weapon proficiencies','abilities-skills':'Abilities & skills','starting-spells':'Starting spells',wealth:'Starting wealth',shopping:'Buy equipment',equipment:'Equip & pack',preparation:'Prepare spells',campaign:'Campaign start',draft:'Review & finish'});
+ const TITLES=Object.freeze({race:'Race',class:'Class',identity:'Identity',attributes:'Attribute scores',appearance:'Appearance & personality',backgrounds:'Age & backgrounds',languages:'Languages','hit-points':'Starting hit points','fighting-style':'Fighting Style',proficiencies:'Weapon proficiencies','abilities-skills':'Thief Skills & abilities','starting-spells':'Starting spells',wealth:'Starting wealth',shopping:'Buy equipment',equipment:'Equip & pack',preparation:'Prepare spells',campaign:'Campaign start',draft:'Review & finish'});
  const validDate=v=>typeof v==='string'&&v.length<=40&&Number.isFinite(Date.parse(v));
  function normalize(v){
   if(v==null)return null;
@@ -25408,13 +25436,14 @@ function selectedBook96(c,record,fmt){
  const n=volumes.qty,amount=n+' volume'+(n===1?'':'s');
  const detail=physical?amount+' · '+fmt(n*volumes.weightCn):'No spellbook required';
  const action=learn?(physical?'Learn spell and add '+(n===1?'book':'books'):'Learn spell'):'Add '+(n===1?'book':'books')+' only';
- const note=learn?'': '<p class="copy96">This adds an unassigned copy to Inventory. Spells Known stays unchanged.</p>';
+ const scroll=CharacterGlassScrolls.accepts(record)?'<button type="button" data-acquire96="scroll" aria-haspopup="dialog">Add as scroll</button>':'';
+ const note=learn?'':'<p class="copy96">The item starts unassigned in Inventory. Spells Known stays unchanged.</p>';
  return '<section class="cg-shelf72" data-no-fit315 data-selected-book96="'+esc(record.id)+'">'+
   '<div class="carousel96 preview96"><div class="cover96">'+
   spellbookFace96(record.name,physical?volumes.name:'Spell',detail)+'</div></div>'+
   '<p class="position96">'+esc(catalogue.source(record))+'</p>'+note+
   '<p role="alert" hidden></p><div class="dialog-actions">'+
-  '<button type="button" data-acquire96="back">← Catalogue</button>'+
+  '<button type="button" data-acquire96="back">← Catalogue</button>'+scroll+
   '<button type="button" data-acquire96="'+(learn?'learn':'copy')+'">'+action+'</button></div></section>';
 }
 function acquireSpell96(button){
@@ -25430,6 +25459,12 @@ function acquireSpell96(button){
   }
   const record=CharacterGlassSpellCatalog.entry(sheetPanelState13.id);
   R.assert(record,'Choose a spell from the catalogue.');
+  if(action==='scroll'){
+   R.assert(CharacterGlassScrolls.accepts(record),'Choose a spell that fits on a scroll.');
+   close();
+   window.InventoryMerged.addFromSpellbooks('scroll',record);
+   return;
+  }
   let learned;
   if(action==='learn')learned=CharacterGlassSpellCatalog.learn(record);
   else window.InventoryMerged.addCatalogueCopy(record);
@@ -31283,6 +31318,10 @@ window.addEventListener('click',e=>{
    if(a==='forward'&&c.creator97.step==='backgrounds'&&['elf','orc'].includes(c.race))R.assert(Origins96.view(c)[c.race+'Age'],'Record the starting age before continuing.');
    if(a==='forward'&&c.creator97.step==='backgrounds'&&CreatorAge108.supported(c))R.assert(CreatorAge108.ready(c),'Apply the age adjustments or keep recorded age & scores before continuing.');
    if(a==='forward'&&c.creator97.step==='languages'){const issue=CreatorLearning103.languageIssue(c);R.assert(!issue,issue);}
+   if(a==='forward'&&c.creator97.step==='abilities-skills'){
+    if(!creatorSave97())return;
+    R.assert(!CreatorAbilities109.view(creatorOwner97()).selected.length,'Roll the selected skills or deselect them to continue.');
+   }
    if(a==='forward'&&c.creator97.step==='starting-spells')R.assert(CreatorLearning103.spellState(c,state).ready,'Complete the starting checks or keep the recorded spell list before continuing.');
    if(a==='forward'&&c.creator97.step==='campaign')R.assert(CreatorFinish106.ready(c),'Set or keep the campaign date before continuing.');
    if(a==='forward'&&c.creator97.step==='wealth')R.assert(CreatorCommerce104.ready(c),'Record starting wealth or keep existing funds before continuing.');
@@ -31493,7 +31532,7 @@ function creatorReviewBody98(c){
  row('Sex',c.sex)+row('Height',c.personal23?.height)+row('Body weight',c.personal23?.bodyWeight)+
  row('Race',raceName(c))+row('Class',className(c))+row('Alignment',R.alignmentText(c))+row('Deity',c.deity)+row('Culture',c.culture)+(c.race==='elf'?row('Elven house',c.x.house):'')+
  R.ABILITIES.map(([k,label])=>row(label,c.abilities[k])).join('')+
- (Origins96.supported(c)?row('Age',Origins96.ageLabel(c)):row('Age',c.personal23?.age))+row('Primary background',c.background)+row('Starting wealth',CreatorCommerce104.view(c).wealth?(CreatorCommerce104.view(c).wealth.gp===null?'Existing funds retained':CreatorCommerce104.view(c).wealth.gp+' gp'):'—')+row('Spendable coins',COM.describe(CoinStacks19.available(c)))+row('Equipment records',c.inventory.length)+row('Equipped weapon',R.equipped(c,'weapon')?.name||'Unarmed')+row('Equipped armor',R.equipped(c,'armor')?.name)+row('Equipped shield',R.equipped(c,'shield')?.name)+row('Prepared copies',c.magic.prepared.length)+row('Languages',R.knownLanguages(c).map(l=>l.name).join(', '))+row('Spells known',R.knownSpells(c,state).length)+row('Starting checks',c.x.starting?.done?'Recorded':'—')+row('Fighting Style',c.style||c.x.styleResult?.name)+row('Known weapon types',creatorProficiencyRows101(c).length)+row('Recorded skill bases',CreatorAbilities109.rows(c).filter(r=>r.available&&r.total!==null).length+' / '+SR.NAMES.length)+row('Hit points',(c.hpCurrent??'—')+' / '+(c.hpMax??'—'))+
+ (Origins96.supported(c)?row('Age',Origins96.ageLabel(c)):row('Age',c.personal23?.age))+row('Primary background',c.background)+row('Starting wealth',CreatorCommerce104.view(c).wealth?(CreatorCommerce104.view(c).wealth.gp===null?'Existing funds retained':CreatorCommerce104.view(c).wealth.gp+' gp'):'—')+row('Spendable coins',COM.describe(CoinStacks19.available(c)))+row('Equipment records',c.inventory.length)+row('Equipped weapon',R.equipped(c,'weapon')?.name||'Unarmed')+row('Equipped armor',R.equipped(c,'armor')?.name)+row('Equipped shield',R.equipped(c,'shield')?.name)+row('Prepared copies',c.magic.prepared.length)+row('Languages',R.knownLanguages(c).map(l=>l.name).join(', '))+row('Spells known',R.knownSpells(c,state).length)+row('Starting checks',c.x.starting?.done?'Recorded':'—')+row('Fighting Style',c.style||c.x.styleResult?.name)+row('Known weapon types',creatorProficiencyRows101(c).length)+'<div><dt>'+creatorButton97('Thief Skills','finish-goto106','data-finish-step106="abilities-skills"')+'</dt><dd>'+CreatorAbilities109.rows(c).filter(r=>r.available&&r.total!==null).length+' / '+SR.NAMES.length+'</dd></div>'+row('Hit points',(c.hpCurrent??'—')+' / '+(c.hpMax??'—'))+
  (c.race==='elf'?o.extraBackgrounds.map((b,i)=>row('Additional background '+(i+1),b.name)).join(''):'')+
  (c.personal23?.personality?'<div class="creator-review-notes97"><dt>Personality</dt><dd>'+esc(c.personal23.personality)+'</dd></div>':'')+
  (c.personal23?.bonds?'<div class="creator-review-notes97"><dt>Bonds</dt><dd>'+esc(c.personal23.bonds)+'</dd></div>':'')+
@@ -31657,9 +31696,15 @@ function creatorAbilitiesBody109(c){
  const prefs=CreatorAbilities109.view(c),rows=CreatorAbilities109.rows(c),draft=R.copy(c);
  const available=rows.some(r=>r.selectable),rules=S28.ruleItems(draft,R,state),senses=CharacterDetails30.senses(draft,state.pack),powers=ST26.ensure(draft).powers;
  const list=(title,items)=>items.length?'<section class="creator-ability-list109"><h4>'+esc(title)+'</h4>'+items.map(t=>'<p>'+esc(t)+'</p>').join('')+'</section>':'';
- let html='<section class="creator-skills109"><h4>Thief &amp; exploration skills · Optional</h4><div class="creator-actions97">'+creatorButton97('Select missing','skills-select109',available?'':'disabled')+creatorButton97('Deselect all','skills-clear109')+'</div>';
- html+='<div class="creator-skill-list109">'+rows.map((r,i)=>'<section class="creator-skill-row109" data-creator-skill109="'+esc(r.name)+'"><div class="creator-skill-heading109"><label class="check"><input type="checkbox" data-creator-field97="skill-select109-'+i+'" '+(prefs.selected.includes(r.name)?'checked ':'')+(r.selectable?'':'disabled ')+'><span>'+esc(r.name)+'</span></label><strong data-creator-skill-chance109>'+esc(!r.available?'Unavailable':r.total===null?'—':r.total+'%')+'</strong></div>'+creatorSkillComponents109(c,r)+'</section>').join('')+'</div>';
- html+='<label class="check"><input type="checkbox" data-creator-field97="skill-approval109" '+(prefs.approved?'checked ':'')+(available?'':'disabled ')+'>DM permits the selected skills</label><div class="creator-actions97">'+creatorButton97('Roll selected skills','skills-roll109','disabled')+'</div><p class="creator-skill-status109" data-creator-skill-status109 role="status" hidden></p></section>';
+ const identity=[raceName(c),R.alignmentText(c),'Dexterity '+(c.abilities.dex??'—')].map(esc).join(' · ');
+ let html='<section id="creator-setup109" class="creator-skills109" aria-labelledby="creator-thief109"><h4 id="creator-thief109">Thief Skills</h4>'+
+  '<p class="creator-traits109">'+identity+'</p>'+
+  (available?'<div class="creator-actions97 creator-choice109"><span>Select skills to roll or leave them blank to skip.</span>'+
+   creatorButton97('Select missing','skills-select109')+creatorButton97('Deselect all','skills-clear109')+'</div>':'');
+ html+='<div class="creator-skill-list109">'+rows.map((r,i)=>'<section class="creator-skill-row109" data-creator-skill109="'+esc(r.name)+'"><div class="creator-skill-heading109"><label class="check"><input type="checkbox" data-creator-field97="skill-select109-'+i+'" '+(prefs.selected.includes(r.name)?'checked ':'')+(r.selectable?'':'disabled ')+'><span>'+esc(r.name==='Detect Noise'?'Hear Noise':r.name)+'</span></label><strong data-creator-skill-chance109>'+esc(!r.available?'Unavailable':r.total===null?'—':r.total+'%')+'</strong></div>'+creatorSkillComponents109(c,r)+'</section>').join('')+'</div>';
+ if(available)html+='<div class="creator-actions97 creator-choice109"><label class="check"><input type="checkbox" data-creator-field97="skill-approval109" '+(prefs.approved?'checked ':'')+'>DM approved the selected skills</label>'+
+  creatorButton97('Roll selected skills','skills-roll109','disabled')+'</div><p class="creator-skill-status109" data-creator-skill-status109 role="status" hidden></p>';
+ html+='</section>';
  html+=list('Class abilities',CreatorAbilities109.classRules(c,state));
  html+=list('Racial abilities',rules.race);
  html+=list('Senses',senses.rows.map(r=>r.name+': '+(r.summary||r.description||'—')));
@@ -31679,7 +31724,12 @@ function creatorRefreshSkills109(c){
  let error='';try{CreatorAbilities109.plan(c);}catch(e){error=e.message;}
  button.disabled=!!error;button.title=error;
  const status=host.querySelector('[data-creator-skill-status109]');
- if(status){status.hidden=!error||!CreatorAbilities109.view(c).selected.length;status.textContent=error;}
+ const pending=CreatorAbilities109.view(c).selected.length>0;
+ if(status){status.hidden=!error||!pending;status.textContent=error;}
+ const next=host.querySelector('[data-creator-action97="forward"]');
+ next.disabled=pending;
+ if(pending)next.dataset.disabledReason313='Roll the selected skills or deselect them to continue.';
+ else delete next.dataset.disabledReason313;
 }
 function creatorSelectSkills109(all){
  const c=creatorOwner97(),host=creatorHost97(),rows=CreatorAbilities109.rows(c);
@@ -38012,7 +38062,7 @@ function addCatalogueCopy(record){
  const level=Number.isInteger(record.level)&&record.level>0?record.level:1;
  addToLibrary(physicalSpellbook(record.name,level,record));
 }
-function addFromSpellbooks(kind){
+function addFromSpellbooks(kind,first=null){
  const owner=SM.current().id;
  const scroll=kind==='scroll'?CharacterGlassScrolls.draft({catalogId:'cg-spell-scroll'},null,false,SM.rules.die):null;
  const label=scroll?'spell scroll':'spellbook';
@@ -38074,7 +38124,7 @@ function addFromSpellbooks(kind){
   closeModal();
   toast(row.name+' added to inventory. Choose a location when ready.');
  }});
- if(scroll)CharacterGlassScrolls.editor($('item-page-scroll'),scroll,false);
+ if(scroll)CharacterGlassScrolls.editor($('item-page-scroll'),scroll,false,first);
  else {bookPicker();preview();}
 }
 window.InventoryMerged={addFromSpellbooks,addCatalogueCopy,context313:{dispatch:handleAction,deleteItem},needsItemPart,isHandLocation,isReservedItemLocation,canStoreItem:canStoreItemInEditor,isAmmunition:entry=>AMMUNITION_IDS.has(entry.catalogId),getModel:()=>model,floorLocation,floorLocations,ensureFloorLocation,ensurePlacementLocation,coinLocationOptions,placementLocationId:needsPlacement.id,render,renderInventory,commit,importReview,replace:mergeReplace,refresh:mergeRefresh,openModal,closeModal,suspendEditor,toast,openItem:(id,focusLocation=false)=>openItemEditor(item(id),'edit',false,focusLocation),openPickup:openItemPickup,locations:openLocations,encumbranceBands:()=>DB.rules.encumbranceBands,encumbranceTable,errorBox,field,input,select};
@@ -45368,7 +45418,6 @@ body[data-icons313=off] #character-glass #cg-skills-tab .cg-background-art span{
 #character-glass #cg-skill-dialog h2{color:var(--cg-accent)}
 #character-glass #cg-skill-dialog label{display:grid;justify-items:center;gap:.35em;max-width:100%}
 #character-glass #cg-skill-dialog output:empty{display:none}
-#character-glass #cg-skills-tab .cg-setup-cell{vertical-align:middle;text-align:center}
 #character-glass #cg-skills-tab .cg-skills-ledger .cg-rank{
  display:block;box-sizing:border-box;width:100%!important;min-width:0!important;max-width:100%!important;
  height:1.38em!important;min-height:0!important;margin:0!important;padding:0!important;color:inherit;background:none!important;
@@ -52546,14 +52595,12 @@ function bootstrapGlass(){
    return rows;
   }
   let lastCheck=null;
-  function section(id,rows,hasSaved){
-   const setupColumn=id==="thief"&&!hasSaved;
-   const setup=setupColumn?button("setup","Setup",'aria-haspopup="dialog"',"cg-button"):"";
+  function section(id,rows){
    const show=id==="senses"&&lastCheck&&rows.some(row=>row[5]===lastCheck.id);
    const ranks=saved(model.character()).ranks||{};
-   const cells=rows.map(([name,base,mod,total,action,key,rank],index)=>{
+   const cells=rows.map(([name,base,mod,total,action,key,rank])=>{
     const result=show&&key===lastCheck.id?`<tr><td colspan="6" role="status" class="cg-check-result">${esc(lastCheck.message)}</td></tr>`:"";
-    const check=setupColumn?(index?"":`<td class="cg-setup-cell" rowspan="${rows.length}">${setup}</td>`):`<td>${action??"—"}</td>`;
+    const check=`<td>${action??"—"}</td>`;
     return `<tr><td class="cg-entry">${name}</td>${id==="languages"&&Array.isArray(base)?scoreCell(base,"Fluency",2):scoreCell(base,"Base")+scoreCell(mod,"Modifier")}${rankCell(rank,ranks)}${scoreCell(total,"Final")}${check}</tr>${result}`;
    }).join("");
    return `<tbody data-skill-section="${id}">${cells}</tbody>`;
@@ -52619,14 +52666,14 @@ function bootstrapGlass(){
    if(!groups.some(([id])=>id===activeSkill))activeSkill=groups[0][0];
    const tabs=groups.map(([id,title])=>{
     const selected=id===activeSkill;
-    const menu=id==="thief"&&hasSaved?' aria-haspopup="menu" aria-keyshortcuts="Shift+F10"':"";
+    const menu=id==="thief"?' aria-haspopup="menu" aria-keyshortcuts="Shift+F10"':"";
     return button("skill-tab",icon(id)+title,attr("group",id)+` id="cg-skill-tab-${id}" role="tab" aria-controls="cg-skill-panel-${id}" aria-selected="${selected}" tabindex="${selected?0:-1}"`+menu,"cg-skill-tab");
    }).join("");
    const panels=groups.map(([id,title,rows])=>{
     let tools="";
     if(id==="languages"&&Array.isArray(rows[0][1]))tools=button("panel","+",'data-kind="language-progress40" data-key="" aria-label="Add language" data-help313="Add a language and record verbal and written fluency."',"cg-skill-tool cg-add-language");
     if(id==="thief"&&hasSaved)tools=button("setup","↻",'aria-haspopup="dialog" aria-label="Setup Again" data-help313="Set up thief skills again."',"cg-skill-tool");
-    return `<div role="tabpanel" id="cg-skill-panel-${id}" aria-labelledby="cg-skill-tab-${id}"${id===activeSkill?"":" hidden"}><table aria-label="${title}" class="cg-skills-ledger">${head(tools)}${section(id,rows,hasSaved)}</table></div>`;
+    return `<div role="tabpanel" id="cg-skill-panel-${id}" aria-labelledby="cg-skill-tab-${id}"${id===activeSkill?"":" hidden"}><table aria-label="${title}" class="cg-skills-ledger">${head(tools)}${section(id,rows)}</table></div>`;
    }).join("");
    return '<div class="cg-skill-panels"><div role="tablist" aria-label="Skill groups" class="cg-skill-tabs">'+tabs+'</div>'+panels+'</div>';
   }
@@ -52675,6 +52722,7 @@ function bootstrapGlass(){
    const trigger=event.target.closest('[data-group="thief"][aria-haspopup="menu"]');
    if(!trigger)return;
    event.preventDefault();
+   setupMenu.firstElementChild.textContent=host.querySelector('#cg-skill-panel-thief [aria-label="Setup Again"]')?'Setup Again':'Set up thief skills';
    trigger.focus({preventScroll:true});
    if(!setupMenu.matches(":popover-open"))setupMenu.showPopover();
    setupMenu.firstElementChild.focus({preventScroll:true});
@@ -56643,8 +56691,8 @@ html:root body :is(#modal-root .modal:has(#sheet-panel-body13 .cg-shelf72),#dial
  & .cg-book-add11{gap:8px!important;border:0!important;margin:16px 0 0!important;padding:0!important}
  & .cg-book-add11 button{flex:1 1 125px!important;padding-inline:4px!important}
  & .dialog-actions{justify-content:flex-end!important}
- & :is([data-move-sets08],button[type=submit],[data-acquire96]:not([data-acquire96=back])){background:linear-gradient(110deg,#f6d79a,#d7a659)!important;border-color:#f1d698!important;color:#241400!important;font-weight:bold!important}
- & :is([data-move-sets08],button[type=submit],[data-acquire96]:not([data-acquire96=back])):hover:not(:disabled){background:#ffe7b3!important}
+ & :is([data-move-sets08],button[type=submit],[data-acquire96=learn],[data-acquire96=copy]){background:linear-gradient(110deg,#f6d79a,#d7a659)!important;border-color:#f1d698!important;color:#241400!important;font-weight:bold!important}
+ & :is([data-move-sets08],button[type=submit],[data-acquire96=learn],[data-acquire96=copy]):hover:not(:disabled){background:#ffe7b3!important}
  & .dialog-actions [data-action=close]{background:none!important;color:var(--bk-accent)!important;border-color:transparent!important}
  & .cg-cover72{
   position:relative;display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:5px;min-height:194px;
@@ -56665,6 +56713,11 @@ html:root body :is(#modal-root .modal:has(#sheet-panel-body13 .cg-shelf72),#dial
  & .copy96{margin:13px auto 0!important;font-size:15px!important;color:var(--bk-muted)!important;text-align:center!important;text-align-last:center!important}
  & [data-selected-book96] .dialog-actions{justify-content:space-between!important}
  & [data-selected-book96] .dialog-actions button{flex:1 1 auto!important}
+ & [data-selected-book96] .dialog-actions:has([data-acquire96="scroll"]){
+  display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px!important
+ }
+ & [data-selected-book96] .dialog-actions:has([data-acquire96="scroll"]) button{width:100%!important;padding-inline:4px!important}
+ & [data-selected-book96] .dialog-actions button:last-child{grid-column:1/-1}
  & .carousel96 [data-page96]{padding:5px!important;font-size:21px!important;color:var(--bk-accent)!important}
  & .carousel96 [data-page96]:disabled{opacity:.32!important}
  & .cover96[hidden]{display:none!important}
