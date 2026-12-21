@@ -1,0 +1,62 @@
+{
+ "assets/monsters-dragon-turtles-0211ca940cf9752e.avif": {
+  "bytes": 2050860,
+  "sha256": "0211ca940cf9752e04bc296c47a73659a193f03beab8a562b85d8fd9ab79633f",
+  "master": "monsters-15/dragon-turtles.png"
+ },
+ "assets/monsters-elasmosaurus-a47bf8c814339845.avif": {
+  "bytes": 1003001,
+  "sha256": "a47bf8c81433984524bbf21b3f4a8cb5546ee185261417b45ae2ffd8d544a2bc",
+  "master": "monsters-15/elasmosaurus.png"
+ },
+ "assets/monsters-loch-ness-monster-73d49550445f4faf.avif": {
+  "bytes": 1385851,
+  "sha256": "73d49550445f4faf22b85dfe237e72d29ad3e3f51cf2fc1826426b980fe945ee",
+  "master": "monsters-15/loch-ness-monster.png"
+ },
+ "assets/monsters-makara-6fbbf42e31754178.avif": {
+  "bytes": 2019802,
+  "sha256": "6fbbf42e317541782d92d1f7195e3c7723673ce496e2dc83d44ae029e40a3a5f",
+  "master": "monsters-15/makara.png"
+ },
+ "assets/monsters-mosasaurus-ea8ac845c5204dc1.avif": {
+  "bytes": 1465875,
+  "sha256": "ea8ac845c5204dc1a800b59922ef31bf16486866fd485649d6f01e091a6f6608",
+  "master": "monsters-15/mosasaurus.png"
+ },
+ "assets/monsters-plesiosaurus-ac04408a5cc90497.avif": {
+  "bytes": 1782733,
+  "sha256": "ac04408a5cc90497643029d358f0faa11e895204f05bf1bcc4501f3d7cbc0370",
+  "master": "monsters-15/plesiosaurus.png"
+ },
+ "assets/monsters-sea-monsters-595d4618bfd0cc96.avif": {
+  "bytes": 1752885,
+  "sha256": "595d4618bfd0cc960fb458d94d8894c18684b21ccf77ddb33448b4d6f173fa06",
+  "master": "monsters-15/sea-monsters.png"
+ },
+ "assets/monsters-zeuglodon-df276853ce0c5e3d.avif": {
+  "bytes": 1186399,
+  "sha256": "df276853ce0c5e3d680fe8b425c1fd7e2a2cfab039911b0a71f6129f6cb057a7",
+  "master": "monsters-15/zeuglodon.png"
+ },
+ "assets/monsters-sea-turtle-757ba9e39dfd8d4e.avif": {
+  "bytes": 1948753,
+  "sha256": "757ba9e39dfd8d4e42fd47e70f6aa50dcb34c79c5672afd56aee00fce2372663",
+  "master": "monsters-15/sea-turtle.png"
+ },
+ "assets/monsters-dolphins-af0d1e42311b55b2.avif": {
+  "bytes": 1202679,
+  "sha256": "af0d1e42311b55b25ccde83cb0ce61fcaa579f123f9040381f1c533ebb339008",
+  "master": "monsters-15/dolphins.png"
+ },
+ "assets/monsters-killer-whales-5cf2c5757408ff76.avif": {
+  "bytes": 1425480,
+  "sha256": "5cf2c5757408ff76a905648ec8fb4a8edef5342a2b39a45aca454cb5532e61af",
+  "master": "monsters-15/killer-whales.png"
+ },
+ "assets/monsters-whales-682bd27ee0f376d5.avif": {
+  "bytes": 1601271,
+  "sha256": "682bd27ee0f376d52d3ac74bf96dd9a0b1b1c9382ea75e28e866153720b62bf5",
+  "master": "monsters-15/whales.png"
+ }
+}
