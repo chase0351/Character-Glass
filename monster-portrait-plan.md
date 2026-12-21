@@ -13,9 +13,10 @@ Every Bestiary entry gets one illustration beside its statistics, using the Aeri
 | Batch 06 | 12 | Added goblins’ kin and giants |
 | Batch 07 | 12 | Added folk of wood and water |
 | Batch 08 | 12 | Added steeds and winged beasts |
-| Batches 09–20 | 144 | Twelve groups of twelve, beginning with composite beasts |
+| Batch 09 | 12 | Added composite beasts |
+| Batches 10–20 | 132 | Eleven groups of twelve, beginning with serpents and hunters |
 
-The updated app has 95 illustrated entries. Separately, 38 entries have published art. The two groups can overlap.
+The updated app has 107 illustrated entries. Separately, 38 entries have published art. The two groups can overlap.
 
 ## Layout and source rules
 
@@ -27,12 +28,12 @@ The updated app has 95 illustrated entries. Separately, 38 entries have publishe
 
 1. Check each entry’s source text, aliases, variants and published illustrations. Pick one representative form when an entry covers several. Keep campaign events, characters and identifying possessions out of the art.
 2. Create one complete subject on black in a 3∶4 frame with a warm key light and cool edges. Compare the twelve silhouettes together at thumbnail size. Inspect anatomy, scale, contrast and edges at full resolution.
-3. Save the master PNG and a 540 × 720 AVIF under the entry ID. Record the caption, alt text, references and checksum. Add the AVIF to a new monster art pack. Use its asset path in the shared illustration map. Leave the original plates and source passages unchanged.
-4. Store the new batch under `artwork/` as a JSON map from asset paths to `bytes`, `sha256` and `data`. Match the `monsters-01.json` format. Use the first 16 hex digits of the image checksum in the asset filename. Run `python -B scripts/build_artwork.py _site` and check both `_site/index.html` with its assets and `_site/Character-Glass.html` offline.
+3. Save each PNG as `artwork/monsters-NN/entry-id.png`. Record the caption and alt text in the illustration map and the master path, length and SHA-256 in `artwork/monsters-NN.json`. Follow batch 09. The first 16 digits of the master checksum identify the AVIF in the asset path. Leave original plates and source passages unchanged.
+4. Create `gallery/monster-art-NN.html`. Run `python -B scripts/build_artwork.py _site` with FFmpeg installed. The build creates 540 × 720 AVIFs with black padding for wide paintings, a gallery and an archive of the masters. Check both the hosted page and the offline download.
 5. Test all 274 stat rows on desktop and phone. Match the Aerial Servant layout, check the image enlargement and keyboard behavior, and verify that the Original art tab appears exactly where published illustrations exist.
 6. Update the checklist, gallery and downloadable master archive. Confirm the 239 entry IDs are unique, every completed ID has an image, and every remaining ID has a batch.
 
-The first batch uses a red dragon and a crowned spirit for general entries. In batch 02 a single Type VI demon covers both source rows for Demon Type VI / Balrogs, and the Rakshasa appears in tiger form. In batch 03 a drowned mariner represents a Spectre, while dust and leaves reveal the shape of an Invisible Stalker. In batch 04 a basalt guardian represents Golems and a water elemental represents Elementals. Batch 05 uses a traveler with a pack for Men, a mounted steppe archer for Nomads and a woodland archer for Elves. Batch 06 depicts the early gnome and troll version of the Gnoll and uses a hill giant for Giants. Batch 07 uses a werewolf for Lycanthropes. The Su-Monster hangs from a branch by its hind feet, and a single Nixie represents both records. Batch 08 shows a dapple-gray saddle horse for Medium Horses and a single winged bull for Shedu. These are visual interpretations.
+The first batch uses a red dragon and a crowned spirit for general entries. In batch 02 a single Type VI demon covers both source rows for Demon Type VI / Balrogs, and the Rakshasa appears in tiger form. In batch 03 a drowned mariner represents a Spectre, while dust and leaves reveal the shape of an Invisible Stalker. In batch 04 a basalt guardian represents Golems and a water elemental represents Elementals. Batch 05 uses a traveler with a pack for Men, a mounted steppe archer for Nomads and a woodland archer for Elves. Batch 06 depicts the early gnome and troll version of the Gnoll and uses a hill giant for Giants. Batch 07 uses a werewolf for Lycanthropes. The Su-Monster hangs from a branch by its hind feet, and a single Nixie represents both records. Batch 08 shows a dapple-gray saddle horse for Medium Horses and a single winged bull for Shedu. Batch 09 uses the five-headed form for Hydras. These are visual interpretations.
 
 ## Batches
 
@@ -174,18 +175,18 @@ Compare body weight, neck, stance, and hooves on a shared ground line. Check win
 
 Make a quick anatomy diagram before painting. Count heads and limbs, trace each neck, and keep wings clear of faces.
 
-- [ ] Basilisks (`basilisks`)
-- [ ] Catoblepas (`catoblepas`)
-- [ ] Chimeras (`chimeras`)
-- [ ] Cockatrices (`cockatrices`)
-- [ ] Couatl (`couatl`)
-- [ ] Displacer Beasts (`displacer-beasts`)
-- [ ] Gorgons (`gorgons`)
-- [ ] Manticores (`manticores`)
-- [ ] Owl Bears (`owl-bears`)
-- [ ] Fire Lizards (`fire-lizards`)
-- [ ] Hydras (`hydras`)
-- [ ] Wyverns (`wyverns`)
+- [x] Basilisks (`basilisks`)
+- [x] Catoblepas (`catoblepas`)
+- [x] Chimeras (`chimeras`)
+- [x] Cockatrices (`cockatrices`)
+- [x] Couatl (`couatl`)
+- [x] Displacer Beasts (`displacer-beasts`)
+- [x] Gorgons (`gorgons`)
+- [x] Manticores (`manticores`)
+- [x] Owl Bears (`owl-bears`)
+- [x] Fire Lizards (`fire-lizards`)
+- [x] Hydras (`hydras`)
+- [x] Wyverns (`wyverns`)
 
 ### Batch 10 · Serpents and hunters
 

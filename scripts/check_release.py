@@ -19,46 +19,85 @@ paths = set(asset.findall(hosted))
 assert paths and not asset.search(offline)
 assert all((site / path).is_file() for path in paths)
 assert 'download="Character-Glass.html"' in hosted
-for html in (hosted, offline):
-    portraits = json.JSONDecoder().raw_decode(html, html.index(' const portraits=') + len(' const portraits='))[0]
-    assert len(portraits) >= 95 and 'heavy-horses' in portraits
-    print(len(html.encode()), 'bytes,', len(portraits), 'portraits')
-if not chrome:
-    print('Chromium unavailable. Static checks passed.')
-    sys.exit(0)
+batch = set(json.loads((Path(__file__).resolve().parent.parent / 'artwork/monsters-09.json').read_text()))
+marker = ' const portraits='
+def get_portraits(html):
+    return json.JSONDecoder().raw_decode(html, html.index(marker) + len(marker))[0]
 
-# Test copies only. The deployment never receives the probe or test profile.
+
+portraits = get_portraits(hosted)
+new_ids = {k for k, v in portraits.items() if v['src'] in batch}
+assert len(new_ids) == len(batch) == 12
+assert len(portraits) >= 107 and portraits.keys() == get_portraits(offline).keys()
+for label, html in [('hosted', hosted), ('offline', offline)]:
+    print(label, len(html.encode()), 'bytes,', len(portraits), 'portraits')
+print(len(paths), 'unique assets')
+if not chrome:
+    raise RuntimeError('Chrome is required for the release checks')
+
+# The test copy exposes only the Bestiary renderer. Load every illustration
+# before the load event, including those normally shown only on selection.
 probe = """<script>
-window.addEventListener('load',async()=>{
- const finish=t=>{document.documentElement.replaceChildren(document.createTextNode(t))};
+window.addEventListener('load',()=>{
+ const finish=text=>{
+   const out=document.createElement('output');
+   out.id='glass-result';
+   out.textContent=text;
+   document.documentElement.replaceChildren(out);
+ };
  try{
   if(!document.querySelector('#cg-tab-powers'))throw Error('Sheet did not open');
-  const img=new Image();
-  img.src=IMAGE_URL;
-  await img.decode();
-  if(img.naturalWidth!==540||img.naturalHeight!==720)throw Error('Wrong image size');
+  const images=document.querySelectorAll('[data-check-image]');
+  if(images.length!==EXPECTED_COUNT)throw Error('Portrait count '+images.length);
+  for(const img of images){
+   if(!img.complete||!img.naturalWidth)throw Error('Missing image '+img.id);
+   if(img.hasAttribute('data-check-size')&&(img.naturalWidth!==540||img.naturalHeight!==720))
+     throw Error('Wrong image size '+img.id);
+  }
+  const reader=window.glassTestReader;
+  const entries=reader.find('','');
+  const ids=new Set(Array.from(images,img=>img.dataset.checkImage));
+  let rows=0, illustrated=0, original=0;
+  for(const e of entries){
+   const card=reader.illustratedStats(e,'<dl><dt>Armor Class</dt></dl>');
+   const hasImage=card.includes('data-portrait83');
+   if(hasImage!==ids.has(e.id))throw Error('Illustration mismatch '+e.id);
+   if(hasImage)illustrated++;
+   const entry=reader.wrap(e,card), source=reader.wrap(e,card,true);
+   if(entry.includes('Original art')!==source.includes('Original art'))throw Error('Source tabs '+e.id);
+   if(entry.includes('Original art'))original++;
+   rows+=e.records.length;
+  }
+  if(entries.length!==239||rows!==274||illustrated!==ids.size||original!==38)
+    throw Error('Bestiary totals '+[entries.length,rows,illustrated,original].join('/'));
   finish('GLASS_CHECK_OK');
  }catch(e){finish('GLASS_CHECK_FAILED '+e.message)}
 });
-</script>"""
+</script>""".replace('EXPECTED_COUNT', str(len(portraits)))
 handler = partial(SimpleHTTPRequestHandler, directory=str(site))
 with ThreadingHTTPServer(('127.0.0.1', 0), handler) as server:
     threading.Thread(target=server.serve_forever, daemon=True).start()
-    for mode, html in [('hosted', hosted), ('offline', offline)]:
-        src = json.JSONDecoder().raw_decode(html, html.index(' const portraits=') + len(' const portraits='))[0]['heavy-horses']['src']
+    for mode, html, width, height in [('hosted', hosted, 1200, 909), ('offline', offline, 390, 844)]:
+        images = []
+        for key, item in get_portraits(html).items():
+            assert re.fullmatch(r'[a-z0-9-]+', key)
+            check = ' data-check-size' if key in new_ids or key == 'heavy-horses' else ''
+            images.append(f'<img hidden id="qa-{key}" data-check-image="{key}"{check} src="{item["src"]}">')
         with TemporaryDirectory() as temp:
             page = (site if mode == 'hosted' else Path(temp)) / 'glass-test.html'
             url = f'http://127.0.0.1:{server.server_port}/{page.name}' if mode == 'hosted' else page.as_uri()
             try:
                 top, end = html.rsplit('</body>', 1)
-                page.write_text(top + probe.replace('IMAGE_URL', json.dumps(src)) + '</body>' + end, encoding='utf-8')
+                top = top.replace('const sourceReader83=', 'const sourceReader83=window.glassTestReader=', 1)
+                page.write_text(top + ''.join(images) + probe + '</body>' + end, encoding='utf-8')
                 result = subprocess.run([chrome, '--headless', '--disable-dev-shm-usage',
                     '--no-first-run', '--disable-background-networking', '--user-data-dir='+temp+'/profile',
-                    '--virtual-time-budget=20000', '--dump-dom', url], capture_output=True, timeout=90)
-                if result.returncode or len(result.stdout)>1024 or b'GLASS_CHECK_OK' not in result.stdout:
-                    print(result.stderr[-600:],result.stdout[:180])
+                    f'--window-size={width},{height}', '--virtual-time-budget=20000', '--dump-dom', url],
+                    capture_output=True, timeout=120)
+                if result.returncode or b'<output id="glass-result">GLASS_CHECK_OK</output>' not in result.stdout:
+                    print(result.stderr[-900:], result.stdout[:400])
                     raise RuntimeError(mode + ' browser check failed')
-                print(mode, 'sheet opened and Heavy Horse decoded at 540 x 720')
+                print(mode, 'sheet opened, all portraits loaded, 239 entries and 274 stat rows verified')
             finally:
                 page.unlink(missing_ok=True)
     server.shutdown()

@@ -1,0 +1,62 @@
+{
+ "assets/monsters-basilisks-491b31f7fd72f328.avif": {
+  "bytes": 1681400,
+  "sha256": "491b31f7fd72f32803894e1a53b5865a7de2ddb71ce63e2f435eb47f82129a38",
+  "master": "monsters-09/basilisks.png"
+ },
+ "assets/monsters-catoblepas-0245ecf823afb067.avif": {
+  "bytes": 1624101,
+  "sha256": "0245ecf823afb0679c2c27cd60dbed55a22bee0122fc9ffd8de4c2b63bd7a4ea",
+  "master": "monsters-09/catoblepas.png"
+ },
+ "assets/monsters-chimeras-4d1f876e7ff8b460.avif": {
+  "bytes": 1908443,
+  "sha256": "4d1f876e7ff8b4607c676764fc3109b6d3d1f628a66a9fb33da80b5e0dc6c9db",
+  "master": "monsters-09/chimeras.png"
+ },
+ "assets/monsters-cockatrices-99d87d893bfea981.avif": {
+  "bytes": 1694459,
+  "sha256": "99d87d893bfea981c77c6d41c0ed83f97174c05cfa135d4b7e955f43e4b7e094",
+  "master": "monsters-09/cockatrices.png"
+ },
+ "assets/monsters-couatl-79ec5bf38dc95eca.avif": {
+  "bytes": 1707255,
+  "sha256": "79ec5bf38dc95ecaa273593358fc383f644dcbfc41e881fdb885e1eef0fe791c",
+  "master": "monsters-09/couatl.png"
+ },
+ "assets/monsters-displacer-beasts-79edd2287b73960c.avif": {
+  "bytes": 1014342,
+  "sha256": "79edd2287b73960c0c1375841497515b5d5f01c50176deb239cc5d5281fb2176",
+  "master": "monsters-09/displacer-beasts.png"
+ },
+ "assets/monsters-gorgons-eb7ce2d437cb70a0.avif": {
+  "bytes": 1507777,
+  "sha256": "eb7ce2d437cb70a079f083f7a16cac38ead9c2385558671df831b9f402839c3e",
+  "master": "monsters-09/gorgons.png"
+ },
+ "assets/monsters-manticores-35b3c3e0b8d3e0e7.avif": {
+  "bytes": 1952403,
+  "sha256": "35b3c3e0b8d3e0e7cbbc0de8b6c46b3a4bd22fa97171df3e69d3adfeadef00b6",
+  "master": "monsters-09/manticores.png"
+ },
+ "assets/monsters-owl-bears-b792d34c02dff874.avif": {
+  "bytes": 2001343,
+  "sha256": "b792d34c02dff874881c67d332a89204dd18f20cc6177553337accea3db5b1c5",
+  "master": "monsters-09/owl-bears.png"
+ },
+ "assets/monsters-fire-lizards-b9526e8ee0b9082c.avif": {
+  "bytes": 1736939,
+  "sha256": "b9526e8ee0b9082ca7a51c17a1ea588d3ae5c44de68d3ff7290bd4393ff566fe",
+  "master": "monsters-09/fire-lizards.png"
+ },
+ "assets/monsters-hydras-be6cb3794b108316.avif": {
+  "bytes": 1971815,
+  "sha256": "be6cb3794b108316321188b7a7087a9ef6246b41e8087fb6cfe8a4307cf68c32",
+  "master": "monsters-09/hydras.png"
+ },
+ "assets/monsters-wyverns-bdd3eaca4c1938ec.avif": {
+  "bytes": 1644924,
+  "sha256": "bdd3eaca4c1938ec53c150c7bba14a30f4136ad5a5c81a1bcad0dac279211ccc",
+  "master": "monsters-09/wyverns.png"
+ }
+}
