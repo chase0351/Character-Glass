@@ -17,9 +17,10 @@ Every Bestiary entry gets one illustration beside its statistics, using the Aeri
 | Batch 10 | 12 | Added serpents and hunters |
 | Batch 11 | 12 | Added strange forms and rare names |
 | Batch 12 | 12 | Added oozes, fungi and ambushers |
-| Batches 13–20 | 96 | Eight groups of twelve |
+| Batch 13 | 12 | Added insects and burrowers |
+| Batches 14–20 | 84 | Seven groups of twelve |
 
-The updated app has 143 illustrated entries. Separately, 38 entries have published art. The two groups can overlap.
+The updated app has 155 illustrated entries. Separately, 38 entries have published art. The two groups can overlap.
 
 ## Layout and source rules
 
@@ -246,20 +247,22 @@ The pudding, slime and jelly have distinct silhouettes and textures. The piercer
 
 ### Batch 13 · Insects and burrowers
 
-Check leg and segment counts. Give each burrower a distinctive mouth and use a small stone or root to suggest scale.
+[Gallery](https://chase0351.github.io/Character-Glass/monster-art-13.html) · [Download the PNG masters](https://chase0351.github.io/Character-Glass/Character-Glass-Batch-13.zip)
 
-- [ ] Ankhegs (`ankhegs`)
-- [ ] Bulettes (`bulettes`)
-- [ ] Giant Beetles (`giant-beetles`)
-- [ ] Giant Ticks (`giant-ticks`)
-- [ ] Large Insects / Animals (`large-insects-animals`)
-- [ ] Small Insects / Animals (`small-insects-animals`)
-- [ ] Phase Spiders (`phase-spiders`)
-- [ ] Water Spiders (`water-spiders`)
-- [ ] Rust Monsters (`rust-monsters`)
-- [ ] Umber Hulks (`umber-hulks`)
-- [ ] Remorhaz (`remorhaz`)
-- [ ] Purple Worms (`purple-worms`)
+A giant ant and a small viper represent the two broad animal categories in *Monsters & Treasure*. The winged Remorhaz follows *The Dragon*, volume I, issue 2. The water spider uses *Blackmoor*’s air bell in submerged weeds.
+
+- [x] Ankhegs (`ankhegs`)
+- [x] Bulettes (`bulettes`)
+- [x] Giant Beetles (`giant-beetles`)
+- [x] Giant Ticks (`giant-ticks`)
+- [x] Large Insects / Animals (`large-insects-animals`)
+- [x] Small Insects / Animals (`small-insects-animals`)
+- [x] Phase Spiders (`phase-spiders`)
+- [x] Water Spiders (`water-spiders`)
+- [x] Rust Monsters (`rust-monsters`)
+- [x] Umber Hulks (`umber-hulks`)
+- [x] Remorhaz (`remorhaz`)
+- [x] Purple Worms (`purple-worms`)
 
 ### Batch 14 · River life and undersea folk
 
