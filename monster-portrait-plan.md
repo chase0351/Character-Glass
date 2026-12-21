@@ -19,9 +19,10 @@ Every Bestiary entry gets one illustration beside its statistics, using the Aeri
 | Batch 12 | 12 | Added oozes, fungi and ambushers |
 | Batch 13 | 12 | Added insects and burrowers |
 | Batch 14 | 12 | Added river life and undersea folk |
-| Batches 15–20 | 72 | Six groups of twelve |
+| Batch 15 | 12 | Added marine giants |
+| Batches 16–20 | 60 | Five groups of twelve |
 
-The updated app has 167 illustrated entries. Separately, 38 entries have published art. The two groups can overlap.
+The updated app has 179 illustrated entries. Separately, 38 entries have published art. The two groups can overlap.
 
 ## Layout and source rules
 
@@ -286,20 +287,22 @@ The giant crocodile represents both crocodile stat rows. The Sahuagin follows th
 
 ### Batch 15 · Marine giants
 
-Check fin placement and proportions in profile. Differentiate neck length, tail shape, shell, and the horizontal flukes of mammals.
+[Gallery](https://chase0351.github.io/Character-Glass/monster-art-15.html) · [Download the PNG masters](https://chase0351.github.io/Character-Glass/Character-Glass-Batch-15.zip)
 
-- [ ] Dragon Turtles (`dragon-turtles`)
-- [ ] Elasmosaurus (`elasmosaurus`)
-- [ ] Loch Ness Monster (`loch-ness-monster`)
-- [ ] Makara (`makara`)
-- [ ] Mosasaurus (`mosasaurus`)
-- [ ] Plesiosaurus (`plesiosaurus`)
-- [ ] Sea Monsters (`sea-monsters`)
-- [ ] Zeuglodon (`zeuglodon`)
-- [ ] Sea Turtle (`sea-turtle`)
-- [ ] Dolphins (`dolphins`)
-- [ ] Killer Whales (`killer-whales`)
-- [ ] Whales (`whales`)
+Blackmoor describes a long-necked Elasmosaurus and a short-necked, large-headed Plesiosaurus. Modron’s Makara uses both pincers and its bite. A crested sea serpent represents both Sea Monsters rows. The marine mammals have horizontal flukes. The Dragon Turtle’s published plates remain in their own source tabs.
+
+- [x] Dragon Turtles (`dragon-turtles`)
+- [x] Elasmosaurus (`elasmosaurus`)
+- [x] Loch Ness Monster (`loch-ness-monster`)
+- [x] Makara (`makara`)
+- [x] Mosasaurus (`mosasaurus`)
+- [x] Plesiosaurus (`plesiosaurus`)
+- [x] Sea Monsters (`sea-monsters`)
+- [x] Zeuglodon (`zeuglodon`)
+- [x] Sea Turtle (`sea-turtle`)
+- [x] Dolphins (`dolphins`)
+- [x] Killer Whales (`killer-whales`)
+- [x] Whales (`whales`)
 
 ### Batch 16 · Sharks I
 

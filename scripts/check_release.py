@@ -37,9 +37,10 @@ for release in (hosted, offline):
                     'panel("add-spell","+Spell")', 'data-selected-book96',
                     'data-acquire96="scroll"', 'creator-thief109', 'skills-roll109'):
         assert control in release, f'Missing window or filter: {control}'
+    assert "'abilities-skills':creatorAbilitiesBody109" in release and 'cg-setup-cell' not in release
 assert 'check("encounter","Avoid Surprise"' in hosted and 'cg-pixie-pick14' in hosted
 batch = set()
-for number in ('09', '10', '11', '12', '13', '14'):
+for number in ('09', '10', '11', '12', '13', '14', '15'):
     manifest = Path(__file__).resolve().parent.parent / f'artwork/monsters-{number}.json'
     group = json.loads(manifest.read_text(encoding='utf-8'))
     assert len(group) == 12
@@ -51,8 +52,8 @@ def get_portraits(html):
 
 portraits = get_portraits(hosted)
 new_ids = {k for k, v in portraits.items() if v['src'] in batch}
-assert len(new_ids) == len(batch) == 72
-assert len(portraits) >= 167 and portraits.keys() == get_portraits(offline).keys()
+assert len(new_ids) == len(batch) == 84
+assert len(portraits) >= 179 and portraits.keys() == get_portraits(offline).keys()
 for label, html in [('hosted', hosted), ('offline', offline)]:
     print(label, len(html.encode()), 'bytes,', len(portraits), 'portraits')
 print(len(paths), 'unique assets')
