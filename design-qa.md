@@ -301,3 +301,17 @@ final result: passed
 - Verified the centered prepared-spell dialog at 951 × 909 and checked that hovering the starting spell name after changing the record produced no spell preview. The separate interactive gallery offers choices 61 through 65.
 - Clicking a known spell twice displayed the description without preparing a copy. Tested mouse drops onto the panel, a free slot, the description, and a mismatched level. The mismatched level preserved the slot list. Tested keyboard activation, custom description text and narrow layouts.
 - Water sits below Culture Group. Confirmed the 2, 4, 6 and 8 qt requirements and one daily ration, including save and cancel. Checked the placement from 320 through 1200 pixels.
+
+## Inline memorized spells and overlapping skill tabs (development draft)
+
+- On a temporary Magic-User, prepared two copies of Read Languages. Clicking the second name displayed the description in the sheet and left both copies ready. Cast on the second copy spent only that copy. Remove on the first kept the spell known. The second copy stayed expended after reload.
+- Selected a preparation in Settings with its level collapsed on the Powers tab. The sheet expanded the level and displayed the spell inline. No spell action dialog opened.
+- Dragged a spell into an open slot, moved it to another slot, then dragged it back to Spells Known. Checked keyboard selection and casting. Checked the memorized rows for horizontal overflow at 320, 390, 721 and 951 pixels.
+- Selected each of the five skill tabs at 320, 390 and 951 pixels. Hit testing near the bottom of each overlap returned the selected tab. Checked arrow keys, Home and End. The tabs form two rows on phones.
+
+## Casting and spellbooks
+
+- Replaced the draft row controls with a Cast toggle next to Rest. Tested two identical prepared spells. Only ready slots glow. Casting spent the selected copy and ended casting mode. Escape and Cancel cast left the slots unchanged. Right-click did nothing. An ordinary click cleared an unspent copy without removing the known spell. Spent copies remained spent after reload.
+- Checked that the Settings shortcut focuses the slot without casting or clearing it. Exercised keyboard controls and recovery. Checked the selected skill tab above both adjacent tabs at 320, 390 and 951 pixels.
+- Used the spell catalogue in Add spellbook to select Fireball and populate its title and level. Tested manual titles, an unlevelled spell and a level 12 spell. New physical books start unassigned and do not teach spells.
+- Checked the placement of the Recovery, Spellbooks, Add spellbook and Spells dialogs. Checked all twenty [spell window previews](https://chase0351.github.io/Character-Glass/spell-windows.html#66) for centering and overflow at 951×909, 390×844, 320×608, 780×360 and 1366×768. Previews 66–70 show recovery, 71–75 spellbooks, 76–80 book creation and 81–85 spell settings. They use demonstration data only.

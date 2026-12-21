@@ -12322,15 +12322,16 @@ const CharacterGlassSpellCatalog = (() => {
     return true;
   }
 
-  return {open, openForRules, entry:id=>byId.get(id), references, profile,scrollChoices:()=>publishedSpells.slice()};
+  const choices=()=>publishedSpells.slice();
+  return {open, openForRules, entry:id=>byId.get(id), references, profile, choices, scrollChoices:choices};
 })();
 
 // An inscription consumes its space permanently, even after use.
 // DMG revised pp. 117–119 (scribing), 184 (treasure), 195–196 (use).
-function spellbookVolumes(title,level){
- const roman=['','I','II','III','IV','V','VI','VII','VIII','IX'];
- const count=Number(level);
- if(!Number.isInteger(count)||count<1||count>9)throw Error('Choose a spell level from 1 to 9.');
+function spellbookVolumes(title,level,{physical=false}={}){
+ const roman=['','I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII'];
+ const count=Number(level),max=physical?roman.length-1:9;
+ if(!Number.isInteger(count)||count<1||count>max)throw Error('Choose a spell level from 1 to '+max+'.');
  const range=count===1?'I':'I–'+roman[count];
  return {name:title+' · Vol '+range,qty:count,weightCn:40};
 }
@@ -17750,7 +17751,7 @@ const SheetTrackers26=(()=>{
   const highest=Math.max(Array.isArray(caps)?caps.length:0,...pool.map(k=>Math.min(9,Number(k.level)||0)),0);
   const levels=Array.from({length:highest},(_,i)=>({level:i+1,slots:Array.isArray(caps)?Math.max(0,Number(caps[i])||0):0,ready:available.filter(k=>k.level===i+1).length,recorded:pool.filter(k=>k.level===i+1).length})).filter(l=>l.slots||l.recorded);
   const hasProfile=!!(R.casterClass(c)||known.length||prepared.length||c.mechanics?.slotOverride);
-  return {kind:pixie?'daily':'prepared',slots:pixie?null:Array.isArray(caps)?total:hasProfile?null:0,ready:available.length,recorded:pool.length,levels,blocked,atWill:pixie?2:0};
+  return {kind:pixie?'daily':'prepared',slots:pixie?null:Array.isArray(caps)?total:hasProfile?null:0,ready:available.length,readyIds:available.map(k=>k.id),recorded:pool.length,levels,blocked,atWill:pixie?2:0};
  }
  // Dedicated sections keep embedded HP/XP-like text out of the legacy parser.
  const SECTIONS=['Faction reputation','Custom powers','Senses'];
@@ -23357,7 +23358,7 @@ async function extraAction22(button){const inventoryBefore27=new Set(current().i
  case 'x22-spell-prepare':if(c.race==='pixie')R.castSpell(c,state,id,true);else R.prepareSpell(c,state,id);break;
  case 'x22-spell-cast':R.castSpell(c,state,id);break;
  case 'x22-spell-unprepare':{const k=c.magic.prepared.find(k=>k.id===id);R.assert(k&&!k.spent,'Do not remove an expended slot to evade recovery.');c.magic.prepared=c.magic.prepared.filter(k=>k.id!==id);break;}
- case 'x22-spell-rest':confirmAction('Confirm the required in-game recovery',c.race==='pixie'?'The campaign clock has passed midnight. All daily Pixie abilities replenish.':c.class==='cleric'?'One day of deity meditation is complete and a holy place is available.': c.race==='elf'?'The Elf has completed a four-hour trance and memorized spells in the mind during trance. No spellbooks are needed. Required armor restrictions still apply.':'Eight hours of comfortable sleep, a light source, and ten minutes per memorized spell level are complete. Required armor restrictions apply.',()=>{R.spellCastingAllowed(c,state);c.magic.prepared.forEach(k=>k.spent=false);if(c.race==='pixie')c.magic.known.forEach(k=>k.spent=false);c.x.ritualReady=true;R.log(c,'Required in-game spell recovery confirmed.');});break;
+ case 'x22-spell-rest':confirmAction('Confirm the required in-game recovery',c.race==='pixie'?'The campaign clock has passed midnight. All daily Pixie abilities replenish.':c.class==='cleric'?'One day of deity meditation is complete and a holy place is available.': c.race==='elf'?'The Elf has completed a four-hour trance and memorized spells in the mind during trance. No spellbooks are needed. Required armor restrictions still apply.':'Eight hours of comfortable sleep, a light source, and ten minutes per memorized spell level are complete. Required armor restrictions apply.',()=>{R.spellCastingAllowed(c,state);c.magic.prepared.forEach(k=>k.spent=false);if(c.race==='pixie')c.magic.known.forEach(k=>k.spent=false);c.x.ritualReady=true;R.log(c,'Required in-game spell recovery confirmed.');});$('#modal-root .modal')?.setAttribute('data-cg-recovery','');break;
  case 'x22-pixie-innate':R.assert(c.race==='pixie','Pixie only.');R.log(c,'Pixie innate at-will '+id+'; no daily spell charge consumed.');break;
  case 'x22-elf-average':R.elfAverage(c);break;
  case 'x22-elf-learn':{const e=R.spellEntry(val('elf-spell'));R.assert(c.race==='elf'&&e?.levels.Druid,'Choose a Druid spell.');R.assert(c.x.elf.abilities.length<R.elfMagicLevel(c,state),'No unspent Elf Magic level grant.');R.assert(!c.x.elf.abilities.some(k=>k.sourceId===e.id),'Already learned.');c.x.elf.abilities.push({id:R.uid(),sourceId:e.id,name:e.name,spent:false});R.log(c,'Elf Magic learns '+e.name+'.');break;}
@@ -24524,7 +24525,7 @@ document.addEventListener('change',e=>{const el=e.target;
  */
 const SHEET_TABS13=[['play','Play'],['character','Character'],['pack','Pack'],['campaign','Campaign'],['retainers','Retainers'],['vault','Vault']];
 const shBlank13=v=>v===null||v===undefined||v===''?'—':String(v);
-const shAttr13=(kind,id='')=>`data-act="s13-entry" data-sheet-kind13="${esc(kind)}" data-sheet-id13="${esc(id)}" aria-haspopup="dialog"`;
+const shAttr13=(kind,id='')=>`data-act="s13-entry" data-sheet-kind13="${esc(kind)}" data-sheet-id13="${esc(id)}"${kind==="prepared"?"":' aria-haspopup="dialog"'}`;
 function shHit13(label,kind,id='',cls=''){return `<button type="button" class="sheet-hit13 ${cls}" ${shAttr13(kind,id)}>${label}</button>`;}
 function shKV13(label,value,kind,id=''){return shHit13(`<span>${esc(label)}</span><b>${esc(shBlank13(value))}</b>`,kind,id,'sheet-kv13');}
 function shEmpty13(kind,id='',text='—'){return shHit13(esc(text),kind,id,'sheet-empty13');}
@@ -24615,7 +24616,7 @@ function prepareSkillPanel(kind,body){
 }
 function sheetPanel13(kind,id=''){if(kind==='illusion32'){Workspace32.ownCheck(current(),id);persist();kind='checks';id='';}prepareJournal24(kind,id);if(kind==='styles')manualStyleDraft23={permission:false,theme:'',id:'',choices:{},replace:false,note:''};prepareEncounter18(kind,id);
  $('#sepia-toast').hidden=true;clearTimeout(toastTimer);
- const titles={'starting-spells37':'Starting spells',app:'Sepia',switch:'Characters','character-menu':current().name||'Character',identity:'Identity',attributes:'Attributes',ability:R.ABILITIES.find(([k])=>k===id)?.[1]||'Ability',hp:'Hit points',defense:'Armor Class',movement:'Movement',attack:'Attacks',saves:'Saving throws',save:R.SAVE_NAMES[Number(id)],skills:'Thief skills',skill:id==='Detect Noise'?'Hear Noise':id,languages:'Languages',language:'Language',proficiencies:'Proficiencies & Fighting Style',proficiency:'Proficiency',spells:'Spells',spell:'Spell',prepared:'Prepared spell',innate:id,pack:'Pack',item:'Equipment',weapon:'Weapon',purse:'Purse',books:'Spellbooks',locations:'Locations',location:'Location',animals:'Pack animals',animal:'Pack animal',calendar:'Calendar',xp:'Experience',life:'Character Slots',henchmen:'Henchmen',henchman:'Henchman',applicant:'Applicant',journal:'Journal',notes:'Quick Notes',background:'Background',powers:'Abilities',expert:'Expert abilities',summoner:'Summoning',psi:'Psionics',styles:'Fighting style',elf:'Elf class tracks',alignment:'Alignment',vision:'Senses',turning:'Turn Undead',monster:'Monster record',checks:'Checks',treasure:'Treasure',encumbrance:'Encumbrance',rules:'Rules',definitions:'DM definitions','vault-menu':'Vault','vault-person':'Character','campaign-menu':'Campaign','location-note':'Location',share:'Share / export',history:'History'};
+ const titles={'starting-spells37':'Starting spells',app:'Sepia',switch:'Characters','character-menu':current().name||'Character',identity:'Identity',attributes:'Attributes',ability:R.ABILITIES.find(([k])=>k===id)?.[1]||'Ability',hp:'Hit points',defense:'Armor Class',movement:'Movement',attack:'Attacks',saves:'Saving throws',save:R.SAVE_NAMES[Number(id)],skills:'Thief skills',skill:id==='Detect Noise'?'Hear Noise':id,languages:'Languages',language:'Language',proficiencies:'Proficiencies & Fighting Style',proficiency:'Proficiency',spells:'Spells',spell:'Spell',innate:id,pack:'Pack',item:'Equipment',weapon:'Weapon',purse:'Purse',books:'Spellbooks',locations:'Locations',location:'Location',animals:'Pack animals',animal:'Pack animal',calendar:'Calendar',xp:'Experience',life:'Character Slots',henchmen:'Henchmen',henchman:'Henchman',applicant:'Applicant',journal:'Journal',notes:'Quick Notes',background:'Background',powers:'Abilities',expert:'Expert abilities',summoner:'Summoning',psi:'Psionics',styles:'Fighting style',elf:'Elf class tracks',alignment:'Alignment',vision:'Senses',turning:'Turn Undead',monster:'Monster record',checks:'Checks',treasure:'Treasure',encumbrance:'Encumbrance',rules:'Rules',definitions:'DM definitions','vault-menu':'Vault','vault-person':'Character','campaign-menu':'Campaign','location-note':'Location',share:'Share / export',history:'History'};
  const views={'creature-create25':'campaign','creature-traits25':'campaign','retainer-morale18':'campaign','loyalty-reveal18':'campaign',hireling:'campaign',hirelings:'campaign','npc-profile':'campaign','npc-edit':'campaign','npc-create':'campaign','npc-interview':'campaign','npc-gear':'campaign','npc-stats':'campaign','npc-advertise':'campaign','npc-hireling-create':'campaign','npc-contract':'campaign','npc-special':'campaign',shop:'pack','existing-item':'pack','treasure-item':'pack',training:'powers','dual-training':'powers','elf-magic':'powers',food:'calendar',journal:'calendar',advertisement:'campaign',applicant:'campaign',henchman:'campaign',caches:'campaign',cache:'campaign',pack:'pack',item:'pack',purse:'pack',animals:'pack',animal:'pack',locations:'pack',location:'pack',treasure:'pack',spells:'powers',languages:'powers',language:'powers',proficiencies:'powers',proficiency:'powers',skills:'powers',styles:'powers',expert:'powers',summoner:'powers',psi:'powers',calendar:'calendar',xp:'campaign',life:'campaign',rules:'campaign',definitions:'campaign',henchmen:'campaign',checks:'checks'};
  view=views[kind]||sheetTab13||'character';
  if(kind==='languages'||kind==='language')power='languages';if(['proficiencies','proficiency','skills','styles'].includes(kind))power='skills';
@@ -24737,7 +24738,6 @@ function sheetLegacyPanelBody13(kind,id){const c=current();
  case 'proficiency':{const p=U12.proficiencies(c).find(p=>p.key===id),automatic=U12.automatic(c).find(p=>p.key===id);return kv('Weapon',p?.name||automatic?.name||id)+(p?formButtons(btn('Delete learned proficiency','prof12-delete','ghost',`data-weapon12="${esc(id)}"`)):'')+(automatic?`<p>${esc(automatic.sources.join(', '))}</p>`:'')+formButtons(shChoose13('Training & recently deleted','proficiencies'));}
  case 'styles':return styleCard(c);
  case 'spells':return spellsPage();
- case 'prepared':{const k=c.magic.prepared.find(x=>x.id===id);R.assert(k,'Prepared spell missing.');return kv('Spell',k.name)+formButtons(btn('Cast','x22-spell-cast','primary',attrs(k.id)+(k.spent?' disabled':''))+btn('Remove preparation','x22-spell-unprepare','ghost',attrs(k.id)))+formButtons(shChoose13('Spell catalogue','spells'));}
  case 'spell':{const k=R.knownSpells(c,state).find(k=>k.id===id||k.name===id);R.assert(k,'Spell missing.');const e=R.spellEntry(k.sourceId||k.name),pp=c.magic.prepared.filter(x=>x.name===k.name);return kv('Spell',k.name+' · L'+k.level)+formButtons(btn(c.race==='pixie'?'Use daily ability':'Prepare','x22-spell-prepare','primary',attrs(k.id)+(c.race==='pixie'&&k.spent?' disabled':''))+(e?btn('Description & source','x22-spell-source','ghost',attrs(e.id)):'')+(c.class!=='cleric'?btn('Remove known spell','spell-remove','ghost',attrs(k.id)):''))+pp.map(p=>kv('Prepared copy',p.spent?'Expended':'Available')+formButtons(btn('Cast','x22-spell-cast','ghost',attrs(p.id)+(p.spent?' disabled':''))+btn('Unprepare','x22-spell-unprepare','ghost',attrs(p.id)))).join('')+(k.notes?`<p>${esc(k.notes)}</p>`:'')+formButtons(shChoose13('All spell choices','spells'));}
  case 'innate':return kv('Ability',id)+formButtons(btn('Use ability','x22-pixie-innate','primary',attrs(id))+shChoose13('Spells & abilities','spells'));
  case 'powers':return formButtons(shChoose13('Spells','spells')+shChoose13('Expert','expert')+shChoose13('Summoner','summoner')+shChoose13('Psionics','psi')+shChoose13('Illusions & other checks','checks'));
@@ -24838,7 +24838,6 @@ function contextTitle14Before31(kind,id){if(kind==='racial-rule30')return Charac
  case 'proficiency':return U12.proficiencies(c).find(p=>p.key===id)?.name||U12.automatic(c).find(p=>p.key===id)?.name;
  case 'training':return c.training.find(t=>t.id===id)?.name;
  case 'spell':return R.knownSpells(c,state).find(k=>k.id===id||k.name===id)?.name;
- case 'prepared':return c.magic.prepared.find(k=>k.id===id)?.name;
  case 'animal':return c.cargo.animals.find(a=>a.id===id)?.name;
  case 'location':return C27.where(c,id)?.name;
  case 'cache':return c.caches.find(x=>x.id===id)?.name;
@@ -25143,7 +25142,6 @@ function contextPanel14Before31(kind,id){const d30=characterRoute30(kind,id);if(
  case 'dual-training':return contextCards14(skillsPage(),['Dual wielding']);
  case 'styles':return stylePanel23(c);
  case 'spells':return contextSpells14(c);
- case 'prepared':return contextFragment14(sheetLegacyPanelBody13(kind,id),{kvLabels:['Spell']});
  case 'spell':{const k=R.knownSpells(c,state).find(k=>k.id===id||k.name===id);R.assert(k,'Spell missing.');const e=R.spellEntry(k.sourceId||k.name),pp=c.magic.prepared.filter(p=>p.name===k.name);return formButtons(btn(c.race==='pixie'?'Use daily ability':'Prepare','x22-spell-prepare','primary',attrs(k.id)+(c.race==='pixie'&&k.spent?' disabled':''))+(e?btn('Description & source','x22-spell-source','ghost',attrs(e.id)):'')+(c.class!=='cleric'?btn('Remove known spell','spell-remove','ghost',attrs(k.id)):''))+pp.map((p,i)=>formButtons(btn(pp.length>1?'Cast prepared copy '+(i+1):'Cast','x22-spell-cast','ghost',attrs(p.id)+(p.spent?' disabled':''))+btn(pp.length>1?'Unprepare copy '+(i+1):'Unprepare','x22-spell-unprepare','ghost',attrs(p.id)))).join('')+(k.notes?`<p>${esc(k.notes)}</p>`:'')+formButtons(shChoose13('Spell learning & recovery','spells'));}
  case 'innate':return contextFragment14(sheetLegacyPanelBody13(kind,id),{kvLabels:['Ability']});
  case 'powers':return sheetLegacyPanelBody13(kind,id)+(c.race==='elf'?formButtons(shChoose13('Elf Magic learning & recovery','elf-magic')):'');
@@ -25179,7 +25177,6 @@ function sheetPanelBody13(kind,id=''){return contextPanel14(kind,id);}
 function contextTargetExists14(kind,id){if(kind==='place28')return !!CampaignPlaces28.find(current(),id,false);if(kind==='weapon-display28')return current().inventory.some(x=>x.id===id);if(kind==='faction26')return SheetTrackers26.ensure(current()).factions.some(x=>x.id===id);if(kind==='custom-power26'||kind==='custom-power-edit26')return !id||SheetTrackers26.ensure(current()).powers.some(x=>x.id===id);if(kind==='journal-entry24'){const e=CampaignJournal24.locate(current(),id)?.entry;return !!e&&!e.journalDeleted26;}if(kind==='acquaintance23')return current().personal23.acquaintances.some(x=>x.id===id);if(!id)return true;const c=current();switch(kind){case 'coins19':return CoinStacks19.reconcile(c).some(p=>p.id===id.replace(/^pool-/,''));case 'books':return SpellbookEquipment15.list(c).some(b=>'pool-'+b.id===id||b.id===id);
  case 'item':case 'weapon':case 'treasure-item':return c.inventory.some(i=>i.id===id);
  case 'spell':return R.knownSpells(c,state).some(k=>k.id===id||k.name===id);
- case 'prepared':return c.magic.prepared.some(k=>k.id===id);
  case 'language':return R.knownLanguages(c).some(l=>l.id===id);
  case 'proficiency':return [...U12.proficiencies(c),...U12.automatic(c)].some(p=>p.key===id);
  case 'training':return c.training.some(t=>t.id===id);
@@ -29918,9 +29915,8 @@ const SpellUI71=(()=>{
  const oldContext=contextPanel14;
  contextPanel14=function(kind,id=''){
   let out=oldContext(kind,id);
-  if(['spell','prepared'].includes(kind)){
-   const record=kind==='spell'?R.knownSpells(current(),state).find(x=>x.id===id||x.name===id):
-    current().magic.prepared.find(x=>x.id===id);
+  if(kind==='spell'){
+   const record=R.knownSpells(current(),state).find(x=>x.id===id||x.name===id);
    if(record){
     const t=template40(out);
     const controls=t.content.querySelector('.actions')||t.content;
@@ -29934,7 +29930,18 @@ const SpellUI71=(()=>{
  };
  const beforeSh=shSpells13;shSpells13=function(c){return compactStarting(beforeSh(c));};
  const beforeRender=sheetRender13;sheetRender13=function(...args){hideInfo();const out=beforeRender(...args);decorateNames();return out;};
- const beforePanel=sheetPanel13;sheetPanel13=function(...args){hideInfo();const out=beforePanel(...args);decorateNames();return out;};
+ const beforePanel=sheetPanel13;
+ sheetPanel13=function(kind,id=''){
+  hideInfo();
+  // The older slot lists link to the same copy on the Powers tab.
+  if(kind==='prepared'){
+   if(!current().magic.prepared.some(p=>p.id===id))return;
+   if($('#modal-root .modal'))close();
+   window.dispatchEvent(new CustomEvent('cg-show-preparation',{detail:id}));
+   return;
+  }
+  const out=beforePanel(kind,id);decorateNames();return out;
+ };
  // Source buttons use the same effective description as the hover and editor.
  const beforeSources=spellSources;spellSources=function(id){const e=R.spellEntry(id);if(!e)return beforeSources(id);fullInfo(e.id);};
  const beforeRefresh=refreshAttack18;refreshAttack18=function(...args){const out=beforeRefresh(...args),b=$('#attack-roll42');if(b){b.textContent='Roll attack';b.classList.remove('primary');b.classList.add('ghost');}return out;};
@@ -37333,8 +37340,17 @@ function addFromSpellbooks(kind){
  const owner=SM.current().id;
  const scroll=kind==='scroll'?CharacterGlassScrolls.draft({catalogId:'cg-spell-scroll'},null,false,SM.rules.die):null;
  const label=scroll?'spell scroll':'spellbook';
- const levels=Array.from({length:9},(_,i)=>'<option value="'+(i+1)+'">'+(i+1)+'</option>').join('');
- const body='<form id="cg-book-create11">'+
+ const levels=Array.from({length:12},(_,i)=>'<option value="'+(i+1)+'">'+(i+1)+'</option>').join('');
+ let spell=null;
+ const catalog=scroll?'':'<section id="cg-book-catalog13" hidden data-no-fit315>'+
+  '<button type="button" id="cg-book-back13">← Back to book</button>'+
+  '<div class="cg-book-filters13">'+
+   field('Search spells','cg-book-query13',input('cg-book-query13','','type="search" placeholder="Spell name" maxlength="180" autocomplete="off"'))+
+   field('Edition','cg-book-edition13',select('cg-book-edition13','<option value="">All editions</option><option>OD&amp;D</option><option value="1e">AD&amp;D 1e</option><option value="2e">AD&amp;D 2e</option>'))+
+  '</div><div id="cg-book-count13" role="status"></div><div id="cg-book-matches13"></div></section>';
+ const body=catalog+'<form id="cg-book-create11">'+
+  (scroll?'':'<div id="cg-book-pick13"><button type="button" id="cg-book-browse13">Choose from spell catalogue</button>'+
+   '<button type="button" id="cg-book-clear13" hidden>Clear spell</button></div><p id="cg-book-source13" hidden></p>')+
   field(scroll?'Scroll title':'Spell or book title','cg-book-title11',input('cg-book-title11',scroll?'Spell Scroll':'','maxlength="180" data-focus placeholder="Spellbook"'))+
   (scroll?'<div id="item-page-scroll"></div>':
    field('Spell level','cg-book-level11',select('cg-book-level11',levels))+
@@ -37345,10 +37361,77 @@ function addFromSpellbooks(kind){
  function draft(){
   const name=$('cg-book-title11').value.trim();
   if(scroll)return {name:name||'Spell Scroll',category:'gear',catalogId:'cg-spell-scroll',qty:1,weightCn:null,characterGlassScroll:CharacterGlassScrolls.normalize(scroll)};
-  return {...spellbookVolumes(name?'Spellbook — '+name:'Spellbook',$('cg-book-level11').value),category:'spellbook',catalogId:'cg-spellbook-volumes'};
+  const notes=spell?spell.name+' · '+source(spell):'';
+  return {...spellbookVolumes(name?'Spellbook — '+name:'Spellbook',$('cg-book-level11').value,{physical:true}),category:'spellbook',catalogId:'cg-spellbook-volumes',notes};
+ }
+ function source(record){
+  const edition=record.edition==='OD&D'?'OD&D':'AD&D '+record.edition;
+  return [CharacterGlassSpellCatalog.profile(record),edition,record.book+' p. '+record.page].join(' · ');
+ }
+ function bookPicker(){
+  const catalog=$('cg-book-catalog13'),form=$('cg-book-create11'),query=$('cg-book-query13'),edition=$('cg-book-edition13'),results=$('cg-book-matches13');
+  const title=$('cg-book-title11'),level=$('cg-book-level11'),label=form.querySelector('label[for="cg-book-level11"]');
+  const browse=$('cg-book-browse13'),clear=$('cg-book-clear13'),credit=$('cg-book-source13');
+  const normalize=s=>CharacterGlassBookEntryName(s).replace(/\s+/g,'');
+  let records,matches,manual;
+  function list(start=0){
+   const page=matches.slice(start,start+40),fragment=document.createDocumentFragment();
+   for(const s of page){
+    const row=document.createElement('button'),detail=document.createElement('small');
+    row.type='button';row.textContent=s.name;detail.textContent=source(s);row.append(detail);
+    row.onclick=()=>selectSpell(s);
+    fragment.append(row);
+   }
+   const end=start+page.length;
+   if(end<matches.length){
+    const next=document.createElement('button');next.type='button';next.textContent='Show more spells';
+    next.onclick=()=>{next.remove();list(end);};
+    fragment.append(next);
+   }
+   const first=fragment.firstChild;
+   results.append(fragment);
+   if(start)first.focus();
+   else results.scrollTop=0;
+  }
+  function search(){
+   const key=normalize(query.value);
+   matches=records.filter(s=>(!edition.value||s.edition===edition.value)&&normalize(s.name).includes(key));
+   if(key)matches.sort((a,b)=>normalize(a.name).indexOf(key)-normalize(b.name).indexOf(key)||a.name.length-b.name.length);
+   $('cg-book-count13').textContent=matches.length?matches.length.toLocaleString()+(matches.length===1?' spell':' spells'):'No matches. Try another name or edition.';
+   results.replaceChildren();list();
+  }
+  function show(open){
+   form.hidden=open;catalog.hidden=!open;
+   $('dialog-title').textContent=open?'Choose a spell':'Add spellbook';
+   if(open){
+    records??=CharacterGlassSpellCatalog.choices().sort((a,b)=>a.name.localeCompare(b.name));
+    search();query.focus();query.select();
+   }else browse.focus();
+   $('dialog').scrollTop=0;
+  }
+  function selectSpell(record){
+   if(!spell)manual={name:title.value,level:level.value};
+   spell=record;
+   const numbered=Number.isInteger(spell?.level)&&spell.level>0;
+   title.value=spell?spell.name:manual.name;
+   level.value=spell?String(numbered?spell.level:1):manual.level;
+   level.disabled=numbered;
+   label.textContent=spell&&!numbered?'Number of volumes':'Spell level';
+   clear.hidden=credit.hidden=!spell;
+   credit.textContent=spell?spell.name+' · '+source(spell):'';
+   browse.textContent=spell?'Change spell':'Choose from spell catalogue';
+   show(false);preview();
+   if(spell&&!numbered)level.focus();
+   else title.focus();
+  }
+  browse.onclick=()=>show(true);
+  clear.onclick=()=>selectSpell(null);
+  $('cg-book-back13').onclick=()=>show(false);
+  query.oninput=edition.onchange=search;
+  query.onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing){e.preventDefault();results.querySelector('button')?.click();}};
  }
  function preview(){
-  if(scroll)return;
+  if(scroll||$('cg-book-create11').hidden)return;
   const row=draft();
   $('cg-book-preview11').textContent=row.name+' · '+row.qty+' volume'+(row.qty===1?'':'s')+' · '+weight(row.weightCn*row.qty);
  }
@@ -37361,7 +37444,7 @@ function addFromSpellbooks(kind){
   toast(row.name+' added to inventory. Choose a location when ready.');
  }});
  if(scroll)CharacterGlassScrolls.editor($('item-page-scroll'),scroll,false);
- else preview();
+ else {bookPicker();preview();}
 }
 window.InventoryMerged={addFromSpellbooks,context313:{dispatch:handleAction,deleteItem},needsItemPart,isHandLocation,isReservedItemLocation,canStoreItem:canStoreItemInEditor,isAmmunition:entry=>AMMUNITION_IDS.has(entry.catalogId),getModel:()=>model,floorLocation,floorLocations,ensureFloorLocation,ensurePlacementLocation,coinLocationOptions,placementLocationId:needsPlacement.id,render,renderInventory,commit,importReview,replace:mergeReplace,refresh:mergeRefresh,openModal,closeModal,toast,openItem:(id,focusLocation=false)=>openItemEditor(item(id),'edit',false,focusLocation),openPickup:openItemPickup,locations:openLocations,encumbranceBands:()=>DB.rules.encumbranceBands,encumbranceTable,errorBox,field,input,select};
 window.addEventListener('sepia-character-saved',mergeRefresh);window.addEventListener('sepia-character-render',mergeRefresh);
@@ -44444,6 +44527,20 @@ body[data-icons313=off] #character-glass #cg-powers-tab .cg-spell-like{display:n
 #character-glass #cg-powers-tab .cg-spell-slot .cg-spell-tile{width:100%;height:100%}
 #character-glass #cg-powers-tab .is-spent .cg-spell-tile{filter:grayscale(1);opacity:.48}
 #character-glass #cg-powers-tab .cg-spell-slot.is-spent::after{content:"";position:absolute;width:105%;border-bottom:1px solid var(--cg-muted);transform:rotate(-45deg)}
+#character-glass #cg-powers-tab .cg-slots [aria-disabled=true]{cursor:default}
+#character-glass #cg-powers-tab .cg-book [data-cast][aria-pressed=true]{
+ color:var(--cg-focus);background:var(--cg-selected);border-color:var(--cg-accent);box-shadow:inset 0 -2px var(--cg-accent)
+}
+#character-glass #cg-powers-tab .cg-slots .cg-spell-slot[data-cast-target]{
+ cursor:pointer;border-color:#ffeab0;outline:1px solid #e8ad47;outline-offset:1px;
+ box-shadow:0 0 6px 2px #ecae46d9,0 0 16px 2px #edab366e!important
+}
+#character-glass #cg-powers-tab .cg-slots [data-cast-target] .cg-spell-tile{
+ border-color:#ffde8d;box-shadow:inset 0 0 9px 1px #f9bf58a6!important
+}
+#character-glass #cg-powers-tab .cg-slots [data-cast-target]:is(:hover,:focus-visible){
+ outline:2px solid #fff5da;outline-offset:2px;z-index:1
+}
 #character-glass #cg-powers-tab .cg-book .cg-spell-note{font-size:.92em;margin:.2em 0;color:var(--cg-muted)}
 #character-glass #cg-powers-tab .cg-book .cg-power-status{padding:.15em .12em .5em}
 #character-glass #cg-powers-tab .cg-book.cg-drop-target{border-color:var(--cg-accent);box-shadow:inset 0 0 0 1px var(--cg-accent);background:var(--cg-selected)}
@@ -44577,23 +44674,43 @@ body[data-icons313=off] #character-glass #cg-skills-tab .cg-background-art span{
 #character-glass #cg-skills-tab .cg-skills-ledger td.cg-entry{text-align:left;padding-inline-start:.65em}
 #character-glass #cg-skills-tab .cg-skills-ledger tbody tr:is(:hover,:focus-within) td{background:var(--cg-selected)}
 #character-glass #cg-skills-tab .cg-skill-tabs{
- display:flex;flex-wrap:wrap;gap:3px;align-items:stretch;isolation:isolate;
- border-bottom:1px solid var(--cg-bronze);margin:.35em 0 0;padding:0
+ --lap:clamp(8px,1.25vw,14px);--slope:calc(var(--lap) + 3px);
+ display:flex;flex-wrap:wrap;row-gap:3px;align-items:stretch;isolation:isolate;
+ border-bottom:1px solid var(--cg-bronze);margin:.35em 0 0;padding:0 var(--lap)
 }
 #character-glass #cg-skills-tab .cg-skill-tabs .cg-skill-tab{
- display:flex;align-items:center;justify-content:center;flex:1 1 auto;gap:.35em;
- padding:.28em .6em;min-height:42px;border:1px solid var(--cg-line);border-bottom:0;
- background:var(--cg-inset);color:var(--cg-muted);line-height:1.15;font-weight:600
+ position:relative;z-index:0;display:flex;align-items:center;justify-content:center;flex:1 1 auto;gap:.35em;
+ margin-inline:calc(-1 * var(--lap));padding:.28em calc(2 * var(--lap) + 3px);min-height:42px;
+ clip-path:polygon(var(--slope) 0,calc(100% - var(--slope)) 0,100% 100%,0 100%);
+ background:color-mix(in srgb,var(--cg-bronze) 48%,var(--cg-line));color:var(--cg-muted);line-height:1.15;font-weight:600
+}
+#character-glass #cg-skills-tab .cg-skill-tabs .cg-skill-tab::before{
+ content:"";position:absolute;inset:1px 1px 0;z-index:-1;clip-path:inherit;background:var(--cg-inset)
+}
+#character-glass #cg-skills-tab .cg-skill-tabs .cg-skill-tab:is(:hover,:focus-visible,[aria-selected=true]){
+ color:var(--cg-accent);background:var(--cg-bronze)
+}
+#character-glass #cg-skills-tab .cg-skill-tabs .cg-skill-tab:is(:hover,:focus-visible)::before{
+ background:var(--cg-selected)
 }
 #character-glass #cg-skills-tab .cg-skill-tabs .cg-skill-tab[aria-selected=true]{
- color:var(--cg-accent)!important;background:linear-gradient(180deg,color-mix(in srgb,var(--cg-bronze) 30%,var(--cg-inset)),var(--cg-selected))!important;
- border-color:var(--cg-bronze);box-shadow:inset 0 3px var(--cg-accent)!important
+ z-index:1;background:var(--cg-accent)
 }
-#character-glass #cg-skills-tab .cg-skill-tabs .cg-skill-tab:is(:hover,:focus-visible){
- color:var(--cg-accent);border-color:var(--cg-bronze)
+#character-glass #cg-skills-tab .cg-skill-tabs .cg-skill-tab[aria-selected=true]::before{
+ top:3px;background:linear-gradient(180deg,color-mix(in srgb,var(--cg-bronze) 30%,var(--cg-inset)),var(--cg-selected))
 }
-#character-glass #cg-skills-tab .cg-skill-tabs .cg-skill-tab:focus-visible{
- outline:2px solid var(--cg-accent);outline-offset:-5px
+#character-glass #cg-skills-tab .cg-skill-tabs .cg-skill-tab:focus-visible::before{
+ box-shadow:inset 0 -3px var(--cg-focus)
+}
+@media(max-width:650px){
+ #character-glass #cg-skills-tab .cg-skill-tabs:has(:nth-child(5)) .cg-skill-tab{
+  flex-basis:calc(30% + 2 * var(--lap))
+ }
+}
+@media(max-width:425px){
+ #character-glass #cg-skills-tab .cg-skill-tabs .cg-skill-tab{
+  flex-direction:column;padding-inline:var(--slope)
+ }
 }
 #character-glass #cg-skills-tab .cg-skill-panels [role=tabpanel][hidden]{display:none!important}
 #character-glass #cg-skills-tab .cg-skill-tab .cg-skill-icon{width:1.8em;height:1.8em}
@@ -44603,7 +44720,7 @@ body[data-icons313=off] #character-glass #cg-skills-tab .cg-background-art span{
 }
 @media(max-width:650px){
  #character-glass #cg-skills-tab .cg-skill-tabs .cg-skill-tab{
-  padding:.22em .35em;font-size:clamp(13px,3.65vw,16px);min-height:42px;gap:.25em
+  padding-block:.22em;font-size:clamp(13px,3.65vw,16px);min-height:42px;gap:.25em
  }
  #character-glass #cg-skills-tab .cg-skill-tab .cg-skill-icon{width:1.48em;height:1.48em}
  #character-glass #cg-skills-tab .cg-skills-ledger .cg-skill-tool{width:26px;height:26px;margin-inline-start:4px;font-size:14px}
@@ -52142,7 +52259,7 @@ lastCheck={id:sense,race:c.race,chance:Number(chance),die:Number(die),high,messa
     rows.join("")||"<p>No powers recorded.</p>");
   }
   const R=app.rules,folded=new Set(),positions=new Map();
-  let owner="",level=1,selected="",drag=null;
+  let owner="",level=1,selected="",choosingCast=false,drag=null;
   // NWN:EE resources, converted from the original TGAs. Spell IDs reference
   // spells.2da icons, with related spell or school icons for tabletop-only spells.
   const {idMap,classMap,icons}=JSON.parse(document.getElementById("nwn-spell-icon-data").textContent);
@@ -52195,7 +52312,7 @@ lastCheck={id:sense,race:c.race,chance:Number(chance),die:Number(die),high,messa
     ${credit?`<div class="cg-known-credit">${credit}</div>`:""}
    </article>`;
   }
-  function slots(row,prepared){
+  function slots(row,prepared,readyIds){
    const records=prepared.filter(p=>p.level===row.level),cells=[];
    // Keep drop positions in the view. Character saves retain their original list of copies.
    const limit=Math.max(records.length,Math.min(row.slots,160));
@@ -52213,9 +52330,12 @@ lastCheck={id:sense,race:c.race,chance:Number(chance),die:Number(die),high,messa
    }
    const icons=Array.from({length:limit},(_,i)=>{
     const p=cells[i],slot=`Level ${row.level}, slot ${i+1}`;
-    if(!p)return `<button type="button" class="cg-spell-slot" data-empty="${row.level}" data-pos="${i}" aria-label="${slot}, empty" title="Choose a level ${row.level} spell"></button>`;
-    const label=esc(`${slot}, ${p.name} · ${p.spent?"Expended":"Memorized"}`);
-    return `<button type="button" class="cg-spell-slot${p.spent?" is-spent":""}" data-power-panel="prepared" data-key="${esc(p.id)}" data-slot-level="${row.level}" data-pos="${i}" draggable="${!p.spent}" aria-haspopup="dialog" aria-label="${label}" title="${label}">${spellTile(p)}</button>`;
+    if(!p)return `<button type="button" class="cg-spell-slot" data-empty="${row.level}" data-pos="${i}" aria-label="${slot}, empty"${choosingCast?' disabled':` title="Choose a level ${row.level} spell"`}></button>`;
+    const target=choosingCast&&readyIds.has(p.id);
+    const inactive=p.spent||(choosingCast&&!target);
+    const verb=p.spent?"Expended":target?"Cast":choosingCast?"Unavailable":"Remove preparation";
+    const label=esc(`${verb} · ${p.name} · ${slot}`);
+    return `<button type="button" class="cg-spell-slot${p.spent?" is-spent":""}" data-key="${esc(p.id)}" data-slot-level="${row.level}" data-pos="${i}" draggable="${!p.spent&&!choosingCast}"${target?" data-cast-target":""}${inactive?' aria-disabled="true"':""} aria-label="${label}" title="${label}">${spellTile(p)}</button>`;
    }).join("");
    const extra=row.slots>limit?`+ ${row.slots-limit} open slots`:records.length>row.slots?"Above capacity · Review preparations":"";
    return group(String(row.level),"Level "+row.level,`${records.length} / ${row.slots} memorized`,`<div class="cg-slots">${icons}</div>`+(extra?`<small>${extra}</small>`:""));
@@ -52224,7 +52344,7 @@ lastCheck={id:sense,race:c.race,chance:Number(chance),die:Number(die),high,messa
    const daily=summary.kind==="daily",known=R.knownSpells(c,state),prepared=c.magic.prepared||[];
    const rows=summary.levels,casting=R.casterClass(c),levels=new Set([...known,...rows].map(k=>k.level));
    if(owner!==c.id){
-    owner=c.id;selected="";folded.clear();positions.clear();drag=null;
+    owner=c.id;selected="";choosingCast=false;folded.clear();positions.clear();drag=null;
     level=1;
     host.scrollTop=0;
    }
@@ -52241,16 +52361,18 @@ lastCheck={id:sense,race:c.race,chance:Number(chance),die:Number(die),high,messa
    const tabs=Array.from({length:10},(_,i)=>`<button type="button" class="cg-spell-key" data-level="${i}" aria-label="Spell level ${i}" aria-pressed="${i===level}"${levels.has(i)?"":` disabled data-disabled-reason313="No known spells or slots at level ${i}."`}>${i}</button>`).join("");
    const message=known.length?"No spells known at this level.":"No spells known.";
    const list=current.map(k=>knownRow(k,c,state,summary,full)).join("")||`<p>${message}</p>`;
+   if(daily||!summary.ready)choosingCast=false;
    const reading=`<div id="cg-known-text" aria-live="polite" aria-atomic="true">${knownText(c,current.find(k=>k.id===selected))}</div>`;
    const left=spellWindow("Spells Known","known",panel("books","Spellbooks")+panel("spells","Settings","manage")+(daily?restore:""),
     track+`<div class="cg-spell-levels" role="group" aria-label="Spell level">${tabs}</div>`+
     (summary.blocked&&known.length?`<p class="cg-spell-note">${esc(summary.blocked)}</p>`:"")+
     `<div id="cg-spell-known" class="cg-spell-list">${list}</div>`+(daily?reading:""));
    if(daily)return left;
-   const totals=`<div class="cg-power-status"><span>${summary.slots??"—"} slots</span><span>${prepared.length} memorized</span><span>${summary.ready} ready</span></div>`;
-   const groups=rows.map(r=>slots(r,prepared)).join("")||"<p>No spell slots available.</p>";
-   const note=prepared.length?"Select a slot for actions. Drag a ready spell back to Spells Known to remove it.":"Drag a known spell here to memorize it, or use the arrow beside its name.";
-   return left+spellWindow("Spells Memorized","memorized",rows.length?restore:"",totals+groups+(rows.length?`<p class="cg-spell-note">${note}</p>`:"")+reading);
+   const totals=`<div class="cg-power-status"><span>${summary.slots??"—"} slot${summary.slots===1?"":"s"}</span><span>${prepared.length} memorized</span><span>${summary.ready} ready</span></div>`;
+   const readyIds=new Set(summary.readyIds);
+   const groups=rows.map(r=>slots(r,prepared,readyIds)).join("")||"<p>No spell slots available.</p>";
+   const cast=`<button type="button" class="cg-button" data-cast aria-pressed="${choosingCast}"${summary.ready?"":' disabled'}>${choosingCast?"Cancel cast":"Cast"}</button>`;
+   return left+spellWindow("Spells Memorized","memorized",rows.length?cast+restore:"",totals+groups+reading);
   }
   function refresh(c=model.character()){
    if(!c){owner="";host.innerHTML=get("empty").innerHTML;return;}
@@ -52263,7 +52385,7 @@ lastCheck={id:sense,race:c.race,chance:Number(chance),die:Number(die),high,messa
     host.querySelector(".cg-spell-list").scrollTop=scroll;
     host.scrollTop=top;
     if(focused){
-     for(const key of ["known","memorize","level","fold"]){
+     for(const key of ["known","memorize","level","fold","cast","recover",...(focused.slotLevel?["key"]:[])]){
       if(focused[key]===undefined)continue;
       const button=host.querySelector(`[data-${key}="${CSS.escape(focused[key])}"]`);
       const focus=button?.disabled?button.closest(".cg-spell-row")?.querySelector("[data-known]"):button;
@@ -52291,7 +52413,7 @@ lastCheck={id:sense,race:c.race,chance:Number(chance),die:Number(die),high,messa
    else R.prepareSpell(trial,state,id);
    trial.updated=new Date().toISOString();
    app.ui310.commit(trial,snapshot);
-   selected=id;
+   selected=id;choosingCast=false;
    if(!daily){
     const copy=trial.magic.prepared.at(-1);
     folded.delete(String(copy.level));
@@ -52300,12 +52422,54 @@ lastCheck={id:sense,race:c.race,chance:Number(chance),die:Number(die),high,messa
    app.render(false);
    refresh();
   }
+  function cancelCast(){
+   if(!choosingCast)return;
+   choosingCast=false;
+   refresh();
+  }
+  function toggleCast(){
+   const c=model.character();
+   if(!c||c.id!==owner)return;
+   if(!choosingCast){
+    LifeLevels.requireAction(c);
+    const summary=SheetTrackers26.spellSummary(c,app.state(),R);
+    if(!summary.ready||summary.kind==="daily")return;
+    for(const row of summary.levels)if(row.ready)folded.delete(String(row.level));
+   }
+   choosingCast=!choosingCast;
+   refresh();
+  }
+  host.addEventListener("contextmenu",event=>{
+   if(event.target.closest(".cg-spell-slot"))event.preventDefault();
+  });
+  host.addEventListener("keydown",event=>{
+   if(choosingCast&&event.key==="Escape"){
+    event.preventDefault();cancelCast();host.querySelector("[data-cast]")?.focus();
+   }
+  });
   host.addEventListener("click",event=>{
    const button=event.target.closest("button");
    if(!button)return;
    const data=button.dataset;
    try{
+    if(event.button!==0)return;
     announce("");
+    if(data.cast!==undefined)return toggleCast();
+    if(data.slotLevel){
+     const c=model.character();
+     if(c?.id!==owner||button.getAttribute("aria-disabled")==="true")return;
+     const copy=c.magic.prepared.find(p=>p.id===data.key);
+     if(!copy||copy.spent||choosingCast!==button.hasAttribute("data-cast-target"))return;
+     const cast=choosingCast;
+     choosingCast=false;
+     app.action(cast?"x22-spell-cast":"x22-spell-unprepare",copy.id);
+     refresh();
+     const next=host.querySelector(`#cg-spell-${data.slotLevel} [data-pos="${data.pos}"]`);
+     next?.focus({preventScroll:true});
+     return;
+    }
+    if(choosingCast&&data.empty!==undefined)return;
+    if(data.powerPanel||data.recover!==undefined)cancelCast();
     if(data.powerPanel)return app.panel(data.powerPanel,data.key);
     if(data.recover!==undefined)return app.action("x22-spell-rest");
     if(data.level!==undefined)return chooseLevel(Number(data.level));
@@ -52316,8 +52480,10 @@ lastCheck={id:sense,race:c.race,chance:Number(chance),die:Number(die),high,messa
      button.nextElementSibling.hidden=closed;
     }
     if(data.known){
-     const c=model.character(),spell=R.knownSpells(c,app.state()).find(k=>k.id===data.known);
-     if(!spell||owner!==c.id)return;
+     const c=model.character();
+     if(c?.id!==owner)return;
+     const spell=R.knownSpells(c,app.state()).find(k=>k.id===data.known);
+     if(!spell)return;
      selected=spell.id;
      const reading=host.querySelector("#cg-known-text");
      reading.innerHTML=knownText(c,spell);
@@ -52340,6 +52506,7 @@ lastCheck={id:sense,race:c.race,chance:Number(chance),die:Number(die),high,messa
    }catch(error){announce(error.message);}
   });
   host.addEventListener("dragstart",event=>{
+   if(choosingCast){event.preventDefault();return;}
    const source=event.target.closest('button[draggable="true"]');
    if(!source)return;
    drag={known:source.dataset.known,copy:source.dataset.key,level:Number(source.dataset.slotLevel||level),index:Number(source.dataset.pos)};
@@ -52385,13 +52552,24 @@ lastCheck={id:sense,race:c.race,chance:Number(chance),die:Number(die),high,messa
     }
    }catch(error){announce(error.message);}
   });
-  return {refresh};
+  window.addEventListener("cg-show-preparation",event=>{
+   if(root.hidden)setMode("glass");
+   selectSheetTab(get("tab-powers"));
+   const slot=host.querySelector(`[data-slot-level][data-key="${CSS.escape(event.detail)}"]`);
+   if(!slot)return;
+   const fold=host.querySelector(`[data-fold="${slot.dataset.slotLevel}"]`);
+   if(fold.getAttribute("aria-expanded")==="false")fold.click();
+   // Jumping to a slot from Settings must never cast or erase the spell.
+   requestAnimationFrame(()=>{slot.focus({preventScroll:true});slot.scrollIntoView({block:"nearest"});});
+  });
+  return {refresh,cancelCast};
  }
  const powersSheet=createPowersSheet();
 const skillsSheet=createSkillsSheet();
  const sheetTabs=root.querySelector('.cg-tabstrip [role="tablist"]');
  function selectSheetTab(tab){
   if(tab.getAttribute("aria-selected")==="true")return;
+  powersSheet.cancelCast();
   cancelFigureClick();
   combatProfile.reset();
   closeBodyMenu();
@@ -54964,8 +55142,8 @@ body[data-cg-mode="glass"] #modal-root .modal.creator-dialog97 .cg-age26 table.c
      (panel.matches("#modal-root .modal")&&document.querySelector("#cg-skills-tab:not([hidden])"))){
    anchor={centered:true};
   }
-  // Center the two managers without changing where their child dialogs open.
-  const centerHere=!!panel.querySelector("#cg-book-create11")||panel.dataset.sheetPanel13==="prepared"||panel.dataset.sheetPanel13==="spells"||
+  // Center the spell windows independently of their openers.
+  const centerHere=panel.hasAttribute("data-cg-recovery")||!!panel.querySelector("#cg-book-create11")||["books","spells"].includes(panel.dataset.sheetPanel13)||
    (panel.dataset.sheetPanel13==="elf-magic"&&panel.querySelector("#elf-spell"));
   if(!anchor&&!centerHere)return;
   if(anchor)anchors.set(panel,anchor);
@@ -55576,7 +55754,23 @@ html:root body #dialog:has(#item-page-scroll){width:min(780px,calc(100vw - 16px)
 #character-glass .cg-gear-label .cg-volume-range11{display:inline-block;white-space:nowrap!important}
 #modal-root .cg-book-add11{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-start;margin-bottom:12px}
 #modal-root .cg-book-add11 .btn{color:var(--cg-accent,#e6c88c);min-height:36px;padding-inline:12px}
-html:root body #dialog:has(#cg-book-level11){inline-size:min(445px,calc(100vw - 16px))!important}
+#dialog #dialog-content:has(#cg-book-level11){box-sizing:border-box;inline-size:min(485px,calc(var(--cg-popup-width,100vw) - 8px))!important}
+#dialog #cg-book-pick13 button,#dialog #cg-book-back13{border:1px solid var(--cg-bronze,var(--line));padding-inline:9px;min-height:36px}
+#dialog #cg-book-browse13{color:var(--cg-accent,var(--gold))}
+#dialog :is(#cg-book-create11,#cg-book-catalog13,#cg-book-clear13,#cg-book-source13)[hidden]{display:none!important}
+#dialog #cg-book-pick13{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:5px}
+#dialog #cg-book-source13{margin:8px 0;color:var(--cg-accent,var(--gold));text-align:left;overflow-wrap:anywhere;font-size:.92em}
+#dialog #cg-book-catalog13{display:grid;gap:8px;min-width:0;justify-items:start}
+#dialog #cg-book-catalog13 .cg-book-filters13{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;width:100%}
+#dialog #cg-book-catalog13 .form-field{display:grid;gap:3px;min-width:0}
+html:root body[data-cg-mode=glass] #dialog #cg-book-catalog13 :is(label,input,select,option,#cg-book-matches13 button){
+ min-width:0!important;max-width:100%!important;inline-size:100%!important;text-align:left!important;text-align-last:left!important
+}
+#dialog #cg-book-matches13{width:100%;overflow:auto;overscroll-behavior:contain;max-height:min(360px,45dvh);border-top:1px solid var(--line)}
+html:root body[data-cg-mode=glass] #dialog #cg-book-matches13 button{display:block!important;overflow-wrap:anywhere;white-space:normal!important;padding:9px 6px!important;border:0!important;border-bottom:1px solid var(--line)!important;color:var(--gold)}
+#dialog #cg-book-matches13 small{display:block;font-size:.88em;color:var(--muted);margin-top:4px;line-height:1.3}
+#dialog #cg-book-matches13 button:focus-visible{outline-offset:-2px!important}
+#dialog #cg-book-matches13 button:hover small{color:inherit}
 #dialog #cg-book-create11>.form-field{display:grid;gap:4px;margin-block:10px;text-align:left}
 #dialog #cg-book-create11>.form-field :is(label,input,select,option){text-align:left!important;text-align-last:left!important;max-width:100%!important;inline-size:100%!important;min-width:0!important}
 #dialog #cg-book-create11>.form-field :is(input,select){padding:7px!important}
