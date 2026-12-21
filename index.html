@@ -12349,6 +12349,11 @@ const CharacterGlassSpellCatalog = (() => {
       } else if (action === 'learn-book-spell' && !choose) {
         const error = reader.querySelector('#form-error');
         try {
+          if(SpellbookEquipment15.tracks(window.SepiaMerged.current())){
+            CharacterGlassStudy.acquire(record);
+            reader.close();
+            return;
+          }
           learn(record);
           error.textContent = '';
           button.replaceWith(document.createTextNode('Spell learned'));
@@ -12389,6 +12394,196 @@ const CharacterGlassSpellCatalog = (() => {
     return [profile(record), edition, record.book + ' p. ' + record.page].join(' · ');
   }
   return {open, openForRules, entry:id=>byId.get(id), references, profile, choices, source, eligibleSpell, learn};
+})();
+
+// Acquired books use the campaign's Greyhawk chance, UA study time and 2e retry.
+// The physical item and the character's progress have separate lifetimes.
+const CharacterGlassStudy=(()=>{
+ const catalog=CharacterGlassSpellCatalog;
+ const app=()=>window.SepiaMerged;
+ const isBook=i=>i?.catalogId!=='sepia-derived-spellbook'&&!i?.characterGlassScroll&&
+  (i?.category==='spellbook'||i?.catalogId==='entrusted-spellbook'||/^spellbook-[1-9]$/.test(i?.catalogId));
+ const fields=i=>typeof i.bookSpellId==='string'&&i.bookSpellId.length<=180?{bookSpellId:i.bookSpellId}:{};
+ const level=i=>Number(/^spellbook-([1-9])$/.exec(i.catalogId)?.[1]||
+   (i.catalogId==='cg-spellbook-volumes'?i.qty:i.bookLink32?i.weight/40:0));
+ const name=i=>i.name.replace(/^Spell\s*book\s*[-—:]\s*/i,'').replace(/\s*·\s*Vol I(?:–[IVX]+)?$/i,'').trim();
+ function identify(i){
+  if(i.bookSpellId)return catalog.entry(i.bookSpellId);
+  // Older sets retain their catalogue credit even when the title was edited.
+  const title=i.notes?.split(' · ')[0];
+  const exact=title&&catalog.references(title).find(r=>i.notes===r.name+' · '+catalog.source(r));
+  if(exact)return exact;
+  const matches=catalog.references(name(i)).filter(r=>r.edition==='OD&D'&&r.type==='Magic-User'&&(!level(i)||level(i)===r.level));
+  return matches.length===1?matches[0]:null;
+ }
+ function itemFor(c,record){
+  return c.inventory.find(i=>isBook(i)&&!unseen(i,c)&&identify(i)?.id===record.id);
+ }
+ const unseen=(i,c)=>!!CharacterGlassLore.knowledgeOf(i,c.sepiaMergedLedger?.settings)?.unidentified;
+ const learned=(c,id)=>c.magic.known.some(k=>app().rules.spellEntry(k.sourceId||k.name)?.id===id);
+ function status(c,record){
+  const R=app().rules, entry=record&&R.spellEntry(record.name), n=record?.level;
+  const info={entry,level:n};
+  const stop=reason=>({...info,reason});
+  if(R.casterClass(c)!=='Magic-User')return stop('Only a Magic-User can study this book.');
+  if(!record)return stop('Choose the spell in this book to see its study time and chance of success.');
+  if(record.edition!=='OD&D'||record.type!=='Magic-User'||!entry||R.spellLevel(c,entry)!==n)
+   return stop('This edition or tradition is outside the campaign’s Magic-User list. You can keep the book for reference.');
+  if(learned(c,entry.id))return {...stop('This spell is already in Spells Known.'),known:true};
+  info.int=R.LifeLevels.score(c,'int');
+  try{info.chance=R.learnChance(c);}catch(e){return stop(e.message);}
+  const past=c.magic.study?.find(x=>x?.id===entry.id);
+  if(past?.roll&&past.atLevel>=c.level)
+   return stop('You rolled '+past.roll+' against '+past.chance+'%. Try again at level '+(past.atLevel+1)+' with access to the book.');
+  if(!R.canKnow(c,app().state(),entry)){
+   const first=!c.mechanics.slotOverride&&c.race!=='pixie'&&R.MAGIC_SLOTS.mage.findIndex(row=>row[n-1]>0)+1;
+   return stop(first&&first>c.level?'Keep this book. You can study it at Magic-User level '+first+', when you gain a level '+n+' spell slot.':'You need access to level '+n+' spells to study this book.');
+  }
+  if(!catalog.eligibleSpell(record))return stop('The character cannot learn this spell under the current class or advancement rules.');
+  const max=info.int<=4?3:info.int<=7?4:info.int<=9?5:info.int<=12?6:info.int<=14?8:info.int<=16?10:Infinity;
+  if(c.magic.known.filter(k=>k.level===n).length>=max)return stop('You already know the maximum of '+max+' spells at this spell level.');
+  if(n>5&&info.int<2*n)return stop('This spell requires Intelligence '+(2*n)+' or higher.');
+  if(!past?.roll&&Number.isInteger(past?.hours)&&past.hours>=2*n&&past.hours<=8*n)info.hours=past.hours;
+  return info;
+ }
+ // Compare saved possessions only. Existing vaults, imports of new characters,
+ // auto-generated starting volumes and moving a set do not start a study.
+ const owned=new Map(),pending=[];
+ function observe(characters,active){
+  for(const c of characters){
+   const prev=owned.get(c.id),next=new Set();
+   for(const i of c.inventory||[])if(isBook(i)){
+    next.add(i.id);
+    if(prev&&!prev.has(i.id)&&!pending.some(p=>p.owner===c.id&&p.id===i.id))pending.push({owner:c.id,id:i.id});
+   }
+   owned.set(c.id,next);
+  }
+  const ids=new Set(characters.map(c=>c.id));
+  for(const key of owned.keys())if(!ids.has(key))owned.delete(key);
+  for(let j=pending.length-1;j>=0;j--)if(!owned.get(pending[j].owner)?.has(pending[j].id))pending.splice(j,1);
+  if(pending.some(p=>p.owner===active))queueMicrotask(nextPrompt);
+ }
+ function nextPrompt(){
+  const c=app()?.current();
+  if(!c||document.getElementById('cg-study-book'))return;
+  for(let ix;(ix=pending.findIndex(p=>p.owner===c.id))>=0;){
+   const {id}=pending.splice(ix,1)[0],i=c.inventory.find(i=>i.id===id);
+   if(!isBook(i)||unseen(i,c)||app().rules.casterClass(c)!=='Magic-User'||status(c,identify(i)).known)continue;
+   open(id);
+   break;
+  }
+ }
+ function inspect(row){
+  if(!isBook(row))return '';
+  const c=app().current();
+  const id=window.InventoryMerged.getModel().state.settings.sepiaBridge?.maps?.items?.[row.id]?.original?.id||row.id;
+  const item=c.inventory.find(i=>i.id===id);
+  return item&&!unseen(item,c)&&app().rules.casterClass(c)==='Magic-User'?id:'';
+ }
+ function acquire(record){
+  const owner=app().current().id,existing=itemFor(app().current(),record);
+  if(existing)queueMicrotask(()=>{if(app().current().id===owner)open(existing.id);});
+  else window.InventoryMerged.addCatalogueCopy(record);
+ }
+ function open(id){
+  const a=app(),R=a.rules,owner=a.current().id;
+  if(document.getElementById('cg-study-book'))return;
+  const dialog=document.createElement('dialog');
+  dialog.id='cg-study-book';
+  dialog.dataset.noFit315='';
+  dialog.setAttribute('aria-labelledby','cg-study-title');
+  const esc=s=>String(s??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+  const get=s=>dialog.querySelector(s);
+  const current=()=>{
+   const c=a.current(),item=c.inventory.find(i=>i.id===id);
+   R.assert(c.id===owner&&isBook(item)&&!unseen(item,c),'Open this book again from the character’s inventory.');
+   return item;
+  };
+  function save(change){
+   current();
+   const c=R.copy(a.current());
+   delete c.updated;
+   const expected=JSON.stringify(c);
+   change(c,c.inventory.find(i=>i.id===id));
+   a.ui310.commit(c,expected);
+   a.render();
+  }
+  function choose(){
+   const book=current(),n=level(book);
+   const inv=window.InventoryMerged;
+   dialog.close();
+   const view={edition:'OD&D',type:'Magic-User',book:'',level:n?String(n):'',letter:'',query:''};
+   catalog.open({standalone:true,view,action:'Choose spell',backLabel:'Back to study',
+    accepts:r=>r.edition==='OD&D'&&r.type==='Magic-User'&&(!n||n===r.level),
+    select(record){
+     inv.closeModal();
+     if(!record)return open(id);
+     try{
+      save((c,i)=>{
+       i.bookSpellId=record.id;
+       if(i.name==='Spellbook · level '+n)i.name='Spellbook — '+record.name;
+      });
+      open(id);
+     }catch(e){inv.toast(e.message);}
+    }
+   });
+  }
+  function draw(outcome){
+   const book=current(),record=identify(book),s=status(a.current(),record);
+   const n=s.level,active=!outcome&&!s.reason;
+   const title=outcome?(outcome.success?'Spell learned':'Study failed'):s.reason?'Spell study':s.hours?'Finish studying?':'Learn this spell?';
+   const required=s.hours?s.hours+' hours':(2*n)+'–'+(8*n)+' hours';
+   const message=outcome?('You rolled '+outcome.roll+' against '+outcome.chance+'%. '+(outcome.success?
+    'Added to Spells Known. The book stays in Inventory.':'You keep the book. Try again at level '+(outcome.atLevel+1)+'.')):
+    s.reason||(s.hours?'Confirm you spent '+s.hours+' hours studying before you roll.':'After Read Magic, roll 2d4 hours per spell level. You can finish studying later.');
+   const chooseSpell=!record&&R.casterClass(a.current())==='Magic-User';
+   dialog.innerHTML='<header><h2 id="cg-study-title">'+title+'</h2><button type="button" aria-label="Close" data-dismiss>×</button></header>'+
+    '<div class="cg-study-cover">'+spellbookSeal72(1)+'<div><strong>'+esc(record?.name||book.name)+'</strong><small>'+
+    esc(record?catalog.profile(record)+' · '+record.edition:'Spellbook')+'</small></div></div>'+
+    (s.chance&&!outcome?'<dl><div><dt>Study time</dt><dd>'+required+'</dd></div><div><dt>INT '+s.int+' · d100</dt><dd>'+s.chance+'% chance</dd></div></dl>':'')+
+    '<p role="status">'+esc(message)+'</p>'+
+    (active&&!s.hours?'<label><input type="checkbox" id="cg-read-magic"> I deciphered this book with Read Magic</label>':'')+
+    (s.chance&&!outcome?'<details><summary>Learning rules</summary><p>Study time follows Unearthed Arcana, p. 80. Roll at or below the Greyhawk chance on p. 8. After a failure, gain a level before trying again, as in the 2e Player’s Handbook, pp. 22–23.</p></details>':'')+
+    '<p role="alert"></p><footer><button type="button" data-dismiss autofocus>'+(outcome||s.known?'Done':active||chooseSpell?'Later':'Keep book')+'</button>'+
+    (active?'<button type="button" data-study '+(s.hours?'':'disabled')+'>'+(s.hours?'Finish study & roll':'Begin study')+'</button>':
+    chooseSpell?'<button type="button" data-choose>Choose spell</button>':'')+'</footer>';
+   for(const b of dialog.querySelectorAll('[data-dismiss]'))b.onclick=()=>dialog.close();
+   if(chooseSpell)get('[data-choose]').onclick=choose;
+   const check=get('input');
+   if(check)check.onchange=()=>{get('[data-study]').disabled=!check.checked;};
+   if(!active)return;
+   let result;
+   get('[data-study]').onclick=()=>{
+    try{
+     const live=identify(current()),now=status(a.current(),live);
+     R.assert(live?.id===record.id&&!now.reason&&now.chance===s.chance&&now.hours===s.hours,'The book or character changed. Reopen the book.');
+     R.assert(s.hours||check.checked,'Decipher the book with Read Magic first.');
+     // Retain the pending dice if the save fails.
+     result??={id:s.entry.id,atLevel:a.current().level,chance:s.chance,
+      hours:s.hours||R.dice(n*2,4).reduce((sum,d)=>sum+d,0),roll:s.hours?R.die(100):null};
+     result.success=!!result.roll&&result.roll<=result.chance;
+     save((c,i)=>{
+      i.bookSpellId=record.id;
+      c.magic.study=(c.magic.study||[]).filter(x=>x?.id!==result.id);
+      if(result.success){
+       const spell=R.learnSpell(c,a.state(),result.id,'Studied '+i.name);
+       spell.publishedSpellId=record.id;
+       spell.studyBookId=i.id;
+      }else c.magic.study.push(result);
+      const details=result.roll?' · d100 '+result.roll+' vs '+result.chance+'% · '+(result.success?'learned':'failed'):' required';
+      R.log(c,'Study '+record.name+' · '+result.hours+' hours'+details+'.');
+     });
+     draw(result.roll?result:null);
+     get('footer [data-dismiss]').focus();
+    }catch(e){get('[role="alert"]').textContent=e.message;}
+   };
+  }
+  draw();
+  dialog.addEventListener('close',()=>{dialog.remove();nextPrompt();},{once:true});
+  document.body.append(dialog);
+  dialog.showModal();
+ }
+ return {fields,itemFor,observe,open,inspect,acquire};
 })();
 
 // An inscription consumes its space permanently, even after use.
@@ -14481,7 +14676,7 @@ function fromSepia(character,Core,options={}){
  for(const l of originalLocations.filter(l=>l.containerItem51)){assert(itemMap.has(l.containerItem51),'Container location refers to a missing item.');locationMap.set(l.id,itemMap.get(l.containerItem51));}
  const locate=(id,fallback)=>{if(id){assert(locationMap.has(id),'Missing storage location: '+id);return locationMap.get(id);}return locationMap.get(fallback)||'stored';};
  raw.locations=Object.entries(maps.locations).map(([id,l])=>({id,name:l.name||'Storage',carried:l.carrier==='character',capacityCn:nullable(l.capacity)}));
- raw.items=(c.inventory||[]).map(i=>{const id=itemMap.get(i.id),container=originalLocations.find(l=>l.containerItem51===i.id),slots=Object.entries(c.equipped||{}).filter(([,v])=>v===i.id).map(([k])=>k);maps.items[id]={original:copy(i),container:container?copy(container):null,slots};return SepiaIntelligentItems.apply({id,catalogId:i.catalogId||'',name:i.name,category:i.category||'custom',weaponType:i.weaponType||'',ac:nullable(i.ac??(i.category==='armor'?i.type:null)),qty:Number(i.qty??1),weightCn:nullable(i.weight),priceGp:nullable(i.cost),location:locate(i.placeId,i.category==='transport'?'transport':i.carried===false?'stored':'body'),container:!!container,capacityCn:nullable(container?.capacity),equipped:i.category==='shield'&&i.equipped===false?false:slots.length>0||!!i.equipped,equippedAs:i.equippedAs||slots.join(', '),notes:i.notes||'',...CharacterGlassLore.applyItem({},i.characterGlassKnowledge),characterGlassArmorCoverage:i.characterGlassArmorCoverage,characterGlassArtwork:i.characterGlassArtwork,characterGlassPlacements:i.characterGlassPlacements,characterGlassTransportMember:i.characterGlassTransportMember,characterGlassPackedDimensions:i.characterGlassPackedDimensions,...CharacterGlassScrolls.fields(i),...CharacterGlassPacking.fields(i),...CharacterGlassWater.fields(i)},i.intelligentItem);});
+ raw.items=(c.inventory||[]).map(i=>{const id=itemMap.get(i.id),container=originalLocations.find(l=>l.containerItem51===i.id),slots=Object.entries(c.equipped||{}).filter(([,v])=>v===i.id).map(([k])=>k);maps.items[id]={original:copy(i),container:container?copy(container):null,slots};return SepiaIntelligentItems.apply({id,catalogId:i.catalogId||'',name:i.name,category:i.category||'custom',weaponType:i.weaponType||'',ac:nullable(i.ac??(i.category==='armor'?i.type:null)),qty:Number(i.qty??1),weightCn:nullable(i.weight),priceGp:nullable(i.cost),location:locate(i.placeId,i.category==='transport'?'transport':i.carried===false?'stored':'body'),container:!!container,capacityCn:nullable(container?.capacity),equipped:i.category==='shield'&&i.equipped===false?false:slots.length>0||!!i.equipped,equippedAs:i.equippedAs||slots.join(', '),notes:i.notes||'',...CharacterGlassLore.applyItem({},i.characterGlassKnowledge),characterGlassArmorCoverage:i.characterGlassArmorCoverage,characterGlassArtwork:i.characterGlassArtwork,characterGlassPlacements:i.characterGlassPlacements,characterGlassTransportMember:i.characterGlassTransportMember,characterGlassPackedDimensions:i.characterGlassPackedDimensions,...CharacterGlassStudy.fields(i),...CharacterGlassScrolls.fields(i),...CharacterGlassPacking.fields(i),...CharacterGlassWater.fields(i)},i.intelligentItem);});
  for(const row of raw.items)if(row.container)row.name=CharacterGlassPacking.inventoryName(row);
  // Mount cargo roots stay intact, with a linked transport row for Inventory controls.
  for(const animal of g.animals||[]){
@@ -14539,7 +14734,7 @@ function toSepia(character,ledger,options={}){
  c.inventory=ledgerItems.map(i=>SepiaIntelligentItems.apply({...copy((same?maps.items[i.id]?.original:null)||(options.catalog||[]).find(x=>x.id===i.catalogId)||{}),id:itemId.get(i.id),catalogId:i.catalogId||'custom',name:i.name,category:i.category,weaponType:i.weaponType,ac:i.ac??null,qty:i.qty,weight:i.weightCn??null,sepiaWeightUnknown:i.weightCn==null,cost:i.priceGp??null,placeId:loc(i.location),carried:carried(i.location)&&i.category!=='transport',container51:i.category==='transport'?false:!!i.container,equipped:!!i.equipped,equippedAs:i.equippedAs||'',notes:i.notes||'',unitVersion15:1},i.intelligentItem)).map((item,index)=>{
    const ledgerItem=ledgerItems[index];
    CharacterGlassWater.native(item,ledgerItem);
-   Object.assign(item,CharacterGlassScrolls.fields(ledgerItem));
+   Object.assign(item,CharacterGlassStudy.fields(ledgerItem),CharacterGlassScrolls.fields(ledgerItem));
    if(same&&!ledgerItem.equipped&&['armor','shield'].includes(ledgerItem.category)&&
     CharacterGlassDefenseEquipment.ledgerWorn(ledger,ledgerItem,ledgerItem.category))delete item.equipped;
    CharacterGlassLore.applyItem(item,ledgerItem.characterGlassKnowledge);
@@ -15937,7 +16132,7 @@ const SpellbookEquipment15=(()=>{
  function list(c){
   if(!tracks(c))return [];
   const g=c.cargo||{},fallback=c.x?.bookCarry===false&&g.locations?.find(p=>p.id===g.bookPlace)?.carrier==='character'?'stored':g.bookPlace;
-  return (c.magic?.known||[]).filter(s=>Number(s.level)>0).map((s,n)=>{
+  return (c.magic?.known||[]).filter(s=>Number(s.level)>0&&!s.studyBookId).map((s,n)=>{
    const k=key(s,n),saved=g.bookLocations15?.[k],placeId=g.locations?.some(p=>p.id===saved)?saved:fallback;
    return {id:'books-'+k,bookKey:k,name:'Spellbook — '+s.name,spellName:s.name,level:Number(s.level),qty:1,weight:Number(s.level)*40,placeId,source:'books'};
   }).filter(b=>!c.workspace32?.bookAway?.[b.bookKey]&&!c.workspace32?.bookMissing?.[b.bookKey]);
@@ -19097,7 +19292,7 @@ function die(sides){assert(Number.isInteger(sides)&&sides>=2&&sides<=10000,'Inva
 function dice(count,sides){assert(Number.isInteger(count)&&count>=1&&count<=200,'Use 1–200 dice.');return Array.from({length:count},()=>die(sides));}
 function parseNumbers(s,max=50){if(Array.isArray(s))return s.slice(0,max).map(x=>n(x));if(!String(s||'').trim())return [];const a=String(s).split(/[\s,;]+/).filter(Boolean).map(Number);assert(a.length<=max&&a.every(Number.isFinite),'Enter comma-separated numbers.');return a;}
 function pack(){return lockedPack({version:2,classes:copy(D.classes),races:copy(D.races),feats:copy(D.feats),rules:copy(D.rules),styles:[],settings:{cacheDelay:2,coinWeight:1,sundriesWeight:80,lifeFloor:1}});}
-function freshBase(){return {textImport:null,version:2,rulesRevision:RULES_REVISION,rulesReview:[],legacyProfiles:[],id:uid(),name:'',player:'',race:'human',culture:'',class:'fighter',mode:'',level:1,xp:0,reserveXP:0,allegiance:'Law',morality:'Neutral',sex:'',deity:'',socialStatus:'',languages:'',vision:'',background:'',backgroundFeature:'',backgroundEffect:'',notes:'',location:'',gameDate:'',status:'draft',registered:false,lifeDeathCount:0,lifeRevivalCount:0,retirementAwarded:false,legacy:'',racialMax:null,deathRegion:'',deathUntil:'',deathNotes:'',abilities:{str:null,int:null,wis:null,con:null,dex:null,cha:null},abilityMethod:'3d6',hpMax:null,hpCurrent:null,hpPending:0,hpTracks:{},xpTracks:{},coins:{gp:0,sp:0,cp:0,ep:0,pp:0},inventory:[],equipped:{weapon:'',armor:'',shield:''},mechanics:{template:'',prime:'',attack:'',save:'',saveLevel:null,manualSaves:'',thac0:null,unarmoredAC:10,acOverride:null,xpTable:'',xpBonus:null,hpDice:null,hpSides:6,hpBonus:null,slotOverride:'',missileExtra:0,movementOverride:null},relaxed:false,expert:{feats:[],pool:[],curriculum:'',tier:1,notes:'',delivery:[]},summoner:{crestName:'',attuned:false,capacity:null,activeCapacity:null,powerMax:null,power:null,souls:0,creatures:[],form:'',notes:'',craftLog:[]},psi:{enabled:false,attackMax:null,attack:null,defenseMax:null,defense:null,disciplines:[],notes:''},magic:{known:[],prepared:[],notes:'',turningEnabled:true},skills:D.skills.map(name=>({id:uid(),name,target:null,notes:''})),training:[],style:'',styleNotes:'',caches:[],retainers:[],combat:{greyhawkArmorColumn20:'auto',greyhawkProne20:false,greyhawkMounted20:false,greyhawkUnarmedRow20:'auto',targetArmor18:'custom',targetShield18:false,targetACAdjustment18:0,attackAdjustment18:0,attackReason18:'',round:1,segment:1,phase:0,foot:'light',attack:null,speed:null,reach:null,targetAC:9,damageDice:1,damageBonus:0,range:'none',metalTarget:false,burst:false,notes:''},session:{id:'',startLevel:1,leveled:false},log:[],created:new Date().toISOString(),updated:new Date().toISOString()};}
+function freshBase(){return {textImport:null,version:2,rulesRevision:RULES_REVISION,rulesReview:[],legacyProfiles:[],id:uid(),name:'',player:'',race:'human',culture:'',class:'fighter',mode:'',level:1,xp:0,reserveXP:0,allegiance:'Law',morality:'Neutral',sex:'',deity:'',socialStatus:'',languages:'',vision:'',background:'',backgroundFeature:'',backgroundEffect:'',notes:'',location:'',gameDate:'',status:'draft',registered:false,lifeDeathCount:0,lifeRevivalCount:0,retirementAwarded:false,legacy:'',racialMax:null,deathRegion:'',deathUntil:'',deathNotes:'',abilities:{str:null,int:null,wis:null,con:null,dex:null,cha:null},abilityMethod:'3d6',hpMax:null,hpCurrent:null,hpPending:0,hpTracks:{},xpTracks:{},coins:{gp:0,sp:0,cp:0,ep:0,pp:0},inventory:[],equipped:{weapon:'',armor:'',shield:''},mechanics:{template:'',prime:'',attack:'',save:'',saveLevel:null,manualSaves:'',thac0:null,unarmoredAC:10,acOverride:null,xpTable:'',xpBonus:null,hpDice:null,hpSides:6,hpBonus:null,slotOverride:'',missileExtra:0,movementOverride:null},relaxed:false,expert:{feats:[],pool:[],curriculum:'',tier:1,notes:'',delivery:[]},summoner:{crestName:'',attuned:false,capacity:null,activeCapacity:null,powerMax:null,power:null,souls:0,creatures:[],form:'',notes:'',craftLog:[]},psi:{enabled:false,attackMax:null,attack:null,defenseMax:null,defense:null,disciplines:[],notes:''},magic:{known:[],prepared:[],study:[],notes:'',turningEnabled:true},skills:D.skills.map(name=>({id:uid(),name,target:null,notes:''})),training:[],style:'',styleNotes:'',caches:[],retainers:[],combat:{greyhawkArmorColumn20:'auto',greyhawkProne20:false,greyhawkMounted20:false,greyhawkUnarmedRow20:'auto',targetArmor18:'custom',targetShield18:false,targetACAdjustment18:0,attackAdjustment18:0,attackReason18:'',round:1,segment:1,phase:0,foot:'light',attack:null,speed:null,reach:null,targetAC:9,damageDice:1,damageBonus:0,range:'none',metalTarget:false,burst:false,notes:''},session:{id:'',startLevel:1,leveled:false},log:[],created:new Date().toISOString(),updated:new Date().toISOString()};}
 function state(){const c=fresh();return {version:2,rulesRevision:RULES_REVISION,active:c.id,characters:[c],theme:'dark',layoutEdition:28,pack:pack(),players:[],migrationNotes:[]};}
 function profileBase(c,s){const original=s.pack.classes[c.race==='pixie'?'mage':c.class]||D.classes.fighter;let q=original;
  if(c.mechanics.template&&(c.race!=='pixie'||c.mechanics.template==='mage')&&s.pack.classes[c.mechanics.template])q={...q,...s.pack.classes[c.mechanics.template],name:original.name,attack:original.attack||s.pack.classes[c.mechanics.template].attack};
@@ -19558,7 +19753,7 @@ function knownSpells(c,s){if(c.class==='cleric'&&c.level>=2)return D.spellLibrar
 function prepareSpell(c,s,id){assert(c.race!=='pixie','Pixie known spells are daily spell-like abilities, not prepared slots.');const k=knownSpells(c,s).find(x=>x.id===id);assert(k,'Known spell missing.');const e=spellEntry(k.sourceId||k.name);assert(e&&canKnow(c,s,e)&&spellLevel(c,e)===k.level,'Imported spell/profile does not match the permitted OD&D class level.');const caps=slots(c,s);assert(c.magic.prepared.filter(x=>x.level===k.level).length<n(caps[k.level-1]),'No remaining prepared slot at that level.');if(c.magic.prepared.some(x=>x.spent))assert(c.x.ritualReady,'Do not replace expended slots to evade recovery. Complete the required ritual first.');c.magic.prepared.push({id:uid(),sourceId:e.id,spellId:k.id,name:k.name,level:k.level,spent:false,...(k.publishedSpellId?{publishedSpellId:k.publishedSpellId}:{})});}
 function spellCastingAllowed(c,s){if(baseClass(c)==='mage'||c.race==='elf'||profile(c,s).magic==='mage'){const a=equipped(c,'armor'),sh=equipped(c,'shield');assert(!a||c.race==='elf'&&a.magical,'Armor prevents casting/memorization unless it is Elf magical armor.');assert(!sh||c.race==='elf'&&sh.magical,'Shield prevents this magic use.');}}
 function castSpell(c,s,id,pixie=false){LifeLevels.requireAction(c);spellCastingAllowed(c,s);const a=pixie?c.magic.known:c.magic.prepared,k=a.find(x=>x.id===id),e=spellEntry(k?.sourceId||k?.name);assert(k&&e&&!k.spent&&canKnow(c,s,e)&&spellLevel(c,e)===k.level,'Unavailable, expended or ineligible OD&D spell/profile.');assert(!pixie||c.race==='pixie','Not a Pixie.');k.spent=true;c.x.ritualReady=false;log(c,'Cast '+k.name+(pixie?' as a daily Pixie ability.':'; prepared slot expended.'));}
-function bookWeight(c){return casterClass(c)==='Magic-User'&&!['pixie','elf'].includes(c.race)?c.magic.known.reduce((a,k)=>a+n(k.level)*4,0):0;}
+function bookWeight(c){return casterClass(c)==='Magic-User'&&!['pixie','elf'].includes(c.race)?c.magic.known.reduce((a,k)=>k.studyBookId?a:a+n(k.level)*4,0):0;}
 function encumbrance(c,s){const l=CARGO.ledger(c,s,bookWeight(c));return {weight:l.character,sundries:l.rows.some(i=>i.shared&&i.holder==='character'),estimated:l.rows.some(i=>i.estimated&&i.holder==='character'),books:bookWeight(c)};}
 function extraWeaponLimit(c){if(SEP.isMonster(c))return Infinity;return fighting(c)&&['human','elf'].includes(c.race)?Infinity:Math.max(0,n(c.abilities.int)-10);}
 function addTraining(c,name){const w=weaponInfo(name);assert(w,'No weapon difficulty assigned.');assert(SEP.isMonster(c)||!['dwarf','hobbit'].includes(c.race)||weaponKey(name)!=='long bow','This race cannot learn Long Bow.');assert(!proficient(c,name),'Already proficient.');assert(!c.training.some(t=>weaponKey(t.name)===weaponKey(name)),'Training record already exists.');assert(c.training.length<extraWeaponLimit(c),'Additional-weapon capacity reached (Intelligence-based).');if(baseClass(c)==='mage')assert(weaponKey(name)==='dagger'||styleWeapons(c).some(x=>weaponKey(x)===weaponKey(name)),'Magic-Users use only dagger or Fighting Style weapons.');const t={id:uid(),name:w.name,difficulty:w.difficulty,xp:0,days:[]};c.training.push(t);return t;}
@@ -23560,7 +23755,13 @@ async function extraAction22(button){const inventoryBefore27=new Set(current().i
  case 'x22-start-spells':R.startingSpells(c,state);break;
  case 'x22-book-spells':CharacterGlassSpellCatalog.open();return;
  case 'x22-spell-source':spellSources(id);break;
- case 'x22-learn-spell':R.learnSpell(c,state,id);break;
+ case 'x22-learn-spell':{
+  if(!SpellbookEquipment15.tracks(c)){R.learnSpell(c,state,id);break;}
+  const entry=R.spellEntry(id);
+  const record=CharacterGlassSpellCatalog.references(entry.name).find(r=>r.edition==='OD&D'&&r.type==='Magic-User'&&r.level===R.spellLevel(c,entry));
+  R.assert(record,'Choose the source in the spell catalogue.');
+  CharacterGlassStudy.acquire(record);return;
+ }
  case 'x22-spell-prepare':if(c.race==='pixie')R.castSpell(c,state,id,true);else R.prepareSpell(c,state,id);break;
  case 'x22-spell-cast':R.castSpell(c,state,id);break;
  case 'x22-spell-unprepare':{const k=c.magic.prepared.find(k=>k.id===id);R.assert(k&&!k.spent,'Do not remove an expended slot to evade recovery.');c.magic.prepared=c.magic.prepared.filter(k=>k.id!==id);break;}
@@ -25435,7 +25636,8 @@ function selectedBook96(c,record,fmt){
  const volumes=spellbookVolumes('',Number.isInteger(record.level)&&record.level>0?record.level:1,{physical:true});
  const n=volumes.qty,amount=n+' volume'+(n===1?'':'s');
  const detail=physical?amount+' · '+fmt(n*volumes.weightCn):'No spellbook required';
- const action=learn?(physical?'Learn spell and add '+(n===1?'book':'books'):'Learn spell'):'Add '+(n===1?'book':'books')+' only';
+ const owned=learn&&physical&&CharacterGlassStudy.itemFor(c,record);
+ const action=owned?'Study owned book':learn?(physical?'Add '+(n===1?'book':'books')+' and study':'Learn spell'):'Add '+(n===1?'book':'books')+' only';
  const scroll=CharacterGlassScrolls.accepts(record)?'<button type="button" data-acquire96="scroll" aria-haspopup="dialog">Add as scroll</button>':'';
  const note=learn?'':'<p class="copy96">The item starts unassigned in Inventory. Spells Known stays unchanged.</p>';
  return '<section class="cg-shelf72" data-no-fit315 data-selected-book96="'+esc(record.id)+'">'+
@@ -25466,6 +25668,11 @@ function acquireSpell96(button){
    return;
   }
   let learned;
+  if(action==='learn'&&SpellbookEquipment15.tracks(current())){
+   CharacterGlassStudy.acquire(record);
+   close();
+   return;
+  }
   if(action==='learn')learned=CharacterGlassSpellCatalog.learn(record);
   else window.InventoryMerged.addCatalogueCopy(record);
   close();
@@ -33241,7 +33448,7 @@ sheetPanelBody13=function(kind,id=''){
 };
 const mergeOriginalPersist=persist;
 let mergeSyncing=false;
-persist=function(){const result=mergeOriginalPersist();if(!mergeSyncing)window.dispatchEvent(new CustomEvent('sepia-character-saved'));return result;};
+persist=function(){const result=mergeOriginalPersist();if(result)CharacterGlassStudy.observe(state.characters,state.active);if(!mergeSyncing)window.dispatchEvent(new CustomEvent('sepia-character-saved'));return result;};
 function mergeRender(update=true){
  const usability=window.SepiaUsability313, pagePosition=usability?.capture({page:true});
  const panel=$('#sheet-panel-body13');
@@ -34112,6 +34319,7 @@ persist();render();
       ...CharacterGlassItemPlacements.fields(raw.characterGlassPlacements),
       ...CharacterGlassPacking.fields(raw),
       ...CharacterGlassWater.fields(raw),
+      ...CharacterGlassStudy.fields(raw),
       ...CharacterGlassScrolls.fields(raw),
       ...CharacterGlassArtwork.apply({},raw.characterGlassArtwork)
     }, raw.intelligentItem);
@@ -38053,7 +38261,7 @@ document.addEventListener('toggle',e=>{if(e.target.id==='band-details'&&(model.s
 // from Powers always begin unassigned, even if a carried bag has free space.
 function physicalSpellbook(name,level,spell){
  const notes=spell?spell.name+' · '+CharacterGlassSpellCatalog.source(spell):'';
- return {...spellbookVolumes(name?'Spellbook — '+name:'Spellbook',level,{physical:true}),category:'spellbook',catalogId:'cg-spellbook-volumes',notes};
+ return {...spellbookVolumes(name?'Spellbook — '+name:'Spellbook',level,{physical:true}),category:'spellbook',catalogId:'cg-spellbook-volumes',notes,...(spell?{bookSpellId:spell.id}:{})};
 }
 function addToLibrary(row){
  commit('Add '+row.name,()=>model.addItem({...row,priceGp:null,location:ensurePlacementLocation(),container:false,equipped:false,equippedAs:''}));
@@ -50196,6 +50404,7 @@ function createGlassItemInspection(root,app,model){
 
  function markup(row,{compact=false}={}){
   const known=identified(row),notes=notesFor(row);
+  const bookId=known&&CharacterGlassStudy.inspect(row);
   const loreStatus=loreMarkup(row,known);
   const published=known?CharacterGlassBookMagic.references(row):[];
   const {summary,info}=facts(row,known);
@@ -50207,6 +50416,7 @@ function createGlassItemInspection(root,app,model){
    '<dl class="cg-item-facts cg-item-summary-facts"><div><dt>Identification</dt><dd>'+ (known?'Identified':'Not identified')+
     (row.characterGlassKnowledge?.method?'<small>'+escapeGlass(CharacterGlassLore.methods[row.characterGlassKnowledge.method])+'</small>':'')+'</dd></div>'+
    factRows(compact?[...summary,...info]:summary)+'</dl>'+
+   (bookId?callbackButton('study-book','Study spell',{id:bookId}):'')+
    (CharacterGlassWater.skin(row)?waterInspection(row,model):'')+
    (sources?.size?'<div class="cg-container-fact-sources">'+[...sources].join('')+'</div>':'')+savedNotes+
    (!compact&&info.length?'<dl class="cg-item-facts">'+factRows(info)+'</dl>':'')+
@@ -53716,6 +53926,7 @@ const skillsSheet=createSkillsSheet();
   attribute:id=>{resetSelection();render();attributeEffects.open(id);},
   unit:id=>{window.SepiaUnits315?.set?.(id);render();},
   wear:()=>{if(itemBy(item)?.container){wear=!wear;render();}},
+  "study-book":id=>CharacterGlassStudy.open(id),
   "close-inspector":closeInspector,
   add:()=>{closeInspector();model.add();},
   purchase:()=>{closeInspector();model.purchase();},
@@ -55963,7 +56174,7 @@ body[data-cg-mode="glass"] #modal-root .modal.creator-dialog97 .cg-age26 table.c
   const bottom=top+(viewport?.height||document.documentElement.clientHeight)-inset*2;
   setPixels(panel,"--cg-popup-width",Math.max(1,(right-left)/zoom));
   setPixels(panel,"--cg-popup-height",Math.max(1,(bottom-top)/zoom));
-  if(fullScreen||anchor.centered||panel.matches("#dialog:has(#item-page-scroll)")){
+  if(fullScreen||anchor.centered||panel.matches("#cg-study-book,#dialog:has(#item-page-scroll)")){
    setPixels(panel,"--cg-popup-left",left/zoom);
    setPixels(panel,"--cg-popup-top",top/zoom);
    panel.setAttribute("data-cg-popup-position","center");
@@ -56887,6 +57098,47 @@ html:root body[data-cg-mode="glass"] #modal-root .modal:has(#modal-title):has(.c
  }
 }
 }
+</style>
+<style id="cg-study-style">
+@layer cg-popup-layout{
+html:root body[data-cg-mode] dialog#cg-study-book{
+ --cg-window-width:430px!important;inline-size:430px!important;max-inline-size:var(--cg-popup-width,calc(100dvw - 24px))!important;min-inline-size:0!important;
+ box-sizing:border-box;position:fixed;inset:0;margin:auto!important;max-height:calc(100dvh - 24px);padding:clamp(13px,3vw,20px)!important;overflow:auto;
+ color:#f7eddd!important;background:#17151d!important;border:1px solid #ae885a!important;box-shadow:0 16px 72px #000b;
+ font:16px/1.4 Georgia,serif!important;color-scheme:dark;text-align:center;
+ & header{position:static!important;border:0!important;background:none!important}
+ & h2{font:normal 25px/1.2 Georgia,serif!important}
+ & button{font:16px/1.25 Georgia,serif!important;min-height:36px!important;border:1px solid #816345!important;background:#19151d!important;color:#f4dbab!important}
+ & button:is([data-study],[data-choose]){border-color:#f2d799!important;background:linear-gradient(110deg,#f6d79a,#d7a659)!important;color:#211509!important;font-weight:bold!important}
+ & button:disabled{opacity:.65!important;cursor:default}
+ & :is(label,p,summary){font-size:15px!important;line-height:1.4!important}
+ & label{justify-content:center}
+ & p{overflow-wrap:anywhere}
+}
+}
+#cg-study-book::backdrop{background:#000b;backdrop-filter:blur(2px)}
+#cg-study-book :is(header,footer,dl,label,.cg-study-cover){display:flex;align-items:center;gap:10px}
+#cg-study-book header{justify-content:space-between;margin:0 0 15px;padding:0;background:none;border:0;position:static}
+#cg-study-book h2{font:normal 26px/1.2 Georgia,serif;color:#efd194;margin:0}
+#cg-study-book button{padding:6px 12px;cursor:pointer}
+#cg-study-book button:not(:disabled):hover{border-color:#ffe5ae;filter:brightness(1.15)}
+#cg-study-book :focus-visible{outline:2px solid #ffdc98;outline-offset:3px}
+#cg-study-book .cg-study-cover{justify-content:center;text-align:center;background:linear-gradient(120deg,#452030,#24151f);padding:16px;border:1px solid #906b49;box-shadow:inset 0 0 0 4px #301a23,inset 0 0 0 5px #a6814d77;color:#ffdb94;overflow-wrap:anywhere}
+#cg-study-book svg{flex:0 0 46px;width:46px;height:46px}
+#cg-study-book strong{font-size:20px;font-weight:normal}
+#cg-study-book :is(dt,small){display:block;color:#d7c9b7;font-size:14px}
+#cg-study-book dl{border-bottom:1px solid #81634577;padding-bottom:12px}
+#cg-study-book dl div{flex:1;text-align:center}
+#cg-study-book dl div+div{border-left:1px solid #81634577}
+#cg-study-book dd{margin:0;color:#f5ddac;font-size:18px}
+#cg-study-book p{margin:14px 0}
+#cg-study-book label{font-size:15px;color:inherit;cursor:pointer}
+#cg-study-book input{width:18px;height:18px;flex:none;accent-color:#e9c47d}
+#cg-study-book details{font-size:14px;color:#d8c5a9;margin:14px 0 0}
+#cg-study-book summary{cursor:pointer}
+#cg-study-book [role="alert"]{color:#ffbbb0}
+#cg-study-book [role="alert"]:empty{display:none}
+#cg-study-book footer{justify-content:flex-end;margin-top:16px;flex-wrap:wrap;border-top:1px solid #81634577;padding:14px 0 0}
 </style>
 </body>
 </html>

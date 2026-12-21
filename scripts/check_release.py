@@ -170,6 +170,60 @@ window.addEventListener('load',async()=>{
      document.getElementById('cg-book-spell-results')||JSON.stringify(app.current().magic?.known)!==before)
     throw Error('Scroll did not receive the selected spell');
   inv.closeModal();
+  // This disposable browser profile has its own empty vault.
+  const mage=app.ensureCharacter();
+  Object.assign(mage,{class:'mage',race:'human',level:4});
+  mage.abilities.int=14;
+  mage.mechanics.slotOverride='';
+  mage.magic.known=[];
+  mage.magic.study=[];
+  app.persist();
+  app.render();
+  const source=name=>CharacterGlassSpellCatalog.references(name).find(s=>s.edition==='OD&D'&&s.type==='Magic-User');
+  const prompt=()=>document.getElementById('cg-study-book');
+  const closeStudy=()=>new Promise(resolve=>{
+   const d=prompt();
+   d.addEventListener('close',resolve,{once:true});
+   d.close();
+  });
+  inv.addCatalogueCopy(source('Animate Dead'));
+  await Promise.resolve();
+  if(!prompt()?.open||!prompt().textContent.includes('level 9')||!prompt().textContent.includes('10–40 hours')||
+     prompt().querySelector('[data-study]'))throw Error('Fifth-level study gate');
+  await closeStudy();
+  const invisible=source('Invisibility');
+  inv.addCatalogueCopy(invisible);
+  await Promise.resolve();
+  const study=()=>prompt().querySelector('[data-study]');
+  const roll=app.rules.die;
+  const attempt=number=>{
+   if(!study().disabled)throw Error('Missing Read Magic confirmation');
+   prompt().querySelector('input').click();
+   study().click();
+   const work=app.current().magic.study[0]?.hours;
+   if(!(work>=4&&work<=16))throw Error('Study time not retained');
+   try{
+    app.rules.die=sides=>sides===100?number:roll(sides);
+    study().click();
+   }finally{app.rules.die=roll}
+  };
+  attempt(66);
+  if(app.current().magic.known.length||app.current().magic.study[0].roll!==66)throw Error('Study failure');
+  await closeStudy();
+  const book=inv.getModel().state.items.find(i=>i.bookSpellId===invisible.id);
+  const nativeId=CharacterGlassStudy.inspect(book);
+  CharacterGlassStudy.open(nativeId);
+  if(study()||!prompt().textContent.includes('level 5'))throw Error('Same-level retry');
+  await closeStudy();
+  app.current().level=5;
+  app.persist();
+  app.render();
+  CharacterGlassStudy.open(nativeId);
+  attempt(65);
+  if(app.current().magic.known[0]?.publishedSpellId!==invisible.id||
+     inv.getModel().state.items.filter(i=>i.name.includes('Invisibility')).length!==1)
+    throw Error('Study duplicated the spellbook or failed to teach the spell');
+  await closeStudy();
   finish('GLASS_CHECK_OK');
  }catch(e){finish('GLASS_CHECK_FAILED '+e.message)}
 });
@@ -197,7 +251,7 @@ with ThreadingHTTPServer(('127.0.0.1', 0), handler) as server:
                 if result.returncode or b'<output id="glass-result">GLASS_CHECK_OK</output>' not in result.stdout:
                     print(result.stderr[-900:], result.stdout[:400])
                     raise RuntimeError(mode + ' browser check failed')
-                print(mode, 'sheet opened, all portraits loaded, 239 entries and 274 stat rows verified, volume counts, scroll limits, catalogue selection, +Spell preview and scroll draft passed')
+                print(mode, 'sheet opened, all portraits loaded, 239 entries and 274 stat rows verified, volume counts, scroll limits, catalogue selection, +Spell preview, scroll draft and spellbook study passed')
             finally:
                 page.unlink(missing_ok=True)
     server.shutdown()
