@@ -4,7 +4,7 @@ Character Glass is a standalone tabletop character app forked from [Sepia](https
 
 ## Test the development branch
 
-Open `index.html` directly, or run the preview from this checkout with Python 3.
+Run the preview from this checkout with Python 3. The preview expands the image packs into a temporary directory and serves both the hosted page and the offline download.
 
 ```sh
 python -B scripts/serve_local.py
@@ -31,6 +31,8 @@ Use the curved arrow to flip the mannequin. Pick the backpack, then use the back
 - `main` is the release branch. The Pages workflow publishes releases from this branch.
 - `upstream` points to the original Sepia project. Keep Character Glass changes on the fork.
 
-Keep `index.html` standalone. Hosted builds use Character Glass storage keys, so players can use both apps on the same GitHub Pages domain. Use Vault / Accounts to bring over a Sepia backup.
+The hosted [app](https://chase0351.github.io/Character-Glass/) loads illustrations, scans, icons and inventory sheets from `assets/` as needed. `scripts/build_artwork.py` verifies the size and SHA-256 of each image in `artwork/`, then builds that directory and the complete [offline app](https://chase0351.github.io/Character-Glass/Character-Glass.html). Use **Vault / Accounts → Download offline app** to save the latter as a single HTML file. The app download contains no player data. Export your Vault separately before moving between browsers or between the site and the offline copy.
+
+Hosted builds use Character Glass storage keys, so players can use both apps on the same GitHub Pages domain. Use Vault / Accounts to bring over a Sepia backup.
 
 The packing view shows the earliest sourced bulk code in the current lookup for each matched item. Items without a comparable published value appear under Unplaced. Same-sheet moves in the Storage Directory use the inventory engine. Separate character-sheet transfers use Sheet tools.

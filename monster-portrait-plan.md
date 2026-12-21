@@ -1,16 +1,38 @@
-# Character Glass monster portrait plan
+# Character Glass monster art plan
 
-The Bestiary has 239 unique entries across 274 stat rows. The existing Aerial Servant and the 22 portraits in batches 01 and 02 bring the total to 23. The remaining 216 entries are grouped into 18 batches of 12. Next comes batch 03, Undead and unseen beings.
+Every Bestiary entry gets one illustration beside its statistics, using the Aerial Servant as the layout reference. The 239 entries cover 274 stat rows. Aliases and variants share the entry’s illustration. Generated interpretations stay separate from the illustrated pages of the source books.
 
-Aliases and source rows share one portrait per entry. The first batch uses a red dragon and a crowned spirit for the two general entries. In the second batch, the Type VI demon represents both source rows for Demon Type VI / Balrogs. The Rakshasa appears in tiger form. The new portraits are AI illustrations and remain separate from published art.
+## Progress
 
-## Workflow for each batch
+| Work | Entries | Result |
+| --- | ---: | --- |
+| Existing reference and batches 01–02 | 23 | Retained the Aerial Servant and the first 22 illustrations |
+| First chunk of the layout update, batch 03 | 12 | Added undead and unseen beings and applied the display rules to every entry |
+| Batch 04 | 12 | Added constructs and animated matter |
+| Batch 05 | 12 | Added travelers and settlements |
+| Batch 06 | 12 | Added goblins’ kin and giants |
+| Batch 07 | 12 | Added folk of wood and water |
+| Batch 08 | 12 | Added steeds and winged beasts |
+| Batches 09–20 | 144 | Twelve groups of twelve, beginning with composite beasts |
 
-1. Check the primary text, additional sources, and any existing illustrations under Original art. Resolve ambiguous names and compare related entries. Avoid campaign events, player characters and identifying possessions.
-2. Paint one full subject per entry on a black 3∶4 field. Follow the Aerial Servant silhouette and the lighting in batch 01. Keep all identifying anatomy in frame. Use one scale cue where helpful. Omit labels, frames and signatures.
-3. Compare silhouettes at 160 px, inspect anatomy at full size and check for duplicated features. Save the native PNG and a 540 × 720 AVIF under the stable entry ID. Add descriptive alt text and identify representative variants.
-4. Attach the image to the Portrait tab in both Entry and View source. Keep published art, credits, citations and statistics unchanged. Test every variant, keyboard navigation, zoom and phone/desktop layouts. Export the masters and manifest together.
-5. Check the standalone byte count before integrating the next batch. GitHub’s 100 MiB single-file limit leaves little room. Plan a lossless build step that assembles the standalone file from smaller versioned assets as the collection grows. Keep a complete standalone index.html for offline use.
+The updated app has 95 illustrated entries. Separately, 38 entries have published art. The two groups can overlap.
+
+## Layout and source rules
+
+- Place the illustration to the right of the statistics on both desktop and phone. Use one shared layout for all entries, including Aerial Servants. A click, tap or keyboard activation enlarges the image in place and a second activation restores it.
+- Keep the Portrait tab out of both the Bestiary entry and the source viewer. Show Entry and Original art, or Sources and Original art, only when an illustrated source has a verified illustration. Preserve the artist, book and page for each plate.
+- If no original exists, show the entry or sources directly. While an illustration is pending, give its statistics the full space without a placeholder. Never present a generated image as a published original.
+
+## Workflow for each remaining chunk
+
+1. Check each entry’s source text, aliases, variants and published illustrations. Pick one representative form when an entry covers several. Keep campaign events, characters and identifying possessions out of the art.
+2. Create one complete subject on black in a 3∶4 frame with a warm key light and cool edges. Compare the twelve silhouettes together at thumbnail size. Inspect anatomy, scale, contrast and edges at full resolution.
+3. Save the master PNG and a 540 × 720 AVIF under the entry ID. Record the caption, alt text, references and checksum. Add the AVIF to a new monster art pack. Use its asset path in the shared illustration map. Leave the original plates and source passages unchanged.
+4. Store the new batch under `artwork/` as a JSON map from asset paths to `bytes`, `sha256` and `data`. Match the `monsters-01.json` format. Use the first 16 hex digits of the image checksum in the asset filename. Run `python -B scripts/build_artwork.py _site` and check both `_site/index.html` with its assets and `_site/Character-Glass.html` offline.
+5. Test all 274 stat rows on desktop and phone. Match the Aerial Servant layout, check the image enlargement and keyboard behavior, and verify that the Original art tab appears exactly where published illustrations exist.
+6. Update the checklist, gallery and downloadable master archive. Confirm the 239 entry IDs are unique, every completed ID has an image, and every remaining ID has a batch.
+
+The first batch uses a red dragon and a crowned spirit for general entries. In batch 02 a single Type VI demon covers both source rows for Demon Type VI / Balrogs, and the Rakshasa appears in tiger form. In batch 03 a drowned mariner represents a Spectre, while dust and leaves reveal the shape of an Invisible Stalker. In batch 04 a basalt guardian represents Golems and a water elemental represents Elementals. Batch 05 uses a traveler with a pack for Men, a mounted steppe archer for Nomads and a woodland archer for Elves. Batch 06 depicts the early gnome and troll version of the Gnoll and uses a hill giant for Giants. Batch 07 uses a werewolf for Lycanthropes. The Su-Monster hangs from a branch by its hind feet, and a single Nixie represents both records. Batch 08 shows a dapple-gray saddle horse for Medium Horses and a single winged bull for Shedu. These are visual interpretations.
 
 ## Batches
 
@@ -50,103 +72,103 @@ Start with Types I–VI in a single comparison sheet. Check limbs, wings, horns 
 
 Give each a different outline and density. Show invisibility through its effect on dust, fabric, or light. Avoid interchangeable hooded figures.
 
-- [ ] Ghouls (`ghouls`)
-- [ ] Liches (`liches`)
-- [ ] Mummies (`mummies`)
-- [ ] Shadows (`shadows`)
-- [ ] Skeletons (`skeletons`)
-- [ ] Spectres (`spectres`)
-- [ ] Vampires (`vampires`)
-- [ ] Wights (`wights`)
-- [ ] Wraiths (`wraiths`)
-- [ ] Zombies (`zombies`)
-- [ ] Will-o’-Wisps (`will-o-wisps`)
-- [ ] Invisible Stalkers (`invisible-stalkers`)
+- [x] Ghouls (`ghouls`)
+- [x] Liches (`liches`)
+- [x] Mummies (`mummies`)
+- [x] Shadows (`shadows`)
+- [x] Skeletons (`skeletons`)
+- [x] Spectres (`spectres`)
+- [x] Vampires (`vampires`)
+- [x] Wights (`wights`)
+- [x] Wraiths (`wraiths`)
+- [x] Zombies (`zombies`)
+- [x] Will-o’-Wisps (`will-o-wisps`)
+- [x] Invisible Stalkers (`invisible-stalkers`)
 
 ### Batch 04 · Constructs and animated matter
 
 Separate carved stone, fired clay, cast iron, flesh, bark, and wind through texture and reflected light. Check generic entries against specific forms.
 
-- [ ] Clay Golems (`clay-golems`)
-- [ ] Flesh Golems (`flesh-golems`)
-- [ ] Golems (`golems`)
-- [ ] Homunculi (`homunculi`)
-- [ ] Iron Golems (`iron-golems`)
-- [ ] Magic Statues (`magic-statues`)
-- [ ] Stone Golems (`stone-golems`)
-- [ ] Elementals (`elementals`)
-- [ ] Wind Walkers (`wind-walkers`)
-- [ ] Gargoyles (`gargoyles`)
-- [ ] Salamanders (`salamanders`)
-- [ ] Treants (`treants`)
+- [x] Clay Golems (`clay-golems`)
+- [x] Flesh Golems (`flesh-golems`)
+- [x] Golems (`golems`)
+- [x] Homunculi (`homunculi`)
+- [x] Iron Golems (`iron-golems`)
+- [x] Magic Statues (`magic-statues`)
+- [x] Stone Golems (`stone-golems`)
+- [x] Elementals (`elementals`)
+- [x] Wind Walkers (`wind-walkers`)
+- [x] Gargoyles (`gargoyles`)
+- [x] Salamanders (`salamanders`)
+- [x] Treants (`treants`)
 
 ### Batch 05 · Travelers and settlements
 
 Use clothing, tools, bearing, and occupation for identification. Keep all faces and equipment independent of the campaign.
 
-- [ ] Bandits (`bandits`)
-- [ ] Berserkers (`berserkers`)
-- [ ] Brigands (`brigands`)
-- [ ] Buccaneers (`buccaneers`)
-- [ ] Cavemen (`cavemen`)
-- [ ] Dervishes (`dervishes`)
-- [ ] Druids (`druids`)
-- [ ] Men (`men`)
-- [ ] Nomads (`nomads`)
-- [ ] Pirates (`pirates`)
-- [ ] Dwarves (`dwarves`)
-- [ ] Elves (`elves`)
+- [x] Bandits (`bandits`)
+- [x] Berserkers (`berserkers`)
+- [x] Brigands (`brigands`)
+- [x] Buccaneers (`buccaneers`)
+- [x] Cavemen (`cavemen`)
+- [x] Dervishes (`dervishes`)
+- [x] Druids (`druids`)
+- [x] Men (`men`)
+- [x] Nomads (`nomads`)
+- [x] Pirates (`pirates`)
+- [x] Dwarves (`dwarves`)
+- [x] Elves (`elves`)
 
 ### Batch 06 · Goblins’ kin and giants
 
 Compare proportions on a common scale. Use a few rocks or tree trunks for height without adding identifiable people or places.
 
-- [ ] Bugbears (`bugbears`)
-- [ ] Gnolls (`gnolls`)
-- [ ] Orcs (`orcs`)
-- [ ] Trolls (`trolls`)
-- [ ] Hobgoblins (`hobgoblins`)
-- [ ] Kobolds (`kobolds`)
-- [ ] Lizard Men (`lizard-men`)
-- [ ] Ogre Magi (`ogre-magi`)
-- [ ] Ogres (`ogres`)
-- [ ] Titans (`titans`)
-- [ ] Storm Giants (`storm-giants`)
-- [ ] Giants (`giants`)
+- [x] Bugbears (`bugbears`)
+- [x] Gnolls (`gnolls`)
+- [x] Orcs (`orcs`)
+- [x] Trolls (`trolls`)
+- [x] Hobgoblins (`hobgoblins`)
+- [x] Kobolds (`kobolds`)
+- [x] Lizard Men (`lizard-men`)
+- [x] Ogre Magi (`ogre-magi`)
+- [x] Ogres (`ogres`)
+- [x] Titans (`titans`)
+- [x] Storm Giants (`storm-giants`)
+- [x] Giants (`giants`)
 
 ### Batch 07 · Folk of wood and water
 
 Check limbs, human and animal proportions, and size. Make water and woodland cues legible with a single detail at the feet.
 
-- [ ] Aquatic Elves (`aquatic-elves`)
-- [ ] Centaurs (`centaurs`)
-- [ ] Dryads (`dryads`)
-- [ ] Harpies (`harpies`)
-- [ ] Leprechauns (`leprechauns`)
-- [ ] Lycanthropes (`lycanthropes`)
-- [ ] Wererats / Rat Men (`wererats-rat-men`)
-- [ ] Gnomes (`gnomes`)
-- [ ] Hobbits (`hobbits`)
-- [ ] Su-Monsters (`su-monsters`)
-- [ ] Pixies (`pixies`)
-- [ ] Nixies / Water Sprites (`nixies-water-sprites`)
+- [x] Aquatic Elves (`aquatic-elves`)
+- [x] Centaurs (`centaurs`)
+- [x] Dryads (`dryads`)
+- [x] Harpies (`harpies`)
+- [x] Leprechauns (`leprechauns`)
+- [x] Lycanthropes (`lycanthropes`)
+- [x] Wererats / Rat Men (`wererats-rat-men`)
+- [x] Gnomes (`gnomes`)
+- [x] Hobbits (`hobbits`)
+- [x] Su-Monsters (`su-monsters`)
+- [x] Pixies (`pixies`)
+- [x] Nixies / Water Sprites (`nixies-water-sprites`)
 
 ### Batch 08 · Steeds and winged beasts
 
 Compare body weight, neck, stance, and hooves on a shared ground line. Check wing attachments and keep the entire outline in frame.
 
-- [ ] Heavy Horses (`heavy-horses`)
-- [ ] Light Horses (`light-horses`)
-- [ ] Medium Horses (`medium-horses`)
-- [ ] Mules (`mules`)
-- [ ] Pegasi (`pegasi`)
-- [ ] Unicorns (`unicorns`)
-- [ ] Griffons (`griffons`)
-- [ ] Hippogriffs (`hippogriffs`)
-- [ ] Rocs (`rocs`)
-- [ ] Ki-Rin (`ki-rin`)
-- [ ] Lammasu (`lammasu`)
-- [ ] Shedu (`shedu`)
+- [x] Heavy Horses (`heavy-horses`)
+- [x] Light Horses (`light-horses`)
+- [x] Medium Horses (`medium-horses`)
+- [x] Mules (`mules`)
+- [x] Pegasi (`pegasi`)
+- [x] Unicorns (`unicorns`)
+- [x] Griffons (`griffons`)
+- [x] Hippogriffs (`hippogriffs`)
+- [x] Rocs (`rocs`)
+- [x] Ki-Rin (`ki-rin`)
+- [x] Lammasu (`lammasu`)
+- [x] Shedu (`shedu`)
 
 ### Batch 09 · Composite beasts
 
