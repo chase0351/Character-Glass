@@ -40,7 +40,7 @@ for release in (hosted, offline):
     assert "'abilities-skills':creatorAbilitiesBody109" in release and 'cg-setup-cell' not in release
 assert 'check("encounter","Avoid Surprise"' in hosted and 'cg-pixie-pick14' in hosted
 batch = set()
-for number in ('09', '10', '11', '12', '13', '14', '15'):
+for number in ('09', '10', '11', '12', '13', '14', '15', '16'):
     manifest = Path(__file__).resolve().parent.parent / f'artwork/monsters-{number}.json'
     group = json.loads(manifest.read_text(encoding='utf-8'))
     assert len(group) == 12
@@ -52,8 +52,8 @@ def get_portraits(html):
 
 portraits = get_portraits(hosted)
 new_ids = {k for k, v in portraits.items() if v['src'] in batch}
-assert len(new_ids) == len(batch) == 84
-assert len(portraits) >= 179 and portraits.keys() == get_portraits(offline).keys()
+assert len(new_ids) == len(batch) == 96
+assert len(portraits) >= 191 and portraits.keys() == get_portraits(offline).keys()
 for label, html in [('hosted', hosted), ('offline', offline)]:
     print(label, len(html.encode()), 'bytes,', len(portraits), 'portraits')
 print(len(paths), 'unique assets')
@@ -189,7 +189,8 @@ window.addEventListener('load',async()=>{
   inv.addCatalogueCopy(source('Animate Dead'));
   await Promise.resolve();
   if(!prompt()?.open||!prompt().textContent.includes('level 9')||!prompt().textContent.includes('10–40 hours')||
-     prompt().querySelector('[data-study]'))throw Error('Fifth-level study gate');
+     !prompt().querySelector('details')?.textContent.includes('50 minutes')||prompt().querySelector('[data-study]'))
+    throw Error('Fifth-level study gate or memorization time');
   await closeStudy();
   const invisible=source('Invisibility');
   inv.addCatalogueCopy(invisible);
@@ -224,6 +225,23 @@ window.addEventListener('load',async()=>{
      inv.getModel().state.items.filter(i=>i.name.includes('Invisibility')).length!==1)
     throw Error('Study duplicated the spellbook or failed to teach the spell');
   await closeStudy();
+  // Learning, preparing and recovering a spell are separate actions.
+  const pc=app.current(), snapshot=()=>JSON.stringify([app.current().magic.study,app.current().gameDate,app.current().sepia?.calendar]);
+  if(pc.magic.prepared.length)throw Error('Study auto-prepared the spell');
+  app.rules.prepareSpell(pc,app.state(),pc.magic.known[0].id);
+  app.rules.castSpell(pc,app.state(),pc.magic.prepared[0].id);
+  app.persist();
+  app.render();
+  const was=snapshot(), spent=()=>app.current().magic.prepared[0]?.spent;
+  app.action('x22-spell-rest');
+  const panel=()=>document.querySelector('[data-cg-recovery] .cg-rest66');
+  if(!panel()?.textContent.includes('slept comfortably for eight hours and studied by light for ten minutes per memorized spell level'))
+    throw Error('Memorization timing changed');
+  panel().querySelector('[data-cancel66]').click();
+  if(!spent())throw Error('Cancelled rest restored a spell');
+  app.action('x22-spell-rest');
+  panel().querySelector('[data-act="confirm"]').click();
+  if(spent()!==false||snapshot()!==was)throw Error('Rest modified study or date, or failed to restore');
   finish('GLASS_CHECK_OK');
  }catch(e){finish('GLASS_CHECK_FAILED '+e.message)}
 });
@@ -251,7 +269,7 @@ with ThreadingHTTPServer(('127.0.0.1', 0), handler) as server:
                 if result.returncode or b'<output id="glass-result">GLASS_CHECK_OK</output>' not in result.stdout:
                     print(result.stderr[-900:], result.stdout[:400])
                     raise RuntimeError(mode + ' browser check failed')
-                print(mode, 'sheet opened, all portraits loaded, 239 entries and 274 stat rows verified, volume counts, scroll limits, catalogue selection, +Spell preview, scroll draft and spellbook study passed')
+                print(mode, 'sheet opened, all portraits loaded, 239 entries and 274 stat rows verified, volume counts, scroll limits, catalogue selection, +Spell preview, scroll draft, spellbook study and memorization recovery passed')
             finally:
                 page.unlink(missing_ok=True)
     server.shutdown()
