@@ -86,7 +86,7 @@ def build(site):
     offline = ASSET.sub(lambda m: embedded[m[0]], source)
     (site / 'Character-Glass.html').write_text(offline, encoding='utf-8')
     # Keep the design previews outside the playable application and the offline file.
-    for name in ('spell-actions.html', 'spell-windows.html', 'spell-windows-2.html'):
+    for name in ('spell-actions.html', 'spell-windows.html', 'spell-windows-2.html', 'spell-scrolls.html'):
         preview = ROOT / 'gallery' / name
         if not set(ASSET.findall(preview.read_text(encoding='utf-8'))) <= embedded.keys():
             raise ValueError(f'Missing artwork for {name}')

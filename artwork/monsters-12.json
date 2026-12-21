@@ -1,0 +1,62 @@
+{
+ "assets/monsters-black-pudding-f9b5e56dad04c3cd.avif": {
+  "bytes": 2005331,
+  "sha256": "f9b5e56dad04c3cd8f539a9b1bb4c7d3d07b1a128d937f10d7856302f7b10625",
+  "master": "monsters-12/black-pudding.png"
+ },
+ "assets/monsters-gray-ooze-dd8b2704f835eaab.avif": {
+  "bytes": 2043687,
+  "sha256": "dd8b2704f835eaab88fa53012a5c44fe2f6fa42663ffd0ef1359a1a9619d08ae",
+  "master": "monsters-12/gray-ooze.png"
+ },
+ "assets/monsters-green-slime-167e6a157c004f82.avif": {
+  "bytes": 1383641,
+  "sha256": "167e6a157c004f82bb9ac0f4e6f8a6d1f7e1ae6ee3f94b84631fb004adccfd38",
+  "master": "monsters-12/green-slime.png"
+ },
+ "assets/monsters-ochre-jelly-530c7388d3c3a91e.avif": {
+  "bytes": 1831827,
+  "sha256": "530c7388d3c3a91e8022d73c3ef4755a9e8a5a57ff8606bb69c2389ba92fdc40",
+  "master": "monsters-12/ochre-jelly.png"
+ },
+ "assets/monsters-slithering-trackers-81cd53dee163ead3.avif": {
+  "bytes": 2479775,
+  "sha256": "81cd53dee163ead33e694beb1ca8006028eafe3275b053fecee601b86ecb4704",
+  "master": "monsters-12/slithering-trackers.png"
+ },
+ "assets/monsters-yellow-mold-8abcb77bde4f048f.avif": {
+  "bytes": 2048452,
+  "sha256": "8abcb77bde4f048f1ed26682a539245537d4744b51d671e0fc22c0c71030a2f5",
+  "master": "monsters-12/yellow-mold.png"
+ },
+ "assets/monsters-shriekers-3c00dd5154e46828.avif": {
+  "bytes": 2277313,
+  "sha256": "3c00dd5154e468282590e49849e4a214ca6b6f7e4b6ac3c47b13db39e7ec2170",
+  "master": "monsters-12/shriekers.png"
+ },
+ "assets/monsters-lurkers-above-83436eecc90499f2.avif": {
+  "bytes": 1506818,
+  "sha256": "83436eecc90499f20c81973e5bc2812044897fc62b5ab78501813dc13f573c56",
+  "master": "monsters-12/lurkers-above.png"
+ },
+ "assets/monsters-piercers-96c5de22de45c486.avif": {
+  "bytes": 981185,
+  "sha256": "96c5de22de45c486528544ae1c7fd35b70af300c4a9d41ed3e111660fb969f01",
+  "master": "monsters-12/piercers.png"
+ },
+ "assets/monsters-trappers-5746faba48529450.avif": {
+  "bytes": 1657949,
+  "sha256": "5746faba485294500a2129a1cc16863bfcc3d2f24b7ad9209d11dabe5d14414c",
+  "master": "monsters-12/trappers.png"
+ },
+ "assets/monsters-carrion-crawlers-f00ec104af36b69e.avif": {
+  "bytes": 1716566,
+  "sha256": "f00ec104af36b69eb79b42b29936ba8454f3e45a0dd07352df6cb0f659615f0b",
+  "master": "monsters-12/carrion-crawlers.png"
+ },
+ "assets/monsters-giant-slugs-e091d564aa013837.avif": {
+  "bytes": 1936296,
+  "sha256": "e091d564aa01383708c6dc893d3728494308d3a003d80c1924558537313805c5",
+  "master": "monsters-12/giant-slugs.png"
+ }
+}

@@ -16,9 +16,10 @@ Every Bestiary entry gets one illustration beside its statistics, using the Aeri
 | Batch 09 | 12 | Added composite beasts |
 | Batch 10 | 12 | Added serpents and hunters |
 | Batch 11 | 12 | Added strange forms and rare names |
-| Batches 12–20 | 108 | Nine groups of twelve |
+| Batch 12 | 12 | Added oozes, fungi and ambushers |
+| Batches 13–20 | 96 | Eight groups of twelve |
 
-The updated app has 131 illustrated entries. Separately, 38 entries have published art. The two groups can overlap.
+The updated app has 143 illustrated entries. Separately, 38 entries have published art. The two groups can overlap.
 
 ## Layout and source rules
 
@@ -226,20 +227,22 @@ Compare the three nagas together. Use head shape, coil, and posture to distingui
 
 ### Batch 12 · Oozes, fungi, and ambushers
 
-Use material and light to distinguish jelly, slime, and pudding. Give camouflaged subjects one readable silhouette without exposing a specific trap.
+[Gallery](https://chase0351.github.io/Character-Glass/monster-art-12.html) · [Download the PNG masters](https://chase0351.github.io/Character-Glass/Character-Glass-Batch-12.zip)
 
-- [ ] Black Pudding (`black-pudding`)
-- [ ] Gray Ooze (`gray-ooze`)
-- [ ] Green Slime (`green-slime`)
-- [ ] Ochre Jelly (`ochre-jelly`)
-- [ ] Slithering Trackers (`slithering-trackers`)
-- [ ] Yellow Mold (`yellow-mold`)
-- [ ] Shriekers (`shriekers`)
-- [ ] Lurkers Above (`lurkers-above`)
-- [ ] Piercers (`piercers`)
-- [ ] Trappers (`trappers`)
-- [ ] Carrion Crawlers (`carrion-crawlers`)
-- [ ] Giant Slugs (`giant-slugs`)
+The pudding, slime and jelly have distinct silhouettes and textures. The piercer, trapper and lurker each show how the creature blends into the stone around it.
+
+- [x] Black Pudding (`black-pudding`)
+- [x] Gray Ooze (`gray-ooze`)
+- [x] Green Slime (`green-slime`)
+- [x] Ochre Jelly (`ochre-jelly`)
+- [x] Slithering Trackers (`slithering-trackers`)
+- [x] Yellow Mold (`yellow-mold`)
+- [x] Shriekers (`shriekers`)
+- [x] Lurkers Above (`lurkers-above`)
+- [x] Piercers (`piercers`)
+- [x] Trappers (`trappers`)
+- [x] Carrion Crawlers (`carrion-crawlers`)
+- [x] Giant Slugs (`giant-slugs`)
 
 ### Batch 13 · Insects and burrowers
 
