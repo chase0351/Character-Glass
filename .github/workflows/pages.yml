@@ -7,6 +7,9 @@ on:
       - index.html
       - .nojekyll
       - book-sources/**
+      - artwork/**
+      - scripts/build_artwork.py
+      - scripts/check_release.py
   workflow_dispatch:
 
 permissions:
@@ -39,6 +42,8 @@ jobs:
           cp index.html _site/index.html
           cp .nojekyll _site/.nojekyll
           cp book-sources/*.json _site/book-sources/
+          python3 scripts/build_artwork.py _site
+          python3 scripts/check_release.py _site
 
       - name: Upload site
         uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4

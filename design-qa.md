@@ -202,3 +202,79 @@ final result: passed
 - Compared the Type VI and Rakshasa portraits with their separate Original art tabs and checked credits, zoom, search, keyboard navigation and source variants.
 - The app stores repeated inventory dye blocks once. The reconstructed RGB and alpha tables and all 411 icon masks match the previous version. All 55 scripts compiled and the embedded book index passed verification.
 - The standalone app is 104,349,399 bytes, leaving 508,201 bytes below 100 MiB. Check the combined size before the next release.
+
+## Inline Bestiary illustrations, batch 03
+
+- Verified 239 entries and 274 stat rows in Entry and View source at 1200 × 909 and 390 × 844. All 35 illustrations match their exported files and share the Aerial Servant layout. Each enlarged and returned to its original size.
+- Removed the Portrait tab. Only the 38 entries with published images (48 stat rows) offer Original art. All 44 original images decoded and 67 displayed passages matched. Checked keyboard navigation and credits.
+- After adjusting the accessible description and narrow-screen column widths, checked six representative entries at 320, 390, 605, 860 and 1200 pixels. No stat cells overflowed, and no browser exceptions occurred.
+- All 55 scripts compiled. The previous artwork and source records remain unchanged. The standalone file is 104,754,600 bytes, leaving 103,000 bytes before the 100 MiB limit. Revisit asset storage before batch 04.
+
+## Inline Bestiary illustrations, batch 04
+
+- Checked all 239 entries and 274 stat rows in Entry and View source at 1200 × 909 and 390 × 844. All 47 illustrations matched the exported images, used the Aerial Servant layout and returned to their original size after enlargement.
+- Seven entries in this batch have published artwork. Only the 38 qualifying entries (48 rows) offered Original art in both views. All 44 source images decoded and 67 passages matched. The previous artwork, statistics and sources are unchanged.
+- Packed consecutive inventory mask pixels that share a material layer. Reconstructed all 411 masks and compared their bytes and dye tables against batch 03. The change saved 652,701 bytes. All 55 scripts compiled and the embedded book index passed verification.
+- The standalone app is 104,625,429 bytes, leaving 232,171 bytes below the 100 MiB limit. Check storage again before adding batch 05.
+
+## Inline Bestiary illustrations, batch 05
+
+- Checked all 239 entries and 274 stat rows in Entry and View source at 1200 × 909 and 390 × 844. All 59 illustrations matched their exports, aligned with the Aerial Servant and returned to their original sizes after enlargement. The 47 earlier images retained their positions.
+- None of the twelve travelers and settlement entries have published artwork in the source index. All 38 entries with source art (48 stat rows) offered Original art in both views. All 44 source images and 67 printed passages passed verification.
+- Narrow stat columns can now break at a slash in values such as Foot/horse. This leaves the stored movement and source passages unchanged.
+- Packed 28 inventory image sheets into printable pairs, saving 1,268,578 bytes before adding the artwork. Verified all 12,383,387 source bytes, the previous format and the 9,823 icons. All 55 scripts compiled and the embedded book index passed. The complete file is 103,830,163 bytes, leaving 1,027,437 bytes below 100 MiB.
+
+## Elf header, spell controls and tooltips
+
+- Tested the Elf header with equal and different class levels and checked a human header at widths of 320, 390, 951 and 1200 pixels. Elf, Fighting-Man and Magic-User occupy three lines.
+- Spells Known now lists the spells directly below the level buttons. Tested selecting levels, memorizing a spell, expanding and collapsing memorized slots, the empty state and daily abilities.
+- Spells and Elf Magic open in the center at 951 × 909, 390 × 844 and during a resize to 740 × 294. Both scroll and close. Spellbooks retains its original placement. The ten alternative layouts are separate previews.
+- Verified a single visible hint on the disabled spell level 2 using pointer and keyboard at desktop and phone sizes. Checked transitions among help text, native titles, clipped fields, attributes, combat and spell information, including restoration of existing accessible descriptions and titles.
+
+## Inline Bestiary illustrations, batch 06
+
+- Added 12 portraits for goblins’ kin and giants. Tested 239 entries and 274 stat rows on desktop and phone, including Entry and View source. All 71 portraits matched their exports, used the Aerial Servant layout and enlarged and restored correctly. The previous 59 retained their positions.
+- Lizard Men and Titans have Original art in both variants. The other ten entries in this batch have no tab strip. The index still contains 44 published plates for 38 entries and 48 stat rows. The embedded Bestiary text, statistics and published artwork are unchanged.
+- All 55 scripts compiled. The source index verified 3,760 magic items and 2,675 spells across 61 books. The standalone file is 104,401,157 bytes, leaving 456,443 bytes below 100 MiB. Check size before adding batch 07.
+
+## Starting languages and help text
+
+- Tested a Human Fighting-Man with INT 14 at 951 × 909 and 390 × 844. Law offered 30 matching divisional choices. The draft could advance with zero choices or four, and a fifth addition was blocked. Switching to Jurai and Chaos offered 86 matching options and granted Juranese plus Anuran. Stale choices remained removable and blocked Continue until corrected. Good alone offered no division. Notes survived navigation and the close control stayed clear of the scrolling filters.
+- Checked 300 race, class, alignment and Intelligence cases and 13,380 individual add attempts. Only Humans could choose divisions. Checked Elf, Dwarf and Orc lists, Gnomish, racial grants, the Orc exception for both classes, duplicate grants, partial study and reduced capacity. Existing characters and the later study process were left alone.
+- Tested the red culture warning at widths 320, 390 and 951, including typing, changing listed cultures and rerolling. Anuran and blank fields hid it.
+- On desktop and phone each of nine unavailable spell levels had one hint with no competing native title. Checked keyboard focus, Escape, blur and dynamically added parent titles. The two known spells stayed visible without a second Known heading when toggling Spells Memorized.
+- Fighting Style options 11–15 remain separate interactive previews. Verified eligible and ineligible states on desktop and phone.
+
+## Bestiary illustrations, batch 07
+
+- Added 12 illustrations for Folk of wood and water, including the werewolf form of Lycanthropes. Both Nixie records use one portrait.
+- Checked 239 entries and 274 stat rows in Entry and View source at 1200 × 909 and 390 × 844. All 83 illustrations matched their exports and the Aerial Servant layout, enlarged and restored. All 71 prior placements were unchanged. Checked the 12 new names, three aliases, 13 stat rows and all published art. Only Hobbits and Leprechauns in this group have Original art.
+- Packed the 77 core book scans losslessly, reducing the file by 2,101,335 bytes. Verified the original 20,491,952 WebP bytes, source metadata, two Treasure page overrides, offline first access, caching, page viewer and zoom. All 55 inline scripts compiled. The embedded book check verified 3,760 items and 2,675 spells from 61 books. The standalone app is 102,786,329 bytes, leaving 2,071,271 bytes below 100 MiB.
+
+## Centered Spells and Elf Magic windows
+
+- Applied Spells 5 (Astral dial) under Powers → Spells Known → Manage. The first Continue reviews a selection. The second prepares it or spends a daily use. Settings opens the previous advanced controls.
+- Applied Elf Magic 10 (Picture ribbon). Verified the 58 Druid illustrations, keyboard selection, wraparound, eligibility, separate Elf XP tracks, learning, use, trance and the original spell reader.
+- Combined build checks covered 951, 390 and 320 pixel widths and 740 × 294 landscape, empty and full slots, a single Pixie daily use, the Cleric list and no change on Back or close. Repeated the character creation language checks.
+- The separate layout review opens with Fighting Style 11–15. Optional older concepts have distinct numbers in this review. Registration 16–20, DM restrictions 21–25, Legacy Boon 26–30, Lifecycle 31–35, company 36–40, and Bestiary browser 41–45. Tested navigation, centered previews and copied selection numbers on desktop and phone.
+
+## Bestiary illustrations, batch 08
+
+- Added the twelve steeds and winged beasts, from Heavy Horses through Shedu. All 83 preceding portraits are unchanged. The Bestiary keeps its current layout. None of the new entries has a published plate.
+- Checked all 239 entries and 274 stat rows in Entry and View source at 1200 × 909 and 390 × 844. Verified 95 portraits, 67 source passages and 44 plates. The Original art tab appears for the 38 illustrated source entries. Checked the alignment text on the three horse entries and Mules at narrow widths.
+- Compiled all 55 inline scripts. The embedded book check verified 3,760 magic items and 2,675 spells from 61 books. The complete standalone app is 103,301,759 bytes, leaving 1,555,841 bytes below 100 MiB.
+
+## Fighting Style, skill tabs and spellbooks
+
+- Applied Fighting Style 11 (Quick answer). Verified the centered dialog for a Magic-User with no grant and a Fighting-Man choosing between two rolled options. Checked the selected state, continued creation and phone sizing.
+- Replaced collapsible skill headings with tabs. Checked keyboard and pointer navigation, narrow screens, language controls and Thief Skills setup.
+- Cross-checked the spellbooks list against inventory. Verified split locations and carried weight, individual moves, explicit moves for linked sets, entrusted and missing sets, separate manual items and the Elf trance rule.
+- Removed the generic save banner. Verified left alignment of the spell selector and its options at 951 and 390 pixels.
+- The separate review contains five centered designs each for Background (46–50), Water (51–55) and Edit Starting Spells (56–60). Checked all 15 designs at three widths before and after interaction.
+
+## Hosted images and offline download
+
+- The initial single-file build above is the migration reference. Its SHA-256 is a72478663d06410ed8d807e9601e3cb4484a338dfe2895e5d80d9654745f3eb4.
+- Split out 1,051 distinct images, including 95 Bestiary portraits, 44 original plates, 159 reference scans and 28 inventory sheets. Each asset name includes a content hash. The two small scenes and icons in the separate psionics frame stay embedded.
+- Checked all 1,053 asset references against 33 packs, reconstructed the original before applying the shared download and inventory-path changes, and compiled all 55 inline scripts in the hosted build.
+- The release generates a 14,285,836-byte entry page and a 103,302,397-byte offline page. The download is built from repository data alone. Downloading the app does not export the active character or Vault.
