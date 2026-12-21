@@ -18,9 +18,10 @@ Every Bestiary entry gets one illustration beside its statistics, using the Aeri
 | Batch 11 | 12 | Added strange forms and rare names |
 | Batch 12 | 12 | Added oozes, fungi and ambushers |
 | Batch 13 | 12 | Added insects and burrowers |
-| Batches 14–20 | 84 | Seven groups of twelve |
+| Batch 14 | 12 | Added river life and undersea folk |
+| Batches 15–20 | 72 | Six groups of twelve |
 
-The updated app has 155 illustrated entries. Separately, 38 entries have published art. The two groups can overlap.
+The updated app has 167 illustrated entries. Separately, 38 entries have published art. The two groups can overlap.
 
 ## Layout and source rules
 
@@ -266,20 +267,22 @@ A giant ant and a small viper represent the two broad animal categories in *Mons
 
 ### Batch 14 · River life and undersea folk
 
-Check appendages on the cephalopods. Keep the arms separate at small sizes and make the swimming posture anatomically plausible.
+[Gallery](https://chase0351.github.io/Character-Glass/monster-art-14.html) · [Download the PNG masters](https://chase0351.github.io/Character-Glass/Character-Glass-Batch-14.zip)
 
-- [ ] Giant Frogs (`giant-frogs`)
-- [ ] Giant Toads (`giant-toads`)
-- [ ] Mermen (`mermen`)
-- [ ] Giant Octopi (`giant-octopi`)
-- [ ] Giant Squid (`giant-squid`) · pelagic
-- [ ] Kraken (`kraken`)
-- [ ] Giant Beavers (`giant-beavers`)
-- [ ] Giant Otters (`giant-otters`)
-- [ ] Giant Crocodiles / Crocodiles (`giant-crocodiles-crocodiles`)
-- [ ] Sahuagin (`sahuagin`)
-- [ ] Tritons (`tritons`)
-- [ ] Locathah (`locathah`)
+The giant crocodile represents both crocodile stat rows. The Sahuagin follows the description in *Blackmoor*, pp. 21–22. The Kraken has eight arms and two barbed tentacles, following *Monster Manual II*, p. 79.
+
+- [x] Giant Frogs (`giant-frogs`)
+- [x] Giant Toads (`giant-toads`)
+- [x] Mermen (`mermen`)
+- [x] Giant Octopi (`giant-octopi`)
+- [x] Giant Squid (`giant-squid`) · pelagic
+- [x] Kraken (`kraken`)
+- [x] Giant Beavers (`giant-beavers`)
+- [x] Giant Otters (`giant-otters`)
+- [x] Giant Crocodiles / Crocodiles (`giant-crocodiles-crocodiles`)
+- [x] Sahuagin (`sahuagin`)
+- [x] Tritons (`tritons`)
+- [x] Locathah (`locathah`)
 
 ### Batch 15 · Marine giants
 

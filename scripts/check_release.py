@@ -33,11 +33,12 @@ assert set(asset.findall(scroll_gallery)) <= paths
 assert all(f"{n}:[" in scroll_gallery for n in range(101, 106))
 for release in (hosted, offline):
     for control in ('data-xp86-page', 'cg-settings91', 'data-cover96',
-                    'sc10-browse', 'pick-book-spell', 'review-draft'):
+                    'sc10-browse', 'pick-book-spell', 'review-draft',
+                    'panel("add-spell","+Spell")', 'data-selected-book96'):
         assert control in release, f'Missing window or filter: {control}'
 assert 'check("encounter","Avoid Surprise"' in hosted and 'cg-pixie-pick14' in hosted
 batch = set()
-for number in ('09', '10', '11', '12', '13'):
+for number in ('09', '10', '11', '12', '13', '14'):
     manifest = Path(__file__).resolve().parent.parent / f'artwork/monsters-{number}.json'
     group = json.loads(manifest.read_text(encoding='utf-8'))
     assert len(group) == 12
@@ -49,8 +50,8 @@ def get_portraits(html):
 
 portraits = get_portraits(hosted)
 new_ids = {k for k, v in portraits.items() if v['src'] in batch}
-assert len(new_ids) == len(batch) == 60
-assert len(portraits) >= 155 and portraits.keys() == get_portraits(offline).keys()
+assert len(new_ids) == len(batch) == 72
+assert len(portraits) >= 167 and portraits.keys() == get_portraits(offline).keys()
 for label, html in [('hosted', hosted), ('offline', offline)]:
     print(label, len(html.encode()), 'bytes,', len(portraits), 'portraits')
 print(len(paths), 'unique assets')
@@ -147,6 +148,19 @@ window.addEventListener('load',async()=>{
   document.getElementById('cg-book-clear13').click();
   if(field.value)throw Error('Book retained cleared spell');
   inv.closeModal();
+  const app=window.SepiaMerged;
+  const before=JSON.stringify(app.current().magic?.known);
+  app.pickSpell(()=>{});
+  const choice=document.querySelector('#cg-book-spell-results [data-action="pick-book-spell"]');
+  if(!choice||!document.querySelector('[data-action="review-draft"]'))throw Error('Missing +Spell catalogue or collection');
+  const record=CharacterGlassSpellCatalog.entry(choice.dataset.id);
+  const preview=document.createElement('template');
+  preview.innerHTML=app.ui310.renderPanel('books',record.id);
+  const shelf=preview.content.querySelector('.cg-shelf72[data-selected-book96]');
+  if(!shelf||shelf.dataset.selectedBook96!==record.id||shelf.querySelector('.cover96 strong').textContent!==record.name||
+     !shelf.querySelector('.cover96 small').textContent.includes('Vol')||JSON.stringify(app.current().magic?.known)!==before)
+    throw Error('Spellbooks preview changed the character or displayed a different spell');
+  inv.closeModal();
   finish('GLASS_CHECK_OK');
  }catch(e){finish('GLASS_CHECK_FAILED '+e.message)}
 });
@@ -174,7 +188,7 @@ with ThreadingHTTPServer(('127.0.0.1', 0), handler) as server:
                 if result.returncode or b'<output id="glass-result">GLASS_CHECK_OK</output>' not in result.stdout:
                     print(result.stderr[-900:], result.stdout[:400])
                     raise RuntimeError(mode + ' browser check failed')
-                print(mode, 'sheet opened, all portraits loaded, 239 entries and 274 stat rows verified, volume counts, scroll limits and catalogue selection passed')
+                print(mode, 'sheet opened, all portraits loaded, 239 entries and 274 stat rows verified, volume counts, scroll limits, catalogue selection and +Spell preview passed')
             finally:
                 page.unlink(missing_ok=True)
     server.shutdown()
