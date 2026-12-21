@@ -22,6 +22,9 @@ assert 'download="Character-Glass.html"' in hosted
 preview = (site / 'spell-actions.html').read_text(encoding='utf-8')
 assert all(f'href="#{n}"' in preview for n in range(61, 66))
 assert set(asset.findall(preview)) <= paths
+windows = (site / 'spell-windows.html').read_text(encoding='utf-8')
+assert all(f'<option value="{n}">' in windows for n in (66, 71, 76, 81))
+assert set(asset.findall(windows)) <= paths
 batch = set()
 for number in ('09', '10'):
     manifest = Path(__file__).resolve().parent.parent / f'artwork/monsters-{number}.json'

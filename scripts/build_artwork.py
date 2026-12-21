@@ -86,10 +86,11 @@ def build(site):
     offline = ASSET.sub(lambda m: embedded[m[0]], source)
     (site / 'Character-Glass.html').write_text(offline, encoding='utf-8')
     # Keep the design previews outside the playable application and the offline file.
-    preview = ROOT / 'gallery' / 'spell-actions.html'
-    if not set(ASSET.findall(preview.read_text(encoding='utf-8'))) <= embedded.keys():
-        raise ValueError('Missing artwork for the spell action previews')
-    shutil.copyfile(preview, site / preview.name)
+    for name in ('spell-actions.html', 'spell-windows.html'):
+        preview = ROOT / 'gallery' / name
+        if not set(ASSET.findall(preview.read_text(encoding='utf-8'))) <= embedded.keys():
+            raise ValueError(f'Missing artwork for {name}')
+        shutil.copyfile(preview, site / name)
     for gallery in sorted((ROOT / 'gallery').glob('monster-art-??.html')):
         batch = gallery.stem[-2:]
         manifest = ROOT / 'artwork' / f'monsters-{batch}.json'

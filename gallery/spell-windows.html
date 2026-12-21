@@ -1,0 +1,605 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Spell windows · Character Glass</title>
+<style>
+:root{color-scheme:dark;--ink:#fff3d7;--muted:#bcafb0;--accent:#ebc789;--gold:#e6bf79;--line:#584842;--panel:#17141b;--inset:#0f0e14;--sans:Arial,Helvetica,sans-serif;--book:url('assets/spells-a0d49b6499e59114.avif');font:16px/1.42 Georgia,serif;color:var(--ink);background:#08080a}
+*{box-sizing:border-box}
+body,h1,h2,h3,h4,p{margin:0}
+[hidden]{display:none!important}
+h1,h2,h3,h4{font-weight:400;line-height:1.15;text-wrap:balance}
+h2{font-size:clamp(26px,4vw,32px);color:var(--accent)}
+h3{font-size:20px}
+button,input,textarea,select,a{color:inherit;font:inherit;min-width:0;max-width:100%;touch-action:manipulation}
+button,input,textarea,select{padding:.5em .75em;min-height:40px;background:var(--inset);border:1px solid var(--line);border-radius:0}
+input:not([type=checkbox],[type=radio]),textarea,select{width:100%}
+input:is([type=checkbox],[type=radio]){min-height:0;width:18px;height:18px;margin:0;accent-color:var(--gold)}
+textarea{resize:vertical}
+button,summary,a,select{cursor:pointer}
+button{line-height:1.25}
+a{color:var(--accent);text-underline-offset:4px}
+button:hover:not(:disabled){background:#352b28;border-color:var(--gold)}
+button.primary{background:linear-gradient(110deg,#f6d79a,#d7a659);border:1px solid #f1d698;color:#241400;font-weight:700}
+button.primary:hover:not(:disabled){background:#ffe7b3;color:#211000}
+button:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.bar,.review{position:fixed;left:0;right:0;z-index:5;background:#100e13;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px clamp(15px,3vw,62px)}
+.bar{top:0;border-bottom:1px solid #4c3e32}
+.bar h1{font-size:20px;display:flex;gap:10px;align-items:center}
+.bar h1 svg{width:39px;color:var(--gold)}
+.bar h1 small,.eyebrow{display:block;font:600 11px/1.4 var(--sans);color:var(--accent);letter-spacing:.15em;text-transform:uppercase}
+.bar h1 small{font-size:10px;margin-top:3px}
+.bar nav{display:flex;align-items:center;gap:5px}
+.bar nav select{margin-right:9px;width:175px;font-size:16px;color:var(--ink)}
+.bar a,.review a{display:grid;place-items:center;color:var(--muted);border:1px solid var(--line);width:43px;min-height:40px;text-decoration:none}
+.bar a:hover,.review a:hover{background:#292123;color:var(--accent)}
+.bar [aria-current]{color:#271809;background:var(--gold);border-color:#ffe6b0;font-weight:bold}
+.review{bottom:0;border-top:1px solid #4c3e32;justify-content:center;gap:10px}
+.review a{font-size:24px;border-color:transparent;color:var(--accent);flex:none}
+.review div{text-align:center;flex:1;max-width:740px}
+.review strong{font-size:19px;font-weight:normal;color:var(--accent)}
+.review p{font:14px/1.45 var(--sans);color:var(--muted);text-wrap:balance;margin-top:2px}
+.stage{position:fixed;inset:0;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 42%,#2018278a,#08070990 60%,#080709e8)}
+#window{position:relative;max-width:calc(100vw - 30px);max-height:calc(100dvh - var(--room,190px));overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#8a6b46 transparent;background:var(--panel);border:1px solid #a27f54;box-shadow:0 25px 100px #000,0 0 0 3px #0c0b0d}
+#closeMock{position:absolute;top:8px;right:8px;z-index:4;width:35px;min-height:35px;padding:0;border:1px solid #9e825577;background:#17131bd9;color:#f0d69d;font:23px/1 var(--sans)}
+#closeMock:hover{border-color:var(--gold)}
+#feedback{position:fixed;bottom:calc(var(--room,190px)/2 + 4px);left:50%;transform:translateX(-50%);z-index:7;background:#302825;color:var(--ink);border:1px solid var(--accent);max-width:92vw;width:max-content;font:14px/1.45 var(--sans);padding:12px 18px;text-align:center;box-shadow:0 6px 34px #000;pointer-events:none}
+.backplate{position:fixed;inset:90px 2% 0;pointer-events:none;filter:blur(2px);opacity:.32;max-width:1170px;margin:auto}
+.backplate>div{border-block:1px solid var(--line);padding:10px;font-size:22px}
+.backplate>div span,.backplate h3 span{float:right;font-size:16px}
+.backplate article{display:grid;gap:15px;grid-template-columns:1fr 1fr;margin-block:16px}
+.backplate section{border:1px solid var(--line);padding:15px}
+.backplate h3{border-bottom:1px solid var(--gold);color:var(--gold);padding-block:6px 14px;margin-bottom:14px}
+.backplate p{display:flex;align-items:center;gap:16px;border-bottom:1px solid #443d38;padding-block:10px}
+.backplate i{background:var(--book) center/cover;border:1px solid var(--accent);width:45px;height:45px}
+@media(max-width:730px){
+ .bar{padding:8px 10px;gap:8px}
+ .bar h1{display:none}
+ .bar nav{width:100%;gap:4px}
+ .bar nav select{flex:1;margin-right:4px;padding-inline:6px}
+ .bar a{width:37px}
+ .review{padding:8px;gap:2px}
+ .review p{font-size:12px}
+ .review strong{font-size:17px}
+ .review a{width:36px}
+ #window{max-width:calc(100vw - 18px)}
+}
+@media(max-width:385px){
+ .bar nav select{font-size:14px}
+ .bar a{width:31px;font-size:15px}
+ .bar{padding-inline:6px}
+}
+@media(max-height:550px){
+ .bar,.review{padding-block:4px}
+ .review p,.bar h1 small{display:none}
+ .review a{min-height:32px}
+}
+
+
+.rest{--gutter:clamp(18px,4vw,34px);padding:var(--gutter);display:grid;gap:18px}
+.rest p,.prefs p{color:var(--muted)}
+.rest span,.prefs span{overflow-wrap:anywhere}
+.rest h2,.prefs h2{margin-right:30px}
+.rest h2+.eyebrow,.rest .eyebrow+h2,.prefs .eyebrow+h2{margin-top:7px}
+.rest .restfoot,.prefBtns{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:flex-end}
+.restfoot button{flex:auto;min-height:43px}
+.restfoot .primary{flex-grow:2}
+.rest svg{color:var(--gold);width:40px;height:40px}
+.rest .quiet{font:14px/1.5 var(--sans);color:var(--muted)}
+.moon{background:radial-gradient(ellipse at 50% -20%,#35334d,#14131f 60%);text-align:center;justify-items:center;padding-block:28px}
+.moon h2{margin:0}
+.moon .restfoot{width:100%}
+.moon svg{width:80px;height:80px}
+.moon p{color:#f4e9d7;font-size:18px;max-width:37ch}
+.steps66{grid-template-columns:repeat(3,1fr);position:relative;display:grid;gap:16px;text-align:center}
+.steps66 div{display:grid;gap:6px;justify-items:center;align-content:start}
+.steps66 div::before{content:"";display:block;height:1px;background:#937452;position:absolute;left:17%;right:17%;top:28px}
+.steps66 svg{background:var(--panel);width:70px;height:56px;padding:8px 15px;z-index:1}
+.steps66 span{font-size:15px;color:var(--muted)}
+.steps66 b{font-size:19px;color:var(--accent);font-weight:400}
+.rest.strip67 .restfoot{border-top:1px solid var(--line);padding-top:14px}
+.strip67 .quiet{flex:1 0 40%}
+.check68{background:linear-gradient(112deg,#f7e9cc,#e5d1aa);color:#422411;outline:1px solid #9c8155;outline-offset:-8px;--line:#987343;--accent:#512f11;--gold:#6b460f}
+.check68 .restfoot{padding-top:5px}
+.check68 .restfoot button:not(.primary){color:#523415;background:transparent}
+.check68 .restfoot .primary{color:#fff4d7;background:#67331c;border-color:#582711}
+.check68 label{display:flex;gap:12px;align-items:center;padding:11px 0;border-bottom:1px solid #8e693c50}
+.check68 input{flex:none}
+.check68 label:has(:checked){color:#5c6045}
+.check68 .eyebrow{color:#783e22}
+.lodge69{display:grid;grid-template-columns:42% 58%}
+.lodge69 .inn{display:flex;flex-direction:column;justify-content:end;padding:25px;background:linear-gradient(0deg,#0d0a08e8,transparent 68%),url('assets/themes-f95362aa61be711d.webp') center/cover}
+.lodge69 .inn strong{font:38px/1.1 Georgia}
+.lodge69 .inn small{color:var(--ink);font-size:18px}
+.lodge69 .rest p{font-size:17px;line-height:1.55}
+.lodge69 .restfoot{flex-direction:column-reverse}
+.lodge69 .restfoot button{width:100%}
+.before70{display:flex;align-items:center;gap:16px;border-block:1px solid var(--line);padding:17px 0}
+.before70 svg{flex:none}
+.before70 strong{flex:auto;font-size:18px;font-weight:400}
+.before70 small{display:block;color:var(--muted)}
+.before70 b{font-size:24px;color:#add3b8;white-space:nowrap}
+@media(max-width:570px){
+ .lodge69{display:block}.lodge69 .inn{min-height:140px}
+ .steps66{display:flex;flex-direction:column;gap:10px;text-align:left}
+ .steps66 div{grid-template-columns:58px auto;justify-items:start;gap:2px 12px}
+ .steps66 div::before{display:none}
+ .steps66 svg{grid-row:1/3;width:56px;padding-inline:7px}
+ .strip67 .quiet{flex-basis:100%}
+ .before70{gap:9px}.before70 svg{display:none}
+ .check68{font-size:15px}
+}
+
+
+.prefs{--pad:clamp(18px,3.5vw,32px);display:grid;gap:18px;padding:var(--pad);text-align:left;overflow-wrap:anywhere}
+.prefs :is(button,p,input,select,textarea){font-size:15px}
+.prefs h3{color:var(--accent)}
+.prefs .currentSlot{display:flex;align-items:center;gap:12px;padding:14px 0;margin:0;border-bottom:1px solid var(--line)}
+.currentSlot .gem{background:linear-gradient(135deg,#f7df99,#a37534);box-shadow:0 0 14px #d8b86242;flex:none;width:12px;height:12px;transform:rotate(45deg);border:1px solid #fae4af;margin-left:5px}
+.prefs .currentSlot b{font-weight:400;font-size:18px}
+.prefs small,.prefs label{font:14px/1.4 var(--sans);color:var(--muted)}
+.prefs small{display:block;margin-top:3px}
+.prefs label{display:grid;gap:6px}
+.prefs label :is(select,input,textarea){font:16px/1.35 Georgia,serif;color:var(--ink)}
+.prefs select{white-space:normal}
+.prefs .prefGroup{display:grid;align-content:start;gap:14px;min-width:0}
+.prefBtns{border-top:1px solid var(--line);padding-top:14px;gap:8px}
+.prefs .prefBtns>:last-child{min-width:106px}
+.prefs .prefLinks{display:flex;flex-wrap:wrap;gap:8px}
+.prefLinks button{flex:1 1 140px}
+.prefCols{display:grid;grid-template-columns:1fr 1fr;gap:var(--pad)}
+.prefCols .prefGroup+div{padding-left:var(--pad);border-left:1px solid var(--line)}
+.prefTabs{display:flex;border-bottom:1px solid var(--line);gap:4px}
+.prefTabs button{color:var(--muted);flex:1;border-bottom:0;padding-inline:4px}
+.prefTabs button[aria-pressed=true]{border-color:var(--gold);color:var(--accent);box-shadow:inset 0 3px var(--gold);background:#342a25}
+.pref82 .prefGroup{min-height:182px}
+.pref82 .prefGroup [data-task=rest]{justify-self:start}
+.pref83{gap:0}
+.pref83 h2,.pref83 summary{padding-block:14px;border-bottom:1px solid var(--line)}
+.pref83 summary{color:var(--accent);cursor:pointer;font-size:18px}
+.pref83 .prefGroup{padding:16px;background:var(--inset)}
+.pref83 details[open] summary{border-bottom:0}
+.pref83 .prefBtns{margin-top:16px;border:0}
+.prefs .rail{display:flex;gap:9px;align-items:center}
+.prefs .rail button{position:relative;flex:1;border:0;background:transparent;padding:0 0 6px;color:var(--muted);font-family:var(--sans);font-size:13px;border-block-end:4px solid var(--line)}
+.prefs .rail button[aria-pressed=true]{border-color:var(--gold);color:var(--accent)}
+.pref84 [data-forward]{margin-left:auto}
+.pref84 .prefGroup{min-height:186px}
+.pref85{grid-template-columns:36% 1fr;gap:0;padding:0;background:#251d19}
+.pref85 aside{display:flex;flex-direction:column;gap:4px;padding:var(--pad) 0 var(--pad) var(--pad);background:linear-gradient(0deg,#120e13f5 15%,#120e13a8 65%,#120e13a0),url('assets/themes-f333050cb9e7f5ad.webp') center/cover}
+.pref85 aside h2{color:#f1d59c;font-size:28px;margin:0 24px 54px 0}
+.pref85 aside button{display:block;text-align:left;padding:10px 12px;background:transparent;color:var(--ink);border:1px solid transparent;border-right:0}
+.pref85 aside button[aria-pressed=true]{border-color:#ae885c;background:#ead5ab;color:#391f10}
+.pref85 .page85{--gold:#74452d;--accent:#603b21;--ink:#392315;--inset:#f7ecd1;--muted:#614a3a;--line:#b39668;background:linear-gradient(105deg,#d9bb82,#f9eacb 11%,#e8d6b5 93%,#d6b16f);color:var(--ink);padding:var(--pad);display:flex;flex-direction:column;gap:22px}
+.pref85 .page85 .prefGroup{flex:1}
+.pref85 .page85 h3{font-size:26px;margin-right:22px}
+.pref85 .page85 .prefBtns .primary{color:#fff0cc;background:#50331f;border-color:#5c412e}
+.pref85 .page85 button:hover{color:#fff8e5}
+.pref85 .page85 select{color-scheme:light}
+@media(max-width:620px){
+ .prefCols{grid-template-columns:minmax(0,1fr);gap:14px}
+ .prefCols .prefGroup+div{padding:16px 0 0;border:0;border-top:1px solid var(--line)}
+ .pref85{grid-template-columns:1fr}
+ .pref85 aside{display:flex;flex-direction:row;flex-wrap:wrap;padding:16px 12px 0;gap:0}
+ .pref85 aside h2{flex-basis:100%;margin:0 20px 15px 5px}
+ .pref85 aside button{flex:1;padding:6px 2px;font-size:14px;text-align:center}
+ .pref85 aside button[aria-pressed=true]{border-bottom:0}
+ .pref85 .page85 .prefGroup{min-height:166px}
+}
+
+.bk{padding:clamp(15px,3vw,26px);font-size:16px;line-height:1.38;color:var(--ink);text-align:left;overflow-wrap:anywhere;container-type:inline-size}
+.bk *{box-sizing:border-box;min-width:0}
+.bk [hidden]{display:none!important}
+.bk h2,.bk h3,.bk p{margin:0;text-align:left;letter-spacing:normal}
+.bk h2{font:normal clamp(24px,3vw,30px)/1.15 Georgia,serif;color:var(--accent);padding-right:32px;margin-bottom:20px}
+.bk h3{font:normal 21px/1.25 Georgia,serif;color:var(--accent)}
+.bk strong{font-weight:normal;color:var(--ink);font-size:1.06em}
+.bk label,.bk small,.bk .bk-small,.bk .bk-tag{display:block;color:var(--muted);font-size:14px}
+.bk label>span,.bk .bk-tag{display:block;margin:0 0 5px}
+.bk label{text-align:left}
+.bk button,.bk a,.bk input,.bk select,.bk summary{font-family:inherit;font-size:15px;cursor:pointer}
+.bk button,.bk a{min-height:38px;padding:7px 12px;line-height:1.25;white-space:normal}
+.bk input,.bk select{display:block;max-width:100%;width:100%;height:40px;padding:6px 8px;color:var(--ink);border:1px solid var(--line);background:var(--inset);text-align:left;text-align-last:left}
+.bk input{cursor:text}
+.bk a{display:inline-flex;align-items:center;justify-content:center;color:var(--accent);text-decoration:none}
+.bk a.bk-add{color:var(--inset);background:var(--gold);border:1px solid var(--gold)}
+.bk a:hover{box-shadow:inset 0 0 0 1px var(--accent);filter:brightness(1.12)}
+.bk :is(input,select,button,a,summary):focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.bk svg{display:block;width:54px;margin:0 auto;color:var(--gold)}
+.bk .bk-links,.bk .bk-foot,.bk .bk-choice,.bk .bk-destination,.bk .bk-horiz,.bk .bk-mini,.bk .bk-chips{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.bk .bk-links,.bk .bk-foot{justify-content:flex-end;border-top:1px solid var(--line);padding-top:15px;margin-top:18px}
+.bk .bk-links{justify-content:flex-start}
+.bk .bk-totals{display:flex;gap:7px 15px;flex-wrap:wrap;justify-content:space-between;font-size:15px;color:var(--accent);padding:11px 0;border-block:1px solid var(--line);margin-block:16px}
+.bk .bk-destination{align-items:end;flex:1 1 235px}
+.bk .bk-destination label{flex:1 1 140px}
+.bk .bk-choice{align-items:end}
+.bk .bk-active{background:#382b26;border-color:var(--accent);box-shadow:inset 0 -2px var(--gold);color:var(--accent)}
+.bk .bk-table{margin-bottom:20px}
+.bk .bk-table>div{display:grid;align-items:center;grid-template-columns:1.6fr .65fr 1fr;gap:8px;border-bottom:1px solid var(--line);padding:11px 0}
+.bk .bk-table label>span{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;font-size:0}
+.bk .bk-shelf{display:flex;align-items:end;justify-content:center;gap:clamp(8px,4vw,34px);border-bottom:4px double var(--line);padding:12px 5px 8px;background:radial-gradient(ellipse at bottom,#372630,transparent 70%)}
+.bk .bk-shelf button{flex:1;max-width:182px;background:none;border:0;padding:5px 2px 10px}
+.bk .bk-shelf button>small{margin-top:9px}
+.bk .bk-cover{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:5px;min-height:194px;padding:19px 12px 19px 20px;border:1px solid #8c7044;box-shadow:inset 8px 0 1px #0906067d,inset 10px 0 0 #b291634f,0 7px 12px #0006;text-align:center;background:linear-gradient(115deg,#47324a,#231524)}
+.bk .bk-cover::before{content:"";position:absolute;inset:7px 7px 7px 14px;border:1px solid #b8985c75;pointer-events:none}
+.bk .bk-c1{background:linear-gradient(120deg,#2f4845,#112224)}
+.bk .bk-shelf button:is(:hover,.bk-active) .bk-cover{border-color:var(--gold);outline:1px solid var(--gold);outline-offset:2px}
+.bk .bk-split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:18px}
+.bk .bk-nav{display:flex;flex-direction:column;gap:6px}
+.bk .bk-nav button{padding:15px;text-align:left}
+.bk .bk-nav small{margin-top:6px}
+.bk .bk-info{background:var(--inset);border:1px solid var(--line);padding:17px;display:flex;flex-direction:column;justify-content:center;gap:13px}
+.bk .bk-info :is(h3,p){text-align:center}
+.bk .bk-info .bk-destination{flex:0 1 auto}
+.bk .bk-board{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.bk .bk-board section{padding:12px;border:1px solid var(--line);background:var(--inset)}
+.bk .bk-board h3{font-size:17px}
+.bk .bk-ticket{margin-top:12px;padding:10px;background:var(--panel);box-shadow:inset 3px 0 #94703d}
+.bk .bk-ticket svg{float:right;width:25px}
+.bk .bk-ticket label{margin-top:8px}
+.bk .bk-space{padding:17px 0;color:var(--muted);font-style:italic}
+.bk details{margin-block:10px;border:1px solid var(--line);padding:0 12px}
+.bk details>div{padding:0 0 12px}
+.bk summary{padding:11px 0;color:var(--accent)}
+.bk summary small{float:right}
+.bk .bk-mini{justify-content:space-between}
+.bk .bk-mini label{flex:1 0 130px}
+.bk .bk-pair,.bk .bk-fields{display:grid;align-items:end;grid-template-columns:minmax(0,1fr) 90px;gap:10px}
+.bk .bk-fields{grid-template-columns:1fr 1.1fr 90px}
+.bk .bk-receipt{padding:13px 0;display:grid;gap:3px}
+.bk .bk-receipt strong{font-size:22px;color:var(--accent)}
+.bk .bk-search{margin-top:10px;display:grid;gap:5px;overflow:auto;max-height:256px;padding:3px;scrollbar-color:var(--line) var(--inset)}
+.bk .bk-search button{display:flex;justify-content:space-between;align-items:center;gap:12px;text-align:left}
+.bk .bk-search small{flex:none}
+.bk .bk-cover-lg{gap:14px;padding:24px 24px 24px 32px;margin:0 auto 18px;background:linear-gradient(125deg,#482034,#271420 70%);color:var(--gold)}
+.bk .bk-cover-lg label{width:100%}
+.bk .bk-cover-lg :is(label,input){text-align:center;text-align-last:center}
+.bk .bk-cover-lg input{background:#170f157d;color:var(--ink);font-size:21px;border-color:#8b684e}
+.bk .bk-cover-lg small{text-transform:uppercase;letter-spacing:.18em;font-size:11px;color:var(--accent)}
+.bk77 .bk-small{margin-top:14px}
+.bk .bk-steps,.bk .bk-digits{display:grid;gap:4px;grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:14px}
+.bk .bk-steps button,.bk .bk-digits button{padding-inline:1px}
+.bk78 :is(h3,label){margin-bottom:13px}
+.bk .bk-postcard{position:relative;margin-bottom:14px;overflow:hidden;border:1px solid var(--line);background:var(--inset)}
+.bk .bk-plate{position:absolute;right:0;top:50%;transform:translateY(-50%);width:min(100%,350px);aspect-ratio:1;background:linear-gradient(90deg,var(--inset) 0%,transparent 75%),url("assets/spells-a0d49b6499e59114.avif") 40% 0/600% 600%}
+.bk .bk-postcard h2{position:relative;text-shadow:0 1px 5px #000,0 1px 9px #000;margin:0;padding:30px 45px 25px 15px}
+.bk .bk-horiz{justify-content:space-between;margin-top:14px;border-top:1px solid var(--line)}
+.bk .bk-horiz .bk-foot{border:none;padding:0;margin:0}
+.bk .bk-digits{grid-template-columns:repeat(9,minmax(0,1fr))}
+.bk .bk-chips{margin-bottom:15px}
+.bk80 .bk-receipt,.bk78 .bk-receipt{padding:14px;background:var(--inset);border-left:2px solid var(--gold);margin-top:12px}
+@container (max-width:550px){
+ .bk .bk-split,.bk .bk-board{grid-template-columns:1fr}
+ .bk .bk-fields{grid-template-columns:minmax(0,1fr) 80px}
+ .bk .bk-fields label:first-child{grid-column:1/-1}
+ .bk .bk-table>div{grid-template-columns:1fr auto}
+ .bk .bk-table label{grid-column:1/-1}
+ .bk .bk-cover{min-height:165px}
+ .bk .bk-shelf strong{font-size:15px}
+ .bk .bk-nav{display:grid;grid-template-columns:1fr 1fr}
+ .bk .bk-nav button:last-child{grid-column:1/-1}
+ .bk .bk-nav button{padding:10px}
+ .bk .bk-search{max-height:135px}
+ .bk .bk-space{padding:6px 0}
+ .bk .bk-steps button{font-size:13px}
+ .bk .bk-links{gap:7px}
+ .bk .bk-links :is(a,button){font-size:14px;flex:1;padding-inline:4px}
+ .bk .bk-info{padding:12px}
+}
+@container (max-width:320px){
+ .bk .bk-pair{grid-template-columns:minmax(0,1fr) 72px}
+ .bk .bk-totals{gap:8px;font-size:13px}
+ .bk .bk-shelf{padding-inline:0}
+ .bk .bk-cover svg{width:40px}
+ .bk .bk-shelf strong{font-size:14px}
+ .bk .bk-shelf button>small{font-size:12px}
+ .bk .bk-fields{grid-template-columns:1fr}
+ .bk .bk-mini label{flex:1 1 auto}
+ .bk summary small{display:block;float:none}
+ .bk .bk-steps button{font-size:13px}
+}
+
+</style>
+</head>
+<body>
+<header class="bar">
+<h1><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M3 12Q13 11 20 16Q27 11 37 12V32Q28 30 20 35Q12 30 3 32ZM20 16V35M6 16L16 19M6 20L16 23M6 24L16 27M24 19L34 16M24 23L34 20M24 27L34 24"/><path d="M20 1L22 6L27 7L22 9L20 14L18 9L13 7L18 6Z" fill="currentColor"/></svg><span>Character Glass<small>Spell window previews</small></span></h1>
+<nav aria-label="Preview selection"><select id="family" aria-label="Window"><option value="66">Recovery</option><option value="71">Spellbooks</option><option value="76">Add spellbook</option><option value="81">Spell settings</option></select><span id="numbers" style="display:contents"></span></nav>
+</header>
+<div class="backplate" aria-hidden="true"><div>Gabriel Garin <span>Spells &emsp; Vault / Accounts &emsp; Sheet tools</span></div><div>Character &emsp; Skills &emsp; Powers</div><article>
+<section><h3>Spells Known <span>Spellbooks &nbsp; Settings</span></h3><p><i></i> Magic-User &emsp; 2 known</p><p>0 &emsp; 1 &emsp; 2 &emsp; 3 &emsp; 4 &emsp; 5 &emsp; 6 &emsp; 7 &emsp; 8 &emsp; 9</p><p><i></i>Read Languages</p><p><i></i>Read Magic</p></section>
+<section><h3>Spells Memorized <span>Cast &nbsp; Rest</span></h3><p>1 slot &emsp; 1 memorized &emsp; 1 ready</p><p>Level 1</p><p><i></i></p></section></article><section><h3>Magic Powers <span>+ Add Power &nbsp; Manage</span></h3>No powers recorded.</section></div>
+<main class="stage"><section id="window" role="dialog" aria-label="Window preview"></section><button id="reopen" hidden>Reopen preview</button></main>
+<footer class="review"><a id="prev" href="#85" aria-label="Previous layout">←</a><div aria-live="polite"><strong id="caption"></strong><p id="hint"></p></div><a id="next" href="#67" aria-label="Next layout">→</a></footer>
+<div id="feedback" role="status" hidden></div>
+<script>
+
+function bookLayout(n){
+ const [name,width,hint]=[
+  ['Inventory ledger',760,'Review every set, weight and destination in one pass.'],
+  ['Illuminated shelf',644,'Pick a cover, then move the stack or the whole shelf.'],
+  ['Book inspector',732,'Keep the collection in view as you edit one stack.'],
+  ['Location board',828,'See how moving a book changes your carried weight.'],
+  ['Pocket list',456,'Open only the stack you want to move.'],
+  ['Search & preview',766,'Browse by spell name and check the exact stack before adding it.'],
+  ['Bookplate',514,'Name the volume by hand or borrow a title from the catalogue.'],
+  ['Guided binding',534,'Choose a spell, set its level and check the result in three steps.'],
+  ['Quick entry',688,'Use the catalogue or fill in both fields on a single line.'],
+  ['Level first',550,'Pick a level to narrow the catalogue and see how much the stack weighs.']
+ ][n-71];
+ const manager=n<76;
+ const head='<h2>'+(manager?'Spellbooks':'Add spellbook')+'</h2>';
+ const wrap=inside=>'<div class="bk bk'+n+'">'+inside+'</div>';
+ const action=(id,text,style='')=>'<button type="button" class="'+style+'" data-bk="'+id+'">'+text+'</button>';
+ const label=(title,body)=>'<label><span>'+title+'</span>'+body+'</label>';
+ const assets='<div class="bk-plate" aria-hidden="true"></div>';
+ const generic='Spellbook';
+ const books=['Read Magic','Read Languages'];
+ const places=['Unassigned','On the body','Backpack','Stored'];
+ const spells=[['Read Magic',1],['Read Languages',1],['Detect Magic',1],['Hold Portal',1],['Invisibility',2],['Fireball',3],['Dimension Door',4],['Teleport',5],['Disintegrate',6],['Limited Wish',7],['Polymorph Any Object',8],['Wish',9]];
+ const digits=['I','II','III','IV','V','VI','VII','VIII','IX'];
+ const volumes=l=>'Vol I'+(l>1?'–'+digits[l-1]:'')+' · '+l+' volume'+(l>1?'s':'')+' · '+l*40+' Wt.';
+ const states=n===74?[0,2]:[0,0];
+ let picked=0,pos=1,all=false,stage=1,title='Fireball',level=3;
+ const esc=t=>String(t).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+ const field=(id,options,value)=>'<select data-bkinput="'+id+'">'+options.map(([k,v])=>'<option value="'+k+'"'+(value===k?' selected':'')+'>'+v+'</option>').join('')+'</select>';
+ const stamp=i=>'<svg viewBox="0 0 68 70" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5">'+
+  (i===1?'<path d="M5 15q17-5 29 4 12-9 29-4v41q-17-5-29 4-12-9-29-4ZM34 19v41M11 22l17 2M11 29l17 2m-17 5 17 2m-17 5 17 2M40 24l17-2m-17 9 17-2m-17 9 17-2m-17 9 17-2"/><path d="m34 6 7 6H27Z"/>':
+  '<circle cx="34" cy="35" r="24"/><circle cx="34" cy="35" r="20" stroke-dasharray="1 4"/><path d="M34 3 41 28 66 35 41 42 34 67 27 42 2 35 27 28ZM14 15l11 20-11 20 20-11 20 11-11-20 11-20-20 11Z"/><circle cx="34" cy="35" r="5" fill="currentColor"/>')+'</svg>';
+ const shortcuts='<div class="bk-links"><a href="#'+(n+5)+'" class="bk-add">+ Add spellbook</a>'+action('scroll','+ Add spell scroll')+'</div>';
+ function stacks(){
+  const count=states.filter(i=>i===1||i===2).length;
+  const totals='<div class="bk-totals"><span>2 sets</span><span>'+count*40+' Wt. carried</span><span>80 Wt. total</span></div>';
+  const nav=(type='')=>books.map((b,i)=>action('b'+i,(type==='shelf'?'<span class="bk-cover bk-c'+i+'">'+stamp(i)+'<strong>'+b+'</strong><small>Vol I</small></span>':'<strong>'+b+'</strong>')+'<small>'+places[states[i]]+(type==='shelf'?' · 40 Wt.':'')+'</small>',i===picked&&!all?'bk-active':'')).join('');
+  const linkAll=action('all','All linked sets',all?'bk-active':'');
+  const panel=(multi=false)=>'<div class="bk-destination">'+label(multi?'Move both sets and set default':'Destination',field('place',places.map((p,i)=>[i,p]).slice(1),pos))+action(multi?'both':'one',multi?'Move both':'Move stack','primary')+'</div>';
+  const sub='<p class="bk-small">Each linked spell has one volume per spell level.</p>';
+  if(n===71)return head+totals+'<div class="bk-table">'+books.map((b,i)=>'<div><div><strong>'+b+'</strong><small>Vol I · Level 1</small></div><span>40 Wt.</span>'+label('Location of '+b,field('loc'+i,places.map((p,i)=>[i,p]),states[i]))+'</div>').join('')+'</div>'+panel(true)+shortcuts;
+  if(n===72)return head+'<div class="bk-shelf">'+nav('shelf')+'</div>'+totals+'<div class="bk-choice">'+action('scope',all?'Select one':'Select both',all?'bk-active':'')+panel(all)+'</div>'+shortcuts;
+  if(n===73)return head+'<div class="bk-split"><div class="bk-nav">'+nav()+linkAll+'</div><section class="bk-info">'+stamp(all?0:picked)+'<h3>'+(all?'Both spellbooks':books[picked])+'</h3><p>'+(all?'2 volumes · 80 Wt.':'Level 1 · Vol I · 40 Wt.')+'</p>'+panel(all)+'</section></div>'+totals+shortcuts;
+  if(n===74)return head+totals+'<div class="bk-board">'+['Unassigned','Carried','Stored'].map((p,j)=>'<section><h3>'+p+'</h3>'+(
+    books.map((b,i)=>(states[i]===0?0:states[i]===3?2:1)===j?'<div class="bk-ticket">'+stamp(i)+'<strong>'+b+'</strong><small>Vol I · 40 Wt.</small>'+label('Move to',field('loc'+i,places.map((p,i)=>[i,p]),states[i]))+'</div>':'').join('')||'<div class="bk-space">No sets</div>')+'</section>').join('')+'</div><details><summary>Move both and set default</summary>'+panel(true)+'</details>'+shortcuts;
+  return head+sub+shortcuts+totals+books.map((b,i)=>'<details name="bk-stack"'+(picked===i?' open':'')+'><summary>'+b+' <small>'+places[states[i]]+'</small></summary><div class="bk-mini"><span>Level 1 · Vol I · 40 Wt.</span>'+label('Location',field('loc'+i,places.map((p,i)=>[i,p]),states[i]))+'</div></details>').join('')+'<details name="bk-stack"><summary>Move both sets</summary>'+panel(true)+'</details>';
+ }
+ function draft(){
+  const preview='<div class="bk-receipt" aria-live="polite"><strong data-bktitle>'+esc(title||generic)+'</strong><span data-bkqty>'+volumes(level)+'</span><small>Inventory · Unassigned</small></div>';
+  const custom=label('Spell or book title','<input data-bkinput="title" maxlength="120" placeholder="Spellbook" value="'+esc(title)+'">');
+  const levels=label('Spell level',field('level',digits.map((d,i)=>[i+1,i+1]),level));
+  const select=label('Spell catalogue',field('catalog',[[-1,'Custom title'],...spells.map(([s,l],i)=>[i,s+' · L'+l])],spells.findIndex(([s,l])=>title===s&&l===level)));
+  const foot='<div class="bk-foot"><a href="#'+(n-5)+'">Cancel</a>'+action('add','Add spellbook','primary')+'</div>';
+  const search=label('Search spell catalogue','<input type="search" data-bkinput="search" placeholder="Find a spell…">')+'<div class="bk-search">'+spells.map(([s,l],i)=>action('s'+i,s+' <small>L'+l+'</small>',s===title?'bk-active':'')).join('')+'<p hidden data-bkempty>No matches. Enter a custom title.</p></div>';
+  const pair='<div class="bk-pair">'+custom+levels+'</div>';
+  if(n===76)return head+'<div class="bk-split"><section>'+search+'</section><section class="bk-info">'+pair+preview+foot+'</section></div>';
+  if(n===77)return head+'<div class="bk-cover bk-cover-lg">'+stamp(0)+'<small>Personal library</small>'+custom+'<span data-bkqty>'+volumes(level)+'</span></div><div class="bk-pair">'+select+levels+'</div><p class="bk-small">The book starts unassigned in Inventory.</p>'+foot;
+  if(n===78)return head+'<div class="bk-steps">'+['Choose','Bind','Review'].map((s,i)=>action('p'+(i+1),(i+1)+' · '+s,i+1===stage?'bk-active':'')).join('')+'</div>'+
+   (stage===1?'<h3>Which spell?</h3>'+select+custom:stage===2?'<h3>How many volumes?</h3>'+levels+'<p class="bk-small">Bind one volume per spell level.</p>':'<h3>Ready to shelve?</h3>')+preview+
+   '<div class="bk-foot">'+(stage===1?'<a href="#73">Cancel</a>':action('back','Back'))+action(stage===3?'add':'next',stage===3?'Add spellbook':'Continue','primary')+'</div>';
+  if(n===79)return '<div class="bk-postcard">'+assets+head+'</div><div class="bk-fields">'+select+custom+levels+'</div><div class="bk-horiz">'+preview+foot+'</div>';
+  return head+'<span class="bk-tag">Spell level</span><div class="bk-digits">'+digits.map((d,i)=>action('l'+(i+1),i+1,i+1===level?'bk-active':'')).join('')+'</div><span class="bk-tag">From the catalogue</span><div class="bk-chips">'+spells.map(([s,l],i)=>l===level?action('s'+i,s,title===s?'bk-active':''):'').join('')+'</div>'+custom+preview+foot;
+ }
+ const body=()=>manager?stacks():draft();
+ function init(root){
+  const box=root.querySelector('.bk');
+  const get=x=>box.querySelector(x);
+  function refresh(){box.innerHTML=body()}
+  function update(){
+   const t=get('[data-bktitle]'),q=get('[data-bkqty]'),cat=get('[data-bkinput="catalog"]');
+   if(t)t.textContent=title||generic;
+   if(q)q.textContent=volumes(level);
+   if(cat)cat.value=spells.findIndex(([s,l])=>title===s&&level===l);
+   for(const b of box.querySelectorAll('[data-bk^="s"]'))b.classList.toggle('bk-active',spells[+b.dataset.bk.slice(1)]?.[0]===title);
+  }
+  function choose(i){
+   if(i<0)title='';else [title,level]=spells[i];
+   const t=get('[data-bkinput="title"]'),l=get('[data-bkinput="level"]');
+   if(t)t.value=title;
+   if(l)l.value=level;
+   update();
+   if(i<0)t?.focus();
+  }
+  box.oninput=e=>{
+   const input=e.target.dataset.bkinput;
+   if(input==='title'){title=e.target.value.trim();update()}
+   if(input==='search'){
+    let count=0;
+    for(const b of box.querySelectorAll('.bk-search button')){
+     b.hidden=!b.textContent.toLowerCase().includes(e.target.value.trim().toLowerCase());
+     if(!b.hidden)count++;
+    }
+    get('[data-bkempty]').hidden=count!==0;
+   }
+  };
+  box.onchange=e=>{
+   const key=e.target.dataset.bkinput||'',v=+e.target.value;
+   if(key==='place')pos=v;
+   if(key.startsWith('loc')){picked=+key.slice(-1);states[picked]=v;refresh();notify(books[picked]+' · '+places[v])}
+   if(key==='level'){level=v;update()}
+   if(key==='catalog')choose(v);
+  };
+  box.onclick=e=>{
+   const b=e.target.closest('[data-bk]');if(!b)return;const k=b.dataset.bk;
+   if(k==='scroll'){notify('Spell scroll editor · Preview only');return}
+   if(k==='add'){notify((title||generic)+' · '+volumes(level)+' · Unassigned in this preview');return}
+   if(k==='one'||k==='both'){if(k==='both')states.fill(pos);else states[picked]=pos;notify((k==='both'?'Both sets':books[picked])+' · '+places[pos])}
+   if(k==='all')all=true;
+   if(k==='scope')all=!all;
+   if(k==='b0'||k==='b1'){picked=+k[1];all=false}
+   if(k==='next')stage++;
+   if(k==='back')stage--;
+   if(k.startsWith('p'))stage=+k[1];
+   if(k.startsWith('s')&&k!=='scope'){choose(+k.slice(1));return}
+   if(k.startsWith('l')){level=+k[1];title=spells.find(s=>s[1]===level)[0]}
+   refresh();
+   get('[data-bk="'+k+'"]')?.focus({preventScroll:true});
+  };
+ }
+ return {name,width,hint,html:wrap(body()),init};
+}
+function etching(kind){
+ const strokes={
+  moon:'<path d="M28 7a24 24 0 1 0 28 31A22 22 0 0 1 28 7Z" fill="#d9af5a20"/><path d="M17 24q-9 16 7 24M44 5l2 9 8 2-8 2-2 9-2-9-8-2 8-2zM32 26v8m-4-4h8M53 27v7m-3-4h6"/>',
+  fire:'<path d="M31 2c7 12-14 16-7 28C30 23 40 18 31 2ZM25 33v20h14V33Zm0 10c8 0 3-8 8-6s-1 9 6 11M13 53h38l-8 7H21ZM14 14l4 3M11 26h6M43 17l5-5M45 26h7"/>',
+  tome:'<path d="M4 12Q16 9 32 19Q47 9 60 12V53Q44 50 32 57Q18 50 4 53ZM32 19V57M10 21l16 5M10 29l16 5M10 37l16 5M38 26l16-5M38 34l16-5M38 42l16-5"/>',
+  star:'<circle cx="32" cy="32" r="27"/><path d="M32 9l4 18 18 5-18 4-4 18-4-18-18-4 18-5ZM16 16l7 7M48 16l-7 7M16 48l7-7M48 48l-7-7"/>'
+ };
+ return '<svg viewBox="0 0 64 64" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true">'+strokes[kind]+'</svg>';
+}
+function recoveryLayout(n){
+ const armor='Casting restrictions for armor and shields still apply.';
+ const end=(action='Confirm rest')=>'<button data-reset>Cancel</button><button class="primary" data-rest>'+action+'</button>';
+ const lore='Confirm that you slept comfortably for eight hours and studied by light for ten minutes per memorized spell level.';
+ const checklist=['Slept comfortably for eight hours','Had a light source for study','Studied for ten minutes per memorized spell level','Met armor and shield requirements'];
+ const art={
+  66:['Moon seal',444,'A single confirmation keeps a familiar nightly routine quick.',
+   `<div class="rest moon">${etching('moon')}<h2>Complete your rest?</h2><p>${lore}</p><div class="quiet">${armor}</div><div class="restfoot">${end()}</div></div>`],
+  67:['Night to morning',740,'A timeline separates the fixed sleep requirement from the variable study time.',
+   `<div class="rest strip67"><h2>Confirm recovery</h2><div class="steps66"><div>${etching("moon")}<b>8 hours</b><span>Comfortable sleep</span></div><div>${etching("fire")}<b>Light source</b><span>For your spellbook</span></div><div>${etching("tome")}<b>10 minutes</b><span>Per memorized spell level</span></div></div><div class="restfoot"><span class="quiet">${armor}</span>${end("Restore spells")}</div></div>`],
+  68:['Ritual checklist',474,'Check off each requirement before confirming a disputed or interrupted rest.',
+   `<div class="rest check68"><div><span id="count68" class="eyebrow">0 of 4 complete</span><h2>Rest &amp; study</h2></div><div>${checklist.map(c=>'<label><input type="checkbox">'+c+'</label>').join('')}</div><div class="restfoot">${end()}</div></div>`],
+  69:['At the inn',700,'The illustration sets the scene while a narrow column keeps the decision easy to find.',
+   `<div class="lodge69"><div class="inn"><strong>8 hours</strong><small>of comfortable sleep</small></div><div class="rest"><div><span class="eyebrow">Magic-User</span><h2>Morning study</h2></div><p>After sleeping, study by light for ten minutes per memorized spell level. Today, that’s ten minutes for Read Languages.</p><div class="quiet">${armor}</div><div class="restfoot">${end("Rest and study complete")}</div></div></div>`],
+  70:['Slot preview',530,'See precisely which spell will become ready before confirming recovery.',
+   `<div class="rest"><h2>Restore one spell?</h2><div class="before70">${etching('star')}<strong>Read Languages<small>Level 1 · Expended</small></strong><b>→ Ready</b></div><p>${lore} ${armor}</p><div class="restfoot">${end("Restore Read Languages")}</div></div>`]
+ }[n];
+ const [name,width,hint,html]=art;
+ return {name,width,hint,html,init(root){
+  const button=root.querySelector('[data-rest]');
+  if(n===68){
+   const update=()=>{const total=root.querySelectorAll('input:checked').length;button.disabled=total!==4;root.querySelector('#count68').textContent=total+' of 4 complete'};
+   root.querySelectorAll('input').forEach(field=>field.onchange=update);update();
+  }
+  button.onclick=()=>{hideMock();notify('Preview only · Read Languages is ready again.')};
+ }};
+}
+
+function prefsLayout(n){
+ const [name,width,hint]=[
+  ['Divided desk',783,'Compare your available slot and recovery controls with the notes and tracker on the right.'],
+  ['Three tabs',548,'Switch between related tools while keeping the save controls in place.'],
+  ['Foldout list',506,'Expand one or more sections to compare settings without leaving the list.'],
+  ['Guided setup',524,'Work through preparation, reference and display choices in sequence.'],
+  ['Book index',742,'Jump to a specific setting from the illustrated index.']
+ ][n-81];
+ const buttons='<div class="prefBtns"><button data-reset>Discard</button><button class="primary" data-task="save">Save</button></div>';
+ const slot='<div class="currentSlot"><i class="gem" aria-hidden="true"></i><div><b>Read Languages</b><small>Level 1 · 1 prepared · 1 ready</small></div></div>';
+ const start='<button data-task="start">Edit starting spells</button>';
+ const restore='<button data-task="rest">Confirm recovery</button>';
+ const catalog='<p>Browsing the catalogue leaves your known spells unchanged.</p><button data-task="catalogue">Open spell catalogue</button>';
+ const notes='<label>Spell notes<textarea rows="3" placeholder="Add a note…"></textarea></label>';
+ const illusion='<label>Show illusion checks below Thief Skills<select><option>Automatic</option><option>Always</option><option>Never</option></select></label><p data-illusion>Automatic shows checks for a Pixie or a character who knows an illusion. No illusion is currently recorded.</p>';
+ const group=(heading,body)=>'<div class="prefGroup">'+(heading?'<h3>'+heading+'</h3>':'')+body+'</div>';
+ const titled=(body,heading='Spell settings')=>'<div class="prefs pref'+n+'"><h2>'+heading+'</h2>'+body+'</div>';
+ const memorized=slot+'<div class="prefLinks">'+start+restore+'</div><p>Restore spent spells only after completing rest and study.</p>';
+ const labels=['Slots','Catalogue','Display'];
+ const parts=[group('',memorized),group('',catalog+notes),group('Illusion tracker',illusion)];
+ const nav=labels=>labels.map((x,i)=>'<button data-pane="'+i+'" aria-pressed="'+(i===0)+'">'+x+'</button>').join('');
+ const pages=values=>values.map((v,i)=>'<div '+(i?'hidden ':'')+'data-sheet="'+i+'">'+v+'</div>').join('');
+ let html;
+ if(n===81)html=titled('<div class="prefCols">'+group('Spell slots',memorized+catalog)+group('Notes & display',notes+illusion)+'</div>'+buttons);
+ if(n===82)html=titled('<div class="prefTabs">'+nav(labels)+'</div>'+pages(parts)+buttons);
+ if(n===83)html=titled([['Spell slots',memorized],['Reference catalogue',catalog],['Spell notes',notes],['Illusion tracker',illusion]].map(([label,area],i)=>'<details '+(i?'':'open')+'><summary>'+label+'</summary>'+group('',area)+'</details>').join('')+buttons);
+ if(n===84)html=titled('<div class="rail">'+nav(['1 · Prepare','2 · Reference','3 · Display'])+'</div>'+pages([group('Review your slots',memorized),group('Check your sources',catalog+notes),group('Set tracker visibility',illusion)])+'<div class="prefBtns"><button data-reset>Discard</button><button data-prevpane hidden>Back</button><button class="primary" data-forward>Next →</button></div>');
+ if(n===85)html='<div class="prefs pref85"><aside><h2>Spell settings</h2>'+nav(['Slots','Sources','Notes','Illusions'])+'</aside><div class="page85">'+pages([group('Spell slots',memorized),group('Catalogue',catalog),group('Spell notes',notes),group('Illusions',illusion)])+buttons+'</div></div>';
+ return {html,name,width,hint,init(root){
+  let current=0;
+  const all=s=>root.querySelectorAll(s),get=s=>root.querySelector(s);
+  const setPane=i=>{
+   current=i;
+   all('[data-pane]').forEach(t=>t.setAttribute('aria-pressed',+t.dataset.pane===i));
+   all('[data-sheet]').forEach(t=>t.hidden=+t.dataset.sheet!==i);
+   if(n===84){get('[data-prevpane]').hidden=i===0;get('[data-forward]').textContent=i===2?'Save':'Next →'}
+  };
+  all('[data-pane]').forEach(b=>b.onclick=()=>setPane(+b.dataset.pane));
+  const select=get('.prefs select'),note=get('[data-illusion]'),automatic=note.textContent;
+  select.onchange=()=>note.textContent=[automatic,'Illusion checks will appear below Thief Skills.','Illusion checks will stay hidden.'][select.selectedIndex];
+  function finish(){hideMock();notify('Preview only · Your character is unchanged.')}
+  if(n===84){
+   get('[data-prevpane]').onclick=()=>setPane(current-1);
+   get('[data-forward]').onclick=()=>current===2?finish():setPane(current+1);
+  }
+  all('[data-task]').forEach(btn=>btn.onclick=()=>{
+   if(btn.dataset.task==='rest'){location.hash=66;return}
+   if(btn.dataset.task==='save'){finish();return}
+   const start=btn.dataset.task==='start';
+   const editor=document.createElement('div');
+   editor.className='prefs';
+   editor.innerHTML=start?'<h2>Starting spells</h2><p>Read Languages · Learned</p><p>Read Magic · Learned</p><p>Hold Portal · Failed</p>':'<h2>Spell catalogue</h2><label>Find a spell<input placeholder="Search by name"></label><div></div>';
+   if(!start){
+    const field=editor.querySelector('input');
+    const search=()=>editor.querySelector('div').innerHTML=['Detect Magic','Fireball','Hold Portal','Invisibility','Read Languages','Read Magic'].filter(n=>n.toLowerCase().includes(field.value.toLowerCase())).map(t=>'<p>'+t+'</p>').join('')||'No sample spells found.';
+    field.oninput=search;search();
+   }
+   const back=document.createElement('button');
+   back.textContent='← Back to settings';
+   const parent=get('.prefs');
+   back.onclick=()=>{editor.remove();parent.hidden=false;btn.focus()};
+   parent.hidden=true;editor.append(back);root.append(editor);(editor.querySelector('input')||back).focus();
+  });
+ }};
+}
+
+const editorRoot=document.getElementById('window');
+const galleryFamily=document.getElementById('family');
+const galleryFeedback=document.getElementById('feedback');
+const reopenButton=document.getElementById('reopen');
+let timer13;
+function notify(message){
+ clearTimeout(timer13);
+ galleryFeedback.textContent=message;
+ galleryFeedback.hidden=false;
+ timer13=setTimeout(()=>galleryFeedback.hidden=true,2800);
+}
+function hideMock(){
+ editorRoot.hidden=true;
+ reopenButton.hidden=false;
+ reopenButton.focus();
+}
+function fitMock(){
+ const height=Math.max(...['.bar','.review'].map(s=>document.querySelector(s).getBoundingClientRect().height));
+ document.documentElement.style.setProperty('--room',Math.ceil(height*2+22)+'px');
+}
+function renderGallery(){
+ const ID=Number(location.hash.slice(1));
+ const n=Number.isInteger(ID)&&ID>=66&&ID<=85?ID:66;
+ const first=n-(n-66)%5;
+ const data=(n<=70?recoveryLayout:n<=80?bookLayout:prefsLayout)(n);
+ galleryFamily.value=first;
+ const family=galleryFamily.options[galleryFamily.selectedIndex].text;
+ document.title=n+' · '+family+' · Character Glass';
+ document.getElementById('numbers').innerHTML=Array.from({length:5},(_,i)=>'<a href="#'+(first+i)+'" '+(n===first+i?'aria-current="page"':'')+'>'+(first+i)+'</a>').join('');
+ document.getElementById('prev').href='#'+(n===66?85:n-1);
+ document.getElementById('next').href='#'+(n===85?66:n+1);
+ document.getElementById('caption').textContent=n+' · '+data.name;
+ document.getElementById('hint').textContent=data.hint;
+ editorRoot.hidden=false;
+ galleryFeedback.hidden=true;
+ reopenButton.hidden=true;
+ editorRoot.setAttribute('aria-label',family+' · '+data.name);
+ editorRoot.style.width=data.width+'px';
+ const scene=document.createElement('div');
+ scene.innerHTML=data.html;
+ editorRoot.replaceChildren(scene);
+ const close=document.createElement('button');
+ close.id='closeMock';close.type='button';close.setAttribute('aria-label','Close preview');close.textContent='×';close.onclick=hideMock;
+ editorRoot.prepend(close);
+ scene.querySelectorAll('[data-reset]').forEach(b=>b.onclick=hideMock);
+ if(data.init)data.init(scene);
+ editorRoot.scrollTop=0;
+ fitMock();
+}
+galleryFamily.onchange=()=>{location.hash=galleryFamily.value};
+reopenButton.onclick=renderGallery;
+document.getElementById('numbers').addEventListener('click',event=>{if(event.target.getAttribute('aria-current'))renderGallery()});
+window.addEventListener('hashchange',renderGallery);
+window.addEventListener('resize',fitMock);
+window.addEventListener('keydown',e=>{
+ if(e.altKey||e.metaKey||e.ctrlKey||e.target.closest('input,textarea,select,[contenteditable]'))return;
+ if(e.key==='Escape')hideMock();
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();document.getElementById(e.key==='ArrowLeft'?'prev':'next').click()}
+});
+renderGallery();
+</script>
+</body>
+</html>
