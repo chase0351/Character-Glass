@@ -1,0 +1,62 @@
+{
+ "assets/monsters-ankhegs-190537f8ab2f19d3.avif": {
+  "bytes": 2304862,
+  "sha256": "190537f8ab2f19d354448f6ec1d3598f3b97dd93b1d883abff92cb2415455c78",
+  "master": "monsters-13/ankhegs.png"
+ },
+ "assets/monsters-bulettes-a144770326b1f299.avif": {
+  "bytes": 2467525,
+  "sha256": "a144770326b1f299cc7ab395feb5cab141756f48ade049649e1417403aa909d8",
+  "master": "monsters-13/bulettes.png"
+ },
+ "assets/monsters-giant-beetles-c842d8c25cdbee5f.avif": {
+  "bytes": 2112587,
+  "sha256": "c842d8c25cdbee5f426ced5d8ce04a9e7f1f0b631bcdd0d7f969be22aa0aa692",
+  "master": "monsters-13/giant-beetles.png"
+ },
+ "assets/monsters-giant-ticks-0420597e2f3ade0e.avif": {
+  "bytes": 1703929,
+  "sha256": "0420597e2f3ade0e1953bb11d0e9f78e6a14e226f2eddfc1f3c74d3bdf5d5916",
+  "master": "monsters-13/giant-ticks.png"
+ },
+ "assets/monsters-large-insects-animals-ba54dfb991e9bb0f.avif": {
+  "bytes": 1604178,
+  "sha256": "ba54dfb991e9bb0f503c6f59bebd6ee0605781fb4a140ed340098d87cd3f3d15",
+  "master": "monsters-13/large-insects-animals.png"
+ },
+ "assets/monsters-small-insects-animals-f240c5569869025f.avif": {
+  "bytes": 1727334,
+  "sha256": "f240c5569869025f683666fb01576a9939a97d03e0fa0e381e9e2e95269c399b",
+  "master": "monsters-13/small-insects-animals.png"
+ },
+ "assets/monsters-phase-spiders-82931cca051ec11a.avif": {
+  "bytes": 1853022,
+  "sha256": "82931cca051ec11ad5f7ee6170d34398c38acaef75b65a878aef9dd77f021786",
+  "master": "monsters-13/phase-spiders.png"
+ },
+ "assets/monsters-water-spiders-f315553f7f6a1693.avif": {
+  "bytes": 1911157,
+  "sha256": "f315553f7f6a1693bb710ea6b9d66d507ba537a1acb9ae4009914d5712a5f423",
+  "master": "monsters-13/water-spiders.png"
+ },
+ "assets/monsters-rust-monsters-3aebdf59f7af0d9d.avif": {
+  "bytes": 1863848,
+  "sha256": "3aebdf59f7af0d9da13bcc38b6d4890fc214964bc75935cf9a5bbc1df532db40",
+  "master": "monsters-13/rust-monsters.png"
+ },
+ "assets/monsters-umber-hulks-d350c1ebe97476b6.avif": {
+  "bytes": 2161409,
+  "sha256": "d350c1ebe97476b6444db12f2e5cc1ff0bbeb5b7301d23fedf56beed77c5a80c",
+  "master": "monsters-13/umber-hulks.png"
+ },
+ "assets/monsters-remorhaz-3ef0417990b71661.avif": {
+  "bytes": 2022362,
+  "sha256": "3ef0417990b716612040a0a38a12bbab50a10f686f7406e3302980c38cd4e4aa",
+  "master": "monsters-13/remorhaz.png"
+ },
+ "assets/monsters-purple-worms-c8ef46904df76367.avif": {
+  "bytes": 2215865,
+  "sha256": "c8ef46904df76367dcdd21d2af0a34ba701b47f2d93816ae939ec8cc2f97af64",
+  "master": "monsters-13/purple-worms.png"
+ }
+}

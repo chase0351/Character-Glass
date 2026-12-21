@@ -33,11 +33,11 @@ assert set(asset.findall(scroll_gallery)) <= paths
 assert all(f"{n}:[" in scroll_gallery for n in range(101, 106))
 for release in (hosted, offline):
     for control in ('data-xp86-page', 'cg-settings91', 'data-cover96',
-                    'sc10-letter', 'sc10-class', 'sc10-book', 'sc10-source', 'sc10-level'):
+                    'sc10-browse', 'pick-book-spell', 'review-draft'):
         assert control in release, f'Missing window or filter: {control}'
 assert 'check("encounter","Avoid Surprise"' in hosted and 'cg-pixie-pick14' in hosted
 batch = set()
-for number in ('09', '10', '11', '12'):
+for number in ('09', '10', '11', '12', '13'):
     manifest = Path(__file__).resolve().parent.parent / f'artwork/monsters-{number}.json'
     group = json.loads(manifest.read_text(encoding='utf-8'))
     assert len(group) == 12
@@ -49,8 +49,8 @@ def get_portraits(html):
 
 portraits = get_portraits(hosted)
 new_ids = {k for k, v in portraits.items() if v['src'] in batch}
-assert len(new_ids) == len(batch) == 48
-assert len(portraits) >= 143 and portraits.keys() == get_portraits(offline).keys()
+assert len(new_ids) == len(batch) == 60
+assert len(portraits) >= 155 and portraits.keys() == get_portraits(offline).keys()
 for label, html in [('hosted', hosted), ('offline', offline)]:
     print(label, len(html.encode()), 'bytes,', len(portraits), 'portraits')
 print(len(paths), 'unique assets')
@@ -60,7 +60,7 @@ if not chrome:
 # The test copy exposes only the Bestiary renderer. Load every illustration
 # before the load event, including those normally shown only on selection.
 probe = """<script>
-window.addEventListener('load',()=>{
+window.addEventListener('load',async()=>{
  const finish=text=>{
    const out=document.createElement('output');
    out.id='glass-result';
@@ -116,6 +116,37 @@ window.addEventListener('load',()=>{
     try{scrolls.normalize(bad)}catch{rejected=true}
     if(!rejected)throw Error('Invalid scroll accepted');
   }
+  // Exercise the same catalogue and reader as the live sheet without adding an inventory item.
+  const inv=window.InventoryMerged;
+  const trialScroll=scrolls.draft({catalogId:'cg-spell-scroll'},null,false,()=>2);
+  inv.openModal('Add spell scroll','<div id="item-page-scroll"></div>');
+  const editor=document.getElementById('item-page-scroll');
+  scrolls.editor(editor,trialScroll,false);
+  await Promise.resolve();
+  const first=document.querySelector('#cg-book-spell-results [data-action="read-book-spell"]');
+  if(!first||!document.getElementById('cg-book-spell-letter'))throw Error('Scroll did not open the spell catalogue');
+  first.click();
+  const add=document.querySelector('#cg-spell-reader [data-action="pick-book-spell"]');
+  if(!add||document.querySelector('#cg-spell-reader [data-action="learn-book-spell"]'))throw Error('Scroll reader actions');
+  add.click();
+  if(!editor.isConnected||trialScroll.entries[0]?.spellId!==first.dataset.id)throw Error('Scroll lost its catalogue selection');
+  document.getElementById('sc10-browse').click();
+  document.querySelector('[data-action="review-draft"]').click();
+  if(!editor.isConnected||scrolls.normalize(trialScroll).entries.length!==1||trialScroll.capacity!==2)
+    throw Error('Scroll draft changed on return');
+  inv.closeModal();
+  inv.addFromSpellbooks('book');
+  const field=document.getElementById('cg-book-browse13');
+  if(!field||field.value!=='')throw Error('Expected empty spellbook field');
+  field.click();
+  const pick=document.querySelector('#cg-book-spell-results [data-action="pick-book-spell"]');
+  if(!pick)throw Error('Missing spellbook catalogue');
+  pick.click();
+  if(!field.isConnected||!field.value||field.value!==document.getElementById('cg-book-title11').value)
+    throw Error('Book did not receive the chosen spell');
+  document.getElementById('cg-book-clear13').click();
+  if(field.value)throw Error('Book retained cleared spell');
+  inv.closeModal();
   finish('GLASS_CHECK_OK');
  }catch(e){finish('GLASS_CHECK_FAILED '+e.message)}
 });
@@ -143,7 +174,7 @@ with ThreadingHTTPServer(('127.0.0.1', 0), handler) as server:
                 if result.returncode or b'<output id="glass-result">GLASS_CHECK_OK</output>' not in result.stdout:
                     print(result.stderr[-900:], result.stdout[:400])
                     raise RuntimeError(mode + ' browser check failed')
-                print(mode, 'sheet opened, all portraits loaded, 239 entries and 274 stat rows verified, volume counts and scroll limits passed')
+                print(mode, 'sheet opened, all portraits loaded, 239 entries and 274 stat rows verified, volume counts, scroll limits and catalogue selection passed')
             finally:
                 page.unlink(missing_ok=True)
     server.shutdown()
