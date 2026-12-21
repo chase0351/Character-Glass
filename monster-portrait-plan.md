@@ -20,9 +20,10 @@ Every Bestiary entry gets one illustration beside its statistics, using the Aeri
 | Batch 13 | 12 | Added insects and burrowers |
 | Batch 14 | 12 | Added river life and undersea folk |
 | Batch 15 | 12 | Added marine giants |
-| Batches 16–20 | 60 | Five groups of twelve |
+| Batch 16 | 12 | Added Sharks I |
+| Batches 17–20 | 48 | Four groups of twelve |
 
-The updated app has 179 illustrated entries. Separately, 38 entries have published art. The two groups can overlap.
+The updated app has 191 illustrated entries. Separately, 38 entries have published art. The two groups can overlap.
 
 ## Layout and source rules
 
@@ -306,20 +307,22 @@ Blackmoor describes a long-necked Elasmosaurus and a short-necked, large-headed 
 
 ### Batch 16 · Sharks I
 
-Use a consistent three-quarter angle. Compare snout, teeth, first dorsal fin, and markings. Verify the catalogue’s historical names before choosing a species.
+[Gallery](https://chase0351.github.io/Character-Glass/monster-art-16.html) · [Download the PNG masters](https://chase0351.github.io/Character-Glass/Character-Glass-Batch-16.zip)
 
-- [ ] Basking/Bone Shark (`basking-bone-shark`)
-- [ ] Bay Shark (`bay-shark`)
-- [ ] Black-Tip Sharks (`black-tip-sharks`) · small, large
-- [ ] Bronze Whaler (`bronze-whaler`)
-- [ ] Brown Whaler (`brown-whaler`)
-- [ ] Bull Shark (`bull-shark`)
-- [ ] Ganges River Shark (`ganges-river-shark`)
-- [ ] Giant Sharks (`giant-sharks`)
-- [ ] Great Blue Shark (`great-blue-shark`) · river, deep
-- [ ] Great White Shark (`great-white-shark`)
-- [ ] Lemon Shark (`lemon-shark`)
-- [ ] Maco Shark (`maco-shark`) · river, deep
+The bronze Bay Shark, yellow Lemon Shark and cobalt Maco follow the color notes in Modron, p. 28. The Bay Shark and Brown Whaler use the dusky shark and sandbar shark as visual models. A scarred prehistoric shark represents the Giant Sharks of Blackmoor, p. 14. The Black-Tip, Great Blue and Maco variants share one portrait per entry across their six stat rows.
+
+- [x] Basking/Bone Shark (`basking-bone-shark`)
+- [x] Bay Shark (`bay-shark`)
+- [x] Black-Tip Sharks (`black-tip-sharks`) · small, large
+- [x] Bronze Whaler (`bronze-whaler`)
+- [x] Brown Whaler (`brown-whaler`)
+- [x] Bull Shark (`bull-shark`)
+- [x] Ganges River Shark (`ganges-river-shark`)
+- [x] Giant Sharks (`giant-sharks`)
+- [x] Great Blue Shark (`great-blue-shark`) · river, deep
+- [x] Great White Shark (`great-white-shark`)
+- [x] Lemon Shark (`lemon-shark`)
+- [x] Maco Shark (`maco-shark`) · river, deep
 
 ### Batch 17 · Sharks II and rays
 

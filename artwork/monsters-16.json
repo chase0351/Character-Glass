@@ -1,0 +1,62 @@
+{
+ "assets/monsters-basking-bone-shark-2b904c707755c58a.avif": {
+  "bytes": 1200383,
+  "sha256": "2b904c707755c58ada684951e48f914c331b4dcad22d9b4b8ee028676ba66126",
+  "master": "monsters-16/basking-bone-shark.png"
+ },
+ "assets/monsters-bay-shark-905b69bf786db4a8.avif": {
+  "bytes": 752175,
+  "sha256": "905b69bf786db4a8f168f83139158c45564c4366de32280d9f16b25db68ced3d",
+  "master": "monsters-16/bay-shark.png"
+ },
+ "assets/monsters-black-tip-sharks-ed86378ccc62cb60.avif": {
+  "bytes": 914600,
+  "sha256": "ed86378ccc62cb6079d07ed85baa0f9d902db8fd068f68cadbfddb6b4ca9b544",
+  "master": "monsters-16/black-tip-sharks.png"
+ },
+ "assets/monsters-bronze-whaler-36f661b3c8079585.avif": {
+  "bytes": 875836,
+  "sha256": "36f661b3c807958599c2ccbd43e8874a671c9c74d1fcc4ea8f50ceaf18c238d7",
+  "master": "monsters-16/bronze-whaler.png"
+ },
+ "assets/monsters-brown-whaler-da9d1a8ca89c299e.avif": {
+  "bytes": 984114,
+  "sha256": "da9d1a8ca89c299e35c51a8387f2f60ecfe3b35091917354ccecd6a7b8e34d51",
+  "master": "monsters-16/brown-whaler.png"
+ },
+ "assets/monsters-bull-shark-cda9f22f692475d2.avif": {
+  "bytes": 1151303,
+  "sha256": "cda9f22f692475d2767b00e5675a319334798473602f816a7f630d80dd809e3b",
+  "master": "monsters-16/bull-shark.png"
+ },
+ "assets/monsters-ganges-river-shark-81980fa63cb35ded.avif": {
+  "bytes": 1080974,
+  "sha256": "81980fa63cb35ded0cb18a449c7959b0b5a9ac6fc5feb62b8f863572d003e4f7",
+  "master": "monsters-16/ganges-river-shark.png"
+ },
+ "assets/monsters-giant-sharks-7195b2928d66250a.avif": {
+  "bytes": 1401514,
+  "sha256": "7195b2928d66250a57d87107309e6137c3235094e33a17dbcd05c18ad88c91a1",
+  "master": "monsters-16/giant-sharks.png"
+ },
+ "assets/monsters-great-blue-shark-6e55d31aaa192b56.avif": {
+  "bytes": 873207,
+  "sha256": "6e55d31aaa192b56f741b2caf6866e060fad838cfc5bafabeb2fae4f7c1e6256",
+  "master": "monsters-16/great-blue-shark.png"
+ },
+ "assets/monsters-great-white-shark-f848f713cc6f43c6.avif": {
+  "bytes": 1145084,
+  "sha256": "f848f713cc6f43c6b0a4f70c60cd71d92752ee7b6b062bb7abb20e98c3293770",
+  "master": "monsters-16/great-white-shark.png"
+ },
+ "assets/monsters-lemon-shark-7f8374d65ec85605.avif": {
+  "bytes": 1002874,
+  "sha256": "7f8374d65ec856051b1cfcf80fe14e7bd1f010d8424365e9c246f23ccd3004cf",
+  "master": "monsters-16/lemon-shark.png"
+ },
+ "assets/monsters-maco-shark-f1cd6fc446a2fc63.avif": {
+  "bytes": 1022711,
+  "sha256": "f1cd6fc446a2fc630c3c15a4e6933765710a3d55f53497dc88be40255208a0a1",
+  "master": "monsters-16/maco-shark.png"
+ }
+}
