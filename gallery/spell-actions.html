@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Spell actions · Character Glass</title>
+<style>
+:root{color-scheme:dark;--gold:#edcc8d;--ink:#f6eede;--muted:#c1b7a9;--line:#655036;--dim:#42382e;--red:#f5b6a2;--black:#100e0f;--sans:Arial,Helvetica,sans-serif;--art:url("assets/spells-a0d49b6499e59114.avif");font:16px/1.4 Georgia,"Times New Roman",serif}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:#09090b;color:var(--ink)}
+a,button{font:inherit;color:inherit;cursor:pointer;text-decoration:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+button{border:1px solid var(--line);background:#151316;min-width:0;padding:.6rem .8rem;display:flex;gap:10px;align-items:center;justify-content:center}
+button:hover,a:hover{color:#fff8cb;border-color:var(--gold);background:#28221d}
+a:focus-visible,button:focus-visible{outline:2px solid #f8da95;outline-offset:3px;z-index:3}
+h1,h2,h3,p{margin:0;font-weight:400}h2{font-size:clamp(1.6rem,4vw,2rem);line-height:1.12;color:var(--gold);text-wrap:balance}
+svg{width:1.25rem;height:1.25rem;flex:none;stroke:currentColor;fill:none;stroke-width:1.45;stroke-linecap:round;stroke-linejoin:round}
+em{font-style:normal;color:var(--gold)}
+small,.label{font:600 11px/1.35 var(--sans);color:var(--gold);letter-spacing:.135em;text-transform:uppercase}
+.bar,.review{position:fixed;z-index:4;left:0;width:100%;background:#0f0e11f7;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px clamp(14px,4vw,64px)}
+.bar{top:0;border-bottom:1px solid var(--dim)}
+h1{display:flex;align-items:center;gap:14px;font-size:20px}
+h1>svg{width:34px;height:34px;color:var(--gold)}h1 small{display:block;font-size:10px}
+nav,nav a,.review a{display:flex;gap:5px;align-items:center;justify-content:center}
+nav a,.review a{border:1px solid var(--dim);min-width:44px;min-height:42px;color:#dad1c2}
+nav a[aria-current]{color:#271805;background:var(--gold);border-color:#ffecbc;font-weight:700}
+.review{bottom:0;border-top:1px solid var(--dim)}
+.review a{border:0;min-width:44px}.review a svg{width:26px;height:26px}
+.review>div{display:grid;gap:5px;text-align:center}.review h3{font-size:20px;color:var(--gold)}
+.review p{color:var(--muted);font:14px/1.4 var(--sans);max-width:620px;text-wrap:balance}
+.sheet{position:fixed;inset:95px 2vw 0;pointer-events:none;filter:blur(1.75px);opacity:.28;max-width:1160px;margin:auto;font-size:17px}
+.profile,.panel>div{display:flex;align-items:center;gap:16px;border-bottom:1px solid #716959;padding:12px}
+.profile b{font-size:24px}.profile span{margin-left:auto}.sheet article{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:20px 0}
+.panel{border:1px solid #5c534e;padding:8px}.panel b{font-size:20px;margin-right:auto;color:var(--gold)}
+.sheet .magic{gap:10px}.sheet .magic span{background:#302819;padding:6px 14px}
+.sheet .art{width:45px}.sheet .active{background:#5f4834}.sheet .slot{width:46px;height:46px;border:1px dashed #b49a75}
+main{position:fixed;inset:0;display:grid;place-items:center;background:radial-gradient(ellipse,#17121852,#0006)}
+#window{position:relative;background:var(--black);border:1px solid #9b794b;box-shadow:0 22px 72px #000,0 0 0 3px #090908;max-width:calc(100vw - 28px);max-height:calc(100dvh - var(--room,230px));overflow:auto;scrollbar-width:thin;scrollbar-color:#7f6640 transparent;overscroll-behavior:contain}
+.close{position:absolute;top:10px;right:10px;z-index:1;width:36px;min-height:36px;padding:0;border:1px solid transparent;background:none;color:var(--muted)}
+.close:hover{border-color:var(--line)}
+.art{width:64px;aspect-ratio:1;flex:none;background:var(--art) 40% 0/600% 600% #1e151c;box-shadow:0 0 0 1px #a68652}
+[data-cmd=cast],.primary{background:linear-gradient(120deg,#f6db9b,#dcb06d);color:#2b1b09;border-color:#f5d497;font-weight:bold}
+[data-cmd=cast]:hover,.primary:hover{background:#ffdf9f;color:#201404}
+[data-cmd=remove]{color:var(--red)}[data-cmd=remove]:hover{background:#321b18;color:#ffd8c9;border-color:#c78970}
+.info{display:grid;gap:5px}
+.title{display:flex;align-items:center;gap:17px;padding-right:32px}
+.kicker{font:13px/1.4 var(--sans);color:var(--muted)}
+/* 61 · Scanning a list */
+.ledger{width:390px;padding:26px}
+.ledger .title{padding-bottom:22px}
+.ledger .art{width:49px}
+.ledger h2{font-size:26px}
+.ledger .actions{display:grid;gap:6px}
+.ledger [data-cmd]{position:relative;text-align:left;justify-content:flex-start;padding:13px 16px;gap:15px;border-color:transparent}
+.ledger [data-cmd]::after{content:'›';font-size:24px;margin-left:auto;line-height:.7}
+.ledger [data-cmd=remove]{margin-top:10px;border-top:1px solid var(--dim);background:transparent;padding-bottom:6px}
+.ledger [data-cmd=remove]:hover{background:#321b18}
+/* 62 · Illustration beside actions */
+.folio{display:grid;grid-template-columns:45fr 55fr;width:690px}
+.portrait{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;gap:12px;min-height:330px;padding:24px;background:#130e15}
+.portrait::before,.portrait::after{content:"";position:absolute;inset:0;z-index:-1}
+.portrait::before{background:var(--art) 40% 0/600% 600%;width:100%;aspect-ratio:1;top:0}
+.portrait::after{background:linear-gradient(transparent 18%,#0e080b77 48%,#0e090bf0 76%)}
+.portrait p{color:#e1d5cc}
+.folio .actions{display:grid;align-content:center;padding:46px 26px 24px;gap:8px;border-left:1px solid var(--dim)}
+.folio [data-cmd]{padding:13px;justify-content:flex-start}
+.folio [data-cmd=cast]{font-size:20px;justify-content:center}
+.folio [data-cmd=remove]{background:transparent;border:0;justify-content:center;padding:12px 0 0}
+.folio .label{margin:12px 0 3px}
+/* 63 · Spatial menu */
+#window.compass{width:630px;padding:24px 20px 28px;text-align:center;background:radial-gradient(ellipse at 50% 55%,#322436,#15111b 37%,#0d0b10 76%)}
+.compass h2{margin:4px 34px 0}
+.wheel{display:grid;grid-template-columns:1fr .9fr 1fr;grid-template-rows:1fr 1.45fr 1fr;position:relative;isolation:isolate;align-items:center;justify-items:center;gap:10px;height:320px;margin-top:12px}
+.wheel .orbit{position:absolute;left:50%;top:50%;width:min(62%,300px);height:auto;transform:translate(-50%,-50%);z-index:-1;stroke:#9d7647;stroke-width:.7}
+.wheel .art{grid-area:2/2;width:min(77%,88px);border-radius:50%;box-shadow:0 0 0 4px #201623,0 0 0 5px #cf9c55,0 0 0 10px #0b0b0f,0 0 0 11px #81583e,0 0 23px 14px #9e597835}
+.wheel [data-cmd]{padding:11px 14px;line-height:1.22;min-height:50px}
+.wheel [data-cmd=cast]{grid-area:1/1/2/4;min-width:148px;font-size:20px}
+.wheel [data-cmd=remove]{grid-area:3/1/4/4;padding:12px 20px}
+.wheel [data-cmd=info],.wheel [data-cmd=catalogue]{width:100%;min-height:84px;max-width:170px;flex-direction:column;gap:7px;background:#201924}
+.wheel [data-cmd=info]{grid-area:2/1}
+.wheel [data-cmd=catalogue]{grid-area:2/3}
+.wheel [data-cmd=info] svg,.wheel [data-cmd=catalogue] svg{color:var(--gold)}
+/* 64 · Single action strip */
+.strip{width:795px;padding:20px 22px}
+.strip .title{padding-bottom:16px}
+.strip .art{width:46px}
+.strip h2{font-size:27px}
+.strip .actions{display:flex;border-top:1px solid var(--dim);gap:6px;padding-top:16px;align-items:stretch}
+.strip [data-cmd]{padding:10px 12px;line-height:1.15;gap:7px}
+.strip [data-cmd=cast]{margin-left:auto;min-width:110px}
+.strip [data-cmd=remove]{border-color:transparent;background:none}
+.strip [data-cmd=remove]:hover{border-color:#bf8e7c}
+/* 65 · Reading pane */
+#window.manuscript{width:500px;background:#171111;padding:6px}
+.page{isolation:isolate;position:relative;background:radial-gradient(ellipse at 60% 25%,#fff0cf,#e6cd9f 90%);color:#462916;padding:28px clamp(15px,4vw,36px) 20px}
+.page::before{content:"";position:absolute;inset:7px;border:1px solid #8e653f77;z-index:-1}
+.manuscript .close,.page small{color:#694527}
+.manuscript .close:hover{color:#281914;background:#cfb281}
+.page h2{color:#412617;margin-top:9px;font-size:34px}
+.page p{font-size:18px;line-height:1.45;margin:18px 0 12px}
+.page button{background:none;padding:7px 0;justify-content:flex-start;border:0;color:#593110;text-align:left;text-decoration:underline;text-underline-offset:3px}
+.page button:hover{color:#190f0b}
+.page button:focus-visible{outline-color:#724122}
+.page .links{display:flex;align-items:center;gap:12px 26px;flex-wrap:wrap;border-top:1px solid #76522c66;padding-top:6px}
+.page .sigil{float:right;margin:-10px 0 6px 12px;color:#936642;width:74px;height:74px}
+.manuscript .foot{padding:14px;display:flex;justify-content:space-between;align-items:center;gap:9px}
+.manuscript [data-cmd=cast]{min-width:130px;font-size:19px;order:2}
+.manuscript [data-cmd=remove]{background:transparent;border:0;padding:6px;text-align:left}
+/* Disposable command previews */
+.sample{width:440px;padding:30px;display:grid;gap:16px}
+.sample h2{padding-right:30px}
+.sample p,details{line-height:1.5;color:#d3c9be}
+.sample summary{cursor:pointer;color:#f0d5a3;padding:7px 0}
+.sample details{border-bottom:1px solid var(--dim);padding:0 0 6px}
+.sample button:not(.close){width:100%}
+[data-open]{color:var(--gold);background:var(--black)}
+@media(max-width:750px){
+ .strip .actions{display:grid;grid-template-columns:1fr 1fr}
+ .strip [data-cmd=cast]{margin:0}
+ .folio .actions{padding-inline:16px}
+ .bar,.review{padding:10px 14px}
+ .review p{font-size:13px}
+}
+@media(max-width:580px){
+ .sheet{inset:96px 0 0;width:160vw}
+ .bar{flex-direction:column;padding:8px;gap:6px}
+ h1{font-size:17px;gap:8px}h1>svg{width:22px;height:22px}h1 small{display:none}
+ nav a{min-height:38px}
+ .review{padding:10px 4px;gap:3px}.review a{min-width:34px}.review h3{font-size:17px}.review p{font-size:12px;line-height:1.3}
+ .folio{display:block;max-width:365px!important;width:calc(100vw - 28px)}
+ .folio .actions{padding:14px;gap:6px}
+ .folio [data-cmd]{padding:8px 12px}
+ .folio [data-cmd=remove]{padding:5px}
+ .folio .label{margin:3px 0}
+ .portrait{min-height:150px;padding:18px;gap:5px}
+ .portrait::before{width:100%;top:50%;translate:0 -43%}
+ .portrait::after{background:linear-gradient(0deg,#0f0a0ff0,#100b11b0 45%,transparent)}
+ .portrait h2{font-size:24px}
+ .folio .close{background:#120e14cc}
+ #window.compass{padding:18px 9px}
+ .compass h2{font-size:1.5rem}.compass small{display:block;padding-right:28px;padding-left:28px}
+ .wheel{grid-template-columns:1fr .8fr 1fr;gap:5px;height:268px}
+ .wheel .orbit{width:min(90%,275px)}
+ .wheel .art{width:min(64%,68px)}
+ .wheel [data-cmd]{padding:8px 4px;font-size:15px}
+ .wheel [data-cmd=cast]{font-size:18px;min-width:115px}
+ .wheel [data-cmd=remove]{padding:10px 14px}
+ .strip .actions{gap:4px}
+ .strip [data-cmd]{flex-direction:column;font-size:15px;padding-inline:5px}
+ .strip .title,.ledger .title{gap:12px;padding-right:36px}
+ .ledger,.strip{padding:20px 16px}
+ .strip h2,.ledger h2{font-size:clamp(20px,6.1vw,23px)}
+ .ledger [data-cmd]{padding:11px 9px}
+ .page .links{gap:2px 14px}
+ .page .links button{padding-block:5px}
+ .page .sigil{width:48px;height:48px;margin-top:0}
+ .page p{font-size:16px;margin-top:12px}
+ .page h2{font-size:27px}
+ .manuscript .foot{padding:8px}
+ .manuscript [data-cmd=cast]{min-width:90px}
+ .sample{padding:24px}
+}
+@media(max-height:560px){
+ h1,.review p{display:none}.bar{padding:4px;justify-content:center}.review{padding:2px 12px}
+ .review h3{font-size:16px}.review a,nav a{min-height:34px}
+ .folio .portrait{min-height:220px}
+}
+</style>
+</head>
+<body>
+<svg aria-hidden="true" style="position:absolute;width:0;height:0" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <symbol id="cast" viewBox="0 0 24 24"><path d="M12 2l2.7 7.3L22 12l-7.3 2.7L12 22l-2.7-7.3L2 12l7.3-2.7zM4 4l2 2m14-2-2 2M4 20l2-2m14 2-2-2"/></symbol>
+ <symbol id="remove" viewBox="0 0 24 24"><path d="M4 4h16v16H4zM8 12h8"/></symbol>
+ <symbol id="info" viewBox="0 0 24 24"><path d="M5 2h10l4 4v16H5zM14 2v5h5M8 11h8m-8 4h8m-8 4h5"/></symbol>
+ <symbol id="catalogue" viewBox="0 0 24 24"><path d="M12 6c-3-2-6-2-10-2v14c4 0 7 0 10 2 3-2 6-2 10-2V4c-4 0-7 0-10 2v14M5 8l4 1m-4 3 4 1m10-5-4 1m4 3-4 1"/></symbol>
+ <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+ <symbol id="left" viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></symbol>
+ <symbol id="right" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+ <symbol id="seal" viewBox="0 0 120 120">
+ <g stroke-width="1.1"><circle cx="60" cy="60" r="56"/><circle cx="60" cy="60" r="52" stroke-dasharray="1 4"/><circle cx="60" cy="60" r="45"/>
+ <path d="M60 5 76 44 115 60 76 76 60 115 44 76 5 60 44 44ZM28 28 60 40 92 28 80 60 92 92 60 80 28 92 40 60Z"/>
+ <circle cx="60" cy="60" r="17"/><path d="M46 60q14-18 28 0-14 18-28 0z"/><circle cx="60" cy="60" r="5"/></g></symbol>
+</defs></svg>
+<header class="bar">
+ <h1><svg aria-hidden="true"><use href="#seal"/></svg><span><small>Character Glass</small>Spell action previews</span></h1>
+ <nav aria-label="Layout choices">
+  <a href="#61" aria-label="61 · Command list">61</a>
+  <a href="#62" aria-label="62 · Illustrated folio">62</a>
+  <a href="#63" aria-label="63 · Compass">63</a>
+  <a href="#64" aria-label="64 · Action bar">64</a>
+  <a href="#65" aria-label="65 · Manuscript">65</a>
+ </nav>
+</header>
+<div class="sheet" aria-hidden="true">
+ <div class="profile"><b>Elira Venn</b> Human · Magic-User · 1st Level · Medium <span>Spells　 Vault / Accounts　 Sheet tools</span></div>
+ <div class="profile">Character　　 Skills　　 <em>Powers</em></div>
+ <article>
+  <div class="panel">
+   <div><b>Spells Known</b> Spellbooks　 Settings</div>
+   <div><svg><use href="#catalogue"/></svg>Magic-User</div>
+   <div class="magic"><span>1</span> 2　3　4　5　6　7　8　9</div>
+   <div class="active"><i class="art"></i>Read Languages</div>
+   <div><i class="art" style="background-position:60% 0"></i>Read Magic</div>
+  </div>
+  <div class="panel"><div><b>Spells Memorized</b>Rest</div>
+   <div>1 slot　　　 1 memorized　　　 1 ready</div>
+   <div><em>Level 1</em></div>
+   <div><i class="art"></i>Read Languages</div>
+   <div>Select a prepared spell to cast or remove it.</div>
+  </div>
+ </article>
+ <div class="panel"><div><b>Magic Powers</b>+ Add Power　　 Manage</div><div>No powers recorded.</div></div>
+</div>
+<main>
+ <section id="window" role="dialog" aria-labelledby="spellTitle" aria-describedby="variant" tabindex="-1"></section>
+ <button data-open hidden>Reopen Read Languages</button>
+</main>
+<footer class="review">
+ <a id="prev" aria-label="Previous design"><svg aria-hidden="true"><use href="#left"/></svg></a>
+ <div aria-live="polite"><h3 id="variant"></h3><p id="note"></p></div>
+ <a id="next" aria-label="Next design"><svg aria-hidden="true"><use href="#right"/></svg></a>
+</footer>
+<script>
+'use strict';
+const choices=[
+ ['ledger','Command list','Scan one column of commands. Extra space separates Remove preparation from everyday actions.'],
+ ['folio','Illustrated folio','Recognize the spell by its illustration. A single Cast button stands above the two reference options.'],
+ ['compass','Compass','Each action has a fixed direction. Cast and remove sit opposite each other, with reference material on the sides.'],
+ ['strip','Action bar','Keep the spell list in view. Cast stays at the far right even when the commands wrap onto two rows.'],
+ ['manuscript','Manuscript','Read the effect first. Links stay with the text, while commands that change a preparation sit in the dark footer.']
+];
+const $=selector=>document.querySelector(selector);
+const sheet=$('#window'),reopen=$('[data-open]'),links=[...document.querySelectorAll('nav a')];
+const icon=name=>'<svg aria-hidden="true"><use href="#'+name+'"/></svg>';
+const close='<button type="button" class="close" data-close aria-label="Close preview">'+icon('close')+'</button>';
+const labels={cast:'Cast',remove:'Remove preparation',info:'Full spell information',catalogue:'Spell catalogue'};
+const cmd=key=>'<button type="button" data-cmd="'+key+'">'+icon(key)+labels[key]+'</button>';
+const cast=cmd('cast'),remove=cmd('remove'),info=cmd('info'),catalogue=cmd('catalogue');
+const heading='<h2 id="spellTitle">Read Languages</h2>';
+const art='<div class="art" aria-hidden="true"></div>';
+const title='<div class="title">'+art+'<div class="info">'+heading+'<span class="kicker">Level 1 · 1 ready</span></div></div>';
+const orbit='<svg class="orbit" viewBox="0 0 300 300" aria-hidden="true"><circle cx="150" cy="150" r="142"/><circle cx="150" cy="150" r="135" stroke-dasharray="1 7.32"/><circle cx="150" cy="150" r="96"/><path d="M150 8 292 150 150 292 8 150Z M50 50 250 50 250 250 50 250Z M150 8V292M8 150H292"/><g fill="#deba7c"><path d="M50 42l5 8-5 8-5-8zM250 42l5 8-5 8-5-8zM250 242l5 8-5 8-5-8zM50 242l5 8-5 8-5-8z"/></g></svg>';
+const effect='Decipher unfamiliar writing, such as directions on a treasure map. The spell lasts for one or two readings.';
+const layouts=[
+ title+'<div class="actions">'+cast+info+catalogue+remove+'</div>',
+ '<div class="portrait"><small>Level 1 · 1 ready</small>'+heading+'<p>Decipher an unfamiliar script.</p></div><div class="actions">'+cast+'<span class="label">Reference</span>'+info+catalogue+remove+'</div>',
+ '<small>Level 1 · 1 ready</small>'+heading+'<div class="wheel">'+orbit+cast+info+art+catalogue+remove+'</div>',
+ title+'<div class="actions">'+info+catalogue+remove+cast+'</div>',
+ '<div class="page"><small>Magic-User · Level 1</small>'+heading+'<p><svg class="sigil" aria-hidden="true"><use href="#seal"/></svg>'+effect+'</p><div class="links">'+info+catalogue+'</div></div><div class="foot">'+remove+cast+'</div>'
+];
+let selection=0;
+function fit(){
+ const space=Math.ceil(2*Math.max($('.bar').offsetHeight,$('.review').offsetHeight)+22);
+ document.documentElement.style.setProperty('--room',space+'px');
+}
+function panel(css,html,focus){
+ sheet.hidden=false;
+ reopen.hidden=true;
+ sheet.className=css;
+ sheet.innerHTML=html+close;
+ sheet.scrollTop=0;
+ if(focus)sheet.focus({preventScroll:true});
+ fit();
+}
+function draw(focus=false){
+ const index=links.findIndex(link=>link.hash===location.hash);
+ selection=Math.max(index,0);
+ const [css,label,note]=choices[selection];
+ links.forEach((link,i)=>i===selection?link.setAttribute('aria-current','page'):link.removeAttribute('aria-current'));
+ $('#prev').href=links[(selection+4)%5].hash;
+ $('#next').href=links[(selection+1)%5].hash;
+ $('#variant').textContent=(61+selection)+' · '+label;
+ $('#note').textContent=note;
+ panel(css,layouts[selection],focus);
+}
+function dismiss(){
+ sheet.hidden=true;
+ reopen.hidden=false;
+ reopen.focus({preventScroll:true});
+}
+function sample(name){
+ const titles={cast:'Read Languages cast',remove:'Remove preparation?',info:'Read Languages',catalogue:'Spell catalogue',removed:'Preparation removed'};
+ const content={
+  cast:'<p>The prepared copy is spent. The spell stays in Spells Known.</p>',
+  remove:'<p>Free this slot and keep Read Languages in Spells Known?</p><button data-confirm>Remove preparation</button>',
+  removed:'<p>One level 1 slot is now empty. Read Languages stays in Spells Known.</p>',
+  info:'<small>Magic-User · Level 1</small><p>'+effect+'</p><p class="kicker">Men &amp; Magic · p. 23</p>',
+  catalogue:'<p class="kicker">Magic-User · Level 1 · Sample entries</p><details><summary>Read Languages</summary>'+effect+'</details><details><summary>Read Magic</summary>Read magical writing on a scroll or item.</details>'
+ };
+ panel('sample','<small>Preview '+(61+selection)+' · No changes saved</small><h2 id="spellTitle">'+titles[name]+'</h2>'+content[name]+'<button data-back class="primary">'+(name==='remove'?'Keep preparation':'Back to preview')+'</button>',true);
+}
+sheet.addEventListener('click',e=>{
+ const b=e.target.closest('button');
+ if(!b)return;
+ if(b.dataset.cmd)sample(b.dataset.cmd);
+ else if(b.hasAttribute('data-confirm'))sample('removed');
+ else if(b.hasAttribute('data-back'))draw(true);
+ else dismiss();
+});
+reopen.onclick=()=>draw(true);
+links.forEach(link=>link.addEventListener('click',()=>{if(location.hash===link.hash)draw()}));
+window.addEventListener('hashchange',()=>draw(sheet.contains(document.activeElement)));
+window.addEventListener('keydown',e=>{
+ if(e.altKey||e.ctrlKey||e.metaKey||e.shiftKey)return;
+ if(e.key==='Escape'){
+  if(!sheet.hidden&&sheet.classList.contains('sample'))draw(true);
+  else if(!sheet.hidden)dismiss();
+ }
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
+  e.preventDefault();
+  location.hash=$(e.key==='ArrowLeft'?'#prev':'#next').hash;
+ }
+});
+const observer=new ResizeObserver(fit);
+observer.observe($('.bar'));observer.observe($('.review'));
+draw();
+</script>
+</body>
+</html>

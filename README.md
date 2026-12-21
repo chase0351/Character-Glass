@@ -25,6 +25,14 @@ Open [Character Glass on port 4189](http://127.0.0.1:4189/). On first use, choos
 
 Use the curved arrow to flip the mannequin. Pick the backpack, then use the backpack icon beneath the item list to switch between packing and worn views. Open **Storage** and right-click a destination folder to find an item to move. The folder's action button offers the same move list.
 
+## Using spells
+
+In **Powers**, select a known spell to read its description. Drag it to **Spells Memorized** to fill a free slot at its level. You can also use the arrow beside the spell. Select a memorized copy to cast it or remove the preparation.
+
+Magic-Users get one stack per known spell. For instance, a third-level spell has **Vol I–III**, three volumes at 40 Wt. each. The volumes move as a set. Use **Powers → Spellbooks** to add a separate spellbook or spell scroll. These items start in Inventory under **Needs placement**. Adding a physical copy does not teach the character the spell.
+
+[Compare five centered spell action layouts](https://chase0351.github.io/Character-Glass/spell-actions.html#61). The previews are independent of your saved characters.
+
 ## Spell scrolls
 
 Choose **Add Item → Spell scroll**. Pick Wizard or Priest, search the catalog or select Custom, then add each spell and save. Each scroll has its own inventory record.
