@@ -5,6 +5,9 @@ import base64
 import hashlib
 import json
 import re
+import shutil
+import subprocess
+from zipfile import ZipFile
 
 ROOT = Path(__file__).resolve().parent.parent
 ASSET = re.compile(r'assets/[a-z0-9_-]+\.(?:png|webp|jpg|avif|gif|svg)')
@@ -36,6 +39,18 @@ def decode(value):
     return bytes(out[:count])
 
 
+def encode_portrait(master, target):
+    # Keep the full silhouette on wide paintings. Never crop the original.
+    subprocess.run([
+        'ffmpeg', '-v', 'error', '-y', '-i', str(master),
+        '-vf', 'scale=540:720:force_original_aspect_ratio=decrease:flags=lanczos,'
+               'pad=540:720:(ow-iw)/2:(oh-ih)/2:black,setsar=1,format=yuv420p',
+        '-frames:v', '1', '-c:v', 'libaom-av1', '-still-picture', '1',
+        '-threads', '2', '-cpu-used', '6', '-crf', '27', str(target)
+    ], check=True)
+    return 'data:image/avif;base64,' + base64.b64encode(target.read_bytes()).decode('ascii')
+
+
 def build(site):
     source = (ROOT / 'index.html').read_text(encoding='utf-8')
     if site.resolve() == ROOT:
@@ -46,19 +61,41 @@ def build(site):
         for key, entry in json.loads(pack.read_text(encoding='utf-8')).items():
             if not ASSET.fullmatch(key) or key in embedded:
                 raise ValueError(f'Invalid or duplicate asset {key}')
-            value = entry['data']
-            body = decode(value)
+            master = None
+            if 'master' in entry:
+                name = entry['master']
+                if not re.fullmatch(r'monsters-\d{2}/[a-z0-9-]+\.png', name) or not key.endswith('.avif'):
+                    raise ValueError(f'Invalid portrait path for {key}')
+                master = pack.parent / name
+                body = master.read_bytes()
+            else:
+                value = entry['data']
+                body = decode(value)
             if not body or len(body) != entry['bytes']:
                 raise ValueError(f'Wrong size for {key}')
             if hashlib.sha256(body).hexdigest() != entry['sha256']:
                 raise ValueError(f'Wrong checksum for {key}')
-            (site / key).write_bytes(body)
+            if master is not None:
+                value = encode_portrait(master, site / key)
+            else:
+                (site / key).write_bytes(body)
             embedded[key] = value if not value[:1].isdigit() else value.split(':', 1)[1]
     if not embedded or set(ASSET.findall(source)) != embedded.keys():
         raise ValueError('The app and the artwork packs disagree')
     (site / 'index.html').write_text(source, encoding='utf-8')
     offline = ASSET.sub(lambda m: embedded[m[0]], source)
     (site / 'Character-Glass.html').write_text(offline, encoding='utf-8')
+    for gallery in sorted((ROOT / 'gallery').glob('monster-art-??.html')):
+        batch = gallery.stem[-2:]
+        manifest = ROOT / 'artwork' / f'monsters-{batch}.json'
+        entries = json.loads(manifest.read_text(encoding='utf-8'))
+        if set(ASSET.findall(gallery.read_text(encoding='utf-8'))) != entries.keys():
+            raise ValueError(f'Gallery and manifest disagree for {batch}')
+        shutil.copyfile(gallery, site / gallery.name)
+        with ZipFile(site / f'Character-Glass-Batch-{batch}.zip', 'w') as archive:
+            archive.write(manifest, manifest.name)
+            for item in entries.values():
+                archive.write(manifest.parent / item['master'], item['master'])
     print(f'Built {len(embedded)} images and the offline download')
 
 

@@ -8,6 +8,7 @@ on:
       - .nojekyll
       - book-sources/**
       - artwork/**
+      - gallery/**
       - scripts/build_artwork.py
       - scripts/check_release.py
   workflow_dispatch:
@@ -33,6 +34,14 @@ jobs:
 
       - name: Read Pages configuration
         uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
+
+      - name: Check portrait encoder
+        run: |
+          if ! command -v ffmpeg >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y --no-install-recommends ffmpeg
+          fi
+          ffmpeg -version
 
       - name: Prepare site files
         run: |

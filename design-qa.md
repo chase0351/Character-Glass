@@ -278,3 +278,11 @@ final result: passed
 - Split out 1,051 distinct images, including 95 Bestiary portraits, 44 original plates, 159 reference scans and 28 inventory sheets. Each asset name includes a content hash. The two small scenes and icons in the separate psionics frame stay embedded.
 - Checked all 1,053 asset references against 33 packs, reconstructed the original before applying the shared download and inventory-path changes, and compiled all 55 inline scripts in the hosted build.
 - The release generates a 14,285,836-byte entry page and a 103,302,397-byte offline page. The download is built from repository data alone. Downloading the app does not export the active character or Vault.
+
+## Composite beasts and artwork integrity, batch 09
+
+- Added 12 illustrations, bringing the Bestiary to 107 illustrated entries. The 132 remaining entries are assigned to batches 10–20. All 239 unique IDs agree with the checklist. No source plates or stat rows changed.
+- Verified the 12 PNG master sizes against the Git tree, computed their SHA-256 values from the stored files and included the full paintings in the downloadable archive. Wide silhouettes use black padding in the portrait frame.
+- Corrected 55 checksum fields and their matching asset paths in 17 packs after the release check caught an incorrect digest. The existing image bytes are unchanged.
+- The hosted HTML is 14,287,857 bytes, with 1,065 references to 1,063 distinct image files. All 55 inline application scripts compiled.
+- Before publication the workflow checks all master hashes, builds the gallery, decodes every Bestiary portrait in Chromium over HTTP and from an isolated local file, checks the 12 new dimensions, and counts the entries, stat rows and published-art tabs.
