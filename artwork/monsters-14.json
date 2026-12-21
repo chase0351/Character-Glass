@@ -1,0 +1,62 @@
+{
+ "assets/monsters-giant-frogs-539c4b03b6679bf9.avif": {
+  "bytes": 1178702,
+  "sha256": "539c4b03b6679bf9f7c390562af4f36d8dff81555ec584793f73a698d5e418bd",
+  "master": "monsters-14/giant-frogs.png"
+ },
+ "assets/monsters-giant-toads-50163311af417458.avif": {
+  "bytes": 2212049,
+  "sha256": "50163311af4174588dad5fe046ee80ecc326432434a65a8ad6de0cb5fb65965e",
+  "master": "monsters-14/giant-toads.png"
+ },
+ "assets/monsters-mermen-bef09f0f00cc6a0c.avif": {
+  "bytes": 1496895,
+  "sha256": "bef09f0f00cc6a0cb7487d2bb6eadebd3db30d4aba8ead23c23196deb662b290",
+  "master": "monsters-14/mermen.png"
+ },
+ "assets/monsters-giant-octopi-5f6dbf005c965823.avif": {
+  "bytes": 1752128,
+  "sha256": "5f6dbf005c9658230ec744c8f4ae2009a412a45b6c75d38d5582a60b9dcd508b",
+  "master": "monsters-14/giant-octopi.png"
+ },
+ "assets/monsters-giant-squid-58d69467f9bb9337.avif": {
+  "bytes": 1148378,
+  "sha256": "58d69467f9bb9337ea114dd3a49975491d743480192aa829303c094717cf83b2",
+  "master": "monsters-14/giant-squid.png"
+ },
+ "assets/monsters-kraken-27035ed78bc95b71.avif": {
+  "bytes": 2200854,
+  "sha256": "27035ed78bc95b711082e4e350bd5b9ea02656f894a9fd7745641a4a3b21ae28",
+  "master": "monsters-14/kraken.png"
+ },
+ "assets/monsters-giant-beavers-ef15924fd2157a7b.avif": {
+  "bytes": 2660336,
+  "sha256": "ef15924fd2157a7b6bad2b2a2ab590aa8b2cd93e9f4ec540687fa42cd98f520b",
+  "master": "monsters-14/giant-beavers.png"
+ },
+ "assets/monsters-giant-otters-397d871e849e6571.avif": {
+  "bytes": 1392808,
+  "sha256": "397d871e849e65714e9124ce4e18717cb801c74499a8812690b2635cb6ba1d68",
+  "master": "monsters-14/giant-otters.png"
+ },
+ "assets/monsters-giant-crocodiles-crocodiles-a167aae27e1ed726.avif": {
+  "bytes": 2080343,
+  "sha256": "a167aae27e1ed72639f9632e4865788ac3886ecc1b4c2be3fa41c7cfe55d3470",
+  "master": "monsters-14/giant-crocodiles-crocodiles.png"
+ },
+ "assets/monsters-sahuagin-74b411814d26c8f6.avif": {
+  "bytes": 2018689,
+  "sha256": "74b411814d26c8f68dbeed78340d958f183e23fd5c869775a5f53c10fccb4e72",
+  "master": "monsters-14/sahuagin.png"
+ },
+ "assets/monsters-tritons-6b96638714ec075c.avif": {
+  "bytes": 1755434,
+  "sha256": "6b96638714ec075ca1b9face7f25ed346b7aa2422708847d3d7cf213382bc870",
+  "master": "monsters-14/tritons.png"
+ },
+ "assets/monsters-locathah-7d67eb6ca6a27484.avif": {
+  "bytes": 1613274,
+  "sha256": "7d67eb6ca6a274846c8e591377680f982d85b57e849d26447d01c91a93fbf908",
+  "master": "monsters-14/locathah.png"
+ }
+}
