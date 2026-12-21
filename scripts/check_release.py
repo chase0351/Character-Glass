@@ -34,7 +34,8 @@ assert all(f"{n}:[" in scroll_gallery for n in range(101, 106))
 for release in (hosted, offline):
     for control in ('data-xp86-page', 'cg-settings91', 'data-cover96',
                     'sc10-browse', 'pick-book-spell', 'review-draft',
-                    'panel("add-spell","+Spell")', 'data-selected-book96'):
+                    'panel("add-spell","+Spell")', 'data-selected-book96',
+                    'data-acquire96="scroll"', 'creator-thief109', 'skills-roll109'):
         assert control in release, f'Missing window or filter: {control}'
 assert 'check("encounter","Avoid Surprise"' in hosted and 'cg-pixie-pick14' in hosted
 batch = set()
@@ -160,6 +161,13 @@ window.addEventListener('load',async()=>{
   if(!shelf||shelf.dataset.selectedBook96!==record.id||shelf.querySelector('.cover96 strong').textContent!==record.name||
      !shelf.querySelector('.cover96 small').textContent.includes('Vol')||JSON.stringify(app.current().magic?.known)!==before)
     throw Error('Spellbooks preview changed the character or displayed a different spell');
+  if(!shelf.querySelector('[data-acquire96="scroll"]'))throw Error('Missing scroll choice');
+  inv.closeModal();
+  inv.addFromSpellbooks('scroll',record);
+  const inscription=document.querySelector('#sc10-list li');
+  if(!inscription?.textContent.includes(record.name)||!inscription.querySelector('button')||
+     document.getElementById('cg-book-spell-results')||JSON.stringify(app.current().magic?.known)!==before)
+    throw Error('Scroll did not receive the selected spell');
   inv.closeModal();
   finish('GLASS_CHECK_OK');
  }catch(e){finish('GLASS_CHECK_FAILED '+e.message)}
@@ -188,7 +196,7 @@ with ThreadingHTTPServer(('127.0.0.1', 0), handler) as server:
                 if result.returncode or b'<output id="glass-result">GLASS_CHECK_OK</output>' not in result.stdout:
                     print(result.stderr[-900:], result.stdout[:400])
                     raise RuntimeError(mode + ' browser check failed')
-                print(mode, 'sheet opened, all portraits loaded, 239 entries and 274 stat rows verified, volume counts, scroll limits, catalogue selection and +Spell preview passed')
+                print(mode, 'sheet opened, all portraits loaded, 239 entries and 274 stat rows verified, volume counts, scroll limits, catalogue selection, +Spell preview and scroll draft passed')
             finally:
                 page.unlink(missing_ok=True)
     server.shutdown()
