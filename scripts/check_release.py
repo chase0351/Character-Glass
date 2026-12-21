@@ -25,8 +25,12 @@ assert set(asset.findall(preview)) <= paths
 windows = (site / 'spell-windows.html').read_text(encoding='utf-8')
 assert all(f'<option value="{n}">' in windows for n in (66, 71, 76, 81))
 assert set(asset.findall(windows)) <= paths
+choices = (site / 'spell-windows-2.html').read_text(encoding='utf-8')
+assert all(f'<option value="{n}">' in choices for n in (86, 91, 96))
+assert set(asset.findall(choices)) <= paths
+assert 'check("encounter","Avoid Surprise"' in hosted and 'cg-pixie-pick14' in hosted
 batch = set()
-for number in ('09', '10'):
+for number in ('09', '10', '11'):
     manifest = Path(__file__).resolve().parent.parent / f'artwork/monsters-{number}.json'
     group = json.loads(manifest.read_text(encoding='utf-8'))
     assert len(group) == 12
@@ -38,8 +42,8 @@ def get_portraits(html):
 
 portraits = get_portraits(hosted)
 new_ids = {k for k, v in portraits.items() if v['src'] in batch}
-assert len(new_ids) == len(batch) == 24
-assert len(portraits) >= 119 and portraits.keys() == get_portraits(offline).keys()
+assert len(new_ids) == len(batch) == 36
+assert len(portraits) >= 131 and portraits.keys() == get_portraits(offline).keys()
 for label, html in [('hosted', hosted), ('offline', offline)]:
     print(label, len(html.encode()), 'bytes,', len(portraits), 'portraits')
 print(len(paths), 'unique assets')
