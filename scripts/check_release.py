@@ -28,9 +28,16 @@ assert set(asset.findall(windows)) <= paths
 choices = (site / 'spell-windows-2.html').read_text(encoding='utf-8')
 assert all(f'<option value="{n}">' in choices for n in (86, 91, 96))
 assert set(asset.findall(choices)) <= paths
+scroll_gallery = (site / 'spell-scrolls.html').read_text(encoding='utf-8')
+assert set(asset.findall(scroll_gallery)) <= paths
+assert all(f"{n}:[" in scroll_gallery for n in range(101, 106))
+for release in (hosted, offline):
+    for control in ('data-xp86-page', 'cg-settings91', 'data-cover96',
+                    'sc10-letter', 'sc10-class', 'sc10-book', 'sc10-source', 'sc10-level'):
+        assert control in release, f'Missing window or filter: {control}'
 assert 'check("encounter","Avoid Surprise"' in hosted and 'cg-pixie-pick14' in hosted
 batch = set()
-for number in ('09', '10', '11'):
+for number in ('09', '10', '11', '12'):
     manifest = Path(__file__).resolve().parent.parent / f'artwork/monsters-{number}.json'
     group = json.loads(manifest.read_text(encoding='utf-8'))
     assert len(group) == 12
@@ -42,8 +49,8 @@ def get_portraits(html):
 
 portraits = get_portraits(hosted)
 new_ids = {k for k, v in portraits.items() if v['src'] in batch}
-assert len(new_ids) == len(batch) == 36
-assert len(portraits) >= 131 and portraits.keys() == get_portraits(offline).keys()
+assert len(new_ids) == len(batch) == 48
+assert len(portraits) >= 143 and portraits.keys() == get_portraits(offline).keys()
 for label, html in [('hosted', hosted), ('offline', offline)]:
     print(label, len(html.encode()), 'bytes,', len(portraits), 'portraits')
 print(len(paths), 'unique assets')
