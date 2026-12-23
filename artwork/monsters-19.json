@@ -1,0 +1,62 @@
+{
+ "assets/monsters-atlantic-halibut-124f0210d82870d5.avif": {
+  "bytes": 1689206,
+  "sha256": "124f0210d82870d5900d8c5ad3bcdcd589a9120b60c1243426893c2a99575fa9",
+  "master": "monsters-19/atlantic-halibut.png"
+ },
+ "assets/monsters-black-drums-73713cdbcb88c1ad.avif": {
+  "bytes": 1379335,
+  "sha256": "73713cdbcb88c1ad347cebcdf754e5559f1fee6092767d497da80beab7ea796e",
+  "master": "monsters-19/black-drums.png"
+ },
+ "assets/monsters-blue-marlin-ac995a66b9587a52.avif": {
+  "bytes": 902883,
+  "sha256": "ac995a66b9587a52028984a9b7abeb7ff5cc5e443a289225125b5868108effca",
+  "master": "monsters-19/blue-marlin.png"
+ },
+ "assets/monsters-bluefin-tuna-4e78d1862cded08b.avif": {
+  "bytes": 966138,
+  "sha256": "4e78d1862cded08b247bf5df6cc54969d35c7c5121205bf8472cea7cfa3814a1",
+  "master": "monsters-19/bluefin-tuna.png"
+ },
+ "assets/monsters-catfish-3a7ac57fa7838824.avif": {
+  "bytes": 1243151,
+  "sha256": "3a7ac57fa783882454b00af6d627c4e5646a68ca3a5bf7f335c323fa6e8a2694",
+  "master": "monsters-19/catfish.png"
+ },
+ "assets/monsters-giant-fish-347d297aa4e04fce.avif": {
+  "bytes": 1798242,
+  "sha256": "347d297aa4e04fceb01560ce4f752e8d9e98f1d2dc1aacaf6323ac6e1fe4d805",
+  "master": "monsters-19/giant-fish.png"
+ },
+ "assets/monsters-great-barracuda-49fdc70f8e0f354f.avif": {
+  "bytes": 1429976,
+  "sha256": "49fdc70f8e0f354f7efbca04030cb77162ead53c4e039aa70e02edc221e9fa31",
+  "master": "monsters-19/great-barracuda.png"
+ },
+ "assets/monsters-jewfish-16bf11dfadc50bba.avif": {
+  "bytes": 1200293,
+  "sha256": "16bf11dfadc50bba89bd507ee34f9131176cf537c55c827f39ddb6cbdbeddadd",
+  "master": "monsters-19/jewfish.png"
+ },
+ "assets/monsters-muskellunge-6895b10b76662d08.avif": {
+  "bytes": 948986,
+  "sha256": "6895b10b76662d086f9655c4d1fe43e6dd74d96831aef55156ff7b9743030d1b",
+  "master": "monsters-19/muskellunge.png"
+ },
+ "assets/monsters-paddlefish-f25fec24efe23041.avif": {
+  "bytes": 1066594,
+  "sha256": "f25fec24efe23041c6c7603ec7eb7fa036d366e435bcee82f7f888d1f9075aac",
+  "master": "monsters-19/paddlefish.png"
+ },
+ "assets/monsters-sea-bass-3b8f6bb3c5e6aa1d.avif": {
+  "bytes": 1654633,
+  "sha256": "3b8f6bb3c5e6aa1d5d866b3a5fc1b1c4a6aafaab5f306363668d831d61555ea0",
+  "master": "monsters-19/sea-bass.png"
+ },
+ "assets/monsters-tarpon-2f14027e3b8096fe.avif": {
+  "bytes": 1222514,
+  "sha256": "2f14027e3b8096feb0177902606d55c9d708d996c243054aaa5c932a57765a43",
+  "master": "monsters-19/tarpon.png"
+ }
+}

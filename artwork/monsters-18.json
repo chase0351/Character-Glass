@@ -1,0 +1,62 @@
+{
+ "assets/monsters-conger-eel-a9e0696042d68edf.avif": {
+  "bytes": 1348380,
+  "sha256": "a9e0696042d68edf2f3035cbdc030cab41f80af1abc960a9219c215dff43cdd1",
+  "master": "monsters-18/conger-eel.png"
+ },
+ "assets/monsters-giant-eels-769c7acc6b062256.avif": {
+  "bytes": 1406498,
+  "sha256": "769c7acc6b062256f6693813bcdab15e43f0079d2581318a6814074599c370f6",
+  "master": "monsters-18/giant-eels.png"
+ },
+ "assets/monsters-giant-sea-snakes-7a94fca3168f7695.avif": {
+  "bytes": 1516608,
+  "sha256": "7a94fca3168f76954454a444b8f867e9a99f63d17299498955e49d8e2c363ba5",
+  "master": "monsters-18/giant-sea-snakes.png"
+ },
+ "assets/monsters-moray-eel-48e953cdc282b390.avif": {
+  "bytes": 1615897,
+  "sha256": "48e953cdc282b39088ec306a68b6184619f69602aae410e72de9e1cfe87ee055",
+  "master": "monsters-18/moray-eel.png"
+ },
+ "assets/monsters-portuguese-man-o-war-cb616a2da8a4130b.avif": {
+  "bytes": 1131480,
+  "sha256": "cb616a2da8a4130b7278ffdb0bd7ae42dbb6a312d719d9ee8a36d69bffb05a10",
+  "master": "monsters-18/portuguese-man-o-war.png"
+ },
+ "assets/monsters-sea-horses-giant-seahorses-a7d265eea2759fa5.avif": {
+  "bytes": 1375134,
+  "sha256": "a7d265eea2759fa50f9a6fe9ecd5ca4309a5533c104d6fb8e1b9aed8561bae2e",
+  "master": "monsters-18/sea-horses-giant-seahorses.png"
+ },
+ "assets/monsters-lantern-fish-e07b41df5240692d.avif": {
+  "bytes": 863154,
+  "sha256": "e07b41df5240692d19b1ee61f2366ee66664756c9fdb2032e422185e3a01462a",
+  "master": "monsters-18/lantern-fish.png"
+ },
+ "assets/monsters-porcupine-puffer-1305e168850e3458.avif": {
+  "bytes": 1742237,
+  "sha256": "1305e168850e345855ec8784b1abcf48d43054807ae969aaa11aa1bdd6ddb878",
+  "master": "monsters-18/porcupine-puffer.png"
+ },
+ "assets/monsters-ocean-sunfish-6e30d1639323d470.avif": {
+  "bytes": 1842101,
+  "sha256": "6e30d1639323d47073d771d29132644509425228c4296d3ebcd8396275732874",
+  "master": "monsters-18/ocean-sunfish.png"
+ },
+ "assets/monsters-giant-clam-765c63ff5943b41a.avif": {
+  "bytes": 2118140,
+  "sha256": "765c63ff5943b41a94ad145072330f1ec0c80f9947955003a248f3b4d48ae689",
+  "master": "monsters-18/giant-clam.png"
+ },
+ "assets/monsters-giant-crabs-12e1cb6b0aa9aa1e.avif": {
+  "bytes": 1637608,
+  "sha256": "12e1cb6b0aa9aa1ef3787d1949a9e2b594a8426b006c47ccc07f25c44e48ce4d",
+  "master": "monsters-18/giant-crabs.png"
+ },
+ "assets/monsters-giant-leeches-55cb5136c526c6ac.avif": {
+  "bytes": 1521451,
+  "sha256": "55cb5136c526c6ac2cb60b436cab755abb5ca3163c4a6ccddf801cfb4fbf6f7e",
+  "master": "monsters-18/giant-leeches.png"
+ }
+}

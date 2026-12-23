@@ -1,6 +1,6 @@
 # Character Glass monster art plan
 
-Every Bestiary entry gets one illustration beside its statistics, using the Aerial Servant as the layout reference. The 239 entries cover 274 stat rows. Aliases and variants share the entry’s illustration. Generated interpretations stay separate from the illustrated pages of the source books.
+Every Bestiary entry has one illustration beside its statistics, using the Aerial Servant as the layout reference. The 239 entries cover 274 stat rows. Aliases and variants share the entry’s illustration. Generated interpretations stay separate from the illustrated pages of the source books.
 
 ## Progress
 
@@ -22,24 +22,26 @@ Every Bestiary entry gets one illustration beside its statistics, using the Aeri
 | Batch 15 | 12 | Added marine giants |
 | Batch 16 | 12 | Added Sharks I |
 | Batch 17 | 12 | Added Sharks II and rays |
-| Batches 18–20 | 36 | Three groups of twelve |
+| Batch 18 | 12 | Added eels and unusual aquatic forms |
+| Batch 19 | 12 | Added freshwater and open-water fish |
+| Batch 20 | 12 | Added specialized fish |
 
-The updated app has 203 illustrated entries. Separately, 38 entries have published art. The two groups can overlap.
+All 239 Bestiary entries have a portrait. Of those, 38 also have published illustrations in the Original art tab. All 274 stat rows use their entry’s portrait.
 
 ## Layout and source rules
 
 - Place the illustration to the right of the statistics on both desktop and phone. Use one shared layout for all entries, including Aerial Servants. A click, tap or keyboard activation enlarges the image in place and a second activation restores it.
 - Keep the Portrait tab out of both the Bestiary entry and the source viewer. Show Entry and Original art, or Sources and Original art, only when an illustrated source has a verified illustration. Preserve the artist, book and page for each plate.
-- If no original exists, show the entry or sources directly. While an illustration is pending, give its statistics the full space without a placeholder. Never present a generated image as a published original.
+- If no original exists, show the entry or sources directly. Never present a generated image as a published original.
 
-## Workflow for each remaining chunk
+## Maintaining the illustration collection
 
 1. Check each entry’s source text, aliases, variants and published illustrations. Pick one representative form when an entry covers several. Keep campaign events, characters and identifying possessions out of the art.
 2. Create one complete subject on black in a 3∶4 frame with a warm key light and cool edges. Compare the twelve silhouettes together at thumbnail size. Inspect anatomy, scale, contrast and edges at full resolution.
 3. Save each PNG as `artwork/monsters-NN/entry-id.png`. Record the caption and alt text in the illustration map and the master path, length and SHA-256 in `artwork/monsters-NN.json`. Follow batch 09. The first 16 digits of the master checksum identify the AVIF in the asset path. Leave original plates and source passages unchanged.
 4. Create `gallery/monster-art-NN.html`. Run `python -B scripts/build_artwork.py _site` with FFmpeg installed. The build creates 540 × 720 AVIFs with black padding for wide paintings, a gallery and an archive of the masters. Check both the hosted page and the offline download.
 5. Test all 274 stat rows on desktop and phone. Match the Aerial Servant layout, check the image enlargement and keyboard behavior, and verify that the Original art tab appears exactly where published illustrations exist.
-6. Update the checklist, gallery and downloadable master archive. Confirm the 239 entry IDs are unique, every completed ID has an image, and every remaining ID has a batch.
+6. Update the checklist, gallery and downloadable master archive. Confirm the 239 entry IDs are unique, each has a distinct portrait and the 38 entries with published illustrations still show them separately.
 
 The first batch uses a red dragon and a crowned spirit for general entries. In batch 02 a single Type VI demon covers both source rows for Demon Type VI / Balrogs, and the Rakshasa appears in tiger form. In batch 03 a drowned mariner represents a Spectre, while dust and leaves reveal the shape of an Invisible Stalker. In batch 04 a basalt guardian represents Golems and a water elemental represents Elementals. Batch 05 uses a traveler with a pack for Men, a mounted steppe archer for Nomads and a woodland archer for Elves. Batch 06 depicts the early gnome and troll version of the Gnoll and uses a hill giant for Giants. Batch 07 uses a werewolf for Lycanthropes. The Su-Monster hangs from a branch by its hind feet, and a single Nixie represents both records. Batch 08 shows a dapple-gray saddle horse for Medium Horses and a single winged bull for Shedu. Batch 09 uses the five-headed form for Hydras. In batch 10, the Spirit Naga has a human face, the Minotaur Lizard has long rending claws, and the Stirge follows Greyhawk’s feathered description. Batch 11 shows the four-legged black form of the Intellect Devourer from Eldritch Wizardry. An aura makes the invisible Cerebral Parasites visible. The short Judges Guild tables do not establish anatomy for Cecrops, Ea or the Denebian Slime Devil. Their portraits are interpretations using a serpent king, a Mesopotamian water deity and a webbed marsh creature. The Masher combines the coral diet in Blackmoor with the spines described in the AD&D Monster Manual. These are visual interpretations.
 
@@ -346,54 +348,60 @@ Modron, p. 29, gives the Stingaree three stingers. The Round Stingray has a shor
 
 ### Batch 18 · Eels and unusual aquatic forms
 
-Fit long bodies with a gentle curve. Use a separate lighting treatment for translucent, armored, and luminous subjects.
+Modron, pp. 28–29, gives the sizes of the marine creatures and distinguishes the venomous Conger and Moray from the electric Giant Eel in Blackmoor, p. 19. The Porcupine Puffer is shown inflated. The Lantern Fish carries its lights along its body.
 
-- [ ] Conger Eel (`conger-eel`)
-- [ ] Giant Eels (`giant-eels`)
-- [ ] Giant Sea Snakes (`giant-sea-snakes`)
-- [ ] Moray Eel (`moray-eel`)
-- [ ] Portuguese Man-o’-War (`portuguese-man-o-war`)
-- [ ] Sea Horses / Giant Seahorses (`sea-horses-giant-seahorses`)
-- [ ] Lantern Fish (`lantern-fish`)
-- [ ] Porcupine Puffer (`porcupine-puffer`)
-- [ ] Ocean Sunfish (`ocean-sunfish`)
-- [ ] Giant Clam (`giant-clam`)
-- [ ] Giant Crabs (`giant-crabs`)
-- [ ] Giant Leeches (`giant-leeches`)
+The twelve portraits cover sixteen stat rows. The Portuguese Man-o’-War, Giant Seahorse, Giant Crab and Giant Leech each share a portrait across Modron and Blackmoor, pp. 15–16 and 19–20. The sea snake and leech retain their separate published illustrations.
+
+- [x] Conger Eel (`conger-eel`)
+- [x] Giant Eels (`giant-eels`)
+- [x] Giant Sea Snakes (`giant-sea-snakes`)
+- [x] Moray Eel (`moray-eel`)
+- [x] Portuguese Man-o’-War (`portuguese-man-o-war`)
+- [x] Sea Horses / Giant Seahorses (`sea-horses-giant-seahorses`)
+- [x] Lantern Fish (`lantern-fish`)
+- [x] Porcupine Puffer (`porcupine-puffer`)
+- [x] Ocean Sunfish (`ocean-sunfish`)
+- [x] Giant Clam (`giant-clam`)
+- [x] Giant Crabs (`giant-crabs`)
+- [x] Giant Leeches (`giant-leeches`)
 
 ### Batch 19 · Freshwater and open-water fish
 
-Compare profile, scale pattern, fin count, and jaw shape. Identify a representative for the generic Giant Fish entry and record the choice.
+The Giant Fish uses an arapaima as a visual model. Its open mouth suggests the swallowing attack in Modron, p. 28. Book III, The Underworld & Wilderness Adventures, p. 35, allows several forms. The related Field Guide to Encounters, Vol. 2, p. 35, supplies the silvery tan color and freshwater habitat. Its published illustration remains separate.
 
-- [ ] Atlantic Halibut (`atlantic-halibut`)
-- [ ] Black Drums (`black-drums`)
-- [ ] Blue Marlin (`blue-marlin`)
-- [ ] Bluefin Tuna (`bluefin-tuna`)
-- [ ] Catfish (`catfish`)
-- [ ] Giant Fish (`giant-fish`)
-- [ ] Great Barracuda (`great-barracuda`)
-- [ ] Jewfish (`jewfish`)
-- [ ] Muskellunge (`muskellunge`)
-- [ ] Paddlefish (`paddlefish`)
-- [ ] Sea Bass (`sea-bass`)
-- [ ] Tarpon (`tarpon`)
+Modron, p. 29, specifies Black Jewfish. This batch also includes the flat Atlantic Halibut, the long-billed Blue Marlin and the broad-snouted Paddlefish from the same page. Each of the twelve portraits corresponds to a single stat row.
+
+- [x] Atlantic Halibut (`atlantic-halibut`)
+- [x] Black Drums (`black-drums`)
+- [x] Blue Marlin (`blue-marlin`)
+- [x] Bluefin Tuna (`bluefin-tuna`)
+- [x] Catfish (`catfish`)
+- [x] Giant Fish (`giant-fish`)
+- [x] Great Barracuda (`great-barracuda`)
+- [x] Jewfish (`jewfish`)
+- [x] Muskellunge (`muskellunge`)
+- [x] Paddlefish (`paddlefish`)
+- [x] Sea Bass (`sea-bass`)
+- [x] Tarpon (`tarpon`)
 
 ### Batch 20 · Specialized fish
 
-Verify mouth orientation, lures, fin spines, and host attachments. Review every aquatic portrait together for accidental duplicates.
+Modron, p. 29, describes the Needlefish’s swordlike snout, the Remora’s grip and the Star Gazer’s stunning shock. The illustrations distinguish the Goosefish’s lure from the Star Gazer’s upward-facing eyes and mouth.
 
-- [ ] Blackwing Flying Fish (`blackwing-flying-fish`)
-- [ ] Goosefish (`goosefish`)
-- [ ] Needlefish (`needlefish`)
-- [ ] Pilot Fish (`pilot-fish`)
-- [ ] Ratfish (`ratfish`)
-- [ ] Remoras (`remoras`)
-- [ ] Sea Raven (`sea-raven`)
-- [ ] Star Gazer (`star-gazer`)
-- [ ] Wolfish (`wolfish`)
-- [ ] Hagfish (`hagfish`)
-- [ ] Lampreys (`lampreys`)
-- [ ] Weed Eels (`weed-eels`)
+The twelve portraits cover thirteen stat rows. The Lamprey’s circular sucker represents both the Modron entry and the Lampreys in Blackmoor, p. 19. The Weed Eel stays in its seafloor burrow, swaying like a reed as described in Blackmoor, p. 21.
+
+- [x] Blackwing Flying Fish (`blackwing-flying-fish`)
+- [x] Goosefish (`goosefish`)
+- [x] Needlefish (`needlefish`)
+- [x] Pilot Fish (`pilot-fish`)
+- [x] Ratfish (`ratfish`)
+- [x] Remoras (`remoras`)
+- [x] Sea Raven (`sea-raven`)
+- [x] Star Gazer (`star-gazer`)
+- [x] Wolfish (`wolfish`)
+- [x] Hagfish (`hagfish`)
+- [x] Lampreys (`lampreys`)
+- [x] Weed Eels (`weed-eels`)
 
 ### Existing · Style reference
 

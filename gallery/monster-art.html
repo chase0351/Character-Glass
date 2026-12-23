@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bestiary portraits · Character Glass</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--gold:#e0bc81;--paper:#f7eddc;--line:#524432;--faint:#c7b599}
+body{margin:0;background:#0e0e0f;color:var(--paper);font:18px/1.45 Georgia,serif}
+main{width:min(1180px,92%);margin:auto;padding:24px 0 42px}
+nav,header,footer,dialog div{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px}
+nav,footer{font:13px/1.5 system-ui;color:var(--faint);padding:12px 0;border-bottom:1px solid var(--line)}
+nav span,small{letter-spacing:.15em;font:600 12px system-ui;color:var(--gold);text-transform:uppercase}
+a,button{color:var(--gold);text-underline-offset:.23em}
+header{margin:38px 0 26px}
+h1{font-weight:normal;font-size:clamp(36px,6vw,64px);line-height:1.06;margin:0 0 10px;letter-spacing:-.03em}
+p{color:var(--faint);margin:0;font-size:16px}
+header a,button{border:1px solid #ac8955;padding:11px 16px;font:600 14px system-ui;text-decoration:none;cursor:pointer;background:#1f1b16}
+header a:hover,button:hover{color:#19130d;background:var(--gold)}
+ol{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,1fr);gap:22px 16px}
+li{min-width:0}
+li a{display:block;text-decoration:none;background:#000;border:1px solid #3b3329;color:var(--paper);cursor:zoom-in}
+li a:hover{border-color:var(--gold);color:var(--gold)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+li span{display:flex;align-items:center;gap:12px;background:#171614;padding:12px;min-height:52px}
+img{display:block;object-fit:contain;width:100%;height:auto}
+footer{margin-top:28px;border-top:1px solid var(--line);border-bottom:none}
+dialog{padding:0;border:1px solid var(--line);background:black;width:min(96vw,620px);max-height:97dvh}
+dialog::backdrop{background:#030303e8}
+dialog img{height:min(76dvh,780px);cursor:zoom-out}
+dialog div{background:#161412;padding:10px;gap:8px}
+dialog h2{margin:0;font-size:clamp(16px,3vw,23px);font-weight:normal}
+dialog button{padding:10px 13px}
+@media(max-width:900px){ol{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:640px){ol{grid-template-columns:repeat(2,1fr);gap:10px}li span{font-size:16px;gap:6px;padding:8px}header{margin:24px 0}small{font-size:10px}}
+@media(max-width:370px){li small{display:none}dialog img{height:65dvh}}
+
+ol{grid-template-columns:repeat(auto-fill,minmax(min(100%,205px),1fr));gap:18px 14px}
+li a{height:100%;display:flex;flex-direction:column}
+li span{flex:1;overflow-wrap:anywhere;font-size:17px}
+li img{height:auto;aspect-ratio:3/4}
+header{margin:34px 0 22px;align-items:flex-end}
+nav span{font-size:11px}
+label{display:grid;gap:6px;color:var(--gold);font:600 13px system-ui;min-width:0}
+input{font:17px Georgia,serif;padding:12px 14px;border:1px solid #a48a5f;color:var(--paper);background:#070708;width:100%}
+#matches{font:14px system-ui;margin:0 0 18px;color:var(--gold)}
+dialog div{display:grid;grid-template-columns:auto minmax(0,1fr) auto auto}
+dialog h2{text-align:center;overflow-wrap:anywhere}
+dialog img{height:min(72dvh,780px)}
+@media(max-width:650px){label{width:100%}ol{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}li span{font-size:16px}li small{display:none}dialog button{padding:9px}dialog div{gap:5px}dialog img{height:62dvh}}
+</style></head><body><main>
+<nav><a href="./">← Character Glass</a><span>Bestiary &nbsp; / &nbsp; Complete collection</span></nav>
+<header><div><h1>Bestiary portraits</h1><p>All 239 AI illustrations, from Aerial Servants to Zombies.</p></div>
+<label>Find a creature<input type="search" id="filter" placeholder="Search by name" autocomplete="off"></label></header>
+<p id="matches" role="status">239 portraits</p>
+<ol>
+<!-- portraits -->
+</ol><footer><a href="#filter">Back to search ↑</a><a href="monster-art-20.html">View batch 20 →</a></footer></main>
+<dialog aria-labelledby="caption"><img alt=""><div><button aria-label="Previous portrait">←</button><h2 id="caption" aria-live="polite"></h2><button aria-label="Next portrait">→</button><button>Close</button></div></dialog>
+<script>
+const entries=Array.from(document.querySelectorAll('li')), modal=document.querySelector('dialog'), photo=modal.querySelector('img'), [prev,next,closeButton]=modal.querySelectorAll('button'), input=document.querySelector('#filter'), matches=document.querySelector('#matches');
+let visible=entries,current=0;
+function search(){
+ const terms=input.value.trim().toLowerCase().split(/\s+/);
+ visible=entries.filter(row=>{
+   row.hidden=!terms.every(t=>row.dataset.index.toLowerCase().includes(t));
+   return !row.hidden;
+ });
+ matches.textContent=visible.length?visible.length+(visible.length===1?' portrait':' portraits'):'No matches. Try a different name.';
+}
+function display(i){
+ if(!visible.length)return;
+ current=(i+visible.length)%visible.length;
+ const row=visible[current],img=row.querySelector('img');
+ photo.src=img.src;photo.alt=img.alt;
+ modal.querySelector('h2').textContent=row.querySelector('span').lastChild.textContent;
+ next.disabled=prev.disabled=visible.length===1;
+ if(!modal.open)modal.showModal();
+}
+for(const row of entries){const link=row.querySelector('a');link.onclick=e=>{if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;e.preventDefault();display(visible.indexOf(row))}}
+prev.onclick=()=>display(current-1);
+next.onclick=()=>display(current+1);
+closeButton.onclick=photo.onclick=()=>modal.close();
+modal.onkeydown=e=>{if(e.key==='ArrowLeft')prev.click();if(e.key==='ArrowRight')next.click()};
+input.oninput=search;
+search();
+</script></body></html>

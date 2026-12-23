@@ -1,0 +1,62 @@
+{
+ "assets/monsters-blackwing-flying-fish-903aad0fd6e88c3c.avif": {
+  "bytes": 1344790,
+  "sha256": "903aad0fd6e88c3c3be9cc3bfafa22c0d68eb9cddc63e8ebb068562f143781d2",
+  "master": "monsters-20/blackwing-flying-fish.png"
+ },
+ "assets/monsters-goosefish-15d5a71dd2b88d50.avif": {
+  "bytes": 1831141,
+  "sha256": "15d5a71dd2b88d50c7ad212b83a5b8d14b7bd9eae71f05fe826d23f669eb5907",
+  "master": "monsters-20/goosefish.png"
+ },
+ "assets/monsters-needlefish-856b9bde4021e4cf.avif": {
+  "bytes": 385103,
+  "sha256": "856b9bde4021e4cf6f2c1eac7eefb0ca009b14c56e7a4773340cb1d1aa09c11c",
+  "master": "monsters-20/needlefish.png"
+ },
+ "assets/monsters-pilot-fish-aebaf751649c2e36.avif": {
+  "bytes": 983533,
+  "sha256": "aebaf751649c2e36752ce236c7a96016047f379ae75bbf773f9b99d7b4f3217b",
+  "master": "monsters-20/pilot-fish.png"
+ },
+ "assets/monsters-ratfish-f012fb755e616407.avif": {
+  "bytes": 1194139,
+  "sha256": "f012fb755e6164071e65688efa54b4fd24797f25216905a7cc75fadecc88bac8",
+  "master": "monsters-20/ratfish.png"
+ },
+ "assets/monsters-remoras-c0a7fd95da98e4f5.avif": {
+  "bytes": 1130677,
+  "sha256": "c0a7fd95da98e4f555a01c557068e0497c76f9fc1be4c688a2484bd8909c0ab0",
+  "master": "monsters-20/remoras.png"
+ },
+ "assets/monsters-sea-raven-1188a0e64ff89cc3.avif": {
+  "bytes": 1829187,
+  "sha256": "1188a0e64ff89cc3de58e42ce21d70e1a9ba29ae355f65ca1b1a375bcaa18309",
+  "master": "monsters-20/sea-raven.png"
+ },
+ "assets/monsters-star-gazer-3977b8880a5514cf.avif": {
+  "bytes": 1486814,
+  "sha256": "3977b8880a5514cf09a3c9d306a615e4da87534f235e5eab281749c32dbcb93c",
+  "master": "monsters-20/star-gazer.png"
+ },
+ "assets/monsters-wolfish-070ff7d81af66496.avif": {
+  "bytes": 1805927,
+  "sha256": "070ff7d81af66496fbd4aa6cdb54f8246d9251ef1031a114e031731eb99d6e43",
+  "master": "monsters-20/wolfish.png"
+ },
+ "assets/monsters-hagfish-8b91f48edde125e5.avif": {
+  "bytes": 1403911,
+  "sha256": "8b91f48edde125e5cb2c4229fce5458909cd61b957a76a1e2a8da1d00b0c4098",
+  "master": "monsters-20/hagfish.png"
+ },
+ "assets/monsters-lampreys-b3a8749300b8e728.avif": {
+  "bytes": 1668225,
+  "sha256": "b3a8749300b8e72830050d996c9a72459025be1800b99e72e37888e9b24e1a0b",
+  "master": "monsters-20/lampreys.png"
+ },
+ "assets/monsters-weed-eels-209f077c07788b5f.avif": {
+  "bytes": 364124,
+  "sha256": "209f077c07788b5f98074797d954114b826369c8a267cdaac4b64c959bdcfb5c",
+  "master": "monsters-20/weed-eels.png"
+ }
+}
