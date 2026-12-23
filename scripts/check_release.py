@@ -31,6 +31,10 @@ assert set(asset.findall(choices)) <= paths
 scroll_gallery = (site / 'spell-scrolls.html').read_text(encoding='utf-8')
 assert set(asset.findall(scroll_gallery)) <= paths
 assert all(f"{n}:[" in scroll_gallery for n in range(101, 106))
+power_gallery = (site / 'psionic-powers.html').read_text(encoding='utf-8')
+for n in range(111, 116):
+    assert f'<button>{n}</button>' in power_gallery
+    assert (site / 'psionic-powers' / f'{n}.png').stat().st_size > 0
 for release in (hosted, offline):
     for control in ('data-xp86-page', 'cg-settings91', 'data-cover96',
                     'sc10-browse', 'pick-book-spell', 'review-draft',
@@ -323,6 +327,55 @@ window.addEventListener('load',async()=>{
   document.getElementById('cg-tab-powers').click();
   if(document.querySelector('#cg-psionics-workspace iframe')!==tracker)
     throw Error('Powers refresh replaced the psionic tracker');
+  // The nested tracker loads when it first comes into view.
+  tracker.scrollIntoView({block:'center'});
+  for(let i=0;i<60 && !tracker.contentDocument?.querySelector('.power-tabs');i++)
+    await new Promise(resolve=>setTimeout(resolve,50));
+  const ledgerDoc = tracker.contentDocument;
+  const powerTabs = [...ledgerDoc.querySelectorAll('.power-tabs [role="tab"]')];
+  if(powerTabs.length!==6)throw Error('Expected six psionic tabs');
+  const expandTracker = document.querySelector('#cg-psionics-expand');
+  expandTracker.click();
+  const trackerWindow = document.querySelector('.cg-psi112 .expanded .psi-window[role="dialog"]');
+  const bounds = trackerWindow.getBoundingClientRect();
+  if(Math.abs(bounds.left+bounds.width/2-innerWidth/2)>2 ||
+     Math.abs(bounds.top+bounds.height/2-innerHeight/2)>2)
+    throw Error('Expanded Psionic Powers is off center');
+  const dial = ledgerDoc.querySelector('.strength-dial');
+  if(!dial?.querySelector('canvas') || dial.textContent.includes('undefined') ||
+     dial.querySelector('.attack strong').textContent !== dial.querySelector('.defense strong').textContent)
+    throw Error('Missing or inconsistent psionic strength');
+  expandTracker.click();
+  if(trackerWindow.hasAttribute('role') || tracker.contentDocument!==ledgerDoc)
+    throw Error('Closing Psionic Powers did not restore the inline tracker');
+  const recoveryHours=ledgerDoc.querySelector('#recovery-form input');
+  recoveryHours.value='2.5';
+  for(const tab of powerTabs){
+    tab.click();
+    const target=ledgerDoc.getElementById(tab.getAttribute('aria-controls'));
+    if(tab.getAttribute('aria-selected')!=='true'||!target?.getClientRects().length||
+       ledgerDoc.querySelectorAll('[role="tabpanel"]:not([hidden])').length!==1)
+      throw Error('Psionic tab did not select a single panel '+tab.id);
+  }
+  powerTabs[5].dispatchEvent(new KeyboardEvent('keydown',{key:'ArrowRight',bubbles:true}));
+  if(powerTabs[0].tabIndex!==0||!recoveryHours.isConnected||recoveryHours.value!=='2.5')
+    throw Error('Psionic tabs lost keyboard navigation or recovery draft');
+  // Exercise the Glass editor using only disposable profile records.
+  const psi110 = app.current().psi;
+  Object.assign(psi110,{enabled:true,attack:8,attackMax:10,defense:4,defenseMax:6,
+    disciplines:[{id:'t1',name:'Mind Thrust',pool:'attack',cost:2},{id:'t2',name:'Mind Blank',pool:'defense',cost:1}]});
+  app.panel('psi','t2');
+  const psiControl=selector=>document.querySelector('#modal-root .cg-psi110 '+selector);
+  if(psiControl('.psi-detail h3')?.textContent!=='Mind Blank')throw Error('Wrong selected discipline');
+  psiControl('[data-act="psi110-select"]').click();
+  if(psiControl('.psi-detail h3')?.textContent!=='Mind Thrust')throw Error('Discipline selection failed');
+  psiControl('[data-act="psi-use"]').click();
+  if(app.current().psi.attack!==6||app.current().psi.defense!==4)throw Error('Psionic use spent the wrong amount');
+  psiControl('[data-act="psi110-recover"]').click();
+  psiControl('#recover-attack').value='9';
+  psiControl('[data-act="psi-recovered"]').click();
+  if(app.current().psi.attack!==10||!psiControl('.psi-detail'))throw Error('Psionic recovery did not cap and return');
+  if(document.querySelector('#cg-psionics-workspace iframe')!==tracker)throw Error('Psionics lost the tracker');
   finish('GLASS_CHECK_OK');
  }catch(e){finish('GLASS_CHECK_FAILED '+e.message)}
 });
