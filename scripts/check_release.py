@@ -40,7 +40,7 @@ for release in (hosted, offline):
     assert "'abilities-skills':creatorAbilitiesBody109" in release and 'cg-setup-cell' not in release
 assert 'check("encounter","Avoid Surprise"' in hosted and 'cg-pixie-pick14' in hosted
 batch = set()
-for number in ('09', '10', '11', '12', '13', '14', '15', '16', '17'):
+for number in ('09', '10', '11', '12', '13', '14', '15', '16', '17', '18', '19', '20'):
     manifest = Path(__file__).resolve().parent.parent / f'artwork/monsters-{number}.json'
     group = json.loads(manifest.read_text(encoding='utf-8'))
     assert len(group) == 12
@@ -51,9 +51,14 @@ def get_portraits(html):
 
 
 portraits = get_portraits(hosted)
+gallery = (site / 'monster-art.html').read_text(encoding='utf-8')
+assert gallery.count('<li data-index=') == len(portraits)
+assert set(asset.findall(gallery)) == {p['src'] for p in portraits.values()}
 new_ids = {k for k, v in portraits.items() if v['src'] in batch}
-assert len(new_ids) == len(batch) == 108
-assert len(portraits) >= 203 and portraits.keys() == get_portraits(offline).keys()
+assert len(new_ids) == len(batch) == 144
+assert len({v['src'] for v in portraits.values()}) == 239
+assert all(v['alt'] and v['caption'] for v in portraits.values())
+assert len(portraits) == 239 and portraits.keys() == get_portraits(offline).keys()
 for label, html in [('hosted', hosted), ('offline', offline)]:
     print(label, len(html.encode()), 'bytes,', len(portraits), 'portraits')
 print(len(paths), 'unique assets')
@@ -86,14 +91,14 @@ window.addEventListener('load',async()=>{
   for(const e of entries){
    const card=reader.illustratedStats(e,'<dl><dt>Armor Class</dt></dl>');
    const hasImage=card.includes('data-portrait83');
-   if(hasImage!==ids.has(e.id))throw Error('Illustration mismatch '+e.id);
+   if(!hasImage||!ids.delete(e.id))throw Error('Illustration mismatch '+e.id);
    if(hasImage)illustrated++;
    const entry=reader.wrap(e,card), source=reader.wrap(e,card,true);
    if(entry.includes('Original art')!==source.includes('Original art'))throw Error('Source tabs '+e.id);
    if(entry.includes('Original art'))original++;
    rows+=e.records.length;
   }
-  if(entries.length!==239||rows!==274||illustrated!==ids.size||original!==38)
+  if(entries.length!==239||rows!==274||illustrated!==239||ids.size!==0||original!==38)
     throw Error('Bestiary totals '+[entries.length,rows,illustrated,original].join('/'));
   for(const style of ['cg-background49','cg-water-source-first54','cg-spell-portrait59','cg-scrolls10']){
     if(!document.getElementById(style))throw Error('Missing '+style);
@@ -126,6 +131,7 @@ window.addEventListener('load',async()=>{
   const editor=document.getElementById('item-page-scroll');
   scrolls.editor(editor,trialScroll,false);
   await Promise.resolve();
+  document.getElementById('cg-book-spell-preview').click();
   const first=document.querySelector('#cg-book-spell-results [data-action="read-book-spell"]');
   if(!first||!document.getElementById('cg-book-spell-letter'))throw Error('Scroll did not open the spell catalogue');
   first.click();
@@ -143,8 +149,9 @@ window.addEventListener('load',async()=>{
   if(!field||field.value!=='')throw Error('Expected empty spellbook field');
   field.click();
   const pick=document.querySelector('#cg-book-spell-results [data-action="pick-book-spell"]');
-  if(!pick)throw Error('Missing spellbook catalogue');
-  pick.click();
+  if(!pick?.querySelector('.spell-art')||pick.parentNode.querySelectorAll('button').length!==1)
+    throw Error('Expected one illustrated spell button per row');
+  pick.querySelector('.cg-rule-source').click();
   if(!field.isConnected||!field.value||field.value!==document.getElementById('cg-book-title11').value)
     throw Error('Book did not receive the chosen spell');
   document.getElementById('cg-book-clear13').click();
@@ -163,6 +170,17 @@ window.addEventListener('load',async()=>{
      !shelf.querySelector('.cover96 small').textContent.includes('Vol')||JSON.stringify(app.current().magic?.known)!==before)
     throw Error('Spellbooks preview changed the character or displayed a different spell');
   if(!shelf.querySelector('[data-acquire96="scroll"]'))throw Error('Missing scroll choice');
+  const catalogue=document.getElementById('dialog'),results=document.getElementById('cg-book-spell-results');
+  const returnPoint=results.scrollTop;
+  choice.focus({preventScroll:true});
+  choice.click();
+  const selectedBook=document.getElementById('cg-book-choice');
+  if(!selectedBook?.open||!catalogue.open||selectedBook.querySelector('[data-selected-book96]')?.dataset.selectedBook96!==record.id)
+    throw Error('Book preview did not open over the catalogue');
+  selectedBook.querySelector('header button').click();
+  await new Promise(resolve=>selectedBook.addEventListener('close',resolve,{once:true}));
+  if(!catalogue.open||!choice.isConnected||selectedBook.isConnected||results.scrollTop!==returnPoint||
+     JSON.stringify(app.current().magic?.known)!==before)throw Error('Leaving the book lost the catalogue or changed the sheet');
   inv.closeModal();
   inv.addFromSpellbooks('scroll',record);
   const inscription=document.querySelector('#sc10-list li');
@@ -179,6 +197,19 @@ window.addEventListener('load',async()=>{
   mage.magic.study=[];
   app.persist();
   app.render();
+  app.pickSpell(()=>{});
+  if(document.getElementById('cg-book-spell-type').value!=='Magic-User'||
+     document.getElementById('cg-book-spell-level').value!=='2'||
+     !document.querySelector('#cg-book-spell-results .cg-book-spell-row[data-action="pick-book-spell"] .spell-art'))
+    throw Error('Spell picker did not open at the highest castable spell level');
+  const sortName=document.querySelector('#cg-book-spell-sort [data-column="name"]');
+  const ledger=document.getElementById('cg-book-spell-rows');
+  const ends=[ledger.firstElementChild,ledger.lastElementChild].map(row=>row.querySelector('strong').textContent);
+  sortName.click();
+  if(sortName.dataset.direction!=='descending'||ledger.querySelector('strong').textContent!==ends[1]||
+     !ledger.querySelector('.cg-spell-tradition')||ledger.querySelector('.cg-spell-rank').textContent!=='2')
+    throw Error('Spell ledger columns or sorting failed');
+  inv.closeModal();
   const source=name=>CharacterGlassSpellCatalog.references(name).find(s=>s.edition==='OD&D'&&s.type==='Magic-User');
   const prompt=()=>document.getElementById('cg-study-book');
   const closeStudy=()=>new Promise(resolve=>{
@@ -197,15 +228,30 @@ window.addEventListener('load',async()=>{
   await Promise.resolve();
   const study=()=>prompt().querySelector('[data-study]');
   const roll=app.rules.die;
-  const attempt=number=>{
+  const attempt=(number,manual=false)=>{
    if(!study().disabled)throw Error('Missing Read Magic confirmation');
-   prompt().querySelector('input').click();
+   prompt().querySelector('#cg-read-magic').click();
    study().click();
    const work=app.current().magic.study[0]?.hours;
    if(!(work>=4&&work<=16))throw Error('Study time not retained');
    try{
-    app.rules.die=sides=>sides===100?number:roll(sides);
+    const field=prompt().querySelector('#cg-study-roll');
+    if(!field||field.value!=='')throw Error('Expected an optional d100 roll');
+    let rolls=0;
+    app.rules.die=sides=>sides===100?(++rolls,number):roll(sides);
+    if(manual){
+     for(const invalid of ['0','1.5','101']){
+      field.value=invalid;
+      field.dispatchEvent(new Event('input'));
+      study().click();
+      if(!prompt().querySelector('[role="alert"]').textContent||rolls||app.current().magic.study[0]?.roll!=null)
+       throw Error('Invalid manual study roll was accepted');
+     }
+     field.value=String(number);
+     field.dispatchEvent(new Event('input'));
+    }
     study().click();
+    if(rolls!==(manual?0:1))throw Error('Incorrect number of automatic d100 rolls');
    }finally{app.rules.die=roll}
   };
   attempt(66);
@@ -220,7 +266,9 @@ window.addEventListener('load',async()=>{
   app.persist();
   app.render();
   CharacterGlassStudy.open(nativeId);
-  attempt(65);
+  attempt(65,true);
+  if(!prompt().textContent.includes('65 against 65%')||app.current().magic.known[0]?.studyBookId!==nativeId)
+    throw Error('Entered d100 or source book lost');
   if(app.current().magic.known[0]?.publishedSpellId!==invisible.id||
      inv.getModel().state.items.filter(i=>i.name.includes('Invisibility')).length!==1)
     throw Error('Study duplicated the spellbook or failed to teach the spell');
@@ -229,6 +277,13 @@ window.addEventListener('load',async()=>{
   const pc=app.current(), snapshot=()=>JSON.stringify([app.current().magic.study,app.current().gameDate,app.current().sepia?.calendar]);
   if(pc.magic.prepared.length)throw Error('Study auto-prepared the spell');
   app.rules.prepareSpell(pc,app.state(),pc.magic.known[0].id);
+  const [studyBook]=pc.inventory.splice(pc.inventory.findIndex(i=>i.id===nativeId),1);
+  const duplicate=app.rules.copy(pc);
+  duplicate.inventory.push({...studyBook,id:app.rules.uid()});
+  let blocked=false;
+  try{app.rules.prepareSpell(duplicate,app.state(),duplicate.magic.known[0].id)}
+  catch(e){blocked=e.message.includes('spellbook')}
+  if(!blocked)throw Error('An unrelated copy replaced the original study book');
   app.rules.castSpell(pc,app.state(),pc.magic.prepared[0].id);
   app.persist();
   app.render();
@@ -240,8 +295,29 @@ window.addEventListener('load',async()=>{
   panel().querySelector('[data-cancel66]').click();
   if(!spent())throw Error('Cancelled rest restored a spell');
   app.action('x22-spell-rest');
+  if(!panel().textContent.includes('Missing spellbooks for Invisibility'))throw Error('Missing rest warning');
+  panel().querySelector('[data-act="confirm"]').click();
+  if(!spent()||app.current().magic.known[0]?.studyBookId!==nativeId)throw Error('Rest without a spellbook');
+  app.current().inventory.push(studyBook);
+  app.persist();
+  app.render();
+  app.action('x22-spell-rest');
   panel().querySelector('[data-act="confirm"]').click();
   if(spent()!==false||snapshot()!==was)throw Error('Rest modified study or date, or failed to restore');
+  const abilities=document.getElementById('cg-attribute-catalog');
+  for(const key of ['str','int','wis','dex','con','cha']){
+   abilities.dispatchEvent(new CustomEvent('cg-inspect-score',{detail:key}));
+   if(!abilities.open||!abilities.querySelector('li[class^="cg-effect-"]')||
+       abilities.querySelector('.cg-effect-inactive ~ .cg-effect-active'))
+     throw Error('Attribute effects out of order for '+key);
+  }
+  abilities.close();
+  // The Powers panel is populated when its tab is selected.
+  document.getElementById('cg-tab-powers').click();
+  await Promise.resolve();
+  if(!document.querySelector('#cg-powers-tab [data-power-panel="psi"]')||
+     !document.querySelector('#cg-powers-tab [data-power-panel="psi-tracker"]'))
+    throw Error('Missing Psionic Powers controls');
   finish('GLASS_CHECK_OK');
  }catch(e){finish('GLASS_CHECK_FAILED '+e.message)}
 });

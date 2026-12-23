@@ -1,4 +1,5 @@
 """Expand artwork packs into cacheable assets and a single-file offline download."""
+from html import escape
 from pathlib import Path
 import argparse
 import base64
@@ -51,6 +52,29 @@ def encode_portrait(master, target):
     return 'data:image/avif;base64,' + base64.b64encode(target.read_bytes()).decode('ascii')
 
 
+def build_bestiary_gallery(source, site):
+    """Share the app's artwork, entry names and aliases with the searchable gallery."""
+    def data_after(marker):
+        return json.JSONDecoder().raw_decode(source, source.index(marker) + len(marker))[0]
+
+    entries = data_after('const BestiaryData=')['entries']
+    portraits = data_after(' const portraits=')
+    cards = []
+    for number, entry in enumerate(sorted(entries, key=lambda e: e['name'].casefold()), 1):
+        art = portraits[entry['id']]
+        name = escape(entry['name'])
+        keywords = ' '.join([entry['name'], art['caption'], *entry['aliases']])
+        url = escape(art['src'])
+        cards.append(
+            f'<li data-index="{escape(keywords)}"><a href="{url}" aria-label="Enlarge {name}">'
+            f'<img loading="lazy" src="{url}" alt="{escape(art["alt"])}" width="540" height="720">'
+            f'<span><small>{number:03d}</small>{name}</span></a></li>'
+        )
+    template = (ROOT / 'gallery' / 'monster-art.html').read_text(encoding='utf-8')
+    gallery = template.replace('<!-- portraits -->', '\n'.join(cards))
+    (site / 'monster-art.html').write_text(gallery, encoding='utf-8')
+
+
 def build(site):
     source = (ROOT / 'index.html').read_text(encoding='utf-8')
     if site.resolve() == ROOT:
@@ -91,6 +115,7 @@ def build(site):
         if not set(ASSET.findall(preview.read_text(encoding='utf-8'))) <= embedded.keys():
             raise ValueError(f'Missing artwork for {name}')
         shutil.copyfile(preview, site / name)
+    build_bestiary_gallery(source, site)
     for gallery in sorted((ROOT / 'gallery').glob('monster-art-??.html')):
         batch = gallery.stem[-2:]
         manifest = ROOT / 'artwork' / f'monsters-{batch}.json'
