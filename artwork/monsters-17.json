@@ -1,0 +1,62 @@
+{
+ "assets/monsters-nurse-shark-e947d3a19205c715.avif": {
+  "bytes": 1416841,
+  "sha256": "e947d3a19205c7155cb353158cc2cb49d622a3c864e6b30953af16944b0b8636",
+  "master": "monsters-17/nurse-shark.png"
+ },
+ "assets/monsters-porbeagle-shark-1c06e39030ce06e3.avif": {
+  "bytes": 1131066,
+  "sha256": "1c06e39030ce06e32315af98651fbf04c93edee816e606e5c6d2dc4c29e99f7e",
+  "master": "monsters-17/porbeagle-shark.png"
+ },
+ "assets/monsters-sand-spiny-shark-e2ec277de3f24ba9.avif": {
+  "bytes": 955431,
+  "sha256": "e2ec277de3f24ba971b7426407ca24df099feac5aa1131cbc714fceeea9b500b",
+  "master": "monsters-17/sand-spiny-shark.png"
+ },
+ "assets/monsters-swan-river-whaler-20f354138e184b14.avif": {
+  "bytes": 1401588,
+  "sha256": "20f354138e184b1432249e7a24dd8525a53e02cc69d360e58f1adf2ecfc68fa2",
+  "master": "monsters-17/swan-river-whaler.png"
+ },
+ "assets/monsters-tiger-shark-a1d1beb8a7b08bc1.avif": {
+  "bytes": 1290073,
+  "sha256": "a1d1beb8a7b08bc1abc1c062287f122d6dfa03b5a673df6dbec2b27bdcd1d1d5",
+  "master": "monsters-17/tiger-shark.png"
+ },
+ "assets/monsters-whale-shark-895180391ae7645d.avif": {
+  "bytes": 1512121,
+  "sha256": "895180391ae7645dd14343283de1939465b0e5fd82d51a4e2ae4c62ba861ebf5",
+  "master": "monsters-17/whale-shark.png"
+ },
+ "assets/monsters-white-tipped-shark-ed6d0078ed8944d0.avif": {
+  "bytes": 1133965,
+  "sha256": "ed6d0078ed8944d0ee78eda788cd93d23c5e77f0ae9be42aaf314d5dadab2838",
+  "master": "monsters-17/white-tipped-shark.png"
+ },
+ "assets/monsters-devil-ray-9d080182c3c23686.avif": {
+  "bytes": 1094432,
+  "sha256": "9d080182c3c23686b88b6fd11aa38bf3dcb3fd24603a826839152fd82d6e16ab",
+  "master": "monsters-17/devil-ray.png"
+ },
+ "assets/monsters-manta-rays-846662ba274fb1ef.avif": {
+  "bytes": 1590579,
+  "sha256": "846662ba274fb1ef9b79f5d8cc83c78ea45f3c73ccd8ac5939851f335d0a9a09",
+  "master": "monsters-17/manta-rays.png"
+ },
+ "assets/monsters-pungi-rays-891da18faa136052.avif": {
+  "bytes": 1573702,
+  "sha256": "891da18faa13605241f882f006bf5e19ce98ff933c4828a13966114db4a5f83d",
+  "master": "monsters-17/pungi-rays.png"
+ },
+ "assets/monsters-round-stingray-19ab06f02bf40002.avif": {
+  "bytes": 1818413,
+  "sha256": "19ab06f02bf40002b1664dc9f94708ba374630b7b2f602eafe0367cc6acbc3f8",
+  "master": "monsters-17/round-stingray.png"
+ },
+ "assets/monsters-stingarees-de570abaeb5ba17e.avif": {
+  "bytes": 1426509,
+  "sha256": "de570abaeb5ba17e58f14e74becadf025defac8b8e5e3a91d173fb260fadb515",
+  "master": "monsters-17/stingarees.png"
+ }
+}

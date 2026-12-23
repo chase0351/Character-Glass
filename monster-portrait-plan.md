@@ -21,9 +21,10 @@ Every Bestiary entry gets one illustration beside its statistics, using the Aeri
 | Batch 14 | 12 | Added river life and undersea folk |
 | Batch 15 | 12 | Added marine giants |
 | Batch 16 | 12 | Added Sharks I |
-| Batches 17–20 | 48 | Four groups of twelve |
+| Batch 17 | 12 | Added Sharks II and rays |
+| Batches 18–20 | 36 | Three groups of twelve |
 
-The updated app has 191 illustrated entries. Separately, 38 entries have published art. The two groups can overlap.
+The updated app has 203 illustrated entries. Separately, 38 entries have published art. The two groups can overlap.
 
 ## Layout and source rules
 
@@ -326,20 +327,22 @@ The bronze Bay Shark, yellow Lemon Shark and cobalt Maco follow the color notes 
 
 ### Batch 17 · Sharks II and rays
 
-Finish the shark comparison sheet. Check each ray’s disc outline and tail. Resolve the variant rows before finalizing one portrait per entry.
+The Porbeagle and Tiger Sharks each use one portrait for both their river and deep variants. Modron, p. 28, gives the Tiger its black spots and the sand shark its yellow-brown coloring. The Sand/Spiny entry uses a sand tiger as its visual model. The Swan River Whaler uses a bull shark viewed from above, and the White-Tipped Shark uses an oceanic whitetip.
 
-- [ ] Nurse Shark (`nurse-shark`)
-- [ ] Porbeagle Shark (`porbeagle-shark`) · river, deep
-- [ ] Sand/Spiny Shark (`sand-spiny-shark`)
-- [ ] Swan River Whaler (`swan-river-whaler`)
-- [ ] Tiger Shark (`tiger-shark`) · river, deep
-- [ ] Whale Shark (`whale-shark`)
-- [ ] White-Tipped Shark (`white-tipped-shark`)
-- [ ] Devil Ray (`devil-ray`)
-- [ ] Manta Rays (`manta-rays`)
-- [ ] Pungi Rays (`pungi-rays`)
-- [ ] Round Stingray (`round-stingray`)
-- [ ] Stingarees (`stingarees`)
+Modron, p. 29, gives the Stingaree three stingers. The Round Stingray has a short tail and a circular disc. The Devil Ray shows its pale underside. Blackmoor, pp. 13 and 20–21, describes the Pungi’s grasslike green spines and the Manta’s enormous mouth, seafloor camouflage and tail sting.
+
+- [x] Nurse Shark (`nurse-shark`)
+- [x] Porbeagle Shark (`porbeagle-shark`) · river, deep
+- [x] Sand/Spiny Shark (`sand-spiny-shark`)
+- [x] Swan River Whaler (`swan-river-whaler`)
+- [x] Tiger Shark (`tiger-shark`) · river, deep
+- [x] Whale Shark (`whale-shark`)
+- [x] White-Tipped Shark (`white-tipped-shark`)
+- [x] Devil Ray (`devil-ray`)
+- [x] Manta Rays (`manta-rays`)
+- [x] Pungi Rays (`pungi-rays`)
+- [x] Round Stingray (`round-stingray`)
+- [x] Stingarees (`stingarees`)
 
 ### Batch 18 · Eels and unusual aquatic forms
 
