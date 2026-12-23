@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Psionics layouts · Character Glass</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--gold:#ebc789;--rule:#614c2e}
+body{background:#080a0d;color:#f3eadb;font:17px/1.4 Georgia,serif;margin:0}
+main{max-width:1280px;min-height:100dvh;margin:auto;padding:14px clamp(12px,3vw,34px);display:flex;flex-direction:column;gap:12px}
+header,footer,nav{display:flex;align-items:center;justify-content:space-between;gap:10px}
+header{border-bottom:1px solid var(--rule);padding-bottom:10px;flex-wrap:wrap}
+h1{font-weight:normal;color:var(--gold);font-size:clamp(24px,3vw,36px);margin:0}
+a{color:var(--gold);font:14px system-ui;text-underline-offset:.3em}
+button{background:#0d1014;border:1px solid var(--rule);padding:8px 13px;font:inherit;color:inherit;cursor:pointer}
+button:hover{background:#32271b}
+button:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+nav{justify-content:center}
+nav button{min-width:70px;padding:5px 14px}
+[aria-pressed=true],#copy{border-color:#f6d293;background:linear-gradient(#f7da9f,#d5ac68);color:#221506}
+figure{margin:0;display:grid;place-items:center;flex:1}
+figure button{display:grid;place-items:center;width:100%;border:0;padding:0;background:transparent!important;cursor:zoom-in}
+img{display:block;max-width:100%;max-height:calc(100dvh - 210px);object-fit:contain}
+footer{border-top:1px solid var(--rule);padding:12px 0 0;flex-wrap:wrap}
+footer span{display:flex;gap:8px;align-items:center}
+output{color:var(--gold)}
+dialog{background:#080a0d;max-width:99vw;max-height:99dvh;border:1px solid var(--rule);padding:0}
+dialog::backdrop{background:#000e}
+dialog img{max-height:90dvh;cursor:zoom-out}
+dialog div{display:flex;align-items:center;justify-content:space-between;padding:4px 10px}
+@media(max-width:610px){main{min-height:auto;gap:16px}nav{gap:5px}nav button{min-width:0;flex:1;padding:6px 3px}footer{justify-content:center}output{width:100%;text-align:center}img{max-height:65dvh}}
+</style>
+</head>
+<body>
+<main>
+<header><h1>Psionics layouts</h1><a href="./">Character Glass</a></header>
+<nav aria-label="Psionics layouts">
+<button>106</button><button>107</button><button>108</button><button>109</button><button>110</button>
+</nav>
+<figure><button aria-label="Enlarge mockup"><img alt=""></button></figure>
+<footer>
+<span><button id="prev" aria-label="Previous layout">←</button><button id="next" aria-label="Next layout">→</button></span>
+<output aria-live="polite"></output>
+<button id="copy">Copy choice</button>
+</footer>
+</main>
+<dialog aria-labelledby="label"><img alt=""><div><span id="label"></span><button>Close</button></div></dialog>
+<script>
+const buttons=[...document.querySelectorAll('nav button')],box=document.querySelector('dialog');
+const small=document.querySelector('figure img'),large=box.querySelector('img');
+const output=document.querySelector('output'),copy=document.querySelector('#copy');
+const descriptions=[
+'Attack and defense table above an editable disciplines table.',
+'Illustrated chapter list beside a resource editor.',
+'Attack and defense controls around an engraved eye.',
+'Foldout sections with the new discipline form expanded.',
+'Discipline list with the selected power illustrated beside its details.'
+];
+let selected;
+function show(value){
+  selected=106+((value-106+5)%5);
+  buttons.forEach(b=>b.setAttribute('aria-pressed',Number(b.textContent)===selected));
+  small.src='psionics/'+selected+'.png';
+  small.alt='Psionics '+selected+'. '+descriptions[selected-106];
+  output.textContent=box.querySelector('span').textContent='Psionics — '+selected;
+  copy.textContent='Copy choice';
+  if(box.open){large.src=small.src;large.alt=small.alt}
+  location.replace('#'+selected);
+}
+buttons.forEach(b=>b.onclick=()=>show(Number(b.textContent)));
+document.querySelector('#prev').onclick=()=>show(selected-1);
+document.querySelector('#next').onclick=()=>show(selected+1);
+document.querySelector('figure button').onclick=()=>{large.src=small.src;large.alt=small.alt;box.showModal()};
+box.querySelector('button').onclick=large.onclick=()=>box.close();
+document.addEventListener('keydown',e=>{
+  if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();show(selected+(e.key==='ArrowRight'?1:-1))}
+});
+copy.onclick=async()=>{
+  try{await navigator.clipboard.writeText(output.textContent);copy.textContent='Copied'}
+  catch{const r=document.createRange();r.selectNodeContents(output);const s=getSelection();s.removeAllRanges();s.addRange(r);copy.textContent='Press Ctrl+C'}
+};
+show(/^#10[6-9]$|^#110$/.test(location.hash)?Number(location.hash.slice(1)):106);
+</script>
+</body>
+</html>

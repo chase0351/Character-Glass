@@ -115,6 +115,11 @@ def build(site):
         if not set(ASSET.findall(preview.read_text(encoding='utf-8'))) <= embedded.keys():
             raise ValueError(f'Missing artwork for {name}')
         shutil.copyfile(preview, site / name)
+    shutil.copyfile(ROOT / 'gallery' / 'psionics.html', site / 'psionics.html')
+    (site / 'psionics').mkdir(exist_ok=True)
+    for number in range(106, 111):
+        image = f'psionics/{number}.png'
+        shutil.copyfile(ROOT / 'gallery' / image, site / image)
     build_bestiary_gallery(source, site)
     for gallery in sorted((ROOT / 'gallery').glob('monster-art-??.html')):
         batch = gallery.stem[-2:]

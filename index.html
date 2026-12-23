@@ -5609,6 +5609,26 @@ tbody tr:hover { background: var(--wash); }
 .native-symbol-replacement313 :is(svg,img) { display: block; width: 100%; height: 100%; object-fit: contain; }
 body[data-icons313=off] .native-symbol-replacement313 { display: none; }
 
+/* Match the Powers panel without changing the standalone ledger or its light theme. */
+:root[data-glass-inline][data-theme='dark'] {
+  --paper:#070a0d; --surface:#101214; --raised:#211c14; --ink:#f4ede1;
+  --muted:#c5bfb4; --accent:#e8bf7a; --line:#755b37; --input-line:#907047;
+  --rule:#493d2a; --wash:#e4b25f1a; --glass:#0b0e11; --shadow:none; --scene:none;
+}
+[data-glass-inline] .brand, :root:not([data-glass-inline]) #glass-tracker-status { display:none; }
+#glass-tracker-status { margin-right:auto; font-size:16px; color:var(--accent); overflow-wrap:anywhere; }
+[data-glass-inline] .header-inner { padding:4px 0 8px; min-height:0; justify-content:end; }
+[data-glass-inline] .app-header { background:var(--paper); box-shadow:none; }
+[data-glass-inline] .app-shell { padding-inline:0; padding-top:12px; gap:12px; }
+[data-glass-inline] .sidebar { top:64px; }
+@media(max-width:620px){
+  [data-glass-inline] .header-inner { justify-content:center; flex-wrap:wrap; }
+  [data-glass-inline] #glass-tracker-status { flex:0 0 100%; text-align:center; }
+  [data-glass-inline] .roster { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  [data-glass-inline] .roster-list { grid-column:1 / -1; }
+  [data-glass-inline] .roster-item { flex:1 0 135px; }
+  [data-glass-inline] .roster .wide { width:100%; }
+}
 /* Fit the tracker when it is nested inside the Sepia sheet. */
 @media (max-width: 620px) {
   body { min-width: 0; }
@@ -5620,6 +5640,7 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
 <a class="skip-link" href="#workspace">Skip to main content</a>
   <header class="app-header">
     <div class="header-inner">
+      <span id="glass-tracker-status" role="status"></span>
       <a class="brand" href="#" aria-label="Sepia Psionics home">
         <img class="brand-mark" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEoAAAB4CAYAAABVYmTXAAASTklEQVR42u2de5RkV1XGf+dW9fRrZrp7EiAzkbxISEImShDHhARIgoJMJigRgkpAwGUkrAgrygIND0V8oPiIBpRFJFnLhUvxASRiRMiDOCQmQngljiSGidHJwEz39Dx6ph/TVXX943zH2Tm599a91dU91T3WWrVqpvpW1bnf3Wefvb/97XPdjp1TVHwkgAOa5r3TgFcALwVOAUaAVcAM8D3g28BXgYeBHcAE0GAZPVwFoGKAjgdeDmwBzgeO09/ngZaOawDDwFp9fhb4T2BSIM4BNaAfSIF3Ag/p2FYvAVUvA6YGHgB6HvBG4FXAqXp/Bjhkjg+APgh8AtgHfL8s7iWyunAcAnQEuA54i3l/2QCVGOs4B/hF4HJgnYCZNMclGeC+RNZyLfCorO4CfWfLABKsZ71em/pbuhyAqmnAa4F36UqPAgcEUKJjikCeAy4E7tN3jQBTAqYuIAIog8B3ot/umUfSBqQXA3fKdyTAXvP3oumR6umAg+Yze40TT4E+WWewoq8ai6SXgbL+6K3AZ4AztEqlJX1a3vQ9rGk4ptc+WdCH9O/HgX8woPUsUM6c1PuAGzTgaQFU1Wc4c9Kp/NMU8EHgbQJrB/ABTed/A/bI8lJ62JkHS7oeeI/8kCuYnkUApeZkRxQy/AXwu8B2vf8+s1IelvX23JSLgQo+6aeA92aAlGYAUeSfLPD/BHwE+JLeXyXgvg08oHjsYR3Xk9MuABWm2+nA7+kqu+jqugywyAEs1bR6QvHWQ9E0D1NxtxaKZ8tPzeuYtJctKgV+XVd3r1nV8sBJBa6NoGvmuCawBtip/9eilCUBvqgovaYwgl6LxrNWpAsVae+PYiMXWVcAaFjLep9WsbEoUJwHTgR+rMDybhN4c73sm+JV7y066TQnjknN61oFkL8AXAG8QY7ayYpsnLQ5cuwYy2lkfH9PJ8XfB9ytqDtOHWJLGgH+Bvj5jOz/fK1qP6jcLkTel8pxO5O29DwwWRb1UuCZOnFX4KAHgP9S4tqQBdbM834xCf+oaTkr8K8xUTrLEaQA1AUmyEtzUpFUudg/G2uZlwWGZ00B5VWKiZ6liP5ngB8y1rpaIcKyA+oMY01FAaQzUyjLKpr6vnlNzTs0VRMt/4P63MsMS+CWE1Dr27CN1pHX2nxfCBmmFUN9U//fBHxYwLwOGFqOQK2OouG0wLLOKOFjWoZpeB2wTf7sSuDvxGtNLDd/FaaKywgs4+NmgIvMFHIlwNoJvFoOflDhxDolyMvOovaVmFJOQG3UibcqTMNdwE8qj7wB+AqeQl5WQLkdO6duBS4RwZa08VX9+KrKJQKgDBO50LjJZeSeZR5pzkresUV9MyfIzBrwLHASvmAwKJDqJQbsTLyVtPmNxBzrTLDbrPhs6bOJSf4XZFGXKtqeL3nVmgokvwBcDYybk291QO65iOSLH4PABsVl6/U6plRqwPjZabmRXSIE/0cMxnwOOZlWBWpIdMfZ8kNlwRrBV1beY7gkW5HJMnsXEXsxWzAk2uUFWh2fJ382pt8bKMgcnPmNebGlu7Xq3is+7DGeWhcoDVgogP4q8Bu6Gn0ll+6mBl4HPg/cAmw1rGWZxxDwXAFzAb72d5KS60DNzOu1UYFAdBpXn7IAp3DlAeBTeG5+OmJQ2gLlZNJbNcBmBccZfmCN/v2YBvMVmf1uM6AhhQUb8AXQjcBZsqDVOmYOTws3jH9xke90JVmH2Jn3aQwJ8C3gY2I9WmUWJbdj51Q46B3K/ic6qLYEcAf0DOHEvDHvmgbbb6zlsJ7NyIewSCtpy1y0fhnH+5XQJ0WrZLAop5P4nKbAvhywygSaaeSrXJQGNSNrWepYyplK9Vqt5B8C/qBoKlqOek6UyJNCvFlQgsoz9aylvRk57ppZrl3JFbGbgNqQ4YDG9zuaiquiUv/TGM4wTx9TMjsjsBod1PHy3ncVPufarJquC2Clhl7aDbwZ+Mu8hD2J/ExNzvhK+aqRjNWm24+0gHp2GSfX7WQ6uJ1x4CeAP4suSmZJPYB1L57vvh94RiT76XQwlKByyBpkm2O7MZ6gg9gF/DS+ttmy+CQ5K1gNX0q6HPgtfdFoVJejC/lbPFgrQGuYdCTNsKxWdExrARcKU76bAN6NF8kFLAoVd9b7n4tXtLxSMdOs/Fia44csK5rmkIBEzr1ucsHwGgOGyRvrpnLUMKWvRsEikJZ0BUN4AcnFIgvSdtLEWG33QpFxL1PQOMARxVzDhAdpRpRsV0RrGSFH2y+n+qR4rN3m/UOmSFpT/rcWX7DdIELxVEX1YxrvIY2pVuAD8yxvXi7neoUNtbIaziQK2IaB5+NLU+couj4+SlRDvDKnqzKlNGJCvuC/Fb3vkiPdreCz00ef0qFNmjYXKRM4aAAra1mpQoVxfHF4j6uoCs5SBNu8bTCiNFJdncOarvMV2IQy5a2iBPtMfHH2Z2Vl+yPrStv4sIYu/rXATa4D+XRWqtHs8HOx3+oWwWeBO1ML0mWy6KRAVxFnGWuAe4BXJQuIfSxJ5ko+0xyCrdWFldSumi3jEx8BXiNfM9LmgsTgTYvROLMOXQsae+3Rivzre+V33hZNwzRjZbay7lHgooSV/7DsxfXAvxpaKC2RLTjgvGMBKGvxDRGUjRIJeXhtAKcni0BhOEOxJBHdcjTLU8GXblU+O1yC2QxAPSvpUiWnFgk9WhlPqz23UfhSPkIs9S/yV2kJnXwTGKkvwHKSnPhljSkGhGagWZH9+5X6NEp+12JNwe0lp18AK6l3CJDNvU4GXqSI+ExF6aORlYUIfVLR+CP4LoWva9DNTqsjC5iGVc65Ue9A7xmqL5vxZfJNhoqZ54huyi67NXwBYURgbtYVnQT+HbgLL379hjmJ2iJYWfCTz46kmEVcfAJMlo3MQwGiDy8MuwZfRUFB2XybtpE0J+aqC/Q+TcsHgU/jhbDjOXlmN8S9n1Y+eCDHT9qur2HgnjLsQUhuLwB+U9Ms0Cx0sJq5jHJSiHOGBd7jwGeBT+ILmN0ArC4rvhBf15sr4aNCGvORIqDsCV2HrwivMlch6dD00xLBYb+m6iRwK/Bx+bNOyuJW574OuB1fT5zJSL5dxniGgDfkAWW/4PeVQU9axq9DLrxq3lbXFZ0SYH8qPxYv93l0snXcG4CbRb/sj5oRyOHo+4DvAhcnbczuw/iuz/GMgXXCk7sKnw2r314N+vV4YchfiwlYm5NctyL1y2q8APcOuY39RtpdVMAIn70LmMiyqOC4fwlfOa6iR2ARtVJBYjSsf29XhP2A/j2u6ZTICk8Gfhj4EbzYY44jzd5pybH16/MPxkCFub8JL7w4XOEE0yVIUVJToBzQiSQa55Rew9/WGk3XTMmCa2rUMMcBf4uvcyYWKGdWh9t1NaYySutphYw9LZiCSYlaXhnQ7FS1HfLNiJWtshrXBO7FWoFdVmPjFXJ4kxk+qZ3sJmjNhzRd7ZJeN/5jXle62WHzpAUn5p9cSal33nm0tDq+S1O6BjTrGeLUN5neuXaWFPfKBJ7nW/ji6cPK8RpyjOsVqJ6r/sDQCjK9AMDKlu4pKKVZou4ZwI14vdf/yYHqkW86D9+OMR3JYFxOhG3fG9XKcgPw5TYVlX68wm+z2t826vcPZuiiqoYhZXxplqtoSfZ4C0e68ltxuhF+6FJd+UbOAFyGxDDRif+KTvougVQreM4pHvpt/eab8a1tYXuStGLBokpl2mUQczU57xvw3flPK3bEPcPnR/RDWkLxNiiK9U8MN+XaKHat+ndaq8tmfHH1Tq1aYxVK+DEI7Qqetsgxqgt7rSyplfUZW6gcUPQ6XxCEZQleP4tXgNQjPVTZiokNLj+PV5T8uMBDV3qVOZ6C3ua0hMMO41uj5+2Klf48p9n8ae38o6Yc7Ur4grClyEcL9ExVSl+Wi9qq50ZROVuA5+jvs/rdFvntvFm1wsRIJ2dUr/sYXmXYdpsTt2PnVHBaJ4kiHS7B/oUp9yh+o5rZLnd2xlzUGvmyLXj9w6mGPbVCjrgBoG42t5hRTHQPvnnpvgyGpNQGEWmFjDxsPzK+CCCRESyGpPhWOftzOaJFPxXfwToSCUD24dtRngD+Q+HKQzxV3l0rK2OyyeFBJYwjFVacdImKmJZXP4AXut1r/jZkglxMJ8N0xhhrkY+svOXIfl2F00qSWnNKPEf1ucVsqk4LJNZB4nOoTeUlrRh2ZKqCgxPdlsMl5wF1ihJolrD0VFX3EDcRdWVbpK0lZDZx6PCODvimbgNX9KSbG0QEX3A3Xu22qqA5x64qB5Vh/7JJiBer+txtvXlHQIXpt0ssYrtyc2rSlwPAr4kJbRrNeo1qjGaSkeq4HCuJj02OxtZtH9dynFRIG6bx6v+b8fJAq+a1IMSiVpcRqTejz4eS1qDplGpl0MCUaJzs2j6cIfi8Eb93QZkGIhdtSTKBLwfdiu8u3V1iHEG0eqIi8JOBE/R9wwouQwI7IyveLb5omwLf7RmrXdcqzllApRrkl3QCcxVMOxRJVyuW2alo+AkTnAZ58qgCxQ3K59YpAncZLbJphnUmZgXcg29P2Sqq5/4oLWouxs6u4YsvA/6KIxtvdSKxWaVnLaJqUzNlrAC/0WaK5yW/oYFxQOP9Or5a8ym5kQXvC5NX1wtgXYdv0ZqIRKKug0pwFifuMhLtPA69TBNjy1Sc+5Sy/KFAYyFb6yYFqUMN+CORa8eZ913JuIYMR95nnHncte4WUN5yprUs7P05iRfq34zvmtpQcr+GSkDZq/MBEe2DMu2FdFulFfbNcx0WT624bUaAvRqvlnlhxWp3W6BsqpCIvXwtvtvgeLMCpV1oO0vb7LvgOixnhfPrw1ebTxTJ+KJOwEpKZvA1XZFLxSsH5rEexTxphxx3UWdVnKs1Iz15WjL5P6TV+JN4kUazSqBapXPBLrPn4vfFu5wje0HNintulawaJ5EPs/4rjQLWNKd4GlpHGiXKXaECPKbw4TJ9vtQFrtriEbOB64Ef1fMH5DAHC4I9W9ENRdBZ+ZHvKYWawCtIxkXfHDQ8/qDirRNEB52jAHVMJ30o2qAir1x+PL4n74/Lxlmd9sJkNQ+tVfpyuvzBerNNW2oKnfsFwoTZHmRSgFRdulcJsJfjKzjnCaz5AuVfkPPswVfEx8uEDZ0CtViK3qTi7q7NaA+X1+NLZ2O6KLUc/xhEZW8HbjJqvAU58zIkWiuKZWzia581E1NlxVGtHEdepj44gy85vVLpzOqci2f141vKqoSTRZDk2FUrT9zVyFjN0gV2VIVu80c0Db+bwaul0RZPZyvfbLv4JCus32VeYG3XFOwnX1wSnPppZbBYiU1DDZ3XbaJ5hgum4KC5lQHHGlCp6XC/U1bVKpD+9B+rQFlf9KixsLx22NljGShM5J7FYQWKeUqB7jELVAg3Toyq4TaWCvuxfKdMR0SywttjX1Dw934xoQfKBLkrEahw0uvxfS9F+4t+pix1s5KBukZgHY7OM/S3bMNvO+7KpF8rDaiQs20SUFMZ95AI6sIbDduQHktABZBOUs7XF+kxndnH4It4Hr30vljJCplqoc3sLHzT4ilGAm5vwTIgeuWdVWt9yQoAKCTFr8FvB35GNOWcaTiq4+8+8oj5bNfu2Nirt2gJJ3m2LOS1huWsR9Mt7ED7Vvx2vZWrx/VlFEAmkSDjLODn8KrhdXjm1EUdF+FGinvxe7J8rtMSe30ZARRO7sX4faE24ytBBwRSEpGJA3jybite7LZtITqEXgaqZgAaxLePXKUgst9Ug2tRj/Ggnk/im8U/Ku5pQWKNeg/naU0B8kZNsY0C4iBHGhUxjjrsWP04vuvhJoFFF7bH7DmgrO77Cjnp5+OlR/si6c8qs4HzHryc+jatfOORRqq1FPcpXmqQTtCUuVInOGEItrCH3pys5Wt4HdfdPFVIVquqI18uQAWQLsQ3ID0Xr6ir4UtPNVnJA/iNsu7Dt7Hty7lNQPNo3Pl6qVKPK/G3wExkRc/UinanlvU78DcZyyrEposFUK8AFVKPqwTSjKZYQ874Fk2vLN1BV3zPcgAqrESvwMuKDis4/AL+Fr1fy6lGN3v1pvOLeUvNk2VJwUG/W//vuLlnJVqUw6v5TlHsc7VWsKQXb8NbP4or3CX4vcMflyP/hhGmpb1+L3WWsOZ2tfzSmwRS3xLsxr9sLCr4pucod3u7YqJ6iQ2XjymLCr+3BX+T+U90q7NgpQFluaT3L6f7FB8NoIYUYX+5YG90/t+Ze3D+frndr/h/AWUpcMrO9tHeAAAAAElFTkSuQmCC" alt="">
         <span><strong class="brand-name">Sepia</strong><span class="brand-sub">Psionics</span></span>
@@ -10542,6 +10563,31 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
       .filter(([, score]) => score != null).map(([label, score]) => label + ' ' + score).join(' · ');
   }
 
+  function showTrackedCharacter(source) {
+    if (!document.documentElement.hasAttribute('data-glass-inline')) return;
+    const record = activeCharacter();
+    const status = document.getElementById('glass-tracker-status');
+    const linked = sameSepiaCharacter(record?.sepiaLink, source?.sepiaLink);
+    const name = source?.name || 'this sheet';
+    const label = !record ? 'No tracker selected' : linked ? 'Linked to ' + name :
+      'Tracking ' + record.name + ' separately from ' + name;
+    if (status.textContent !== label) status.textContent = label;
+  }
+
+  // Follow existing links when changing sheets. A new link always requires explicit confirmation.
+  let trackedSheet;
+  document.addEventListener('glass-sheet-change', () => {
+    const source = activeSepiaCharacter();
+    showTrackedCharacter(source);
+    if (!source || sameSepiaCharacter(trackedSheet, source.sepiaLink) || document.querySelector('dialog[open]')) return;
+    trackedSheet = source.sepiaLink;
+    const linked = findLinkedCharacter(trackedSheet);
+    if (linked && linked.id !== state.activeId) {
+      state.activeId = linked.id;
+      sync();
+    }
+  });
+
   function useSepiaCharacter() {
     const source = activeSepiaCharacter();
     if (!source) {
@@ -10591,6 +10637,7 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
     }
     const character = activeCharacter();
     renderedCharacterId = state.activeId;
+    showTrackedCharacter(activeSepiaCharacter());
 
     saveStatus.textContent = saveBlocked ? 'Saved ledger unreadable' : storageAvailable ? 'Saved on this device' : 'Export to keep changes';
     document.querySelector('#new-character-button').textContent = state.awakening ? 'Resume awakening' : '+ New character';
@@ -12389,88 +12436,15 @@ const CharacterGlassSpellCatalog = (() => {
     return learned;
   }
 
-  // Share the reader's transcribed book pages. The preview never takes a click
-  // away from a catalogue row, even when the pointer is near a screen edge.
   function installSpellPreview(rows) {
-    const dialog = rows.closest('dialog');
-    const results = get('results');
-    let timer, anchor, tip;
-    function dismiss() {
-      clearTimeout(timer);
-      anchor?.removeAttribute('aria-describedby');
-      tip?.remove();
-      anchor = tip = null;
-    }
-    function schedule(event) {
-      const button = event.target.closest('.cg-book-spell-row');
-      if (!button || button === anchor || event.pointerType === 'touch') return;
+    CharacterGlassSpellWindow.installPreview(rows, '.cg-book-spell-row', button => {
       const record = byId.get(button.dataset.id);
       if (!record) return;
-      dismiss();
-      anchor = button;
-      const pointer = event.type === 'pointerover';
-      timer = setTimeout(() => {
-        if (!button.isConnected || !dialog.open || !button.matches(pointer ? ':hover' : ':focus-visible')) {
-          dismiss();
-          return;
-        }
-        tip = document.createElement('aside');
-        tip.id = id('description');
-        tip.setAttribute('role','tooltip');
-        tip.setAttribute('popover','manual');
-        tip.innerHTML = '<div class="cg-page-title">' +
-          '<strong>' + escape(record.name) + '</strong></div>' + CharacterGlassMagicSource.contents(record,true);
-        rows.parentElement.append(tip);
-        tip.showPopover?.();
-        const bounds = button.getBoundingClientRect();
-        const x = pointer ? event.clientX : bounds.left;
-        const y = bounds.top + bounds.height / 2;
-        // Pin the description to the opposite side. On a phone use the space above or below.
-        if (innerWidth >= 740) {
-          tip.style.width = Math.min(550, innerWidth / 2 - 22) + 'px';
-          tip.style[x > innerWidth / 2 ? 'left' : 'right'] = '12px';
-          tip.style.top = Math.max(12, Math.min(y - 195, innerHeight - 502)) + 'px';
-        } else {
-          tip.style.left = '10px';
-          tip.style.width = 'calc(100vw - 20px)';
-          const above = y > innerHeight / 2;
-          tip.style[above ? 'bottom' : 'top'] = (above ? innerHeight - bounds.top : bounds.bottom) + 6 + 'px';
-          tip.style.maxHeight = Math.max(96,(above ? bounds.top : innerHeight - bounds.bottom) - 16) + 'px';
-        }
-        button.setAttribute('aria-describedby',tip.id);
-        CharacterGlassMagicSource.read(tip.querySelector('[data-cg-source-load]'),record);
-      },4000);
-    }
-    function leave(event) {
-      if (anchor && !anchor.contains(event.relatedTarget)) dismiss();
-    }
-    rows.addEventListener('pointerover',schedule);
-    rows.addEventListener('pointerout',leave);
-    rows.addEventListener('focusin',schedule);
-    rows.addEventListener('focusout',dismiss);
-    rows.addEventListener('pointerdown',dismiss);
-    rows.addEventListener('click',dismiss,true);
-    rows.addEventListener('wheel',event => {
-      if (!tip || !event.deltaY || event.ctrlKey) return;
-      const from = tip.scrollTop;
-      tip.scrollTop += event.deltaY * (event.deltaMode ? 20 : 1);
-      if (tip.scrollTop !== from) event.preventDefault();
-    },{passive:false});
-    rows.addEventListener('keydown',event => {
-      if (tip && ['PageDown','PageUp'].includes(event.key)) {
-        event.preventDefault();
-        tip.scrollTop += (event.key === 'PageDown' ? 1 : -1) * (tip.clientHeight - 32);
-        return;
-      }
-      if (tip && event.key === 'Escape') {
-        event.preventDefault();
-        event.stopPropagation();
-      }
-      dismiss();
+      const entry = record.edition === 'OD&D' ? window.SepiaMerged.rules.spellEntry(record.name) : null;
+      return {record, sheet:CharacterGlassSpellWindow.render({
+        context:'catalog', name:record.name, entry, record, book:CharacterGlassMagicSource.contents(record,true)
+      })};
     });
-    results.addEventListener('scroll',dismiss);
-    new MutationObserver(dismiss).observe(rows,{childList:true});
-    dialog.addEventListener('close',dismiss,{once:true});
   }
 
   function openEntry(record, opener, choose, actionLabel) {
@@ -13428,7 +13402,84 @@ const CharacterGlassSpellWindow=(()=>{
   const exit=event.target.closest('[data-spell-exit]');
   if(exit)exit.closest('.modal').querySelector('.modal-exit78,[data-act="close"]')?.click();
  });
- return {render,read,substantive,citation,illustration,variant,clean};
+ // One transient reader for catalogue, known, prepared and Creator spells. It
+ // never takes focus or clicks from the row, including when it covers the row.
+ let previewAnchor, dismissPreview;
+ function installPreview(root,selector,resolve){
+  function schedule(event){
+   if(event.pointerType==='touch'||event.buttons||document.body.dataset.cgMode!=='glass')return;
+   const anchor=event.target.closest?.(selector);
+   if(!anchor||anchor===previewAnchor)return;
+   dismissPreview?.();
+   previewAnchor=anchor;
+   const dialog=anchor.closest('dialog');
+   const pointer=event.type==='pointerover';
+   const ctl=new AbortController(),listen={capture:true,signal:ctl.signal};
+   let tip;
+   function dismiss(){
+    ctl.abort();
+    clearTimeout(timer);
+    if(tip){
+     window.SepiaTips313?.hide(dismiss);
+     const ids=(anchor.getAttribute('aria-describedby')||'').split(/\s+/).filter(id=>id&&id!==tip.id);
+     if(ids.length)anchor.setAttribute('aria-describedby',ids.join(' '));
+     else anchor.removeAttribute('aria-describedby');
+     tip.remove();
+    }
+    previewAnchor=dismissPreview=null;
+   }
+   dismissPreview=dismiss;
+   const timer=setTimeout(()=>{
+    if(!anchor.isConnected||!anchor.matches(pointer?':hover':':focus-visible')||(dialog&&!dialog.open))return dismiss();
+    const preview=resolve(anchor);
+    if(!preview)return dismiss();
+    tip=document.createElement('aside');
+    tip.id='cg-book-spell-description';
+    tip.setAttribute('role','tooltip');
+    tip.setAttribute('popover','manual');
+    tip.innerHTML=preview.sheet;
+    // Editing, closing and navigation belong to the clicked version.
+    tip.querySelectorAll('.spell-actions,.spell-dismiss').forEach(el=>el.remove());
+    tip.querySelectorAll('[tabindex]').forEach(el=>el.removeAttribute('tabindex'));
+    (dialog||document.body).append(tip);
+    window.SepiaTips313?.show(anchor,tip,dismiss);
+    tip.showPopover?.();
+    anchor.setAttribute('aria-describedby',((anchor.getAttribute('aria-describedby')||'')+' '+tip.id).trim());
+    CharacterGlassSpellWindow.read(tip,preview.record);
+    const observer=new MutationObserver(()=>{if(!anchor.isConnected||!anchor.getClientRects().length)dismiss()});
+    observer.observe(root,{childList:true,subtree:true});
+    ctl.signal.addEventListener('abort',()=>observer.disconnect());
+   },550);
+   function scroll(amount){
+    if(!tip)return false;
+    for(const pane of [tip.querySelector('.spell-page'),tip.querySelector('.spell-register')]){
+     if(pane.scrollHeight<=pane.clientHeight)continue;
+     const old=pane.scrollTop;
+     pane.scrollTop+=amount;
+     if(old!==pane.scrollTop)return true;
+    }
+    return false;
+   }
+   anchor.addEventListener(pointer?'pointerleave':'focusout',dismiss,{signal:ctl.signal});
+   dialog?.addEventListener('close',dismiss,listen);
+   for(const type of ['pointerdown','click','dragstart','resize','blur'])window.addEventListener(type,dismiss,listen);
+   window.addEventListener('scroll',e=>{if(!tip?.contains(e.target))dismiss()},listen);
+   window.addEventListener('keydown',e=>{
+    if(tip&&(e.key==='PageUp'||e.key==='PageDown')){
+     scroll((e.key==='PageDown'?1:-1)*Math.max(60,tip.querySelector('.spell-page').clientHeight-36));
+     e.preventDefault();e.stopImmediatePropagation();return;
+    }
+    if(tip&&e.key==='Escape'){e.preventDefault();e.stopImmediatePropagation()}
+    dismiss();
+   },listen);
+   anchor.addEventListener('wheel',e=>{
+    if(!e.ctrlKey&&scroll(e.deltaY*(e.deltaMode?20:1)))e.preventDefault();
+   },{passive:false,signal:ctl.signal});
+  }
+  root.addEventListener('pointerover',schedule,true);
+  root.addEventListener('focusin',schedule,true);
+ }
+ return {render,read,installPreview,substantive,citation,illustration,variant,clean};
 })();
 
 
@@ -30562,15 +30613,33 @@ const SpellUI71=(()=>{
    type:R.casterClass(c),level:selected?.level??local?.level,
    book:book||(entry?sourceHTML(c,key):'')});
  }
- function fullInfo(key,recordId){
-  draft=null;hideInfo();
-  const c=current(),i=SD.record(c,key);
+ function spellInfo(c,key,recordId){
+  const i=SD.record(c,key);
   const known=c.magic?.known||[],prepared=c.magic?.prepared||[];
   const selected=known.find(spell=>spell.id===recordId)||prepared.find(spell=>spell.id===recordId)||
    i.record||known.find(spell=>SD.key(spell)===key);
   const learned=selected?.spellId&&known.find(spell=>spell.id===selected.spellId);
   const provenance=selected?.publishedSpellId?selected:learned||selected;
   const sources=CharacterGlassSpellCatalog.references(selected?.name||i.name,provenance);
+  return {i,selected,sources};
+ }
+ // Resolve the same learned copy as the full reader. An older, unlinked
+ // spell can have several editions. Preview the matching class in OD&D.
+ CharacterGlassSpellWindow.installPreview(document,'[data-spell-key71],#cg-powers-tab .cg-spell-select,#cg-powers-tab .cg-spell-slot[data-slot-level]',el=>{
+  const c=current(),recordId=el.dataset.known||el.dataset.key||el.dataset.sheetId13;
+  const spell=el.dataset.known?R.knownSpells(c,state).find(k=>k.id===recordId):
+   el.dataset.slotLevel?c.magic.prepared.find(p=>p.id===recordId):null;
+  const key=spell?SD.key(spell):infoKey(c,el);
+  if(!key)return;
+  const {selected,sources}=spellInfo(c,key,recordId);
+  const tradition=R.casterClass(c);
+  const record=sources.find(x=>x.edition==='OD&D'&&x.type===tradition)||
+   sources.find(x=>x.type===tradition)||sources[0];
+  return {record,sheet:characterSheet(c,key,selected,record,record?CharacterGlassMagicSource.contents(record,true):'')};
+ });
+ function fullInfo(key,recordId){
+  draft=null;hideInfo();
+  const c=current(),{i,selected,sources}=spellInfo(c,key,recordId);
   const sourceMarkup=sources.length===1?CharacterGlassMagicSource.contents(sources[0],true):
    CharacterGlassMagicSource.references(sources);
   const glass=document.body.dataset.cgMode==='glass';
@@ -30656,10 +30725,10 @@ const SpellUI71=(()=>{
  }
  function fail(err){const node=$('#starting-error71');if(node){node.hidden=false;node.textContent=err.message||String(err);node.scrollIntoView({block:'nearest'});}else sheetError13(err.message||String(err));}
  // Name hover supports keyboard focus; selecting a name still opens its existing controls.
- document.addEventListener('pointerover',e=>{const el=e.target.closest('[data-spell-key71]');if(!el||e.pointerType==='touch')return;clearTimeout(leaveTimer);if(trigger===el)return;clearTimeout(hoverTimer);const owner=state.active,profile=state.playerVaults49?.active;hoverTimer=setTimeout(()=>{if(owner===state.active&&profile===state.playerVaults49?.active)showInfo(el);},220);});
- document.addEventListener('pointerout',e=>{const el=e.target.closest('[data-spell-key71]');if(!el||el.contains(e.relatedTarget))return;clearTimeout(hoverTimer);leaveTimer=setTimeout(hideInfo,230);});
+ document.addEventListener('pointerover',e=>{if(document.body.dataset.cgMode==='glass')return;const el=e.target.closest('[data-spell-key71]');if(!el||e.pointerType==='touch')return;clearTimeout(leaveTimer);if(trigger===el)return;clearTimeout(hoverTimer);const owner=state.active,profile=state.playerVaults49?.active;hoverTimer=setTimeout(()=>{if(owner===state.active&&profile===state.playerVaults49?.active)showInfo(el);},220);});
+ document.addEventListener('pointerout',e=>{if(document.body.dataset.cgMode==='glass')return;const el=e.target.closest('[data-spell-key71]');if(!el||el.contains(e.relatedTarget))return;clearTimeout(hoverTimer);leaveTimer=setTimeout(hideInfo,230);});
  document.addEventListener('pointerdown',e=>{if(!tooltip?.contains(e.target))hideInfo();},true);
- document.addEventListener('focusin',e=>{const el=e.target.closest('[data-spell-key71]');if(el)showInfo(el);});
+ document.addEventListener('focusin',e=>{if(document.body.dataset.cgMode==='glass')return;const el=e.target.closest('[data-spell-key71]');if(el)showInfo(el);});
  document.addEventListener('focusout',e=>{if(e.target===trigger)leaveTimer=setTimeout(hideInfo,100);});
  window.addEventListener('keydown',e=>{if(e.key==='Escape'&&tooltip){hideInfo();e.preventDefault();e.stopImmediatePropagation();}},true);
  window.addEventListener('resize',placeInfo);window.addEventListener('scroll',e=>{if(tooltip&&!tooltip.contains(e.target))hideInfo();},true);
@@ -38724,6 +38793,16 @@ window.SepiaInventory={getState:()=>model.snapshot(),catalog:()=>catalog.map(x=>
   }
  };
  window.SepiaPsionicsBridge=Object.freeze(psionicsBridge);
+ function syncPsionicsView(){
+  const doc=psionicsFrame.contentDocument;
+  if(!doc)return;
+  const inline=psionicsFrame.parentElement?.id==='cg-psionics-workspace';
+  doc.documentElement?.toggleAttribute('data-glass-inline',inline);
+  const link=doc.querySelector('[data-action="use-sepia-character"]');
+  const label=inline?'Use current character':'Use Sepia character';
+  if(link&&link.textContent!==label)link.textContent=label;
+  if(inline)doc.dispatchEvent(new Event('glass-sheet-change'));
+ }
  function mountPsionics(hasCharacter,emptyVault){
   if(!hasCharacter&&!emptyPsionics){
    emptyPsionics=document.createElement('details');
@@ -38753,12 +38832,14 @@ window.SepiaInventory={getState:()=>model.snapshot(),catalog:()=>catalog.map(x=>
     observer.observe(frame);
    }else load();
    psionicsFrame=frame;
+   frame.addEventListener("load",syncPsionicsView);
   }
   if(psionicsFrame.parentElement!==host){
    const before=hasCharacter?host.firstChild:null;
    if(host.moveBefore&&host.isConnected&&psionicsFrame.isConnected)host.moveBefore(psionicsFrame,before);
    else host.insertBefore(psionicsFrame,before);
   }
+  syncPsionicsView();
  }
  function records(){const orig=originalRecords(),by=new Map(orig.map(r=>[r.id,r])),out=[];
   const add=(id,title,group,html)=>out.push({id,title,group,html});
@@ -51433,6 +51514,7 @@ function bootstrapGlass(){
   if(mode!=="glass"){bodyToolbar.close();bodyConditions.close();closeInspector();}
   document.body.dataset.cgMode=mode;
   legacyVisibility(mode!=="glass");
+  if(mode!=="glass"&&get("psionics-workspace")?.querySelector("iframe"))window.SepiaLedgerUI.mountPsionics(true);
   root.hidden=mode!=="glass";
   returns.hidden=mode==="glass";
   if(mode==="glass"){render();root.querySelector("[role=tab]").focus({preventScroll:true});}
@@ -53639,37 +53721,21 @@ lastCheck={id:sense,race:c.race,chance:Number(chance),die:Number(die),high,messa
    return `<section class="cg-panel cg-powers-wide" aria-label="${title}"><div class="cg-pane-head"><h2>${title}</h2><div class="cg-actions">${buttons}</div></div>${rows}</section>`;
   }
 
-  function openPsionicTracker(){
-   let dialog=document.getElementById("cg-psionics-ledger");
-   if(!dialog){
-    dialog=document.createElement("dialog");
-    dialog.id="cg-psionics-ledger";
-    dialog.setAttribute("aria-labelledby","cg-psionics-title");
-    dialog.innerHTML='<header><h2 id="cg-psionics-title">Psionic Powers</h2><button type="button" aria-label="Close Psionic Powers">×</button></header><div id="cg-psionics-workspace"></div>';
-    dialog.querySelector("button").addEventListener("click",()=>dialog.close());
-    dialog.addEventListener("close",()=>{
-     refresh();
-     host.querySelector('[data-power-panel="psi-tracker"]')?.focus({preventScroll:true});
-    });
-    document.body.append(dialog);
+  let psionicSection;
+  function renderPowers(c,panels){
+   if(!psionicSection?.isConnected){
+    host.innerHTML=section("Psionic Powers",panel("psi","Manage"),
+     '<div id="cg-psionics-summary"></div><div id="cg-psionics-workspace"></div>');
+    psionicSection=host.lastElementChild;
    }
-   // Keep a single Sepia ledger, including its current encounter and unsaved editors.
-   if(!dialog.open)dialog.showModal();
+   // Never replace the tracker document while its resource, combat or advancement forms are open.
+   while(host.firstElementChild!==psionicSection)host.firstElementChild.remove();
+   psionicSection.insertAdjacentHTML("beforebegin",panels);
+   get("psionics-summary").innerHTML=psionicSummary(c);
    window.SepiaLedgerUI.mountPsionics(true);
-   const frame=dialog.querySelector("iframe");
-   function selectLinked(){
-    const doc=frame.contentDocument;
-    if(!dialog.open||!doc||doc.querySelector("dialog[open]"))return;
-    const linked=linkedPsionicRecord();
-    if(!linked)return;
-    const button=[...doc.querySelectorAll('#roster-list [data-action="select"]')].find(row=>row.dataset.key===linked.id);
-    if(button?.getAttribute("aria-pressed")==="false")button.click();
-   }
-   if(frame.contentWindow?.SepiaPsionicsModel)selectLinked();
-   else frame.addEventListener("load",selectLinked,{once:true});
   }
 
-  function psionicPowers(c){
+  function psionicSummary(c){
    const linked=linkedPsionicRecord();
    const total=c.psionicStrength??c.sepia?.psionicStrength??linkedStrength(linked)??c.x?.characterGlassSkills?.psp;
    const half=n=>Number.isFinite(n)?n/2:null;
@@ -53682,16 +53748,7 @@ lastCheck={id:sense,race:c.race,chance:Number(chance),die:Number(die),high,messa
     const cost=a.cost==null||a.cost===""?"Cost pending":a.cost+" "+a.pool;
     return entry("psi",a.id,a.name,cost,[a.mastery,a.notes].filter(Boolean).join(" · "));
    });
-   if(linked){
-    const rules=document.querySelector(".sepia-psionics-frame")?.contentWindow?.SepiaPsionicsRules;
-    const names=[...(linked.powers||[]).map(p=>rules?.powers.find(a=>a.id===p?.id)?.name),
-     ...(linked.modes||[]).map(id=>rules?.modes.find(a=>a.id===id)?.name)].filter(Boolean);
-    rows.push(entry("psi-tracker","","Linked tracker",linked.name,names.join(" · ")||
-     linked.powers.length+(linked.powers.length===1?" ability":" abilities")+" · "+linked.modes.length+(linked.modes.length===1?" mode":" modes")));
-   }
-   const actions=panel("psi","Manage")+panel("psi-tracker","Open tracker");
-   return section("Psionic Powers",actions,status+(rows.join("")||
-    "<p>Manage disciplines and modes here. Open the tracker for awakening, advancement and combat.</p>"));
+   return status+rows.join("");
   }
 
   function abilities(c,state,daily){
@@ -53712,7 +53769,7 @@ lastCheck={id:sense,race:c.race,chance:Number(chance),die:Number(die),high,messa
 
    for(const a of app.rules.DETAILS30.racialAbilities(c,state.pack))rows.push(entry("racial-rule30",a.id,a.name,"",a.summary));
    return section("Magic Powers",panel("custom-power-edit26","+ Add Power")+panel("powers","Manage"),
-    rows.join("")||"<p>No powers recorded.</p>")+psionicPowers(c);
+    rows.join("")||"<p>No powers recorded.</p>");
   }
   const R=app.rules,folded=new Set(),positions=new Map();
   let owner="",level=1,selected="",choosingCast=false,drag=null;
@@ -53793,7 +53850,7 @@ lastCheck={id:sense,race:c.race,chance:Number(chance),die:Number(die),high,messa
     const inactive=(p.spent&&!recovered)||(choosingCast&&!target);
     const verb=p.spent?(inactive?"Expended":"Clear expended slot"):target?"Cast":choosingCast?"Unavailable":"Remove preparation";
     const label=esc(`${verb} · ${p.name} · ${slot}`);
-    return `<button type="button" class="cg-spell-slot${p.spent?" is-spent":""}" data-key="${esc(p.id)}" data-slot-level="${row.level}" data-pos="${i}" draggable="${!p.spent&&!choosingCast}"${target?" data-cast-target":""}${inactive?' aria-disabled="true"':""} aria-label="${label}" title="${label}">${spellTile(p)}</button>`;
+    return `<button type="button" class="cg-spell-slot${p.spent?" is-spent":""}" data-key="${esc(p.id)}" data-slot-level="${row.level}" data-pos="${i}" draggable="${!p.spent&&!choosingCast}"${target?" data-cast-target":""}${inactive?' aria-disabled="true"':""} aria-label="${label}">${spellTile(p)}</button>`;
    }).join("");
    const extra=row.slots>limit?`+ ${row.slots-limit} open slots`:records.length>row.slots?"Above capacity · Review preparations":"";
    return group(String(row.level),"Level "+row.level,`${records.length} / ${row.slots} memorized`,`<div class="cg-slots">${icons}</div>`+(extra?`<small>${extra}</small>`:""));
@@ -53833,12 +53890,12 @@ lastCheck={id:sense,race:c.race,chance:Number(chance),die:Number(die),high,messa
    return left+spellWindow("Spells Memorized","memorized",rows.length?cast+restore:"",totals+groups+reading);
   }
   function refresh(c=model.character()){
-   if(!c){owner="";host.innerHTML=get("empty").innerHTML;return;}
+   if(!c){owner="";psionicSection=null;host.innerHTML=get("empty").innerHTML;return;}
    const state=app.state(),summary=SheetTrackers26.spellSummary(c,state,R);
    const scroll=host.querySelector(".cg-spell-list")?.scrollTop||0;
    const same=owner===c.id,top=host.scrollTop;
    const focused=host.contains(document.activeElement)?document.activeElement.dataset:null;
-   host.innerHTML=spells(c,state,summary)+abilities(c,state,summary.kind==="daily");
+   renderPowers(c,spells(c,state,summary)+abilities(c,state,summary.kind==="daily"));
    if(same){
     host.querySelector(".cg-spell-list").scrollTop=scroll;
     host.scrollTop=top;
@@ -53933,7 +53990,6 @@ lastCheck={id:sense,race:c.race,chance:Number(chance),die:Number(die),high,messa
      selected="";
      refresh();
     });
-    if(data.powerPanel==="psi-tracker")return openPsionicTracker();
     if(data.powerPanel)return app.panel(data.powerPanel,data.key);
     if(data.recover!==undefined)return app.action("x22-spell-rest");
     if(data.level!==undefined)return chooseLevel(Number(data.level));
@@ -55411,7 +55467,7 @@ html:root body[data-cg-mode="glass"] :is(#cg-spell-reader[open],#modal-root .mod
  & #folio48-back{position:absolute;right:4em;top:1em;z-index:2}
  &:has(#folio48-back) .spell-heading h3{padding-inline-end:84px!important}
 }
-html:root body[data-cg-mode="glass"] :is(#modal-root .modal:has(#modal-title),#cg-spell-reader) .cg-spell-sheet{
+html:root body[data-cg-mode="glass"] :is(#modal-root .modal:has(#modal-title),#cg-spell-reader,#cg-book-spell-description) .cg-spell-sheet{
  --paper:#f4efe5;--gold:#f1ca82;--gilt:#bf9c5c;--rule:#5d503b;--ice:#a2dbf7;
  display:block!important;container:spell / inline-size;width:100%!important;min-width:0;max-width:none!important;
  margin:0!important;box-sizing:border-box;text-align:left!important;
@@ -55592,7 +55648,7 @@ SOFTWARE.
 .cg-spell-sheet .spell-spark{background-image:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSIjZjNkMThhIiBzdHJva2U9IiNmM2QxOGEiIHN0cm9rZS13aWR0aD0iMS41NSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTEuMDE3IDIuODE0YTEgMSAwIDAgMSAxLjk2NiAwbDEuMDUxIDUuNTU4YTIgMiAwIDAgMCAxLjU5NCAxLjU5NGw1LjU1OCAxLjA1MWExIDEgMCAwIDEgMCAxLjk2NmwtNS41NTggMS4wNTFhMiAyIDAgMCAwLTEuNTk0IDEuNTk0bC0xLjA1MSA1LjU1OGExIDEgMCAwIDEtMS45NjYgMGwtMS4wNTEtNS41NThhMiAyIDAgMCAwLTEuNTk0LTEuNTk0bC01LjU1OC0xLjA1MWExIDEgMCAwIDEgMC0xLjk2Nmw1LjU1OC0xLjA1MWEyIDIgMCAwIDAgMS41OTQtMS41OTR6Ii8+PC9zdmc+")!important}
 
 @container spell (max-width:700px){
- html:root body[data-cg-mode="glass"] :is(#modal-root .modal:has(#modal-title),#cg-spell-reader) .cg-spell-sheet .spell-register{
+ html:root body[data-cg-mode="glass"] :is(#modal-root .modal:has(#modal-title),#cg-spell-reader,#cg-book-spell-description) .cg-spell-sheet .spell-register{
   grid-template-columns:minmax(0,1fr);display:block;min-block-size:0;
   & .spell-stats{display:grid;grid-template-columns:min(29cqi,130px) minmax(0,1fr);align-items:center;
    border:0!important;border-bottom:1px solid var(--gilt)!important}
@@ -55624,7 +55680,7 @@ SOFTWARE.
  }
 }
 @media(max-height:510px){
- html:root body[data-cg-mode="glass"] :is(#modal-root .modal:has(#modal-title),#cg-spell-reader) .cg-spell-sheet .spell-register{
+ html:root body[data-cg-mode="glass"] :is(#modal-root .modal:has(#modal-title),#cg-spell-reader,#cg-book-spell-description) .cg-spell-sheet .spell-register{
   & .spell-stats{grid-template-columns:min(15cqi,22dvh) minmax(0,1fr);padding-top:.25em!important}
   & .spell-stats dl{padding:.25em 1.5em!important;grid-template-columns:auto auto 1fr}
   & .spell-stats dl>div:nth-child(3){grid-column:auto}
@@ -56502,45 +56558,23 @@ body[data-cg-mode="glass"] #modal-root .modal.creator-dialog97 .cg-age26 table.c
 </style>
 <style>
 @layer cg-popup-layout{
- body[data-cg-mode="glass"] dialog#cg-psionics-ledger[open]{
-  --cg-window-width:1180px;
-  inline-size:min(1180px,var(--cg-popup-width,100dvw - 24px))!important;
-  block-size:min(900px,var(--cg-popup-height,100dvh - 24px))!important;
-  padding:0!important;overflow:hidden!important;display:grid!important;
-  grid-template-rows:auto minmax(0,1fr);grid-template-columns:minmax(0,1fr);
-  border:1px solid var(--cg-bronze,#a38555);background:var(--cg-inset,#070a0d);color:var(--cg-text,#efe8da)
- }
- #cg-psionics-ledger::backdrop{background:rgb(0 0 0/.74)}
- #cg-psionics-ledger > header{
-  display:grid;grid-template-columns:2.25rem 1fr 2.25rem;align-items:center;padding:.5rem .8rem;
-  border-bottom:1px solid var(--cg-bronze,#a38555)
- }
- #cg-psionics-ledger > header h2{grid-column:2;text-align:center;color:var(--cg-accent,#e8c789);font-size:clamp(1.5rem,4vw,2rem);margin:0}
- #cg-psionics-ledger > header button{width:2.25rem;height:2.25rem;cursor:pointer;padding:0;font-size:1.5rem;background:transparent;color:inherit;border:1px solid var(--cg-bronze,#a38555)}
- #cg-psionics-workspace{min-height:0;min-width:0}
- #cg-psionics-ledger #cg-psionics-workspace iframe.sepia-psionics-frame{
-  display:block!important;width:100%!important;height:100%!important;min-height:0!important;max-height:none!important;
-  box-sizing:border-box;border:0!important;margin:0!important
+ #character-glass #cg-psionics-workspace{margin-top:.5em;min-width:0}
+ #character-glass #cg-psionics-workspace iframe.sepia-psionics-frame{
+  width:100%!important;height:clamp(360px,calc(100dvh - 205px),850px)!important;
+  box-sizing:border-box;display:block;zoom:1!important;border:0!important
  }
 }
 </style>
 <style>
-#dialog #cg-book-spell-description {
-  position:fixed!important;inset:auto;margin:0;box-sizing:border-box;z-index:100;
-  padding:15px 19px;max-height:min(490px,calc(100dvh - 24px));overflow:auto;
-  border:1px solid #be9654;box-shadow:0 10px 42px #000b;
-  color:#f1eadb;background:#0a0c10;font:16px/1.4 Georgia,serif;text-align:left;
-  overscroll-behavior:contain;scrollbar-width:thin;
+html:root body[data-cg-mode="glass"] #cg-book-spell-description {
+  position:fixed!important;inset:0!important;margin:auto!important;box-sizing:border-box;z-index:3000;
+  width:min(946px,calc(100dvw - 20px))!important;max-width:none!important;
+  height:fit-content!important;max-height:calc(100dvh - 20px)!important;
+  --cg-popup-height:calc(100dvh - 20px);
+  padding:0!important;border:none!important;overflow:hidden!important;
+  background:#030303;box-shadow:0 12px 48px #000c,0 0 0 100vmax #0007;
 }
-#dialog #cg-book-spell-description,#dialog #cg-book-spell-description *{pointer-events:none!important;text-align:left}
-#dialog #cg-book-spell-description .cg-page-title{display:flex;align-items:center;gap:12px;border-bottom:1px solid #7e633e;padding-bottom:9px;margin-bottom:9px}
-#dialog #cg-book-spell-description .cg-page-title strong{font:bold 24px/1.1 Georgia,serif;color:#efc47d}
-#dialog #cg-book-spell-description .cg-book-source-content:has(.cg-book-source-entry) .cg-book-source-section:not(:has(.cg-book-source-entry)){display:none!important}
-#dialog #cg-book-spell-description .cg-book-source-entry{margin:8px 0;line-height:1.42!important}
-#dialog #cg-book-spell-description .cg-book-source-section-heading{font-size:18px!important}
-#dialog #cg-book-spell-description .cg-book-source{max-height:none;overflow:visible;padding:0;border:0}
-#dialog #cg-book-spell-description .cg-book-source-content{overflow-wrap:anywhere}
-#dialog #cg-book-spell-description .cg-book-source-citation{color:#dbc79f;font-size:.9em}
+#cg-book-spell-description,#cg-book-spell-description *,#cg-book-spell-description::backdrop{pointer-events:none!important}
 @layer cg-popup-layout{
 html body dialog#cg-book-choice[open]{
   position:fixed!important;inset:0!important;margin:auto!important;transform:none!important;
@@ -56689,9 +56723,8 @@ html:root body dialog#cg-book-choice[open]>header button{min-height:34px!importa
  const dimensions=new ResizeObserver(schedule);
  const centeredPanels=new Set(["vault-menu","vault-tools49","vault-recovery49","restore32","deleted-characters46","new-monster49","company-file40","company-load40","share","life","monster",
   "skill","skills","checks","illusion32","illusions32","vision","racial-rule30",
-  "expert","background","language","languages","language-progress40"]);
+  "expert","background","language","languages","language-progress40","psi"]);
  function open(panel,anchor){
-  if(panel.id==="cg-psionics-ledger")anchor={centered:true};
   // Center Vault, Creator and Skills panels even when opened directly or restored by Back.
   if(centeredPanels.has(panel.dataset.sheetPanel13)||panel.matches("#cg-attribute-catalog,#cg-base-score,#cg-skill-dialog,.skill-dialog86,.text-dialog11,.creator-dialog97,#cg-spell-reader,.modal:has(>.cg-spell-sheet),#dialog:has(#cg-book-spell-results)")||
      panel.querySelector("#starting-editor71,#company-reviewed40,#checks-root,#sr-name,#sr-benefit-name,#editfeat-name,#b83-source-filter,[data-new-monster]")||

@@ -315,9 +315,14 @@ window.addEventListener('load',async()=>{
   // The Powers panel is populated when its tab is selected.
   document.getElementById('cg-tab-powers').click();
   await Promise.resolve();
-  if(!document.querySelector('#cg-powers-tab [data-power-panel="psi"]')||
-     !document.querySelector('#cg-powers-tab [data-power-panel="psi-tracker"]'))
-    throw Error('Missing Psionic Powers controls');
+  const psionics = document.querySelector('#cg-powers-tab section[aria-label="Psionic Powers"]');
+  const tracker = psionics?.querySelector('#cg-psionics-workspace iframe.sepia-psionics-frame');
+  if(!tracker||!psionics.querySelector('[data-power-panel="psi"]')||psionics.querySelector('[data-power-panel="psi-tracker"]'))
+    throw Error('Missing inline Psionic Powers controls');
+  document.getElementById('cg-tab-skills').click();
+  document.getElementById('cg-tab-powers').click();
+  if(document.querySelector('#cg-psionics-workspace iframe')!==tracker)
+    throw Error('Powers refresh replaced the psionic tracker');
   finish('GLASS_CHECK_OK');
  }catch(e){finish('GLASS_CHECK_FAILED '+e.message)}
 });
