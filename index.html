@@ -5620,7 +5620,92 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
 [data-glass-inline] .header-inner { padding:4px 0 8px; min-height:0; justify-content:end; }
 [data-glass-inline] .app-header { background:var(--paper); box-shadow:none; }
 [data-glass-inline] .app-shell { padding-inline:0; padding-top:12px; gap:12px; }
-[data-glass-inline] .sidebar { top:64px; }
+/* Match the Skills tab strip inside the tracker frame. */
+[data-glass-inline] .sidebar { top:112px; }
+.power-tabs {
+  --lap:clamp(7px,1.25vw,14px);
+  --slope:calc(var(--lap) + 3px);
+  display:flex;
+  flex-wrap:wrap;
+  row-gap:3px;
+  isolation:isolate;
+  max-width:1600px;
+  padding-inline:var(--lap);
+  margin:auto;
+}
+.power-tabs a {
+  position:relative;
+  z-index:0;
+  display:flex;
+  flex:1 1 auto;
+  align-items:center;
+  justify-content:center;
+  gap:.35em;
+  margin-inline:calc(-1 * var(--lap));
+  padding:.28em calc(2 * var(--lap) + 3px);
+  min-height:42px;
+  clip-path:polygon(var(--slope) 0,calc(100% - var(--slope)) 0,100% 100%,0 100%);
+  background:color-mix(in srgb,var(--line) 48%,var(--rule));
+  color:var(--ink);
+  font:500 clamp(14px,1.7vw,16px)/1.15 var(--serif);
+  text-decoration:none;
+  white-space:nowrap;
+}
+.power-tabs a::before {
+  content:"";
+  position:absolute;
+  inset:1px 1px 0;
+  z-index:-1;
+  clip-path:inherit;
+  background:var(--paper);
+}
+.power-tabs a:is(:hover,:focus-visible,[aria-selected=true]) { color:var(--accent); background:var(--line); }
+.power-tabs a:is(:hover,:focus-visible)::before { background:var(--raised); }
+.power-tabs a[aria-selected=true] { z-index:1; background:var(--accent); }
+.power-tabs a[aria-selected=true]::before {
+  top:3px;
+  background:linear-gradient(color-mix(in srgb,var(--line) 30%,var(--paper)),var(--raised));
+}
+.power-tabs a:focus-visible::before { box-shadow:inset 0 -3px var(--accent); }
+.power-tabs a > span[aria-hidden=true]:first-child:not(.native-symbol-replacement313) {
+  width:1.8em;
+  height:1.8em;
+  overflow:hidden;
+  text-indent:-200%;
+  background:var(--art) center / contain no-repeat;
+}
+.power-tabs a[href="#monsters"] > span[aria-hidden=true]:first-child:not(.native-symbol-replacement313) {
+  background-size:490% 245%;
+  background-position:34.3% 7.8%;
+}
+[data-theme=dark] .power-tabs a > span[aria-hidden=true] { mix-blend-mode:screen; }
+@media (max-width:800px) {
+  .power-tabs a { flex-basis:calc(30% + 2 * var(--lap)); padding-inline:var(--slope); }
+  [data-glass-inline] .hero { gap:6px; min-height:0; padding:10px 12px; }
+  [data-glass-inline] .hero h1 { font-size:24px; }
+  [data-glass-inline] .hero .eyebrow { display:none; }
+}
+@media (max-width:440px) {
+  .power-tabs a { flex-direction:column; font-size:13px; gap:2px; }
+  [data-glass-inline] .header-actions { display:flex; gap:4px; justify-content:center; }
+  [data-glass-inline] .header-actions .button { padding-inline:6px; }
+  [data-glass-inline] #save-status { flex-basis:100%; text-align:center; }
+  .power-tabs .nav-count { position:absolute; top:2px; right:var(--slope); }
+}
+@media (max-width:270px) {
+  .power-tabs a { flex-basis:calc(45% + 2 * var(--lap)); }
+}
+/* Let short frames scroll through the whole encounter instead of squeezing the matrix. */
+@media (max-width:900px), (max-height:640px) {
+  :root[data-glass-inline].combat-session { overflow:auto; }
+  [data-glass-inline].combat-session body { display:block; height:auto; }
+  [data-glass-inline].combat-session .combat-workbench-body { flex:none; overflow:visible; }
+  [data-glass-inline].combat-session .combat-workbench { overflow:visible; }
+}
+@media (max-height:470px) {
+  [data-glass-inline] .app-header { position:static; }
+  [data-glass-inline] .sidebar { top:8px; }
+}
 @media(max-width:620px){
   [data-glass-inline] .header-inner { justify-content:center; flex-wrap:wrap; }
   [data-glass-inline] #glass-tracker-status { flex:0 0 100%; text-align:center; }
@@ -5628,6 +5713,200 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
   [data-glass-inline] .roster-list { grid-column:1 / -1; }
   [data-glass-inline] .roster-item { flex:1 0 135px; }
   [data-glass-inline] .roster .wide { width:100%; }
+}
+/* The Glass window has persistent character and section controls. Only the
+   active ledger section scrolls. The standalone Sepia layout is unchanged. */
+:root:not([data-glass-inline]) #tracker-character { display:none; }
+:root[data-glass-inline][data-theme=dark] {
+  --paper:#080917; --glass:#070814; --surface:#0c0e19; --raised:#251d17;
+  --line:#916b3b; --accent:#f0c47e; --input-line:#98764a; --ink:#fcf0db;
+}
+:root[data-glass-inline] {
+  overflow:hidden;
+  & body {
+    display:grid; grid-template-rows:auto minmax(0,1fr) auto;
+    height:100dvh; min-height:0; overflow:hidden;
+    background:var(--paper); color:var(--ink);
+  }
+  & .app-header { position:relative; z-index:2; background:transparent; border:none; backdrop-filter:none; }
+  & .header-inner { padding:1vw 0 0; justify-content:center; min-height:0; }
+  & #tracker-character {
+    width:clamp(min(435px,96vw),45.8vw,800px);
+    display:flex; align-items:center; gap:1vw; position:relative;
+    border:1px solid var(--input-line); color:var(--ink);
+    min-height:clamp(50px,5.56vw,90px); padding:.25vw 1vw;
+    font:400 clamp(13px,1.45vw,24px)/1.18 var(--serif); text-align:left;
+    cursor:pointer; background:var(--glass);
+  }
+  @media (min-width:760px) {
+    & .header-inner::before, & .header-inner::after {
+      content:""; width:15.5vw; margin:0 4.5vw; height:1.65vw;
+      background:linear-gradient(90deg,transparent,#bd8f50) left center / 95% 1px no-repeat;
+    }
+    & .header-inner::after { transform:scaleX(-1); }
+    & #tracker-character::before, & #tracker-character::after {
+      content:"✴" / ""; position:absolute; color:#ca9954;
+      font-size:1.8vw; line-height:1; pointer-events:none;
+    }
+    & #tracker-character::before { right:calc(100% + 5vw); }
+    & #tracker-character::after { left:calc(100% + 5vw); }
+  }
+  & #tracker-character:is(:hover,:focus-visible) { border-color:var(--accent); }
+  & #tracker-character img {
+    width:clamp(59px,7.95vw,145px); height:clamp(43px,5vw,89px);
+    object-fit:cover; object-position:center 28%; border:1px solid var(--rule);
+  }
+  & #tracker-character strong, & #tracker-character small {
+    display:block; overflow:hidden; white-space:nowrap; text-overflow:ellipsis;
+  }
+  & #tracker-character strong { font-weight:500; font-size:1.48em; }
+  & #tracker-character small { font-size:1em; }
+  & #tracker-character .picker-caret { color:var(--accent); margin-left:auto; }
+  & #tracker-options {
+    position:fixed; inset:clamp(57px,7vw,110px) auto auto 50%; transform:translateX(-50%);
+    width:min(96vw,32rem); margin:0; padding:12px; max-height:calc(100dvh - clamp(68px,8vw,124px));
+    background:var(--paper); color:var(--ink); border:1px solid var(--input-line);
+    box-shadow:0 12px 34px #000a; overflow:auto;
+  }
+  & #tracker-options .sidebar { position:static; width:auto; margin:8px 0; max-height:none; padding:0; }
+  & #tracker-options .roster { display:grid; gap:7px; grid-template-columns:1fr 1fr; }
+  & #tracker-options :is(.panel-heading,.roster-list) { grid-column:1/-1; }
+  & #tracker-options .roster-list { display:grid; max-height:34vh; overflow:auto; }
+  & #tracker-options .header-actions { display:flex; flex-wrap:wrap; gap:7px; align-items:center; }
+  & #tracker-options .roster-item { width:100%; }
+  & #tracker-options #save-status { display:block; margin-right:auto; }
+  & #sidebar-toggle { display:none; }
+  & #tracker-edit { margin-bottom:8px; }
+  & .app-shell, & .app-shell.combat-view {
+    display:block; overflow:auto; overscroll-behavior:contain;
+    padding:0; width:100%; min-height:0; min-width:0; margin:0;
+    scrollbar-width:thin; scrollbar-color:var(--line) var(--paper);
+  }
+  & #workspace>.hero:has(.hero-actions) { display:none; }
+  & #workspace { padding:10px; }
+  & #workspace:has(>#strength:not([hidden])) { padding:0; }
+  & .combat-workbench-body { flex:none; overflow:visible; }
+  & .combat-workbench { overflow:visible; }
+  & #notice:not([hidden]) {
+    position:absolute; inset:4px auto auto 50%; transform:translateX(-50%);
+    width:max-content; max-width:98%; height:fit-content; z-index:3; pointer-events:none;
+    background:var(--raised); color:var(--ink); padding:.5em; text-align:center;
+  }
+  & .power-tabs {
+    align-self:end; margin:0 .85vw; padding-bottom:1vw;
+    padding-top:1vw; background:var(--paper);
+  }
+  & .power-tabs a { min-height:clamp(40px,4.3vw,72px); font-size:clamp(14px,1.58vw,27px); }
+  & .power-tabs a>span[aria-hidden=true] { width:1.55em; height:1.55em; }
+  & #strength { display:block; }
+  & .strength-dial {
+    margin:auto; position:relative; width:100%; height:36.3vw; overflow:hidden;
+    color:#fff1dc; text-align:center; font-size:1.9vw; line-height:1.18;
+  }
+  & .strength-dial canvas {
+    display:block; position:absolute; left:0; top:-5%; width:100%; height:110%;
+    pointer-events:none;
+  }
+  & .strength-dial strong {
+    color:#f7c576; font-size:3.8vw; font-weight:500;
+    font-variant-numeric:lining-nums;
+  }
+  & .strength-dial progress { position:absolute; clip-path:inset(50%); width:1px; height:1px; }
+  & .dial-total {
+    position:absolute; left:50%; top:52%; width:26%; transform:translate(-50%,-50%);
+    display:grid; justify-items:center;
+  }
+  & .dial-total .dial-points { font-size:3.25vw; line-height:1.12; white-space:nowrap; }
+  & .dial-total strong { font-size:5.95vw; }
+  & .dial-total em { color:#ffe0a0; font-size:2vw; margin:1.25vw 0; padding-top:.96vw; border-top:1px solid #996e39; width:62%; }
+  & .dial-total .button {
+    font-size:clamp(14px,1.6vw,25px); min-height:3.35vw; padding:.23em 1.15em;
+    background:#080911; border-color:#b3864e; color:#ffebc8;
+  }
+  @media(min-width:661px) {
+    & .dial-total em { position:relative; }
+    & .dial-total em::before {
+      content:""; position:absolute; left:50%; top:-.35vw;
+      width:.68vw; height:.68vw; background:#231d31; border:1px solid #eec476;
+      transform:translateX(-50%) rotate(45deg);
+    }
+    & .dial-side::after {
+      content:""; display:block; width:78%; margin:.55vw auto 0; height:1px;
+      background:linear-gradient(90deg,transparent,#ac8246,transparent);
+    }
+    & #recovery-title::before { content:"Ψ" / ""; margin-right:.45em; color:var(--accent); }
+  }
+  & .dial-total .button:is(:hover,:focus-visible) { background:#402a18; border-color:#ffcf75; }
+  & .dial-side { position:absolute; top:66.8%; width:31%; text-align:center; }
+  & .dial-side.attack { left:2%; }
+  & .dial-side.defense { right:2%; }
+  & .dial-side div { font-size:2.3vw; }
+  & #strength>.panel {
+    display:flex; align-items:center; justify-content:space-between; height:auto;
+    width:87%; margin:.15vw auto; padding:.9vw 2vw;
+    gap:2vw; background:var(--glass); border:1px solid var(--input-line);
+  }
+  & #strength>.panel .panel-heading { margin:0; padding:0 2.4vw 0 0; border:0; border-right:1px solid var(--line); }
+  & #recovery-title { font-size:clamp(16px,2vw,29px); }
+  & #recovery-form {
+    display:grid; flex:1; align-items:center;
+    grid-template-columns:1.5fr .8fr auto; gap:2.3vw;
+  }
+  & #recovery-form .field { display:flex; align-items:center; gap:1vw; color:var(--ink); }
+  & #recovery-form .field>span { flex:none; white-space:nowrap; }
+  & #recovery-form .field>* { min-width:0; }
+  & #tracker-character>span:first-of-type { min-width:0; }
+  & #recovery-form :is(.field,.button,input,select) { font-size:clamp(13px,1.46vw,23px); }
+  & #recovery-form :is(input,select,.button) {
+    padding:.35em .6em; min-height:clamp(32px,3.3vw,55px);
+    font-family:var(--serif);
+  }
+  & #recovery-form :is(input,select) { width:100%; min-width:0; }
+  & #recovery-form .actions { grid-column:auto; }
+  & #recovery-form .button { width:100%; white-space:nowrap; }
+  & #recovery-form + .form-note { display:none; }
+}
+@media(max-width:900px) {
+  :root[data-glass-inline] #strength>.panel { width:97%; gap:1.2vw; padding:7px 1.5vw; }
+  :root[data-glass-inline] #recovery-form { gap:1vw; }
+  [data-glass-inline] .power-tabs a { padding-inline:var(--slope); }
+}
+@media(max-width:800px) {
+  :root[data-glass-inline] .power-tabs a { min-height:36px; }
+}
+@media(max-width:660px) {
+  :root[data-glass-inline] {
+    & .header-inner { padding:6px; }
+    & #tracker-character { padding:4px 7px; gap:8px; width:100%; }
+    & #tracker-character img { width:48px; }
+    & #tracker-character small { white-space:normal; font-size:12px; }
+    & #tracker-options { inset-block-start:4px; max-height:calc(100dvh - 8px); }
+    & .strength-dial { height:auto; padding-top:43vw; font-size:clamp(12px,3vw,18px); }
+    & .strength-dial canvas { top:0; height:43vw; }
+    & .dial-side { top:29vw; width:34%; line-height:1.28; }
+    & .dial-side.attack { left:.5%; }
+    & .dial-side.defense { right:.5%; }
+    & .dial-side strong { font-size:5.5vw; }
+    & .dial-side div { font-size:4.35vw; }
+    & .dial-total {
+      width:100%; padding:6px 15%; position:static; transform:none;
+      display:flex; align-items:center; justify-content:center; gap:12px;
+    }
+    & .dial-total .dial-points { position:absolute; width:30%; left:35%; top:15.2vw; font-size:4.2vw; }
+    & .dial-total .dial-points strong { font-size:6.4vw; }
+    & .dial-total>span { position:absolute; top:24vw; left:35%; width:30%; font-size:3.26vw; }
+    & .dial-total em { border:none; margin:0; padding:0; width:auto; font-size:16px; }
+    & .dial-total .button { min-height:36px; font-size:15px; }
+    & #strength>.panel { display:block; padding:8px 12px 12px; margin-top:6px; }
+    & #strength>.panel .panel-heading { border:0; padding:0 0 6px; }
+    & #recovery-form { grid-template-columns:2fr 1fr; gap:8px; }
+    & #recovery-form .field { display:grid; gap:4px; }
+    & #recovery-form .actions { grid-column:1/-1; }
+    & #recovery-form :is(.field,.button,input,select) { font-size:14px; }
+    & #recovery-form :is(.button,input,select) { min-height:36px; }
+    & .power-tabs { padding-block:5px; }
+    & .power-tabs a { font-size:13px; }
+  }
 }
 /* Fit the tracker when it is nested inside the Sepia sheet. */
 @media (max-width: 620px) {
@@ -5640,6 +5919,12 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
 <a class="skip-link" href="#workspace">Skip to main content</a>
   <header class="app-header">
     <div class="header-inner">
+      <button type="button" id="tracker-character" popovertarget="tracker-options" aria-describedby="glass-tracker-status">
+        <img alt="" hidden><span><strong></strong><small></small></span><span class="picker-caret" aria-hidden="true">▾</span>
+      </button>
+      <div id="tracker-options" popover>
+        <button id="tracker-edit" type="button" class="button wide" data-action="edit">Edit character</button>
+      </div>
       <span id="glass-tracker-status" role="status"></span>
       <a class="brand" href="#" aria-label="Sepia Psionics home">
         <img class="brand-mark" src="data:image/png;base64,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" alt="">
@@ -5666,12 +5951,12 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
         <button type="button" class="button wide" id="new-character-button" data-action="new" aria-haspopup="dialog">+ New character</button>
       </section>
       <nav class="panel section-nav" aria-label="Ledger sections">
-        <a href="#strength" aria-current="location"><span aria-hidden="true">◈</span> Strength</a>
-        <a href="#abilities"><span aria-hidden="true">✧</span> Abilities</a>
-        <a href="#advancement"><span aria-hidden="true">↑</span> Level up</a>
-        <a href="#combat"><span aria-hidden="true">◇</span> Combat <span class="nav-count" id="combat-count" hidden></span></a>
-        <a href="#monsters"><span aria-hidden="true">△</span> Monsters</a>
-        <a href="#journal"><span aria-hidden="true">≡</span> Journal</a>
+        <a href="#strength" data-tab-art="assets/interface-4d5875cf2a87f1f9.webp" aria-current="location"><span aria-hidden="true">◈</span> Strength</a>
+        <a href="#abilities" data-tab-art="assets/interface-d52f6b391311374a.png"><span aria-hidden="true">✧</span> Abilities</a>
+        <a href="#advancement" data-tab-art="assets/interface-c622deccb259a824.webp"><span aria-hidden="true">↑</span> Level up</a>
+        <a href="#combat" data-tab-art="assets/interface-252f9f13f2eb5d07.webp"><span aria-hidden="true">◇</span> Combat <span class="nav-count" id="combat-count" hidden></span></a>
+        <a href="#monsters" data-tab-art="assets/interface-30251675d6776308.webp"><span aria-hidden="true">△</span> Monsters</a>
+        <a href="#journal" data-tab-art="assets/interface-0264dbb12b28342c.webp"><span aria-hidden="true">≡</span> Journal</a>
       </nav>
     </aside>
     <div class="ledger">
@@ -10446,7 +10731,8 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
   let selectedMonsterId;
   let combatMonsterId;
   let requestedModeId;
-  const sidebarSettings = { ledger: true, combat: false };
+  const compactRoster = window.matchMedia('(max-width: 900px)');
+  const sidebarSettings = { ledger: undefined, combat: false };
   try {
     const savedSidebar = JSON.parse(localStorage.getItem(sidebarKey));
     for (const view of Object.keys(sidebarSettings)) {
@@ -10563,6 +10849,92 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
       .filter(([, score]) => score != null).map(([label, score]) => label + ' ' + score).join(' · ');
   }
 
+  const picker = document.getElementById('tracker-character');
+  const characterMenu = document.getElementById('tracker-options');
+  const tools = document.querySelector('.header-actions');
+  const trackerStatus = document.getElementById('glass-tracker-status');
+  const sky = new Image();
+  sky.onload = paintStrength;
+
+  function showPicker(record, linked) {
+    const name = record?.name || 'Choose a character';
+    const details = record ? classes.get(record.classId).name + ' · Level ' + record.level +
+      ' · Psychic potential ' + record.potential : 'Start or import a ledger';
+    const portrait = picker.querySelector('img');
+    const src = sepiaBridge()?.portrait(record, linked);
+    portrait.hidden = !src;
+    if (src && portrait.getAttribute('src') !== src) portrait.src = src;
+    picker.querySelector('strong').textContent = name;
+    picker.querySelector('small').textContent = details;
+    const edit = document.getElementById('tracker-edit');
+    edit.hidden = !record;
+    edit.textContent = record?.example ? 'Edit example character' : 'Edit character';
+  }
+
+  function mountTrackerControls() {
+    const header = document.querySelector('.header-inner');
+    if (tabbed) {
+      characterMenu.append(trackerStatus, sidebar, tools);
+      shell.after(sectionNav);
+      if (!sky.src) sky.src = new URL('assets/psionics-4d8c9c6f7c61a813.webp', parent.document.baseURI);
+    } else {
+      if (characterMenu.matches(':popover-open')) characterMenu.hidePopover();
+      header.prepend(trackerStatus);
+      header.append(tools);
+      shell.prepend(sidebar);
+    }
+  }
+
+  characterMenu.addEventListener('click', event => {
+    const control = event.target.closest('button[data-action]');
+    if (control && control.dataset.action !== 'theme') characterMenu.hidePopover();
+  });
+
+  document.addEventListener('keydown', event => {
+    if (!tabbed || event.key !== 'Escape' || event.defaultPrevented ||
+        document.querySelector('dialog[open],:popover-open')) return;
+    window.frameElement?.dispatchEvent(new Event('close-tracker', { bubbles: true }));
+  });
+
+  function strengthDial(strength) {
+    const value = (n, max) => '<strong>' + n + '</strong> <span>/ ' + max + '</span>';
+    // The rules split the current strength equally between both pools.
+    const pool = value(strength.attack, strength.fullAttack);
+    return '<section class="strength-dial" aria-label="Psionic strength">' +
+      '<canvas width="1921" height="819" aria-hidden="true"></canvas>' +
+      '<div class="dial-total"><div class="dial-points">' + value(strength.current, strength.max) +
+      '</div><span>Total strength</span><em>' + strength.spent + ' spent</em>' +
+      button('Adjust', 'adjust') + '</div>' +
+      '<div class="dial-side attack">Attack strength<div>' + pool + '</div></div>' +
+      '<div class="dial-side defense">Defense strength<div>' + pool + '</div></div>' +
+      '<progress class="sr-only" aria-label="Remaining psionic strength" value="' + strength.current +
+      '" max="' + strength.max + '"></progress></section>';
+  }
+
+  // The illustrated track runs clockwise from 7:30 to 4:30. Dim its unused
+  // segment, leaving the labels, controls and accessible meter in the DOM.
+  function paintStrength() {
+    const dial = workspace.querySelector('.strength-dial');
+    if (!dial || !sky.naturalWidth) return;
+    const canvas = dial.querySelector('canvas');
+    const context = canvas.getContext('2d');
+    const fraction = Math.max(0, dial.querySelector('progress').position);
+    context.drawImage(sky, 0, 0);
+    if (fraction >= 1) return;
+    const start = Math.PI * (.73 + 1.54 * fraction);
+    const end = Math.PI * 2.27;
+    context.save();
+    context.beginPath();
+    context.arc(957, 410, 297, start, end);
+    context.arc(957, 410, 246, end, start, true);
+    context.closePath();
+    context.clip();
+    context.globalAlpha = .84;
+    context.fillStyle = '#060615';
+    context.fillRect(0, 0, canvas.width, canvas.height);
+    context.restore();
+  }
+
   function showTrackedCharacter(source) {
     if (!document.documentElement.hasAttribute('data-glass-inline')) return;
     const record = activeCharacter();
@@ -10572,11 +10944,14 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
     const label = !record ? 'No tracker selected' : linked ? 'Linked to ' + name :
       'Tracking ' + record.name + ' separately from ' + name;
     if (status.textContent !== label) status.textContent = label;
+    showPicker(record, linked);
   }
 
   // Follow existing links when changing sheets. A new link always requires explicit confirmation.
   let trackedSheet;
   document.addEventListener('glass-sheet-change', () => {
+    syncSectionLayout();
+    if (!tabbed) return;
     const source = activeSepiaCharacter();
     showTrackedCharacter(source);
     if (!source || sameSepiaCharacter(trackedSheet, source.sepiaLink) || document.querySelector('dialog[open]')) return;
@@ -10648,7 +11023,7 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
       (entry.sepiaLink ? ' · Sepia' : '') + '</span></button>'
     )).join('') || '<p class="muted">No characters yet.</p>';
 
-    for (const link of document.querySelectorAll('.section-nav a')) {
+    for (const link of sections) {
       link.hidden = !character && link.hash !== '#monsters';
     }
     const combatCount = document.querySelector('#combat-count');
@@ -10663,6 +11038,7 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
       '<section class="panel empty"><h2>Start a character ledger</h2><p>Guide a new character through awakening, enter recorded Psychic Potential, or import a saved ledger.</p>' +
       button(state.awakening ? 'Resume awakening' : 'New character', 'new', 'primary') + '</section>') +
       monstersUI.render(state.monsters ?? [], selectedMonsterId);
+    if (tabbed) paintStrength();
     const newMatrix = workspace.querySelector('.matrix-reference');
     const newLookup = workspace.querySelector('#combat-lookup');
     const advancementRates = workspace.querySelector('#advancement-rates');
@@ -10742,6 +11118,7 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
   }
 
   function renderStrength(strength) {
+    if (tabbed) return strengthDial(strength);
     return '<section class="panel strength-panel" aria-labelledby="strength-title"><div class="panel-heading"><h2 id="strength-title">Psionic strength</h2>' +
       button('Adjust', 'adjust') + '</div><div class="stat-grid">' +
       stat('Total strength', strength.current, strength.max) + stat('Points spent', strength.spent) +
@@ -10875,8 +11252,8 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
     delete state.awakening;
     awakeningGuide.close();
     sync();
-    location.hash = '#advancement';
-    workspace.querySelector('#advancement').scrollIntoView({ block: 'start' });
+    activateSection('#advancement');
+    if (!tabbed) workspace.querySelector('#advancement').scrollIntoView({ block: 'start' });
     workspace.querySelector('#advancement-next-step')?.focus({ preventScroll: true });
   }
 
@@ -11051,8 +11428,8 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
   function openCombatGuide() {
     const setup = document.querySelector('#encounter-start');
     if (setup) setup.open = true;
-    location.hash = '#combat';
-    updateNavigation();
+    activateSection('#combat');
+    if (!tabbed) updateNavigation();
     (setup?.querySelector('summary') ?? document.querySelector('#encounter-next-step'))?.focus({ preventScroll: true });
   }
 
@@ -11186,8 +11563,13 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
   }
 
   function updateSidebar() {
+    if (tabbed) {
+      sidebar.hidden = false;
+      return;
+    }
     const view = shell.classList.contains('combat-view') ? 'combat' : 'ledger';
-    const open = sidebarSettings[view];
+    // Keep small screens on the selected panel until the user asks for the roster.
+    const open = sidebarSettings[view] ?? (!tabbed || !compactRoster.matches);
     if (!open && sidebar.contains(document.activeElement)) sidebarToggle.focus({ preventScroll: true });
     sidebar.hidden = !open;
     shell.classList.toggle('sidebar-collapsed', !open);
@@ -11197,7 +11579,7 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
 
   function toggleSidebar() {
     const view = shell.classList.contains('combat-view') ? 'combat' : 'ledger';
-    sidebarSettings[view] = !sidebarSettings[view];
+    sidebarSettings[view] = sidebar.hidden;
     updateSidebar();
     try {
       localStorage.setItem(sidebarKey, JSON.stringify(sidebarSettings));
@@ -11206,25 +11588,125 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
     }
   }
 
+  const sectionNav = document.querySelector('.section-nav');
+  const sections = [...sectionNav.querySelectorAll('a')];
+  let tabbed = false;
+
+  // Keep the tracker and its forms mounted as the iframe moves between layouts.
+  function syncSectionLayout() {
+    const inline = document.documentElement.hasAttribute('data-glass-inline');
+    if (inline === tabbed) return;
+    tabbed = inline;
+    sectionNav.className = inline ? 'power-tabs' : 'panel section-nav';
+    if (inline) {
+      sectionNav.setAttribute('aria-label', 'Psionic Powers');
+      sectionNav.setAttribute('role', 'tablist');
+    } else {
+      sectionNav.setAttribute('aria-label', 'Ledger sections');
+      sidebar.append(sectionNav);
+      sectionNav.removeAttribute('role');
+    }
+    for (const link of sections) {
+      if (inline) {
+        const id = link.hash.slice(1);
+        // The frame uses about:srcdoc for local anchors. Artwork belongs to the sheet.
+        const art = new URL(link.dataset.tabArt, parent.document.baseURI);
+        link.style.setProperty('--art', 'url("' + art.href + '")');
+        link.id = 'power-tab-' + id;
+        link.setAttribute('role', 'tab');
+        link.setAttribute('aria-controls', id === 'abilities' ? 'ability-groups' : id);
+      } else {
+        for (const attr of ['id', 'role', 'aria-controls', 'aria-selected', 'tabindex']) link.removeAttribute(attr);
+      }
+    }
+    mountTrackerControls();
+    render();
+  }
+
+  function activateSection(hash) {
+    if (!tabbed) {
+      location.hash = hash;
+      return;
+    }
+    // Tab switches should neither scroll to a fragment nor add a browser history entry.
+    history.replaceState(history.state, '', hash);
+    updateNavigation();
+    shell.scrollTop = 0;
+    sections.find(link => link.hash === hash)?.focus({ preventScroll: true });
+  }
+
+  document.addEventListener('click', event => {
+    if (!tabbed) return;
+    const link = event.target.closest('a[href^="#"]');
+    if (!link) return;
+    if (link.hash === '#workspace') {
+      event.preventDefault();
+      workspace.focus();
+    } else if (sections.some(tab => tab.hash === link.hash && !tab.hidden)) {
+      event.preventDefault();
+      activateSection(link.hash);
+    }
+  });
+
+  sectionNav.addEventListener('keydown', event => {
+    if (!tabbed || event.altKey || event.metaKey || event.ctrlKey) return;
+    const tabs = sections.filter(link => !link.hidden);
+    const index = tabs.indexOf(event.target);
+    if (index < 0) return;
+    const next = { ArrowLeft: (index + tabs.length - 1) % tabs.length, ArrowRight: (index + 1) % tabs.length,
+      Home: 0, End: tabs.length - 1, ' ': index }[event.key];
+    if (next === undefined) return;
+    event.preventDefault();
+    activateSection(tabs[next].hash);
+  });
+
+  function showPowerTab(current) {
+    // Mode management and the reference matrix belong with the known abilities.
+    const abilities = workspace.querySelector('#abilities');
+    if (abilities && !document.getElementById('ability-groups')) {
+      const group = document.createElement('div');
+      group.id = 'ability-groups';
+      group.className = 'section-stack';
+      abilities.before(group);
+      group.append(abilities, workspace.querySelector('#combat-modes'));
+    }
+    for (const link of sections) {
+      const panel = document.getElementById(link.getAttribute('aria-controls'));
+      const selected = link.hash === current;
+      link.removeAttribute('aria-current');
+      link.setAttribute('aria-selected', String(selected));
+      link.tabIndex = selected ? 0 : -1;
+      if (!panel) continue;
+      panel.setAttribute('role', 'tabpanel');
+      panel.setAttribute('aria-labelledby', link.id);
+      panel.hidden = !selected;
+    }
+  }
+
   function updateNavigation() {
-    const locations = ['#strength', '#abilities', '#advancement', '#combat', '#monsters', '#journal'];
     const combatPanel = workspace.querySelector('#combat');
     const activeEncounter = combatPanel?.classList.contains('combat-active');
     if (!location.hash && activeEncounter) history.replaceState(history.state, '', '#combat');
-    const current = locations.includes(location.hash) ? location.hash : activeCharacter() ? '#strength' : '#monsters';
-    const focused = location.hash === '#combat' && Boolean(combatPanel);
+    const current = sections.find(link => !link.hidden && link.hash === location.hash)?.hash ||
+      (activeCharacter() ? '#strength' : '#monsters');
+    const focused = current === '#combat' && Boolean(combatPanel);
     const wasFocused = shell.classList.contains('combat-view');
     shell.classList.toggle('combat-view', focused);
     document.documentElement.classList.toggle('combat-session', focused && activeEncounter);
     updateSidebar();
+    if (tabbed) {
+      showPowerTab(current);
+      if (wasFocused !== focused) window.scrollTo(0, 0);
+      return;
+    }
     if (wasFocused !== focused) {
       if (focused) window.scrollTo(0, 0);
       else document.getElementById(location.hash.slice(1))?.scrollIntoView({ block: 'start' });
     }
-    document.querySelectorAll('.section-nav a').forEach(link => {
+    for (const link of sections) {
       if (link.hash === current) link.setAttribute('aria-current', 'location');
       else link.removeAttribute('aria-current');
-    });
+    }
   }
 
   function handleAction(event) {
@@ -11350,7 +11832,7 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
     try {
       const message = action();
       if (form?.dataset.encounterForm === 'declare') requestedModeId = undefined;
-      if (form?.dataset.encounterForm === 'start' && location.hash !== '#combat') location.hash = '#combat';
+      if (form?.dataset.encounterForm === 'start' && location.hash !== '#combat') activateSection('#combat');
       sync();
       const feedback = workspace.querySelector('[data-encounter-feedback]');
       if (feedback) {
@@ -11511,6 +11993,7 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
     }
   }, true);
   window.addEventListener('hashchange', updateNavigation);
+  compactRoster.addEventListener('change', updateSidebar);
   window.addEventListener('storage', event => {
     if (event.key === themeKey) setTheme(event.newValue === 'light' ? 'light' : 'dark', false);
     if (event.key !== model.storageKey || !event.newValue) return;
@@ -24107,11 +24590,22 @@ case 'dismiss':R.dismiss(c,id);break;
 case 'dismiss-all':for(const x of c.summoner.creatures)R.dismiss(c,x.id);R.log(c,'All summons dismissed / incarnation ended. No Power refunded.');break;
 case 'release':confirmAction('Release this captured individual?','This permanently removes the creature record and does not grant harvested souls.',()=>{R.dismiss(c,id);c.summoner.creatures=c.summoner.creatures.filter(x=>x.id!==id);});return;
 case 'craft':R.craft(c,R.n(numval('craft-cost')),val('craft-result'));break;
-case 'psi-add':{const name=val('psi-name'),cost=numval('psi-cost');R.assert(name,'Name the possessed discipline.');R.assert(cost===null||cost>=0,'Cost cannot be negative.');c.psi.disciplines.push({id:R.uid(),name,cost,pool:val('psi-pool'),mastery:val('psi-mastery'),notes:val('psi-notes')});break;}
+case 'psi-add':{const name=val('psi-name'),cost=numval('psi-cost');R.assert(name,'Name the possessed discipline.');R.assert(cost===null||cost>=0,'Cost cannot be negative.');c.psi.disciplines.push({id:R.uid(),name,cost,pool:val('psi-pool'),mastery:val('psi-mastery'),notes:val('psi-notes')});
+ if(button.closest('.cg-psi110'))sheetPanelState13.id=c.psi.disciplines.at(-1).id;
+ break;}
 case 'psi-use':R.assert(c.psi.enabled,'Psionics is not enabled for this character.');R.psiUse(c,id);break;
-case 'psi-remove':c.psi.disciplines=c.psi.disciplines.filter(x=>x.id!==id);break;
+case 'psi-remove':
+ if(button.closest('.cg-psi110')){
+  const index=c.psi.disciplines.findIndex(x=>x.id===id);
+  W32.clearSelection(c,'psi','','entry:psi.disciplines:'+index);
+  sheetPanelState13.id=(c.psi.disciplines[index]||c.psi.disciplines.at(-1))?.id||'';
+ }else c.psi.disciplines=c.psi.disciplines.filter(x=>x.id!==id);
+ break;
 case 'psi-recover':modal('DM-approved psionic recovery',row(inp('Attack points recovered','recover-attack',0,'number','min="0"')+inp('Defense points recovered','recover-defense',0,'number','min="0"'))+notice('Recovery is not inferred from elapsed time or rest. Enter only the recovery allowed by your campaign procedure.'),btn('Apply recovery','psi-recovered','primary'));return;
-case 'psi-recovered':{const a=numval('recover-attack',0),d=numval('recover-defense',0);R.assert(a>=0&&d>=0,'Recovery must be nonnegative.');for(const [key,amount]of [['attack',a],['defense',d]]){R.assert(!amount||(c.psi[key]!==null&&c.psi[key+'Max']!==null),'Set current and maximum pools first.');if(amount)c.psi[key]=Math.min(c.psi[key+'Max'],c.psi[key]+amount);}R.log(c,`DM-approved psi recovery: ${a} attack, ${d} defense (capped at maximum).`);close();break;}
+case 'psi-recovered':{const a=numval('recover-attack',0),d=numval('recover-defense',0);R.assert(a>=0&&d>=0,'Recovery must be nonnegative.');const amounts=[['attack',a],['defense',d]];
+ for(const [key,amount]of amounts)R.assert(!amount||(Number.isFinite(c.psi[key])&&Number.isFinite(c.psi[key+'Max'])),'Set current and maximum pools first.');
+ for(const [key,amount]of amounts)if(amount)c.psi[key]=Math.min(c.psi[key+'Max'],c.psi[key]+amount);
+ R.log(c,`DM-approved psi recovery: ${a} attack, ${d} defense (capped at maximum).`);if(!button.closest('.cg-psi110'))close();break;}
 case 'skill-check':{const skill=c.skills.find(x=>x.id===id);R.assert(skill,'Skill missing.');const kind=Object.keys(CheckRules.DEFINITIONS).find(k=>CheckRules.DEFINITIONS[k].skill===skill.name)||(skill.name==='Climbing'?'climb':'dn');ThiefSession45.open(c,kind);view='checks';break;}
 case 'training-add':{const name=val('training-name');R.assert(name,'Name the weapon.');c.training.push({id:R.uid(),name,difficulty:val('training-difficulty'),xp:0,days:[]});break;}
 case 'train':R.train(c,id,c.gameDate);break;
@@ -24178,7 +24672,7 @@ case 'import-replace':confirmAction('Replace the current Vault?','The current v2
 case 'import-merge':{R.assert(importPayload,'No import is loaded.');const incoming=importPayload;R.assert(state.characters.length+incoming.characters.length<=200,'Merge would exceed 200 characters.');CompanySheets29.merge(state,incoming);R.assert(state.characters.length<=200,'Merge would exceed 200 characters.');if(!incoming.migrationNotes.some(x=>x.startsWith('Imported v1:'))){state.pack=R.normalizePack({...state.pack,classes:{...state.pack.classes,...incoming.pack.classes},races:{...state.pack.races,...incoming.pack.races},feats:[...new Map([...state.pack.feats,...incoming.pack.feats].map(x=>[x.id,x])).values()],rules:[...new Map([...state.pack.rules,...incoming.pack.rules].map(x=>[x.id,x])).values()]});}for(const p of incoming.players)if(!state.players.some(x=>x.name===p.name))state.players.push(p);state.migrationNotes.push(...incoming.migrationNotes);importPayload=null;close();view='vault';break;}
 default:dirty=false;
 }
-if(dirty){cargoAfterAdd27(c,inventoryBefore27);persist();render();showAcquisitionNotice29(c,inventoryBefore27);}
+if(dirty){if(button.closest('.cg-psi110'))$('#sheet-panel-error13')?.remove();cargoAfterAdd27(c,inventoryBefore27);persist();render();showAcquisitionNotice29(c,inventoryBefore27);}
 }
 document.addEventListener('click',async e=>{const b=e.target.closest('button[data-act]');if(!b||b.disabled)return;try{const shopping=view==='pack',y=window.scrollY;await action(b);if(shopping&&view==='pack'&&b.dataset.act!=='cargo-jump'){const html=document.documentElement,old=html.style.scrollBehavior;html.style.scrollBehavior='auto';window.scrollTo(0,y);html.style.scrollBehavior=old;}}catch(err){if(err.code==='CHANGE_REQUIRED')paymentError82(err);else sheetError13(err.message||String(err));console.warn('Sepia action:',err.message||err);}});
 function acceptField(el){const c=current(),path=el.dataset.field;let v=el.type==='checkbox'?el.checked:el.type==='number'?R.nullable(el.value):el.value;
@@ -24239,7 +24733,13 @@ function acceptField(el){const c=current(),path=el.dataset.field;let v=el.type==
  persist();refreshCargo27();refresh28();refreshCommerce82();refreshSpeed84();refreshPurse23();refreshNegotiation27();if(path==='culture'||path.startsWith('personal23.')||path.startsWith('coins.')||path==='xp'||path==='level'||/^x\.elf\.(fighter|mage)(XP|Level)$/.test(path))sheetRender13(false);
 }
 document.addEventListener('input',e=>{const el=e.target;if(el.dataset.field&&!el.closest('fieldset.cg-check-choices')&&!el.dataset.field.startsWith('coins.')){try{acceptField(el);}catch{ /* incomplete typing is validated on change */ }} });
-document.addEventListener('change',e=>{const el=e.target;try{if(el.dataset.field){acceptField(el);if(el.tagName==='SELECT'||el.type==='checkbox'||el.closest('fieldset.cg-check-choices'))render();else if(el.type==='number')setTimeout(()=>{if(!document.querySelector('.modal')&&document.activeElement===el)render();},0);return;}if(el.dataset.pool){const c=current();c.expert.pool=el.checked?[...new Set([...c.expert.pool,el.dataset.pool])]:c.expert.pool.filter(x=>x!==el.dataset.pool);persist();return;}
+document.addEventListener('change',e=>{const el=e.target;try{if(el.dataset.field){acceptField(el);
+ if(el.closest('.cg-psi110')){
+  const use=$('.cg-psi110 [data-act="psi-use"]');
+  if(use)use.disabled=!current().psi.enabled;
+  return;
+ }
+ if(el.tagName==='SELECT'||el.type==='checkbox'||el.closest('fieldset.cg-check-choices'))render();else if(el.type==='number')setTimeout(()=>{if(!document.querySelector('.modal')&&document.activeElement===el)render();},0);return;}if(el.dataset.pool){const c=current();c.expert.pool=el.checked?[...new Set([...c.expert.pool,el.dataset.pool])]:c.expert.pool.filter(x=>x!==el.dataset.pool);persist();return;}
  if(el.id==='feat-filter'||el.name==='cg-choice-feat-filter'){featFilter=el.value;render();}if(el.id==='shop-category'){category=el.value;render();}if(el.id==='shop-search'){search=el.value;render();}if(el.id==='rules-search'){ruleSearch=el.value;render();}}catch(err){toast(err.message);render();}});
 $('#sepia-file-input').addEventListener('change',async e=>{try{const file=e.target.files[0];if(!file)return;R.assert(file.size<=15000000,'Maximum backup size is 15 MB.');const text=await file.text();if(!/^\s*[\[{]/.test(text)){textOptions11={};textImportDialog11(text,file.name);return;}importPayload=R.importState(text);modal('Import '+importPayload.characters.length+' character(s)',notice('v1 and v2 backups are supported. Merge adds characters and uses imported definition IDs for matching v2 profiles; this can change existing calculations. Replace discards the current Vault after confirmation. Export a backup first.','warn'),btn('Merge into Vault','import-merge','primary')+btn('Replace current Vault','import-replace','ghost')+btn('Cancel','close','ghost'));}catch(err){toast('Import rejected: '+err.message);}});
 document.addEventListener('keydown',e=>{if(!$('.modal')||e.target.closest?.('dialog[open]'))return;if(e.key==='Escape'){e.preventDefault();close();}if(e.key==='Tab'){const f=$$('.modal button,.modal input,.modal textarea,.modal select,.modal summary').filter(x=>!x.disabled&&x.getClientRects().length&&getComputedStyle(x).visibility!=='hidden'),first=f[0],last=f.at(-1);if(e.shiftKey&&document.activeElement===first){e.preventDefault();last?.focus({preventScroll:true});}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first?.focus({preventScroll:true});}}});
@@ -27029,7 +27529,120 @@ function shRetainersPage32(c){
 }
 
 function trackerDeletePanel32(c,kind,id){const rows=W32.deletable(c,kind,id);return '<p>Select only the entry to remove. Deleting a history record does not reverse XP, money, food or other actions already performed. Built-in racial and class entitlements are not editable entries.</p>'+rows.map(e=>`<div class="history-row"><b>${esc(String(e.label))}</b>${formButtons(deleteButton32('Delete / clear entry','entry-delete',e.key,`data-kind32="${esc(kind)}" data-target32="${esc(id)}"`))}</div>`).join('')+(rows.length?'':'<p>No separately entered records are present here. Clear editable text in its form, or use the individual record’s Delete control.</p>')+deletionHistory32(c);}
-function contextPanel14(kind,id=''){const c=current();if(kind==='starting-spells37')return startingPanel37(c);if(kind==='quests32'||kind==='quest32')return questForm32(c,id);if(kind==='illusions32')return illusionTools32(c);if(kind==='illusion32')return illusionTools32(c);if(kind==='delete32'){const [k,...rest]=id.split('|');return trackerDeletePanel32(c,k,rest.join('|'));}if(kind==='restore32'){
+// Character Glass uses the sheet's existing psionic resources, costs and action rules.
+// Only the selected discipline lives in panel state. The tracker keeps its separate records.
+const Psi110=(()=>{
+ const art=name=>{
+  if(/ego whip|lash|psychic crush|mind blast/i.test(name))return 'whip';
+  if(/mind blank|shield|barrier|fortress|tower|defen[sc]e/i.test(name))return 'blank';
+  if(/\besp\b|clair|sight|sense|scry|telepathy|detection/i.test(name))return 'esp';
+  return 'thrust';
+ };
+ const pools=value=>opt('attack','Attack',value)+opt('defense','Defense',value);
+ const control=(label,mode,extra='')=>btn(label,'psi110-'+mode,'ghost',extra);
+ function resource(p,key,title){
+  const part=(suffix,label)=>`<input aria-label="${label} ${key} pool" type="number" min="0" step="any" inputmode="decimal" placeholder="—" data-field="psi.${key+suffix}" value="${esc(p[key+suffix]??'')}" data-clearable32="yes">`;
+  return `<div class="psi-pool" role="group" aria-label="${title}"><span>${title}</span>${part('','Current')}<span aria-hidden="true">/</span>${part('Max','Maximum')}</div>`;
+ }
+ function fields(x,index){
+  const path='psi.disciplines.'+index+'.';
+  return '<div class="psi-stats">'+(index>=0?
+   field('Cost',path+'cost',x.cost??'','number','min="0" placeholder="Unknown"')+select('Pool',path+'pool',pools(x.pool))+field('Mastery',path+'mastery',x.mastery):
+   inp('Cost','psi-cost',x?.cost??'','number','min="0" placeholder="Unknown"')+choose('Pool','psi-pool',pools(x?.pool||'attack'))+inp('Mastery','psi-mastery',x?.mastery??''))+'</div>';
+ }
+ function details(c,x){
+  const enabled=c.psi.enabled;
+  return `<h3>${esc(x.name)}</h3>
+   <div class="psi-hero" data-illustration="${art(x.name)}" aria-hidden="true"></div>
+   ${fields(x,c.psi.disciplines.indexOf(x))}
+   ${x.notes?'<p class="psi-effect">'+esc(x.notes)+'</p>':''}
+   <div class="psi-footer">${control('Edit','edit')}
+    ${btn('<i class="psi-symbol" aria-hidden="true"></i>Use discipline','psi-use','primary',attrs(x.id)+(enabled?'':' disabled'))}</div>`;
+ }
+ function form(c,x){
+  const back=c.psi.disciplines.length?control('Cancel','cancel'):'';
+  return `<h3>${x?'Edit discipline':'Add discipline'}</h3>
+   <div class="psi-form">
+    ${inp('Name','psi-name',x?.name||'','text','required')}
+    ${fields(x,-1)}
+    ${!x?'<small>Leave the cost blank until the DM approves it.</small>':''}
+    <label>Effect and source<textarea id="psi-notes" maxlength="10000" rows="2">${esc(x?.notes||'')}</textarea></label>
+    <details><summary>Psionic notes and rules</summary>
+     ${area('Character notes','psi.notes',c.psi.notes||'')}
+     <p>Only use abilities you possess. A blank cost blocks use. Rest does not refill the pools. Record recovery with DM approval.</p>
+     ${btn('Psionics rules','rule','ghost',attrs('psionics'))}
+     ${btn('Psionic Amazon rules','rule','ghost',attrs('amazon'))}
+     ${shChoose13('Delete or clear entries','delete32','psi|')}
+    </details>
+   </div>
+   <div class="psi-footer">${x?control('Remove','remove',attrs(x.id)):''}${back}
+   ${x?btn('Save','psi110-save','primary',attrs(x.id)):btn('Add discipline','psi-add','primary')}</div>`;
+ }
+ function recovery(){
+  return `<h3>Record recovery</h3><div class="psi-form">
+   <p>Enter the recovery approved by the DM. Each pool stops at its maximum.</p>
+   ${inp('Attack points recovered','recover-attack',0,'number','min="0"')}
+   ${inp('Defense points recovered','recover-defense',0,'number','min="0"')}
+   </div><div class="psi-footer">${control('Cancel','cancel')}${btn('Apply recovery','psi-recovered','primary')}</div>`;
+ }
+ function draw(c,id){
+  const p=c.psi,items=p.disciplines,x=items.find(v=>v.id===id)||items[0];
+  const list=items.map(v=>control(
+   `<i data-illustration="${art(v.name)}" aria-hidden="true"></i><span>${esc(v.name)}</span><i class="psi-arrow" aria-hidden="true"></i>`,
+   'select',attrs(v.id)+' aria-pressed="'+(v===x)+'"')).join('');
+  return `<section class="cg-psi110" data-no-fit315 data-owner="${esc(c.id)}">
+   <div class="psi-resources">
+    ${check('Psionic abilities','psi.enabled',p.enabled)}
+    ${resource(p,'attack','Attack')}${resource(p,'defense','Defense')}
+    ${control('<i class="psi-cycle" aria-hidden="true"></i>Record recovery','recover')}
+   </div>
+   <div class="psi-panes">
+    <section class="psi-list" aria-label="Disciplines and modes">
+     <div class="psi-choices">${list||'<div class="psi-empty"><div class="psi-hero" data-illustration="esp" aria-hidden="true"></div><h3>No disciplines yet</h3><p>Add a discipline or mode this character possesses. Enable psionic abilities and set the attack and defense pools above to use it.</p></div>'}</div>
+     ${x?'<div class="psi-footer">'+control(icon('plus')+'Add discipline','new')+'</div>':''}
+    </section>
+    <section class="psi-detail" tabindex="-1" aria-label="Discipline details">${x?details(c,x):form(c,null)}</section>
+   </div></section>`;
+ }
+ function action(button,c){
+  const panel=sheetPanelState13,root=button.closest('.cg-psi110'),id=button.dataset.id;
+  R.assert(panel?.kind==='psi'&&root?.dataset.owner===c.id,'Reopen Psionics for this character.');
+  const items=c.psi.disciplines;
+  const selected=items.find(v=>v.id===panel.id)||items[0];
+  const pane=root.querySelector('.psi-detail');
+  const mode=button.dataset.act.slice('psi110-'.length);
+  $('#sheet-panel-error13')?.remove();
+  let target;
+  if(mode==='select'){
+   target=items.find(v=>v.id===id);
+   R.assert(target,'Discipline not recorded.');
+   panel.id=target.id;
+   for(const b of root.querySelectorAll('[data-act="psi110-select"]'))b.setAttribute('aria-pressed',String(b===button));
+  }else if(mode==='save'){
+   R.assert(selected&&selected.id===id,'Reopen this discipline.');
+   const name=val('psi-name'),cost=numval('psi-cost');
+   R.assert(name,'Name the possessed discipline.');
+   R.assert(cost===null||cost>=0,'Cost cannot be negative.');
+   Object.assign(selected,{name,cost,pool:val('psi-pool'),mastery:val('psi-mastery'),notes:val('psi-notes')});
+   panel.id=id;
+   persist();render();return;
+  }
+  const add=root.querySelector('[data-act="psi110-new"]');
+  if(add)add.disabled=mode==='new';
+  if(mode==='recover')pane.innerHTML=recovery();
+  else if(mode==='remove')pane.innerHTML=`<h3>Remove ${esc(selected.name)}?</h3>
+   <div class="psi-form"><p>This removes the discipline from this sheet. Points already spent stay spent.</p></div>
+   <div class="psi-footer">${control('Cancel','cancel')}${btn('Remove discipline','psi-remove','primary',attrs(selected.id))}</div>`;
+  else if(mode==='edit'||mode==='new')pane.innerHTML=form(c,mode==='edit'?selected:null);
+  else pane.innerHTML=selected?details(c,target||selected):form(c,null);
+  pane.scrollTop=0;
+  (pane.querySelector('#psi-name,#recover-attack')||pane).focus({preventScroll:true});
+  if(matchMedia('(max-width:720px)').matches)pane.scrollIntoView({block:'nearest'});
+ }
+ return {draw,action};
+})();
+
+function contextPanel14(kind,id=''){const c=current();if(kind==='psi'&&document.body.dataset.cgMode==='glass')return Psi110.draw(c,id);if(kind==='starting-spells37')return startingPanel37(c);if(kind==='quests32'||kind==='quest32')return questForm32(c,id);if(kind==='illusions32')return illusionTools32(c);if(kind==='illusion32')return illusionTools32(c);if(kind==='delete32'){const [k,...rest]=id.split('|');return trackerDeletePanel32(c,k,rest.join('|'));}if(kind==='restore32'){
   const history=c&&deletionHistory32(c,true);
   if(history)return history;
   const owner=c?.name?esc(c.name)+'’s sheet':'this sheet';
@@ -27052,7 +27665,7 @@ function contextPanel14(kind,id=''){const c=current();if(kind==='starting-spells
  if(kind==='vault-menu')out+=formButtons(shChoose13('Character Slots','life')+shChoose13('Recently deleted / cleared entries','restore32'));
  return out.replace(/Character Slots/g,'Character Slots').replace(/Character Slot/g,'Character Slot');
 }
-function contextTitle14(kind,id){if(kind==='spells'&&id==='manage')return 'Spell settings';return {quests32:'Quests',quest32:'Quest',illusions32:'Illusion checks',illusion32:'Illusion checks',delete32:'Delete / clear tracker entries',restore32:'Deleted entries on this sheet',life:'Character Slots'}[kind]||contextTitle14Before32(kind,id);}
+function contextTitle14(kind,id){if(kind==='psi'&&document.body.dataset.cgMode==='glass')return 'Psionics';if(kind==='spells'&&id==='manage')return 'Spell settings';return {quests32:'Quests',quest32:'Quest',illusions32:'Illusion checks',illusion32:'Illusion checks',delete32:'Delete / clear tracker entries',restore32:'Deleted entries on this sheet',life:'Character Slots'}[kind]||contextTitle14Before32(kind,id);}
 function locations27(c,selected,transport=false){return locations27Before32(c,selected,transport)+(transport?'':W32.destinations(state,c).map(x=>opt(x.id,x.label+' · linked inventory',selected)).join(''));}
 function extraDestinations32(){const c=current(),opts=W32.destinations(state,c);for(const sel of $$('#modal-root select[data-location-item], #split-to27, #coin-to19, #book-place15')){if(sel.dataset.destinations32==='yes'||(sel.dataset.locationItem&&c.inventory.find(i=>i.id===sel.dataset.locationItem)?.category==='transport'))continue;for(const p of opts)if(![...sel.options].some(x=>x.value===p.id))sel.insertAdjacentHTML('beforeend',opt(p.id,p.label+' · linked inventory',''));sel.dataset.destinations32='yes';}}
 function clearFieldChoices32(path){if(['mechanics.unarmoredAC','mechanics.acOverride'].includes(path))return false;if(!path||/^(?:coins\.|id$|class$|race$|level$|mode$|status$|registered$|sepia.kind$|session\.|combat\.|checks23\.|retainer29\.)/.test(path)||/\.(?:id|class|race|level|status|mode|qty)$/.test(path))return false;return !/(?:source|sourceId|origin|hpSides|sides)$/i.test(path);}
@@ -27088,6 +27701,7 @@ function refreshCoin19(){const to=val('coin-to19');if(!to.startsWith('retainer32
 async function action(button){
  const a=button.dataset.act,c=current(),id=button.dataset.id;
  if(['attack','attack-start','missile','damage','turn-roll','train','forage','feat-check','psi-use','skill-check','spell-cast','x22-spell-cast','x22-elf-cast','x22-pixie-innate','x22-spell-prepare','prepare'].includes(a))LifeLevels.requireAction(c);
+ if(a.startsWith('psi110-'))return Psi110.action(button,c);
  if(a==='create-kind43')return createCharacter43(button);
  if(a==='creator-outline95')return showCreatorOutline95();
  if(a.startsWith('w32-'))return workspaceAction32(button);
@@ -38782,6 +39396,15 @@ window.SepiaInventory={getState:()=>model.snapshot(),catalog:()=>catalog.map(x=>
  const magicIds=['known-spells','spellbooks','prepared-spells','turning','illusions','other-abilities'];
  let psionicsFrame,emptyPsionics;
  const psionicsBridge={
+  portrait(record,linked){
+   if(!record)return '';
+   const sheet=linked?S.current():null;
+   const fallback='assets/interface-d35c6dd9c0d8277f.webp';
+   const src=sheet?sheet.x?.characterGlassSkills?.portrait||
+     (sheet.x?.characterGlassDemoHPReviewed&&sheet.name==='Teldryn'&&!sheet.personal23?.age?fallback:window.SepiaMerged.bio.portrait(sheet)):
+     record.example?fallback:window.SepiaMerged.bio.portrait({race:'human',class:record.classId==='magic-user'?'mage':record.classId});
+   return new URL(src||fallback,document.baseURI).href;
+  },
   activeCharacter(){
    const vault=S.state(),active=S.current();
    const sheet=vault.characters.find(character=>character.id===active?.id);
@@ -38801,7 +39424,7 @@ window.SepiaInventory={getState:()=>model.snapshot(),catalog:()=>catalog.map(x=>
   const link=doc.querySelector('[data-action="use-sepia-character"]');
   const label=inline?'Use current character':'Use Sepia character';
   if(link&&link.textContent!==label)link.textContent=label;
-  if(inline)doc.dispatchEvent(new Event('glass-sheet-change'));
+  doc.dispatchEvent(new Event('glass-sheet-change'));
  }
  function mountPsionics(hasCharacter,emptyVault){
   if(!hasCharacter&&!emptyPsionics){
@@ -53722,15 +54345,91 @@ lastCheck={id:sense,race:c.race,chance:Number(chance),die:Number(die),high,messa
   }
 
   let psionicSection;
-  function renderPowers(c,panels){
-   if(!psionicSection?.isConnected){
-    host.innerHTML=section("Psionic Powers",panel("psi","Manage"),
-     '<div id="cg-psionics-summary"></div><div id="cg-psionics-workspace"></div>');
-    psionicSection=host.lastElementChild;
+  function mountPowerWindow(){
+   host.innerHTML=`<section class="cg-panel cg-powers-wide cg-psi112" aria-label="Psionic Powers">
+    <div class="psi-layer">
+     <div class="psi-window">
+      <div class="cg-pane-head">
+       <h2 id="cg-psionics-heading"><img src="assets/interface-4d5875cf2a87f1f9.webp" alt="">Psionic Powers</h2>
+       <div class="cg-actions">${panel("psi","Manage")}
+        <button class="cg-button" id="cg-psionics-expand" type="button" aria-haspopup="dialog">Expand</button>
+       </div>
+      </div>
+      <div id="cg-psionics-workspace"></div>
+     </div>
+    </div>
+    <div id="cg-psionics-summary"></div>
+   </section>`;
+   psionicSection=host.lastElementChild;
+   const windowBox=psionicSection.querySelector('.psi-window');
+   const layer=windowBox.parentElement;
+   const expand=get('psionics-expand');
+   const manage=windowBox.querySelector('[data-power-panel="psi"]');
+   manage.id='cg-psionics-manage';
+   let inlineScrollTop;
+   function setExpanded(open){
+    if(layer.classList.contains('expanded')===open)return;
+    if(open)inlineScrollTop=host.scrollTop;
+    layer.classList.toggle('expanded',open);
+    if(open){
+     windowBox.setAttribute('role','dialog');
+     windowBox.setAttribute('aria-labelledby','cg-psionics-heading');
+     windowBox.setAttribute('aria-modal','true');
+     expand.textContent='×';
+     expand.setAttribute('aria-label','Close Psionic Powers');
+     expand.removeAttribute('aria-haspopup');
+    }else{
+     for(const attr of ['role','aria-labelledby','aria-modal'])windowBox.removeAttribute(attr);
+     expand.textContent='Expand';
+     expand.removeAttribute('aria-label');
+     expand.setAttribute('aria-haspopup','dialog');
+    }
+    lockBackground();
+    expand.focus({preventScroll:true});
+    if(!open){
+     host.scrollTop=inlineScrollTop;
+     expand.scrollIntoView({block:'nearest'});
+    }
    }
+   expand.addEventListener('click',()=>setExpanded(!layer.classList.contains('expanded')));
+   layer.addEventListener('click',event=>{if(event.target===layer)setExpanded(false);});
+   layer.addEventListener('close-tracker',()=>setExpanded(false));
+   layer.addEventListener('keydown',event=>{
+    if(event.key==='Escape' && layer.classList.contains('expanded')){
+     event.preventDefault();
+     event.stopPropagation();
+     setExpanded(false);
+    }
+   });
+   new MutationObserver(()=>{
+    if(layer.classList.contains('expanded')&&!root.inert&&document.activeElement===document.body)
+     manage.focus({preventScroll:true});
+   }).observe(root,{attributes:true,attributeFilter:['inert']});
+  }
+  function lockBackground(){
+   const layer=psionicSection.querySelector('.psi-layer');
+   if(layer.classList.contains('expanded')){
+    for(let child=layer;child!==root;child=child.parentElement){
+     for(const sibling of child.parentElement.children){
+      if(sibling!==child&&!sibling.inert){
+       sibling.dataset.psiInert='';
+       sibling.inert=true;
+      }
+     }
+    }
+   }else{
+    for(const el of root.querySelectorAll('[data-psi-inert]')){
+     el.inert=false;
+     delete el.dataset.psiInert;
+    }
+   }
+  }
+  function renderPowers(c,panels){
+   if(!psionicSection?.isConnected)mountPowerWindow();
    // Never replace the tracker document while its resource, combat or advancement forms are open.
    while(host.firstElementChild!==psionicSection)host.firstElementChild.remove();
    psionicSection.insertAdjacentHTML("beforebegin",panels);
+   if(psionicSection.querySelector('.psi-layer.expanded'))lockBackground();
    get("psionics-summary").innerHTML=psionicSummary(c);
    window.SepiaLedgerUI.mountPsionics(true);
   }
@@ -56557,15 +57256,67 @@ body[data-cg-mode="glass"] #modal-root .modal.creator-dialog97 .cg-age26 table.c
 }
 </style>
 <style>
-@layer cg-popup-layout{
- #character-glass #cg-psionics-workspace{margin-top:.5em;min-width:0}
- #character-glass #cg-psionics-workspace iframe.sepia-psionics-frame{
-  width:100%!important;height:clamp(360px,calc(100dvh - 205px),850px)!important;
-  box-sizing:border-box;display:block;zoom:1!important;border:0!important
- }
+/* Shared inline and centered Psionic Powers window. Keep the live iframe mounted. */
+body[data-cg-mode="glass"] #character-glass #cg-powers-tab .cg-psi112 {
+  padding:0;
+  border:0;
+  & .psi-layer { width:100%; min-width:0; }
+  & .psi-layer.expanded {
+    position:fixed; inset:0; height:100dvh; z-index:900;
+    display:grid; place-items:center;
+    background:rgb(0 0 0 / .74); backdrop-filter:blur(3px);
+  }
+  & .psi-layer.expanded .psi-window { width:min(89.2vw,153dvh,1440px); }
+  & .psi-window {
+    container-type:inline-size;
+    display:grid; grid-template-columns:minmax(0,1fr);
+    background:#070815; color:#f9efdc;
+    border:1px solid #b18748; outline:1px solid #8d6533; outline-offset:-4px;
+  }
+  & .psi-window>.cg-pane-head {
+    min-height:clamp(45px,4.7cqw,72px); padding:5px 1.9cqw;
+    border-bottom:1px solid #9e773c; flex-wrap:nowrap; gap:6px;
+  }
+  & .psi-window #cg-psionics-heading {
+    display:flex; align-items:center; gap:.55em;
+    font-size:clamp(18px,2.26cqw,35px)!important;
+  }
+  & .psi-window h2 img { width:1.4em; height:1.4em; object-fit:contain; }
+  & .psi-window .cg-actions { gap:clamp(6px,1.5cqw,22px); flex-wrap:nowrap; font-size:clamp(14px,1.55cqw,24px); }
+  & .psi-window .cg-button {
+    min-height:clamp(31px,3cqw,45px);
+    background:#0c0c11; border:1px solid #927043; padding:.24em .74em;
+  }
+  & .psi-window .cg-button:is(:hover,:focus-visible) { background:#30241b; color:#ffcf81; }
+  & .expanded #cg-psionics-expand { color:#f4bc6c; padding:.04em .38em; font-size:1.25em; }
+  & #cg-psionics-workspace { margin:0 4px 4px; min-width:0; }
+  & #cg-psionics-workspace iframe.sepia-psionics-frame {
+    display:block; width:100%!important; height:clamp(455px,56cqw,calc(100dvh - 144px))!important;
+    box-sizing:border-box; zoom:1!important; border:0!important; background:#070815;
+  }
+  & .expanded #cg-psionics-workspace iframe.sepia-psionics-frame {
+    height:clamp(min(460px,calc(100dvh - 80px)),56cqw,calc(100dvh - 80px))!important;
+  }
+  & #cg-psionics-summary:not(:empty) { padding:.25em var(--cg-pad); }
+  @media(max-width:850px),(max-height:540px) {
+    & .psi-layer.expanded .psi-window { width:calc(100vw - 16px); }
+    & .expanded #cg-psionics-workspace iframe.sepia-psionics-frame {
+      height:min(clamp(510px,calc(378px + 45cqw),625px),calc(100dvh - 84px))!important;
+    }
+  }
+  @media(min-width:700px) and (max-width:850px) {
+    & .expanded #cg-psionics-workspace iframe.sepia-psionics-frame { height:min(calc(228px + 36.3cqw),calc(100dvh - 84px))!important; }
+  }
+  @container (max-width:530px) {
+    & .psi-window>.cg-pane-head { padding:6px 10px; }
+    & .psi-window .cg-button { padding-inline:.4em; font-size:13px; }
+    & .psi-window #cg-psionics-heading { font-size:16px!important; gap:.3em; }
+  }
+  @container (max-width:335px) {
+    & .psi-window h2 img { display:none; }
+    & .psi-window .cg-actions { gap:4px; }
+  }
 }
-</style>
-<style>
 html:root body[data-cg-mode="glass"] #cg-book-spell-description {
   position:fixed!important;inset:0!important;margin:auto!important;box-sizing:border-box;z-index:3000;
   width:min(946px,calc(100dvw - 20px))!important;max-width:none!important;
@@ -57086,6 +57837,207 @@ html:root body[data-cg-mode="glass"] #modal-root .modal:has(#modal-title):has(.c
  }
 }
 </style>
+<style id="cg-psionics110">
+@layer cg-popup-layout {
+html:root body[data-cg-mode="glass"] #modal-root .modal:has(#modal-title):has(.cg-psi110){
+ --psi-art:url("assets/psionics-939b9ce5d93ac6fb.webp");
+ --psi-modes:url("assets/psionics-696c89bd2971e911.webp");
+ --psi-gold:#f2c77f;--psi-ink:#fff1d7;--psi-edge:1px solid #ad8956;--psi-bg:#080e12;
+ --cg-window-width:min(90.65dvw,max(860px,136dvh),1392px)!important;
+ inline-size:var(--cg-window-width)!important;max-inline-size:calc(100dvw - 18px)!important;
+ block-size:max-content!important;max-block-size:calc(100dvh - 18px)!important;
+ container-type:inline-size;display:flex!important;flex-direction:column!important;gap:0!important;
+ background:#050a0d!important;color:var(--psi-ink)!important;
+ overflow:hidden!important;border:3px double #e4bb78!important;box-shadow:0 14px 60px #000c!important;
+ padding:0!important;font:400 18px/1.2 Georgia,"Times New Roman",serif!important;
+ &>.section-head,&>.actions,& .clear-field32,& .folio48-save-mode,& [hidden]{display:none!important}
+ &>.folio48-tools{
+  display:flex!important;align-items:center!important;gap:1em!important;flex:none!important;
+  padding:0 1.8cqw!important;margin:0!important;position:relative!important;
+  height:clamp(64px,9cqw,128px)!important;background:#070d12!important;border:0!important;
+ }
+ &>.folio48-tools::before{
+  content:"";position:absolute;inset:0 5.6% 0 31%;pointer-events:none;
+  background:var(--psi-art) 75.5589% 7.9646% / 177.572% 853.333% no-repeat;
+  mask-image:linear-gradient(to right,transparent,#000 10%,#000 94%,transparent);
+ }
+ &>.folio48-tools .cg-popup-title{
+  display:flex!important;position:relative;align-items:center;gap:1.7cqw;
+  flex:1!important;margin:0!important;padding:0!important;overflow:visible!important;
+  text-align:left!important;color:var(--psi-gold)!important;
+  font:400 clamp(34px,5.05cqw,70px)/1 Georgia,serif!important;letter-spacing:0!important;text-shadow:0 2px 3px #000;
+ }
+ &>.folio48-tools .cg-popup-title::before{content:"";flex:none;width:1.48em;aspect-ratio:1;background:var(--psi-art) 7.3324% 9.1106% / 1476.923% 1003.922% no-repeat}
+ &>.folio48-tools>.modal-exit78{
+  position:relative!important;inset:auto!important;flex:none!important;margin:0!important;
+  inline-size:clamp(36px,3.6cqw,50px)!important;block-size:clamp(36px,3.6cqw,50px)!important;
+  min-height:0!important;padding:0!important;background:#06090bd9!important;color:var(--psi-gold)!important;border:var(--psi-edge)!important;
+ }
+ &>.folio48-tools>.modal-exit78 svg{width:65%!important;height:65%!important}
+ &>#sheet-panel-body13{display:block!important;min-height:0!important;min-width:0!important;overflow:auto!important;margin:0!important;padding:0 1.85cqw 1.8cqw!important}
+ & #sheet-panel-error13{margin:0!important;padding:.5em!important;text-align:center!important;color:#ffd09e!important;font-size:16px!important}
+ & .cg-psi110{
+  display:block!important;font:400 clamp(16px,1.98cqw,27.5px)/1.2 Georgia,serif!important;--psi-gap:1.35cqw;
+  color:var(--psi-ink)!important;letter-spacing:normal;
+  & :is(section,div,p,span,small,summary,details,i,h3,label,button,input,select,textarea){
+   box-sizing:border-box!important;min-width:0!important;min-inline-size:0!important;
+   margin:0!important;text-align:left!important;white-space:normal!important;overflow-wrap:anywhere;
+   text-transform:none!important;letter-spacing:normal!important;font:inherit!important;color:inherit!important;
+  }
+  & :is(button,select,input,textarea){
+   border-radius:2px!important;color:var(--psi-ink)!important;background:#090f13!important;
+   border:1px solid #d2a968!important;box-shadow:none!important;padding:.32em .55em!important;
+   min-block-size:36px!important;height:auto!important;block-size:auto!important;
+  }
+  & :is(input,select,textarea):not([type=checkbox]){inline-size:100%!important;max-inline-size:100%!important;max-width:100%!important;text-align-last:left!important}
+  & :is(input,select):not([type=checkbox]){min-block-size:max(36px,2em)!important}
+  & button{display:inline-flex!important;align-items:center!important;gap:.48em;
+   justify-content:center!important;text-align:center!important;cursor:pointer;
+   width:auto!important;color:var(--psi-ink)!important;
+  }
+  & button.primary{color:#1c1005!important;background:#ebba62!important;border:3px double #694214!important;outline:1px solid #f1ce85;box-shadow:inset 0 0 .48em #a4691f!important}
+  & button:hover:enabled{filter:brightness(1.22);border-color:#ffdc99!important}
+  & button:disabled{cursor:default;opacity:.58!important}
+  & :is(input,textarea,select,summary,button):focus-visible{outline:2px solid #ffda81!important;outline-offset:2px!important}
+  & label{display:grid!important;gap:.22em!important;align-content:start;justify-items:stretch!important;width:100%!important;inline-size:100%!important;max-inline-size:100%!important;max-width:100%!important;grid-template-columns:minmax(0,1fr)!important}
+  & h3{font-size:1.38em!important;line-height:1.12!important;border:0!important;padding:0 0 .28em .4em!important}
+  & .psi-resources{
+   display:grid;grid-template-columns:23% 21% 21% 1fr;align-items:center;
+   border-block:var(--psi-edge);padding:.46em 0;min-height:5.8cqw;
+  }
+  & .psi-resources label.check{
+   display:flex!important;align-items:center!important;justify-content:flex-start!important;gap:.54em!important;cursor:pointer;padding:0 0 0 .7em!important;
+  }
+  & .psi-resources input[type=checkbox]{
+   width:1.12em!important;height:1.12em!important;min-block-size:0!important;flex:none;appearance:none!important;
+   border:1px solid var(--psi-gold)!important;padding:0!important;cursor:pointer;
+  }
+  & .psi-resources input:checked{background:var(--psi-art) 8.0559% 21.7962% / 4517.647% 3103.030% no-repeat!important;border:0!important}
+  & .psi-pool{
+   display:flex;align-items:center;justify-content:center;border-left:var(--psi-edge);
+   padding-inline:.15em;min-block-size:1.45em;
+  }
+  & .psi-pool:first-of-type{padding-left:.5em}
+  & .psi-pool:last-of-type{border-right:var(--psi-edge)}
+  & .psi-pool>span:first-child{margin-right:.26em!important}
+  & .psi-pool input[type=number]:not([type=checkbox]){
+   appearance:textfield;flex:none;inline-size:2.12em!important;padding:0!important;text-align:center!important;text-align-last:center!important;
+   background:transparent!important;border-color:transparent!important;min-block-size:1.4em!important;font-variant-numeric:tabular-nums;
+  }
+  & .psi-pool input::-webkit-inner-spin-button{appearance:none}
+  & .psi-pool input[type=number]:is(:placeholder-shown,:hover,:focus):not([type=checkbox]){background:#121920!important;border-color:#997844!important}
+  & [data-act=psi110-recover]{justify-self:start;margin-inline-start:3.3cqw!important;padding:.25em .7em!important;font-size:.96em!important}
+  & .psi-cycle,& .psi-arrow,& .psi-symbol{display:inline-block;flex:none;width:1.1em;height:1.1em}
+  & .psi-cycle{background:var(--psi-art) 69.0160% 21.8530% / 4800.000% 3303.226% no-repeat}
+  & .psi-symbol{background:var(--psi-art) 76.0027% 85.8156% / 3840.000% 2767.568% no-repeat;filter:grayscale(1) brightness(1.75) contrast(1.6);mix-blend-mode:multiply}
+  & .psi-arrow{mix-blend-mode:screen;filter:contrast(1.5);height:.76em;width:.47em;background:var(--psi-art) 36.3158% 36.9000% / 9600.000% 4266.667% no-repeat}
+  & .psi-panes{display:grid;grid-template-columns:37.4% 1fr;gap:var(--psi-gap);margin-top:1.42cqw!important}
+  & :is(.psi-list,.psi-detail){
+   display:flex;flex-direction:column;min-height:0;border:var(--psi-edge);height:max(405px,45.3cqw);background-color:#080d11;
+   position:relative;
+   &::before,&::after{content:"";position:absolute;top:1px;left:1px;height:.72em;width:.72em;background:var(--psi-art) 6.7942% 29.4821% / 7680.000% 5120.000% no-repeat;pointer-events:none}
+   &::after{left:auto;right:1px;transform:scaleX(-1)}
+  }
+  & .psi-list{padding:2.38cqw .55cqw 0}
+  & .psi-choices{overflow:auto;min-height:0;flex:auto;scrollbar-width:thin}
+  & .psi-choices button{
+   display:grid!important;grid-template-columns:25% 1fr .8em;gap:1.65cqw!important;
+   padding:.3em .5em .3em .3em!important;inline-size:100%!important;min-height:7.05cqw!important;
+   border:0!important;border-bottom:1px solid #403b34!important;background:none!important;font-size:1.08em!important;
+  }
+  & .psi-choices button span{justify-self:start!important;width:100%!important}
+  & .psi-choices button:is(:hover,:focus-visible){background:#201e1a!important;outline-offset:-2px!important}
+  & .psi-choices button[aria-pressed=true]{background:#302819!important;box-shadow:inset 0 0 0 2px #f2c66d,inset 0 0 1em #090803,inset 0 0 1.8em #57462a!important;border-radius:4px!important}
+  & .psi-choices i[data-illustration]{display:block;width:100%;aspect-ratio:1.42;border-radius:.18em}
+  & .psi-choices i[data-illustration=thrust]{background:var(--psi-art) 8.3626% 36.2288% / 1359.292% 1280.000% no-repeat}
+  & .psi-choices i[data-illustration=whip]{background:var(--psi-art) 8.4211% 47.2574% / 1383.784% 1347.368% no-repeat}
+  & .psi-choices i[data-illustration=blank]{background:var(--psi-art) 8.4211% 57.6396% / 1383.784% 1365.333% no-repeat}
+  & .psi-choices i[data-illustration=esp]{background:var(--psi-art) 8.4211% 67.9663% / 1383.784% 1365.333% no-repeat}
+  & .psi-detail{background-color:#0a1219;padding:1.05cqw var(--psi-gap) 0;overflow:auto;outline:0!important}
+  & .psi-detail>h3{flex:none;overflow-wrap:anywhere}
+  & .psi-detail>h3::after,& .psi-footer::before{
+   content:"";display:block;height:1.12cqw;min-height:8px;
+   background:var(--psi-art) 83.9844% 34.9206% / 200.000% 6400.000% no-repeat;
+  }
+  & .psi-detail>h3::after{margin:.05em 0 0 -.4em}
+  & .psi-hero{flex:none;aspect-ratio:3.05;width:100%;background:var(--psi-modes) center 50% / 100% 304% no-repeat}
+  & .psi-hero[data-illustration=thrust]{background:var(--psi-art) 84.4327% 49.1569% / 197.429% 404.743% no-repeat}
+  & .psi-hero[data-illustration=whip]{background-position:center top}
+  & .psi-hero[data-illustration=esp]{background-position:center bottom}
+  & .psi-stats{
+   display:grid;grid-template-columns:25% 34% 27%;justify-content:space-between;
+   padding:.65em .8em .45em;
+  }
+  & .psi-stats :is(input,select){font-size:1.07em!important}
+  & .psi-stats select{appearance:auto!important;cursor:pointer;justify-self:stretch!important}
+  & .psi-form label,& .psi-stats label {justify-self:stretch!important;max-width:100%!important;inline-size:100%!important;--label-width72:100%!important}
+  & .psi-footer{
+   display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:1.85cqw 2.4cqw;
+   margin-top:auto!important;padding:0 .25em 1.9cqw;
+  }
+  & .psi-list .psi-footer{padding-inline:1.1cqw}
+  & .psi-footer::before{flex:0 0 100%}
+  & .psi-footer button{font-size:1.08em!important;padding:.26em 1.2em!important;min-height:2em!important}
+  & .psi-list .psi-footer button{width:100%!important}
+  & .psi-detail .psi-footer button{min-inline-size:min(5em,40%)!important}
+  & .psi-detail .psi-footer [data-act="psi-use"]{padding-inline:1.6em!important}
+  & .psi-footer button:disabled{opacity:.66!important}
+  & .psi-list svg{width:1.15em!important;height:1.15em!important;color:var(--psi-gold)}
+  & .psi-form{display:grid;grid-template-columns:minmax(0,1fr);gap:.5em;min-height:0;flex:auto;overflow:auto;padding:.15em .52em .5em;font-size:.84em!important;align-content:start}
+  & .psi-form .psi-stats{padding:0}
+  & .psi-form textarea{resize:vertical;min-height:3.2em!important}
+  & .psi-form summary{cursor:pointer;color:var(--psi-gold)!important}
+  & .psi-form details[open]{display:grid;gap:.5em}
+  & .psi-form details button{font-size:.85em!important;margin:.3em .4em .1em 0!important}
+  & .psi-form small,& .psi-effect{font-size:.8em!important;color:#d8c7ae!important}
+  & .psi-effect{padding:.1em 1em .4em;white-space:pre-wrap!important}
+  & .psi-empty{padding:.45em;font-size:.86em!important}
+  & .psi-empty h3{padding:.8em 0 .4em!important}
+  & .psi-empty p{color:#d8c7ae!important;line-height:1.35!important}
+  & [data-act=psi110-remove]{margin-right:auto!important;color:#fcc4aa!important}
+ }
+ @media(max-width:960px){
+  --cg-window-width:calc(100dvw - 22px)!important;
+  & .cg-psi110 .psi-resources{grid-template-columns:24% 23% 23% 30%}
+  & .cg-psi110 [data-act=psi110-recover]{margin-inline-start:1cqw!important}
+ }
+ @media(max-width:720px){
+  &>.folio48-tools::before{inset:0 2% 0 42%;background:var(--psi-art) 84.5058% 8.0574% / 371.913% 867.797% no-repeat}
+  &>.folio48-tools .cg-popup-title{font-size:clamp(26px,8cqw,34px)!important}
+  & .cg-psi110{
+   & .psi-resources{grid-template-columns:1fr 1fr;gap:7px 0;font-size:clamp(14px,4cqw,17px)!important}
+   & .psi-resources label.check{justify-content:center!important;padding:0!important;gap:5px!important}
+   & [data-act=psi110-recover]{grid-column:2;grid-row:1;margin:0!important;justify-self:stretch;padding:.3em!important}
+   & .psi-pool:first-of-type{padding:0;border-left:0}
+   & .psi-pool:last-of-type{border-right:0}
+   & .psi-pool input[type=number]:not([type=checkbox]){min-height:32px!important;border-color:#80633c!important}
+   & .psi-panes{grid-template-columns:100%;gap:10px;margin-top:10px!important}
+   & :is(.psi-list,.psi-detail){height:auto!important;padding:10px;overflow:visible}
+   & .psi-choices{max-height:clamp(94px,calc(100dvh - 608px),188px)}
+   & .psi-choices button{grid-template-columns:50px 1fr 10px;gap:10px;min-height:45px!important;padding:4px 8px!important;font-size:16px!important}
+   & .psi-choices i[data-illustration]{width:46px}
+   & .psi-empty{padding:0}
+   & .psi-empty h3{padding:0 0 4px!important}
+   & .psi-empty .psi-hero{display:none}
+   & .psi-stats{grid-template-columns:27% 35% 29%;padding:.85em 0 .45em}
+   & .psi-stats :is(input,select){font-size:16px!important;padding:5px!important}
+   & .psi-footer{padding:3px 0 0;gap:.5em}
+   & .psi-list .psi-footer{padding:7px 0 0}
+   & .psi-list .psi-footer::before{display:none}
+   & .psi-footer button{min-height:40px!important;font-size:16px!important;padding:.36em .64em!important}
+   & .psi-detail .psi-footer button{min-inline-size:0!important}
+   & .psi-detail .psi-footer [data-act="psi-use"]{padding-inline:.7em!important}
+   & .psi-form{font-size:16px!important;overflow:visible;padding:.25em}
+  }
+ }
+ @media(max-width:375px){
+  & .cg-psi110 .psi-cycle,& .cg-psi110 .psi-symbol{display:none}
+  & .cg-psi110 .psi-resources{font-size:13px!important}
+ }
+}
+}
+</style>
+
 <style id="cg-background49">
 @layer cg-popup-layout{
 html:root body[data-cg-mode="glass"] #modal-root .modal:has(#modal-title):has(.cg-bg49){

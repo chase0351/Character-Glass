@@ -324,3 +324,41 @@ final result: passed
 - Skills uses the character creator’s language picker. Checked all 223 catalogue entries, filtering, custom languages, saved notes and fluency, and creation limits. Verified all four paired outcomes for Avoid Surprise on a temporary sheet. The two rolls cover a chance encounter between unaware groups. Detect Ambush retains its own controls.
 - Added [15 interactive previews](https://chase0351.github.io/Character-Glass/spell-windows-2.html#86). Experience 86–90, spell settings 91–95 and spellbooks 96–100 use isolated examples. Checked centering and horizontal fit at 951×909, 390×844, 320×608, 780×360 and 1366×768.
 - Batch 11 brings the Bestiary to 131 illustrated entries. Desktop and phone layout tests used substitute images for the 36 most recent portraits. The release build verifies the actual master checksums, image dimensions and loading in the hosted and offline editions.
+
+## Psionics 110
+
+[Selected design](gallery/psionics/110.png) · [Desktop capture](D:/Codex/Handoffs/Character-Glass-Book-Spells-25/Psionics-110.png) · [Phone capture](D:/Codex/Handoffs/Character-Glass-Book-Spells-25/Psionics-110-phone.png)
+
+Compared the 1536 × 1024 reference with a 1536 × 1024 Chromium screenshot at one pixel per CSS pixel. Mind Thrust was selected in a disposable Vault with all four example disciplines, attack at 18/24 and defense at 12/20. The dialog measured 1392 × 884 and centered within one pixel. The mockup measures approximately 1390 × 886. No density correction was needed.
+
+- The first pass inherited the 928 px dialog width cap and filled the available height. The corner image also extended beyond its intended bounds. The window now sizes to its contents, uses the selected width and confines each ornament to its own corner. The second pass corrected the select width and restored a visible arrow. The final pass corrected the empty illustrated state and let four rows fit on a 390 × 844 screen.
+- Compared the header, resource strip, selected row, illustration and action buttons at full resolution. The gold insignia, portraits and Mind Thrust painting use the selected design's artwork. The 499 px list and 817 px detail pane align with the two panels in the reference. Cream Georgia text on dark blue with gold rules keeps the labels legible. The illustrated header, title weight and row spacing match the reference closely. The browser draws standard controls. Mastery accepts named ranks as well as numbers. Powers without dedicated illustrations share one of four themes.
+- Checked centering and horizontal fit at 1058 × 694, 390 × 844 and 320 × 608. Phones stack the panels. Short windows and long forms allow scrolling. Checked hover, keyboard focus, the disabled Use action, direct opening from a discipline row, adding, editing, removing, unknown costs, spending and recovery. No runtime exceptions were reported. The empty state supports first entry without giving the character example powers.
+- Both the hosted build and the single-file download passed the browser checks for selecting a discipline, charging the correct pool, capping recovery and keeping the inline tracker mounted.
+
+No outstanding blocking findings.
+
+final result: passed
+
+## Psionic Powers tabs and layouts 111–115
+
+- Compared the gold tab strip with Skills at 1058 × 694. The six tabs remain accessible with the roster hidden. Combat modes and the reference matrix are under Abilities. Selecting Use on a mode opens Combat.
+- Verified the inline panels at 1058 × 694, 390 × 844 and 320 × 608. A recovery value of 4.5 hours survived tab changes. Checked Home, End, left and right keyboard navigation, the Level up shortcut, Back to ledger and leaving and returning to Powers.
+- Started a disposable encounter. Checked that the matrix and the bottom of the encounter remain reachable on short screens, then switched to Abilities and returned to the active encounter.
+- The web and offline builds passed the browser checks. All six tab icons decoded in the offline file. The numbered gallery supports enlargement and loops from 115 back to 111.
+
+The full window designs are previews pending selection.
+
+## Psionic Powers 112
+
+Compared the selected layout in `gallery/psionic-powers/112.png` with the centered tracker in the offline build. The reference and capture are both 1547 × 1017 pixels, at a browser viewport of 1547 × 1017 CSS pixels and DPR 1. Captures are in `D:/Projects/.codex-tmp/glass-spell-picker25/`.
+
+- `offline112at1547.png` shows Ilyra Voss at level 5 with psychic potential 37, strength 68/106, 38 spent and attack and defense at 34/53. The rendered frame is 1380 × 845 at (84, 86), within five pixels of the reference dimensions. The character picker, dial, recovery form and bottom tabs fit without scrolling.
+- Fixed two first-pass issues in `astroFirst.png`. Both pools now display half the remaining strength and the recovery controls stay on screen. The next comparison in `match112at1547.png` revealed wrapped activity and hours labels. These now stay on one line.
+- Checked centering and width at 1058 × 694, 390 × 844 and 320 × 608. `offline112at320.png` shows stacked recovery fields and two rows of tabs. The narrow inline panel can scroll vertically, keeping the tabs available.
+- Adjusted strength, then recorded an hour of walking. The meter rose from 68 to 74, with 37 in each pool. A notification inherited a bottom offset and obscured the dial. Verified the corrected compact message in `recovery112.png`.
+- Opened the character menu and Manage, then used Escape to return. Changed tabs and closed the centered view during a test encounter. The same encounter remained available inline. Checked all six tabs, input retention and the centered dialog in both web and offline builds.
+
+The working version uses the character's actual portrait, existing Skills-style icons and new dial artwork. The artwork, lettering and decorative borders vary slightly from the mockup. No blocking differences remain.
+
+final result: passed
