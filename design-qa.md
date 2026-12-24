@@ -362,3 +362,134 @@ Compared the selected layout in `gallery/psionic-powers/112.png` with the center
 The working version uses the character's actual portrait, existing Skills-style icons and new dial artwork. The artwork, lettering and decorative borders vary slightly from the mockup. No blocking differences remain.
 
 final result: passed
+
+## Psionic Powers tabs 117, 125, 129, 132 and 139
+
+Compared the five selected gallery images with the centered tracker at 1546 × 1017 and the Journal at 1536 × 1024. Also checked the working controls at 1058 × 694 and narrow screens down to 320 × 608. The same tracker stays mounted between the inline and expanded views.
+
+- Abilities 117 uses three shared illustrations for related powers. Checked the arch layout with three known abilities, the mode disclosure, the editor and use dialog. Tightened the narrow layout after measuring two pixels of overflow. The final 320 pixel view in `smallcards5147.png` has no horizontal overflow.
+- Level up 125 shows the actual rate and the recorded and next chances. At potential 37 the level 5 and 6 checks showed 30% and 36%. A manual roll of 99 led to the review step with no new ability. Checked the first level action on a linked character at potential 55 in `levelOne5149.png`.
+- Combat 129 shows both strength pools and the selected pairing in `declared5146.png`. Tested Initiative, Matrix and Encounter tools. Blast against Mind Blank at 93 strength dealt 13 damage using the existing rules. Checked the attack and defense costs, improved the field hints and fitted all five defense columns on a phone in `matrixXS5146.png`.
+- Monsters 132 opens to the Lich when there is no saved creature. Qualification remains optional. Verified images and citations on all 23 profiles. Generated Vesper and checked the roster and detail view. The open book is shown in `book5148.png` and the stacked view in `bookXS5148.png`.
+- Journal 139 groups activity by local date. Moved the text below the ink bottle after the initial check. Verified the writing area in `quill5146.png` and `j5146-320.png`. Tested Cancel, blank input, saved text with special characters and separate drafts for two characters during the session.
+
+The illustrations, typography and borders differ slightly from the previews. The combat table retains the existing rules and ordering. The web and self-contained builds passed the release checks with 1,209 assets.
+
+final result: passed
+
+## Psionic Powers and Telekinesis 141–145
+
+- Checked the top tabs, character settings and Guide. The Guide lists each tab and distinguishes custom sheet pools from the tracker's strength. Choosing a mode opens Combat. A separate example character remains available in Settings.
+- At 1058 × 694, the initiative help is now readable and the active exchange fits with the turn controls visible. Measured zero overflow in the test matrix after a Psionic Blast against Mental Barrier at 390 × 844, 768 × 910, 1058 × 694 and 1442 × 909. Longer expanded rules and history remain accessible. See `matrix390-5159.png` and `offlineCombat5161.png` in the local review folder.
+- All 37 ability illustrations decoded. Learned Telekinesis and opened its use dialog in both builds. Verified that a saved exchange opens from Encounter tools in the offline file.
+- Checked previews 141 through 145 at 1058 × 694. Each dialog was centered with zero content overflow. Turn changes updated the point cost. The preview gallery is separate from the working sheet.
+
+final result: passed
+
+## Telekinesis 144
+
+The compact dialog uses the current tracker strength to set the duration range. Its two class entries share the same cost, weight limit calculation and journal logic. I checked the centered layout at widths of 320, 390, 700, 850 and 1058 pixels. The rules and note sections expand in place. The desktop capture is `strip1058-5174.png` and the narrow capture is `strip320-5174.png` in the D: review folder.
+
+Checked the slider, number field, step buttons, presets, overspending, fractional turns and all three dismissal paths. A six-turn use spent 18 strength and saved one journal entry with the note. Reopening adjusted the maximum duration. Other powers retained the existing editor.
+
+final result: passed
+
+## Psionic tabs and combat modes
+
+The Astral set (146–152) appears on the seven tabs. The separate symbol picker covers 146–166 and allows mixing individual symbols. Guide and the settings gear are gone. Character management, import and export are available under Strength → Characters & backups.
+
+The web and offline release checks passed, including keyboard navigation and draft retention. The matrix stays visible and Use opens Combat. With all ten modes displayed in a disposable offline test, each card had a distinct 392 × 392 illustration. No cards overflowed at widths of 320, 768 or 1058 pixels. Desktop and phone captures include `offlineModes5184.png` and `small5184.png` in the local review folder.
+
+At 1058 × 694 the staged Psychic Potential table measured 474 pixels across, half the content width. It opened and closed on click. At 390 × 844 the expanded table used 318 pixels and fit both columns. See `rates5182.png` and `narrowrates5182.png`.
+
+final result: passed
+
+## Powers scrolling and spell access
+
+At 1058 × 694, an upward wheel motion inside the original embedded tracker left the outer Powers panel at its maximum scroll position. Reopening Powers also kept the tracker in front. With the fix, both return to the spell books. Selecting Combat explicitly brings the duel into view while keeping the spell shortcuts available.
+
+In a disposable offline Magic-User sheet, Charm Person and Shield appeared in Spells Known. Shield also appeared in Spells Memorized with one ready slot. At the bottom of Powers the spell shortcuts and Magic Abilities stayed visible above the 392-pixel psionic panel. Both shortcuts, reselecting Powers and switching tabs worked. The recovery draft survived. On a phone, jumping to the memorized book left Cast and Rest visible.
+
+Checked the live combat matrix after an exchange at 390 × 844, 768 × 910, 1058 × 694 and 1442 × 909. The matrix and segment controls fit without horizontal or vertical overflow in the tracker at all four sizes. Captures include `topSpells5194.png`, `powersWithSpells5194.png` and `duelSm5193.png` in the local review folder. The full web and offline checks passed on rerun.
+
+final result: passed
+
+## Combined psionic combat and Level up choices 167–171
+
+The embedded panel has six tabs. Combat groups the exchange, attack and defense modes and the matrix lookup. Mode counts show known modes and open slots. The Strength tab ends after recovery. The Powers tab uses +Power.
+
+At 1058 × 694 a disposable character used Telekinesis training to earn another attack slot. The badge showed “1 known · 1 open”. A Psionic Blast against Mental Barrier left the full live exchange and segment rail visible with the spell shortcuts above. The lookup changed immediately between Matrix A, Special and B. The selected Matrix A survived Next round and End encounter. Keyboard focus and pointer hover opened explanations for failed saves. Matrix A fit at widths of 320, 390, and 768 pixels. Captures in the local review folder include `duel5201.png`, `hover5198.png` and `finalTip5201.png`.
+
+The separate Level-Up.html gallery shows five centered designs, numbered 167–171, for a staged level 5 check at 30%. Checked navigation and sizing at desktop and phone widths. The app still uses the existing Level up design pending selection.
+
+The hosted and single-file builds passed the browser checks on rerun. Some earlier headless runs returned the hosted DOM before the probe supplied a result.
+
+final result: passed
+
+## Level up 167 · Orbit
+
+The selected layout opens in the sheet viewport when a psionic level check begins. The existing level picker and subsequent awards stay in the tracker. Closing the dialog keeps the pending check. Resuming during the session restores an entered roll. Discard uses the existing confirmation. The gain table expands in place with compact odds and the current bracket highlighted.
+
+Hosted and offline browser checks passed, including validation of d100 input, closing, resuming and resolving a threshold roll. At 1058 × 694 the dialog centered at (529, 347) and measured 458 × 657 pixels. With rates expanded it measured 458 × 636 pixels. Both fit without scrolling. Checked narrow screens at 320 and 390 pixels. In disposable ledgers a 30 succeeded at 30%, a 31 missed, a blank field rolled in the app and a capped chance required no die. An external ledger update closed an outdated dialog. See `orbitFinal5204.png`, `orbitTable5204.png` and `phoneFinal5204.png` in the local review folder.
+
+final result: passed
+
+## Psionic Powers and combat · Level up previews 172–176
+
+The spell preview keeps its illustration, statistics and source. The 473 × 294 desktop card uses a quarter of the previous area and leaves the original spell index in the full reader. The preview uses the available width on phones. The Powers tab keeps both spell shortcuts. Strength and recovery now lead the five-tab tracker. Wheel, touch and keyboard scrolling remain available without visible tracks.
+
+The embedded tracker follows the vault and character IDs and reflects sheet renames. A new sheet asks for Psychic Potential. Existing standalone records and the separate manual pools in the + Psionic Power editor retain their data. Combat puts the linked character and opponent above the mode cards and situation choices. The opponent links to Monsters. An incompatible matrix is labeled as a preview and leaves the current exchange intact. Encounter records and reminders are in Journal.
+
+At 1058 × 694 a live Matrix B exchange with one attack and one defense mode fit in the tracker without scrolling. Checked the three situations, opponent setup and editing, a saved encounter, character setup and renaming, and Matrix A at 390 × 844. The local review folder contains `shield5210.png`, `live5210.png` and `phoneA5210.png`. The five centered Resume level up prototypes are separate from the Orbit 167 roll dialog. Both distributions passed the browser checks.
+
+final result: passed
+
+## Resume level up 174 · The threshold
+
+The centered dialog opens for a pending ability check. It shows up to five levels ending with the pending level, the character’s Psychic Potential, the calculation and the chance capped at 100%. Resume returns to Orbit 167 and restores a roll entered during the same session. Discard still requires confirmation.
+
+Both local distributions passed the browser checks. In the offline file, the dialog centered at (529, 347) in a 1058 × 694 viewport and fit with the gain table open. It also fit at 390 × 844 and 320 × 640. A roll of 30 survived closing the dialog and switching to Journal and back, then succeeded against 30%. Checked the 100% case at level 11, the current gain bracket, and both canceling and confirming Discard in a separate test. See `resume5215.png`, `phoneTable5215.png` and `capTable5214.png` in the local review folder.
+
+final result: passed
+
+## Creator psionics, saved drafts and Psychic Potential layouts 177–181
+
+Human race selection explains eligibility before class selection. The Glass race buttons and portrait arrows share a hidden value. The new check follows Attribute scores and precedes Appearance. It reads the unmodified scores, offers a voluntary percentile test, and records Psychic Potential separately. The finished sheet supplies the initial value for its linked tracker. See Eldritch Wizardry, pp. 1–4.
+
+Checked scores of 14 and 15, an ineligible dwarf, declining the test, rolling in the app, rejecting 101, retaining a failed 90 after reopening, a successful 91 and a second roll of 00. At 1058 × 694, a Magic-User completed the full offline flow with 100 potential and 200 strength. The tracker showed one matching record without granting powers or modes. Checked the new dialog at 390 × 844. The local review folder contains `test5227.png`, `ok5227.png`, `link5227.png` and `mob5224.png`.
+
+The draft manager toggles selection, confirms the count and moves selected drafts into the existing recovery archive. Tested canceling, then archiving two of three test drafts including the active one. Both original sheets and the unselected draft remained. The unselected draft resumed. See `trash5225.png` and `sure5225.png`.
+
+Both local distributions passed the browser checks. The five Set Psychic Potential designs are separate choices in the handoff gallery. Verified all five images, numbered links and navigation wraparound. The custom Ninja class is pending its original rules.
+
+final result: passed for implemented changes
+
+## Set Psychic Potential 178 and Ninja creation
+
+Layout 178 uses the main window for centering. The arch and orbit are decorative. The character, input, options and buttons are live controls. The tracker still checks that the same character is selected at save time.
+
+Checked at 1058 × 694 and 390 × 844. Blank input needs Force Qualification. The editor rejected zero, a fraction and 101. Escape and Cancel left the sheet unlinked. A manual 37 with the Helm gave 114 total strength. An offline blank forced roll created one matching ledger record.
+
+The Human class list now includes Ninja. Checked the Black Lotus example with Jest, Safe Fall, Faction Knowledge and Slide Along Rope, then repeated the training step and checked that only one free Tonfa was in Inventory. Completed a level 1 NPC with the Jurai language, manual age, starting gold and clan details on Skills → Feats. Checked that Shijima sets Yama on mobile and that changing to Magic-User clears the clan. In a separate level 2 test, Telekinesis appeared on Powers with 3 effective PSPs for each use. These feats do not grant attack or defense modes.
+
+The existing catalogue calls Jurai “Juranese”. The creator uses the Human age bands because the class chart gives no starting-age dice. Clan duties and situational feat effects are resolved by the referee. The local verification folder includes final178-5237.png, ntrain5236.png, nfinal5236.png and nphone5237.png.
+
+## Awaken, Record and combat modes
+
+The header toggles both the tracker and its summary. Awaken reopens it and checks only the linked sheet. Unfinished qualification rolls survive a ledger reload. Manual Set Psychic Potential and the normal Level up tab remain available. The two paths share the existing advancement rules. The review describes class costs for the referee to apply.
+
+Checked a 90 on qualification, a 93 followed by 90 potential, and a 7 against a 6% level check. Resuming led to the saved outcome. Checked both outcomes of the bonus roll, Psionic Blast, Record and a completed level. The illustrated guide walks through learning Invisibility. Clicking the mode portrait opened a choice of attacks. Choosing Mind Thrust updated the matrix preview without spending points. Checked Matrix A and Special with the matching violet and gold styles.
+
+The separate Learn ability and Use Invisibility galleries contain interactive layout choices 182–191. Checked all ten at 1058 × 694 and 390 × 844. Their controls simulate a choice without changing a character.
+
+Both local web and offline browser checks passed.
+
+Verification passed.
+
+## Learn ability 186 and Use Invisibility 190
+
+The illustrated deck serves Powers, Awaken and Level up. A guided draw uses the staged level, class and eligible powers. Pausing keeps the previous rolls. Entering a known potential from Awaken continues to the level check. Finishing a paused check after the sheet advances offers the new sheet level.
+
+Checked both dialogs at 1058 × 694 and 390 × 844. The check for a Fighting-Man went from qualification 93 to potential 90, then a successful gain, Invisibility and Psionic Blast. Canceling a two-turn use left 194 points. Confirming cost 4 points and recorded the note once. Also checked a missed first level, changing to level 2, resuming from Level up, and returning to Awaken for the bonus roll.
+
+Both packaged browser checks passed, including the new deck, duration, cancellation and spending checks.
