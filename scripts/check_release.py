@@ -9,6 +9,8 @@ import subprocess
 import sys
 from tempfile import TemporaryDirectory
 import threading
+import time
+from urllib.request import build_opener, ProxyHandler
 
 site = Path(sys.argv[1]).resolve()
 chrome = shutil.which('google-chrome') or shutil.which('chromium')
@@ -73,12 +75,8 @@ if not chrome:
 # before the load event, including those normally shown only on selection.
 probe = """<script>
 window.addEventListener('load',async()=>{
- const finish=text=>{
-   const out=document.createElement('output');
-   out.id='glass-result';
-   out.textContent=text;
-   document.documentElement.replaceChildren(out);
- };
+ const finish=text=>{document.title=text};
+ document.title='Testing portraits and Bestiary';
  try{
   if(!document.querySelector('#cg-tab-powers'))throw Error('Sheet did not open');
   const images=document.querySelectorAll('[data-check-image]');
@@ -128,6 +126,7 @@ window.addEventListener('load',async()=>{
     try{scrolls.normalize(bad)}catch{rejected=true}
     if(!rejected)throw Error('Invalid scroll accepted');
   }
+  document.title='Testing scrolls and spellbooks';
   // Exercise the same catalogue and reader as the live sheet without adding an inventory item.
   const inv=window.InventoryMerged;
   const trialScroll=scrolls.draft({catalogId:'cg-spell-scroll'},null,false,()=>2);
@@ -192,6 +191,7 @@ window.addEventListener('load',async()=>{
      document.getElementById('cg-book-spell-results')||JSON.stringify(app.current().magic?.known)!==before)
     throw Error('Scroll did not receive the selected spell');
   inv.closeModal();
+  document.title='Testing spell study';
   // This disposable browser profile has its own empty vault.
   const mage=app.ensureCharacter();
   Object.assign(mage,{name:'Glass Mage',class:'mage',race:'human',level:4});
@@ -316,6 +316,7 @@ window.addEventListener('load',async()=>{
      throw Error('Attribute effects out of order for '+key);
   }
   abilities.close();
+  document.title='Testing Powers';
   // The Powers panel is populated when its tab is selected.
   document.getElementById('cg-tab-powers').click();
   await Promise.resolve();
@@ -346,6 +347,7 @@ window.addEventListener('load',async()=>{
       throw Error('Awaken lost the original tracker');
     wizard.querySelector('header button').click();
   }
+  document.title='Testing Awaken';
   // The setup dialog belongs to the sheet viewport, including in the phone layout.
   {
    const launch=ledgerDoc.querySelector('#abilities [data-action="setup-sheet"]');
@@ -402,6 +404,7 @@ window.addEventListener('load',async()=>{
   const linked=fixture.characters[0];
   linked.example=false;
   linked.sepiaLink={vaultId:src.vaultId,characterId:src.id,intelligence:src.intelligence,wisdom:src.wisdom,charisma:src.charisma};
+  document.title='Testing Invisibility';
   // A separate fighter exercises Invisibility without changing the Magic-User fixture.
   {
     const fighter=model.createCharacter({name:src.name,classId:'fighter',level:src.level,potential:90,sepiaLink:linked.sepiaLink});
@@ -509,6 +512,7 @@ window.addEventListener('load',async()=>{
   if(powersPane.scrollTop!==0||!recoveryHours.isConnected||recoveryHours.value!=='2.5')
     throw Error('Returning to Powers lost spells or the recovery draft');
   tracker.scrollIntoView({block:'center'});
+  document.title='Testing psionic combat';
   // Exercise the illustrated tabs using the linked ledger in both distributions.
   const inLedger=selector=>ledgerDoc.querySelector(selector);
   if(!inLedger('#abilities .ability-arch [data-action="use-power"]') || !inLedger('#combat #combat-modes .mode-columns')||inLedger('#abilities .mode-columns') ||
@@ -616,6 +620,7 @@ window.addEventListener('load',async()=>{
   inLedger('#journal-note').requestSubmit();
   if(!inLedger('.journal-days li').textContent.includes(sampleNote)||inLedger('#journal-note textarea').value)
     throw Error('Journal note did not save');
+  document.title='Testing learned powers and level checks';
   // The duration strip uses the live pool and writes one journal entry on confirmation.
   powerTabs[0].click();
   inLedger('[data-action="learn"]').click();
@@ -721,6 +726,7 @@ window.addEventListener('load',async()=>{
   psiControl('[data-act="psi-recovered"]').click();
   if(app.current().psi.attack!==10||!psiControl('.psi-detail'))throw Error('Psionic recovery did not cap and return');
   if(document.querySelector('#cg-psionics-workspace iframe')!==tracker)throw Error('Psionics lost the tracker');
+  document.title='Testing Character Creator';
   // Exercise the actual Creator actions in this disposable profile.
   {
    const find=s=>document.querySelector('#modal-root '+s);
@@ -796,11 +802,59 @@ window.addEventListener('load',async()=>{
    if(ninja.creator97.step!=='appearance'||ninja.inventory.filter(i=>i.ninjaGrant&&i.name==='Tonfa').length!==1||
       !window.NinjaTraining.summary(ninja.ninja).includes('Slide Along Rope'))throw Error('Missing Ninja training or duplicate weapon');
   }
+  document.title='Testing gold symbols';
   await Promise.all(symbolImages.map(img=>img.decode()));
   finish('GLASS_CHECK_OK');
  }catch(e){finish('GLASS_CHECK_FAILED '+(e.stack||e.message))}
 });
 </script>""".replace('EXPECTED_COUNT', str(len(portraits)))
+
+def check_browser(mode, url, profile, width, height):
+    # Wait for the actual dialogs, lazy iframe and image decodes. A virtual-time
+    # DOM snapshot can finish before Chrome delivers the closing animation frame.
+    # Only read the tab title from this fresh browser's loopback target list.
+    local = build_opener(ProxyHandler({}))
+    active_port = profile / 'DevToolsActivePort'
+    last = 'starting Chrome'
+    with subprocess.Popen([chrome, '--headless', '--disable-dev-shm-usage',
+                           '--no-first-run', '--disable-background-networking',
+                           '--remote-debugging-address=127.0.0.1', '--remote-debugging-port=0',
+                           f'--user-data-dir={profile}', f'--window-size={width},{height}', url],
+                          stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL) as browser:
+        try:
+            deadline = time.monotonic() + 120
+            while time.monotonic() < deadline:
+                if browser.poll() is not None:
+                    raise RuntimeError(f'Chrome exited ({browser.returncode}) while {last}')
+                time.sleep(0.2)
+                try:
+                    port = active_port.read_text().splitlines()
+                    if not port or not port[0].isdecimal():
+                        continue
+                    with local.open(f'http://127.0.0.1:{port[0]}/json/list', timeout=3) as response:
+                        tabs = json.load(response)
+                except OSError:
+                    continue
+                for tab in tabs:
+                    if tab.get('type') != 'page' or tab.get('url','').split('#')[0] != url:
+                        continue
+                    title = tab.get('title','')
+                    if title == 'GLASS_CHECK_OK':
+                        return
+                    if title.startswith('GLASS_CHECK_FAILED'):
+                        raise RuntimeError(f'{mode} {last}: {title}')
+                    if title.startswith('Testing ') and last != title:
+                        last = title
+                        print(mode, title, flush=True)
+            raise TimeoutError(f'{mode} timed out while {last}')
+        finally:
+            browser.terminate()
+            try:
+                browser.wait(timeout=5)
+            except subprocess.TimeoutExpired:
+                browser.kill()
+
+
 handler = partial(SimpleHTTPRequestHandler, directory=str(site))
 with ThreadingHTTPServer(('127.0.0.1', 0), handler) as server:
     threading.Thread(target=server.serve_forever, daemon=True).start()
@@ -817,13 +871,7 @@ with ThreadingHTTPServer(('127.0.0.1', 0), handler) as server:
                 top, end = html.rsplit('</body>', 1)
                 top = top.replace('const sourceReader83=', 'const sourceReader83=window.glassTestReader=', 1)
                 page.write_text(top + ''.join(images) + probe + '</body>' + end, encoding='utf-8')
-                result = subprocess.run([chrome, '--headless', '--disable-dev-shm-usage',
-                    '--no-first-run', '--disable-background-networking', '--user-data-dir='+temp+'/profile',
-                    f'--window-size={width},{height}', '--virtual-time-budget=20000', '--dump-dom', url],
-                    capture_output=True, timeout=120)
-                if result.returncode or b'<output id="glass-result">GLASS_CHECK_OK</output>' not in result.stdout:
-                    print(result.stderr[-900:], result.stdout[:400])
-                    raise RuntimeError(mode + ' browser check failed')
+                check_browser(mode, url, Path(temp) / 'profile', width, height)
                 print(mode, 'sheet opened, all portraits loaded, 239 entries and 274 stat rows verified, volume counts, scroll limits, catalogue selection, +Spell preview, scroll draft, spellbook study and memorization recovery passed')
             finally:
                 page.unlink(missing_ok=True)
