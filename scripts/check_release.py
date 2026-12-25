@@ -195,7 +195,7 @@ window.addEventListener('load',async()=>{
   // This disposable browser profile has its own empty vault.
   const mage=app.ensureCharacter();
   Object.assign(mage,{name:'Glass Mage',class:'mage',race:'human',level:4});
-  mage.abilities.int=14;
+  Object.assign(mage.abilities,{int:14,wis:13,cha:14});
   mage.mechanics.slotOverride='';
   mage.magic.known=[];
   mage.magic.study=[];
@@ -345,6 +345,13 @@ window.addEventListener('load',async()=>{
     const wizard=document.querySelector('#cg-awaken[open]');
     if(!wizard||!tracker.offsetHeight||tracker.contentDocument!==ledgerDoc)
       throw Error('Awaken lost the original tracker');
+    const ignore=wizard.querySelector('[data-path=ignore]');
+    if(ignore?.textContent!=='Ignore Requirements')throw Error('Missing override on ineligible sheet');
+    ignore.click();
+    if(!wizard.querySelector('[data-check=override] input[name=roll]'))throw Error('Override did not reach Psychic Potential');
+    wizard.querySelector('[data-path=back]').click();
+    if(!wizard.querySelector('[data-path=ignore]')||ledgerDoc.querySelector('.strength-dial'))
+      throw Error('Backing out of the override changed eligibility');
     wizard.querySelector('header button').click();
   }
   document.title='Testing Awaken';
@@ -466,6 +473,13 @@ window.addEventListener('load',async()=>{
      powerTabs[0].textContent.trim()!=='Powers'||
      new Set(powerTabs.map(t=>t.querySelector('svg').innerHTML)).size!==panels.length)
     throw Error('Unexpected psionic header or tab symbols');
+  const iconScale=W.matchMedia('(max-width:800px)').matches?2.2:3.1;
+  for(const tab of powerTabs){
+    const side=parseFloat(W.getComputedStyle(tab).fontSize)*iconScale;
+    const icon=tab.querySelector('svg');
+    if(Math.abs(icon.clientWidth-side)>1||Math.abs(icon.clientHeight-side)>1||tab.scrollWidth>tab.clientWidth+1)
+      throw Error('Incorrect psionic tab icon size or clipped label on '+tab.id);
+  }
   checkSymbols(ledgerDoc,'.power-tabs [role="tab"] svg image',panels.length);
   if(ledgerDoc.querySelector('#tracker-options,#tracker-edit,#power-tab-combat-modes') ||
      ledgerDoc.querySelector('#abilities [data-action="learn"]')?.textContent.trim()!=='+Power')
@@ -541,6 +555,10 @@ window.addEventListener('load',async()=>{
   if(!inLedger('#combat-modes .matrix-reference #combat-lookup')?.getClientRects().length||
      inLedger('#combat-modes details.matrix-reference')||!inLedger('.mode-group .pill').textContent.includes('known'))
     throw Error('Unexpected Modes controls or hidden combat matrix');
+  const checkModeNames=grid=>{
+    const modes=[...grid.querySelectorAll('th[title]')];
+    if(modes.length!==10||modes.some(th=>th.textContent.trim()!==th.title))throw Error('Expected full mode names in Matrix B');
+  };
   modeImages[0].click();
   const modePreview=inLedger('.mode-picker:not([hidden]) [data-pick-mode="B"]');
   if(!modePreview)throw Error('Mode card did not open its chooser');
@@ -558,6 +576,13 @@ window.addEventListener('load',async()=>{
     const table=inLedger('[data-lookup-matrix] [data-combat-matrix]');
     if(!radio.checked||table?.dataset.combatMatrix!==value||!table.querySelector('table')?.getClientRects().length)
       throw Error('Incorrect matrix for '+value);
+    if(value==='B'){
+      checkModeNames(table);
+      const hit=table.querySelector('.combat-matrix-cell');
+      if(!hit||table.querySelectorAll('.combat-matrix-axis').length!==2||
+         [...hit.closest('tbody').rows].some(row=>!row.cells[hit.cellIndex].classList.contains('duel-column')))
+        throw Error('Expected Matrix B to highlight both axes');
+    }
     if(value==='A'){
       const effects=[...table.querySelectorAll('.matrix-effect button')];
       if(effects.length!==10)throw Error('Missing Matrix A effect');
@@ -600,6 +625,7 @@ window.addEventListener('load',async()=>{
     if(grids.length!==1||grids[0].dataset.combatMatrix!==value||!grids[0].getClientRects().length ||
        !!grids[0].closest('[data-encounter-matrix]')!==(value!=='A'))
       throw Error('Incorrect live or preview matrix for '+value);
+    if(value==='B')checkModeNames(grids[0]);
     if(value==='B')checkSymbols(grids[0],'th svg image',10);
   }
   inLedger('.duel-pool a[href="#monsters"]').click();
@@ -792,15 +818,51 @@ window.addEventListener('load',async()=>{
       app.current().culture!=='Jurai / Juranese')throw Error('Incorrect Ninja identity');
    move('forward');
    move('roll-abilities98');
-   move('forward');
+    const intelligence=find('[data-creator-ability97="int"]');
+    intelligence.value=15;
+    intelligence.dispatchEvent(new Event('change',{bubbles:true}));
+    move('forward');
+    if(app.current().creator97.step!=='ninja-training')throw Error('Expected separate Ninja training');
    for (const [key,value] of [['weapon','Tonfa'],['0-feat',6],['1-feat',7],['2-feat',1],
      ['2-detail','Ash-Pike Giantslayers'],['3-table',2],['3-feat',5]]) enter(key,value,true);
    move('forward');
+    const record=(value,id)=>{
+      const field=find('#cg-psi-roll');
+      if(!field)throw Error('Missing Ninja psionics roll for '+id);
+      field.value=value;
+      move(id);
+    };
+    record(91,'psi-test');
+    record(37,'psi-potential');
+    move('back');
+    move('forward');
+    if(find('#cg-psi-roll')||app.current().creator97.awakening?.potential!==37)throw Error('Ninja lost Psychic Potential');
+    move('forward');
    move('back');
    move('forward');
    const ninja=app.current();
    if(ninja.creator97.step!=='appearance'||ninja.inventory.filter(i=>i.ninjaGrant&&i.name==='Tonfa').length!==1||
       !window.NinjaTraining.summary(ninja.ninja).includes('Slide Along Rope'))throw Error('Missing Ninja training or duplicate weapon');
+    move('forward');
+    move('age-roll108');
+    const age=app.current().creator97.age108?.current?.years;
+    if(!(age>=14&&age<=20))throw Error('Expected a random Young Adult starting age for Ninja');
+
+    app.action('new');
+    move('new');move('forward');
+    enter('class','ninja');enter('ninja-clan','iga');
+    move('forward');move('forward');move('roll-abilities98');
+    move('forward');
+    for(const [key,value] of [['weapon','Tonfa'],['0-feat',4],['1-feat',2],['2-feat',2],['3-table',6],['3-feat',14]])
+      enter(key,value,true);
+    move('forward');
+    if(document.activeElement!==find('[data-creator-field97="ninja-aim"]')||
+       find('#ninja-training-error').hidden||!find('.creator-save97').hidden)
+      throw Error('Expected Iga undertaking guidance at the field');
+    enter('ninja-aim','Return the stolen seal to the elder.');
+    move('forward');
+    if(app.current().creator97.step!=='psionics'||!app.current().ninja.undertaking)
+      throw Error('Expected Iga training to lead to psionics');
   }
   document.title='Testing gold symbols';
   await Promise.all(symbolImages.map(img=>img.decode()));

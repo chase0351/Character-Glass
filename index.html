@@ -5777,7 +5777,7 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
     padding-top:1vw; background:var(--paper);
   }
   & .power-tabs a { min-height:clamp(40px,4.3vw,72px); font-size:clamp(14px,1.58vw,27px); }
-  & .power-tabs a>span[aria-hidden=true] { width:1.55em; height:1.55em; }
+  & .power-tabs a>span[aria-hidden=true] { width:3.1em; height:3.1em; }
   & #strength { display:block; }
   @media(min-width:661px) {
     & #strength .strength-dial {
@@ -5949,9 +5949,8 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
     & .combat-matrix-grid :is(th,td) { padding:6px 4px; line-height:1.25; }
     & .combat-matrix-grid :is(th:first-child,td.matrix-effect) { text-align:left; padding-left:7px; }
     & .combat-matrix-grid td.matrix-effect { padding-block:0; }
-    @media(max-width:800px) {
-      & .combat-matrix-grid tbody th:first-child:has(svg) { text-align:center; padding-inline:0; }
-    }
+    & .combat-matrix[data-combat-matrix=B] th[title] { padding-inline:2px; }
+    & .combat-matrix[data-combat-matrix=B] tbody th[title] { padding-left:1cqi; }
     & .matrix-effect button { padding-block:6px; }
     & .combat-matrix-caption { position:static; clip-path:none; width:auto; height:auto; }
     & .combat-matrix-grid th { white-space:normal; }
@@ -6033,21 +6032,41 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
   }
   & .combat-matrix-cell mark { color:white; background:none; text-shadow:0 0 6px #be87ff; padding:0; }
   & .combat-matrix[data-combat-matrix=B]:has(svg) {
-    & th:first-child { width:20%; }
+    /* Fit full mode names to the matrix, whether beside or below its controls. */
+    & .combat-matrix-table { container-type:inline-size; }
+    & .combat-matrix-grid { table-layout:fixed; min-width:0; }
+    & th:first-child { width:25%; }
+    & th { font-size:clamp(12px,2.32cqi,21px); color:var(--accent); background-color:var(--glass); }
     & thead th.duel-key {
-      font-size:.96em; background:linear-gradient(to top right,transparent 49.5%,var(--line) 50%,transparent 50.5%),var(--glass);
+      font-size:clamp(11px,2.22cqi,20px);
+      background:linear-gradient(to top right,transparent 49.5%,var(--line) 50%,transparent 50.5%),var(--glass);
     }
     & .duel-key span { display:block; padding:.15em; white-space:nowrap; }
     & .duel-key span:first-child { text-align:right; margin-bottom:.85em; }
     & .duel-key span:last-child { text-align:left; }
-    & thead th { background-image:radial-gradient(ellipse at center,#7338ae24,transparent); }
-    & th { font-size:1.08em; color:var(--accent); background-color:var(--glass); }
-    & th.combat-matrix-axis { background-color:#7146bb44; }
-    & svg { filter:drop-shadow(0 1px 1px #120b05b3); }
-    & thead svg { display:block; margin:0 auto .2em; width:4.1vw; height:4.1vw; }
-    & tbody th { text-align:left; white-space:nowrap; }
-    & tbody svg { width:2.4vw; height:2.4vw; margin-inline:.9vw .7vw; vertical-align:middle; }
+    & .duel-mode {
+      display:flex; align-items:center; gap:.42em; text-align:left; line-height:1.1;
+      white-space:normal; text-wrap:balance; overflow-wrap:anywhere;
+    }
+    & svg { flex:none; filter:drop-shadow(0 1px 1px #120b05b3); }
+    & thead .duel-mode { flex-direction:column; text-align:center; gap:.15em; }
+    & thead svg { width:1.85em; height:1.85em; }
+    & tbody svg { width:1.28em; height:1.28em; }
     & td { height:3.3vw; padding:.12em 0; font-size:1.35em; }
+    & thead th { background-image:radial-gradient(ellipse at center,#7338ae24,transparent); }
+    & th.combat-matrix-axis { background-color:#633e95; color:#fff2ce; font-weight:bold; }
+    & td.duel-column:not(.combat-matrix-cell),
+    & tr:has(th.combat-matrix-axis)>td:not(.combat-matrix-cell) { background:#482c71; color:#fff7ff; }
+    & .combat-matrix-cell {
+      background:radial-gradient(ellipse at center,#a944d7,#6321a7);
+      box-shadow:inset 0 0 0 2px #ffe3a2,inset 0 0 13px #ffb2ff;
+    }
+    @container (max-width:480px) {
+      & th, & thead th.duel-key { font-size:clamp(10px,3.14cqi,13px); letter-spacing:-.02em; }
+      & .duel-mode { flex-direction:column; text-align:center; gap:2px; }
+      & .duel-key span:first-child { margin-bottom:.3em; }
+      & svg { width:16px; height:16px; }
+    }
   }
   & .combat-rail { grid-template-columns:auto minmax(0,1fr) auto; gap:1vw; padding:.6vw 1.2vw; }
   & .combat-round-label { font-size:1.15em; }
@@ -6135,8 +6154,6 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
     & .combat-matrix-grid { min-width:410px; table-layout:auto; }
     & .combat-matrix[data-combat-matrix=special] table { min-width:465px; }
     & .combat-matrix[data-combat-matrix=B]:has(svg) {
-      & thead svg { width:34px; height:34px; }
-      & tbody svg { width:19px; height:19px; }
       & td { height:32px; }
     }
     & .combat-save-picker { box-shadow:none; padding:5px; }
@@ -6148,13 +6165,6 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
     & .combat-initiative-form { grid-template-columns:repeat(2,minmax(0,1fr)); }
     & .combat-initiative-form button { grid-column:1/-1; }
     & .combat-matrix[data-combat-matrix=B]:has(svg) {
-      & table { min-width:0; table-layout:fixed; }
-      & th { padding:.38em .05em; font-size:clamp(11px,3.42vw,14px); letter-spacing:-.02em; }
-      & th:first-child { width:22%; }
-      & thead th.duel-key { font-size:clamp(10px,3.15vw,13px); }
-      & thead svg { width:25px; height:25px; }
-      & tbody svg { display:block; margin:0 auto .15em; }
-      & tbody th { text-align:center; }
       & td { font-size:16px; }
     }
   }
@@ -6395,7 +6405,7 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
   & #combat .combat-sr-only { overflow:hidden; white-space:nowrap; contain:strict; }
   @media(max-width:800px) {
     & .power-tabs a { flex-direction:row; }
-    & .power-tabs a>span[aria-hidden=true] { width:1.1em; height:1.1em; }
+    & .power-tabs a>span[aria-hidden=true] { width:2.2em; height:2.2em; }
     & #combat {
       --duel-space:4px; --duel-type:13px; --duel-height:25px;
       & .duel-pool { padding:3px; gap:2px; }
@@ -6412,12 +6422,7 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
       & .combat-matrix .combat-matrix-grid { min-width:0; table-layout:fixed; }
       & .combat-matrix-grid :is(th,td) { padding:2px 0; font-size:12px; overflow-wrap:anywhere; }
       & .combat-matrix[data-combat-matrix=B]:has(svg) {
-        & thead svg, & tbody svg { display:block; width:16px; height:16px; margin:0 auto 1px; }
-        & th { font-size:clamp(10px,3.2vw,14px); }
         & td { font-size:15px; height:22px; }
-        & .combat-matrix-grid tbody th:first-child { text-align:center; padding-inline:0; }
-        & thead th:first-child { width:21%; }
-        & .duel-key span:first-child { margin-bottom:0; }
       }
       & .combat-rail { padding:3px 6px; gap:3px; }
       & #encounter-start { padding:.6em; }
@@ -6429,8 +6434,11 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
     margin:0 .7vw; padding-block:clamp(5px,.8vw,12px); border-bottom:1px solid var(--line);
   }
   & .power-tabs a {
-    flex:1 1 0; min-width:0; min-height:clamp(36px,4vw,58px); padding-inline:var(--slope);
+    flex:1 1 0; min-width:0; min-height:clamp(36px,4vw,58px); padding-inline:var(--slope); padding-block:.15em;
     font-size:clamp(14px,1.55vw,25px);
+  }
+  @media(max-width:360px) {
+    & .power-tabs a { flex-direction:column; gap:2px; }
   }
   @media(max-width:800px) {
     & .power-tabs a { min-height:30px; flex-basis:calc(31% + 2 * var(--lap)); font-size:14px; }
@@ -9889,22 +9897,22 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
   }
 
   const duelSigns = {
-    A: ["Blast","assets/gold-e31352d5dda08531.png"],
-    B: ["Thrust","assets/gold-32119c421f04008b.png"],
-    C: ["Whip","assets/gold-d374eb2f96e6fdbd.png"],
-    D: ["Id","assets/gold-07c06992b6a8bd14.png"],
-    E: ["Crush","assets/gold-747971637ba58c08.png"],
-    F: ["Blank","assets/gold-c4900373eebeccfb.png"],
-    G: ["Shield","assets/gold-58bc1bd2485e5804.png"],
-    H: ["Barrier","assets/gold-6d6d214b45092628.png"],
-    I: ["Fortress","assets/gold-34256ce68af16ff2.png"],
-    J: ["Tower","assets/gold-008439b2c2dd0677.png"],
+    A: "assets/gold-e31352d5dda08531.png",
+    B: "assets/gold-32119c421f04008b.png",
+    C: "assets/gold-d374eb2f96e6fdbd.png",
+    D: "assets/gold-07c06992b6a8bd14.png",
+    E: "assets/gold-747971637ba58c08.png",
+    F: "assets/gold-c4900373eebeccfb.png",
+    G: "assets/gold-58bc1bd2485e5804.png",
+    H: "assets/gold-6d6d214b45092628.png",
+    I: "assets/gold-34256ce68af16ff2.png",
+    J: "assets/gold-008439b2c2dd0677.png",
   };
 
   function duelHeading(mode, scope, selected) {
-    const [label, icon] = duelSigns[mode.id];
+    const icon = duelSigns[mode.id];
     return `<th scope="${scope}" title="${escape(mode.name)}" aria-label="${escape(mode.name)}"${selected ? ' class="combat-matrix-axis"' : ''}>
-      <svg aria-hidden="true" focusable="false" viewBox="0 0 32 32"><image width="32" height="32" href="${escape(new URL(icon, parent.document.baseURI).href)}"/></svg>${label}</th>`;
+      <span class="duel-mode"><svg aria-hidden="true" focusable="false" viewBox="0 0 32 32"><image width="32" height="32" href="${escape(new URL(icon, parent.document.baseURI).href)}"/></svg><span>${escape(mode.name)}</span></span></th>`;
   }
 
   function renderMatrixB(selection, outcome, lookup, workbenchCalculation) {
@@ -9987,9 +9995,10 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
   }
 
   function highlightColumn(figure) {
-    const selected = figure.querySelector('.combat-matrix-cell');
+    const selected = figure.querySelector('.combat-matrix-cell') ||
+      figure.querySelector('[data-combat-matrix=B] thead .combat-matrix-axis');
     if (selected) {
-      for (const row of selected.closest('tbody').rows) row.cells[selected.cellIndex].classList.add('duel-column');
+      for (const row of selected.closest('table').tBodies[0].rows) row.cells[selected.cellIndex].classList.add('duel-column');
     }
   }
 
@@ -12099,7 +12108,7 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
       const classToken = value => value.trim().toLowerCase().replace(/[\s\u2010-\u2015-]+/g, ' ');
       const className = typeof source.className === 'string' ? source.className : '';
       const token = classToken(className);
-      const classId = ({mage:'magic-user',fighter:'fighter',cleric:'cleric',thief:'thief'})[source.classKey] ?? rules.classes.find(entry => classToken(entry.id) === token)?.id ??
+      const classId = ({mage:'magic-user',fighter:'fighter',cleric:'cleric',thief:'thief',ninja:'thief'})[source.classKey] ?? rules.classes.find(entry => classToken(entry.id) === token)?.id ??
         awakening.classes.find(entry => classToken(entry.name) === token)?.classId ?? '';
       return {
         sepiaLink,
@@ -12707,8 +12716,11 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
       modal.scrollTop = 0;
     }
     function percentile(step, title, hint) {
+      const trackerClass = step === 'override' && !source.classId ?
+        '<label>Tracker class<select name="psionicClassId" required>' + option('', 'Choose the tracker class') +
+        rules.classes.map(entry => option(entry.id, entry.name)).join('') + '</select></label>' : '';
       draw(step === 'test' ? 0 : 1, title,
-        '<p>' + hint + '</p><form id="awaken-dice" data-check="' + step + '">' +
+        '<p>' + hint + '</p><form id="awaken-dice" data-check="' + step + '">' + trackerClass +
         '<label>Table roll (optional)<input name="roll" inputmode="numeric" maxlength="3" pattern="([0-9]{1,2}|100)" placeholder="Roll in the app"></label>' +
         '<small>Enter 01–99 or 00 for 100. Leave blank to roll a d100.</small></form>',
         '<button class="primary" type="submit" form="awaken-dice">' +
@@ -12737,8 +12749,9 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
       const check = awakening.inspect(draft);
       if (reason || check.step === 'ineligible' || check.step === 'failed') {
         const why = reason || (check.step === 'failed' ? 'You rolled ' + draft.roll + '. You needed 91 or higher. This result has been saved.' : check.reasons.join(' '));
+        const ignore = !reason && check.step === 'ineligible' ? action('ignore','Ignore Requirements',false) : '';
         return draw(0, check.step === 'failed' || (source.awakening?.roll && source.awakening.roll < 91) ? 'No awakening' : 'Eligibility', hero +
-          '<p>' + escape(why) + '</p>', action('close','Done'));
+          '<p>' + escape(why) + '</p>', ignore + action('close','Done'));
       }
       const qualified = check.step === 'potential';
       draw(qualified ? 1 : 0, qualified ? 'You qualified' : 'Check eligibility', hero +
@@ -12784,6 +12797,10 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
         if (path === 'close') return modal.close();
         if (path === 'back') return overview();
         if (path === 'manual') { modal.close(); return profileEditor(null, source, openSheetWizard); }
+        if (path === 'ignore' && awakening.inspect(draft).step === 'ineligible') {
+          return percentile('override', 'Find your potential',
+            'Skip the qualification check for this character. Roll or enter Psychic Potential to continue.');
+        }
         if (path === 'test') return percentile('test','Test for psionics','You qualify on 91–100. A roll of 01–90 ends the check. This roll is saved immediately.');
         if (path === 'potential') return percentile('potential','Find your potential','This second roll sets your base strength and the chance of gaining a power each level.');
         if (path === 'advance') {
@@ -12811,9 +12828,12 @@ body[data-icons313=off] .native-symbol-replacement313 { display: none; }
             draft = awakening.roll(draft,data);
             (state.sheetChecks ??= []).push({link:source.sepiaLink,draft});
           } else {
-            const result = awakening.potential(draft,data);
+            // Apply the exception only on submission so Back and Close keep the original eligibility check.
+            const candidate = form.dataset.check === 'override' ? awakening.force(draft) : draft;
+            const result = awakening.potential(candidate, data);
             const c = model.createCharacter({...awakening.fields(result),level:source.level,sepiaLink:source.sepiaLink});
-            model.record(c,'Psionic qualification',0,'Rolled ' + result.roll + ' · Psychic Potential ' + result.potential);
+            const qualification = result.forced ? 'Requirements ignored' : 'Rolled ' + result.roll;
+            model.record(c, 'Psionic qualification', 0, qualification + ' · Psychic Potential ' + result.potential);
             state.characters.push(c);
             state.activeId = c.id;
             state.sheetChecks = (state.sheetChecks ?? []).filter(row => !matches(row));
@@ -20329,7 +20349,13 @@ const CreatorAge108=(()=>{
    check(c.level===1,'Starting-age generation is only for a level-one draft.');
    check(!old||autoBase,'Retained age and scores cannot be rerolled.');
    check(c.race!=='dwarf'||!needsLimit(c,before)||profile(c),'Choose a Strength limit before rolling age.');
-   const f=formula(c);dice=Array.from({length:f.count},()=>die(f.sides));check(dice.every(n=>Number.isInteger(n)&&n>=1&&n<=f.sides),'Invalid age die.');age=f.base+dice.reduce((a,b)=>a+b,0);
+   // Ninja has no starting-age dice. Use the Human Young Adult row and save it like any other band choice.
+   if(c.class==='ninja'){
+    age=yearInBand(c.race,0,die);
+    kind='chosen';
+   }else{
+    const f=formula(c);dice=Array.from({length:f.count},()=>die(f.sides));check(dice.every(n=>Number.isInteger(n)&&n>=1&&n<=f.sides),'Invalid age die.');age=f.base+dice.reduce((a,b)=>a+b,0);
+   }
   }else{check(kind==='chosen','Unknown age action.');age=years(v.form.years);}
   const q=calculate(c,age,before);
   if(kind==='chosen'&&old&&old.method!=='kept'&&old.years===age&&same(old.base,before)&&same(old.final,q.final)&&profileMatches(c))return false;
@@ -20435,8 +20461,8 @@ const CreatorFinish106=(()=>{
   add('class','Supported class',Object.hasOwn(CreatorChoices98.classes(c,s),c.class));
   add('identity','Character name',!!c.name?.trim());
   add('attributes','Six rolled attribute scores',CreatorDraft97.attributesReady(c));
-  if(c.class==='ninja')add('psionics','Ninja training',!NinjaClass.issue(c.ninja));
-  if(c.creator97?.awakening)add('psionics','Psionics check',CreatorPsionics.view(c).ready);
+  if(c.class==='ninja')add('ninja-training','Ninja training',!NinjaClass.issue(c.ninja));
+  if(c.class==='ninja'||c.creator97?.awakening)add('psionics','Psionics check',CreatorPsionics.view(c).ready);
   if(['elf','orc'].includes(c.race))add('backgrounds','Recorded starting age',!!Origins96.view(c)[c.race+'Age']);
    if(CreatorAge108.supported(c))add('backgrounds','Age and attribute decision',CreatorAge108.ready(c));
   add('languages','Starting languages',!CreatorLearning103.languageIssue(c));
@@ -20926,13 +20952,18 @@ window.NinjaTraining = (() => {
     return '';
   }
 
-  function error(n) {
+  function error(n,missing) {
     const all = lessons(n);
     if (!all.length) return 'Choose a clan.';
-    if (!weapons.includes(n.weapon)) return 'Choose your free exotic weapon.';
+    if (!weapons.includes(n.weapon)) { missing?.('weapon'); return 'Choose your free exotic weapon.'; }
     for (const [i,l] of all.entries()) {
       const message = issue(n,all.slice(0,i),l,'Evil',i === 3);
-      if (message) return message;
+      if (message) {
+        const key = !l.table ? 'table' : l.table === 5 && !styles[l.style] ? 'style' :
+          !eligible(n,all.slice(0,i),l,'Evil').includes(l.feat) ? 'feat' : 'detail';
+        missing?.(i+'-'+key);
+        return message;
+      }
     }
     return '';
   }
@@ -21152,17 +21183,17 @@ const NinjaClass = (() => {
   c.deity=c.ninja.clan==='shijima'?'Yama':'';
   c.x.alignment='Evil';
  }
- function issue(n) {
+ function issue(n,missing) {
   if(!clan(n))return 'Choose a Ninja clan.';
-  if(n.clan==='iga'&&!n.undertaking?.trim())return 'Record the Iga undertaking and how to complete it.';
-  return NinjaTraining.error(n);
+  if(n.clan==='iga'&&!n.undertaking?.trim()){missing?.('aim');return 'Describe your undertaking and what counts as success.';}
+  return NinjaTraining.error(n,missing);
  }
  return {clans,clan,identity,issue,assassination};
 })();
 window.NinjaClass=NinjaClass;
 
 const CreatorPsionics=(()=>{
- const classIds={fighter:'fighter',mage:'magic-user',cleric:'cleric',thief:'thief'};
+ const classIds={fighter:'fighter',mage:'magic-user',cleric:'cleric',thief:'thief',ninja:'thief'};
  const valid=n=>Number.isInteger(n)&&n>=1&&n<=100;
  function normalize(v){
   const {roll,potential,declined}=v;
@@ -21210,8 +21241,8 @@ const CreatorPsionics=(()=>{
 
 const CreatorDraft97=(()=>{
  'use strict';
- const STEPS=Object.freeze(['race','class','identity','attributes','psionics','appearance','backgrounds','languages','hit-points','fighting-style','proficiencies','abilities-skills','starting-spells','wealth','shopping','equipment','preparation','campaign','draft']);
- const TITLES=Object.freeze({race:'Race',class:'Class',identity:'Identity',attributes:'Attribute scores',psionics:'Psionics',appearance:'Appearance & personality',backgrounds:'Age & backgrounds',languages:'Languages','hit-points':'Starting hit points','fighting-style':'Fighting Style',proficiencies:'Weapon proficiencies','abilities-skills':'Thief Skills & abilities','starting-spells':'Starting spells',wealth:'Starting wealth',shopping:'Buy equipment',equipment:'Equip & pack',preparation:'Prepare spells',campaign:'Campaign start',draft:'Review & finish'});
+ const STEPS=Object.freeze(['race','class','identity','attributes','ninja-training','psionics','appearance','backgrounds','languages','hit-points','fighting-style','proficiencies','abilities-skills','starting-spells','wealth','shopping','equipment','preparation','campaign','draft']);
+ const TITLES=Object.freeze({race:'Race',class:'Class',identity:'Identity',attributes:'Attribute scores','ninja-training':'Ninja training',psionics:'Psionics',appearance:'Appearance & personality',backgrounds:'Age & backgrounds',languages:'Languages','hit-points':'Starting hit points','fighting-style':'Fighting Style',proficiencies:'Weapon proficiencies','abilities-skills':'Thief Skills & abilities','starting-spells':'Starting spells',wealth:'Starting wealth',shopping:'Buy equipment',equipment:'Equip & pack',preparation:'Prepare spells',campaign:'Campaign start',draft:'Review & finish'});
  const validDate=v=>typeof v==='string'&&v.length<=40&&Number.isFinite(Date.parse(v));
  function normalize(v){
   if(v==null)return null;
@@ -21220,6 +21251,7 @@ const CreatorDraft97=(()=>{
    throw Error('Invalid Character Creator draft progress. Keep the original backup.');
   const out={version:1,checkpoint:v.checkpoint,step:v.step,revision:v.revision,createdAt:v.createdAt,updatedAt:v.updatedAt};
   if(v.awakening!=null)out.awakening=CreatorPsionics.normalize(v.awakening);
+  if(v.step==='psionics'&&STEPS.indexOf(v.psiReturn)>STEPS.indexOf('psionics'))out.psiReturn=v.psiReturn;
   if(v.abilityRolls98!=null){
    if(!Array.isArray(v.abilityRolls98)||v.abilityRolls98.length>50)throw Error('Invalid Creator attribute-roll history.');
    out.abilityRolls98=v.abilityRolls98.map(r=>{
@@ -21287,10 +21319,19 @@ const CreatorDraft97=(()=>{
   }return out;
  }
  const attributesReady=c=>!!c.creator97?.abilityRolls98?.length&&CreatorAge108.complete(c);
- function reachableStep(c,step){
-  return STEPS.indexOf(step)>STEPS.indexOf('attributes')&&!attributesReady(c)?'attributes':step;
+ function adjacentStep(c,direction){
+  let index=STEPS.indexOf(c.creator97.step)+direction;
+  if(STEPS[index]==='ninja-training'&&c.class!=='ninja')index+=direction;
+  return STEPS[index];
  }
- return {STEPS,TITLES,normalize,fresh,eligible,styleChoices,attributesReady,reachableStep};
+ function reachableStep(c,step){
+  if(STEPS.indexOf(step)>STEPS.indexOf('attributes')&&!attributesReady(c))return 'attributes';
+  if(step==='ninja-training'&&c.class!=='ninja')return 'psionics';
+  // Older Ninja drafts stored the training page under the psionics step.
+  if(step==='psionics'&&c.class==='ninja'&&NinjaClass.issue(c.ninja))return 'ninja-training';
+  return step;
+ }
+ return {STEPS,TITLES,normalize,fresh,eligible,styleChoices,attributesReady,reachableStep,adjacentStep};
 })();
 
 /* Creator checkpoint 2A uses the existing campaign engines, not replacement rules. */
@@ -35411,7 +35452,7 @@ function creatorManager97(mode=creatorMode97){
  const drafts=state.characters.filter(c=>CreatorDraft97.eligible(c)&&(!mode||c.sepia.creationRole===mode));
  const rows=drafts.map(c=>{
   const type=sheetCreationLabels43[c.sepia.creationRole];
-  const step=c.creator97.step==='psionics'&&c.class==='ninja'?'Ninja training':CreatorDraft97.TITLES[CreatorDraft97.reachableStep(c,c.creator97.step)];
+  const step=CreatorDraft97.TITLES[CreatorDraft97.reachableStep(c,c.creator97.step)];
   return '<div class="creator-draft-row97"><input type="checkbox" hidden data-draft-check aria-label="Select '+esc(c.name||'unnamed draft')+'"><div><strong>'+esc(c.name||'Unnamed draft')+'</strong><span>'+
    esc(type?type+' · '+step:step)+'</span></div>'+
    creatorButton97('Resume','resume','data-creator-id97="'+esc(c.id)+'" aria-label="Resume '+esc(c.name||'unnamed draft')+'"')+'</div>';
@@ -35473,9 +35514,8 @@ function creatorCheckAttributesCG(host,c){
 }
 function creatorRender97(display=null){
  const saved=creatorOwnerForRender97(),c=display||saved,step=c.creator97.step,index=CreatorDraft97.STEPS.indexOf(step);
- const body=({race:creatorRaceBody98,class:creatorClassBody98,identity:creatorIdentityBody98,attributes:creatorAttributesBody98,psionics:creatorPsionicsBody,appearance:creatorAppearanceBody102,backgrounds:creatorBackgroundsBody98,languages:creatorLanguagesBody103,'hit-points':creatorHPBody100,'fighting-style':creatorStyleBody101,proficiencies:creatorProficienciesBody101,'abilities-skills':creatorAbilitiesBody109,'starting-spells':creatorStartingSpellsBody103,wealth:creatorWealthBody104,shopping:creatorShoppingBody104,equipment:creatorEquipmentBody105,preparation:creatorPreparationBody105,campaign:creatorCampaignBody106,draft:creatorReviewBody98})[step](c);
+ const body=({race:creatorRaceBody98,class:creatorClassBody98,identity:creatorIdentityBody98,attributes:creatorAttributesBody98,'ninja-training':ninjaTrainingBody,psionics:creatorPsionicsBody,appearance:creatorAppearanceBody102,backgrounds:creatorBackgroundsBody98,languages:creatorLanguagesBody103,'hit-points':creatorHPBody100,'fighting-style':creatorStyleBody101,proficiencies:creatorProficienciesBody101,'abilities-skills':creatorAbilitiesBody109,'starting-spells':creatorStartingSpellsBody103,wealth:creatorWealthBody104,shopping:creatorShoppingBody104,equipment:creatorEquipmentBody105,preparation:creatorPreparationBody105,campaign:creatorCampaignBody106,draft:creatorReviewBody98})[step](c);
  creatorModal97(creatorShell97(body,index),{step,id:c.id});
- if(c.class==='ninja'&&step==='psionics')creatorHost97().querySelector('[data-creator-title97]').setAttribute('aria-label','Ninja training');
  if(!display)creatorSession97.stamp=creatorStamp97(saved);
  if(step==='attributes')creatorCheckAttributesCG(creatorHost97(),c);
  if(step==='psionics')creatorHost97().querySelector('[data-creator-action97="forward"]').disabled=!CreatorPsionics.view(c).ready;
@@ -35512,7 +35552,10 @@ function creatorSave97(nextStep=null){
   const before=R.copy(state);
   try{
    for(const [key,value]of Object.entries(values))c[key]=value;
+   const previous=c.creator97.step;
    c.creator97={...c.creator97,checkpoint:11,step:nextStep||c.creator97.step,revision:c.creator97.revision+1,updatedAt:new Date().toISOString()};
+   if(c.class==='ninja'&&nextStep==='psionics'&&CreatorDraft97.STEPS.indexOf(previous)>CreatorDraft97.STEPS.indexOf('psionics')&&!CreatorPsionics.view(c).ready)c.creator97.psiReturn=previous;
+   if(nextStep&&nextStep!=='psionics')delete c.creator97.psiReturn;
    CreatorDraft97.normalize(c.creator97);
    if(!persist())throw Error(storageError||'Browser storage could not save this draft.');
   }catch(e){state=before;throw e;}
@@ -35654,16 +35697,21 @@ window.addEventListener('click',e=>{
    else if(['age-roll108','age-apply108','age-keep108'].includes(a))creatorRun98(a);
   else if(a==='roll-abilities98')creatorRun98('abilities');
   else if(a==='back'||a==='forward'){
-   const c=creatorOwner97(),at=CreatorDraft97.STEPS.indexOf(c.creator97.step),target=at+(a==='back'?-1:1);
+   const c=creatorOwner97(),next=CreatorDraft97.adjacentStep(c,a==='back'?-1:1);
    if(a==='forward'&&c.class==='ninja'){
     if(c.creator97.step==='class')R.assert(NinjaClass.clan(c.ninja),'Choose a Ninja clan before continuing.');
-    if(c.creator97.step==='psionics'){
+    if(c.creator97.step==='ninja-training'){
      if(!creatorSave97())return;
-     const issue=NinjaClass.issue(creatorOwner97().ninja);
-     R.assert(!issue,issue);
+     let field;
+     const issue=NinjaClass.issue(creatorOwner97().ninja,key=>field=key);
+     if(issue)return showNinjaIssue(field,issue);
     }
    }
    if(a==='forward'&&c.creator97.step==='psionics')R.assert(CreatorPsionics.view(c).ready,'Resolve the psionics check before continuing.');
+   if(c.class==='ninja'&&c.creator97.step==='psionics'&&c.creator97.psiReturn){
+    if(creatorSave97(c.creator97.psiReturn))creatorRender97();
+    return;
+   }
    if(a==='forward'&&c.creator97.step==='backgrounds'&&['elf','orc'].includes(c.race))R.assert(Origins96.view(c)[c.race+'Age'],'Record the starting age before continuing.');
    if(a==='forward'&&c.creator97.step==='backgrounds'&&CreatorAge108.supported(c))R.assert(CreatorAge108.ready(c),'Apply the age adjustments or keep recorded age & scores before continuing.');
    if(a==='forward'&&c.creator97.step==='languages'){const issue=CreatorLearning103.languageIssue(c);R.assert(!issue,issue);}
@@ -35676,8 +35724,11 @@ window.addEventListener('click',e=>{
    if(a==='forward'&&c.creator97.step==='wealth')R.assert(CreatorCommerce104.ready(c),'Record starting wealth or keep existing funds before continuing.');
    if(a==='forward'&&c.creator97.step==='hit-points')R.assert(creatorHPReady100(c),'Record valid starting hit points before continuing.');
    if(a==='forward'&&c.creator97.step==='fighting-style')R.assert(creatorStyleReady101(c),'Choose a rolled Fighting Style or use the manual selection option before continuing.');
-   if(target>=0&&target<CreatorDraft97.STEPS.length){
-    const next=CreatorDraft97.STEPS[target];
+   if(a==='forward'&&c.class==='ninja'&&CreatorDraft97.STEPS.indexOf(c.creator97.step)>CreatorDraft97.STEPS.indexOf('psionics')&&!CreatorPsionics.view(c).ready){
+    if(creatorSave97(CreatorDraft97.reachableStep(c,'psionics')))creatorRender97();
+    return;
+   }
+   if(next){
     if(a==='forward'&&c.creator97.step==='attributes'){
      if(!creatorSave97())return;
      R.assert(CreatorDraft97.attributesReady(creatorOwner97()),'Roll all six attributes before continuing.');
@@ -35761,7 +35812,7 @@ function creatorRaceBody98(c){
  const traits=SepiaRules.raceTraitDetails(R.copy(c),R,state).map(([title,description])=>
   row(title,description,/culture|language/i.test(title)?'Users':/social|alignment/i.test(title)?'Scale':/score|ability/i.test(title)?'Dices':/magic|spell/i.test(title)?'Sparkles':/weapon|fighting/i.test(title)?'Swords':'Shield')
  ).join('');
- const psychic=c.race==='human'?row('Psionic potential · 10% chance','Human Fighting-Men, Magic-Users, Clerics and Thieves with unmodified Intelligence, Wisdom or Charisma of 15 or more may test once. Monks and Druids are excluded. Roll 91–100 on d100 to qualify, then roll again for Psychic Potential. See Eldritch Wizardry, pp. 1–3.','Brain'):'';
+ const psychic=c.race==='human'?row('Psionic potential · 10% chance','Human Fighting-Men, Magic-Users, Clerics and Thieves with unmodified Intelligence, Wisdom or Charisma of 15 or more may test once. In this campaign, Ninjas test as Thieves. Monks and Druids are excluded. Roll 91–100 on d100 to qualify, then roll again for Psychic Potential. See Eldritch Wizardry, pp. 1–3.','Brain'):'';
  const summary='<section class="creator-race98" aria-live="polite" data-no-fit315>'+(psychic?'<ul role="list" class="cg-human-psi">'+psychic+'</ul>':'')+'<h4>Available Classes</h4><ul role="list">'+classes+
   row('Psionic Amazon','Coming soon','Brain',true)+'</ul>'+
   (traits?'<h4>Benefits &amp; Drawbacks</h4><ul role="list">'+traits+'</ul>':'')+'</section>';
@@ -35775,13 +35826,31 @@ function ninjaClanPicker(c) {
   (n.clan==='lotus'?'<label class="check"><input type="checkbox" data-creator-field97="ninja-anuran"'+(n.anuran?' checked':'')+(CreatorChoices98.canChangeProfile(c)?'':' disabled')+'> Begin as Anuran, of Jurai descent</label>':'')+
   '</section>';
 }
+function showNinjaIssue(key,message){
+ const host=creatorHost97();
+ const field=host.querySelector(key==='aim'?'[data-creator-field97="ninja-aim"]':'[data-ninja-training="'+key+'"]');
+ const note=host.querySelector('#ninja-training-error');
+ if(!field||!note)return;
+ field.setAttribute('aria-invalid','true');
+ field.setAttribute('aria-describedby',note.id);
+ field.closest('label').after(note);
+ note.hidden=false;note.textContent=message;
+ field.focus({preventScroll:true});
+ field.scrollIntoView({block:'center'});
+ field.addEventListener('input',()=>{
+  field.removeAttribute('aria-invalid');field.removeAttribute('aria-describedby');
+  note.hidden=true;
+ },{once:true});
+}
 function ninjaTrainingBody(c) {
  const n=c.ninja,clan=NinjaClass.clan(n);
  if(!clan)return '<p>Go back to Class to choose a Ninja clan.</p>';
  return '<section class="ninja-record" data-no-fit315><h3>'+esc(clan[0])+' · Training</h3>'+
   '<p>Choose a free weapon and one feat from each clan table. Roll the fourth feat or enter the result from your dice.</p>'+
   '<p>Every Ninja knows Assassination and can resuscitate the dying. Psionic feats use hand seals and cost no points.</p>'+
-  (n.clan==='iga'?creatorArea98('Private undertaking and conditions for success','ninja-aim',n.undertaking||''):'')+
+  (n.clan==='iga'?'<label>Private undertaking and conditions for success (required)'+
+   '<textarea rows="2" maxlength="2000" aria-required="true" data-creator-field97="ninja-aim" placeholder="Example — Recover the stolen seal and return it to the clan elder.">'+esc(n.undertaking||'')+'</textarea></label>':'')+
+  '<p id="ninja-training-error" role="alert" hidden></p>'+
   NinjaTraining.render(n)+'</section>';
 }
 function changeNinjaLesson(el) {
@@ -35789,7 +35858,7 @@ function changeNinjaLesson(el) {
  if(!host)return;
  try{
   const c=creatorOwner97();
-  if(c.class!=='ninja'||c.creator97.step!=='psionics')return;
+  if(c.class!=='ninja'||c.creator97.step!=='ninja-training')return;
   const n=R.copy(host.ninjaStage||c.ninja);
   const redraw=NinjaTraining.change(n,el);
   host.ninjaStage=n;
@@ -35886,7 +35955,6 @@ function creatorAttributesBody98(c){
  creatorRollHistoryCG(c.creator97);
 }
 function creatorPsionicsBody(c){
- if(c.class==='ninja')return ninjaTrainingBody(c);
  const {stage,scores,check,reason,ready}=CreatorPsionics.view(c);
  const began=stage!=='test'&&stage!=='ineligible'&&stage!=='declined';
  const title={ineligible:'Not eligible',test:'Check for psionics',declined:'Check declined',
@@ -35908,6 +35976,7 @@ function creatorPsionicsBody(c){
  return '<section class="cg-psi-check" data-no-fit315><div class="cg-psi-hero"><small>Psionics</small><h3>'+title+'</h3>'+
   '<p>'+esc(c.name||'Unnamed draft')+' · '+esc(raceName(c))+' · '+esc(className(c))+'</p></div>'+
   '<div class="cg-psi-base"><p>Unmodified scores</p><dl>'+scores.map(([label,n])=>'<div'+(n>=15?' class="eligible"':'')+'><dt>'+label+'</dt><dd>'+esc(n)+'</dd></div>').join('')+'</dl></div>'+
+  (c.class==='ninja'?'<p>Hand seals cost no points. This separate check is for innate psionic powers.</p>':'')+
   '<div role="status">'+result+'<p>'+esc(explanation)+'</p></div>'+entry+
   '<cite>Eldritch Wizardry, pp. 1–4</cite></section>';
 }
@@ -35982,7 +36051,7 @@ function creatorValues98(host,c){
    }
    NinjaClass.identity(t);
   }
- }else if(step==='psionics'&&t.class==='ninja'){
+ }else if(step==='ninja-training'&&t.class==='ninja'){
   if(host.ninjaStage)t.ninja=R.copy(host.ninjaStage);
   if(t.ninja.clan==='iga')t.ninja.undertaking=text('ninja-aim',2000);
  }
@@ -36088,7 +36157,7 @@ function creatorRun98(kind,options={}){
  }else if(kind==='appearance102'){
   R.assert(trial.creator97.step==='appearance','Open Appearance to generate details.');CreatorDetails102.generateAppearance(trial,options.field);
  }else if(kind==='arrival-learning103'){
-  R.assert(CreatorDraft97.STEPS[CreatorDraft97.STEPS.indexOf(trial.creator97.step)+1]===options.next&&creatorLearningNeeds103(trial,options.next),'The Creator destination changed.');
+  R.assert(CreatorDraft97.adjacentStep(trial,1)===options.next&&creatorLearningNeeds103(trial,options.next),'The Creator destination changed.');
   creatorLearningArrive103(trial,options.next);trial.creator97.step=options.next;
  }else if(kind==='language-grants103'){
   R.assert(trial.creator97.step==='languages','Open Languages first.');CreatorLearning103.applyGrants(trial);
@@ -36099,7 +36168,7 @@ function creatorRun98(kind,options={}){
  }else if(kind==='spell-keep103'){
   CreatorLearning103.keepSpells(trial,state);
  }else if(kind==='arrival102'){
-  R.assert(CreatorDraft97.STEPS[CreatorDraft97.STEPS.indexOf(trial.creator97.step)+1]===options.next&&CreatorDetails102.needs(trial,options.next),'The Creator destination changed.');
+  R.assert(CreatorDraft97.adjacentStep(trial,1)===options.next&&CreatorDetails102.needs(trial,options.next),'The Creator destination changed.');
   CreatorDetails102.arrive(trial,options.next);trial.creator97.step=options.next;
   if(trial.class==='ninja'){
    NinjaClass.identity(trial);
@@ -36248,14 +36317,15 @@ function creatorAgeBody108(c){
  const hint='<div id="cg-age-hint" data-age-hint108 class="creator-age-status108" role="status"></div>';
  const apply=glass?'':creatorButton97('Apply selected age','age-apply108')+creatorButton97('Keep recorded age & scores','age-keep108',c.personal23.age?'':'disabled')+'</div>';
  const scores='<div data-creator-age-preview108 aria-live="polite">'+creatorAgePreview108(c)+'</div><div class="creator-age-source108">AD&amp;D 1e · DMG 12–13 · PHB 15, 20, 22, 25</div>';
- const canRoll=c.class!=='ninja'&&c.level===1&&(!d||auto);
+ const canRoll=c.level===1&&(!d||auto);
+ const ageRollLabel=canRoll?(c.class==='ninja'?CreatorAge108.NAMES[0]+' · '+range[0].join('–')+' years':CreatorAge108.formulaText(c)):'';
  if(!glass)return '<section class="creator-age108"><h4>Age</h4>'+review+fields+limits+hint+
-  '<div class="creator-actions97">'+(canRoll?creatorButton97('Roll Random Age · '+CreatorAge108.formulaText(c),'age-roll108'):'')+apply+scores+'</section>';
+  '<div class="creator-actions97">'+(canRoll?creatorButton97('Roll Random Age · '+ageRollLabel,'age-roll108'):'')+apply+scores+'</section>';
  const keep=c.personal23.age&&!consistent?creatorButton97('Keep recorded age & scores','age-keep108'):'';
  const manual=creatorAgeModifiersCG(c,stage);
  const editing=(!canRoll&&!consistent)||!!value&&String(value)!==d?.ageText||!!creatorHost97()?.querySelector('.creator-age108 details[open] [data-age-band]');
  const count=R.ABILITIES.filter(([k])=>Number.isInteger(c.abilities[k])).length;
- return '<section class="creator-age108">'+(canRoll?creatorRollAgeCG('Roll Random Age','age-roll108',CreatorAge108.formulaText(c)):'')+
+ return '<section class="creator-age108">'+(canRoll?creatorRollAgeCG('Roll Random Age','age-roll108',ageRollLabel):'')+
   (d||c.personal23.age||lastRoll?review:'')+limits+hint+keep+
   creatorAgeDisclosureCG('pencil','Enter age manually',manual,'',editing)+
   creatorAgeDisclosureCG('chart','Recorded scores ('+count+')',scores)+'</section>';
@@ -57794,7 +57864,7 @@ lastCheck={id:sense,race:c.race,chance:Number(chance),die:Number(die),high,messa
     const frame=section.querySelector('iframe');
     if(!frame)return;
     const start=()=>{
-     if(!section.isConnected||section.classList.contains('psi-folded')||section.classList.contains('cg-ninja-powers'))return;
+     if(!section.isConnected||section.classList.contains('psi-folded'))return;
      frame.contentDocument.dispatchEvent(new Event('glass-awaken'));
     };
     if(frame.contentDocument?.querySelector('.power-tabs'))start();
@@ -57807,11 +57877,9 @@ lastCheck={id:sense,race:c.race,chance:Number(chance),die:Number(die),high,messa
    while(host.firstElementChild!==psionicSection)host.firstElementChild.remove();
    psionicSection.insertAdjacentHTML("beforebegin",panels);
    const ninja=c.class==="ninja";
-   psionicSection.classList.toggle("cg-ninja-powers",ninja);
    const powers=ninja&&c.ninja?NinjaTraining.powers(c.ninja,c.level):"";
-   get("psionics-summary").innerHTML=ninja?
-    '<div class="ninja-record">'+(powers?'<p>Use hand seals at will. Each power has its own strength and spends no points.</p>'+powers:'<p>No psionic feats learned. Learn one from the Psionics table in Skills → Feats.</p>')+'</div>':
-    psionicSummary(c);
+   get("psionics-summary").innerHTML=(ninja?
+    '<div class="ninja-record">'+(powers?'<p>Use hand seals at will. Each power has its own strength and spends no points.</p>'+powers:'<p>No psionic feats learned. Learn one from the Psionics table in Skills → Feats.</p>')+'</div>':'')+psionicSummary(c);
    window.SepiaLedgerUI.mountPsionics(true);
   }
 
@@ -60093,7 +60161,7 @@ body[data-cg-mode="glass"] #modal-root .modal.creator-dialog97 .cg-age26 table.c
 /* The six illustrated windows keep the original draft controls and scroll only their content. */
 @layer cg-popup-layout{
  body:not([data-cg-mode="glass"]) .creator97 :is(.creator-start97>img,.cg-art-class,.cg-art-identity,.cg-name11,.cg-height24,.cg-swatch){display:none}
- body[data-cg-mode="glass"] #modal-root .modal.creator-dialog97:has(#modal-title):is(:has(.creator-start97),[data-creator-step313="race"],[data-creator-step313="languages"],[data-creator-step313="hit-points"],[data-creator-step313="class"],[data-creator-step313="identity"],[data-creator-step313="psionics"],[data-creator-step313="attributes"],[data-creator-step313="appearance"],[data-creator-step313="backgrounds"]){
+ body[data-cg-mode="glass"] #modal-root .modal.creator-dialog97:has(#modal-title):is(:has(.creator-start97),[data-creator-step313="race"],[data-creator-step313="languages"],[data-creator-step313="hit-points"],[data-creator-step313="class"],[data-creator-step313="identity"],[data-creator-step313="ninja-training"],[data-creator-step313="psionics"],[data-creator-step313="attributes"],[data-creator-step313="appearance"],[data-creator-step313="backgrounds"]){
   --ink:#f7eddb;--gold:#d9ae65;--edge:#997438;--rule:#68512d;
   --inset:clamp(12px,2vw,26px);--creator-width:996px;
   --ornament:url(assets/interface-1ff434b9b8c34e89.avif);
@@ -60751,7 +60819,7 @@ html:root body #cg-awaken[open] {
   & :is(button,input,select):focus-visible { outline:2px solid #ead3ff; outline-offset:2px; }
   & button:hover { filter:brightness(1.15); border-color:#ffd987!important; }
   & footer { display:flex; justify-content:flex-end; padding:16px 28px; gap:12px; border-top:1px solid #836541; flex-wrap:wrap; }
-  & footer [data-path=back] { margin-right:auto; }
+  & footer :is([data-path=back],[data-path=ignore]) { margin-right:auto; }
   & [role=alert] { color:#ffbcaa; }
   & footer { position:sticky; bottom:0; z-index:1; background:#0b0b1b; }
   &::-webkit-scrollbar { display:none!important; }
@@ -60945,10 +61013,12 @@ html:root body :is(.ninja-record,.ninja-clan) {
 }
 html:root body .ninja-clan { padding:0; }
 html:root body .ninja-clan p { color:#e4ca9f!important; }
-#character-glass .cg-ninja-powers :is(#cg-psionics-workspace,#cg-psionics-awaken) { display:none!important; }
-#character-glass .cg-ninja-powers .psi-window { height:auto!important; min-height:0!important; }
+html:root body .ninja-record label:has([data-creator-field97="ninja-aim"]),
+html:root body .ninja-record [data-creator-field97="ninja-aim"] { display:block; width:100%!important; max-width:none!important; }
+html:root body .ninja-record [aria-invalid="true"] { outline:2px solid #f3a15c!important; outline-offset:2px; }
+html:root body #ninja-training-error:not([hidden]) { color:#ffcc8a!important; font-weight:bold; margin:.5em 0; }
 @layer cg-popup-layout {
- html:root body[data-cg-mode="glass"] #modal-root .modal.creator-dialog97[data-creator-step313="psionics"]:has(#modal-title):has(.ninja-training) {
+ html:root body[data-cg-mode="glass"] #modal-root .modal.creator-dialog97[data-creator-step313="ninja-training"]:has(#modal-title):has(.ninja-training) {
    --creator-width:1090px!important; --cg-window-width:1090px; width:min(1090px,calc(100dvw - 18px))!important;
    max-width:min(1090px,calc(100dvw - 18px))!important;
    & .ninja-record { padding:12px 18px; }
